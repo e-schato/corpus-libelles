@@ -1,9 +1,9 @@
-# e-scato — corpus des libelles
+# e-schato — corpus des libelles
 
-Éditions TEI des libelles du projet e-scato (eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle).
+Éditions TEI des libelles du projet e-schato (eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle).
 
 - `tei/` : une TEI par texte, nommée d'après son identifiant : `ustc-<n°>` (notice de l'Universal Short Title
-  Catalogue) ou `escato-<n°>` pour un texte absent de l'USTC. Un identifiant ne change jamais.
+  Catalogue) ou `eschato-<n°>` pour un texte absent de l'USTC. Un identifiant ne change jamais.
 - `catalogue.csv` : liste des textes, produite à partir des en-têtes TEI.
 
 Le texte est découpé en segments `<seg>`, chacun sous deux formes : diplomatique (`<orig>`, avec fins de ligne et
