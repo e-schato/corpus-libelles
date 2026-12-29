@@ -1,0 +1,2278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La grande diablerie de Iean Vallette dit de Nogaret par la grace du roy duc d'Espernon, grand amiral de France et bourgeois d'Angoulesme sur son departement de la court. De nouveau mis en lumiere, par un des valets du garçon du premier tournebroche de la cuysine du commun dudit sieur d'Espernon. Tournez le fueillet et vous verrez son pourtraict.</title>
+        <author>
+          <persName>Jean Vallette dit de Nogaret</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="32">32 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-3425</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Jean Vallette dit de Nogaret</persName>
+          </author>
+          <title>La grande diablerie de Iean Vallette dit de Nogaret par la grace du roy duc d'Espernon, grand amiral de France et bourgeois d'Angoulesme sur son departement de la court. De nouveau mis en lumiere, par un des valets du garçon du premier tournebroche de la cuysine du commun dudit sieur d'Espernon. Tournez le fueillet et vous verrez son pourtraict.</title>
+          <pubPlace ref="https://www.geonames.org/2988507" cert="medium">Paris</pubPlace>
+          <date when="1589">1589</date>
+          <idno type="USTC">3425</idno>
+          <ref target="https://www.ustc.ac.uk/editions/3425">Universal Short Title Catalogue</ref>
+        </bibl>
+        <bibl xml:id="numerisation">
+          <title>Numérisation employée pour cette édition</title>
+          <distributor>Internet Archive</distributor>
+          <idno type="scan">lagrandediableriedejeanvallette</idno>
+          <idno type="ARK">ark:/13960/t9c62rf2d</idno>
+          <ref target="https://archive.org/details/lagrandediableriedejeanvallette">Internet Archive</ref>
+          <ref type="IIIF" target="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette/manifest.json">Manifeste IIIF</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+          <category xml:id="DigitizationArtefactZone">
+            <catDesc>élément étranger au livre, dû à la numérisation</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-16">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-16">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-16">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-3425</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0000.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$0/canvas"/>
+        <fw type="digitisation-artefact"><lb/>This is a reproduction of a library book that was digitized<lb/>by Google as part of an ongoing effort to preserve the<lb/>information in books and make it universally accessible.<lb/>LOOgle DOOKS<lb/>https: (Ibooks. google. com</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0001.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$1/canvas"/>
+        <fw type="digitisation-artefact"><lb/>This is a reproduction of a library book that was digitized<lb/>by Google as part of an ongoing effort to preserve the<lb/>information in books and make it universally accessible.<lb/>LOOgle DOOKS<lb/>https: (Ibooks. google. com</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0002.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$2/canvas"/>
+        <note type="handwritten"><lb/>58. Z. 41. (12.)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0003.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$3/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>MENTEM ALIT ET EXCOLIT<lb/>K. K. HOFBIBLIOTHEK<lb/>ÖSTERR. NATIONALBIBLIOTHEK</stamp>
+        </note>
+        <note type="handwritten"><lb/>58. Z. 41. (12)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0004.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0005.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0006.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$6/canvas"/>
+        <note type="handwritten"><lb/>8. Z. 41 (12)</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="lagrandediableriedejeanvallette_s1">
+              <orig><lb/>LA GRANDE</orig>
+              <reg>LA GRANDE</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s2">
+              <orig><lb/>DIABLERIE</orig>
+              <reg>DIABLERIE</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s3">
+              <orig><lb/>de Iean Vallette dit de Nogaret</orig>
+              <reg>de Jean Valette dit de Nogaret</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s4">
+              <orig><lb/>par la grace du Roy Duc d'E¬<lb/>ſpernon, grand Animal de France</orig>
+              <reg>par la grâce du Roi Duc d'Épernon, grand Animal de France</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s5">
+              <orig><lb/>&amp; bourgeois d'Angouleſme ſur</orig>
+              <reg>et bourgeois d'Angoulême sur</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s6">
+              <orig><lb/>ſon departement de la court.</orig>
+              <reg>son département de la cour.</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s7">
+              <orig><lb/>DE NOVVEAV MIS</orig>
+              <reg>DE NOUVEAU MIS</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s8">
+              <orig><lb/>en lumiere, par vn des valets du</orig>
+              <reg>en lumière, par un des valets du</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s9">
+              <orig><lb/>garçon du premier tournebroche</orig>
+              <reg>garçon du premier tournebroche</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s10">
+              <orig><lb/>de la cuyſine du commun</orig>
+              <reg>de la cuisine du commun</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s11">
+              <orig><lb/>dudit ſieur d'Eſpernon.</orig>
+              <reg>dudit sieur d'Épernon.</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s12">
+              <orig><lb/>Tournez le fueillet &amp; vous</orig>
+              <reg resp="#relecture-claude">Tournez le feuillet et vous</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s13">
+              <orig><lb/>verrez ſon pourtraict.</orig>
+              <reg>verrez son portrait.</reg>
+            </seg>
+            <seg xml:id="lagrandediableriedejeanvallette_s14">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0007.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$7/canvas"/>
+          <figure/>
+          <lg>
+            <l>
+              <seg xml:id="lagrandediableriedejeanvallette_s15">
+                <orig><lb/>C'eſt y cy le pourtraict,</orig>
+                <reg resp="#relecture-claude">C'est ici le portrait,</reg>
+              </seg>
+            </l>
+            <l>
+              <seg xml:id="lagrandediableriedejeanvallette_s16">
+                <orig><lb/>Du Diable de Nogaret,</orig>
+                <reg>Du Diable de Nogaret,</reg>
+              </seg>
+            </l>
+          </lg>
+          <note type="stamp">
+            <stamp><lb/>KAISERLICHE KOENIGLICHE · HOFBIBLIOTHEK · WIEN</stamp>
+          </note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0008.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$8/canvas"/>
+          <milestone unit="page" n="3"/>
+        </div>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lagrandediableriedejeanvallette_s17">
+            <orig><lb/>LES REGRETS ET<lb/>complaintes de Iean Valette dit de<lb/>Nogaret par la grace du Roy Duc d'E¬<lb/>ſpernon grand Animal de France &amp;<lb/>bourgeois d'Angouleſme ſur ſon depar¬<lb/>tement de la Court.</orig>
+            <reg>LES REGRETS ET complaintes de Jean Valette dit de Nogaret par la grâce du Roi Duc d'Épernon grand Animal de France et bourgeois d'Angoulême sur son département de la Cour.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s18">
+              <orig><lb/><hi rend="drop-capital">O</hi>DIEV que t'ay-ie faict moy pau¬<lb/>ure miſerable</orig>
+              <reg resp="#relecture-claude">Ô DIEU que t'ai-je fait moi pauvre misérable</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s19">
+              <orig><lb/>Quand auiourd'huy n'a lieu en la<lb/>terre habitable</orig>
+              <reg>Quand aujourd'hui n'a lieu en la terre habitable</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s20">
+              <orig><lb/>Où ie puiſſe aſſeurer ma vie de<lb/>danger</orig>
+              <reg>Où je puisse assurer ma vie de danger</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s21">
+              <orig><lb/>Tout le monde me hait, &amp; n'eſt pas l'eſtranger,</orig>
+              <reg>Tout le monde me hait, et n'est pas l'étranger,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s22">
+              <orig><lb/>Qui ne tienne propos de mon outrecuidance:</orig>
+              <reg>Qui ne tienne propos de mon outrecuidance:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s23">
+              <orig><lb/>Diſant que c'eſt par moy que ceſte pauure Frãce</orig>
+              <reg>Disant que c'est par moi que cette pauvre France</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s24">
+              <orig><lb/>Endure tant de maux que deuois ſoulager</orig>
+              <reg>Endure tant de maux que devais soulager</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s25">
+              <orig><lb/>Les petis &amp; les grands me voudrois voir manger.</orig>
+              <reg>Les petits et les grands me voudrais voir manger.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s26">
+              <orig><lb/>Aux chiés, tant ont d'horreur de ma meſchãte vie,</orig>
+              <reg resp="#relecture-claude">Aux chiens, tant ont d'horreur de ma méchante vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s27">
+              <orig><lb/>Me portant iuſtement telle hayne &amp; enuie. </orig>
+              <reg>Me portant justement telle haine et envie.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s28">
+              <orig><lb/>Que ne ſçay plus (helas ou me pourrois ranger!</orig>
+              <reg resp="#relecture-claude">Que ne sais plus (hélas où me pourrais ranger!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s29">
+              <orig><lb/>Ha pauure malheureux! ha maudite fortune</orig>
+              <reg resp="#relecture-claude">Ha pauvre malheureux! ha maudite fortune</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s30">
+              <orig><lb/>M'aiant tent ris de fois tu m'en donne bien d'vne:</orig>
+              <reg resp="#relecture-claude">M'ayant tant ris de fois tu m'en donne bien d'une:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s31">
+              <orig><lb/>Car lors que me penſois comblé de mes deſirs,</orig>
+              <reg>Car lorsque me pensais comblé de mes désirs,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0009.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$9/canvas"/>
+        <milestone unit="page" n="4"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s32">
+              <orig><lb/>Tu as changé mes chants en pleurs &amp; en ſouſpirs,</orig>
+              <reg>Tu as changé mes chants en pleurs et en soupirs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s33">
+              <orig><lb/>Tu change mon cler iour en vne nuict obſcure,</orig>
+              <reg resp="#relecture-claude">Tu change mon clair jour en une nuit obscure,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s34">
+              <orig><lb/>Tu change mon repos en vne peine dure,</orig>
+              <reg>Tu change mon repos en une peine dure,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s35">
+              <orig><lb/>Tu change mon plaiſir, ma ioye &amp; mon ſoulas</orig>
+              <reg>Tu change mon plaisir, ma joie et mon soulas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s36">
+              <orig><lb/>En vn faſcheux regret &amp; treſpiteux, helas!</orig>
+              <reg resp="#relecture-claude">En un fâcheux regret et très piteux, hélas!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s37">
+              <orig><lb/>Las quand il me ſouuient du prin-temps de mon<lb/>aage,</orig>
+              <reg resp="#relecture-claude">Las quand il me souvient du printemps de mon âge,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s38">
+              <orig><lb/>Qu'encores ieune ſot à peine hors de page,</orig>
+              <reg>Qu'encore jeune sot à peine hors de page,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s39">
+              <orig><lb/>Qui fut quand cõmençay à goutter les douceurs</orig>
+              <reg resp="#relecture-claude">Qui fut quand commençai à goûter les douceurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s40">
+              <orig><lb/>De ce miel diſtillant des plus rares faueurs</orig>
+              <reg>De ce miel distillant des plus rares faveurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s41">
+              <orig><lb/>Qui peut faire vn grand Roy à cil qui fauoriſe,</orig>
+              <reg>Qui peut faire un grand Roi à cil qui favorise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s42">
+              <orig><lb/>Et qui ſans meriter le cherit &amp; le priſe,</orig>
+              <reg resp="#relecture-claude">Et qui sans mériter le chérit et le prise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s43">
+              <orig><lb/>Ie me meurt de deſpit penſant ſeul à part moy</orig>
+              <reg resp="#relecture-claude">Je me meurt de dépit pensant seul à part moi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s44">
+              <orig><lb/>Cela m'eſtre aduenu à l'endroit de mon Roy.</orig>
+              <reg>Cela m'être advenu à l'endroit de mon Roi.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s45">
+              <orig><lb/>Quand moy qui n'auois fait acte aucun de proëſſe</orig>
+              <reg resp="#relecture-claude">Quand moi qui n'avais fait acte aucun de prouesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s46">
+              <orig><lb/>Me ſuis veu tant aimé de luy que la careſſe</orig>
+              <reg>Me suis vu tant aimé de lui que la caresse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s47">
+              <orig><lb/>Qu'il doit à ſa moitié n'eſtoit riens en eſgard</orig>
+              <reg>Qu'il doit à sa moitié n'était rien en égard</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s48">
+              <orig><lb/>A ſes priuez ſecrets dont il me faiſſoit part</orig>
+              <reg resp="#relecture-claude">À ses privés secrets dont il me faisait part</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s49">
+              <orig><lb/>Dont i'ay trop abuſé que maudite en ſoit l'heure</orig>
+              <reg>Dont j'ai trop abusé que maudite en soit l'heure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s50">
+              <orig><lb/>Quand fault que maintenãt vagabõd ie demeure</orig>
+              <reg>Quand faut que maintenant vagabond je demeure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s51">
+              <orig><lb/>Moy (diſ-je) qui ſoulois brauer Prĩces &amp; Seigneurs</orig>
+              <reg>Moi (dis-je) qui soulais braver Princes et Seigneurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s52">
+              <orig><lb/>Attraper par mon ſens leurs eſtats &amp; honneurs</orig>
+              <reg>Attraper par mon sens leurs états et honneurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s53">
+              <orig><lb/>Et qui me promettois eſtre vn ſecond en France,</orig>
+              <reg>Et qui me promettais être un second en France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s54">
+              <orig><lb/>M'en voy deſcheu tout plat &amp; hors de la preſece</orig>
+              <reg resp="#relecture-claude">M'en vois déchu tout plat et hors de la présence</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s55">
+              <orig><lb/>Du Roy, que par mon art'auois ſi bien charmé</orig>
+              <reg resp="#relecture-claude">Du Roi, que par mon art avais si bien charmé</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s56">
+              <orig><lb/>qu'il ne croyoit qu'en moy eſtant ſi confirmé</orig>
+              <reg>qu'il ne croyait qu'en moi étant si confirmé</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s57">
+              <orig><lb/>En ceſt opinion qu'ayant perdu la veuë</orig>
+              <reg>En cet opinion qu'ayant perdu la vue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s58">
+              <orig><lb/>De mõ malheureux corps ſon ame eſtoit eſmeüe</orig>
+              <reg>De mon malheureux corps son âme était émue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s59">
+              <orig><lb/>D'vne telle façon qu'il failloit promprement,</orig>
+              <reg resp="#relecture-claude">D'une telle façon qu'il fallait promptement,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s60">
+              <orig><lb/>Qu'il ſceut comme il alloit de mõ bon portemẽt</orig>
+              <reg>Qu'il sut comme il allait de mon bon portement</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0010.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$10/canvas"/>
+        <milestone unit="page" n="5"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s61">
+              <orig><lb/>Eſtant ſi affublé de moy (meſchant infame)</orig>
+              <reg>Étant si affublé de moi (méchant infâme)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s62">
+              <orig><lb/>Que ſouuent il laiſſoit ſes amis mere &amp; femme</orig>
+              <reg>Que souvent il laissait ses amis mère et femme</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s63">
+              <orig><lb/>Pour me venir trouuer au lieu auquel i'eſtois</orig>
+              <reg>Pour me venir trouver au lieu auquel j'étais</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s64">
+              <orig><lb/>A ceſte fin de voir comme ie me portois.</orig>
+              <reg>À cette fin de voir comme je me portais.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s65">
+              <orig><lb/>Mais helas, las helas la chance eſt bien tournee</orig>
+              <reg>Mais hélas, las hélas la chance est bien tournée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s66">
+              <orig><lb/>Et pour moy malheureux, cruelle deſtinee.</orig>
+              <reg>Et pour moi malheureux, cruelle destinée.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s67">
+              <orig><lb/>Car au lieu d'eſtre craint, aymé &amp; redouté</orig>
+              <reg>Car au lieu d'être craint, aimé et redouté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s68">
+              <orig><lb/>Des grands iuſqu'au petis ie me voy redouté.</orig>
+              <reg resp="#relecture-claude">Des grands jusqu'aux petits je me vois redouté.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s69">
+              <orig><lb/>O ville de Paris ma cruelle ennemie,</orig>
+              <reg>Ô ville de Paris ma cruelle ennemie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s70">
+              <orig><lb/>Ce coup as deſcouuuert le nœu de mon enuie:</orig>
+              <reg resp="#relecture-claude">Ce coup as découvert le nœud de mon envie:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s71">
+              <orig><lb/>Et cognu à veüe d'œil que ſouz vn beau ſemblãt</orig>
+              <reg>Et connu à vue d'œil que sous un beau semblant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s72">
+              <orig><lb/>Et maſque hipocritie ie t'allois deceuant,</orig>
+              <reg resp="#relecture-claude">Et masque hypocritie je t'allais décevant,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s73">
+              <orig><lb/>Pourchaſſant long-temps, ha ta totalle ruine</orig>
+              <reg resp="#relecture-claude">Pourchassant longtemps, ha ta totale ruine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s74">
+              <orig><lb/>Et la mort des bourgeois ſouz vne attente fine:</orig>
+              <reg>Et la mort des bourgeois sous une attente fine:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s75">
+              <orig><lb/>De iouyr tot apres de ce riche butin,</orig>
+              <reg resp="#relecture-claude">De jouir tôt après de ce riche butin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s76">
+              <orig><lb/>Que tu tiens enfermé au meilleur de ton ſein,</orig>
+              <reg>Que tu tiens enfermé au meilleur de ton sein,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s77">
+              <orig><lb/>Et pour y paruenir ay dit dix mille pouilles</orig>
+              <reg>Et pour y parvenir ai dit dix mille pouilles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s78">
+              <orig><lb/>De toy enuers le Roy, pour auoir tes deſpouilles</orig>
+              <reg>De toi envers le Roi, pour avoir tes dépouilles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s79">
+              <orig><lb/>Dont i'ay eſté fruſtré par le ſoing vigilant</orig>
+              <reg>Dont j'ai été frustré par le soin vigilant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s80">
+              <orig><lb/>Du fidelle bourgeois qui le fait deſcouurant</orig>
+              <reg>Du fidèle bourgeois qui le fait découvrant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s81">
+              <orig><lb/>M'en a bien empeſché ſe tenant ſur ſes gardes</orig>
+              <reg>M'en a bien empêché se tenant sur ses gardes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s82">
+              <orig><lb/>Faiſant tant iour que nuict de fort ſoigneuſes<lb/>gardes,</orig>
+              <reg>Faisant tant jour que nuit de fort soigneuses gardes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s83">
+              <orig><lb/>Rompant par ce moyen mõ deſſein malheureux:</orig>
+              <reg>Rompant par ce moyen mon dessein malheureux:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s84">
+              <orig><lb/>Dont ie meurs en viuant chetif &amp; douloureux,</orig>
+              <reg resp="#relecture-claude">Dont je meurs en vivant chétif et douloureux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s85">
+              <orig><lb/>Enrageant de deſpit faiſant cent mille plaintes,</orig>
+              <reg resp="#relecture-claude">Enrageant de dépit faisant cent mille plaintes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s86">
+              <orig><lb/>De n'auoir ſceu venir au but de mes attaintes</orig>
+              <reg>De n'avoir su venir au but de mes atteintes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s87">
+              <orig><lb/>Dont ie me vengeray ſi ie puis quelquesfois,</orig>
+              <reg>Dont je me vengerai si je puis quelquefois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s88">
+              <orig><lb/>Sur quelqu'vn ny penſant en mordra ſes doigts:</orig>
+              <reg resp="#relecture-claude">Sur quelqu'un n'y pensant en mordra ses doigts:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s89">
+              <orig><lb/>Et maudira le iour que vint en euidence,</orig>
+              <reg>Et maudira le jour que vint en évidence,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0011.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$11/canvas"/>
+        <milestone unit="page" n="6"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s90">
+              <orig><lb/>Ce que tenois caché dedans ma conſcience</orig>
+              <reg>Ce que tenais caché dedans ma conscience</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s91">
+              <orig><lb/>Cauſe que me voila d'vn chacun deſchaſſé,</orig>
+              <reg resp="#relecture-claude">Cause que me voilà d'un chacun déchassé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s92">
+              <orig><lb/>Morne, paſle &amp; deffait: comme vn hõme faſché,</orig>
+              <reg resp="#relecture-claude">Morne, pâle et défait: comme un homme fâché,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s93">
+              <orig><lb/>Qui ne ſçait ou aller tant il a le cœur triſte,</orig>
+              <reg resp="#relecture-claude">Qui ne sait où aller tant il a le cœur triste,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s94">
+              <orig><lb/>Traynant auecques ſoy vne enuie maudite,</orig>
+              <reg resp="#relecture-claude">Traînant avecques soi une envie maudite,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s95">
+              <orig><lb/>Chargé d'infinité de maledictions</orig>
+              <reg>Chargé d'infinité de malédictions</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s96">
+              <orig><lb/>D'vn chacun qui cognois ces imperfections</orig>
+              <reg>D'un chacun qui connais ces imperfections</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s97">
+              <orig><lb/>Ainſi eſt-il de moy le plus meſchant qui viue,</orig>
+              <reg>Ainsi est-il de moi le plus méchant qui vive,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s98">
+              <orig><lb/>Sur la terre auiourd'huy tant que ſi Tite-Liue</orig>
+              <reg>Sur la terre aujourd'hui tant que si Tite-Live</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s99">
+              <orig><lb/>Eſtoit encor viuant ſeroit bien empeſché,</orig>
+              <reg>Était encor vivant serait bien empêché,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s100">
+              <orig><lb/>D'eſcrire tous les maux dont ie ſuis entaché.</orig>
+              <reg>D'écrire tous les maux dont je suis entaché.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s101">
+              <orig><lb/>Mais mieux vaut pour l'honneur de moy que ie<lb/>m'en taiſe:</orig>
+              <reg>Mais mieux vaut pour l'honneur de moi que je m'en taise:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s102">
+              <orig><lb/>Car auſſi bien mon faict ne vaut pas vne fraize</orig>
+              <reg resp="#relecture-claude">Car aussi bien mon fait ne vaut pas une fraise</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s103">
+              <orig><lb/>Et n'y a ſi petit qui n'abhorre mon nom,</orig>
+              <reg>Et n'y a si petit qui n'abhorre mon nom,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s104">
+              <orig><lb/>En voyant proferer ce ſeul mot d'Eſpernon.</orig>
+              <reg>En voyant proférer ce seul mot d'Épernon.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s105">
+              <orig><lb/>Nom jadis eſtimé entre les politicques,</orig>
+              <reg>Nom jadis estimé entre les politiques,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s106">
+              <orig><lb/>Nom auiourd'huy infect entre les Catholiques</orig>
+              <reg>Nom aujourd'hui infect entre les Catholiques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s107">
+              <orig><lb/>Nom qui euſt faict branſler vingt mille pietons</orig>
+              <reg>Nom qui eût fait branler vingt mille piétons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s108">
+              <orig><lb/>Nom dont n'auoient pas peur cent mille hanetõs</orig>
+              <reg resp="#relecture-claude">Nom dont n'avaient pas peur cent mille hannetons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s109">
+              <orig><lb/>Nom tenu en ce temps le plus abhominable,</orig>
+              <reg>Nom tenu en ce temps le plus abominable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s110">
+              <orig><lb/>Qui ſe trouue icy bas en la terre habitable,</orig>
+              <reg>Qui se trouve ici-bas en la terre habitable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s111">
+              <orig><lb/>Nom ſur tous noms hay, nom de tous deſpité,</orig>
+              <reg>Nom sur tous noms haï, nom de tous dépité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s112">
+              <orig><lb/>Nom deſcheu de tout heur, nom plein de fauceté</orig>
+              <reg resp="#relecture-claude">Nom déchu de tout heur, nom plein de fausseté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s113">
+              <orig><lb/>Nom qui eſt odieux à toutes creatures</orig>
+              <reg>Nom qui est odieux à toutes créatures</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s114">
+              <orig><lb/>Nom enuié de tous nom ſubiect aux iniures:</orig>
+              <reg>Nom envié de tous nom sujet aux injures:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s115">
+              <orig><lb/>Nom cauſe des grands maux que la France a<lb/>ſouffert.</orig>
+              <reg>Nom cause des grands maux que la France a souffert.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s116">
+              <orig><lb/>Depuis neuf ou dix ans nom qui ſouz nõ couuert,</orig>
+              <reg resp="#relecture-claude">Depuis neuf ou dix ans nom qui sous nom couvert,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s117">
+              <orig><lb/>A en France eſleué plus d'impoſts &amp; ſubſides</orig>
+              <reg resp="#relecture-claude">A en France élevé plus d'impôts et subsides</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0012.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$12/canvas"/>
+        <milestone unit="page" n="7"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s118">
+              <orig><lb/>De tailles &amp; d'emprunts; de recreuëes &amp; aydes</orig>
+              <reg resp="#relecture-claude">De tailles et d'emprunts; de recrues et aides</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s119">
+              <orig><lb/>Qu'il n'auoit eſté faict depuis quatre cens ans,</orig>
+              <reg>Qu'il n'avait été fait depuis quatre cents ans,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s120">
+              <orig><lb/>Dont ont eſté deſtruits maintes femmes &amp; en¬<lb/> fans,</orig>
+              <reg>Dont ont été détruits maintes femmes et enfants,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s121">
+              <orig><lb/>Qui mandient au iourd'huy par villes &amp; villages</orig>
+              <reg resp="#relecture-claude">Qui mendient aujourd'hui par villes et villages</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s122">
+              <orig><lb/>Leur pain, ayant ſouffert maintes pertes &amp; dom¬<lb/>mages,</orig>
+              <reg>Leur pain, ayant souffert maintes pertes et dommages,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s123">
+              <orig><lb/>Dont la cauſe ie ſuis moy meſchant malheureux</orig>
+              <reg>Dont la cause je suis moi méchant malheureux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s124">
+              <orig><lb/>Qui ne feis iamais rien qu'acquerir des hayneux</orig>
+              <reg>Qui ne fis jamais rien qu'acquérir des haineux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s125">
+              <orig><lb/>Par tout &amp; en tous lieux ſans auoir eſperance,</orig>
+              <reg resp="#relecture-claude">Partout et en tous lieux sans avoir espérance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s126">
+              <orig><lb/>De iamais recouurer nul amitié en France,</orig>
+              <reg>De jamais recouvrer nul amitié en France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s127">
+              <orig><lb/>Qui eſt bien le rebours de ce que i'eſperois?</orig>
+              <reg>Qui est bien le rebours de ce que j'espérais?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s128">
+              <orig><lb/>Qu'auant que de mourir vn petit Roy ſerois,</orig>
+              <reg>Qu'avant que de mourir un petit Roi serais,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s129">
+              <orig><lb/>Comblé de tant d'eſtats, qu'il ny auoit prouinces</orig>
+              <reg>Comblé de tant d'états, qu'il n'y avait provinces</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s130">
+              <orig><lb/>Ducs, Comtes &amp; Barons: meſmes iuſques aux</orig>
+              <reg>Ducs, Comtes et Barons: mêmes jusques aux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s131">
+              <orig><lb/>Princes,</orig>
+              <reg>Princes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s132">
+              <orig><lb/>Que n'euſſe fait fleſchir &amp; leur faiſant la loy,</orig>
+              <reg>Que n'eusse fait fléchir et leur faisant la loi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s133">
+              <orig><lb/>Les euſſe fait marcher &amp; cheminer ſouz moy.</orig>
+              <reg>Les eusse fait marcher et cheminer sous moi.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s134">
+              <orig><lb/>Mais helas ie voy bien que toutes mes vantiſes</orig>
+              <reg>Mais hélas je vois bien que toutes mes vantises</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s135">
+              <orig><lb/>Seront correſpondant aux grendes vaillantiſes,</orig>
+              <reg resp="#relecture-claude">Seront correspondant aux grandes vaillantises,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s136">
+              <orig><lb/>Qu'ay faites le paſſé meritant moy Lepreux</orig>
+              <reg>Qu'ai faites le passé méritant moi Lépreux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s137">
+              <orig><lb/>D'eſtre mis &amp; couché au nombre des neuf Preux,</orig>
+              <reg>D'être mis et couché au nombre des neuf Preux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s138">
+              <orig><lb/>Non de ceux qui jadis firent tant de proeſſes</orig>
+              <reg resp="#relecture-claude">Non de ceux qui jadis firent tant de prouesses</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s139">
+              <orig><lb/>Tant d'actes vertueux mõſtrant leurs gentilleſſes:</orig>
+              <reg resp="#relecture-claude">Tant d'actes vertueux montrant leurs gentillesses:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s140">
+              <orig><lb/>Ains des plus caſanniers meſchans &amp; vicieux,</orig>
+              <reg>Ains des plus casaniers méchants et vicieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s141">
+              <orig><lb/>Que terre produit onc ſouz la voute des cieux,</orig>
+              <reg resp="#relecture-claude">Que terre produit onc sous la voûte des cieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s142">
+              <orig><lb/>N'eſtãt point de beſoin d'en faire aucune preuue,</orig>
+              <reg>N'étant point de besoin d'en faire aucune preuve,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s143">
+              <orig><lb/>D'autant que l'on cognoiſt l'ouurier en faiſant<lb/>l'œuure</orig>
+              <reg>D'autant que l'on connaît l'ouvrier en faisant l'œuvre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s144">
+              <orig><lb/>Et l'arbre portant fruit, ainſi me cognoiſt on</orig>
+              <reg>Et l'arbre portant fruit, ainsi me connaît on</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0013.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$13/canvas"/>
+        <milestone unit="page" n="8"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s145">
+              <orig><lb/>Auiourd'huy non pour Preux, mais pour Iehan<lb/>d'Eſpernon</orig>
+              <reg>Aujourd'hui non pour Preux, mais pour Jean d'Épernon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s146">
+              <orig><lb/>Non aimé: mais hay du tout, ce qui chemine</orig>
+              <reg>Non aimé: mais haï du tout, ce qui chemine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s147">
+              <orig><lb/>En ce iour tant au ciel qu'en la ronde machine,</orig>
+              <reg>En ce jour tant au ciel qu'en la ronde machine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s148">
+              <orig><lb/>Me voyant ſeul helas abandonné de tous,</orig>
+              <reg>Me voyant seul hélas abandonné de tous,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s149">
+              <orig><lb/>Ainſi qu'vne brebis ſeulle entre deux loups,</orig>
+              <reg>Ainsi qu'une brebis seule entre deux loups,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s150">
+              <orig><lb/>Ne me ſeruant plus riens la cautelle &amp; la ruſe</orig>
+              <reg>Ne me servant plus rien la cautèle et la ruse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s151">
+              <orig><lb/>Dont i'ay ſouuent vſé pour me ſeruir d'excuſe,</orig>
+              <reg>Dont j'ai souvent usé pour me servir d'excuse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s152">
+              <orig><lb/>Lors qu'il eſtoit beſoin d'attraper les plus fins</orig>
+              <reg resp="#relecture-claude">Lorsqu'il était besoin d'attraper les plus fins</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s153">
+              <orig><lb/>Dans mes reths &amp; fillez ou moins ont eſté prins,</orig>
+              <reg resp="#relecture-claude">Dans mes rets et filets où moins ont été pris,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s154">
+              <orig><lb/>Ny moins ne ſert encor l'art de ſorcellerie</orig>
+              <reg>Ni moins ne sert encor l'art de sorcellerie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s155">
+              <orig><lb/>Dont ie me ſuis aydé tout le temps de ma vie</orig>
+              <reg>Dont je me suis aidé tout le temps de ma vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s156">
+              <orig><lb/>Aux depens de pluſieurs leſquels ont eſſayé,</orig>
+              <reg>Aux dépens de plusieurs lesquels ont essayé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s157">
+              <orig><lb/>Comme en tel art me ſuis maintesfois employé,</orig>
+              <reg>Comme en tel art me suis maintes fois employé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s158">
+              <orig><lb/>Contre droit &amp; raiſon cõmettant mainte offence</orig>
+              <reg>Contre droit et raison commettant mainte offense</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s159">
+              <orig><lb/>Dont peut eſtre viendray à tart à repentance,</orig>
+              <reg resp="#relecture-claude">Dont peut-être viendrai à tard à repentance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s160">
+              <orig><lb/>Ha mon petit Martin mon demon mon mignon,</orig>
+              <reg resp="#relecture-claude">Ha mon petit Martin mon démon mon mignon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s161">
+              <orig><lb/>Mon eſprit familier mon feal compagnon,</orig>
+              <reg>Mon esprit familier mon féal compagnon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s162">
+              <orig><lb/>Mon demy Dieu, mon tout mes aſſeurees adreſſes,</orig>
+              <reg>Mon demi Dieu, mon tout mes assurées adresses,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s163">
+              <orig><lb/>Que deuiennent auiourd'huy tant de belles pro¬<lb/>meſſes,</orig>
+              <reg>Que deviennent aujourd'hui tant de belles promesses,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s164">
+              <orig><lb/>Que tu me fits jadis caché ſouz le rideau</orig>
+              <reg resp="#relecture-claude">Que tu me fis jadis caché sous le rideau</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s165">
+              <orig><lb/>Par l'Orfeure intaillé en mon fameux agneau.</orig>
+              <reg resp="#relecture-claude">Par l'Orfèvre intaillé en mon fameux agneau.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s166">
+              <orig><lb/>I'apperçoy à mon damp que tes badineries,</orig>
+              <reg resp="#relecture-claude">J'aperçois à mon dam que tes badineries,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s167">
+              <orig><lb/>Et tes mots ambigus ne ſont que tromperies:</orig>
+              <reg>Et tes mots ambigus ne sont que tromperies:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s168">
+              <orig><lb/>M'ayant entretenu des propos fols &amp; vains,</orig>
+              <reg>M'ayant entretenu des propos fous et vains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s169">
+              <orig><lb/>Dont tu repais ſouuẽt pluſieurs pauures humains</orig>
+              <reg>Dont tu repais souvent plusieurs pauvres humains</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s170">
+              <orig><lb/>Qui ſe fians en toy par ta ruze &amp; cautelle</orig>
+              <reg resp="#relecture-claude">Qui se fiant en toi par ta ruse et cautèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s171">
+              <orig><lb/>Tu conduits à la fin à la mort eternelle:</orig>
+              <reg>Tu conduits à la fin à la mort éternelle:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s172">
+              <orig><lb/>Comme aduiendra de moy encor pis la moitié</orig>
+              <reg>Comme adviendra de moi encor pis la moitié</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Si Dieu</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0014.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$14/canvas"/>
+        <milestone unit="page" n="9"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s173">
+              <orig><lb/>Si Dieu par ſa bonté ne prend de moy pitié</orig>
+              <reg>Si Dieu par sa bonté ne prend de moi pitié</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s174">
+              <orig><lb/>Las quand le ſouuenir meſpoint &amp; que ie penſe</orig>
+              <reg resp="#relecture-claude">Las quand le souvenir m'époint et que je pense</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s175">
+              <orig><lb/>Aux forfaits qu'ay commis en ceſte pauure Frãce,</orig>
+              <reg>Aux forfaits qu'ai commis en cette pauvre France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s176">
+              <orig><lb/>Faucetez &amp; abus, iuſques aux trahiſons.</orig>
+              <reg resp="#relecture-claude">Faussetés et abus, jusques aux trahisons.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s177">
+              <orig><lb/>Contre Dieu &amp; mon Roy ſans nulles occaſions</orig>
+              <reg>Contre Dieu et mon Roi sans nulles occasions</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s178">
+              <orig><lb/>Las! ie ne ſçay comment ceſte ſollide terre,</orig>
+              <reg>Las! je ne sais comment cette solide terre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s179">
+              <orig><lb/>Me peut plus ſupporter &amp; qu'elle ne m'enſerre</orig>
+              <reg>Me peut plus supporter et qu'elle ne m'enserre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s180">
+              <orig><lb/>En ſon centre profond auec Choré Dathau</orig>
+              <reg resp="#relecture-claude">En son centre profond avec Coré Dathan</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s181">
+              <orig><lb/>Et à Biron jadis Miniſtres de Sathan</orig>
+              <reg resp="#relecture-claude">Et Abiron jadis Ministres de Satan</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s182">
+              <orig><lb/>Leſquels ayans commis choſe à eux indecénte,</orig>
+              <reg resp="#relecture-claude">Lesquels ayant commis chose à eux indécente,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s183">
+              <orig><lb/>Au plus bas des Enfers tous vifs firent deſcente,</orig>
+              <reg>Au plus bas des Enfers tous vifs firent descente,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s184">
+              <orig><lb/>En plain heure de iour deuant le peuple Hebrieu</orig>
+              <reg>En plein heure de jour devant le peuple Hébreu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s185">
+              <orig><lb/>La terre s'ouurant lors par le vouloir de Dieu,</orig>
+              <reg>La terre s'ouvrant lors par le vouloir de Dieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s186">
+              <orig><lb/>Qui cognut en ce lieu les œuures merueilleuſes,</orig>
+              <reg>Qui connut en ce lieu les œuvres merveilleuses,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s187">
+              <orig><lb/>Du grand Dieu eternel aux meſchãs rigoureuſes:</orig>
+              <reg>Du grand Dieu éternel aux méchants rigoureuses:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s188">
+              <orig><lb/>Ainſi qu'en mon endroit pourray apperceuoir,</orig>
+              <reg>Ainsi qu'en mon endroit pourrai apercevoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s189">
+              <orig><lb/>Et comme malheureux la honte receuoir.</orig>
+              <reg>Et comme malheureux la honte recevoir.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s190">
+              <orig><lb/>Pareille à celle là dont Pierre de la Breſche</orig>
+              <reg>Pareille à celle-là dont Pierre de la Brèche</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s191">
+              <orig><lb/>Enguerrant Marigny, &amp; autres dont la fleſche.</orig>
+              <reg resp="#relecture-claude">Enguerrand Marigny, et autres dont la flèche.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s192">
+              <orig><lb/>La hart &amp; le licol, l'eſpee &amp; le bourreau</orig>
+              <reg>La hart et le licol, l'épée et le bourreau</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s193">
+              <orig><lb/>Mirent fin à leurs iours nonobſtant leur appeau</orig>
+              <reg>Mirent fin à leurs jours nonobstant leur appeau</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s194">
+              <orig><lb/>Qu'il firent interjecter pour couurir leur offence,</orig>
+              <reg resp="#relecture-claude">Qu'ils firent interjeter pour couvrir leur offense,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s195">
+              <orig><lb/>D'autant qu'auoient braué les Princes de la Frãce</orig>
+              <reg>D'autant qu'avaient bravé les Princes de la France</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s196">
+              <orig><lb/>Eux deſquels de coquins &amp; petis ſurgettons</orig>
+              <reg>Eux desquels de coquins et petits surgettons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s197">
+              <orig><lb/>Les Rois auoient enflez &amp; faicts de gros boutons</orig>
+              <reg>Les Rois avaient enflés et faits de gros boutons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s198">
+              <orig><lb/>Qui s'eſtans meſcognuz &amp; ne croyant l'enuie,</orig>
+              <reg resp="#relecture-claude">Qui s'étant méconnus et ne croyant l'envie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s199">
+              <orig><lb/>Que chacun leur portoit y finirent la vie</orig>
+              <reg>Que chacun leur portait y finirent la vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s200">
+              <orig><lb/>Tant pour le grand larcin par chacun d'eux cõmis</orig>
+              <reg>Tant pour le grand larcin par chacun d'eux commis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s201">
+              <orig><lb/>Es finances du Roy que pour d'eſtre entremis</orig>
+              <reg>Ès finances du Roi que pour d'être entremis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s202">
+              <orig><lb/>De brauer les Seigneurs, &amp; ſur eux entreprendre:</orig>
+              <reg>De braver les Seigneurs, et sur eux entreprendre:</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0015.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$15/canvas"/>
+        <milestone unit="page" n="10"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s203">
+              <orig><lb/>Leſquels ſ'en reſſentans en fin les firent prendre</orig>
+              <reg>Lesquels s'en ressentant enfin les firent prendre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s204">
+              <orig><lb/>Et confiſquer leurs biens qui n'eſtoient pas petis,</orig>
+              <reg>Et confisquer leurs biens qui n'étaient pas petits,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s205">
+              <orig><lb/>Mais grands &amp; plantureux par ce larcin acquis:</orig>
+              <reg>Mais grands et plantureux par ce larcin acquis:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s206">
+              <orig><lb/>Aux depens du public: ainſi qu'en la malheure</orig>
+              <reg resp="#relecture-claude">Aux dépens du public: ainsi qu'en la malheure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s207">
+              <orig><lb/>Ay faict ſouuentesfois dont le bien me demeure</orig>
+              <reg>Ai fait souventefois dont le bien me demeure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s208">
+              <orig><lb/>Le tort aux pauures gens qui crient deuant Dieu,</orig>
+              <reg>Le tort aux pauvres gens qui crient devant Dieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s209">
+              <orig><lb/>Vengeance contre moy en mainte place &amp; lieu,</orig>
+              <reg>Vengeance contre moi en mainte place et lieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s210">
+              <orig><lb/>Ayant commis contre eux actes plus tyranniques</orig>
+              <reg>Ayant commis contre eux actes plus tyranniques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s211">
+              <orig><lb/>Plus cruels &amp; meſchans que tous les hereticques,</orig>
+              <reg>Plus cruels et méchants que tous les hérétiques,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s212">
+              <orig><lb/>N'ont fait depuis trente ans en ce regne François,</orig>
+              <reg>N'ont fait depuis trente ans en ce règne Français,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s213">
+              <orig><lb/>Que i'ay preſque rendu en ces derniers abbois:</orig>
+              <reg>Que j'ai presque rendu en ces derniers abois:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s214">
+              <orig><lb/>Ce qui fut aduenu ſans ce grand Duc de Guyſe</orig>
+              <reg resp="#relecture-claude">Ce qui fût advenu sans ce grand Duc de Guise</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s215">
+              <orig><lb/>Qui fort ſubtilement deſcouurit l'entrepriſe,</orig>
+              <reg>Qui fort subtilement découvrit l'entreprise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s216">
+              <orig><lb/>S'oppoſant vaillamment au malheureux deſſein</orig>
+              <reg>S'opposant vaillamment au malheureux dessein</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s217">
+              <orig><lb/>Que tenois long-temps à caché dedans mon ſein</orig>
+              <reg resp="#relecture-claude">Que tenais longtemps a caché dedans mon sein</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s218">
+              <orig><lb/>Faiſant tant qu'en la fin par nocturnes allarmes</orig>
+              <reg>Faisant tant qu'en la fin par nocturnes alarmes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s219">
+              <orig><lb/>Il deffit peu à peu ce monſtre de genſd'armes,</orig>
+              <reg>Il défit peu à peu ce monstre de gens d'armes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s220">
+              <orig><lb/>Tant Reiſtres qu'Allemãs, Frãçois &amp; Lãſquenets,</orig>
+              <reg>Tant Reîtres qu'Allemands, Français et Lansquenets,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s221">
+              <orig><lb/>Venus ſouz mon adueu pour faire le conqueſts</orig>
+              <reg resp="#relecture-claude">Venus sous mon aveu pour faire le conquêts</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s222">
+              <orig><lb/>Et deſgats du pays pour puis apres le rendre,</orig>
+              <reg resp="#relecture-claude">Et dégâts du pays pour puis après le rendre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s223">
+              <orig><lb/>Souz le Roy Nauarrois. qui penſoit biẽ ſurprẽdre</orig>
+              <reg>Sous le Roi Navarrois. qui pensait bien surprendre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s224">
+              <orig><lb/>Ce iour tous les Guyſars auecques leurs amis</orig>
+              <reg resp="#relecture-claude">Ce jour tous les Guisards avecques leurs amis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s225">
+              <orig><lb/>Sçachant bien n'auoir point de plus grands en¬<lb/>nemis.</orig>
+              <reg resp="#relecture-claude">Sachant bien n'avoir point de plus grands ennemis.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s226">
+              <orig><lb/>Ne qui plus librement expoſaſſent leur vie</orig>
+              <reg>Ne qui plus librement exposassent leur vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s227">
+              <orig><lb/>Afin d'exterminer &amp; coupper l'hereſie,</orig>
+              <reg>Afin d'exterminer et couper l'hérésie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s228">
+              <orig><lb/>De laquelle il eſt chef Roy guide &amp; conducteur</orig>
+              <reg>De laquelle il est chef Roi guide et conducteur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s229">
+              <orig><lb/>Moy tenu auiourd'huy le principal fauteur</orig>
+              <reg>Moi tenu aujourd'hui le principal fauteur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s230">
+              <orig><lb/>De leurs priuez conſeils &amp; ſecrettes menees,</orig>
+              <reg>De leurs privés conseils et secrètes menées,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s231">
+              <orig><lb/>Que chacun iour il font parmy leurs aſſemblees:</orig>
+              <reg resp="#relecture-claude">Que chacun jour ils font parmi leurs assemblées:</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0016.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$16/canvas"/>
+        <milestone unit="page" n="11"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s232">
+              <orig><lb/>Ainſi qu'en maint endroit pluſieurs ont deſ¬<lb/>couuert,</orig>
+              <reg>Ainsi qu'en maint endroit plusieurs ont découvert,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s233">
+              <orig><lb/>Combien qu'il fut tenu ſecret cloz &amp; couuert:</orig>
+              <reg resp="#relecture-claude">Combien qu'il fût tenu secret clos et couvert:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s234">
+              <orig><lb/>Deſquels &amp; d'autres maux dõt vn chacũ m'accuſe,</orig>
+              <reg>Desquels et d'autres maux dont un chacun m'accuse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s235">
+              <orig><lb/>Ie ne pourray iamais alleguer nul excuſe</orig>
+              <reg>Je ne pourrai jamais alléguer nul excuse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s236">
+              <orig><lb/>D'autant que cil n'y à qui ne cognoiſſe bien</orig>
+              <reg>D'autant que cil n'y a qui ne connaisse bien</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s237">
+              <orig><lb/>Que tout ce que i'ay fait ne valut iamais rien,</orig>
+              <reg>Que tout ce que j'ai fait ne valut jamais rien,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s238">
+              <orig><lb/>My ne vaudra iamais eſtant choſe aſſeuree</orig>
+              <reg resp="#relecture-claude">Ni ne vaudra jamais étant chose assurée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s239">
+              <orig><lb/>Que tant que ie viuray ne paſſera iournee,</orig>
+              <reg>Que tant que je vivrai ne passera journée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s240">
+              <orig><lb/>Qu'on ne parle de moy &amp; des actes meſchans:</orig>
+              <reg>Qu'on ne parle de moi et des actes méchants:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s241">
+              <orig><lb/>Qu'ay faict faire &amp; cõmis aux villes &amp; aux chãps:</orig>
+              <reg>Qu'ai fait faire et commis aux villes et aux champs:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s242">
+              <orig><lb/>A l'endroit de pluſieurs qui maudiſſent à tout<lb/>heures,</orig>
+              <reg>À l'endroit de plusieurs qui maudissent à tout heures,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s243">
+              <orig><lb/>Le iour que ie fus né &amp; que ie feis demeure.</orig>
+              <reg>Le jour que je fus né et que je fis demeure.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s244">
+              <orig><lb/>En ce regne François par moy tant deſchiré</orig>
+              <reg>En ce règne Français par moi tant déchiré</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s245">
+              <orig><lb/>Qu'il en eſt auiourd'huy des trois parts empiré</orig>
+              <reg>Qu'il en est aujourd'hui des trois parts empiré</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s246">
+              <orig><lb/>Et ne me contentant d'auoir faict telle playe</orig>
+              <reg>Et ne me contentant d'avoir fait telle plaie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s247">
+              <orig><lb/>Ny d'auoir expoſé les facultez en proye</orig>
+              <reg>Ni d'avoir exposé les facultés en proie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s248">
+              <orig><lb/>D'infinis bons bourgeois ay par moyens ſubtils</orig>
+              <reg>D'infinis bons bourgeois ai par moyens subtils</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s249">
+              <orig><lb/>Souuent induit le Roy à vouloir faire pis</orig>
+              <reg>Souvent induit le Roi à vouloir faire pis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s250">
+              <orig><lb/>Luy faiſant entendant par mil &amp; milles bourdes,</orig>
+              <reg>Lui faisant entendant par mil et mille bourdes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s251">
+              <orig><lb/>Que ces bõs citoyens cõmettoient fautes lourdes,</orig>
+              <reg>Que ces bons citoyens commettaient fautes lourdes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s252">
+              <orig><lb/>En diſant mal de luy l'appellant vn tyran</orig>
+              <reg>En disant mal de lui l'appelant un tyran</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s253">
+              <orig><lb/>Vn pillard rançonneur &amp; vn Roy deſirant</orig>
+              <reg>Un pillard rançonneur et un Roi désirant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s254">
+              <orig><lb/>Pluſtoſt exterminer &amp; ruiner ſon peuple,</orig>
+              <reg>Plutôt exterminer et ruiner son peuple,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s255">
+              <orig><lb/>Que de le ſoulager &amp; conſeruer ſon meuble,</orig>
+              <reg>Que de le soulager et conserver son meuble,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s256">
+              <orig><lb/>Sa vie &amp; ſes moyens ce qui c'eſt trouué faux,</orig>
+              <reg resp="#relecture-claude">Sa vie et ses moyens ce qui s'est trouvé faux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s257">
+              <orig><lb/>Et par moy controuué dont le cœur me treſſaut,</orig>
+              <reg>Et par moi controuvé dont le cœur me tressaut,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s258">
+              <orig><lb/>Qu'il faille qu'auiourd'huy deuant tel aſſiſtance,</orig>
+              <reg>Qu'il faille qu'aujourd'hui devant tel assistance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s259">
+              <orig><lb/>L'on cognoiſſe les maux que i'ay faicts en la Frãce</orig>
+              <reg>L'on connaisse les maux que j'ai faits en la France</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0017.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$17/canvas"/>
+        <milestone unit="page" n="12"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s260">
+              <orig><lb/>Specialement depuis qu'en tel arroy</orig>
+              <reg resp="#relecture-claude">Spécialement depuis qu'en tel arroi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s261">
+              <orig><lb/>Me ſuis veu engreſſé par les bien-faicts du Roy</orig>
+              <reg resp="#relecture-claude">Me suis vu engraissé par les bienfaits du Roi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s262">
+              <orig><lb/>Qui d'vn petit coquin ſans moyens ny ſans terre</orig>
+              <reg>Qui d'un petit coquin sans moyens ni sans terre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s263">
+              <orig><lb/>Ie me ſuis veu ſi grand que pouuois faire guerre,</orig>
+              <reg>Je me suis vu si grand que pouvais faire guerre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s264">
+              <orig><lb/>Aux Princes &amp; aux Rois, ſi mon ſort n'euſt mué</orig>
+              <reg>Aux Princes et aux Rois, si mon sort n'eût mué</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s265">
+              <orig><lb/>Et que de mes eſtats n'euſſe eſté deſnué,</orig>
+              <reg>Et que de mes états n'eusse été dénué,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s266">
+              <orig><lb/>Qui me rend ſi tranſſi &amp; en ſi grand colere,</orig>
+              <reg resp="#relecture-claude">Qui me rend si transi et en si grand colère,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s267">
+              <orig><lb/>Que bien petit ſ'en faut que ne me deſeſpere</orig>
+              <reg>Que bien petit s'en faut que ne me désespère</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s268">
+              <orig><lb/>Ha demons infernaux eſprits ſubtils &amp; fins</orig>
+              <reg resp="#relecture-claude">Ha démons infernaux esprits subtils et fins</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s269">
+              <orig><lb/>Que ne m'aſſiſtez vous contre tous ces mutins</orig>
+              <reg resp="#relecture-claude">Que ne m'assistez vous contre tous ces mutins</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s270">
+              <orig><lb/>Ces Lorrains, ces Guifars, ceſte troupe ſuperbe:</orig>
+              <reg resp="#relecture-claude">Ces Lorrains, ces Guisards, cette troupe superbe:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s271">
+              <orig><lb/>Qui ne cherchent ſinon que de fauſcher l'herbe,</orig>
+              <reg>Qui ne cherchent sinon que de faucher l'herbe,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s272">
+              <orig><lb/>Souz le pied [O malheur) &amp; me rendre odieux</orig>
+              <reg>Sous le pied [Ô malheur) et me rendre odieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s273">
+              <orig><lb/>A tous comme vn meſchant peruers &amp; vicieux</orig>
+              <reg>À tous comme un méchant pervers et vicieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s274">
+              <orig><lb/>Vn auarre vn villain, vn monſtre de nature</orig>
+              <reg resp="#relecture-claude">Un avare un vilain, un monstre de nature</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s275">
+              <orig><lb/>Qui n'a de l'homme riens ſinon que la figure.</orig>
+              <reg>Qui n'a de l'homme rien sinon que la figure.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s276">
+              <orig><lb/>Ou eſtes vous allez mes ſuppots mes mignons</orig>
+              <reg resp="#relecture-claude">Où êtes vous allés mes suppôts mes mignons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s277">
+              <orig><lb/>Venus en vne nuict ainſi que champignons</orig>
+              <reg resp="#relecture-claude">Venus en une nuit ainsi que champignons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s278">
+              <orig><lb/>Qui croiſſent en vn moment par vne nuë obſcure</orig>
+              <reg>Qui croissent en un moment par une nue obscure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s279">
+              <orig><lb/>Ou vn eſpez brouillars preſageant la froidure</orig>
+              <reg resp="#relecture-claude">Ou un épais brouillards présageant la froidure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s280">
+              <orig><lb/>Et vous quarante cinq? par mon moyen entrez</orig>
+              <reg>Et vous quarante-cinq? par mon moyen entrés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s281">
+              <orig><lb/>Au garde &amp; en l'eſtat auquel vous commandez</orig>
+              <reg>Au garde et en l'état auquel vous commandez</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s282">
+              <orig><lb/>Vous fendeurs de nazeaux coupe-jarrets au tables</orig>
+              <reg resp="#relecture-claude">Vous fendeurs de naseaux coupe-jarrets aux tables</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s283">
+              <orig><lb/>Qui de gallefretiers &amp; de garçons d'eſtables, c</orig>
+              <reg resp="#relecture-claude">Qui de galefretiers et de garçons d'étables,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s284">
+              <orig><lb/>Eſtez ſouz mon adueu grands Seigneurs deuenus,</orig>
+              <reg resp="#relecture-claude">Êtes sous mon aveu grands Seigneurs devenus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s285">
+              <orig><lb/>Par les bienfaits du Roy qui vous a retenus,</orig>
+              <reg>Par les bienfaits du Roi qui vous a retenus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s286">
+              <orig><lb/>Penſant eſtre ſeruy d'vn eſquadre fidelle</orig>
+              <reg resp="#relecture-claude">Pensant être servi d'un escadre fidèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s287">
+              <orig><lb/>Deſquels vn ſeul n'y a qu'il ne face querelle,</orig>
+              <reg>Desquels un seul n'y a qu'il ne fasse querelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s288">
+              <orig><lb/>Que ferez vous Meſſieurs pẽdant que de voꝰ tous</orig>
+              <reg>Que ferez vous Messieurs pendant que de vous tous</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s289">
+              <orig><lb/>Ie pourray eſtre abſent qui parois aux grãds coups</orig>
+              <reg resp="#relecture-claude">Je pourrai être absent qui parais aux grands coups</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0018.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$18/canvas"/>
+        <milestone unit="page" n="13"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s290">
+              <orig><lb/>Que receuiez au temps qu'on vous nommoit en</orig>
+              <reg>Que receviez au temps qu'on vous nommait en</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s291">
+              <orig><lb/> France,</orig>
+              <reg>France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s292">
+              <orig><lb/>Sanſues &amp; vippereaux, rongeurs de la ſubſtance</orig>
+              <reg resp="#relecture-claude">Sangsues et vipereaux, rongeurs de la substance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s293">
+              <orig><lb/>Des pauures officiers de la maiſon du Roy,</orig>
+              <reg>Des pauvres officiers de la maison du Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s294">
+              <orig><lb/>Qui ont ieuſné maints iours faute d'auoir dequoy</orig>
+              <reg resp="#relecture-claude">Qui ont jeûné maints jours faute d'avoir de quoi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s295">
+              <orig><lb/>Eux ſubſtanter, d'autant qu'à voſtre table grande</orig>
+              <reg resp="#relecture-claude">Eux substanter, d'autant qu'à votre table grande</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s296">
+              <orig><lb/>Tout eſtoit deuoré par voſtre ame gourmande</orig>
+              <reg>Tout était dévoré par votre âme gourmande</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s297">
+              <orig><lb/>Ny laiſſant bien ſouuent que l'areſte &amp; les os</orig>
+              <reg resp="#relecture-claude">N'y laissant bien souvent que l'arête et les os</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s298">
+              <orig><lb/>Reſtant de vos lacquets &amp; malheureux ſuppoſts,</orig>
+              <reg resp="#relecture-claude">Restant de vos laquais et malheureux suppôts,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s299">
+              <orig><lb/>Qui peuuent bien torcher auec vous leur babînes</orig>
+              <reg resp="#relecture-claude">Qui peuvent bien torcher avec vous leurs babines</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s300">
+              <orig><lb/>Des bons morceaux ſortãts des Royalles cuyſines</orig>
+              <reg resp="#relecture-claude">Des bons morceaux sortant des Royales cuisines</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s301">
+              <orig><lb/>Car ce n'eſt plus pour vous ny pour eux tel ap¬<lb/>apreſts,</orig>
+              <reg resp="#relecture-claude">Car ce n'est plus pour vous ni pour eux tel apprêts,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s302">
+              <orig><lb/>A autres il ſont vouez qui en ont fait conqueſts</orig>
+              <reg resp="#relecture-claude">À autres ils sont voués qui en ont fait conquêts</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s303">
+              <orig><lb/>D'autant qu'en equité ſelon droit &amp; Iuſtice</orig>
+              <reg>D'autant qu'en équité selon droit et Justice</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s304">
+              <orig><lb/>Cela leur appartient eſtant de leur office,</orig>
+              <reg>Cela leur appartient étant de leur office,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s305">
+              <orig><lb/>Parquoy mes chers amis ne vous attendez plus</orig>
+              <reg>Parquoi mes chers amis ne vous attendez plus</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s306">
+              <orig><lb/>A cela ny cecy n'y a moy, au ſurplus,</orig>
+              <reg resp="#relecture-claude">À cela ni ceci ni à moi, au surplus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s307">
+              <orig><lb/>Car vous pouuez bien voir que c'eſt que de ce<lb/>monde,</orig>
+              <reg>Car vous pouvez bien voir que c'est que de ce monde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s308">
+              <orig><lb/>Chacun y a ſon tour, dont fol eſt qui s'y fonde,</orig>
+              <reg>Chacun y a son tour, dont fol est qui s'y fonde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s309">
+              <orig><lb/>Voyez comme il me prend d'auoir trop en¬<lb/>trepris,</orig>
+              <reg>Voyez comme il me prend d'avoir trop entrepris,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s310">
+              <orig><lb/>Et voulant prendre autruy moy-meſme me ſuis<lb/>pris,</orig>
+              <reg>Et voulant prendre autrui moi-même me suis pris,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s311">
+              <orig><lb/>Deſpriſé d'vn chacun qui cognoiſt mon audace,</orig>
+              <reg>Déprisé d'un chacun qui connaît mon audace,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s312">
+              <orig><lb/>Cauſe que ie me voy ſeulet en ceſte place</orig>
+              <reg>Cause que je me vois seulet en cette place</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s313">
+              <orig><lb/>Et non trop aſſeuré pour eſtre fort hay</orig>
+              <reg>Et non trop assuré pour être fort haï</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s314">
+              <orig><lb/>De tous les habitans qui me rend esbahy,</orig>
+              <reg>De tous les habitants qui me rend ébahi,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0019.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$19/canvas"/>
+        <milestone unit="page" n="14"/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s315">
+              <orig><lb/>Me voyant tout ainſi que l'oyſeau ſur la branche,</orig>
+              <reg>Me voyant tout ainsi que l'oiseau sur la branche,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s316">
+              <orig><lb/>Qui n'attent que d'vn coup l'oyſelleur ſa vie<lb/>tranche,</orig>
+              <reg resp="#relecture-claude">Qui n'attend que d'un coup l'oiseleur sa vie tranche,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s317">
+              <orig><lb/>D'vn petit plomp caché ſouz le poudreux tom¬<lb/>beau,</orig>
+              <reg resp="#relecture-claude">D'un petit plomb caché sous le poudreux tombeau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s318">
+              <orig><lb/>Du pertinal ſubtil qui na pleume &amp; peau,</orig>
+              <reg resp="#relecture-claude">Du pétrinal subtil qui n'a plume et peau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s319">
+              <orig><lb/>Finiſſant par ces vers mes doulentes complaintes</orig>
+              <reg resp="#relecture-claude">Finissant par ces vers mes dolentes complaintes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s320">
+              <orig><lb/>Mes regrets douloureux, &amp; mes larmes non<lb/>faintes.</orig>
+              <reg resp="#relecture-claude">Mes regrets douloureux, et mes larmes non feintes.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="lagrandediableriedejeanvallette_s321">
+            <orig><lb/>La fin couronne l'œuure.</orig>
+            <reg>La fin couronne l'œuvre.</reg>
+          </seg>
+        </p>
+        <dateline>
+          <seg xml:id="lagrandediableriedejeanvallette_s322">
+            <orig><lb/>1589.</orig>
+            <reg>1589.</reg>
+          </seg>
+        </dateline>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0020.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$20/canvas"/>
+        <head>
+          <seg xml:id="lagrandediableriedejeanvallette_s323">
+            <orig><lb/>Cinq ſe trouuent auiourd'huy en la<lb/>France meſchans,<lb/>Qui troublent ſon repos aux villes &amp;<lb/>aux champs.</orig>
+            <reg>Cinq se trouvent aujourd'hui en la France méchants, Qui troublent son repos aux villes et aux champs.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s324">
+              <orig><lb/><hi rend="drop-capital">D</hi>'O, Grillon &amp; Biron, Eſpernon, la</orig>
+              <reg resp="#relecture-claude">D'O, Grillon et Biron, Épernon, la</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s325">
+              <orig><lb/>Vallette:</orig>
+              <reg>Valette:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s326">
+              <orig><lb/>Ont tant tiré du Roy, que ſa bource en est<lb/>nette,</orig>
+              <reg resp="#relecture-claude">Ont tant tiré du Roi, que sa bourse en est nette,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s327">
+              <orig><lb/>Grillon, d'O &amp; Biron, la Vallette Eſper¬<lb/>non:</orig>
+              <reg resp="#relecture-claude">Grillon, d'O et Biron, la Valette Épernon:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s328">
+              <orig><lb/>Sont cauſe que le Roy n'a preſque que le<lb/>nom,</orig>
+              <reg>Sont cause que le Roi n'a presque que le nom,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s329">
+              <orig><lb/>Quatre des ſuſnommez, &amp; Biron Iambe<lb/>torte</orig>
+              <reg>Quatre des susnommés, et Biron Jambe torte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s330">
+              <orig><lb/>Ont faict en maints endroits au Roy fer¬<lb/>mer la porte:</orig>
+              <reg>Ont fait en maints endroits au Roi fermer la porte:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s331">
+              <orig><lb/>La Vallette Eſpernon Grillon Biron &amp;<lb/>d'O,</orig>
+              <reg resp="#relecture-claude">La Valette Épernon Grillon Biron et d'O,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s332">
+              <orig><lb/>Feront tant qu'en la fin mettront le Roy<lb/>dodo.</orig>
+              <reg>Feront tant qu'en la fin mettront le Roi dodo.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0021.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$21/canvas"/>
+        <figure/>
+        <lg>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s333">
+              <orig><lb/>C'eſt ycy le pourtraict dEſpernon</orig>
+              <reg resp="#relecture-claude">C'est ici le portrait d'Épernon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lagrandediableriedejeanvallette_s334">
+              <orig><lb/>Qui iamais ne fut ny beau ny bon.</orig>
+              <reg resp="#relecture-claude">Qui jamais ne fut ni beau ni bon.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0022.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$22/canvas"/>
+        <fw type="digitisation-artefact"><lb/>Digitized by Google</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0023.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$23/canvas"/>
+        <fw type="digitisation-artefact"><lb/>pi9uredb Google.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0024.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$24/canvas"/>
+        <fw type="digitisation-artefact"><lb/>Österreichische Nationalbibliothek<lb/>+Z174</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0025.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0026.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0027.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0028.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0029.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0030.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lagrandediableriedejeanvallette%2Flagrandediableriedejeanvallette_jp2.zip%2Flagrandediableriedejeanvallette_jp2%2Flagrandediableriedejeanvallette_0031.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/lagrandediableriedejeanvallette$31/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

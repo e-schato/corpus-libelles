@@ -1,0 +1,1041 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le Karesme et moevrs dv politiqve, où il est amplement discouru de sa maniere de viure, de son estat &amp; religion,</title>
+        <author>
+          <persName>P. V. B. C</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="40">40 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0175</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>P. V. B. C</persName>
+          </author>
+          <title>Le Karesme et moevrs dv politiqve, où il est amplement discouru de sa maniere de viure, de son estat &amp; religion,</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>P. Mercier</publisher>
+          <date when="1589">1589</date>
+          <extent>20, [3] p. 16 cm.</extent>
+          <idno type="OCLC">70587524</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589k</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lekaresmeetmoevr00pvbc</idno>
+                <idno type="ARK">ark:/13960/t5cc6dh3s</idno>
+                <ref target="https://archive.org/details/lekaresmeetmoevr00pvbc">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-18">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-18">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-18">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+        <language ident="grc">grec ancien</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0175</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$8/canvas"/>
+        <note type="handwritten"><lb/>460</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s1">
+              <orig><lb/>LE KARESME</orig>
+              <reg resp="#relecture-claude">LE CARÊME</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s2">
+              <orig><lb/>ET MOEVRS DV</orig>
+              <reg resp="#relecture-claude">ET MŒURS DU</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s3">
+              <orig><lb/>POLITIQVE,</orig>
+              <reg>POLITIQUE,</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s4">
+              <orig><lb/>Où il eſt amplement diſcouru</orig>
+              <reg>Où il est amplement discouru</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s5">
+              <orig><lb/>de ſa maniere de viure, de</orig>
+              <reg>de sa manière de vivre, de</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s6">
+              <orig><lb/>ſon Eſtat &amp; Religion.</orig>
+              <reg>son État et Religion.</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s7">
+              <orig><lb/>Par P. V. B. C.</orig>
+              <reg>Par P. V. B. C.</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s8">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s9">
+              <orig><lb/>Par Pierre Mercier Imprimeur, demeurant</orig>
+              <reg>Par Pierre Mercier Imprimeur, demeurant</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s10">
+              <orig><lb/>en la rue du bon Puis, à l'enſeigne</orig>
+              <reg resp="#relecture-claude">en la rue du Bon-Puits, à l'enseigne</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s11">
+              <orig><lb/>de l'Eſcreuiſſe.</orig>
+              <reg>de l'Écrevisse.</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s12">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s13">
+              <orig><lb/>Auec permißion.</orig>
+              <reg>Avec permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>23</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$9/canvas"/>
+        <note type="handwritten"><lb/>461</note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589k</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$10/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s14">
+            <orig><lb/>LE KARESME ET<lb/>MOEVRS DV POLITIQVE,<lb/>Où il eſt amplement diſcouru de ſa manie¬<lb/>re de viure, de ſon Eſtat &amp; Religion.</orig>
+            <reg resp="#relecture-claude">LE CARÊME ET MŒURS DU POLITIQUE, Où il est amplement discouru de sa manière de vivre, de son État et Religion.</reg>
+          </seg>
+        </head>
+        <p rend="styled">
+          <seg xml:id="lekaresmeetmoevr00pvbc_s15">
+            <orig><milestone unit="column" n="1"/><lb/>Par P. V. B. C.</orig>
+            <reg>Par P. V. B. C.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s16">
+            <orig><lb/>DEDIE A MONSEIGNEVR<lb/>LE BARON D'AVTREY.</orig>
+            <reg resp="#relecture-claude">DÉDIÉ À MONSEIGNEUR LE BARON D'AUTREY.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s17"><orig><lb/><hi rend="drop-capital">P</hi>Viſque de tout tems ce n'a<lb/>eſté choſe commune ne<lb/>vulguaire de voir pluſieurs<lb/>ſectes de conuerſans aux Republi¬<lb/>ques, quelques bien ordonnées<lb/>qu'elles ſoient, tant moins pour le<lb/>iourd'huy nous ſera-elle commu¬<lb/>ne, &amp; tant moins à eſmerueiller ſi<lb/>nous en voyons aux Republiques<lb/>Françoiſes:</orig><reg resp="#relecture-claude">Puisque de tout temps ce n'a été chose commune ne vulgaire de voir plusieurs sectes de conversants aux Républiques, quelques bien ordonnées qu'elles soient, tant moins pour le jourd'hui nous sera-elle commune, et tant moins à émerveiller si nous en voyons aux Républiques Françaises:</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s44"><orig><lb/>De cela<lb/>teſmoigne¬<lb/>ra Marc<lb/>Antoine<lb/>aux Phi¬<lb/>lipp. de Ci¬<lb/>ceron.</orig><reg resp="#relecture-claude">De cela témoignera Marc Antoine aux Philipp. de Cicéron.</reg></seg></p><p><seg xml:id="lekaresmeetmoevr00pvbc_s45"><orig><lb/>Moyẽ pour<lb/>connoiſtre<lb/>vn Politi¬<lb/>que.</orig><reg>Moyen pour connaître un Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s18"><orig>Pour leſquels connoi¬<lb/>ſtre on ne peult aller par autre che¬<note type="handwritten"><lb/>462.</note><fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$11/canvas"/><note type="handwritten"><lb/>463</note><milestone unit="page" n="4"/><lb/>min, ſinon pour les ouyr deuiſer<lb/>&amp; conſecutiuement par l'effect de<lb/>leur deſſein:</orig><reg>Pour lesquels connaître on ne peut aller par autre chemin, sinon pour les ouïr deviser et consécutivement par l'effet de leur dessein:</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s19"><orig>Car comme dient les<lb/>Philoſophes, celle en vain eſt la<lb/>puiſſance qui ne ſe raporte à vn<lb/>Acte ou effect, &amp; n'y a aucun moyẽ<lb/>de les pouuoir diſcerner, tout ainſi<lb/>qu'il ſembleroit dificile de ſeque¬<lb/>ſtrer quelque Indiuidu ou ſingu¬<lb/>lier de l'Vniuerſel,</orig><reg resp="#relecture-claude">Car comme disent les Philosophes, celle en vain est la puissance qui ne se rapporte à un Acte ou effet, et n'y a aucun moyen de les pouvoir discerner, tout ainsi qu'il semblerait difficile de séquestrer quelque Individu ou singulier de l'Universel,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s20"><orig>ſi on ne les prẽt<lb/>par leurs œuures, &amp; ne faut auoir<lb/>pœur qu'on ne liſe clairement en<lb/>leur cerueau par la faculté de leurs<lb/>propos:</orig><reg resp="#relecture-claude">si on ne les prend par leurs œuvres, et ne faut avoir peur qu'on ne lise clairement en leur cerveau par la faculté de leurs propos:</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s21"><orig>Car ſi quelque choſe ſ'obie¬<lb/>cte à leur intellect de plus exquiſe<lb/>étoffe &amp; ſubſtãce, &amp; qu'ils le vueil¬<lb/>lent receuoir pour ſ'en couurir &amp;<lb/>cacher, ceſt obiect là ſe tournera<lb/>en la ſubſtance de leur faculté in¬<lb/>tellectuelle,</orig><reg resp="#relecture-claude">Car si quelque chose s'objecte à leur intellect de plus exquise étoffe et substance, et qu'ils le veuillent recevoir pour s'en couvrir et cacher, cet objet là se tournera en la substance de leur faculté intellectuelle,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s46"><orig><lb/>Comme on<lb/>pourra plus<lb/>aſſeuremẽt<lb/>congnoitre<lb/>vn politi¬<lb/>que.</orig><reg resp="#relecture-claude">Comme on pourra plus assurément connaître un politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s22"><orig>teſmoin la ſecte Ari¬<lb/>ſtotelique, qui dit que tout ce qui<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$12/canvas"/><note type="handwritten"><lb/>464.</note><milestone unit="page" n="5"/><lb/>doit eſtre receu, ſe reçoit à la façon<lb/>du Receuãt, &amp; affin que ie ne ſem¬<lb/>ble extrauaguer &amp; outre-paſſer les<lb/>limites de mon ſuiet,</orig><reg resp="#relecture-claude">témoin la secte Aristotélique, qui dit que tout ce qui doit être reçu, se reçoit à la façon du Recevant, et afin que je ne semble extravaguer et outrepasser les limites de mon sujet,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s23"><orig>apres que<lb/>i'auray briefuement donné les cir¬<lb/>conſtances pour cognoiſtre, re¬<lb/>marquer &amp; diuiſer le Politique d'a¬<lb/>uec les autres:</orig><reg>après que j'aurai brièvement donné les circonstances pour connaître, remarquer et diviser le Politique d'avec les autres:</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s24"><orig>Ie viendray main¬<lb/>tenant à expedier &amp; deduire en peu<lb/>de propos ſes mœurs &amp; maniere<lb/>de viure.</orig><reg>Je viendrai maintenant à expédier et déduire en peu de propos ses mœurs et manière de vivre.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s25"><orig>Mais auant que i'entre<lb/>plus auant en matiere, il ne ſera pas<lb/>impertinent de donner la defini¬<lb/>tion de ce mot Politique nouuel¬<lb/>lement vſité aux officines Fran¬<lb/>çoiſes: car tel parle de Politique<lb/>qui ne ſçait parauanture pas com¬<lb/>ment il ſe doit vſurper,</orig><reg resp="#relecture-claude">Mais avant que j'entre plus avant en matière, il ne sera pas impertinent de donner la définition de ce mot Politique nouvellement usité aux officines Françaises: car tel parle de Politique qui ne sait par aventure pas comment il se doit usurper,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s47"><orig><lb/>Que c'eſt<lb/>que Politi¬<lb/>que.</orig><reg>Que c'est que Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s26"><orig>d'autant<lb/>qu'en ce lieu icy ce qui eſt Definy<lb/>ne compete pas à ce que doit com¬<lb/>peter la Definition, ſuyuãt l'homo¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$13/canvas"/><note type="handwritten"><lb/>465</note><milestone unit="page" n="6"/><lb/>nymie ou equiuocque de ce mot<lb/>qui ſe doit diſtinguer en ceſte ſor¬<lb/>te.</orig><reg resp="#relecture-claude">d'autant qu'en ce lieu ici ce qui est Défini ne compète pas à ce que doit compéter la Définition, suivant l'homonymie ou équivoque de ce mot qui se doit distinguer en cette sorte.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s27"><orig>Si Politique eſt celuy qui eſt<lb/>immediatement deliberé pour la<lb/>commodité &amp; aiſe de ſa ville, affin<lb/>que l'vtilité en redonde en ſa mai¬<lb/>ſon, ſera celuy de qui nous faiſons<lb/>mentiõ: mais nõ pas celuy qui eſt<lb/>vrayment vni auec les autres ci¬<lb/>toyens pour la conſeruation du<lb/>bien publiq,</orig><reg resp="#relecture-claude">Si Politique est celui qui est immédiatement délibéré pour la commodité et aise de sa ville, afin que l'utilité en redonde en sa maison, sera celui de qui nous faisons mention: mais non pas celui qui est vraiment uni avec les autres citoyens pour la conservation du bien public,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s28"><orig>qui ne ſe peut en¬<lb/>tretenir ſans celuy duquel il tient<lb/>l'Eſtre, qui eſt le ſouuerain Sei¬<lb/>gneur.</orig><reg>qui ne se peut entretenir sans celui duquel il tient l'Être, qui est le souverain Seigneur.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s29"><orig>Pour donc venir à noſtre<lb/>point pieçà eſtans paruenus à la<lb/>notice du Politique qui tallonné<lb/>de ſi pres, qu'eſtant attrapé le plus<lb/>ſubtillement du monde,</orig><reg resp="#relecture-claude">Pour donc venir à notre point pieçà étant parvenus à la notice du Politique qui talonné de si près, qu'étant attrapé le plus subtilement du monde,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s48"><orig><lb/>Politi¬<lb/>que ſe peut<lb/>prendre en<lb/>deux ſor¬<lb/>tes.</orig><reg>Politique se peut prendre en deux sortes.</reg></seg></p><p><seg xml:id="lekaresmeetmoevr00pvbc_s49"><orig><lb/>Comme<lb/>u tems de<lb/>la coniura¬<lb/>tion de Ca¬<lb/>tilina, on<lb/>conneut les<lb/>bons Cito¬<lb/>yens.</orig><reg resp="#relecture-claude">Comme au temps de la conjuration de Catilina, on connut les bons Citoyens.</reg></seg></p><p><seg xml:id="lekaresmeetmoevr00pvbc_s50"><orig><lb/>Pourquoy<lb/>le Politi¬<lb/>que deſcou<lb break="no"/>uert ne ſon<lb break="no"/>ne plus<lb/>mot.</orig><reg resp="#relecture-claude">Pourquoi le Politique découvert ne sonne plus mot.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s30"><orig>il n'a ia¬<lb/>mais peu faire ce qu'il faiſoit au pa¬<lb/>rauant, c'eſt à dire deceuoir le mon¬<lb/>de de ce qui eſtoit deſſoubs ſon<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$14/canvas"/><note type="handwritten"><lb/>466.</note><milestone unit="page" n="7"/><lb/>maſque trompeur, tellement qu'il<lb/>aſſigne icy le vray Tableau où ſera<lb/>depeinte ſa maniere de viure.</orig><reg resp="#relecture-claude">il n'a jamais pu faire ce qu'il faisait auparavant, c'est à dire décevoir le monde de ce qui était dessous son masque trompeur, tellement qu'il assigne ici le vrai Tableau où sera dépeinte sa manière de vivre.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s31"><orig>Or<lb/>affin que les actiõs du Politique ne<lb/>nous ſoient point cachees, ains du<lb/>tout manifeſtes, il faut aduiſer<lb/>hardiment le regard d'iceluy qui<lb/>par la faculté optiqne,</orig><reg resp="#relecture-claude">Or afin que les actions du Politique ne nous soient point cachées, ains du tout manifestes, il faut aviser hardiment le regard d'icelui qui par la faculté optique,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s32"><orig>c'eſt à dire la<lb/>faculté qui prouient de la ſubſtãce<lb/>de l'œil, donne quelque luſtre en la<lb/>face qui te promect quelque cho¬<lb/>ſe de bon, quelque manſuetude &amp;<lb/>benignité.</orig><reg>c'est à dire la faculté qui provient de la substance de l'œil, donne quelque lustre en la face qui te promet quelque chose de bon, quelque mansuétude et bénignité.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s33"><orig>Neantmoins cela n'y<lb/>eſt point que par vne vertu intel¬<lb/>lectuelle.</orig><reg>Néanmoins cela n'y est point que par une vertu intellectuelle.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s34"><orig>Mais ceſte grace que l'on<lb/>voit yſſir de la ſubſtance oculaire<lb/>ne vient pas de ſon propre mou¬<lb/>uement, ains pluſtoſt par quelque<lb/>puiſſance de l'intellect, ou enten¬<lb/>dement.</orig><reg>Mais cette grâce que l'on voit issir de la substance oculaire ne vient pas de son propre mouvement, ains plutôt par quelque puissance de l'intellect, ou entendement.</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s51"><orig><lb/>Si ceſte<lb/>grace qui<lb/>procede du<lb/>regard du<lb/>Politique<lb/>eſt naturel¬<lb/>le.</orig><reg>Si cette grâce qui procède du regard du Politique est naturelle.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s35"><orig>Que ſi cela eſtoit de ſoy &amp;<lb/>de ſa propre nature, alors nous<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$15/canvas"/><note type="handwritten"><lb/>467</note><milestone unit="page" n="8"/><lb/>pourrions iuger que tels regards<lb/>frãduleux &amp; indubitablemẽt arti¬<lb/>ficiels ne prouiẽdroiẽt point de la<lb/>vertu oculaire:</orig><reg resp="#relecture-claude">Que si cela était de soi et de sa propre nature, alors nous pourrions juger que tels regards frauduleux et indubitablement artificiels ne proviendraient point de la vertu oculaire:</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s36"><orig>Car quelle eſt la<lb/>cauſe, tel eſt auſſi l'effect, cepẽdãt il<lb/>vous attire ſi bien les gẽs que vous<lb/>diriez tout à fet que cela luy eſt na¬<lb/>turel, &amp; que cela ſe doit attribuer à<lb/>quelque perfection,</orig><reg resp="#relecture-claude">Car quelle est la cause, tel est aussi l'effet, cependant il vous attire si bien les gens que vous diriez tout à fait que cela lui est naturel, et que cela se doit attribuer à quelque perfection,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s37"><orig>de laquelle la<lb/>mere de toute choſe nature l'a<lb/>doüé: de ſorte que tanta ineſt venuſtas<lb/>in hiſce radiis, vt rudiorum perculſa penetret in<lb/>præcordia, &amp; vafræ ſerpant in viſcera flam¬<lb/>mæ.</orig><reg>de laquelle la mère de toute chose nature l'a doué: de sorte que tanta inest venustas in hisce radiis, ut rudiorum perculsa penetret in præcordia, et vafræ serpant in viscera flammæ.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s38"><orig>O fineſſe intollerable, ô yeux<lb/>plus dangereux que non pas ceux<lb/>d'vn Baſilicque, ô impuden¬<lb/>ce effrontee.</orig><reg resp="#relecture-claude">Ô finesse intolérable, ô yeux plus dangereux que non pas ceux d'un Basilic, ô impudence effrontée.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s39"><orig>Contre-faire en ceſte<lb/>ſorte la Nature?</orig><reg resp="#relecture-claude">Contrefaire en cette sorte la Nature?</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s52"><orig><lb/>La ruze &amp;<lb/>hypocriſie<lb/>du Politi¬<lb/>que.</orig><reg>La ruse et hypocrisie du Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s40"><orig>Vouloir de la façõ<lb/>adiouſter vn hypocrite fard aux<lb/>ſens naturels, deſquels ce grand ou¬<lb/>urier l'a perfectiõné, comme s'il y<fw type="quiremarks"><lb/>defailloit</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$16/canvas"/><note type="handwritten"><lb/>468.</note><milestone unit="page" n="9"/><lb/>defailloit quelque choſe: ô inſigne<lb/>meſchanceté non ſeullement de¬<lb/>uant Dieu mais deuant les hõmes.</orig><reg resp="#relecture-claude">Vouloir de la façon ajouter un hypocrite fard aux sens naturels, desquels ce grand ouvrier l'a perfectionné, comme s'il y défaillait quelque chose: ô insigne méchanceté non seulement devant Dieu mais devant les hommes.</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s41"><orig><lb/>O patienza di Dio infinita, per che non caſti¬<lb/>gate queſti catiui &amp; ſeditioſi Politici? per ri¬<lb/>ſtituire tutti quanti gli Catholici che ſono in<lb/>queſto pouerino Regno &amp; lamentabile alla<lb/>priſtina tranquillità, &amp; potiano ſempre eſſere<lb/>in tuto tempo nella pace.</orig><reg resp="#relecture-claude">O patienza di Dio infinita, per che non castigate questi cativi et seditiosi Politici? per ristituire tutti quanti gli Catholici che sono in questo poverino Regno et lamentabile alla pristina tranquillità, et potiano sempre essere in tuto tempo nella pace.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s42"><orig>Qui ne s'y fie<lb/>qui ne voudra, car les plus habilles<lb/>y ſont pris.</orig><reg>Qui ne s'y fie qui ne voudra, car les plus habilles y sont pris.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s43"><orig>Ceux la vous ſemblent<lb/>conſtumierement monſtrer vn<lb/>plain &amp; rond viſage, ce pendant<lb/>ils rampent ſoubs vos piés comme<lb/>vipereaux.</orig><reg resp="#relecture-claude">Ceux-là vous semblent coutumièrement montrer un plein et rond visage, cependant ils rampent sous vos pieds comme vipéreaux.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s53">
+              <orig><lb/>L'adula¬<lb/>tion &amp; hy¬<lb/>pocri. d'au<lb break="no"/>cuns.</orig>
+              <reg>L'adulation et hypocri. d'aucuns.</reg>
+            </seg>
+          </p>
+        </note>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s54">
+              <orig><lb/>Qui legitis flores &amp; humi naſcentia fraga,</orig>
+              <reg>Qui legitis flores et humi nascentia fraga,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s55">
+              <orig><lb/>Hinc fugite, ô Pueri, fugite hinc, latet an¬<lb/>guis in herba.</orig>
+              <reg resp="#relecture-claude">Hinc fugite, o Pueri, fugite hinc, latet anguis in herba.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s56"><orig><lb/>Mais quelqu'vn me dira que ces<lb/>traicts &amp; façons d'œillader ne peu¬<lb/>uent pas eſtre que naturelles, veu<lb/>q̃ue le regard des Vierges &amp; fem¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$17/canvas"/><note type="handwritten"><lb/>469</note><milestone unit="page" n="10"/><lb/>mes eſt autãt attirant, neantmoins<lb/>cela leur eſt dõné de nature.</orig><reg resp="#relecture-claude">Mais quelqu'un me dira que ces traits et façons d'œillader ne peuvent pas être que naturelles, vu que le regard des Vierges et femmes est autant attirant, néanmoins cela leur est donné de nature.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s57"><orig>Ie reſ¬<lb/>pons que la femme ou Vierge a ce¬<lb/>la de propre que de regarder auec<lb/>vne certaine grace &amp; venuſté, &amp;<lb/>qu'il n'y a point de proportion en¬<lb/>tre ce qui eſt de ſoy &amp; ce qui eſt par<lb/>Accident.</orig><reg resp="#relecture-claude">Je réponds que la femme ou Vierge a cela de propre que de regarder avec une certaine grâce et venusté, et qu'il n'y a point de proportion entre ce qui est de soi et ce qui est par Accident.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s58"><orig>En cela nous pourra ap¬<lb/>prendre quelque choſe Coluthus<lb/>Thebanus in Raptu Helen.</orig><reg>En cela nous pourra apprendre quelque chose Coluthus Thebanus in Raptu Helen.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s59">
+              <orig><lb/>-- ἡ δ' ἐρόεσσαν ἐπὶ χθονὶ πῆξεν ὀπωπὴν.</orig>
+              <reg>-- ἡ δ' ἐρόεσσαν ἐπὶ χθονὶ πῆξεν ὀπωπὴν.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s60"><orig><lb/>Quant aux actions du Politique,<lb/>ie ne les pourrois mieux parangõ¬<lb/>ner qu'à celles d'vn Renard, lequel<lb/>toutes fois &amp; quãtes quil ſcait vne<lb/>garẽne bien fornie de lapins &amp; où<lb/>les chaſſeurs n'y frequentent q̃ par<lb/>fois,</orig><reg resp="#relecture-claude">Quant aux actions du Politique, je ne les pourrais mieux parangonner qu'à celles d'un Renard, lequel toutes fois et quantes qu'il sait une garenne bien fournie de lapins et où les chasseurs n'y fréquentent que parfois,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s69"><orig><lb/>Compa¬<lb/>raiſon des<lb/>actions du<lb/>Politique.</orig><reg>Comparaison des actions du Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s61"><orig>il ſe delibere de ſi proprement<lb/>couurir ſa fineſſe ſoubs vne peau<lb/>couuerte de douceur &amp; geſtes mi¬<lb/>gnardes, que quãd il ſe trouue en¬<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$18/canvas"/><note type="handwritten"><lb/>470.</note><milestone unit="page" n="11"/><lb/>tre eux comme vn loup charou¬<lb/>pier entre vne innocente brebis,</orig><reg>il se délibère de si proprement couvrir sa finesse sous une peau couverte de douceur et gestes mignardes, que quand il se trouve entre eux comme un loup charoupier entre une innocente brebis,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s62"><orig>a¬<lb/>pres qu'ils ſe ſont quelque eſpace<lb/>de tẽs ioüez par enſẽble, &amp; q̃ ce fin<lb/>compagnon a bien ioüé ſon perſõ¬<lb/>nage feſant mille gambades, tout<lb/>à vn coup il vous les egorge ſur le<lb/>champ.</orig><reg resp="#relecture-claude">après qu'ils se sont quelque espace de temps joués par ensemble, et que ce fin compagnon a bien joué son personnage faisant mille gambades, tout à un coup il vous les égorge sur le champ.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s63"><orig>Voire mais cela ne ſe fet<lb/>point qu'auec vne inſigne adula¬<lb/>tiõ.</orig><reg resp="#relecture-claude">Voire mais cela ne se fait point qu'avec une insigne adulation.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s64"><orig>Ces geſtes tant accortes ne ſont<lb/>que pour flatter, &amp; en apres trom¬<lb/>per ſon homme.</orig><reg>Ces gestes tant accortes ne sont que pour flatter, et en après tromper son homme.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s65"><orig>En doutés-vous?</orig><reg resp="#relecture-claude">En doutez-vous?</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s66"><orig><lb/>Eſtimez vous qu'vn Politique put<lb/>vſer de ſes actions flatereſſes ſinon<lb/>pour en ranger quelqu'vn à ſa po¬<lb/>ſte?</orig><reg resp="#relecture-claude">Estimez vous qu'un Politique pût user de ses actions flatteresses sinon pour en ranger quelqu'un à sa poste?</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s70"><orig><lb/>Que les a¬<lb/>ctions<lb/>Politiq<lb/>ne peuuent<lb/>pas eſtre<lb/>sãs adula¬<lb/>tion.</orig><reg resp="#relecture-claude">Que les actions Politiques ne peuvent pas être sans adulation.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s67"><orig>Auſſi ſi nous regardons la fin<lb/>de l'adulation, nous verrons qu'elle<lb/>ne pourra conſiſter en autre choſe<lb/>ſinon en vn certain particulier<lb/>prouffit qui luy eſt adherant cõme<lb/>à ſon propre ſubiet au dommage<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$19/canvas"/><note type="handwritten"><lb/>471</note><milestone unit="page" n="12"/><lb/>de l'autre.</orig><reg resp="#relecture-claude">Aussi si nous regardons la fin de l'adulation, nous verrons qu'elle ne pourra consister en autre chose sinon en un certain particulier profit qui lui est adhérent comme à son propre sujet au dommage de l'autre.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s68"><orig>Pour tout cela il ne laiſſe<lb/>point d'aller ſon train, &amp; à-par ſoy<lb/>diſtrait des compagnies.</orig><reg resp="#relecture-claude">Pour tout cela il ne laisse point d'aller son train, et à part soi distrait des compagnies.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s71">
+              <orig><lb/>Atque animum nunc huc celerem, nunc diuidit illuc,</orig>
+              <reg>Atque animum nunc huc celerem, nunc dividit illuc,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s72">
+              <orig><lb/>Jn partéſque rapit varias pérque omnia verſat.</orig>
+              <reg>In partesque rapit varias perque omnia versat.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s73">
+              <orig><lb/>Immoritur ſtudiis &amp; amore ſeneſcit habendi.</orig>
+              <reg>Immoritur studiis et amore senescit habendi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s74">
+            <orig><lb/>Tantoſt on verra celuy-cy tout ſeché d'auari¬<lb/>ce, tantoſt ille horridus alter<lb/>Deſidia, latámque trahens inglorius aluum.</orig>
+            <reg resp="#relecture-claude">Tantôt on verra celui-ci tout séché d'avarice, tantôt ille horridus alter Desidia, latamque trahens inglorius alvum.</reg>
+          </seg>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s75">
+            <orig><lb/>Tantoſt on verra vn autre alongir le col com¬<lb/>me vn Heron, quo nil odioſius vnquàm<lb/>Mobilitate viget viréſque acquirit eundo.</orig>
+            <reg resp="#relecture-claude">Tantôt on verra un autre allongir le col comme un Héron, quo nil odiosius unquam Mobilitate viget viresque acquirit eundo.</reg>
+          </seg>
+        </p>
+        <note>
+          <p>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s76">
+              <orig><lb/>Incõſtan<lb break="no"/>ce du Poli¬<lb/>tique.</orig>
+              <reg resp="#relecture-claude">Inconstance du Politique.</reg>
+            </seg>
+          </p>
+        </note>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s77"><orig><lb/>Qui plus inconſtans que des gi¬<lb/>roüettes ſe laiſſent aller à tout vẽt,<lb/>de façon que ſi le vent viẽt du mi¬<lb/>dy, ils ſe tournerõt du coſté du Mi¬<lb/>dy, ſi du Septentrion ny plus ny<lb/>moins.</orig><reg resp="#relecture-claude">Qui plus inconstants que des girouettes se laissent aller à tout vent, de façon que si le vent vient du midi, ils se tourneront du côté du Midi, si du Septentrion ni plus ni moins.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s78"><orig>Miſerable inconſtance que<lb/>tu ne te tiens en ton Cahos, &amp; non<lb/>pas faire ton ſéiour au penſer des<lb/>hommes.</orig><reg resp="#relecture-claude">Misérable inconstance que tu ne te tiens en ton Chaos, et non pas faire ton séjour au penser des hommes.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s79"><orig>Toutesfois les Politiques<lb/>s'y baignent cõme en vne fontaine<lb/>de delices, &amp; contrefont les bor¬<lb/>gnes aux choſes qu'on ſcait bien<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$20/canvas"/><note type="handwritten"><lb/>472</note><milestone unit="page" n="13"/><lb/>qu'ils voient clair, Ils s'en pourroiẽt<lb/>bien quelque iour trouuer mal, car<lb/>la main du Dieu viuant eſt haute,<lb/>leſquels eſtans appellez pour ren¬<lb/>dre conte de leur vie,</orig><reg>Toutefois les Politiques s'y baignent comme en une fontaine de délices, et contrefont les borgnes aux choses qu'on sait bien qu'ils voient clair, Ils s'en pourraient bien quelque jour trouver mal, car la main du Dieu vivant est haute, lesquels étant appelés pour rendre compte de leur vie,</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s80">
+              <orig><lb/>Ergo exercentur pœnis, veterúmque malorum</orig>
+              <reg resp="#relecture-claude">Ergo exercentur pœnis, veterumque malorum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s81">
+              <orig><lb/>Supplicia expendunt, híque panduntur inanes</orig>
+              <reg resp="#relecture-claude">Supplicia expendunt, hique panduntur inanes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s82">
+              <orig><lb/>Suspenſi ad ventos, illis ſub gurgite vaſto</orig>
+              <reg>Suspensi ad ventos, illis sub gurgite vasto</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s83">
+              <orig><lb/>Infectum eluitur ſcelus aut exuritur igni.</orig>
+              <reg>Infectum eluitur scelus aut exuritur igni.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s84"><orig><lb/>Si couſtumierement le Politique<lb/>va à la Meſſe, à bon droit ne peut il<lb/>pas meriter le nom de bon Catho¬<lb/>lique? voire vraymẽt, mais il ne fau¬<lb/>droit pas qu'il feit le diſſimulé,</orig><reg resp="#relecture-claude">Si coutumièrement le Politique va à la Messe, à bon droit ne peut il pas mériter le nom de bon Catholique? voire vraiment, mais il ne faudrait pas qu'il fît le dissimulé,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s85"><orig>ny<lb/>par meſme moyen qu'on dit que<lb/>ce qu'il en fait ce n'eſt que par ma¬<lb/>niere d'acquit, &amp; que ce luy eſt aſ¬<lb/>ſez, pourueu qu'il ait le nom de bõ<lb/>Catholique,</orig><reg>ni par même moyen qu'on dit que ce qu'il en fait ce n'est que par manière d'acquit, et que ce lui est assez, pourvu qu'il ait le nom de bon Catholique,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s86"><orig>&amp; que quand on eſt à<lb/>Rome, il faut viure comme à Ro¬<lb/>me.</orig><reg>et que quand on est à Rome, il faut vivre comme à Rome.</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s106"><orig><lb/>A quelle<lb/>intentiõ le<lb/>Politique<lb/>va à la<lb/>Meſſe.</orig><reg>À quelle intention le Politique va à la Messe.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s87"><orig>La grande mal-heurté, il aime¬<lb/>ra mieux obeyr à ſon auarice que<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$21/canvas"/><note type="handwritten"><lb/>473</note><milestone unit="page" n="14"/><lb/>aux commandemens de l'Egliſe.</orig><reg resp="#relecture-claude">La grande malheurté, il aimera mieux obéir à son avarice que aux commandements de l'Église.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s88"><orig>O<lb/>cupidité trop effrenee, mais com¬<lb/>me dit Phocylide, ἡ φιλοχρημοσύνη μίτηρ<lb/>φιλότητος ἁπάσης.</orig><reg>Ô cupidité trop effrénée, mais comme dit Phocylide, ἡ φιλοχρημοσύνη μίτηρ φιλότητος ἁπάσης.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s89"><orig>Si par cas d'aduantu¬<lb/>re il aduiẽt qu'il ſoit interrogé com<lb break="no"/>me par hypotheſe de quelque hom<lb break="no"/>me de bien qu'il feroit, eſtant preſ¬<lb/>ſé de l'Heretique,</orig><reg resp="#relecture-claude">Si par cas d'aventure il advient qu'il soit interrogé comme par hypothèse de quelque homme de bien qu'il ferait, étant pressé de l'Hérétique,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s90"><orig>ſçauoir-mon s'il<lb/>ſe ioindroit à luy à l'intention de<lb/>ſauuer ſes biens, ou bien de reſiſter<lb/>pour n'eſtre eſtimé infidelle &amp; in¬<lb/>fracteur des commandemens de<lb/>l'Egliſe.</orig><reg>savoir-mon s'il se joindrait à lui à l'intention de sauver ses biens, ou bien de résister pour n'être estimé infidèle et infracteur des commandements de l'Église.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s91"><orig>Il proteſtera auec toute im<lb break="no"/>pudẽce qu'il aimeroit mieux mou¬<lb/>rir que renier le Chriſtianiſme.</orig><reg>Il protestera avec toute impudence qu'il aimerait mieux mourir que renier le Christianisme.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s92"><orig>Et<lb/>tout auſſi toſt que la tempeſte eſt à<lb/>eſmouuoir des vagues dans la ma¬<lb/>rine, il vous callera incontinent le<lb/>voile.</orig><reg>Et tout aussitôt que la tempête est à émouvoir des vagues dans la marine, il vous calera incontinent le voile.</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s107"><orig><lb/>Que fait le<lb/>Politique<lb/>pour eſtre<lb/>eſtimé hom<lb break="no"/>me de bien.</orig><reg>Que fait le Politique pour être estimé homme de bien.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s93"><orig>Brief ou ſoit que la tempeſte<lb/>s'eſleue, ou ſoit que la mer ſoit cal¬<lb/>me, à l'inſtant de chaque accident<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$22/canvas"/><note type="handwritten"><lb/>474.</note><milestone unit="page" n="15"/><lb/>il s'accommodera.</orig><reg>Bref ou soit que la tempête s'élève, ou soit que la mer soit calme, à l'instant de chaque accident il s'accommodera.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s94"><orig>Mais n'eſt-ce pas<lb/>vne belle perfection à vn homme<lb/>de s'accommoder à toutes choſes?<lb/>ſe laiſſer aller tantoſt cy, tantoſt là?</orig><reg>Mais n'est-ce pas une belle perfection à un homme de s'accommoder à toutes choses? se laisser aller tantôt ci, tantôt là?</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s95"><orig><lb/>Qui voꝰ le nie?</orig><reg>Qui vous le nie?</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s96"><orig>Les Ethicques d'A¬<lb/>riſtote?</orig><reg resp="#relecture-claude">Les Éthiques d'Aristote?</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s97"><orig>Non non, les ionceaux &amp;<lb/>petits rameaux s'y accommodent<lb/>bien, ils ſe laiſſent aller duquel co¬<lb/>ſté il plait aux orages.</orig><reg>Non non, les jonceaux et petits rameaux s'y accommodent bien, ils se laissent aller duquel côté il plaît aux orages.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s98"><orig>Ces iours paſ¬<lb/>ſez il s'en trouua vn qui penſant e¬<lb/>ſtre bien aſſeuré extolloit iuſques<lb/>au troizieſme ciel ſes complices &amp;<lb/>adherans, criãt gros comme le bras<lb/>que les ligués eſtoiẽt bien aueuglés<lb/>qu'en vain ilz intentoient ſur les<lb/>Heretiques,</orig><reg resp="#relecture-claude">Ces jours passés il s'en trouva un qui pensant être bien assuré extollait jusques au troisième ciel ses complices et adhérents, criant gros comme le bras que les ligués étaient bien aveuglés qu'en vain ils intentaient sur les Hérétiques,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s99"><orig>qu'õ verroit en peu de<lb/>tems qui auroit du meilleur, que<lb/>cent ſoldats du Roy de Nauarre fe¬<lb/>roient plus que tous ceux de Paris,<lb/>de ſorte que ceſt homme de bien<lb/>contoit ſi bien à ſon auantage,</orig><reg>qu'on verrait en peu de temps qui aurait du meilleur, que cent soldats du Roi de Navarre feraient plus que tous ceux de Paris, de sorte que cet homme de bien contait si bien à son avantage,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s108"><orig><lb/>Parang<lb/>du Politi<lb break="no"/>que aux<lb/>choſes in<lb break="no"/>ſenſibles</orig><reg resp="#relecture-claude">Parangon du Politique aux choses insensibles</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s100"><orig>qu'il<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$23/canvas"/><note type="handwritten"><lb/>475</note><milestone unit="page" n="16"/><lb/>luy ſembloit aduis que c'eſtoit déia<lb/>fait.</orig><reg resp="#relecture-claude">qu'il lui semblait avis que c'était déjà fait.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s101"><orig>Mais combien qu'il penſaſt a¬<lb/>uoir affaire à quelque niez qui luy<lb/>accorderoit tout ce qui mettoit en<lb/>auant, comme c'eſt la couſtume de<lb/>telles gens de detracter de l'Vnion<lb/>entre ceux qu'ilz penſent eſtre de<lb/>leur farine,</orig><reg resp="#relecture-claude">Mais combien qu'il pensât avoir affaire à quelque niais qui lui accorderait tout ce qui mettait en avant, comme c'est la coutume de telles gens de détracter de l'Union entre ceux qu'ils pensent être de leur farine,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s102"><orig>il fut contraint au meſ¬<lb/>me inſtant de chãter la Palinodie,<lb/>car celuy qui l'ecoutoit ayãt plꝰ de<lb/>ſang aux ongles que luy quelque<lb/>ſemblant qu'il n'en feit,</orig><reg resp="#relecture-claude">il fut contraint au même instant de chanter la Palinodie, car celui qui l'écoutait ayant plus de sang aux ongles que lui quelque semblant qu'il n'en fît,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s103"><orig>l'accuſe &amp;<lb/>le reprent d'auoir meſpris &amp; parlé<lb/>contre la Religion Catholique, A¬<lb/>poſtolique &amp; Romaine.</orig><reg>l'accuse et le reprend d'avoir mépris et parlé contre la Religion Catholique, Apostolique et Romaine.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s104"><orig>Il cõmen¬<lb/>ça tout incontinent à filler le plus<lb/>doux qui fut poſſible, qu'il eſtoit<lb/>fort bon Catholique, qu'il n'auoit<lb/>mis en ieu ces propos &amp; altercatiõs<lb/>qu'en maniere de deuis.</orig><reg>Il commença tout incontinent à filer le plus doux qui fut possible, qu'il était fort bon Catholique, qu'il n'avait mis en jeu ces propos et altercations qu'en manière de devis.</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s109"><orig><lb/>Infamie<lb/>du Politi¬<lb/>que.</orig><reg>Infamie du Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s105"><orig>Vraymẽt<lb/>voila vne excuſe fort pertinente?<fw type="quiremarks"><lb/>fiez</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$24/canvas"/><milestone unit="page" n="17"/><lb/>fiez vous-maintenãt au Politique.</orig><reg resp="#relecture-claude">Vraiment voilà une excuse fort pertinente? fiez-vous maintenant au Politique.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s110">
+              <orig><lb/>Sic mea cirnæas fugiant examina taxos.</orig>
+              <reg resp="#relecture-claude">Sic mea cyrnæas fugiant examina taxos.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s111"><orig><lb/>Au ſurplus, ſi nous voulons exa¬<lb/>miner plus exactement les mœurs<lb/>du Politique, il nous faut venir à la<lb/>Religion qu'il tient, à ſa pieté, s'il<lb/>y en a, à ſa penitence, &amp; quel Dieu<lb/>il reconnoit.</orig><reg resp="#relecture-claude">Au surplus, si nous voulons examiner plus exactement les mœurs du Politique, il nous faut venir à la Religion qu'il tient, à sa piété, s'il y en a, à sa pénitence, et quel Dieu il reconnaît.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s112"><orig>Quant à ſa Religion<lb/>(ſi c'eſt Religion) elle ne peut eſtre<lb/>autrement appellee que reformee:</orig><reg>Quant à sa Religion (si c'est Religion) elle ne peut être autrement appelée que réformée:</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s113"><orig><lb/>De pieté il ne ſcait que c'eſt, ſinon<lb/>de chaſſer les pauures orphelins &amp;<lb/>mendians à ſa porte.</orig><reg>De piété il ne sait que c'est, sinon de chasser les pauvres orphelins et mendiants à sa porte.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s114"><orig>Sa penitence,<lb/>ſon Kareſme eſt autre que celuy la<lb/>que commande le Saint ſiege A¬<lb/>poſtolique, car il dit que le poiſſon<lb/>engendre le phlegme, qu'il rend<lb/>ſtupide le cerueau de ſa viſqueuſe<lb/>ſubſtance &amp; froide-humide quali¬<lb/>té,</orig><reg resp="#relecture-claude">Sa pénitence, son Carême est autre que celui-là que commande le Saint siège Apostolique, car il dit que le poisson engendre le phlegme, qu'il rend stupide le cerveau de sa visqueuse substance et froide-humide qualité,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s116"><orig><lb/>Quelle eſt<lb/>la religi<lb/>du Politi<lb break="no"/>que.</orig><reg resp="#relecture-claude">Quelle est la religion du Politique.</reg></seg></p><p><seg xml:id="lekaresmeetmoevr00pvbc_s117"><orig><lb/>Quelle eſt<lb/>ſa peniten<lb break="no"/>ce &amp; ka<lb/>reſme.</orig><reg resp="#relecture-claude">Quelle est sa pénitence et carême.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s115"><orig>que boire d'eau eſt cauſe de dyſ¬<lb/>ſurie, d'hydropiſie, que c'eſt à fai¬<note type="handwritten"><lb/>476.</note><fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$25/canvas"/><note type="handwritten"><lb/>477</note><milestone unit="page" n="18"/><lb/>re aux ſouris d'Homere de manger<lb/>des noix &amp; des figues quand il dit.</orig><reg resp="#relecture-claude">que boire d'eau est cause de dysurie, d'hydropisie, que c'est à faire aux souris d'Homère de manger des noix et des figues quand il dit.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s118">
+              <orig><lb/>Σύκοις ϗ καρύοις καὶ ἐδέσμασι παντοδαποῖσι.</orig>
+              <reg>Σύκοις καὶ καρύοις καὶ ἐδέσμασι παντοδαποῖσι.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s119"><orig><lb/>Qu'elles engẽdrẽt la toux &amp; nui¬<lb/>ſent à l'eſtomach:</orig><reg>Qu'elles engendrent la toux et nuisent à l'estomac:</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s120"><orig>De ſorte qu'il a ſi<lb/>bien donné deſſus Gal. au liure περὶ<lb/>τῆς Ηγειήνης qu'il ne fet autre diaite<lb/>pour penitance que de gibiers les<lb/>plus exquis quand il n'y en auroit<lb/>que cela au mõde.</orig><reg resp="#relecture-claude">De sorte qu'il a si bien donné dessus Gal. au livre περὶ τῆς Ηγειήνης qu'il ne fait autre diète pour pénitence que de gibiers les plus exquis quand il n'y en aurait que cela au monde.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s121"><orig>A la verité voila<lb/>vne loüable penitence, mais elle<lb/>ſent vn peu trop la cuiſine.</orig><reg>À la vérité voilà une louable pénitence, mais elle sent un peu trop la cuisine.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s122"><orig>Somme<lb/>tout, il en eſt la logé, &amp; ſi quelqu'vn<lb/>l'en veut admoneter, cõme le deb¬<lb/>uoir de tout homme de bien le re¬<lb/>quiert, il s'eleuera incontinent en<lb/>ſurſaut &amp; le renuoyera plus d'vne<lb/>lieuë loing, &amp; que ce n'eſt pas à luy<lb/>affaire de luy faire la loy.</orig><reg resp="#relecture-claude">Somme tout, il en est là logé, et si quelqu'un l'en veut admonester, comme le devoir de tout homme de bien le requiert, il s'élèvera incontinent en sursaut et le renverra plus d'une lieue loin, et que ce n'est pas à lui affaire de lui faire la loi.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s123">
+              <orig><lb/>arrogan¬<lb/>ce &amp; teme<lb break="no"/>rité du Po¬<lb/>litique.</orig>
+              <reg>arrogance et témérité du Politique.</reg>
+            </seg>
+          </p>
+        </note>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s124"><orig><lb/>O pernicienſe outrecuidance? ô<lb/>execrable impieté? qui iamais a veu<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$26/canvas"/><note type="handwritten"><lb/>478.</note><milestone unit="page" n="19"/><lb/>lyon plus fier qu'vn Politique?</orig><reg resp="#relecture-claude">Ô pernicieuse outrecuidance? ô exécrable impiété? qui jamais a vu lion plus fier qu'un Politique?</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s125"><orig>Qui<lb/>a iamais veu vn tigre pluã cruel, vn<lb/>Turc plus farouche, vn Sinon plus<lb/>traiſtre, vn Caluiniſte plus ennemy<lb/>de la vraye religiõ qu'vn Politique?<lb/>mais Dieu qui preuoit toute choſe,</orig><reg resp="#relecture-claude">Qui a jamais vu un tigre plus cruel, un Turc plus farouche, un Sinon plus traître, un Calviniste plus ennemi de la vraie religion qu'un Politique? mais Dieu qui prévoit toute chose,</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s126"><orig><lb/>&amp; qui apres auoir laiſſé quelque tẽs<lb/>conuerſer les mauuais auec les bõs<lb/>comme les boucs auec les oüail¬<lb/>les, il les ſeparera alors de leur cõ¬<lb/>pagnie,</orig><reg resp="#relecture-claude">et qui après avoir laissé quelque temps converser les mauvais avec les bons comme les boucs avec les ouailles, il les séparera alors de leur compagnie,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s127"><orig>car il eſt ſi iuſte qu'il ne<lb/>veut pas touiours les bõs eſtre ve¬<lb/>xez par les meſchans, ains pluſtoſt<lb/>les oſtera, affin de mettre les ſiẽs en<lb/>repos.</orig><reg>car il est si juste qu'il ne veut pas toujours les bons être vexés par les méchants, ains plutôt les ôtera, afin de mettre les siens en repos.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s128">
+              <orig><lb/>Vos ergo, ô ſuperi, &amp; diuûm tu maxime Rector</orig>
+              <reg resp="#relecture-claude">Vos ergo, o superi, et divum tu maxime Rector</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s129">
+              <orig><lb/>Chriſte, huius Galli quæſo miſereſcite regni,</orig>
+              <reg resp="#relecture-claude">Christe, hujus Galli quæso miserescite regni,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s130">
+              <orig><lb/>Et patrias audite preces: ſi numina veſtra</orig>
+              <reg>Et patrias audite preces: si numina vestra</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s131">
+              <orig><lb/>Incolumem Pallanta ſibi, ſi fata reſeruant,</orig>
+              <reg resp="#relecture-claude">Incolumem Pallanta sibi, si fata reservant,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s132">
+              <orig><lb/>Si viſuri illum viuant, palmámque reportent,</orig>
+              <reg>Si visuri illum vivant, palmamque reportent,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s133">
+              <orig><lb/>Vitam orant, aliquemque ſinent durare labo¬<lb/>rem.</orig>
+              <reg>Vitam orant, aliquemque sinent durare laborem.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>C ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$27/canvas"/>
+        <note type="handwritten"><lb/>479</note>
+        <milestone unit="page" n="20"/>
+        <p>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s134">
+            <orig><lb/>Voila maintenant les mœurs &amp;<lb/>maniere de viure du Politique<lb/>toutes manifeſtes, deſquel¬<lb/>les l'homme bien aduiſé<lb/>ſe gardera comme<lb/>d'vn Scorpion.</orig>
+            <reg>Voilà maintenant les mœurs et manière de vivre du Politique toutes manifestes, desquelles l'homme bien avisé se gardera comme d'un Scorpion.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$28/canvas"/>
+        <note type="handwritten"><lb/>480.</note>
+        <head>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s135">
+            <orig><lb/>ODE A MONSIEVR<lb/>PERDVLCIS EXCELLENT<lb/>Medecin.</orig>
+            <reg resp="#relecture-claude">ODE À MONSIEUR PERDULCIS EXCELLENT Médecin.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s136">
+              <orig><lb/><hi rend="drop-capital">L</hi>E tems de l'ire Saturnide</orig>
+              <reg>LE temps de l'ire Saturnide</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s137">
+              <orig><lb/>Confit d'humeur Acherontide</orig>
+              <reg resp="#relecture-claude">Confit d'humeur Achérontide</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s138">
+              <orig><lb/>Ne donna iamais tant d'ennuits</orig>
+              <reg resp="#relecture-claude">Ne donna jamais tant d'ennuis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s139">
+              <orig><lb/>A la race Deucalienne</orig>
+              <reg>À la race Deucalienne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s140">
+              <orig><lb/>Quand Pleias à l'humide veine</orig>
+              <reg resp="#relecture-claude">Quand Pleias à l'humide veine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s141">
+              <orig><lb/>La trauailla d'ondeuſes nuits</orig>
+              <reg>La travailla d'ondeuses nuits</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s142">
+              <orig><lb/>Que noſtre ſiecle qui reſone</orig>
+              <reg resp="#relecture-claude">Que notre siècle qui résonne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s143">
+              <orig><lb/>Au bruit de ſanglante Bellone</orig>
+              <reg>Au bruit de sanglante Bellone</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s144">
+              <orig><lb/>Sous la puiſſance de Mauors,</orig>
+              <reg>Sous la puissance de Mavors,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s145">
+              <orig><lb/>Lequel appelle céte Erine</orig>
+              <reg resp="#relecture-claude">Lequel appelle cette Erine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s146">
+              <orig><lb/>Qui d'vne furieuſe mine</orig>
+              <reg>Qui d'une furieuse mine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s147">
+              <orig><lb/>Nous fait humer cent mille morts.</orig>
+              <reg>Nous fait humer cent mille morts.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s148">
+              <orig><lb/>Ses ſœurs aux treſſes vipereuſes</orig>
+              <reg resp="#relecture-claude">Ses sœurs aux tresses vipéreuses</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s149">
+              <orig><lb/>A tout' heure ſeditieuſes</orig>
+              <reg>À tout' heure séditieuses</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s150">
+              <orig><lb/>Y viennent vomir leur venin,</orig>
+              <reg>Y viennent vomir leur venin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s151">
+              <orig><lb/>Céte ſorciere Canidie,</orig>
+              <reg resp="#relecture-claude">Cette sorcière Canidie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s152">
+              <orig><lb/>L'impudique ſœur de Clytie</orig>
+              <reg>L'impudique sœur de Clytie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s153">
+              <orig><lb/>Nous charme au chœur Hippocrenin.</orig>
+              <reg resp="#relecture-claude">Nous charme au chœur Hippocrénin.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s154">
+              <orig><lb/>Depuis la Tane froidureuſe</orig>
+              <reg>Depuis la Tane froidureuse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s155">
+              <orig><lb/>Juſqu'à la riue chaleureuſe</orig>
+              <reg>Jusqu'à la rive chaleureuse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s156">
+              <orig><lb/>Du fleuue ſept fois embouché,</orig>
+              <reg>Du fleuve sept fois embouché,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s157">
+              <orig><lb/>Depuis l'arène d'Jberie</orig>
+              <reg resp="#relecture-claude">Depuis l'arène d'Ibérie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s158">
+              <orig><lb/>Iuſques à la grand' Heſperie</orig>
+              <reg resp="#relecture-claude">Jusques à la grand' Hespérie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s159">
+              <orig><lb/>Le peuple eſt triſte &amp; tout faſché.</orig>
+              <reg>Le peuple est triste et tout fâché.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s160">
+              <orig><lb/>Autan d'vn ardeur orageuſe</orig>
+              <reg>Autan d'un ardeur orageuse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s161">
+              <orig><lb/>Bouffi d'vne rage eſcumeuſe</orig>
+              <reg>Bouffi d'une rage écumeuse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s162">
+              <orig><lb/>Se bande contre l'Orient,</orig>
+              <reg>Se bande contre l'Orient,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>C iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$29/canvas"/>
+        <note type="handwritten"><lb/>481</note>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s163">
+              <orig><lb/>L'odorant ſeiour de Sabee</orig>
+              <reg resp="#relecture-claude">L'odorant séjour de Sabée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s164">
+              <orig><lb/>Eſt de peſtes tant oppreſſée</orig>
+              <reg>Est de pestes tant oppressée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s165">
+              <orig><lb/>Qu'elle ne produit plus d'encent.</orig>
+              <reg resp="#relecture-claude">Qu'elle ne produit plus d'encens.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s166">
+              <orig><lb/>Le robuſte Scythe barbare</orig>
+              <reg>Le robuste Scythe barbare</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s167">
+              <orig><lb/>D'errer çà &amp; là moins auare</orig>
+              <reg>D'errer çà et là moins avare</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s168">
+              <orig><lb/>Voulant au danger ſuruenir</orig>
+              <reg>Voulant au danger survenir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s169">
+              <orig><lb/>Eſt couru iuſque à ce chaut Pole</orig>
+              <reg resp="#relecture-claude">Est couru jusque à ce chaud Pôle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s170">
+              <orig><lb/>Qui tout deſacordé carolle,</orig>
+              <reg resp="#relecture-claude">Qui tout désaccordé carole,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s171">
+              <orig><lb/>Mais eſt contraint de reuenir.</orig>
+              <reg>Mais est contraint de revenir.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s172">
+              <orig><lb/>Le Gelonien voiſinage</orig>
+              <reg resp="#relecture-claude">Le Gélonien voisinage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s173">
+              <orig><lb/>Qui n'a point faute de courage</orig>
+              <reg>Qui n'a point faute de courage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s174">
+              <orig><lb/>Hardy en a fait tout autant,</orig>
+              <reg>Hardi en a fait tout autant,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s175">
+              <orig><lb/>Mais vne liure de Maſtiche</orig>
+              <reg>Mais une livre de Mastiche</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s176">
+              <orig><lb/>Ou le cœur d'vne grande biche</orig>
+              <reg>Ou le cœur d'une grande biche</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s177">
+              <orig><lb/>Ce mal ne luy va point oſtant.</orig>
+              <reg>Ce mal ne lui va point ôtant.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s178">
+              <orig><lb/>L'air en eſtant venu en France</orig>
+              <reg>L'air en étant venu en France</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s179">
+              <orig><lb/>Ayant peinte au front la ſouffrance</orig>
+              <reg>Ayant peinte au front la souffrance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s180">
+              <orig><lb/>Voit naiſtre vn monſtre incontinent</orig>
+              <reg resp="#relecture-claude">Voit naître un monstre incontinent</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s181">
+              <orig><lb/>Qui bat, qui tue, qui rauage</orig>
+              <reg>Qui bat, qui tue, qui ravage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s182">
+              <orig><lb/>Couurant la terre de carnage</orig>
+              <reg>Couvrant la terre de carnage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s183">
+              <orig><lb/>Vne orde Mephite halenant.</orig>
+              <reg resp="#relecture-claude">Une orde Méphite halenant.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s184">
+              <orig><lb/>Il ſemble aduis que Briaree</orig>
+              <reg resp="#relecture-claude">Il semble avis que Briarée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s185">
+              <orig><lb/>Chaſſe Themys décheuelee</orig>
+              <reg resp="#relecture-claude">Chasse Thémis déchevelée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s186">
+              <orig><lb/>De l'Aganippide ſeiour:</orig>
+              <reg>De l'Aganippide séjour:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s187">
+              <orig><lb/>La Princeſſe de Bœotie</orig>
+              <reg resp="#relecture-claude">La Princesse de Béotie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s188">
+              <orig><lb/>De noz ſœurs s'eſt eſuanouye</orig>
+              <reg resp="#relecture-claude">De nos sœurs s'est évanouie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s189">
+              <orig><lb/>Volant en l'eſtoillee cour.</orig>
+              <reg resp="#relecture-claude">Volant en l'étoilée cour.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s190">
+              <orig><lb/>Le peuple n'eſt plus qu'vn nauire</orig>
+              <reg>Le peuple n'est plus qu'un navire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s191">
+              <orig><lb/>Aux flots de l'humeur mariniere</orig>
+              <reg resp="#relecture-claude">Aux flots de l'humeur marinière</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s192">
+              <orig><lb/>Qui vireuolte à tous hazars</orig>
+              <reg resp="#relecture-claude">Qui virevolte à tous hasards</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s193">
+              <orig><lb/>Lequel apres quelque tornee</orig>
+              <reg resp="#relecture-claude">Lequel après quelque tournée</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$30/canvas"/>
+        <note type="handwritten"><lb/>482</note>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s194">
+              <orig><lb/>Et que l'onde eſt plus mutinee</orig>
+              <reg resp="#relecture-claude">Et que l'onde est plus mutinée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s195">
+              <orig><lb/>Il eſt preſſé de toutes pars,</orig>
+              <reg>Il est pressé de toutes parts,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s196">
+              <orig><lb/>Et par vn venteux Meteore</orig>
+              <reg resp="#relecture-claude">Et par un venteux Météore</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s197">
+              <orig><lb/>Du Po &amp; du riuage More</orig>
+              <reg>Du Po et du rivage More</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s198">
+              <orig><lb/>Il ſe gliſſe au pied d'vn rocher,</orig>
+              <reg>Il se glisse au pied d'un rocher,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s199">
+              <orig><lb/>Lequel außi toſt ie renuerſe</orig>
+              <reg resp="#relecture-claude">Lequel aussitôt le renverse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s200">
+              <orig><lb/>Et ſur luy ſa rigueur exerce</orig>
+              <reg>Et sur lui sa rigueur exerce</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s201">
+              <orig><lb/>Sans auoir eſgard au Nocher.</orig>
+              <reg>Sans avoir égard au Nocher.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s202">
+              <orig><lb/>Außi i'ay peur que ce grand monde</orig>
+              <reg>Aussi j'ai peur que ce grand monde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s203">
+              <orig><lb/>Voguant ſur la mer furibonde</orig>
+              <reg>Voguant sur la mer furibonde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s204">
+              <orig><lb/>Priué du flambeau iournallier</orig>
+              <reg>Privé du flambeau journalier</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s205">
+              <orig><lb/>Ne faſſe vn dangereux naufrage</orig>
+              <reg>Ne fasse un dangereux naufrage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s206">
+              <orig><lb/>S'il ne fet aux aſtres pour gage</orig>
+              <reg resp="#relecture-claude">S'il ne fait aux astres pour gage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s207">
+              <orig><lb/>Vn ſacrifice printanier.</orig>
+              <reg>Un sacrifice printanier.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lekaresmeetmoevr00pvbc_s208">
+            <orig><lb/>Ad eundem Epigramma.</orig>
+            <reg>Ad eundem Epigramma.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s209">
+              <orig><lb/>Sarmaticis video cœlum ſplendeſcere telis,</orig>
+              <reg>Sarmaticis video cælum splendescere telis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s210">
+              <orig><lb/>Audio luctifici ſtridere regna Dei.</orig>
+              <reg resp="#relecture-claude">Audio luctifici stridere regna Dei.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s211">
+              <orig><lb/>Anne iterum fas eſt Typhonia cernere bella</orig>
+              <reg>Anne iterum fas est Typhonia cernere bella</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s212">
+              <orig><lb/>Quæ Parthus demens atque Coloſſus amat?</orig>
+              <reg>Quæ Parthus demens atque Colossus amat?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s213">
+              <orig><lb/>Stat motu horriſono Manes mugire profũdos,</orig>
+              <reg resp="#relecture-claude">Stat motu horrisono Manes mugire profundos,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s214">
+              <orig><lb/>Stat ſæuo Aonias enſe perire deas.</orig>
+              <reg resp="#relecture-claude">Stat sævo Aonias ense perire deas.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s215">
+              <orig><lb/>Iupiter hocce feres? has nõ miſeraberis vnquã?</orig>
+              <reg resp="#relecture-claude">Jupiter hocce feres? has non miseraberis unquam?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s216">
+              <orig><lb/>Si furor in curſu eſt Pergamma noſtra ruent.</orig>
+              <reg resp="#relecture-claude">Si furor in cursu est Pergama nostra ruent.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s217">
+              <orig><lb/>Pergama noſtra ruent? tumidas nauclerus in<lb/>vndas</orig>
+              <reg>Pergama nostra ruent? tumidas nauclerus in undas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="lekaresmeetmoevr00pvbc_s218">
+              <orig><lb/>Præcipitem æternùm non ſinit ire ratem.</orig>
+              <reg>Præcipitem æternum non sinit ire ratem.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="lekaresmeetmoevr00pvbc_s219">
+            <orig><lb/>FIN.</orig>
+            <reg>FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$31/canvas"/>
+        <note type="handwritten"><lb/>483</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$39/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

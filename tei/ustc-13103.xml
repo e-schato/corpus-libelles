@@ -1,0 +1,638 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours de la bataille du lundy 3 octobre 1569</title>
+        <author>
+          <persName>Villeroi, Nicolas de Neufville, Seigneur de (1542-1617)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-13103</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Villeroi, Nicolas de Neufville, Seigneur de (1542-1617)</persName>
+          </author>
+          <title>Discours de la bataille du lundy 3 octobre 1569</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>G. de Nyuerd</publisher>
+          <date when="1569">1569</date>
+          <extent>24] p. 16 cm.</extent>
+          <idno type="USTC">13103</idno>
+          <idno type="OCLC">71320646</idno>
+          <ref target="https://www.ustc.ac.uk/editions/13103">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1569v no.1</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discoursde00vill</idno>
+                <idno type="ARK">ark:/13960/t4km4pz6m</idno>
+                <ref target="https://archive.org/details/discoursde00vill">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discoursde00vill/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://books.google.com/books?id=Al9bAAAAQAAJ">Google Books</ref>
+          </bibl>
+        </listBibl>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. Nat. Cat. de l'histoire de France v. 1, p. 277, no. 275</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Item">
+            <catDesc>élément de liste : <gi>item</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-13103</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discoursde00vill$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discoursde00vill$1/canvas"/>
+        <note type="handwritten"><lb/>1435 bis</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discoursde00vill$2/canvas"/>
+        <note type="handwritten"><lb/>1 Bataille de Mont contourt 1569<lb/>2 remontrance du clergé de france 1585. 8bre<lb/>3 autre 19. 9bre 1585<lb/>4 Discours sur l'injustice des plaintes contre<lb/>le gouvernemt. de l'Etat<lb/>5 reponse du Roi sur la requete par ...<lb/>associés et unis pour la défense de la religion 1588<lb/>6 Réponse du menu peuple<lb/>7 Requete au Roi par ... associés et<lb/>unis pour la defense de la relig. Cath. apost. et<lb/>Rom. 1588<lb/>8. Propos tenus au Roi 1588.<lb/>9. Les propos que le Roi a tenus 1588<lb/>10. Declaration de la Volonté du Roi 1588.<lb/>11. Remontrance à la noblesse Catholiq. de fr.<lb/>qui tient le parti du R. de Navarre 1589<lb/>12 Lettre de M. de Rosny à la Royne<lb/>13 hist. adm. des faits et gestes de<lb/>henry de valois. 1589</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discoursde00vill$3/canvas"/>
+        <note type="handwritten"><lb/>14<lb/>Les choses horrib. contenues en une lettre<lb/>envoyée a h. de Valois 1589<lb/>15 Lettre du R. de Navarre à la R. p. de Berne<lb/>16. Le fleau de henry soy disant roi de Nav.<lb/>1589<lb/>17. Copie des mem. secrets envoiés à Blois<lb/>1589<lb/>18 copie de la réponse aux preced^s memoir.<lb/>19. Le faux visage decouvert du fin<lb/>renard de france 1589<lb/>20 proposit. des Princes étant du parti<lb/>du roi de Nav. avec la reponse du Duc<lb/>de mayenne 1593</note>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discoursde00vill$4/canvas"/>
+          <ab>
+            <seg xml:id="discoursde00vill_s1">
+              <orig><lb/>Diſcours de la B</orig>
+              <reg>Discours de la B</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s2">
+              <orig><lb/>&amp; cruelz aſſaultz, Donnez entre</orig>
+              <reg resp="#relecture-claude">et cruels assauts, Donnés entre</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s3">
+              <orig><lb/>Mont-coutourt, &amp; Heruaulx,</orig>
+              <reg resp="#relecture-claude">Moncontour, et Airvault,</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s4">
+              <orig><lb/>Et de la treſ-memorable victoire</orig>
+              <reg>Et de la très mémorable victoire</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s5">
+              <orig><lb/>obtenüe (par la grace de DIEV,</orig>
+              <reg resp="#relecture-claude">obtenue (par la grâce de DIEU,</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s6">
+              <orig><lb/>&amp; de la bonne conduicte de</orig>
+              <reg>et de la bonne conduite de</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s7">
+              <orig><lb/>MONSIEVR) Le Lundy troiſié¬<lb/>me iour d'Octobre, M. D. LXIX.</orig>
+              <reg>MONSIEUR) Le Lundi troisième jour d'Octobre, M. D. LXIX.</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s8">
+              <orig><lb/>Enſemble les noms des Regiments des Huguenotz def¬<lb/>faictz, Et les noms de-çeux qui ſont morts &amp; bleſſez</orig>
+              <reg resp="#relecture-claude">Ensemble les noms des Régiments des Huguenots défaits, Et les noms de ceux qui sont morts et blessés</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s9">
+              <orig><lb/>de la part du Roy.</orig>
+              <reg>de la part du Roi.</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s10">
+              <orig><lb/>De l'Imprimerie de Guillaume de Nyuerd,</orig>
+              <reg>De l'Imprimerie de Guillaume de Nyverd,</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s11">
+              <orig><lb/>Imprimeur ordinaire du Roy, &amp; Libraire à Pa¬<lb/>ris, Tenant ſa Boutique en la Court du Palais.</orig>
+              <reg>Imprimeur ordinaire du Roi, et Libraire à Paris, Tenant sa Boutique en la Cour du Palais.</reg>
+            </seg>
+            <seg xml:id="discoursde00vill_s12">
+              <orig><lb/>Auec priuilege dudict Seigneur,</orig>
+              <reg>Avec privilège dudit Seigneur,</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>H. 2061<lb/>no. 1</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discoursde00vill$5/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursde00vill_s13">
+            <orig><lb/>EXTRAICT DU<lb/>Priuilege.</orig>
+            <reg>EXTRAIT DU Privilège.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discoursde00vill_s14"><orig><lb/><hi rend="drop-capital">P</hi>AR Lettres patentes du Roy, don¬<lb/>nées à Orleans le xxij.</orig><reg>PAR Lettres patentes du Roi, données à Orléans le xxii.</reg></seg> <seg xml:id="discoursde00vill_s15"><orig>Nouembre,<lb/>1568.</orig><reg>Novembre, 1568.</reg></seg> <seg xml:id="discoursde00vill_s16"><orig>Signées Par le Roy, ROBER¬<lb/>TET.</orig><reg>Signées Par le Roi, ROBERTET.</reg></seg> <seg xml:id="discoursde00vill_s17"><orig>Et ſellées du grand ſéel du¬<lb/>dict Seigneur, en cire iaune, ſur<lb/>ſimple queüe.</orig><reg resp="#relecture-claude">Et scellées du grand sceau dudit Seigneur, en cire jaune, sur simple queue.</reg></seg> <seg xml:id="discoursde00vill_s18"><orig>Autres Lettres de Iuſsion dõnées<lb/>à Ioinuille le premier iour de Feurier 1569.</orig><reg>Autres Lettres de Jussion données à Joinville le premier jour de Février 1569.</reg></seg> <seg xml:id="discoursde00vill_s19"><orig>Si¬<lb/>gnées CHARLES, Et plus bas, Par le Roy,<lb/>ROBERTET. &amp; ſeéllées comme deſſus:</orig><reg resp="#relecture-claude">Signées CHARLES, Et plus bas, Par le Roi, ROBERTET. et scellées comme dessus:</reg></seg> <seg xml:id="discoursde00vill_s20"><orig>Veri¬<lb/>fiées en la Court de Parlement, à Paris, le vij.<lb/>iour de May, audict An.</orig><reg>Vérifiées en la Cour de Parlement, à Paris, le vii. jour de Mai, audit An.</reg></seg> <seg xml:id="discoursde00vill_s21"><orig>Par leſquelles ſa Maje¬<lb/>ſté à retenu &amp; retient Guillaume de Nyuerd en<lb/>l'eſtat &amp; charge de ſon Imprimeur ordinaire, en<lb/>langue Françoiſe, pour d'oreſnauant le y ſeruir.</orig><reg resp="#relecture-claude">Par lesquelles sa Majesté a retenu et retient Guillaume de Nyverd en l'état et charge de son Imprimeur ordinaire, en langue Française, pour dorénavant le y servir.</reg></seg><seg xml:id="discoursde00vill_s22"><orig><lb/>Et en-ce faiſant, luy a auſsi permis d'imprimer<lb/>&amp; expoſer en vente toutes Ordonnãces, Edicts,<lb/>Mandemens, &amp; toutes autres choſes qu'il plai¬<lb/>ra à ſa Majeſté de faire publier,</orig><reg resp="#relecture-claude">Et en ce faisant, lui a aussi permis d'imprimer et exposer en vente toutes Ordonnances, Édits, Mandements, et toutes autres choses qu'il plaira à sa Majesté de faire publier,</reg></seg> <seg xml:id="discoursde00vill_s23"><orig>&amp; autres publi¬<lb/>cations qui ſeront faictes par ledict Seigneur,<lb/>tant en ſes Courts de Parlemẽt qu'autres Courts<lb/>&amp; Iuriſdictions.</orig><reg>et autres publications qui seront faites par ledit Seigneur, tant en ses Cours de Parlement qu'autres Cours et Juridictions.</reg></seg> <seg xml:id="discoursde00vill_s24"><orig>Et faict inhibitions &amp; defenſes<lb/>ſadicte Majeſté, à tous Imprimeurs, Libraires &amp;<lb/>autres, d'imprimer, faire imprimer, n'expoſer en<lb/>vente ce-qui aura eſté imprimé par ledict de<lb/>Nyuerd,</orig><reg>Et fait inhibitions et défenses sadite Majesté, à tous Imprimeurs, Libraires et autres, d'imprimer, faire imprimer, n'exposer en vente ce qui aura été imprimé par ledit de Nyverd,</reg></seg> <seg xml:id="discoursde00vill_s25"><orig>ſon-dict Imprimeur ordinaire, ny po¬<lb/>cher, tailler &amp; contrefaire nulles de ſes hyſtoi¬<lb/>res, ſur les peines contenues eſdictes Lettres.<note type="handwritten"><lb/>1569v</note></orig><reg>sondit Imprimeur ordinaire, ni pocher, tailler et contrefaire nulles de ses histoires, sur les peines contenues èsdites Lettres.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discoursde00vill$6/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+        <p><seg xml:id="discoursde00vill_s26"><orig><lb/><hi rend="drop-capital">M</hi>Onſeigneur<lb/>le Duc d'Anjou, a¬<lb/>yant entendu la ne¬<lb/>ceſsité de la ville de<lb/>Poyctiers, aſsiegée<lb/>des rebelles au Roy, faiſans tous actes<lb/>barbares &amp; ſur-paſſans toute hoſtili¬<lb/>té,</orig><reg resp="#relecture-claude">MOnseigneur le Duc d'Anjou, ayant entendu la nécessité de la ville de Poitiers, assiégée des rebelles au Roi, faisant tous actes barbares et surpassant toute hostilité,</reg></seg> <seg xml:id="discoursde00vill_s27"><orig>encores que les forces de ſa Ma¬<lb/>jeſté ne fuſſent lors aſſemblées, prin¬<lb/>cipalement la Cauallerie Françoiſe,<lb/>dont il n'y auoit que trois cens Che¬<lb/>uaulx,</orig><reg>encore que les forces de sa Majesté ne fussent lors assemblées, principalement la Cavalerie Française, dont il n'y avait que trois cents Chevaux,</reg></seg> <seg xml:id="discoursde00vill_s28"><orig>Cõgnoiſſant de quelle impor¬<lb/>tance il eſtoit de ſecourir ladicte<lb/>ville, &amp; ceux qui eſtoiẽt dedans:</orig><reg>Connaissant de quelle importance il était de secourir ladite ville, et ceux qui étaient dedans:</reg></seg> <seg xml:id="discoursde00vill_s29"><orig>Au¬<lb/>roit pour ceſt effect marché droict à<lb/>Chaſtellerault, Ville que les rebelles<lb/>tenoient ſur la Vienne, à ſept lieües<lb/>dudict Poyctiers, laquelle fut aſſail¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discoursde00vill$7/canvas"/><lb/>lie fort viuement,</orig><reg resp="#relecture-claude">Aurait pour cet effet marché droit à Châtellerault, Ville que les rebelles tenaient sur la Vienne, à sept lieues dudit Poitiers, laquelle fut assaillie fort vivement,</reg></seg> <seg xml:id="discoursde00vill_s30"><orig>&amp; la breche faicte,<lb/>partie des Soldatz &amp; quelques enſei¬<lb/>gnes, ſans attendre que les flancs fuſ¬<lb/>ſent oſtez du tout, ny qu'elle feuſt<lb/>bien raiſonnable,</orig><reg resp="#relecture-claude">et la brèche faite, partie des Soldats et quelques enseignes, sans attendre que les flancs fussent ôtés du tout, ni qu'elle fût bien raisonnable,</reg></seg> <seg xml:id="discoursde00vill_s31"><orig>ſe desbanderent<lb/>pour aller à l'aſſault, duquel lon les<lb/>feit retirer iuſques au l'endemain, tãt<lb/>pour faire la breche raiſonnable, que<lb/>pour rompre leſdicts flancs.</orig><reg resp="#relecture-claude">se débandèrent pour aller à l'assaut, duquel l'on les fit retirer jusques au lendemain, tant pour faire la brèche raisonnable, que pour rompre lesdits flancs.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s32"><orig><lb/>LESDICTS Rebelles, tant pour<lb/>veoir ceſte ville perdüe, que pour ne<lb/>ſe laiſſer circonuenir deuant ladicte<lb/>Ville, pour auſsi tenans la victoire<lb/>toute certaine,</orig><reg resp="#relecture-claude">LESDITS Rebelles, tant pour voir cette ville perdue, que pour ne se laisser circonvenir devant ladite Ville, pour aussi tenant la victoire toute certaine,</reg></seg> <seg xml:id="discoursde00vill_s33"><orig>congnoiſſans eſtre<lb/>leur Armée de beaucoup plus forte,<lb/>leuerẽt le ſiege dudict Poyctiers, en ſi<lb/>grand'haſte, qu'ilz y laiſſerent deux<lb/>pieces d'Artillerie,</orig><reg resp="#relecture-claude">connaissant être leur Armée de beaucoup plus forte, levèrent le siège dudit Poitiers, en si grand'hâte, qu'ils y laissèrent deux pièces d'Artillerie,</reg></seg> <seg xml:id="discoursde00vill_s34"><orig>pour venir à la<lb/>bataille.</orig><reg>pour venir à la bataille.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s35"><orig><lb/>MAIS Mondict Seigneur l'ayant<lb/>tres-bien preueu, feit leuer ſon Artil¬<lb/>lerie de deuant ladicte Ville de Cha¬<lb/>ſtellerault, auec vne extreſme di¬<fw type="quiremarks"><lb/>diligence,</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discoursde00vill$8/canvas"/><lb/>ligence,</orig><reg resp="#relecture-claude">MAIS Mondit Seigneur l'ayant très bien prévu, fit lever son Artillerie de devant ladite Ville de Châtellerault, avec une extrême diligence,</reg></seg> <seg xml:id="discoursde00vill_s36"><orig>&amp; ſe retira iuſques outre la<lb/>Riuiere de Creuſe, par le port de Pil¬<lb/>le, Village qui demoura du coſté<lb/>des Rebelles: &amp; neantmoins le feit<lb/>fort bien garder,</orig><reg resp="#relecture-claude">et se retira jusques outre la Rivière de Creuse, par le Port-de-Piles, Village qui demeura du côté des Rebelles: et néanmoins le fit fort bien garder,</reg></seg> <seg xml:id="discoursde00vill_s37"><orig>auec deux mil har¬<lb/>quebuziers, &amp; logea ſon Armée à la<lb/>Selle, de l'autre coſté de ladicte Ri¬<lb/>uiere.</orig><reg resp="#relecture-claude">avec deux mille arquebusiers, et logea son Armée à La Celle, de l'autre côté de ladite Rivière.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s38"><orig><lb/>LESDICTS Rebelles n'ayans ia¬<lb/>mais eſtimé que ceſte retraicte ſe<lb/>peuſt faire, marcherẽt toute la nuict,<lb/>auec vne bien grande diligence, &amp;<lb/>paſſerent la riuiere du Clyn,</orig><reg resp="#relecture-claude">LESDITS Rebelles n'ayant jamais estimé que cette retraite se pût faire, marchèrent toute la nuit, avec une bien grande diligence, et passèrent la rivière du Clain,</reg></seg> <seg xml:id="discoursde00vill_s39"><orig>qui paſ¬<lb/>ſe au long des murailles dudict Poy<lb break="no"/>ctiers, &amp; vindrent ſans s'arreſter iuſ¬<lb/>ques à ladicte Riuiere de Creuſe, &amp;<lb/>au port de Pille, &amp; là ſ'attacqua vne<lb/>groſſe eſcarmouche,</orig><reg resp="#relecture-claude">qui passe au long des murailles dudit Poitiers, et vinrent sans s'arrêter jusques à ladite Rivière de Creuse, et au Port-de-Piles, et là s'attaqua une grosse escarmouche,</reg></seg> <seg xml:id="discoursde00vill_s40"><orig>ou ilz perdirẽt<lb/>pluſieurs des leurs: entre autres le<lb/>Lieutenant du ſeigneur de Bricque¬<lb/>mault fauorit de l'Admiral, &amp; fut de¬<lb/>fendu ce Village, de façon qu'ilz fu¬<lb/>rent contraincts loger leur Armée<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discoursde00vill$9/canvas"/><lb/>à main droicte de là,</orig><reg resp="#relecture-claude">où ils perdirent plusieurs des leurs: entre autres le Lieutenant du seigneur de Briquemault favori de l'Amiral, et fut défendu ce Village, de façon qu'ils furent contraints loger leur Armée à main droite de là,</reg></seg> <seg xml:id="discoursde00vill_s41"><orig>&amp; le lendemain<lb/>allerent chercher le paſſage de ladi¬<lb/>cte Riuiere de Creuſe, au deſſus d'en<lb break="no"/>tre la haye &amp; le port de Pille, &amp; paſ¬<lb/>ſerent ladicte Riuiere en eſperance<lb/>ou de faire retirer ladicte Armée de<lb/>Mondict Seigneur iuſques dans la<lb/>Ville de Tours,</orig><reg resp="#relecture-claude">et le lendemain allèrent chercher le passage de ladite Rivière de Creuse, au dessus d'entre La Haye et le Port-de-Piles, et passèrent ladite Rivière en espérance ou de faire retirer ladite Armée de Mondit Seigneur jusques dans la Ville de Tours,</reg></seg> <seg xml:id="discoursde00vill_s42"><orig>ou eſtoit le Roy, ou<lb/>les contraindre au cõbat:</orig><reg resp="#relecture-claude">où était le Roi, ou les contraindre au combat:</reg></seg> <seg xml:id="discoursde00vill_s43"><orig>Mais apres<lb/>auoir tenté tout ce qu'ilz peurent,<lb/>iuſques ſur le derriere de ladicte Ar¬<lb/>mée, trouuerent qu'elle eſtoit logée<lb/>ſi à l'aduantaige, que leur plus court<lb/>fut de s'en retourner pres dudit Poy<lb break="no"/>ctiers,</orig><reg resp="#relecture-claude">Mais après avoir tenté tout ce qu'ils purent, jusques sur le derrière de ladite Armée, trouvèrent qu'elle était logée si à l'avantage, que leur plus court fut de s'en retourner près dudit Poitiers,</reg></seg> <seg xml:id="discoursde00vill_s44"><orig>qui n'eſtoit encores enuitaillé,<lb/>&amp; ſe logerẽt à Faye la Vineuſe, pour<lb/>acheuer de manger les viures dont<lb/>ceux dudict Poyctiers ſe pouuoient<lb/>preualloir.</orig><reg resp="#relecture-claude">qui n'était encore envitaillé, et se logèrent à Faye-la-Vineuse, pour achever de manger les vivres dont ceux dudit Poitiers se pouvaient prévaloir.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s45"><orig><lb/>QVOY voyant mondict Seigneur<lb/>vint droict à Chinon, à quatre lieües<lb/>dudict Faye, ſur le paſſage de ladicte<lb/>Riuiere, Et là apres y auoir ſeiourné<fw type="quiremarks"><lb/>vnze</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discoursde00vill$10/canvas"/><lb/>vnze iours,</orig><reg>QUOI voyant mondit Seigneur vint droit à Chinon, à quatre lieues dudit Faye, sur le passage de ladite Rivière, Et là après y avoir séjourné onze jours,</reg></seg> <seg xml:id="discoursde00vill_s46"><orig>attendãt les ſuſdictes for<lb break="no"/>ces, deſquelles ayant vne partie, ſans<lb/>attendre le ſur-plus paſſa la riuiere a¬<lb/>uec grand peine, à cauſe des pluyes,<lb/>&amp; creüe d'icelle,</orig><reg resp="#relecture-claude">attendant les susdites forces, desquelles ayant une partie, sans attendre le surplus passa la rivière avec grand peine, à cause des pluies, et crue d'icelle,</reg></seg> <seg xml:id="discoursde00vill_s47"><orig>y ayant faict faire<lb/>des ponts.</orig><reg>y ayant fait faire des ponts.</reg></seg> <seg xml:id="discoursde00vill_s48"><orig>Il marcha droict à Lodun<lb/>(lieu propre pour couper les viures<lb/>auſdicts Rebelles) qui demeuroient<lb/>entre Poyctiers &amp; les villes qu'ils tien<lb break="no"/>nent, comme la Rochelle &amp; autres.</orig><reg resp="#relecture-claude">Il marcha droit à Loudun (lieu propre pour couper les vivres auxdits Rebelles) qui demeuraient entre Poitiers et les villes qu'ils tiennent, comme La Rochelle et autres.</reg></seg><seg xml:id="discoursde00vill_s49"><orig><lb/>Et afin auſsi de leur couper chemin,<lb/>s'ils vouloiẽt retourner en leur vſur¬<lb/>pation, qu'ils appellent conqueſte.</orig><reg>Et afin aussi de leur couper chemin, s'ils voulaient retourner en leur usurpation, qu'ils appellent conquête.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s50"><orig><lb/>QVOY voyant leſdicts Rebelles,<lb/>partirent de Faye, auec faincte de<lb/>vouloir aller du coſté de Chatelle¬<lb/>rault, &amp; ſe vindrent loger ſur la main<lb/>gauche de Myrebeau:</orig><reg resp="#relecture-claude">QUOI voyant lesdits Rebelles, partirent de Faye, avec feinte de vouloir aller du côté de Châtellerault, et se vinrent loger sur la main gauche de Mirebeau:</reg></seg> <seg xml:id="discoursde00vill_s51"><orig>Mais mondict<lb/>Seigneur ſe doubtant bien de ceſte<lb/>faincte, au lieu de les ſuyure, marcha<lb/>plus auant, droict audict Myrebeau,<lb/>en eſperance de les trouuer à la tra¬<lb/>uerſe (ce qu'aduint):</orig><reg resp="#relecture-claude">Mais mondit Seigneur se doutant bien de cette feinte, au lieu de les suivre, marcha plus avant, droit audit Mirebeau, en espérance de les trouver à la traverse (ce qu'advint):</reg></seg> <seg xml:id="discoursde00vill_s52"><orig>Car ſur les deux<fw type="quiremarks"><lb/>A iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discoursde00vill$11/canvas"/><lb/>heures apres midy, le Sieur de Byron<lb/>Mareſchal de Camp, manda qu'il a¬<lb/>uoit deſcouuert leur Armée, qui pre<lb break="no"/>noit le chemin de Mont-coutour,<lb/>ou paſſe la Riuiere de Dinde, bien<lb/>peu gayable.</orig><reg resp="#relecture-claude">Car sur les deux heures après midi, le Sieur de Biron Maréchal de Camp, manda qu'il avait découvert leur Armée, qui prenait le chemin de Moncontour, où passe la Rivière de Dinde, bien peu guéable.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s53"><orig><lb/>SOVDAIN mondict Seigneur feit<lb/>haſter de marcher l'Armée qui ve¬<lb/>noit à la file, pour la mettre en batail<lb break="no"/>le:</orig><reg>SOUDAIN mondit Seigneur fit hâter de marcher l'Armée qui venait à la file, pour la mettre en bataille:</reg></seg> <seg xml:id="discoursde00vill_s54"><orig>Mais ce ne peuſt eſtre ſi toſt, que<lb/>la plus grande part deſdicts Rebel¬<lb/>les n'euſt trauerſé du coſté dudict<lb/>Mont-coutour.</orig><reg resp="#relecture-claude">Mais ce ne put être si tôt, que la plus grande part desdits Rebelles n'eût traversé du côté dudit Moncontour.</reg></seg> <seg xml:id="discoursde00vill_s55"><orig>Et neantmoins fu¬<lb/>rent attacquez par noſtre auãt-garde<lb/>ou ledict Seigneur de Byron feiſt la<lb/>premiere charge:</orig><reg resp="#relecture-claude">Et néanmoins furent attaqués par notre avant-garde où ledit Seigneur de Biron fit la première charge:</reg></seg> <seg xml:id="discoursde00vill_s56"><orig>Et pareillement le<lb/>Seigneur de Martigues &amp; la Vallet¬<lb/>te: eſtans ſouſtenuz par Monſieur<lb/>d'Aumalle, auec mil Reiſtres, Et y<lb/>demeura, tant de coups d'Artillerie,</orig><reg>Et pareillement le Seigneur de Martigues et la Valette: étant soutenus par Monsieur d'Aumalle, avec mille Reîtres, Et y demeura, tant de coups d'Artillerie,</reg></seg><seg xml:id="discoursde00vill_s57"><orig><lb/>que de main, bien cinq cents hom¬<lb/>mes ſur la place, Et ſans vne petite<lb/>vallée &amp; ruiſſeau treſ-difficile à paſ¬<fw type="quiremarks"><lb/>ſer,</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discoursde00vill$12/canvas"/><lb/>ſer, auſsi que la nuict ſuruint, la moi¬<lb/>tié de leur Armée euſt eſté deffaicte.</orig><reg resp="#relecture-claude">que de main, bien cinq cents hommes sur la place, Et sans une petite vallée et ruisseau très difficile à passer, aussi que la nuit survint, la moitié de leur Armée eût été défaite.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s58">
+            <orig><lb/>MONDICT Seigneur ſe logea<lb/>pour ceſte cauſe à Sainct Cler, pres<lb/>dudict ruiſſeau.</orig>
+            <reg resp="#relecture-claude">MONDIT Seigneur se logea pour cette cause à Saint-Clair, près dudit ruisseau.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="discoursde00vill_s59">
+            <orig><lb/>ET EVX ayans gaigné Mont-cou¬<lb/>tour, delibererent de s'y arreſter &amp;<lb/>raſſembler leurs forces, pour eſtre le<lb/>lieu, tant a cauſe de la riuiere, que du<lb/>ſyt merueilleuſement aduantageux:</orig>
+            <reg resp="#relecture-claude">ET EUX ayant gagné Moncontour, délibérèrent de s'y arrêter et rassembler leurs forces, pour être le lieu, tant à cause de la rivière, que du site merveilleusement avantageux:</reg>
+          </seg>
+          <seg xml:id="discoursde00vill_s60">
+            <orig><lb/>Lequel mondict Seigneur feiſt re¬<lb/>congnoiſtre le lendemain matin.</orig>
+            <reg>Lequel mondit Seigneur fit reconnaître le lendemain matin.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s61"><orig><lb/>ET TROVVANT qu'il n'y auoit<lb/>ordre de les forcer par là, delibera<lb/>d'aller paſſer à la ſource de ladicte<lb/>riuiere, qui eſtoit à trois lieües:</orig><reg>ET TROUVANT qu'il n'y avait ordre de les forcer par là, délibéra d'aller passer à la source de ladite rivière, qui était à trois lieues:</reg></seg> <seg xml:id="discoursde00vill_s62"><orig>Et y<lb/>alla loger le deuxiéme iour de-ce<lb/>mois, en vn lieu nommé Mazé, Le<lb/>lendemain feit paſſer toute ſon Ar¬<lb/>mée dedans les plaines, qui ſont bel¬<lb/>les &amp; grandes de l'autre coſté, pour<lb/>venir audict Mont-coutour.</orig><reg resp="#relecture-claude">Et y alla loger le deuxième jour de ce mois, en un lieu nommé Mazé, Le lendemain fit passer toute son Armée dedans les plaines, qui sont belles et grandes de l'autre côté, pour venir audit Moncontour.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s63"><orig><lb/>ET AYANT commencé à mar¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discoursde00vill$13/canvas"/><lb/>cher quelque peu le long de la plai¬<lb/>ne, fut aduerty par le Sieur de la Val¬<lb/>lette, vieux Capitaine &amp; experimen¬<lb/>té, que les Rebelles eſtoient en Cam¬<lb/>pagne (aucuns vouloient dire qu'ils<lb/>trauerſoient la plaine pour gaigner<lb/>la riuiere de Toué,</orig><reg resp="#relecture-claude">ET AYANT commencé à marcher quelque peu le long de la plaine, fut averti par le Sieur de la Valette, vieux Capitaine et expérimenté, que les Rebelles étaient en Campagne (aucuns voulaient dire qu'ils traversaient la plaine pour gagner la rivière de Thouet,</reg></seg> <seg xml:id="discoursde00vill_s64"><orig>pour la paſſer à<lb/>Heruaut, vn Chaſteau qu'ils tenoiẽt)<lb/>celà ſe pouuoit mal-aiſement iuger.</orig><reg resp="#relecture-claude">pour la passer à Airvault, un Château qu'ils tenaient) cela se pouvait mal-aisément juger.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s65"><orig><lb/>CE-PENDANT fut ordonné au<lb/>Sieur de Byron, Mareſchal de Camp<lb/>de dreſſer les Batailles ſelon l'ordre<lb/>deſigné, Durant lequel temps mon¬<lb/>dict Seigneur alla luy-meſmes,</orig><reg resp="#relecture-claude">CEPENDANT fut ordonné au Sieur de Biron, Maréchal de Camp de dresser les Batailles selon l'ordre désigné, Durant lequel temps mondit Seigneur alla lui-même,</reg></seg> <seg xml:id="discoursde00vill_s66"><orig>ac¬<lb/>compagné de Meſsieurs d'Aumalle,<lb/>&amp; de Lõgueuille, Mareſchal de Coſ¬<lb/>ſé, de Tauennes, Marquis de Villars,<lb/>à ceſte heure Admiral, de la Fayette,</orig><reg resp="#relecture-claude">accompagné de Messieurs d'Aumalle, et de Longueville, Maréchal de Cossé, de Tavannes, Marquis de Villars, à cette heure Amiral, de la Fayette,</reg></seg><seg xml:id="discoursde00vill_s67"><orig><lb/>de Carnauallet, Lauauguyon, Ville¬<lb/>quier, &amp; pluſieurs autres, tous Capi¬<lb/>taines, qui eſtoient ordonnez pour<lb/>combatre à la bataille auec luy, mon<lb break="no"/>ter ſur vn hault pour iuger à plus<fw type="quiremarks"><lb/>pres,</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discoursde00vill$14/canvas"/><lb/>pres la contenance &amp; deliberation<lb/>des Rebelles,</orig><reg resp="#relecture-claude">de Carnavalet, La Vauguyon, Villequier, et plusieurs autres, tous Capitaines, qui étaient ordonnés pour combattre à la bataille avec lui, monter sur un haut pour juger à plus près la contenance et délibération des Rebelles,</reg></seg> <seg xml:id="discoursde00vill_s68"><orig>Et ne l'ayant de là peu<lb/>bonnement comprendre, le Sieur de<lb/>Tauennes ſupplia Monſeigneur de<lb/>le laiſſer aller plus auant pour luy<lb/>en donner aduis plus certain: lequel<lb/>tout auſsi toſt luy rapporta en ces<lb/>mots:</orig><reg resp="#relecture-claude">Et ne l'ayant de là pu bonnement comprendre, le Sieur de Tavannes supplia Monseigneur de le laisser aller plus avant pour lui en donner avis plus certain: lequel tout aussitôt lui rapporta en ces mots:</reg></seg> <seg xml:id="discoursde00vill_s69"><orig>Monſeigneur vous eſtes heu¬<lb/>reux: car vous eſtes à la bataille, &amp; ſi<lb/>nous faillons à la donner, &amp; les met¬<lb/>tre à raiſon au iourd'huy, ie fais veu<lb/>de ne porter iamais les Armes:</orig><reg resp="#relecture-claude">Monseigneur vous êtes heureux: car vous êtes à la bataille, et si nous faillons à la donner, et les mettre à raison aujourd'hui, je fais vœu de ne porter jamais les Armes:</reg></seg> <seg xml:id="discoursde00vill_s70"><orig>Fai¬<lb/>ctes marcher au nom de Dieu, en<lb/>toute diligence ſans rompre l'ordre:</orig><reg>Faites marcher au nom de Dieu, en toute diligence sans rompre l'ordre:</reg></seg><seg xml:id="discoursde00vill_s71"><orig><lb/>Parolle qui fut receüe par mondict<lb/>Seigneur (en louãt noſtre SEIGNEVR)<lb/>auec vne grande &amp; extreme alle¬<lb/>greſſe.</orig><reg>Parole qui fut reçue par mondit Seigneur (en louant notre SEIGNEUR) avec une grande et extrême allégresse.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s72">
+            <orig><lb/>LEDICT Sieur de Tauennes qui<lb/>auoit rècongneu le chemin, luy diſt<lb/>qu'il eſtoit beſoing de retirer les Ba¬<lb/>tailles vn peu plus à gauche, tãt pour<lb/>prendre le païs large &amp; aduãtageux,<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discoursde00vill$15/canvas"/><lb/>que pour leur coupper chemin s'ils<lb/>ſe vouloient retirer.</orig>
+            <reg resp="#relecture-claude">LEDIT Sieur de Tavannes qui avait reconnu le chemin, lui dit qu'il était besoin de retirer les Batailles un peu plus à gauche, tant pour prendre le pays large et avantageux, que pour leur couper chemin s'ils se voulaient retirer.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s73"><orig><lb/>SOVDAIN mondict Seigneur ad¬<lb/>uertit Mõſieur de Montpenſier qui<lb/>conduiſoit l'Auant-garde, la faire<lb/>marcher, En icelle eſtoiẽt Meſsieurs<lb/>les Prince Daulphin,</orig><reg>SOUDAIN mondit Seigneur avertit Monsieur de Montpensier qui conduisait l'Avant-garde, la faire marcher, En icelle étaient Messieurs les Prince Dauphin,</reg></seg> <seg xml:id="discoursde00vill_s74"><orig>Duc de Guyſe,<lb/>Sieur de Martigues, Comte de Sain¬<lb/>cte Fyor, auec ſes troupes, Meſsieurs<lb/>de Chauigny &amp; la Vallette, &amp; plu¬<lb/>ſieurs autres Capitaines, tant de che¬<lb/>ual que de pied,</orig><reg>Duc de Guise, Sieur de Martigues, Comte de Sainte Fyor, avec ses troupes, Messieurs de Chavigny et la Valette, et plusieurs autres Capitaines, tant de cheval que de pied,</reg></seg> <seg xml:id="discoursde00vill_s75"><orig>les Regiments des<lb/>Reiſtres, de Lantzgraue, le Comte de<lb/>Veſtãbourg, les deux Comtes Rhin¬<lb/>graue &amp; Baſſompierre, montans tou¬<lb/>tes ſes troupes enuiron deux mil che<lb break="no"/>uaux:</orig><reg resp="#relecture-claude">les Régiments des Reîtres, de Landgrave, le Comte de Vestambourg, les deux Comtes Rhingrave et Bassompierre, montant toutes ses troupes environ deux mille chevaux:</reg></seg> <seg xml:id="discoursde00vill_s76"><orig>Le Regiment de Suyſſes, con¬<lb/>duict par le Colonnel Cleri, qui de¬<lb/>uoit eſtre de quatre mil hommes,<lb/>mais reduits à deux, à cauſe du tra¬<lb/>uail.</orig><reg resp="#relecture-claude">Le Régiment de Suisses, conduit par le Colonel Cleri, qui devait être de quatre mille hommes, mais réduits à deux, à cause du travail.</reg></seg> <seg xml:id="discoursde00vill_s77"><orig>Deux Regiments de Harque¬<lb/>buziers pour les flanquer, &amp; l'Artil¬<lb/>lerie, pour-autãt que la plaine eſtoit<fw type="quiremarks"><lb/>belle</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/discoursde00vill$16/canvas"/><lb/>belle &amp; large, fut departie en deux:<lb/>à ſçauoir huict pieces à l'auant-gar¬<lb/>de, &amp; ſept à la Bataille.</orig><reg resp="#relecture-claude">Deux Régiments d'Arquebusiers pour les flanquer, et l'Artillerie, pour autant que la plaine était belle et large, fut départie en deux: à savoir huit pièces à l'avant-garde, et sept à la Bataille.</reg></seg> <seg xml:id="discoursde00vill_s78"><orig>Et manda au¬<lb/>dict Sieur Mareſchal de Coſſé, qui<lb/>tenoit le coſté gauche du Bataillon<lb/>des Suyſſes de la Bataille, de la faire<lb/>tirer vn peu plus ſur le gauche:</orig><reg>Et manda audit Sieur Maréchal de Cossé, qui tenait le côté gauche du Bataillon des Suisses de la Bataille, de la faire tirer un peu plus sur le gauche:</reg></seg> <seg xml:id="discoursde00vill_s79"><orig>Ce<lb/>qu'il executa promptement, enten¬<lb/>dant fort bien le païs, à cauſe que ce<lb/>eſt ſa patrie.</orig><reg>Ce qu'il exécuta promptement, entendant fort bien le pays, à cause que ce est sa patrie.</reg></seg> <seg xml:id="discoursde00vill_s80"><orig>Et ayant fort bien faict<lb/>guider mõdict Seigneur, pour trou¬<lb/>uer la ſource de ladicte riuiere, com¬<lb/>mencerent à marcher, tant l'Auant-<lb/>garde que la Bataille, droict aux Re¬<lb/>belles.</orig><reg>Et ayant fort bien fait guider mondit Seigneur, pour trouver la source de ladite rivière, commencèrent à marcher, tant l'Avant-garde que la Bataille, droit aux Rebelles.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s81"><orig><lb/>ET COMMANDA mondict Sei<lb break="no"/>gneur à Monſieur d'Aumalle de me¬<lb/>ner les Reiſtres du Marquis de Ba<lb break="no"/>den, qui eſtoient à ſa main droicte,<lb/>&amp; ſa perſonne, auec ſes troupes,</orig><reg resp="#relecture-claude">ET COMMANDA mondit Seigneur à Monsieur d'Aumalle de mener les Reîtres du Marquis de Baden, qui étaient à sa main droite, et sa personne, avec ses troupes,</reg></seg> <seg xml:id="discoursde00vill_s82"><orig>en¬<lb/>tre ledict Marquis &amp; le Regiment<lb/>de Suyſſes, conduict par le Colon¬<lb/>nel Phiffer, flanqué de deux Regi¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/discoursde00vill$17/canvas"/><lb/>ments de Harquebuziers: ledict Ma¬<lb/>reſchal de Coſſé ſur la main gauche,</orig><reg resp="#relecture-claude">entre ledit Marquis et le Régiment de Suisses, conduit par le Colonel Phiffer, flanqué de deux Régiments d'Arquebusiers: ledit Maréchal de Cossé sur la main gauche,</reg></seg><seg xml:id="discoursde00vill_s83"><orig><lb/>comme dit eſt, &amp; le Comte de Manſ¬<lb/>felt, auec ſept Cornettes, ledict Sieur<lb/>de Byron ſur le derriere au coſté<lb/>droict de mondict Seigneur, auec<lb/>les bandes des autres Mareſchaux du<lb/>Camp,</orig><reg resp="#relecture-claude">comme dit est, et le Comte de Mansfeld, avec sept Cornettes, ledit Sieur de Biron sur le derrière au côté droit de mondit Seigneur, avec les bandes des autres Maréchaux du Camp,</reg></seg> <seg xml:id="discoursde00vill_s84"><orig>pour r'allier: &amp; marcha l'A¬<lb/>uant-garde ſur la droicte, &amp; la Ba¬<lb/>taille ſur la gauche: ladicte Auant-<lb/>garde vn peu plus auant approchãt<lb/>les Rebelles.</orig><reg>pour rallier: et marcha l'Avant-garde sur la droite, et la Bataille sur la gauche: ladite Avant-garde un peu plus avant approchant les Rebelles.</reg></seg> <seg xml:id="discoursde00vill_s85"><orig>Leur Artillerie com¬<lb/>mença à tirer la premiere, qui don¬<lb/>noit dans les Eſcadrons, tant de che¬<lb/>ual que de pied.</orig><reg>Leur Artillerie commença à tirer la première, qui donnait dans les Escadrons, tant de cheval que de pied.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s86"><orig><lb/>ET DEPARTOIENT leſdicts Re¬<lb/>belles toutes leurs forces en deux.</orig><reg resp="#relecture-claude">ET DÉPARTAIENT lesdits Rebelles toutes leurs forces en deux.</reg></seg><seg xml:id="discoursde00vill_s87"><orig><lb/>Leurs Regiments de Lanſquenets a¬<lb/>uec des troupes de Reiſtres, &amp; des<lb/>gens de cheual François: flanqué le¬<lb/>dict Regiment de groſſes troupes de<lb/>Harquebuziers à leur flanc,</orig><reg resp="#relecture-claude">Leurs Régiments de Lansquenets avec des troupes de Reîtres, et des gens de cheval Français: flanqué ledit Régiment de grosses troupes d'Arquebusiers à leur flanc,</reg></seg> <seg xml:id="discoursde00vill_s88"><orig>au coſté,<lb/>à l'oppoſite de la Bataille, ſe trouua<fw type="quiremarks"><lb/>quatre</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/discoursde00vill$18/canvas"/><lb/>quatre gros hoſtz de gens de cheual,<lb/>tant Reiſtres que François, flanqué<lb/>chacun de grande quantité de Har¬<lb/>quebuzerie.</orig><reg resp="#relecture-claude">au côté, à l'opposite de la Bataille, se trouva quatre gros osts de gens de cheval, tant Reîtres que Français, flanqué chacun de grande quantité d'Arquebuserie.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s89">
+            <orig><lb/>ET LADICTE Armée des rebel¬<lb/>les tint ferme en ſa place, ſans bou¬<lb/>ger, attendant que mondit Seigneur<lb/>marchaſt, qui temporiſa aſſez long<lb/>temps, à cauſe d'vn petit vallon qui<lb/>eſtoit entre-deulx.</orig>
+            <reg>ET LADITE Armée des rebelles tint ferme en sa place, sans bouger, attendant que mondit Seigneur marchât, qui temporisa assez longtemps, à cause d'un petit vallon qui était entre-deux.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s90"><orig><lb/>EN FIN mondict Seigneur ayant<lb/>encores enuoyé ledict Sieur de Ta¬<lb/>uannes recongnoiſtre quand il ſe¬<lb/>roit temps d'aller à la charge, luy<lb/>rapporta que c'eſtoit trop tempori¬<lb/>ſé,</orig><reg resp="#relecture-claude">ENFIN mondit Seigneur ayant encore envoyé ledit Sieur de Tavannes reconnaître quand il serait temps d'aller à la charge, lui rapporta que c'était trop temporisé,</reg></seg> <seg xml:id="discoursde00vill_s91"><orig>&amp; qu'il failloit donner, d'autant<lb/>que leur Artillerie endommageoit,<lb/>&amp; la noſtre, à cauſe du lieu, faiſoit<lb/>peu de mal aux leurs:</orig><reg>et qu'il fallait donner, d'autant que leur Artillerie endommageait, et la nôtre, à cause du lieu, faisait peu de mal aux leurs:</reg></seg> <seg xml:id="discoursde00vill_s92"><orig>Que le iour ſe<lb/>paſſoit, qui pourroit empeſcher d'a¬<lb/>uoir la victoire entiere.</orig><reg>Que le jour se passait, qui pourrait empêcher d'avoir la victoire entière.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s93">
+            <orig><lb/>ALORS mondict Seigneur com¬<lb/>manda expreſſement à Monſieur de<fw type="quiremarks"><lb/>B iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/discoursde00vill$19/canvas"/><lb/>Montpenſier qu'il allaſt reſolument<lb/>à la charge, &amp; que de ſa part il s'y en<lb/>alloit.</orig>
+            <reg>ALORS mondit Seigneur commanda expressément à Monsieur de Montpensier qu'il allât résolument à la charge, et que de sa part il s'y en allait.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s94"><orig><lb/>LEDICT Sieur de Montpenſier<lb/>tenant fort bien l'ordre deſigné, le<lb/>Bataillon de Suyſſes dudict Clery,<lb/>donna à celuy des Lanſquenets ſi vi¬<lb/>uement, que combien que celuy des<lb/>Lanſquenets fuſt en trop plus grãd<lb/>nombre, &amp; le front beaucoup plus<lb/>large:</orig><reg>LEDIT Sieur de Montpensier tenant fort bien l'ordre désigné, le Bataillon de Suisses dudit Clery, donna à celui des Lansquenets si vivement, que combien que celui des Lansquenets fût en trop plus grand nombre, et le front beaucoup plus large:</reg></seg> <seg xml:id="discoursde00vill_s95"><orig>Neantmoins, les Suyſſes les ren<lb break="no"/>uerſerent tous à l'inſtant.</orig><reg resp="#relecture-claude">Néanmoins, les Suisses les renversèrent tous à l'instant.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s96"><orig><lb/>LEDICT Sieur de Montpenſier<lb/>eſtant ſur la main droicte deſdicts<lb/>Suyſſes, feit mettre pour la premiere<lb/>charge, &amp; deuant luy le Sieur de<lb/>Martigues, &amp; plus auant encores vne<lb/>troupe de gens de cheual, enfans per<lb break="no"/>duz.</orig><reg>LEDIT Sieur de Montpensier étant sur la main droite desdits Suisses, fit mettre pour la première charge, et devant lui le Sieur de Martigues, et plus avant encore une troupe de gens de cheval, enfants perdus.</reg></seg> <seg xml:id="discoursde00vill_s97"><orig>Monſieur le Prince Daulphin,<lb/>acompagné du Sieur de Chauigny,<lb/>eſtant ledict Comte de Saincte Fyor<lb/>à ſa main droicte, le ſouſtenoient.</orig><reg resp="#relecture-claude">Monsieur le Prince Dauphin, accompagné du Sieur de Chavigny, étant ledit Comte de Sainte Fyor à sa main droite, le soutenaient.</reg></seg><seg xml:id="discoursde00vill_s98"><orig><lb/>Ledict Sieur de Montpenſier ſou¬<fw type="quiremarks"><lb/>ſtenoit</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/discoursde00vill$20/canvas"/><lb/>ſtenoit toutes ſes troupes là, ayant à<lb/>coſté de luy les ſuſdicts deux mil<lb/>Reiſtres.</orig><reg>Ledit Sieur de Montpensier soutenait toutes ses troupes là, ayant à côté de lui les susdits deux mille Reîtres.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s99"><orig><lb/>LES SIEVRS de Guyſe &amp; la Val¬<lb/>lette, du coſté gauche des Suyſſes:</orig><reg>LES SIEURS de Guise et la Valette, du côté gauche des Suisses:</reg></seg><seg xml:id="discoursde00vill_s100"><orig><lb/>Tout cela alla à la charge.</orig><reg>Tout cela alla à la charge.</reg></seg> <seg xml:id="discoursde00vill_s101"><orig>Ils furent<lb/>toſt recueilliz par les Rebelles, tant<lb/>Reiſtres que François:</orig><reg>Ils furent tôt recueillis par les Rebelles, tant Reîtres que Français:</reg></seg> <seg xml:id="discoursde00vill_s102"><orig>Mais en fin<lb/>fut renuerſée toute leur Auant-gar¬<lb/>de, tournans les pieds contre-mont,<lb/>&amp; mis en fuyte du coſté de la Batail¬<lb/>le:</orig><reg resp="#relecture-claude">Mais enfin fut renversée toute leur Avant-garde, tournant les pieds contremont, et mis en fuite du côté de la Bataille:</reg></seg> <seg xml:id="discoursde00vill_s103"><orig>Elle marcha tout d'vn front à deſ¬<lb/>couuert de leur Artillerie, qui don¬<lb/>noit tant dans l'eſcadron de Mon¬<lb/>ſeigneur, que les autres.</orig><reg>Elle marcha tout d'un front à découvert de leur Artillerie, qui donnait tant dans l'escadron de Monseigneur, que les autres.</reg></seg> <seg xml:id="discoursde00vill_s104"><orig>Et appro¬<lb/>chans les Rebelles, le Marquis de Ba¬<lb/>den, conduict par Monſieur d'Au¬<lb/>malle, partant de la main droicte de<lb/>mondict Seigneur, ſe haſta vn peu<lb/>trop d'aller à la charge.</orig><reg resp="#relecture-claude">Et approchant les Rebelles, le Marquis de Baden, conduit par Monsieur d'Aumalle, partant de la main droite de mondit Seigneur, se hâta un peu trop d'aller à la charge.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s105"><orig><lb/>MONDICT Seigneur deſireux de<lb/>combatre, ſe haſta auſsi ſi fort, acom<lb break="no"/>pagné de Monſieur de Longueuille,<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/discoursde00vill$21/canvas"/><lb/>que les Suyſſes demourerent quel¬<lb/>que peu derriere.</orig><reg resp="#relecture-claude">MONDIT Seigneur désireux de combattre, se hâta aussi si fort, accompagné de Monsieur de Longueville, que les Suisses demeurèrent quelque peu derrière.</reg></seg> <seg xml:id="discoursde00vill_s106"><orig>Monſieur de Car¬<lb/>nauallet, qui auoit charge de Cin¬<lb/>quante Gentilz-hommes, pour ſer¬<lb/>uir d'enfans perduz deuant Monſei¬<lb/>gneur, s'y trouua.</orig><reg>Monsieur de Carnavalet, qui avait charge de Cinquante Gentilshommes, pour servir d'enfants perdus devant Monseigneur, s'y trouva.</reg></seg></p>
+        <p><seg xml:id="discoursde00vill_s107"><orig><lb/>ET APPROCHANT mondict Sei¬<lb/>gneur des Rebelles qui eſtoient en<lb/>gros nombre deuant luy, vindrent<lb/>tout d'vn fais Harquebuziers, Rei¬<lb/>ſtres &amp; gens de cheual François, à la<lb/>charge ſur luy, lequel fut porté par<lb/>terre, Il y eut gros combat &amp; dur:</orig><reg resp="#relecture-claude">ET APPROCHANT mondit Seigneur des Rebelles qui étaient en gros nombre devant lui, vinrent tout d'un faix Arquebusiers, Reîtres et gens de cheval Français, à la charge sur lui, lequel fut porté par terre, Il y eut gros combat et dur:</reg></seg> <seg xml:id="discoursde00vill_s108"><orig>Et<lb/>furent esbranlez bien fort toutes les<lb/>troupes.</orig><reg resp="#relecture-claude">Et furent ébranlés bien fort toutes les troupes.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s109">
+            <orig><lb/>NEANT-MOINS leſdicts Rebel¬<lb/>les ſe retirerent à cinquante pas de là<lb/>ou ils feirent teſte, &amp; ſe r'allioient<lb/>pour faire encores vne charge, qui à<lb/>dire la verité, euſt peu porter grand<lb/>dommage, eſtant les forces de mon¬<lb/>dict Seigneur fort eſcartées.</orig>
+            <reg resp="#relecture-claude">NÉANMOINS lesdits Rebelles se retirèrent à cinquante pas de là où ils firent tête, et se ralliaient pour faire encore une charge, qui à dire la vérité, eût pu porter grand dommage, étant les forces de mondit Seigneur fort écartées.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s110"><orig><lb/>QVOY voyant ledict Sieur de<fw type="quiremarks"><lb/>Tauannes,</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/discoursde00vill$22/canvas"/><lb/>Tauannes, courut aux Suyſſes, &amp; les<lb/>feit mettre au trot, pour venit à la<lb/>charge:</orig><reg resp="#relecture-claude">QUOI voyant ledit Sieur de Tavannes, courut aux Suisses, et les fit mettre au trot, pour venir à la charge:</reg></seg> <seg xml:id="discoursde00vill_s111"><orig>Marchant en teſte, le Sieur<lb/>de Meru, general d'iceux, qui feit te¬<lb/>nir bride auſdicts Rebelles:</orig><reg>Marchant en tête, le Sieur de Méru, général d'iceux, qui fit tenir bride auxdits Rebelles:</reg></seg> <seg xml:id="discoursde00vill_s112"><orig>Ce pen¬<lb/>dant mondict Seigneur fut remonté<lb/>à l'ayde de Monſieur le Marquis de<lb/>Villars, &amp; autres Gentilz-hõmes, qui<lb/>ſe trouuerent là, &amp; ſe r'allierent à l'in<lb break="no"/>ſtant les autres troupes, qui n'auoient<lb/>point encores chargé.</orig><reg resp="#relecture-claude">Cependant mondit Seigneur fut remonté à l'aide de Monsieur le Marquis de Villars, et autres Gentilshommes, qui se trouvèrent là, et se rallièrent à l'instant les autres troupes, qui n'avaient point encore chargé.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s113">
+            <orig><lb/>ESTANS ſur le coſté droict des<lb/>Rebelles, tant Reiſtres que François,<lb/>vindrent charger ledict Mareſchal<lb/>de Coſſé, &amp; le Comte de Mansfelt,<lb/>eſtant ſur le coſté gauche des Suyſſes<lb/>leſquelz les ſouſtindrent fort bien,<lb/>&amp; y fut fort combatu, tant de lances,<lb/>que de piſtolles.</orig>
+            <reg>ÉTANT sur le côté droit des Rebelles, tant Reîtres que Français, vinrent charger ledit Maréchal de Cossé, et le Comte de Mansfeld, étant sur le côté gauche des Suisses lesquels les soutinrent fort bien, et y fut fort combattu, tant de lances, que de pistoles.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="discoursde00vill_s114">
+            <orig><lb/>EN FIN les Rebelles ſe retirerent<lb/>&amp; eſtant r'allié ledict Sieur Mareſ¬<lb/>chal, Comte de Mansfelt, &amp; Mon¬<lb/>ſeigneur de l'autre coſté des Suſſes.<fw type="quiremarks"><lb/>C ij</fw></orig>
+            <reg resp="#relecture-claude">ENFIN les Rebelles se retirèrent et étant rallié ledit Sieur Maréchal, Comte de Mansfeld, et Monseigneur de l'autre côté des Suisses.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/discoursde00vill$23/canvas"/>
+        <p>
+          <seg xml:id="discoursde00vill_s115">
+            <orig><lb/>TOVT cela retourna à la charge,<lb/>laquelle les Rebelles ne peurent por¬<lb/>ter, encores que leur Artillerie tiraſt<lb/>de cent pas dedans les troupes de<lb/>mondict Seigneur, durant le com¬<lb/>bat, &amp; ſe meirent en fuyte: ayant eſté<lb/>le combat auſsi furieux que lon en<lb/>aye veu il y a cent ans.</orig>
+            <reg>TOUT cela retourna à la charge, laquelle les Rebelles ne purent porter, encore que leur Artillerie tirât de cent pas dedans les troupes de mondit Seigneur, durant le combat, et se mirent en fuite: ayant été le combat aussi furieux que l'on en ait vu il y a cent ans.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s116"><orig><lb/>MONSIEVR d'Aumalle de ſon<lb/>coſté, auec le Marquis de Baden, ſou¬<lb/>ſtint &amp; renuerſa tout ce qui vint à<lb/>luy.</orig><reg>MONSIEUR d'Aumalle de son côté, avec le Marquis de Baden, soutint et renversa tout ce qui vint à lui.</reg></seg> <seg xml:id="discoursde00vill_s117"><orig>Ledict Sieur de Byron auec les<lb/>troupes des Mareſchaux de Camp,<lb/>qui eſtoit ordonné pour r'allier les<lb/>troupes (cõme dict eſt) ſe vint mettre<lb/>aupres des Suyſſes,</orig><reg resp="#relecture-claude">Ledit Sieur de Biron avec les troupes des Maréchaux de Camp, qui était ordonné pour rallier les troupes (comme dit est) se vint mettre auprès des Suisses,</reg></seg> <seg xml:id="discoursde00vill_s118"><orig>durant que lon<lb/>remontoit Monſeigneur, Et de là al¬<lb/>la charger vne troupe de harquebu¬<lb/>ziers, deſquelz leſdicts Suyſſes eurẽt<lb/>bon marché apres: &amp; puis ſe meit à la<lb/>chaſſe,</orig><reg resp="#relecture-claude">durant que l'on remontait Monseigneur, Et de là alla charger une troupe d'arquebusiers, desquels lesdits Suisses eurent bon marché après: et puis se mit à la chasse,</reg></seg> <seg xml:id="discoursde00vill_s119"><orig>comme auſsi feit Monſieur<lb/>d'Aumalle, le Sieur de Thoré, &amp; plu¬<lb/>fieurs autres, qui chaſſerẽt bien trois<fw type="quiremarks"><lb/>lieuës</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/discoursde00vill$24/canvas"/><lb/>lieuës loing.</orig><reg resp="#relecture-claude">comme aussi fit Monsieur d'Aumalle, le Sieur de Thoré, et plusieurs autres, qui chassèrent bien trois lieues loin.</reg></seg></p>
+        <p>
+          <seg xml:id="discoursde00vill_s120">
+            <orig><lb/>IL Y EST demouré plus de dix<lb/>mil hommes des leur ſur la place,<lb/>Tous les chariotz &amp; bagaige des Rei¬<lb/>ſtres, Vnze pieces d'Artillerie, dont il<lb/>y a cinq Canons, deux longues, &amp; le<lb/>reſte des pieces de Campaigne.</orig>
+            <reg>IL Y EST demeuré plus de dix mille hommes des leurs sur la place, Tous les chariots et bagage des Reîtres, Onze pièces d'Artillerie, dont il y a cinq Canons, deux longues, et le reste des pièces de Campagne.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="discoursde00vill_s121">
+            <orig><lb/>TOVTE l'Armée deſdicts Rebel¬<lb/>les eſtoit habillée de blanc, d'autant<lb/>que leurs Reiſtres auoient prins des<lb/>chemiſes blanches: &amp; tous leurs gens<lb/>de pied, s'eſtans determinez, reſoluz<lb/>&amp; promis de mourir tous, ou de vain<lb break="no"/>cre.</orig>
+            <reg resp="#relecture-claude">TOUTE l'Armée desdits Rebelles était habillée de blanc, d'autant que leurs Reîtres avaient pris des chemises blanches: et tous leurs gens de pied, s'étant déterminés, résolus et promis de mourir tous, ou de vaincre.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="discoursde00vill_s122">
+            <orig><lb/>IL NE ſe peut dire qu'en ceſte ba¬<lb/>taille tout n'ayt combatu, ſ'il a vou¬<lb/>lu, depuis le plus petit, iuſques au<lb/>plus grand, Car eſtant la Campaigne<lb/>belle &amp; grãde, tout s'aborda preſque<lb/>d'vn front.</orig>
+            <reg>IL NE se peut dire qu'en cette bataille tout n'ait combattu, s'il a voulu, depuis le plus petit, jusques au plus grand, Car étant la Campagne belle et grande, tout s'aborda presque d'un front.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="discoursde00vill_s123"><orig><lb/>LA NATION Françoiſe a eſſayé à<lb/>ce coup leurs Reiſtres, de façon que<lb/>ilz ne les ont en tel eſtime qu'ilz a¬<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/discoursde00vill$25/canvas"/><lb/>uoient.</orig><reg>LA NATION Française a essayé à ce coup leurs Reîtres, de façon que ils ne les ont en tel estime qu'ils avaient.</reg></seg> <seg xml:id="discoursde00vill_s124"><orig>Mondict Seigneur ſuyuit la<lb/>victoire auec l'Armée, pres de deux<lb/>lieües, &amp; ſe logea ou la nuict le print<lb/>à S. Seuerou ſus ladicte Riuiere de¬<lb/>Thoué.</orig><reg resp="#relecture-claude">Mondit Seigneur suivit la victoire avec l'Armée, près de deux lieues, et se logea où la nuit le prit à S. Severou sus ladite Rivière de Thouet.</reg></seg> <seg xml:id="discoursde00vill_s125"><orig>Auſsi toſt qu'il fut deſcen¬<lb/>du de cheual, il remercia noſtre Sei¬<lb/>gneur, de la grace qu'il luy auoit fai¬<lb/>cte, d'auoir faict obtenir vne ſi heu¬<lb/>reuſe &amp; ſignallée Victoire au Roy,<lb/>ſur ſes Rebelles:</orig><reg resp="#relecture-claude">Aussitôt qu'il fut descendu de cheval, il remercia notre Seigneur, de la grâce qu'il lui avait faite, d'avoir fait obtenir une si heureuse et signalée Victoire au Roi, sur ses Rebelles:</reg></seg> <seg xml:id="discoursde00vill_s126"><orig>Puis depeſcha mon¬<lb/>ſieur le Conte de Retz vers ſa Majeſté<lb/>pour l'en aduertir, Lon a opinion<lb/>qu'il y eſt mort bien trois cens hom¬<lb/>mes de noſtre coſté, &amp; entre autres, le<lb/>Conte Dishty, &amp; le Conte Santelle<lb/>Italien.</orig><reg resp="#relecture-claude">Puis dépêcha monsieur le Comte de Retz vers sa Majesté pour l'en avertir, L'on a opinion qu'il y est mort bien trois cents hommes de notre côté, et entre autres, le Comte Dishty, et le Comte Santelle Italien.</reg></seg> <seg xml:id="discoursde00vill_s127"><orig>Faict à Heruaulx, le qua¬<lb/>triéme iour d'Octobre, mil cinq cens<lb/>ſoixante-neuf.</orig><reg resp="#relecture-claude">Fait à Airvault, le quatrième jour d'Octobre, mil cinq cent soixante-neuf.</reg></seg></p>
+        <signed>
+          <seg xml:id="discoursde00vill_s128">
+            <orig><lb/>Signé<lb/>DE NEVFVILLE.</orig>
+            <reg>Signé DE NEUFVILLE.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/discoursde00vill$26/canvas"/>
+        <head>
+          <seg xml:id="discoursde00vill_s129">
+            <orig><lb/>LES REGIMENTS QVI<lb/>ont eſté deffaicts des Huguenotz,<lb/>tant de leur Bataille que de l'A¬<lb/>uant-garde.</orig>
+            <reg resp="#relecture-claude">LES RÉGIMENTS QUI ont été défaits des Huguenots, tant de leur Bataille que de l'Avant-garde.</reg>
+          </seg>
+        </head>
+        <list>
+          <item>
+            <seg xml:id="discoursde00vill_s130">
+              <orig><lb/>Celuy de Piles.</orig>
+              <reg>Celui de Piles.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s131">
+              <orig><lb/>Celuy de Rouuray.</orig>
+              <reg>Celui de Rouvray.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s132">
+              <orig><lb/>Celuy de Briquemault.</orig>
+              <reg>Celui de Briquemault.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s133">
+              <orig><lb/>Celuy de Mauuent.</orig>
+              <reg resp="#relecture-claude">Celui de Mauvent.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s134">
+              <orig><lb/>De Miſcabael.</orig>
+              <reg>De Miscabael.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s135">
+              <orig><lb/>De Montbrun.</orig>
+              <reg>De Montbrun.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s136">
+              <orig><lb/>De Beaudiſne,</orig>
+              <reg>De Beaudisne,</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s137">
+              <orig><lb/>D'Ambres.</orig>
+              <reg>D'Ambres.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s138">
+              <orig><lb/>Du Tallard de Daulphiné.</orig>
+              <reg>Du Tallard de Dauphiné.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s139">
+              <orig><lb/>De Verye de Daulphiné.</orig>
+              <reg>De Verye de Dauphiné.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s140">
+              <orig><lb/>Et tous les Lanſquenets, &amp; leur Colonnel<lb/>tué.</orig>
+              <reg>Et tous les Lansquenets, et leur Colonel tué.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s141">
+              <orig><lb/>Et leur Artillerie gaignée.</orig>
+              <reg>Et leur Artillerie gagnée.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s142">
+              <orig><lb/>Et grand nombre de priſonniers.</orig>
+              <reg>Et grand nombre de prisonniers.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s143">
+              <orig><lb/>Entre autres le Seigneur d'Acier &amp; de la<lb/>Noüe.</orig>
+              <reg>Entre autres le Seigneur d'Acier et de la Noue.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s144">
+              <orig><lb/>Le Seigneur de Pigefuer le vieil, mort.</orig>
+              <reg>Le Seigneur de Pigefuer le vieil, mort.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s145">
+              <orig><lb/>La Loue, mort.</orig>
+              <reg>La Loue, mort.</reg>
+            </seg>
+          </item>
+        </list>
+        <p rend="styled">
+          <seg xml:id="discoursde00vill_s146">
+            <orig><lb/>La Bataille à eſté donnée en la plaine de Sainct Chartre<lb/>&amp; Mare, entre Mont-coutour &amp; Heruaulx.</orig>
+            <reg resp="#relecture-claude">La Bataille a été donnée en la plaine de Saint-Chartres et Mare, entre Moncontour et Airvault.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursde00vill%2Fdiscoursde00vill_jp2.zip%2Fdiscoursde00vill_jp2%2Fdiscoursde00vill_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/discoursde00vill$27/canvas"/>
+        <head>
+          <seg xml:id="discoursde00vill_s147">
+            <orig><lb/>LE NOMBRE DES MORTS<lb/>&amp; bleſſez du party du Roy.</orig>
+            <reg>LE NOMBRE DES MORTS et blessés du parti du Roi.</reg>
+          </seg>
+        </head>
+        <list>
+          <item>
+            <seg xml:id="discoursde00vill_s148">
+              <orig><lb/>Le Marquis de Bade, fort bleſſé.</orig>
+              <reg>Le Marquis de Bade, fort blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s149">
+              <orig><lb/>Le Seigneur de Blaru, Enſeigne du Comte de<lb/>Rochefort, mort.</orig>
+              <reg>Le Seigneur de Blaru, Enseigne du Comte de Rochefort, mort.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s150">
+              <orig><lb/>Pluſieurs Soldats, tant de cheual que de pied,<lb/>bleſſez que morts, de trois à quatre cents.</orig>
+              <reg>Plusieurs Soldats, tant de cheval que de pied, blessés que morts, de trois à quatre cents.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s151">
+              <orig><lb/>Monſieur de Guiſe, bleſſé à la iambe.</orig>
+              <reg>Monsieur de Guise, blessé à la jambe.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s152">
+              <orig><lb/>Monſieur le Prince Daulphin, à deux coups de<lb/>Harquebuzades dans ſon corps de cuiraſſe,<lb/>ſans luy faire mal.</orig>
+              <reg resp="#relecture-claude">Monsieur le Prince Dauphin, a deux coups d'Arquebusades dans son corps de cuirasse, sans lui faire mal.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s153">
+              <orig><lb/>Le Seigneur de Mailly, Gouuerneur de Mon¬<lb/>treul, bleſſé,</orig>
+              <reg resp="#relecture-claude">Le Seigneur de Mailly, Gouverneur de Montreuil, blessé,</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s154">
+              <orig><lb/>Le Seigneur de Taillemay de Bourgongne, Ca¬<lb/>pitaine de Genſ-d'armes, bleſſé.</orig>
+              <reg>Le Seigneur de Taillemay de Bourgogne, Capitaine de Gens d'armes, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s155">
+              <orig><lb/>Le Seigneur de Racquam, Guidon de Mõſieur<lb/>de Montpenſier, bleſſé.</orig>
+              <reg>Le Seigneur de Racquam, Guidon de Monsieur de Montpensier, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s156">
+              <orig><lb/>Le Seigneur de Larchan, Guidon du Baron de<lb/>Neuf-bourg, bleſſé.</orig>
+              <reg>Le Seigneur de Larchan, Guidon du Baron de Neubourg, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s157">
+              <orig><lb/>Le Seigneur de Mailly Benehart, Lieutenant de<lb/>Liuerolles, bleſſé.</orig>
+              <reg>Le Seigneur de Mailly Benehart, Lieutenant de Liverolles, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s158">
+              <orig><lb/>Le Baron de Seucag, Guidon de Monſieur de<lb/>Guiſe, bleſſé.</orig>
+              <reg>Le Baron de Seucag, Guidon de Monsieur de Guise, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s159">
+              <orig><lb/>Le Seigneur de Bourbonne, bleſſé.</orig>
+              <reg>Le Seigneur de Bourbonne, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s160">
+              <orig><lb/>Le Seigneur de Vatan, bleſſé.</orig>
+              <reg>Le Seigneur de Vatan, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s161">
+              <orig><lb/>Le Seigneur de Veſigny, bleſſé.</orig>
+              <reg>Le Seigneur de Vesigny, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s162">
+              <orig><lb/>Le Seigneur de Murat,</orig>
+              <reg>Le Seigneur de Murat,</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s163">
+              <orig><lb/>Le Capitaine Charon, tous deux de la ſuitte de<lb/>Monſeigneur de Montpenſier.</orig>
+              <reg>Le Capitaine Charon, tous deux de la suite de Monseigneur de Montpensier.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s164">
+              <orig><lb/>Le Baron de Dauſe, bleſſé.</orig>
+              <reg>Le Baron de Dause, blessé.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursde00vill_s165">
+              <orig><lb/>Le Capitaine Regis, Mareſchal des Logis de la<lb/>Batereſſe, bleſſé.</orig>
+              <reg>Le Capitaine Regis, Maréchal des Logis de la Bateresse, blessé.</reg>
+            </seg>
+          </item>
+        </list>
+        <dateline><seg xml:id="discoursde00vill_s166"><orig><lb/>M. D. LX.</orig><reg>M. D. LX.</reg></seg> <seg xml:id="discoursde00vill_s167"><orig>IX.</orig><reg>IX.</reg></seg></dateline>
+      </div>
+    </body>
+  </text>
+</TEI>

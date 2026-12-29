@@ -1,0 +1,390 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Declaration faicte par le Roy svr l'edict de l'abbreuiation des proces. Publié en la Court de Parlement à Rouen, le xx. iour du mois d'A uril apres pasques. 1564.</title>
+        <author>
+          <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+        </author>
+        <author>
+          <orgName>France. Parlement (Normandie)</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="32">32 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0165</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+          </author>
+          <author>
+            <orgName>France. Parlement (Normandie)</orgName>
+          </author>
+          <title>Declaration faicte par le Roy svr l'edict de l'abbreuiation des proces. Publié en la Court de Parlement à Rouen, le xx. iour du mois d'A uril apres pasques. 1564.</title>
+          <pubPlace ref="https://www.geonames.org/2982652">Rouen</pubPlace>
+          <publisher>Chez Martin le Mesgissier libraire</publisher>
+          <date when="1564">1564</date>
+          <extent>[24] p. 16 cm.</extent>
+          <idno type="OCLC">61290714</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1564fr</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">declarationfaict00fran</idno>
+                <idno type="ARK">ark:/13960/t3cz8mc1k</idno>
+                <ref target="https://archive.org/details/declarationfaict00fran">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/declarationfaict00fran/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-15">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-15">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-15">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0165</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$1/canvas"/>
+        <note type="handwritten"><lb/>K</note>
+        <note type="handwritten"><lb/>c. gst</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$3/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$4/canvas"/>
+          <ab>
+            <seg xml:id="declarationfaict00fran_s1">
+              <orig><lb/>Declatation fai¬<lb/>CTE PAR LE ROY SVR</orig>
+              <reg resp="#relecture-claude">Déclaration faiTE PAR LE ROI SUR</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s2">
+              <orig><lb/>L'EDICT DE L'ABBRE¬<lb/>uiation des proces.</orig>
+              <reg resp="#relecture-claude">L'ÉDIT DE L'ABRÉviation des procès.</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s3">
+              <orig><lb/>Publié en la Court de Parlement à Rouen,</orig>
+              <reg>Publié en la Cour de Parlement à Rouen,</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s4">
+              <orig><lb/>le xx. iour du mois d'Auril apres paſques.</orig>
+              <reg resp="#relecture-claude">le xx. jour du mois d'Avril après pâques.</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s5">
+              <orig><lb/>1564.</orig>
+              <reg>1564.</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s6">
+              <orig><lb/>A ROVEN.</orig>
+              <reg>À ROUEN.</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s7">
+              <orig><lb/>Chez Martin le Meſgiſsier libraire, &amp; Impri¬<lb/>meur du Roy, tenant ſa bouticque au hault</orig>
+              <reg resp="#relecture-claude">Chez Martin le Mesgissier libraire, et Imprimeur du Roi, tenant sa boutique au haut</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s8">
+              <orig><lb/>des degrez du Palais.</orig>
+              <reg>des degrés du Palais.</reg>
+            </seg>
+            <seg xml:id="declarationfaict00fran_s9">
+              <orig><lb/>M. D. LXIIII.</orig>
+              <reg>M. D. LXIIII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>X</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$5/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326</note>
+        <note type="handwritten"><lb/>1564 fr</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$6/canvas"/>
+        <note type="handwritten"><lb/>48-1127</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationfaict00fran_s10">
+            <orig><lb/>DECLARATION FAI¬<lb/>CTE PAR LE ROY SVR<lb/>l'Edict de l'abbreuiation<lb/>des proces.</orig>
+            <reg>DÉCLARATION FAITE PAR LE ROI SUR l'Édit de l'abréviation des procès.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="declarationfaict00fran_s11">
+            <orig><lb/><hi rend="drop-capital">C</hi>HARLES par<lb/>la grace de Dieu<lb/>Roy de France, A<lb/>tous ceux qui ces<lb/>preſentes lettres<lb/>verront, Salut.</orig>
+            <reg>CHARLES par la grâce de Dieu Roi de France, À tous ceux qui ces présentes lettres verront, Salut.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="declarationfaict00fran_s12"><orig><lb/>Sçauoir faiſons,<lb/>Que pour oſter les doubtes &amp; difficul<lb break="no"/>tez qui pourroyent interuenir ſur au¬<lb/>cuns articles contenus en l'Edict faict<lb/>ſur l'abbreuiation des proces au mois<lb/>de Nouembre dernier,</orig><reg resp="#relecture-claude">Savoir faisons, Que pour ôter les doutes et difficultés qui pourraient intervenir sur aucuns articles contenus en l'Édit fait sur l'abréviation des procès au mois de Novembre dernier,</reg></seg> <seg xml:id="declarationfaict00fran_s13"><orig>Et pour facilli¬<lb/>ter la perception des ſommes que par<lb/>iceluy Edict nous auons ordõné eſtre<lb/>conſignees &amp; leuees ſur ceux qui plai¬<lb/>deront:</orig><reg resp="#relecture-claude">Et pour faciliter la perception des sommes que par icelui Édit nous avons ordonné être consignées et levées sur ceux qui plaideront:</reg></seg> <seg xml:id="declarationfaict00fran_s14"><orig>Auons par le Conſeil de noſtre<fw type="quiremarks"><lb/>A.ii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$7/canvas"/><lb/>treshonoree Dame &amp; mere, des Prin¬<lb/>ces &amp; Seigneurs qui ſont lez nous, dict<lb/>declaré, voulu &amp; ordonné, diſons, de¬<lb/>clarons, voulons &amp; ordonnons ce qui<lb/>ſ'enſuit:</orig><reg>Avons par le Conseil de notre très honorée Dame et mère, des Princes et Seigneurs qui sont lès nous, dit déclaré, voulu et ordonné, disons, déclarons, voulons et ordonnons ce qui s'ensuit:</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s15"><orig><lb/>PREMIEREMENT,<lb/>Que noſtredict Edict ait lieu &amp; ſor¬<lb/>te effect:</orig><reg>PREMIÈREMENT, Que notredit Édit ait lieu et sorte effet:</reg></seg> <seg xml:id="declarationfaict00fran_s16"><orig>Sçauoir en noſtre Cour de<lb/>Parlement, Ville, Preuoſté, &amp; Viconté<lb/>de Paris des le treizieme iour de Decẽ¬<lb/>bre dernier qu'il fut leu &amp; publié en<lb/>icelle Cour.</orig><reg resp="#relecture-claude">Savoir en notre Cour de Parlement, Ville, Prévôté, et Vicomté de Paris dès le treizième jour de Décembre dernier qu'il fut lu et publié en icelle Cour.</reg></seg> <seg xml:id="declarationfaict00fran_s17"><orig>Et pour le regard des au¬<lb/>tres Bailliages, Seneſchauſſées &amp; iuriſ¬<lb/>dictions Royalles, reſſortiſſans en ladi<lb break="no"/>cte Cour, du iour que ledict Edict au¬<lb/>ra eſté preſenté eſdicts ſieges Royaulx<lb/>Bailliages &amp; Seneſchauſſees.</orig><reg resp="#relecture-claude">Et pour le regard des autres Bailliages, Sénéchaussées et juridictions Royales, ressortissant en ladite Cour, du jour que ledit Édit aura été présenté èsdits sièges Royaux Bailliages et Sénéchaussées.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s18"><orig><lb/>Lequel Edict ordonnns auoir lieu<lb/>en toutes actions, proces &amp; inſtances<lb/>qui auroyent eſté auparauant ladicte<lb/>publication intentees, &amp; qui n'eſtoyẽt<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$8/canvas"/><lb/>conteſtees lors de ladicte publication<lb/>&amp; preſentation d'iceluy Edict.</orig><reg resp="#relecture-claude">Lequel Édit ordonnons avoir lieu en toutes actions, procès et instances qui auraient été auparavant ladite publication intentées, et qui n'étaient contestées lors de ladite publication et présentation d'icelui Édit.</reg></seg> <seg xml:id="declarationfaict00fran_s19"><orig>Et le<lb/>ſemblable voulons &amp; nous plaiſt eſtre<lb/>faict &amp; gardé par tous les reſſorts &amp; iu<lb break="no"/>riſdictions reſpectiuement de toutes<lb/>nos autres Cours ſouueraines.</orig><reg>Et le semblable voulons et nous plaît être fait et gardé par tous les ressorts et juridictions respectivement de toutes nos autres Cours souveraines.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s20"><orig><lb/>Et pource que par noſtredict Edict<lb/>eſt faicte mention des actions mixtes,<lb/>Nous auons entendu &amp; entendons<lb/>ſoubs leſdits termes &amp; noms d'icelles,<lb/>eſtre compriſes les cauſes &amp; inſtances<lb/>des complainctes &amp; poſſeſſoires inten<lb break="no"/>tees par deuant nos Iuges Royaulx,</orig><reg resp="#relecture-claude">Et pource que par notredit Édit est faite mention des actions mixtes, Nous avons entendu et entendons sous lesdits termes et noms d'icelles, être comprises les causes et instances des complaintes et possessoires intentées par devant nos Juges Royaux,</reg></seg><seg xml:id="declarationfaict00fran_s21"><orig><lb/>pour raiſon du poſſeſſoire de tous be¬<lb/>nefices &amp; de diſmes demãdees par per<lb break="no"/>ſonnes Eccleſiaſtiques, &amp; autres, de<lb/>quelque qualité qu'ils ſoyẽt:</orig><reg resp="#relecture-claude">pour raison du possessoire de tous bénéfices et de dîmes demandées par personnes Ecclésiastiques, et autres, de quelque qualité qu'ils soient:</reg></seg> <seg xml:id="declarationfaict00fran_s22"><orig>Et pareil¬<lb/>lemẽt des cauſes qui auront eſté ciuil¬<lb/>liſees, eſquelles les parties ſont receues<lb/>en proces ordinaire, &amp; ou les parties<lb/>auront pris concluſions ciuiles.<fw type="quiremarks"><lb/>A.iii.</fw></orig><reg resp="#relecture-claude">Et pareillement des causes qui auront été civilisées, esquelles les parties sont reçues en procès ordinaire, et où les parties auront pris conclusions civiles.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$9/canvas"/>
+        <p><seg xml:id="declarationfaict00fran_s23"><orig><lb/>Et à fin de ſçauoir au vray quelle<lb/>ſomme lon ſera tenu de conſigner à la<lb/>cõteſtation &amp; premiere cõtradiction,<lb/>Nous auons defendu à tous Huiſſiers,</orig><reg>Et afin de savoir au vrai quelle somme l'on sera tenu de consigner à la contestation et première contradiction, Nous avons défendu à tous Huissiers,</reg></seg><seg xml:id="declarationfaict00fran_s24"><orig><lb/>ſergens &amp; appariteurs, de faire aucuns<lb/>exploicts ou adiournemens qu'ils ne<lb/>ſoyent libellez, &amp; qu'il ne cõtiennent<lb/>les ſommes demandees, ſi c'eſt pour<lb/>ſommes certaines &amp; liquides: ou bien<lb/>eualuation &amp; eſtimation,</orig><reg resp="#relecture-claude">sergents et appariteurs, de faire aucuns exploits ou ajournements qu'ils ne soient libellés, et qu'ils ne contiennent les sommes demandées, si c'est pour sommes certaines et liquides: ou bien évaluation et estimation,</reg></seg> <seg xml:id="declarationfaict00fran_s25"><orig>ſi c'eſt en a¬<lb/>ctions reelles ou mixtes, comme dict<lb/>eſt, auec les demeurances des parties.</orig><reg resp="#relecture-claude">si c'est en actions réelles ou mixtes, comme dit est, avec les demeurances des parties.</reg></seg></p>
+        <p>
+          <seg xml:id="declarationfaict00fran_s26">
+            <orig><lb/>Et ou auſdictes actions reelles ou<lb/>mixtes n'y aura aucune eſtimation ou<lb/>eualluation, le demandeur ſera tenu<lb/>payer &amp; conſigner la ſomme de cent<lb/>ſols tournois.</orig>
+            <reg resp="#relecture-claude">Et où auxdites actions réelles ou mixtes n'y aura aucune estimation ou évaluation, le demandeur sera tenu payer et consigner la somme de cent sols tournois.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="declarationfaict00fran_s27"><orig><lb/>Et auſſi és cauſes &amp; matieres ciui¬<lb/>les, ou nos Procureurs, &amp; de noſtre<lb/>treshonoree Dame &amp; mere, ou de nos<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$10/canvas"/><lb/>treſchers Freres ſeront ſeuls parties: ils<lb/>ſerõt tenus d'exprimer &amp; declarer par<lb/>l'appoinctement de cõteſtation la val¬<lb/>leur des choſes dont ſera queſtion au<lb/>proces,</orig><reg resp="#relecture-claude">Et aussi ès causes et matières civiles, où nos Procureurs, et de notre très honorée Dame et mère, ou de nos très chers Frères seront seuls parties: ils seront tenus d'exprimer et déclarer par l'appointement de contestation la valeur des choses dont sera question au procès,</reg></seg> <seg xml:id="declarationfaict00fran_s28"><orig>à fin de cognoiſtre ce que ce¬<lb/>luy qui ſuccombera deura payer ſuy¬<lb/>uant noſtredict Edict, &amp; dont ſera de¬<lb/>liuré executoire contre les cõdamnez,<lb/>pour les contraindre au payement de<lb/>ce qui ſera deu,</orig><reg resp="#relecture-claude">afin de connaître ce que celui qui succombera devra payer suivant notredit Édit, et dont sera délivré exécutoire contre les condamnés, pour les contraindre au paiement de ce qui sera dû,</reg></seg> <seg xml:id="declarationfaict00fran_s29"><orig>&amp; par corps, ſuyuant<lb/>noſtredict Edict.</orig><reg>et par corps, suivant notredit Édit.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s30"><orig><lb/>Et pour donner reiglement aux<lb/>Cours &amp; Iuriſdictions, eſquelles les<lb/>appoinctemens ont accouſtumé eſtre<lb/>prins entre les procureurs des parties<lb/>ſans les enregiſtrer:</orig><reg>Et pour donner règlement aux Cours et Juridictions, esquelles les appointements ont accoutumé être pris entre les procureurs des parties sans les enregistrer:</reg></seg> <seg xml:id="declarationfaict00fran_s31"><orig>Nous auons voulu<lb/>&amp; ordonné, voulons &amp; ordõnons que<lb/>celuy des Clercs &amp; cõmis du greffier,<lb/>ou autre qui ſera commis &amp; deputé<lb/>par nous ou nos fermiers, pour enregi¬<lb/>ſtier &amp; parapher tous les appoincte¬<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$11/canvas"/><lb/>ments qui ſeront prins &amp; accordez<lb/>hors iugemens,</orig><reg resp="#relecture-claude">Nous avons voulu et ordonné, voulons et ordonnons que celui des Clercs et commis du greffier, ou autre qui sera commis et député par nous ou nos fermiers, pour enregistrer et parapher tous les appointements qui seront pris et accordés hors jugements,</reg></seg> <seg xml:id="declarationfaict00fran_s32"><orig>contenans contradi¬<lb/>ctions, denegations, defenſes con¬<lb/>teſtations, defaults, congez ou congez<lb/>deffaults portez par noſtredict Edict,<lb/>prendra vn brief d'iceulx cõtenant les<lb/>noms,</orig><reg resp="#relecture-claude">contenant contradictions, dénégations, défenses contestations, défauts, congés ou congés défauts portés par notredit Édit, prendra un bref d'iceux contenant les noms,</reg></seg> <seg xml:id="declarationfaict00fran_s33"><orig>ſurnoms &amp; demourances des<lb/>parties, &amp; ce dont eſt queſtion.</orig><reg>surnoms et demeurances des parties, et ce dont est question.</reg></seg> <seg xml:id="declarationfaict00fran_s34"><orig>Et ne<lb/>pourront les procureurs, ſur peine de<lb/>Cent liures pariſis d'amende, qui ſera<lb/>leuee ſur eulx en leur propre &amp; priué<lb/>nom, ſans depport &amp; de nullité des a¬<lb/>ctes,</orig><reg resp="#relecture-claude">Et ne pourront les procureurs, sur peine de Cent livres parisis d'amende, qui sera levée sur eux en leur propre et privé nom, sans déport et de nullité des actes,</reg></seg> <seg xml:id="declarationfaict00fran_s35"><orig>bailler l'vn à l'autre baillez ou ap¬<lb/>poinctemens, cõtenans cõtradiction<lb/>&amp; denegation en la demande qu'on a<lb/>accouſtumé vſer &amp; bailler, en quelque<lb/>ſorte que ce ſoit,</orig><reg resp="#relecture-claude">bailler l'un à l'autre baillés ou appointements, contenant contradiction et dénégation en la demande qu'on a accoutumé user et bailler, en quelque sorte que ce soit,</reg></seg> <seg xml:id="declarationfaict00fran_s36"><orig>qu'ils ne ſoyẽt ſignez<lb/>&amp; paraphez dudict Greffier ou com¬<lb/>mis:</orig><reg resp="#relecture-claude">qu'ils ne soient signés et paraphés dudit Greffier ou commis:</reg></seg> <seg xml:id="declarationfaict00fran_s37"><orig>Lequel ne pourra prendre aucun<lb/>ſallaire pour raiſon de ce.<fw type="quiremarks"><lb/>Et ſem¬</fw></orig><reg>Lequel ne pourra prendre aucun salaire pour raison de ce.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$12/canvas"/>
+        <p><seg xml:id="declarationfaict00fran_s38"><orig><lb/>Et ſemblablement auons faict inhi¬<lb/>bitions &amp; defences à tous les Greffiers<lb/>de ce Royaume, d'expedier aux par¬<lb/>ties, ou procureurs d'icelles les actes de<lb/>conteſtation &amp; contradiction, &amp; au¬<lb/>tres appoinctemens.</orig><reg>Et semblablement avons fait inhibitions et défenses à tous les Greffiers de ce Royaume, d'expédier aux parties, ou procureurs d'icelles les actes de contestation et contradiction, et autres appointements.</reg></seg> <seg xml:id="declarationfaict00fran_s39"><orig>Et auſdicts Pro¬<lb/>cureurs paſſer auãt en la cauſe, que au<lb/>preallable leſdicts droicts ne ſoyent<lb/>payez.</orig><reg>Et auxdits Procureurs passer avant en la cause, que au préalable lesdits droits ne soient payés.</reg></seg> <seg xml:id="declarationfaict00fran_s40"><orig>Et ce ſur les meſmes peines de<lb/>cent liures, comme dict eſt, &amp; de nulli<lb break="no"/>té deſdictes actes.</orig><reg resp="#relecture-claude">Et ce sur les mêmes peines de cent livres, comme dit est, et de nullité desdites actes.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s41"><orig><lb/>Et pour euiter aux frauldes &amp; abus<lb/>qui pourroyent eſtre commis par les<lb/>Procureurs, aduocats, Greffiers &amp; tous<lb/>autres practiciens indiferemmẽt, ſoit<lb/>en nos Cours de Parlement,</orig><reg resp="#relecture-claude">Et pour éviter aux fraudes et abus qui pourraient être commis par les Procureurs, avocats, Greffiers et tous autres praticiens indifféremment, soit en nos Cours de Parlement,</reg></seg> <seg xml:id="declarationfaict00fran_s42"><orig>grand<lb/>Conſeil, Generaulx des Aydes, Cham<lb break="no"/>bre de nos Comptes, Chaſtelet de Pa¬<lb/>ris, &amp; toutes autres iuriſdictions de no<lb break="no"/>ſtre Royaume:</orig><reg>grand Conseil, Généraux des Aides, Chambre de nos Comptes, Châtelet de Paris, et toutes autres juridictions de notre Royaume:</reg></seg> <seg xml:id="declarationfaict00fran_s43"><orig>Voulons, ordonnons<lb/>&amp; nous plaiſt, qu'ils ſoyent tenus exhi<fw type="quiremarks"><lb/>B i.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$13/canvas"/><lb/>ber, cõmuniquer &amp; repreſenter à noſ¬<lb/>dits fermiers, leurs receueurs, commis<lb/>&amp; deputez, leurs regiſtres,</orig><reg resp="#relecture-claude">Voulons, ordonnons et nous plaît, qu'ils soient tenus exhiber, communiquer et représenter à nosdits fermiers, leurs receveurs, commis et députés, leurs registres,</reg></seg> <seg xml:id="declarationfaict00fran_s44"><orig>prothecol¬<lb/>les, cedulles, douſſiers, &amp; aultres pa¬<lb/>piers, ou ils ont accouſtumé rediger<lb/>leurs expeditions, procedures, &amp; ap¬<lb/>poinctemens, toutesfois &amp; quãtes que<lb/>requis en ſeront: &amp; eulx purger par ſer<lb break="no"/>ment,</orig><reg resp="#relecture-claude">protocoles, cédules, dossiers, et autres papiers, où ils ont accoutumé rédiger leurs expéditions, procédures, et appointements, toutefois et quantes que requis en seront: et eux purger par serment,</reg></seg> <seg xml:id="declarationfaict00fran_s45"><orig>ſur peine de cent liures pariſis<lb/>d'amende pour la premiere fois, qui ſe<lb break="no"/>ra leuee ſans deport.</orig><reg resp="#relecture-claude">sur peine de cent livres parisis d'amende pour la première fois, qui sera levée sans déport.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s46"><orig><lb/>Voulons auſſi, que comme le de¬<lb/>mãdeur eſt tenu de payer nos droicts,<lb/>à ſçauoir ſix deniers tournois, ou vn<lb/>ſols pour liure, lors qu'il obtient ſentẽ¬<lb/>ce ou iugement par default &amp; contu¬<lb/>mace,</orig><reg>Voulons aussi, que comme le demandeur est tenu de payer nos droits, à savoir six deniers tournois, ou un sols pour livre, lorsqu'il obtient sentence ou jugement par défaut et contumace,</reg></seg> <seg xml:id="declarationfaict00fran_s47"><orig>le defendeur qui obtiendra con<lb break="no"/>gé contre le demandeur, &amp; par vertu<lb/>d'iceluy ſera abſouls des inſtances, fins<lb/>&amp; concluſions dudict demandeur:</orig><reg resp="#relecture-claude">le défendeur qui obtiendra congé contre le demandeur, et par vertu d'icelui sera absous des instances, fins et conclusions dudit demandeur:</reg></seg> <seg xml:id="declarationfaict00fran_s48"><orig>En<lb/>ce cas il ſoit tenu, ſuyuant noſtredict<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$14/canvas"/><lb/>Edict, de conſigner &amp; payer ſelon l'e¬<lb/>ualuation &amp; eſtimation qui ſe trouue¬<lb/>ra auoir eſté faicte par le demandeur: à<lb/>la charge de repeter cõtre ledict demã<lb break="no"/>deur ce qu'il aura payé, &amp; par corps.</orig><reg resp="#relecture-claude">En ce cas il soit tenu, suivant notredit Édit, de consigner et payer selon l'évaluation et estimation qui se trouvera avoir été faite par le demandeur: à la charge de répéter contre ledit demandeur ce qu'il aura payé, et par corps.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s49"><orig><lb/>Et combien qu'à l'article des appel¬<lb/>lations cõtenu en noſtredict Edict ne<lb/>ſoit faict expreſſe mention d'anticipa¬<lb/>tion ne deſertion:</orig><reg resp="#relecture-claude">Et combien qu'à l'article des appellations contenu en notredit Édit ne soit fait expresse mention d'anticipation ne désertion:</reg></seg> <seg xml:id="declarationfaict00fran_s50"><orig>Nous declarons a¬<lb/>uoir entendu, &amp; entendons qu'il ſoit<lb/>payé pareil droit pour icelles anticipa¬<lb/>tions &amp; deſertions par les anticipans<lb/>&amp; faiſans adiourner en deſertion, que<lb/>pour les appellations par les appelans.</orig><reg resp="#relecture-claude">Nous déclarons avoir entendu, et entendons qu'il soit payé pareil droit pour icelles anticipations et désertions par les anticipants et faisant ajourner en désertion, que pour les appellations par les appelants.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s51"><orig><lb/>Et pareillement auons defendu &amp;<lb/>defendõs auſdicts Procureurs d'expe¬<lb/>dier &amp; deliurer cy apres aucunes reque<lb break="no"/>ſtes ciuiles, qu'il ne leur apparoiſſe de<lb/>quictance du payement qui aura eſté<lb/>faict du droict à nous deu pour leſdi¬<fw type="quiremarks"><lb/>B ii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$15/canvas"/><lb/>ctes requeſtes ciuiles:</orig><reg resp="#relecture-claude">Et pareillement avons défendu et défendons auxdits Procureurs d'expédier et délivrer ci-après aucunes requêtes civiles, qu'il ne leur apparaisse de quittance du paiement qui aura été fait du droit à nous dû pour lesdites requêtes civiles:</reg></seg> <seg xml:id="declarationfaict00fran_s52"><orig>Et ou il ſ'en trou<lb break="no"/>uera auoir eſté autrement expediees<lb/>&amp; deliurees, En ce cas le Procureur qui<lb/>aura faict ladicte expedition ſera tenu<lb/>&amp; contrainct en ſon propre &amp; priué<lb/>nom,</orig><reg>Et où il s'en trouvera avoir été autrement expédiées et délivrées, En ce cas le Procureur qui aura fait ladite expédition sera tenu et contraint en son propre et privé nom,</reg></seg> <seg xml:id="declarationfaict00fran_s53"><orig>&amp; comme pour nos debtes &amp; af<lb break="no"/>faires payer ledict droict à nous deu<lb/>ſuyuant noſtredict Edict, à cauſe deſ¬<lb/>dictes requeſtes ciuiles:</orig><reg>et comme pour nos dettes et affaires payer ledit droit à nous dû suivant notredit Édit, à cause desdites requêtes civiles:</reg></seg> <seg xml:id="declarationfaict00fran_s54"><orig>Sauf à repeter<lb/>ſur les parties qui auront ſuccombé.</orig><reg>Sauf à répéter sur les parties qui auront succombé.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s55"><orig><lb/>Et pour le ſoulagement des parties<lb/>&amp; euiter frais, Nous voulons &amp; ordon<lb break="no"/>nons que le droict &amp; eſmolument que<lb/>nous auons ordonné eſtre payé pour<lb/>chaſcun default,</orig><reg>Et pour le soulagement des parties et éviter frais, Nous voulons et ordonnons que le droit et émolument que nous avons ordonné être payé pour chacun défaut,</reg></seg> <seg xml:id="declarationfaict00fran_s56"><orig>congé, ou congé de¬<lb/>fault ſur les deffaillans, qui eſt de cinq<lb/>ſols tournois par deuant nos Baillifs,<lb/>Preuoſts, Seneſchaulx &amp; Iuges Preſi¬<lb/>diaulx, &amp; de dix ſols tournois en noſ¬<lb/>dictes Cours ſouueraines:</orig><reg>congé, ou congé défaut sur les défaillants, qui est de cinq sols tournois par devant nos Baillis, Prévôts, Sénéchaux et Juges Présidiaux, et de dix sols tournois en nosdites Cours souveraines:</reg></seg> <seg xml:id="declarationfaict00fran_s57"><orig>Sera payé<lb/>par ceux qui auront obtenu leſdicts<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$16/canvas"/><lb/>defaults ou cõgez, dont leur ſera baillé<lb/>executoire pour le default ou cõgé qui<lb/>ſera leué pour contraindre les defail¬<lb/>lans par meſme moyen,</orig><reg resp="#relecture-claude">Sera payé par ceux qui auront obtenu lesdits défauts ou congés, dont leur sera baillé exécutoire pour le défaut ou congé qui sera levé pour contraindre les défaillants par même moyen,</reg></seg> <seg xml:id="declarationfaict00fran_s58"><orig>en les faiſant<lb/>readiourner ou executer par vertu deſ<lb break="no"/>dicts defaults &amp; ſentẽces obtenues ſur<lb/>iceulx au payement &amp; rembourſemẽt<lb/>de ce qu'ils auront payé:</orig><reg resp="#relecture-claude">en les faisant réajourner ou exécuter par vertu desdits défauts et sentences obtenues sur iceux au paiement et remboursement de ce qu'ils auront payé:</reg></seg> <seg xml:id="declarationfaict00fran_s59"><orig>Nonobſtant<lb/>oppoſitions ou appellations quelcon¬<lb/>ques.</orig><reg>Nonobstant oppositions ou appellations quelconques.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s60"><orig><lb/>Et pareillement le defendeur qui<lb/>aura obtenu congé contre le deman¬<lb/>deur, payera &amp; cõſignera meſme ſom¬<lb/>me que le demandeur eſt tenu payer<lb/>pour le default ſuyuant noſtredict E¬<lb/>dict Et auons faict inhibitions &amp; de¬<lb/>fenſes à tous Greffiers,</orig><reg>Et pareillement le défendeur qui aura obtenu congé contre le demandeur, paiera et consignera même somme que le demandeur est tenu payer pour le défaut suivant notredit Édit Et avons fait inhibitions et défenses à tous Greffiers,</reg></seg> <seg xml:id="declarationfaict00fran_s61"><orig>leurs clercs, &amp;<lb/>commis ſur peine de cent liures pariſis<lb/>d'amende pour la premiere fois, qui<lb/>ſera prinſe &amp; leuee ſans deport ſur le<lb/>contreuenant, de deliurer aucuns deſ¬<fw type="quiremarks"><lb/>B.iii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$17/canvas"/><lb/>dicts defaults &amp; congez,</orig><reg resp="#relecture-claude">leurs clercs, et commis sur peine de cent livres parisis d'amende pour la première fois, qui sera prise et levée sans déport sur le contrevenant, de délivrer aucuns desdits défauts et congés,</reg></seg> <seg xml:id="declarationfaict00fran_s62"><orig>qu'il ne leur<lb/>apparoiſſe preallablement de la qui¬<lb/>ctance du payement &amp; conſignation<lb/>qu'ils aurõt faicts du droict qu'ils ſont<lb/>tenus payer.</orig><reg resp="#relecture-claude">qu'il ne leur apparaisse préalablement de la quittance du paiement et consignation qu'ils auront faits du droit qu'ils sont tenus payer.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s63"><orig><lb/>Et quant à ce qui touche l'article<lb/>des recuſations, Nous voulons que<lb/>tous Preſidents, Conſeillers, Iuges, En<lb break="no"/>queſteurs, Examinateurs, Huiſſiers,<lb/>Audiẽciers,</orig><reg resp="#relecture-claude">Et quant à ce qui touche l'article des récusations, Nous voulons que tous Présidents, Conseillers, Juges, Enquêteurs, Examinateurs, Huissiers, Audienciers,</reg></seg> <seg xml:id="declarationfaict00fran_s64"><orig>ſergens, notaires, &amp; autres<lb/>commiſſaires qui vaqueront en execu<lb break="no"/>tion d'arreſt, ſentences &amp; iugements,<lb/>ou faction d'enqueſtes qui ſeront recu<lb break="no"/>ſez, Seront tenus quinze iours apres<lb/>leur retour,</orig><reg resp="#relecture-claude">sergents, notaires, et autres commissaires qui vaqueront en exécution d'arrêt, sentences et jugements, ou faction d'enquêtes qui seront récusés, Seront tenus quinze jours après leur retour,</reg></seg> <seg xml:id="declarationfaict00fran_s65"><orig>bailler aux Greffiers de<lb/>leurs Cours &amp; iuriſdictions les ſenten<lb break="no"/>ces &amp; iugemens qu'ils auront donnez<lb/>ſur leſdictes cauſes de recuſations &amp;<lb/>procedures par eulx faictes:</orig><reg>bailler aux Greffiers de leurs Cours et juridictions les sentences et jugements qu'ils auront donnés sur lesdites causes de récusations et procédures par eux faites:</reg></seg> <seg xml:id="declarationfaict00fran_s66"><orig>Sur peine<lb/>de nullité de tout ce qui aura eſté par<lb/>eulx faict.</orig><reg>Sur peine de nullité de tout ce qui aura été par eux fait.</reg></seg> <seg xml:id="declarationfaict00fran_s67"><orig>Leſquels greffiers ſeront te¬<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$18/canvas"/><lb/>nus en faire regiſtre, ſur peine de cent<lb/>liures qui ſeront leuez comme deſſus.</orig><reg>Lesquels greffiers seront tenus en faire registre, sur peine de cent livres qui seront levés comme dessus.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s68"><orig><lb/>Et ſemblablement tous appoincte¬<lb/>mens mis au pied des requeſtes des re¬<lb/>cuſations, par leſquels les recuſans au¬<lb/>ront eſté receus à verifier les cauſes<lb/>de recuſations,</orig><reg resp="#relecture-claude">Et semblablement tous appointements mis au pied des requêtes des récusations, par lesquels les récusants auront été reçus à vérifier les causes de récusations,</reg></seg> <seg xml:id="declarationfaict00fran_s69"><orig>ſeront enregiſtrees: au¬<lb/>tremẽt nous defendons à noſdicts Iu¬<lb/>ges y auoir eſgard, &amp; aux recuſans ſe<lb/>pouuoir aider deſdictes recuſations.</orig><reg resp="#relecture-claude">seront enregistrées: autrement nous défendons à nosdits Juges y avoir égard, et aux récusants se pouvoir aider desdites récusations.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s70"><orig><lb/>Et pour le regard de toutes cauſes<lb/>&amp; matieres de criees, &amp; oppoſitiõs for<lb break="no"/>mees à icelles criees, ou executions de<lb/>biens meubles, les parties ſerõt tenues<lb/>d'accorder &amp; paſſer appoinctement<lb/>qui conuiendra le reiglement &amp; conte<lb break="no"/>ſtation ſur leurs oppoſitions,</orig><reg resp="#relecture-claude">Et pour le regard de toutes causes et matières de criées, et oppositions formées à icelles criées, ou exécutions de biens meubles, les parties seront tenues d'accorder et passer appointement qui conviendra le règlement et contestation sur leurs oppositions,</reg></seg> <seg xml:id="declarationfaict00fran_s71"><orig>&amp; ce dõt<lb/>il eſt queſtion en leurs oppoſitions, l'e¬<lb/>ualuation &amp; eſtimation des choſes,<lb/>pour raiſon deſquelles icelles oppoſi¬<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$19/canvas"/><lb/>tions auront eſté formees: lequel ap¬<lb/>poinctement ſera enregiſtré au greffe<lb/>deſdictes iuriſdictions,</orig><reg resp="#relecture-claude">et ce dont il est question en leurs oppositions, l'évaluation et estimation des choses, pour raison desquelles icelles oppositions auront été formées: lequel appointement sera enregistré au greffe desdites juridictions,</reg></seg> <seg xml:id="declarationfaict00fran_s72"><orig>au parauãt que<lb/>les parties puiſſent produire ne pour¬<lb/>ſuyure le iugement deſdictes oppoſi¬<lb/>tions.</orig><reg>auparavant que les parties puissent produire ne poursuivre le jugement desdites oppositions.</reg></seg> <seg xml:id="declarationfaict00fran_s73"><orig>Et faiſons inhibitions &amp; defen¬<lb/>ſes aux Procureurs, ſur peine de cent<lb/>liures pariſis d'amende en leurs priuez<lb/>noms, qui ſera leuee ſans deport, à la<lb/>maniere que dict eſt,</orig><reg resp="#relecture-claude">Et faisons inhibitions et défenses aux Procureurs, sur peine de cent livres parisis d'amende en leurs privés noms, qui sera levée sans déport, à la manière que dit est,</reg></seg> <seg xml:id="declarationfaict00fran_s74"><orig>de faire aucune<lb/>pourſuyte ne production ſur leſdictes<lb/>oppoſitions, que leſdicts appoincte¬<lb/>mens ne ſoyent paraphez: à ſcauoir en<lb/>noſdictes Cours de Parlemẽt,</orig><reg resp="#relecture-claude">de faire aucune poursuite ne production sur lesdites oppositions, que lesdits appointements ne soient paraphés: à savoir en nosdites Cours de Parlement,</reg></seg> <seg xml:id="declarationfaict00fran_s75"><orig>des Ay¬<lb/>des, &amp; autres ſouueraines, par les Gref<lb break="no"/>fiers, ou leurs clercs &amp; commis, ou tel<lb/>autre que par nous, ou nos cõmis fer¬<lb/>miers ſera deputé: ſans qu'ils en puiſsẽt<lb/>prendre aucun ſalaire.</orig><reg>des Aides, et autres souveraines, par les Greffiers, ou leurs clercs et commis, ou tel autre que par nous, ou nos commis fermiers sera député: sans qu'ils en puissent prendre aucun salaire.</reg></seg> <seg xml:id="declarationfaict00fran_s76"><orig>Et és autres<lb/>Cours ſubalternes &amp; Iuriſdictions, és<lb/>greffes d'icelles, comme ont accouſtu¬<lb/>mé faire les autres appoinctemens.<fw type="quiremarks"><lb/>N'enten¬</fw></orig><reg>Et ès autres Cours subalternes et Juridictions, ès greffes d'icelles, comme ont accoutumé faire les autres appointements.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$20/canvas"/>
+        <p>
+          <seg xml:id="declarationfaict00fran_s77">
+            <orig><lb/>N'entendons auſſi ſoubs ce mot de<lb/>pauures contenu en noſtredict Edict,<lb/>comprẽdre ſinon la communauté des<lb/>pauures miſerables, &amp; ceux qui vont<lb/>mendians par les portes.</orig>
+            <reg resp="#relecture-claude">N'entendons aussi sous ce mot de pauvres contenu en notredit Édit, comprendre sinon la communauté des pauvres misérables, et ceux qui vont mendiant par les portes.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="declarationfaict00fran_s78"><orig><lb/>Et pource qu'il y a confuſion &amp; deſ¬<lb/>ordre ſur la forme des Roolles &amp; ex¬<lb/>traicts que nous auons ordonné eſtre<lb/>baillez par les Greffiers à noſdicts fer¬<lb/>miers,</orig><reg>Et pource qu'il y a confusion et désordre sur la forme des Rôles et extraits que nous avons ordonné être baillés par les Greffiers à nosdits fermiers,</reg></seg> <seg xml:id="declarationfaict00fran_s79"><orig>pource que les aucuns y mettẽt<lb/>les noms des parties ſeulement, ſans y<lb/>mettre les ſommes: les autres les noms<lb/>des Procureurs, ſans nommer les par¬<lb/>ties,</orig><reg>pource que les aucuns y mettent les noms des parties seulement, sans y mettre les sommes: les autres les noms des Procureurs, sans nommer les parties,</reg></seg> <seg xml:id="declarationfaict00fran_s80"><orig>ne les ſommes, &amp; autres qui y met<lb break="no"/>tent vn grand narré de l'entiere demã¬<lb/>de, plaidoyé &amp; ordonnance des Iuges,<lb/>tellemẽt que les aucuns deſdicts Rool<lb break="no"/>les &amp; extraicts montent preſque autãt<lb/>que les ſommes de ladicte ſubuention</orig><reg resp="#relecture-claude">ne les sommes, et autres qui y mettent un grand narré de l'entière demande, plaidoyer et ordonnance des Juges, tellement que les aucuns desdits Rôles et extraits montent presque autant que les sommes de ladite subvention</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s81"><orig><lb/>Nous à ceſte cauſe, pour y obuier, &amp;<lb/>rẽdre leſdicts extraicts clairs &amp; ſans ſu<fw type="quiremarks"><lb/>C.i.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$21/canvas"/><lb/>peflruité de langaige, Auons ordonné<lb/>&amp; ordonnons que leſdicts Roolles &amp;<lb/>extraicts contiendront &amp; porteront<lb/>purement &amp; ſimplemẽt quant és cõte<lb break="no"/>ſtations,</orig><reg resp="#relecture-claude">Nous à cette cause, pour y obvier, et rendre lesdits extraits clairs et sans superfluité de langage, Avons ordonné et ordonnons que lesdits Rôles et extraits contiendront et porteront purement et simplement quant ès contestations,</reg></seg> <seg xml:id="declarationfaict00fran_s82"><orig>les nõs du demãdeur &amp; defen<lb break="no"/>deur, les lieux de leur demourãce, auec<lb/>la ſomme demandee, comme ſ'enſuit,</orig><reg resp="#relecture-claude">les noms du demandeur et défendeur, les lieux de leur demeurance, avec la somme demandée, comme s'ensuit,</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="declarationfaict00fran_s83">
+            <orig><lb/>Vn tel demandeur, demourant en tel lieu<lb/>contre vn tel demourant en tel lieu, pour la<lb/>ſomme de Sans y adiouſter ou am¬<lb/>plifier autre choſe.</orig>
+            <reg>Un tel demandeur, demeurant en tel lieu contre un tel demeurant en tel lieu, pour la somme de Sans y ajouter ou amplifier autre chose.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="declarationfaict00fran_s84">
+            <orig><lb/>Et quant és defaults &amp; appellatiõs,<lb/>les noms des parties ſeulement, com¬<lb/>me il ſ'enſuit,</orig>
+            <reg>Et quant ès défauts et appellations, les noms des parties seulement, comme il s'ensuit,</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="declarationfaict00fran_s85">
+            <orig><lb/>Default à tel contre tel.</orig>
+            <reg>Défaut à tel contre tel.</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="declarationfaict00fran_s86">
+            <orig><lb/>Vn tel appelant contre tel.</orig>
+            <reg>Un tel appelant contre tel.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="declarationfaict00fran_s87">
+            <orig><lb/>Et ainſi conſequemment des autres<lb/>natures des cauſes portees par noſtre¬<lb/>dict Edict.</orig>
+            <reg>Et ainsi conséquemment des autres natures des causes portées par notredit Édit.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="declarationfaict00fran_s88"><orig><lb/>Defendant treſexpreſſeement auſ¬<lb/>dicts Greffiers de n'allonger ou ampli<lb break="no"/>fier leſdicts Roolles &amp; extraicts d'au¬<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$22/canvas"/><lb/>tres termes ou langaiges, que deſdicts<lb/>noms,</orig><reg resp="#relecture-claude">Défendant très expressément auxdits Greffiers de n'allonger ou amplifier lesdits Rôles et extraits d'autres termes ou langages, que desdits noms,</reg></seg> <seg xml:id="declarationfaict00fran_s89"><orig>demourances &amp; ſommes, à pei¬<lb/>ne de dix liures d'amende ſur chaſcun<lb/>d'eux, &amp; de priuation des ſix deniers<lb/>pour Roolle par nous à eux ordonnez<lb/>par noſtredict Edict.</orig><reg resp="#relecture-claude">demeurances et sommes, à peine de dix livres d'amende sur chacun d'eux, et de privation des six deniers pour Rôle par nous à eux ordonnés par notredit Édit.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s90"><orig><lb/>Et ſur les Roolles &amp; coppie des re¬<lb/>giſtres qui ſeront deliurez par les Gref<lb break="no"/>fiers, ſuyuant noſtredict Edict, &amp; ce<lb/>qu'aurions cy deſſus ordonné de con¬<lb/>teſtations, contradictions, oppoſitiõs,<lb/>propoſitiõs d'erreur, requeſtes ciuiles,<lb/>recuſations, defaults &amp; congez.</orig><reg>Et sur les Rôles et copie des registres qui seront délivrés par les Greffiers, suivant notredit Édit, et ce qu'aurions ci-dessus ordonné de contestations, contradictions, oppositions, propositions d'erreur, requêtes civiles, récusations, défauts et congés.</reg></seg> <seg xml:id="declarationfaict00fran_s91"><orig>Ceulx<lb/>qui ont prins à maĩ ferme &amp; cloſe noſ¬<lb/>dicts droicts &amp; eſmoluments, ou leurs<lb/>commis &amp; deputez, Pourront, &amp; leur<lb/>auons permis &amp; permettons, deliurer<lb/>leurs contrainctes &amp; eſcroues,</orig><reg>Ceux qui ont pris à main ferme et close nosdits droits et émoluments, ou leurs commis et députés, Pourront, et leur avons permis et permettons, délivrer leurs contraintes et écroues,</reg></seg> <seg xml:id="declarationfaict00fran_s92"><orig>pour cõ<lb break="no"/>traindre ceulx qui deuront, en la for¬<lb/>me &amp; maniere qu'ont accouſtumé fai¬<lb/>re les Receueurs des amendes &amp; ex¬<fw type="quiremarks"><lb/>C.ii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$23/canvas"/><lb/>ploicts de noſdictes Cours de Parle¬<lb/>mẽt,</orig><reg>pour contraindre ceux qui devront, en la forme et manière qu'ont accoutumé faire les Receveurs des amendes et exploits de nosdites Cours de Parlement,</reg></seg> <seg xml:id="declarationfaict00fran_s93"><orig>&amp; comme pour nos propres deb¬<lb/>tes &amp; affaires.</orig><reg>et comme pour nos propres dettes et affaires.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s94"><orig><lb/>Et ſi pour raiſõ de noſtredict Edict,<lb/>declaration &amp; interpretation, reigle¬<lb/>mẽt &amp; forme de perceuoir les droicts<lb/>&amp; eſmolumens d'iceluy &amp; de la forme<lb/>&amp; cueillette d'iceulx, il aduenoit quel¬<lb/>ques differends entre leſdictes parties:</orig><reg>Et si pour raison de notredit Édit, déclaration et interprétation, règlement et forme de percevoir les droits et émoluments d'icelui et de la forme et cueillette d'iceux, il advenait quelques différends entre lesdites parties:</reg></seg><seg xml:id="declarationfaict00fran_s95"><orig><lb/>Inhibons &amp; defendons à nos Cours<lb/>de Parlemẽt, &amp; des Aydes, Chambres<lb/>des Comptes, Seneſchaulx &amp; Baillifs,<lb/>&amp; tous autres Iuges, d'en prendre au¬<lb/>cune iuriſdiction,</orig><reg>Inhibons et défendons à nos Cours de Parlement, et des Aides, Chambres des Comptes, Sénéchaux et Baillis, et tous autres Juges, d'en prendre aucune juridiction,</reg></seg> <seg xml:id="declarationfaict00fran_s96"><orig>&amp; auons la cognoiſ¬<lb/>ſance d'iceulx differends retenue &amp; re<lb break="no"/>tenons à noſtre perſonne &amp; noſtre<lb/>Conſeil priué: fors &amp; excepté ſeulemẽt<lb/>des executions, ſaiſies &amp; contrainctes,</orig><reg resp="#relecture-claude">et avons la connaissance d'iceux différends retenue et retenons à notre personne et notre Conseil privé: fors et excepté seulement des exécutions, saisies et contraintes,</reg></seg><seg xml:id="declarationfaict00fran_s97"><orig><lb/>eſtabliſſement de commiſſaires, gar¬<lb/>diens, ſequeſtres &amp; depoſitaires, red¬<lb/>ditions des comptes, &amp; autres diffe¬<lb/>rends, pour &amp; a raiſon du payemẽt &amp;<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$24/canvas"/><lb/>cueillette de noſdicts droicts: auquel<lb/>cas voulõs leſdicts proces &amp; differẽds,</orig><reg>établissement de commissaires, gardiens, séquestres et dépositaires, redditions des comptes, et autres différends, pour et à raison du paiement et cueillette de nosdits droits: auquel cas voulons lesdits procès et différends,</reg></seg><seg xml:id="declarationfaict00fran_s98"><orig><lb/>leurs circonſtances &amp; dependances<lb/>eſtre traictez &amp; pourſuyuis par deuant<lb/>les Iuges deſquelz ſerõt emanez les Iu<lb break="no"/>gemens &amp; contrainctes, ou les actions<lb/>&amp; proces auront eſté intentez,</orig><reg resp="#relecture-claude">leurs circonstances et dépendances être traités et poursuivis par devant les Juges desquels seront émanés les Jugements et contraintes, où les actions et procès auront été intentés,</reg></seg> <seg xml:id="declarationfaict00fran_s99"><orig>conte¬<lb/>ſtez ou iugez, comme dict eſt.</orig><reg resp="#relecture-claude">contestés ou jugés, comme dit est.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s100"><orig><lb/>SI DONNONS en man¬<lb/>dement à nos amez &amp; feaulx les Gens<lb/>tenans nos Cours de Parlemẽt, Cham<lb break="no"/>bre des Comptes, Generaulx de la Iu¬<lb/>ſtice de nos Aydes, &amp; à tous nos au¬<lb/>tres Officiers &amp; ſubiects,</orig><reg>SI DONNONS en mandement à nos amés et féaux les Gens tenant nos Cours de Parlement, Chambre des Comptes, Généraux de la Justice de nos Aides, et à tous nos autres Officiers et sujets,</reg></seg> <seg xml:id="declarationfaict00fran_s101"><orig>&amp; à chaſcun<lb/>deulx, ſi comme à luy appartiendra,<lb/>Que nos preſens Declaration vouloir<lb/>ordonnance, &amp; contenu cy deſſus, ils<lb/>entretiennent, gardent &amp; obſeruent,</orig><reg>et à chacun d'eux, si comme à lui appartiendra, Que nos présents Déclaration vouloir ordonnance, et contenu ci-dessus, ils entretiennent, gardent et observent,</reg></seg><seg xml:id="declarationfaict00fran_s102"><orig><lb/>facent entretenir, garder &amp; obſeruer<lb/>inuiolablement de poinct en poinct,<lb/>ſelon leur forme &amp; teneur, &amp; icelles<fw type="quiremarks"><lb/>C.iii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$25/canvas"/><lb/>enregiſtrer és greffes de noſdictes<lb/>Cours,</orig><reg>fassent entretenir, garder et observer inviolablement de point en point, selon leur forme et teneur, et icelles enregistrer ès greffes de nosdites Cours,</reg></seg> <seg xml:id="declarationfaict00fran_s103"><orig>&amp; par tout ailleurs ou beſoing<lb/>ſera.</orig><reg resp="#relecture-claude">et partout ailleurs où besoin sera.</reg></seg> <seg xml:id="declarationfaict00fran_s104"><orig>Car tel eſt noſtre plaiſir.</orig><reg>Car tel est notre plaisir.</reg></seg> <seg xml:id="declarationfaict00fran_s105"><orig>Nonob¬<lb/>ſtãt toutes autres Ordõnances, Edicts,<lb/>&amp; lettres à ce cõtraires.</orig><reg>Nonobstant toutes autres Ordonnances, Édits, et lettres à ce contraires.</reg></seg> <seg xml:id="declarationfaict00fran_s106"><orig>Et pource que<lb/>de ceſdictes preſẽtes lon pourra auoir<lb/>affaire en pluſieurs &amp; diuers lieux,<lb/>Nous voulons que au vidimus d'icel¬<lb/>les faict ſoubs ſeel Royal, ou deuemẽt<lb/>collatiõné, foy ſoit adiouſtee comme<lb/>au preſent original.</orig><reg resp="#relecture-claude">Et pource que de cesdites présentes l'on pourra avoir affaire en plusieurs et divers lieux, Nous voulons que au vidimus d'icelles fait sous sceau Royal, ou dûment collationné, foi soit ajoutée comme au présent original.</reg></seg> <seg xml:id="declarationfaict00fran_s107"><orig>Lequel en teſ¬<lb/>moing de ce nous auons ſigné de no¬<lb/>ſtre propre main, &amp; à iceluy faict met¬<lb/>tre noſtre ſeel.</orig><reg>Lequel en témoin de ce nous avons signé de notre propre main, et à icelui fait mettre notre sceau.</reg></seg> <seg xml:id="declarationfaict00fran_s108"><orig>Dõné à Fontainebleau<lb/>le deuxieme iour de Mars, L'an de gra¬<lb/>ce mil cinq cens ſoixante trois, Et de<lb/>noſtre regne le quatrieme.</orig><reg>Donné à Fontainebleau le deuxième jour de Mars, L'an de grâce mil cinq cent soixante-trois, Et de notre règne le quatrième.</reg></seg></p>
+        <signed>
+          <seg xml:id="declarationfaict00fran_s109">
+            <orig><lb/>Signé CHARLES.</orig>
+            <reg>Signé CHARLES.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p>
+          <seg xml:id="declarationfaict00fran_s110">
+            <orig><lb/>Et au deſſoubs, Par le Roy en ſon Cõ¬<lb/>ſeil,</orig>
+            <reg resp="#relecture-claude">Et au dessous, Par le Roi en son Conseil,</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="declarationfaict00fran_s111">
+            <orig><lb/>ROBERTET.</orig>
+            <reg>ROBERTET.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p>
+          <seg xml:id="declarationfaict00fran_s112">
+            <orig><lb/>Et ſeelle du grãd ſeel à double queue<lb/>de cire iaulne.</orig>
+            <reg resp="#relecture-claude">Et scellé du grand sceau à double queue de cire jaune.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$26/canvas"/>
+        <p rend="styled">
+          <seg xml:id="declarationfaict00fran_s113">
+            <orig><lb/>LECTA, publicata &amp; regiſtrata,<lb/>audito Procuratore Generali Regis, Rotho<lb break="no"/>magi, in Parlamento viceſima die Aprilis,<lb/>Anno Domini milleſimo quingenteſimo ſe¬<lb/>xageſimo quarto.</orig>
+            <reg resp="#relecture-claude">LECTA, publicata et registrata, audito Procuratore Generali Regis, Rothomagi, in Parlamento vicesima die Aprilis, Anno Domini millesimo quingentesimo sexagesimo quarto.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="declarationfaict00fran_s114">
+            <orig><lb/>Sic ſignatum, DE BOISLEVESQVE.</orig>
+            <reg>Sic signatum, DE BOISLEVESQUE.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$27/canvas"/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$31/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

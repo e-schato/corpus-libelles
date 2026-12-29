@@ -1,0 +1,1096 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brief discours de la magnifique reception faicte par la Maiesté du roy Henry troisiesme ... aux ambassadeurs des puissans &amp; libre potentats, Suisses, Grisons, &amp; leurs coalliez ...</title>
+        <author>
+          <persName>Tatt, Charles</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="48">48 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0172</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Tatt, Charles</persName>
+          </author>
+          <title>Brief discours de la magnifique reception faicte par la Maiesté du roy Henry troisiesme ... aux ambassadeurs des puissans &amp; libre potentats, Suisses, Grisons, &amp; leurs coalliez ...</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>Chez I. Mettayer</publisher>
+          <date when="1585">1585</date>
+          <extent>38, [1] p. illus., fold. plate, port.21 cm.</extent>
+          <idno type="OCLC">70825093</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1585ta</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">briefdiscoursdel00tatt</idno>
+                <idno type="ARK">ark:/13960/t1zd3b44w</idno>
+                <ref target="https://archive.org/details/briefdiscoursdel00tatt">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/briefdiscoursdel00tatt/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Item">
+            <catDesc>élément de liste : <gi>item</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-20">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-20">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-20">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0172</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$1/canvas"/>
+        <note type="handwritten"><lb/>Voir le journal de l'Etoile — (page 376)<lb/>Collection de Petitot — 1^ère Serie pag 245 du t. 45 —</note>
+        <note type="handwritten"><lb/>eine Edle römeri wie veil mer ſolen prangen<lb/>fromen Chriſtenn</note>
+        <note type="handwritten"><lb/>Brochure, trés rare.</note>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$2/canvas"/>
+          <ab>
+            <seg xml:id="briefdiscoursdel00tatt_s1">
+              <orig><lb/>BRIEF</orig>
+              <reg resp="#relecture-claude">BREF</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s2">
+              <orig><lb/>DISCOVRS DE LA</orig>
+              <reg>DISCOURS DE LA</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s3">
+              <orig><lb/>MAGNIFIQVE RECEPTION</orig>
+              <reg>MAGNIFIQUE RÉCEPTION</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s4">
+              <orig><lb/>FAICTE PAR LA MAIESTE' DV ROY</orig>
+              <reg resp="#relecture-claude">FAITE PAR LA MAJESTÉ DU ROI</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s5">
+              <orig><lb/>Henry troiſieſme, Roy de France &amp; de Pologne,</orig>
+              <reg>Henri troisième, Roi de France et de Pologne,</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s6">
+              <orig><lb/>aux Ambaſſadeurs des puiſſans &amp; libres Poten¬<lb/>tats, Suiſſes, Griſons, &amp; leurs Coalliez, deputez à</orig>
+              <reg resp="#relecture-claude">aux Ambassadeurs des puissants et libres Potentats, Suisses, Grisons, et leurs Coalliés, députés à</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s7">
+              <orig><lb/>iurer l'alliance accordee entre ſadicte Majeſté</orig>
+              <reg>jurer l'alliance accordée entre sadite Majesté</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s8">
+              <orig><lb/>&amp; leſdits Seigneurs des ligues, non imprimé iuſ¬<lb/>ques à preſent, à cauſe de la maladie &amp; longue</orig>
+              <reg>et lesdits Seigneurs des ligues, non imprimé jusques à présent, à cause de la maladie et longue</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s9">
+              <orig><lb/>abſence de l'Autheur.</orig>
+              <reg>absence de l'Auteur.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s10">
+              <orig><lb/>PAR CHARLES TATT, GEN¬<lb/>tilhomme, &amp; citoyen de Coire pays</orig>
+              <reg resp="#relecture-claude">PAR CHARLES TATT, GENtilhomme, et citoyen de Coire pays</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s11">
+              <orig><lb/>des Griſons,</orig>
+              <reg>des Grisons,</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s12">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s13">
+              <orig><lb/>Chez Iamet Mettayer, Imprimeur du Roy,</orig>
+              <reg>Chez Jamet Mettayer, Imprimeur du Roi,</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s14">
+              <orig><lb/>demeurant deuant le college de Laon,</orig>
+              <reg>demeurant devant le collège de Laon,</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s15">
+              <orig><lb/>pres les Carmes.</orig>
+              <reg>près les Carmes.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s16">
+              <orig><lb/>1585.</orig>
+              <reg>1585.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$3/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1585ta</note>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$4/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s17">
+            <orig><lb/>AV ROY.</orig>
+            <reg>AU ROI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="briefdiscoursdel00tatt_s18"><orig><lb/><hi rend="drop-capital">S</hi>IRE, combien que la pro¬<lb/>feſsion des armes, que i'ay<lb/>depuis mon ieune aage, iuſ¬<lb/>ques à preſent continué, à<lb/>l'imitation de mes predeceſ¬<lb/>ſeurs, au ſeruice de la Cou¬<lb/>ronne de France, m'ait cauſé vne diſcõtinua¬<lb/>tion des bonnes lettres, auſquelles ie m'eſtois<lb/>aucunement initié.</orig><reg>SIRE, combien que la profession des armes, que j'ai depuis mon jeune âge, jusques à présent continué, à l'imitation de mes prédécesseurs, au service de la Couronne de France, m'ait causé une discontinuation des bonnes lettres, auxquelles je m'étais aucunement initié.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s19"><orig>Ce neãtmoins incité d'vn<lb/>bon deſir &amp; affection, reprenant mes premiers<lb/>arres &amp; petits labeurs, i'ay bien ozé ſoubs la<lb/>faueur de voſtre Maieſté entreprendre auec<lb/>bien peu d'experience deſcrire vn brief diſ¬<lb/>cours de l'alliace promiſe &amp; iuree par voſtre<lb/>Maieſté,</orig><reg resp="#relecture-claude">Ce néanmoins incité d'un bon désir et affection, reprenant mes premiers arres et petits labeurs, j'ai bien osé sous la faveur de votre Majesté entreprendre avec bien peu d'expérience décrire un bref discours de l'alliance promise et jurée par votre Majesté,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s20"><orig>auec les Ambaſſadeurs &amp; deputez<lb/>du pays des Suiſſes, Griſons, &amp; coallieZ:</orig><reg resp="#relecture-claude">avec les Ambassadeurs et députés du pays des Suisses, Grisons, et coalliés:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s21"><orig>Pour<lb/>auec voſtre licence le faire imprimer, &amp; expo¬<lb/>ſer à toutes nations, afin que par iceluy elles<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$5/canvas"/><milestone unit="page" n="4"/><lb/>puiſſent mieux entendre, &amp; reconnoiſtre la<lb/>conſequence,</orig><reg>Pour avec votre licence le faire imprimer, et exposer à toutes nations, afin que par icelui elles puissent mieux entendre, et reconnaître la conséquence,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s22"><orig>&amp; importance de ceſte tant a¬<lb/>miable, &amp; fructueuſe confederation, Sup¬<lb/>pliant treſ-humblement voſtre Maieſté re¬<lb/>ceuoir ce petit mien labeur, lequel ie vous pre¬<lb/>ſente,</orig><reg>et importance de cette tant amiable, et fructueuse confédération, Suppliant très humblement votre Majesté recevoir ce petit mien labeur, lequel je vous présente,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s23"><orig>&amp; dedie pour agreable.</orig><reg>et dédie pour agréable.</reg></seg></p>
+        <signed>
+          <seg xml:id="briefdiscoursdel00tatt_s24">
+            <orig><lb/>Voſtre treſ-humble &amp; treſ-obeiſ¬<lb/>ſant ſeruiteur Charles Tatt,<lb/>Gentilhomme natif de Bellin¬<lb/>zone, &amp; citoyen de Coire pays<lb/>des Griſons.</orig>
+            <reg>Votre très humble et très obéissant serviteur Charles Tatt, Gentilhomme natif de Bellinzone, et citoyen de Coire pays des Grisons.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$6/canvas"/>
+        <milestone unit="page" n="5"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s25">
+            <orig><lb/>AD GALL.</orig>
+            <reg resp="#relecture-claude">AD GALL.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s26">
+              <orig><lb/><hi rend="drop-capital">G</hi>Alle fidem regi ſerua, eius &amp; accipe dicta,</orig>
+              <reg resp="#relecture-claude">GAlle fidem regi serva, ejus et accipe dicta,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s27">
+              <orig><lb/>Regia cui virtus aßidet vſque comes:</orig>
+              <reg resp="#relecture-claude">Regia cui virtus assidet usque comes:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s28">
+              <orig><lb/>Huic refer acceptum ſaluum caput, integra iura,</orig>
+              <reg>Huic refer acceptum salvum caput, integra jura,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s29">
+              <orig><lb/>Sacra, cubile, focum, progeniémque tuam.</orig>
+              <reg resp="#relecture-claude">Sacra, cubile, focum, progeniemque tuam.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s30">
+              <orig><lb/>Nec te demonstra, tibimet damnoſus vt hostis</orig>
+              <reg>Nec te demonstra, tibimet damnosus ut hostis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s31">
+              <orig><lb/>Indignum ſancti regis amore tui.</orig>
+              <reg resp="#relecture-claude">Indignum sancti regis amore tui.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s32">
+              <orig><lb/>Te quòd amet, nuper renouatum fœdus auitum</orig>
+              <reg>Te quod amet, nuper renovatum fœdus avitum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s33">
+              <orig><lb/>Monstrat. In hoc tua enim vertitur vtilitas.</orig>
+              <reg>Monstrat. In hoc tua enim vertitur utilitas.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s34">
+              <orig><lb/>Dum tibi deuinctos nexo, nodóque ſolemni</orig>
+              <reg resp="#relecture-claude">Dum tibi devinctos nexo, nodoque sollemni</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s35">
+              <orig><lb/>Heluetios, Rhætos, conſocióſque facit.</orig>
+              <reg resp="#relecture-claude">Helvetios, Rhætos, consociosque facit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s36">
+              <orig><lb/>Quod, velut infesto Neptuno eſt anchora nautis,</orig>
+              <reg resp="#relecture-claude">Quod, velut infesto Neptuno est ancora nautis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s37">
+              <orig><lb/>Sic graſſante tibi Marte iuuamen erit.</orig>
+              <reg resp="#relecture-claude">Sic grassante tibi Marte juvamen erit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s38">
+              <orig><lb/>Hinc in eos ſapiens effundere dona quid hæres,</orig>
+              <reg>Hinc in eos sapiens effundere dona quid hæres,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s39">
+              <orig><lb/>Quos fugiet placidus ſpiritus ante fidem?</orig>
+              <reg>Quos fugiet placidus spiritus ante fidem?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s40">
+              <orig><lb/>Híncque tuum lucens in terris laurea regem,</orig>
+              <reg>Hincque tuum lucens in terris laurea regem,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s41">
+              <orig><lb/>Clarior at cœlo ſumma corona manet:</orig>
+              <reg resp="#relecture-claude">Clarior at cælo summa corona manet:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s42">
+              <orig><lb/>Híncque preces debes, Diuóſque in vota vocare,</orig>
+              <reg resp="#relecture-claude">Hincque preces debes, Divosque in vota vocare,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s43">
+              <orig><lb/>Eius vt innumera prole cubile beent.</orig>
+              <reg>Ejus ut innumera prole cubile beent.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s44">
+              <orig><lb/>In quam cum patria fama, virtute, corona,</orig>
+              <reg>In quam cum patria fama, virtute, corona,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s45">
+              <orig><lb/>Tranſeat hoc fœdus, permaneátque fides.</orig>
+              <reg resp="#relecture-claude">Transeat hoc fœdus, permaneatque fides.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed><seg xml:id="briefdiscoursdel00tatt_s46"><orig><lb/>Io.</orig><reg resp="#relecture-claude">Jo.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s47"><orig>Iac.</orig><reg>Jac.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s48"><orig>Schneberger H. Bern.</orig><reg>Schneberger H. Bern.</reg></seg></signed>
+        <fw type="quiremarks"><lb/>A iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$7/canvas"/>
+        <milestone unit="page" n="6"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s49">
+            <orig><lb/>IDEM STRENVO, AC GENEROSO<lb/>VIRO, D. CAROLO TATTO.</orig>
+            <reg resp="#relecture-claude">IDEM STRENUO, AC GENEROSO VIRO, D. CAROLO TATTO.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s50">
+              <orig><lb/><hi rend="drop-capital">M</hi>Agnus ab Heluetiis honos, at tibi gratia maior</orig>
+              <reg>MAgnus ab Helvetiis honos, at tibi gratia major</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s51">
+              <orig><lb/>Competit à Gallis CAROLE TATTE<lb/>dari:</orig>
+              <reg resp="#relecture-claude">Competit a Gallis CAROLE TATTE dari:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s52">
+              <orig><lb/>Quòd potius Gallo ſcribas idiomate, cum te,</orig>
+              <reg>Quod potius Gallo scribas idiomate, cum te,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s53">
+              <orig><lb/>Nec tibi ſola manus lingua paterna liget:</orig>
+              <reg>Nec tibi sola manus lingua paterna liget:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s54">
+              <orig><lb/>Tum quia te viuit renouatum vindice fœdus</orig>
+              <reg>Tum quia te vivit renovatum vindice fœdus</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s55">
+              <orig><lb/>Inter trina Iouis lilia, &amp; Heluetios,</orig>
+              <reg resp="#relecture-claude">Inter trina Jovis lilia, et Helvetios,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s56">
+              <orig><lb/>Jam tacito quod edax obliuio cœperat vſu,</orig>
+              <reg>Jam tacito quod edax oblivio cœperat usu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s57">
+              <orig><lb/>Quodque ſtudet donis ſoluere largus Iber:</orig>
+              <reg resp="#relecture-claude">Quodque studet donis solvere largus Iber:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s58">
+              <orig><lb/>Sed nec id vlla tuis concuſſum viderit ætas,</orig>
+              <reg>Sed nec id ulla tuis concussum viderit ætas,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s59">
+              <orig><lb/>Vt tua nec votis dona repulſa meis.</orig>
+              <reg>Ut tua nec votis dona repulsa meis.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s60">
+            <orig><lb/>Idem ad eiuſdem alludens<lb/>Anagramma.</orig>
+            <reg>Idem ad ejusdem alludens Anagramma.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s61">
+              <orig><lb/>Parte quidem clarus fueras hunc ante libellum,</orig>
+              <reg>Parte quidem clarus fueras hunc ante libellum,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s62">
+              <orig><lb/>Post hunc AT TOTVS CLARVS in orbe nites.</orig>
+              <reg resp="#relecture-claude">Post hunc AT TOTUS CLARUS in orbe nites.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$8/canvas"/>
+        <milestone unit="page" n="7"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s63">
+            <orig><lb/>STRENVO AC NOBILI IN<lb/>RHÆTIA PATRICIO<lb/>D. Carolo Tatto.</orig>
+            <reg resp="#relecture-claude">STRENUO AC NOBILI IN RHÆTIA PATRICIO D. Carolo Tatto.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s64">
+              <orig><lb/><hi rend="drop-capital">M</hi>Irum cum Cœlo, ponto, terræque beata,</orig>
+              <reg resp="#relecture-claude">MIrum cum Cælo, ponto, terræque beata,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s65">
+              <orig><lb/>Gallia, percrebuit, cognita vtrique polo.</orig>
+              <reg>Gallia, percrebuit, cognita utrique polo.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s66">
+              <orig><lb/>Nunc tamen accreſcens, labaſcit mole ſuarum</orig>
+              <reg>Nunc tamen accrescents, labascit mole suarum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s67">
+              <orig><lb/>Laudum in re propria deſidioſa nimis.</orig>
+              <reg>Laudum in re propria desidiosa nimis.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s68">
+              <orig><lb/>Laudibus hinc illam peregrinæ extollere gentes</orig>
+              <reg>Laudibus hinc illam peregrinæ extollere gentes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s69">
+              <orig><lb/>Conantur, Regis geſtáque magnanimi,</orig>
+              <reg resp="#relecture-claude">Conantur, Regis gestaque magnanimi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s70">
+              <orig><lb/>Hoc verum oſtendit liber hic, Mi Carole, quo tu</orig>
+              <reg>Hoc verum ostendit liber hic, Mi Carole, quo tu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s71">
+              <orig><lb/>Rhetus, iam Gallo laude canenda, canis.</orig>
+              <reg resp="#relecture-claude">Rhætus, jam Gallo laude canenda, canis.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed>
+          <seg xml:id="briefdiscoursdel00tatt_s72">
+            <orig><lb/>Holſterus Suec.</orig>
+            <reg>Holsterus Suec.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s73">
+            <orig><lb/>IDEM AD HEL.</orig>
+            <reg>IDEM AD HEL.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s74">
+              <orig><lb/>Diceris, &amp; meritò fœlix Heluetia, nulla</orig>
+              <reg resp="#relecture-claude">Diceris, et merito felix Helvetia, nulla</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s75">
+              <orig><lb/>Cuius menſoris, limina creta notat.</orig>
+              <reg>Cujus mensoris, limina creta notat.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s76">
+              <orig><lb/>Hanc libertatem tibi lilia trina fouebunt</orig>
+              <reg>Hanc libertatem tibi lilia trina fovebunt</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s77">
+              <orig><lb/>Si renouata modo perstet vtrinque fides.</orig>
+              <reg>Si renovata modo perstet utrinque fides.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$9/canvas"/>
+        <milestone unit="page" n="8"/>
+      </div>
+      <div>
+        <head><seg xml:id="briefdiscoursdel00tatt_s78"><orig><lb/>IN FOEDVS RELIGIOSE AB HEN¬<lb/>RIC.</orig><reg resp="#relecture-claude">IN FOEDUS RELIGIOSE AB HENRIC.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s79"><orig>III.</orig><reg>III.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s80"><orig>GALL.</orig><reg resp="#relecture-claude">GALL.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s81"><orig>ET POLON.</orig><reg>ET POLON.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s82"><orig>REGE<lb/>Chriſtianiſſ. cum Heluet. ipſorumque con¬<lb/>fœderat. nuper Pariſ. renouatum.</orig><reg resp="#relecture-claude">REGE Christianiss. cum Helvet. ipsorumque confœderat. nuper Paris. renovatum.</reg></seg></head>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s83">
+            <orig><lb/>Ad eximiæ nobilitatis virum D. Caro¬<lb/>lum Tattum.</orig>
+            <reg>Ad eximiæ nobilitatis virum D. Carolum Tattum.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s84">
+              <orig><lb/><hi rend="drop-capital">T</hi>Empore ſi priſco renouarunt fœdera reges,</orig>
+              <reg resp="#relecture-claude">TEmpore si prisco renovarunt fœdera reges,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s85">
+              <orig><lb/>Et renouaſſe ingens lauſque decuſque fuit.</orig>
+              <reg>Et renovasse ingens lausque decusque fuit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s86">
+              <orig><lb/>Non minor expectat Gallorum gloria regem,</orig>
+              <reg resp="#relecture-claude">Non minor exspectat Gallorum gloria regem,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s87">
+              <orig><lb/>Iam magnum terris, gentibus, imperio.</orig>
+              <reg>Jam magnum terris, gentibus, imperio.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s88">
+              <orig><lb/>Fœdera qui rurſus patribus iurata nouauit</orig>
+              <reg>Fœdera qui rursus patribus jurata novavit</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s89">
+              <orig><lb/>Heluetica, &amp; fausto numine pacta colet.</orig>
+              <reg resp="#relecture-claude">Helvetica, et fausto numine pacta colet.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s90">
+              <orig><lb/>Hinc etenim totus toto fulgebit in orbe</orig>
+              <reg>Hinc etenim totus toto fulgebit in orbe</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s91">
+              <orig><lb/>Gallus, &amp; hinc illi gloria, ſurget honos.</orig>
+              <reg>Gallus, et hinc illi gloria, surget honos.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s92">
+              <orig><lb/>Surget &amp; Heluetio pugnaci: gratia ſurget</orig>
+              <reg resp="#relecture-claude">Surget et Helvetio pugnaci: gratia surget</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s93">
+              <orig><lb/>Hinc quoque pro meritis Carole magna tibi.</orig>
+              <reg>Hinc quoque pro meritis Carole magna tibi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed><seg xml:id="briefdiscoursdel00tatt_s94"><orig><lb/>Franc. à Grang.</orig><reg resp="#relecture-claude">Franc. a Grang.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s95"><orig>H. Rotund.</orig><reg>H. Rotund.</reg></seg></signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$10/canvas"/>
+        <milestone unit="page" n="9"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s96">
+            <orig><lb/>AV LECTEVR.</orig>
+            <reg>AU LECTEUR.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="briefdiscoursdel00tatt_s97"><orig><lb/><hi rend="drop-capital">C</hi>'EST choſe bien remarquable par<lb/>les Annales &amp; Hiſtoires de toutes les<lb/>Republiques, que pluſieurs ſortes d'al¬<lb/>liances, &amp; amitiez ſe font entre les<lb/>Princes &amp; Seigneurs,</orig><reg>C'EST chose bien remarquable par les Annales et Histoires de toutes les Républiques, que plusieurs sortes d'alliances, et amitiés se font entre les Princes et Seigneurs,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s98"><orig>pour ſe mainte¬<lb/>nir en bonne paix, &amp; aſſeurance, &amp;<lb/>pour reſiſter à toutes puiſſances, qui voudroient entrepren¬<lb/>dre, &amp; conſpirer contre eux.</orig><reg>pour se maintenir en bonne paix, et assurance, et pour résister à toutes puissances, qui voudraient entreprendre, et conspirer contre eux.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s99"><orig>Dont l'experience a monstré<lb/>les plus ſolides estre celles, qui ſe font ou par confederations,<lb/>faictes par bon aduis, &amp; conſeil, ſuyuant les cõditions con¬<lb/>uenables à la conſeruation de leurs eſtats,</orig><reg resp="#relecture-claude">Dont l'expérience a montré les plus solides être celles, qui se font ou par confédérations, faites par bon avis, et conseil, suivant les conditions convenables à la conservation de leurs états,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s100"><orig>ou bien par alliã¬<lb/>ces de mariage, qui ſe font entre les Princes, ainſi qu'entre<lb/>tous autres, ſe propoſans ſ'aimer &amp; aßister contre toutes<lb/>forces &amp; violences.</orig><reg resp="#relecture-claude">ou bien par alliances de mariage, qui se font entre les Princes, ainsi qu'entre tous autres, se proposant s'aimer et assister contre toutes forces et violences.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s101"><orig>Telles alliances &amp; bonnes intelligen¬<lb/>ces, ne peuuent eſtre eſtimees, qu'entierement louables, &amp; à<lb/>la verite à nous commandees de Dieu, pour l'heureux ſuc¬<lb/>ces &amp; effect qui en prouient, d'aimer ſon prochain comme<lb/>ſoy-meſme.</orig><reg resp="#relecture-claude">Telles alliances et bonnes intelligences, ne peuvent être estimées, qu'entièrement louables, et à la vérité à nous commandées de Dieu, pour l'heureux succès et effet qui en provient, d'aimer son prochain comme soi-même.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s102"><orig>En quoy, &amp; en la connoiſſance de la Trinité<lb/>conſiſte l'accompliſſement du vieil &amp; nouueau Teſtament,<lb/>qui eſt le droict &amp; ſeul chemin de la vie eternelle, où giſt<lb/>toute allegreſſe &amp; contentement.</orig><reg>En quoi, et en la connaissance de la Trinité consiste l'accomplissement du vieil et nouveau Testament, qui est le droit et seul chemin de la vie éternelle, où gît toute allégresse et contentement.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s103"><orig>Qui fait iuger que celuy<lb/>qui eſt maintenu par telles amitiez legitimes, &amp; alliances<lb/>acquiſes de bonne volonté, eſt trop plus heureux, que celuy<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$11/canvas"/><milestone unit="page" n="10"/><lb/>qui par force &amp; oppiniastreté veut estre ſeruy &amp; obey: le<lb/>regne duquel,</orig><reg resp="#relecture-claude">Qui fait juger que celui qui est maintenu par telles amitiés légitimes, et alliances acquises de bonne volonté, est trop plus heureux, que celui qui par force et opiniâtreté veut être servi et obéi: le règne duquel,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s104"><orig>non ſans grande occaſion, a eſté trouué en tous<lb/>les ſiecles paſſez, fort peu durable, comme eſtant directe¬<lb/>ment contre le commandement de Dieu, defendant ſur pei¬<lb/>ne de la mort,</orig><reg>non sans grande occasion, a été trouvé en tous les siècles passés, fort peu durable, comme étant directement contre le commandement de Dieu, défendant sur peine de la mort,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s105"><orig>non ſeulement d'offenſer ſon prochain, mais<lb/>außi de le ſcandalizer.</orig><reg resp="#relecture-claude">non seulement d'offenser son prochain, mais aussi de le scandaliser.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s106"><orig>Pour ceste cauſe il a estably iustice,<lb/>&amp; luy a donné puiſſance de iuger de tous differents, &amp; in¬<lb/>telligences, ſe reſeruant neantmoins la condamnation des<lb/>iuges, qui iugeront iniustement, pour estre en telle diſgrace<lb/>enuers luy, comme ont eſté les iniuſtement condamnez en¬<lb/>uers eux.</orig><reg resp="#relecture-claude">Pour cette cause il a établi justice, et lui a donné puissance de juger de tous différends, et intelligences, se réservant néanmoins la condamnation des juges, qui jugeront injustement, pour être en telle disgrâce envers lui, comme ont été les injustement condamnés envers eux.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s107"><orig>C'eſt la raiſon pourquoy toutes charges ſont com¬<lb/>miſes au plus docte &amp; expert, lequel ſeul doit autant ſça¬<lb/>uoir comme tous les autres enſemble, tant en ſcience qu'au<lb/>moyen de proceder, par les couſtumes de chacun pays en<lb/>particulier.</orig><reg>C'est la raison pourquoi toutes charges sont commises au plus docte et expert, lequel seul doit autant savoir comme tous les autres ensemble, tant en science qu'au moyen de procéder, par les coutumes de chacun pays en particulier.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s108"><orig>Tels perſonnages ſur tout i'aime, reuere, &amp; me<lb/>tiens attenu les auoir en memoire: pource qu'ils ſont comme<lb/>vne lumiere du monde.</orig><reg>Tels personnages surtout j'aime, révère, et me tiens attenu les avoir en mémoire: pource qu'ils sont comme une lumière du monde.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s109"><orig>Que ſi d'abondant il ſe rencontre<lb/>vn Roy aorné de ſemblables vertus, tout le pays ſe peut<lb/>alors librement confeſſer des plus heureux du monde, par¬<lb/>ce que par ſa prudence il preuoit, &amp; reſiſte à tous mouue¬<lb/>ments, &amp; maintient ſon peuple en paix, &amp; tranquillité.</orig><reg>Que si d'abondant il se rencontre un Roi aorné de semblables vertus, tout le pays se peut alors librement confesser des plus heureux du monde, parce que par sa prudence il prévoit, et résiste à tous mouvements, et maintient son peuple en paix, et tranquillité.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s110"><orig><lb/>Pourquoy faire ie ne ſçache Prince en tout le mõde ſi hau¬<lb/>tement enrichy, en toutes qualitez, ou qui prenne plus de<lb/>peine à faire bonnes alliances,</orig><reg>Pourquoi faire je ne sache Prince en tout le monde si hautement enrichi, en toutes qualités, ou qui prenne plus de peine à faire bonnes alliances,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s111"><orig>pour bien aſſeurer le repos de<lb/>ſon peuple, &amp; le maintenir en l'amour &amp; crainte de Dieu,<lb/>que fait la Maieſté du Roy Henry troiſieſme, de ſon in¬<lb/>ſtinct &amp; naturelle inclination,</orig><reg>pour bien assurer le repos de son peuple, et le maintenir en l'amour et crainte de Dieu, que fait la Majesté du Roi Henri troisième, de son instinct et naturelle inclination,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s112"><orig>Roy treſ-vertueux &amp; ma¬<lb/>gnanime.</orig><reg>Roi très vertueux et magnanime.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s113"><orig>Pour ces cauſes i'ay bien voulu, encores que ie<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$12/canvas"/><milestone unit="page" n="11"/><lb/>n'aye la ſubtilité, &amp; connoiſſance des ſciences auec l'elo¬<lb/>quence, qui fait bien ſouuent apparoir l'exterieur tout con¬<lb/>traire à l'interieur,</orig><reg>Pour ces causes j'ai bien voulu, encore que je n'aie la subtilité, et connaissance des sciences avec l'éloquence, qui fait bien souvent apparoir l'extérieur tout contraire à l'intérieur,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s114"><orig>ains (comme tous les autres du pays des<lb/>Griſons) plein de liberté, &amp; amateur de ſincere verité &amp;<lb/>non d'eloquence fardee, monſtrer ſeulement (&amp; toutesfois<lb/>au vray) à tout le monde,</orig><reg>ains (comme tous les autres du pays des Grisons) plein de liberté, et amateur de sincère vérité et non d'éloquence fardée, montrer seulement (et toutefois au vrai) à tout le monde,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s115"><orig>ſpecialement au peuple de Frãce,<lb/>l'œuure memorable, que ſa Maieſté a fait, en renouuellant<lb/>l'alliance auec les anciens confederez, Suiſſes, Griſons,</orig><reg>spécialement au peuple de France, l'œuvre mémorable, que sa Majesté a fait, en renouvelant l'alliance avec les anciens confédérés, Suisses, Grisons,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s116"><orig>&amp;<lb/>leurs coalliez, ayant fait cõme vn Prince aorné des ver¬<lb/>tus, &amp; qualiteZ, que nous auons propoſees, pour conſeruer<lb/>ſon peuple en paix, qui de ſa part ſ'eſt conformé à aimer<lb/>Dieu,</orig><reg resp="#relecture-claude">et leurs coalliés, ayant fait comme un Prince aorné des vertus, et qualités, que nous avons proposées, pour conserver son peuple en paix, qui de sa part s'est conformé à aimer Dieu,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s117"><orig>auec vne vie Chreſtienne, donnant bon exẽple à ſon¬<lb/>dit peuple, cõme Prince tres-Chreſtien, ce qui a infiniemẽt<lb/>accreu les deſirs &amp; affections à reuouueller les anciennes<lb/>amitiez,</orig><reg resp="#relecture-claude">avec une vie Chrétienne, donnant bon exemple à sondit peuple, comme Prince très Chrétien, ce qui a infiniment accru les désirs et affections à renouveler les anciennes amitiés,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s118"><orig>bonnes intelligences &amp; alliances cy deuãt faictes,<lb/>entre les tres-vertueux &amp; ſages Roys de France, &amp; les<lb/>vaillans, inuincibles, &amp; bons Chreſtiens les predeceſſeurs<lb/>des Suiſſes,</orig><reg>bonnes intelligences et alliances ci-devant faites, entre les très vertueux et sages Rois de France, et les vaillants, invincibles, et bons Chrétiens les prédécesseurs des Suisses,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s119"><orig>Griſons, &amp; leurs coalliez, ainſi qu'à preſent il<lb/>ſ'eſt fait à l'enuy des autres Princes, qui l'empeſchoient par<lb/>tous moyens, dont ils ſe pouuoient aduiſer,</orig><reg resp="#relecture-claude">Grisons, et leurs coalliés, ainsi qu'à présent il s'est fait à l'envi des autres Princes, qui l'empêchaient par tous moyens, dont ils se pouvaient aviser,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s120"><orig>comme on pour¬<lb/>ra voir par le diſcours, qui ſ'en fera cy apres.</orig><reg>comme on pourra voir par le discours, qui s'en fera ci-après.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s121"><orig>Et pource que<lb/>le peuple de France, &amp; des ligues ſe ſont touſiours aimez,<lb/>&amp; vniz contre toutes autres nations, Dieu a voulu pro¬<lb/>ſperer au contentement de l'vne &amp; de l'autre nation,</orig><reg>Et pource que le peuple de France, et des ligues se sont toujours aimés, et unis contre toutes autres nations, Dieu a voulu prospérer au contentement de l'une et de l'autre nation,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s122"><orig>en re¬<lb/>nouuellant ladite alliance, ſuyuant en ce vne reigle ordi¬<lb/>naire, que quelque part que les Princes mettent leurs affe¬<lb/>ctions, leurs peuples les ſuyuent tres-volontiers,</orig><reg>en renouvelant ladite alliance, suivant en ce une règle ordinaire, que quelque part que les Princes mettent leurs affections, leurs peuples les suivent très volontiers,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s123"><orig>bien qu'ils<lb/>ne ſcachent l'occaſion de telle affection, qui ne prouiẽt d'ail¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$13/canvas"/><milestone unit="page" n="12"/><lb/>leurs, que des ſingulieres vertus, comme außi ladite alliance<lb/>ne prouient que des bõs &amp; aggreables ſeruices,</orig><reg>bien qu'ils ne sachent l'occasion de telle affection, qui ne provient d'ailleurs, que des singulières vertus, comme aussi ladite alliance ne provient que des bons et agréables services,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s124"><orig>que la Cou¬<lb/>ronne de France a receuZ deſdits alliez, en tous les grands<lb/>affaires, &amp; meſme ſa Maieſté aux guerres de ſon Royau¬<lb/>me, plus que de toutes autres nations,</orig><reg>que la Couronne de France a reçus desdits alliés, en tous les grands affaires, et même sa Majesté aux guerres de son Royaume, plus que de toutes autres nations,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s125"><orig>choſe qui occaſionne<lb/>ſadicte Maieſté de touſiours les aimer.</orig><reg>chose qui occasionne sadite Majesté de toujours les aimer.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s126"><orig>Ayant à ce moyen<lb/>par la grace de Dieu emporté pluſieurs victoires contre ſes<lb/>ennemis.</orig><reg>Ayant à ce moyen par la grâce de Dieu emporté plusieurs victoires contre ses ennemis.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s127"><orig>Et ne ſe peut remarquer en nul lieu, que leſdicts<lb/>Suiſſes, Griſons, &amp; leurs coalliez n'ayẽt esté par leurs va¬<lb/>leureux faicts, &amp; genereux actes trouuez dignes de perpe¬<lb/>tuelle memoire,</orig><reg resp="#relecture-claude">Et ne se peut remarquer en nul lieu, que lesdits Suisses, Grisons, et leurs coalliés n'aient été par leurs valeureux faits, et généreux actes trouvés dignes de perpétuelle mémoire,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s128"><orig>d'autant que ſelon l'aduis, &amp; iugement de<lb/>tous les Empereurs, Roys, Princes, Ducs, Marquis, Com¬<lb/>tes, Barons, &amp; tous vaillans Seigneurs, ceux qui vainquẽt<lb/>par force ſont plus louables,</orig><reg>d'autant que selon l'avis, et jugement de tous les Empereurs, Rois, Princes, Ducs, Marquis, Comtes, Barons, et tous vaillants Seigneurs, ceux qui vainquent par force sont plus louables,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s129"><orig>que ceux qui vainquent par fi¬<lb/>neſſe, &amp; ſur tout ceux, qui endurent pluſtoſt la mort pour<lb/>maintenir, &amp; garder la promeſſe à leur Prince, que de ſe<lb/>rendre à ſes ennemis.</orig><reg>que ceux qui vainquent par finesse, et surtout ceux, qui endurent plutôt la mort pour maintenir, et garder la promesse à leur Prince, que de se rendre à ses ennemis.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s130"><orig>Ce que l'on a veu faire par leſdicts<lb/>alliez, &amp; confederez pour le ſeruice de ladicte Couronne<lb/>de France.</orig><reg>Ce que l'on a vu faire par lesdits alliés, et confédérés pour le service de ladite Couronne de France.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s131"><orig>Et quand à preſent ſadicte Maieſté n'en peut<lb/>eſperer que treſ-fidele ſeruice, en continuant touſiours de<lb/>mieux en mieux, ſuyuant l'offre, qu'en ont faict leſdicts<lb/>Seigneurs Ambaſſadeurs deſdicts cantons alliez,</orig><reg>Et quant à présent sadite Majesté n'en peut espérer que très fidèle service, en continuant toujours de mieux en mieux, suivant l'offre, qu'en ont fait lesdits Seigneurs Ambassadeurs desdits cantons alliés,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s132"><orig>&amp; con¬<lb/>federeZ à ſadicte Maiesté, eſtans dedans le cœur de l'Egli¬<lb/>ſe Cathedrale de noſtre Dame de Paris, en la preſence de<lb/>pluſieurs Princes, &amp; autres Seigneurs Ambaſſadeurs,</orig><reg resp="#relecture-claude">et confédérés à sadite Majesté, étant dedans le chœur de l'Église Cathédrale de Notre-Dame de Paris, en la présence de plusieurs Princes, et autres Seigneurs Ambassadeurs,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s133"><orig>iu¬<lb/>rans auec grande ſolemnité maintenir, &amp; conſeruer inuio¬<lb/>lablement ladicte alliance.</orig><reg resp="#relecture-claude">jurant avec grande solennité maintenir, et conserver inviolablement ladite alliance.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s134"><orig>Ce qui fut faict au grand con¬<lb/>tentemẽt, &amp; conſolation de tous les Princes, &amp; Seigneurs<fw type="quiremarks"><lb/>de ſon</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$14/canvas"/><milestone unit="page" n="13"/><lb/>de ſon Royaume, que außi de tout le peuple, Or maintenãt,</orig><reg>Ce qui fut fait au grand contentement, et consolation de tous les Princes, et Seigneurs de son Royaume, que aussi de tout le peuple, Or maintenant,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s135"><orig><lb/>Lecteur, conſiderant la matiere preſente eſtre digne de plus<lb/>ample Traicté, &amp; Remonſtrance, ie la remets deuant les<lb/>yeux de ceux qui ſont de plus capable iugemẽt,</orig><reg>Lecteur, considérant la matière présente être digne de plus ample Traité, et Remontrance, je la remets devant les yeux de ceux qui sont de plus capable jugement,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s136"><orig>&amp; experiẽ¬<lb/>ce, pour diſcourir plus amplement le ſubiect de la matiere,<lb/>que ie n'ay faict, m'ayant propoſé ce ſeul but, qu'il ſoit ag¬<lb/>greable à ſa Maiesté,</orig><reg>et expérience, pour discourir plus amplement le sujet de la matière, que je n'ai fait, m'ayant proposé ce seul but, qu'il soit agréable à sa Majesté,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s137"><orig>ne deſirant que brieueté de la ma¬<lb/>tiere, d'autant, qu'en peu de parolles elle comprẽd ſoudain la<lb/>cõſequence d'vn grand faict.</orig><reg>ne désirant que brièveté de la matière, d'autant, qu'en peu de paroles elle comprend soudain la conséquence d'un grand fait.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s138"><orig>Comme außi de ma part ie ne<lb/>deſire ſinon employer, &amp; finir le reſte de ma vie en la bon¬<lb/>ne grace, &amp; treſ-fidele ſeruice de ſa Maiesté, ainſi qu'en<lb/>toutes les guerres paſſees ie ne me ſuis eſpargné.</orig><reg>Comme aussi de ma part je ne désire sinon employer, et finir le reste de ma vie en la bonne grâce, et très fidèle service de sa Majesté, ainsi qu'en toutes les guerres passées je ne me suis épargné.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s139">
+            <orig><lb/>PREMIEREMENT.</orig>
+            <reg>PREMIÈREMENT.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="briefdiscoursdel00tatt_s140"><orig><lb/><hi rend="drop-capital">A</hi>V temps du Roy Henry deuxieſme allié<lb/>deſdits Cantons, &amp; confederez, la France<lb/>floriſſoit de toutes vertus, &amp; tres-valeu¬<lb/>reux Princes, Chefs, Capitaines,</orig><reg>AU temps du Roi Henri deuxième allié desdits Cantons, et confédérés, la France florissait de toutes vertus, et très valeureux Princes, Chefs, Capitaines,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s141"><orig>&amp; braues<lb/>ſoldats, leſquels auec leſdits Suiſſes ont rendu teſ¬<lb/>moignage en pluſieurs endroicts de leur proüeſſe,<lb/>&amp; vertu, comme on peut veoir par les hiſtoires,</orig><reg>et braves soldats, lesquels avec lesdits Suisses ont rendu témoignage en plusieurs endroits de leur prouesse, et vertu, comme on peut voir par les histoires,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s142"><orig>&amp;<lb/>Annalles, qui en ſont faictes, &amp; que depuis ſa mort<lb/>pluſieurs guerres ciuiles ſont ſuruenues.</orig><reg>et Annales, qui en sont faites, et que depuis sa mort plusieurs guerres civiles sont survenues.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s143"><orig>Deſquelles<lb/>conſecutiuement ſe ſont enſuyuies de grandes rui¬<lb/>nes, &amp; mouuemẽs pour la minorité du Roy Char¬<lb/>les, &amp; pour la malice d'aucuns ſes principaux ſub¬<lb/>iects,</orig><reg>Desquelles consécutivement se sont ensuivies de grandes ruines, et mouvements pour la minorité du Roi Charles, et pour la malice d'aucuns ses principaux sujets,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s144"><orig>qui ont apporté vn treſgrand preiudice, non<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$15/canvas"/><milestone unit="page" n="14"/><lb/>ſeulement à l'authorité d'vn ſi grãd Roy, mais auſſi<lb/>à tout ſon peuple, le tout pour ne s'eſtre ledit peu¬<lb/>ple ſoubzmis à la crainte de ſon Dieu,</orig><reg resp="#relecture-claude">qui ont apporté un très grand préjudice, non seulement à l'autorité d'un si grand Roi, mais aussi à tout son peuple, le tout pour ne s'être ledit peuple soumis à la crainte de son Dieu,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s145"><orig>&amp; en l'obeiſ¬<lb/>ſance de ſon Roy &amp; de ſa iuſtice, ainſi que faiſoient<lb/>leurs predeceſſeurs.</orig><reg>et en l'obéissance de son Roi et de sa justice, ainsi que faisaient leurs prédécesseurs.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s146"><orig>Preuoyant leſquelles choſes,<lb/>encor que ie ne ſois obligé ny tenu à la couronne<lb/>comme ſubiect, toutesfois i'ay touſiours voulu cõ¬<lb/>tinuer les ſeruices faicts par mes ayeulx à icelle, deſ¬<lb/>lors qu'elle iouyſſoit du Duché de Milan.</orig><reg resp="#relecture-claude">Prévoyant lesquelles choses, encor que je ne sois obligé ni tenu à la couronne comme sujet, toutefois j'ai toujours voulu continuer les services faits par mes aïeux à icelle, dès lors qu'elle jouissait du Duché de Milan.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s147"><orig>Or de¬<lb/>puis quelque temps le Roy a trouué moyen, par la<lb/>grace de Dieu, de pacifier les affaires &amp; troubles de<lb/>ſon Royaume, ayant vſé de toute douceur &amp; cle¬<lb/>mence, ainſi que lon peut veoir par les traictez qui<lb/>en ont eſté faicts:</orig><reg>Or depuis quelque temps le Roi a trouvé moyen, par la grâce de Dieu, de pacifier les affaires et troubles de son Royaume, ayant usé de toute douceur et clémence, ainsi que l'on peut voir par les traités qui en ont été faits:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s148"><orig>Auſquels toutesfois n'a eſté faict<lb/>mention du faict particulier des Suiſſes, Griſons, &amp;<lb/>de leurs coalliez: iaçoit qu'en toutes les guerres, en<lb/>conſideration de la ſuſdicte alliance,</orig><reg resp="#relecture-claude">Auxquels toutefois n'a été fait mention du fait particulier des Suisses, Grisons, et de leurs coalliés: jaçoit qu'en toutes les guerres, en considération de la susdite alliance,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s149"><orig>ſoudain qu'ils<lb/>ont eſté appellez ils ſont venus promptement auec<lb/>braues Chefs &amp; ſoldats, au ſeruice de ſa Couronne<lb/>&amp; de ſon peuple, en tenant tout bon ordre,</orig><reg>soudain qu'ils ont été appelés ils sont venus promptement avec braves Chefs et soldats, au service de sa Couronne et de son peuple, en tenant tout bon ordre,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s150"><orig>&amp; diſci¬<lb/>pline militaire.</orig><reg>et discipline militaire.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s151"><orig>Et ſe ſont entretenus à leurs propres<lb/>deſpens, &amp; argent, ſans que leur Chef ayt receu le<lb/>payement de leurs gages:</orig><reg>Et se sont entretenus à leurs propres dépens, et argent, sans que leur Chef ait reçu le paiement de leurs gages:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s152"><orig>Auſquels ſa Majeſté doit<lb/>(ainſi qu'elle a accordé) vne grande &amp; notable ſom¬<lb/>me d'argent, dont ils eſperent eſtre payez au temps<lb/>aſſigné, &amp; à bonne cauſe,</orig><reg>Auxquels sa Majesté doit (ainsi qu'elle a accordé) une grande et notable somme d'argent, dont ils espèrent être payés au temps assigné, et à bonne cause,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s153"><orig>d'autant que de leur part,<lb/>leurs Chefs eſtans de retour au pays, ſont cõtraints<lb/>par execution de iuſtice de payer les ſoldats, tant<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$16/canvas"/><milestone unit="page" n="15"/><lb/>morts que vifs,</orig><reg>d'autant que de leur part, leurs Chefs étant de retour au pays, sont contraints par exécution de justice de payer les soldats, tant morts que vifs,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s154"><orig>qui ont ſeruy à la Couronne, ſelon<lb/>leur ancienne couſtume, ainſi que ſa Majeſté en a<lb/>certaine cognoiſſance.</orig><reg>qui ont servi à la Couronne, selon leur ancienne coutume, ainsi que sa Majesté en a certaine connaissance.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s155"><orig>Et qu'ils ont eſté pour ceſte<lb/>occaſion contraints de vendre leurs biens, ou em¬<lb/>prunter argẽt à grãd intereſt, qui a cauſé vn malcõ¬<lb/>tentement à tout le pays,</orig><reg>Et qu'ils ont été pour cette occasion contraints de vendre leurs biens, ou emprunter argent à grand intérêt, qui a causé un malcontentement à tout le pays,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s156"><orig>pour les retardemens des<lb/>payemens promis par les Seigneurs de Haultefort,<lb/>de Sancy, &amp; Grãgier, alors Ambaſſadeurs de ſa Ma¬<lb/>jeſté auſdictes ligues,</orig><reg resp="#relecture-claude">pour les retardements des paiements promis par les Seigneurs de Hautefort, de Sancy, et Grangier, alors Ambassadeurs de sa Majesté auxdites ligues,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s157"><orig>ne voulans plus croire ny at¬<lb/>tendre à ſes remonſtrances, ne meſmes à la requeſte<lb/>que leur faiſoit le ſeigneur Capitaine Balthazar de<lb/>Griſſach premier truchemẽt de ſa Majeſté eſdictes<lb/>ligues,</orig><reg>ne voulant plus croire ni attendre à ses remontrances, ne mêmes à la requête que leur faisait le seigneur Capitaine Balthazar de Grissach premier truchement de sa Majesté èsdites ligues,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s158"><orig>enuoyerent des Ambaſſadeurs vers ſa Ma¬<lb/>jeſté pour ſçauoir ſa volonté, touchãt leſdits paye¬<lb/>mẽs, &amp; pour luy remõſtrer les ſeruices faicts par eux<lb/>&amp; leurs predeceſſeurs,</orig><reg resp="#relecture-claude">envoyèrent des Ambassadeurs vers sa Majesté pour savoir sa volonté, touchant lesdits paiements, et pour lui remontrer les services faits par eux et leurs prédécesseurs,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s159"><orig>&amp; pour entendre s'il en vou¬<lb/>loit pas tenir compte, ou du tout les meſpriſer, ainſi<lb/>qu'ils auoient eſté aduertis par aucuns, qui ne deſi¬<lb/>roient autre choſe que la diſſolution de ceſte allian¬<lb/>ce,</orig><reg>et pour entendre s'il en voulait pas tenir compte, ou du tout les mépriser, ainsi qu'ils avaient été avertis par aucuns, qui ne désiraient autre chose que la dissolution de cette alliance,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s160"><orig>pour en faire vne auec eux.</orig><reg>pour en faire une avec eux.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s161"><orig>Auſquels Ambaſſa¬<lb/>deurs ſa Majeſté remonſtra la cauſe dudit retarde¬<lb/>ment deſdits payemens proceder des continuelles<lb/>guerres, &amp; troubles de ſon Royaume, &amp; non qu'il<lb/>euſt faute de bõne volonté, laquelle touſiours eſtoit<lb/>preſte à aymer &amp; embraſſer ceſte nation.</orig><reg>Auxquels Ambassadeurs sa Majesté remontra la cause dudit retardement desdits paiements procéder des continuelles guerres, et troubles de son Royaume, et non qu'il eût faute de bonne volonté, laquelle toujours était prête à aimer et embrasser cette nation.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s162"><orig>Touteſ¬<lb/>fois quant à preſent il diſoit n'auoir moyen de les<lb/>payer, mais qu'il auoit reſolu de leur enuoyer en<lb/>brief vne bonne ſomme d'argent au contentement<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$17/canvas"/><milestone unit="page" n="16"/><lb/>du pays,</orig><reg>Toutefois quant à présent il disait n'avoir moyen de les payer, mais qu'il avait résolu de leur envoyer en bref une bonne somme d'argent au contentement du pays,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s163"><orig>pour leurs penſions: &amp; aux Chefs &amp; Capi¬<lb/>taines pour leurs payemens &amp; debtes, &amp; meſmes<lb/>pour renouueler l'alliance &amp; confederation paſſee.</orig><reg>pour leurs pensions: et aux Chefs et Capitaines pour leurs paiements et dettes, et mêmes pour renouveler l'alliance et confédération passée.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s164"><orig><lb/>Et ſur cela ſadicte Majeſté renuoya leſdits Ambaſ¬<lb/>ſadeurs en leurs pays.</orig><reg>Et sur cela sadite Majesté renvoya lesdits Ambassadeurs en leurs pays.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s165"><orig>Et nonobſtant leſdictes re¬<lb/>monſtrances le peuple ſe tenoit touſiours mal con¬<lb/>tent, eſtant incité par l'Ambaſſadeur du Roy d'Eſ¬<lb/>pagne, qui leur remonſtroit,</orig><reg>Et nonobstant lesdites remontrances le peuple se tenait toujours mal content, étant incité par l'Ambassadeur du Roi d'Espagne, qui leur remontrait,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s166"><orig>que ſi la Majeſté de<lb/>leur Roy euſt receu vne partie de tant de ſeruices,<lb/>qu'ils ont faict à la couronne de France, qui n'en<lb/>tient compte, ils en euſſent eſtez trop mieux reco¬<lb/>gneus,</orig><reg>que si la Majesté de leur Roi eût reçu une partie de tant de services, qu'ils ont fait à la couronne de France, qui n'en tient compte, ils en eussent été trop mieux reconnus,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s167"><orig>aymez, &amp; recompenſez, taſchant auec telle<lb/>praticque rompre ceſte tant ancienne alliance, qui<lb/>eſtoit entre les nations des François &amp; Suiſſes.</orig><reg resp="#relecture-claude">aimés, et récompensés, tâchant avec telle pratique rompre cette tant ancienne alliance, qui était entre les nations des Français et Suisses.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s168"><orig>De¬<lb/>quoy ſa Majeſté eſtant aduertie feit amaſſer argẽt,<lb/>&amp; l'enuoya promptement aux ligues par monſieur<lb/>de Mandelot Cheualier des deux ordres du Roy,</orig><reg>De quoi sa Majesté étant avertie fit amasser argent, et l'envoya promptement aux ligues par monsieur de Mandelot Chevalier des deux ordres du Roi,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s169"><orig>&amp;<lb/>gouuerneur de Lyon, &amp; monſieur de Haultefort<lb/>premier Preſident de Grenoble fort aymez deſdi¬<lb/>ctes nations, &amp; aſſiſtez des Ambaſſadeurs ordinai¬<lb/>res de ſadicte Majeſté.</orig><reg resp="#relecture-claude">et gouverneur de Lyon, et monsieur de Hautefort premier Président de Grenoble fort aimés desdites nations, et assistés des Ambassadeurs ordinaires de sadite Majesté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s170"><orig>Aſſauoir pour les ligues des<lb/>Suiſſes monſieur de Fleury Baron de Milly, &amp; pour<lb/>les ligues des Griſons monſieur Granger, chargez<lb/>non ſeulement de payer,</orig><reg resp="#relecture-claude">À savoir pour les ligues des Suisses monsieur de Fleury Baron de Milly, et pour les ligues des Grisons monsieur Granger, chargés non seulement de payer,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s171"><orig>&amp; ſatisfaire à la promeſſe<lb/>faicte par ſa Majeſté auſdits Ambaſſadeurs, mais<lb/>auſſi de promettre que le reſte, qu'il deuoit des ter¬<lb/>mes paſſez, en renouuelant l'alliance auec leſdits<lb/>Suiſſes,</orig><reg>et satisfaire à la promesse faite par sa Majesté auxdits Ambassadeurs, mais aussi de promettre que le reste, qu'il devait des termes passés, en renouvelant l'alliance avec lesdits Suisses,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s172"><orig>Griſons, &amp; Coalliez, ſeroit payé, s'offrant les<fw type="quiremarks"><lb/>mieux</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$18/canvas"/><milestone unit="page" n="17"/><lb/>mieux traicter qu'ils n'auoient eſté à l'endroit de<lb/>leurs predeceſſeurs, ſi Dieu maintient par ſa grace<lb/>la paix qu'il a faicte en ſon Royaume:</orig><reg resp="#relecture-claude">Grisons, et Coalliés, serait payé, s'offrant les mieux traiter qu'ils n'avaient été à l'endroit de leurs prédécesseurs, si Dieu maintient par sa grâce la paix qu'il a faite en son Royaume:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s173"><orig>Laquelle bõ¬<lb/>ne volonté, &amp; offre de ſa Majeſté fuſt bien ſagemẽt<lb/>remonſtree à tous les Cantons par leſdits Ambaſſa¬<lb/>deurs.</orig><reg resp="#relecture-claude">Laquelle bonne volonté, et offre de sa Majesté fut bien sagement remontrée à tous les Cantons par lesdits Ambassadeurs.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s174"><orig>Ce qui eſtoit bien requis pour les difficultez<lb/>qui s'offroient:</orig><reg>Ce qui était bien requis pour les difficultés qui s'offraient:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s175"><orig>Et encores que pour l'equité, laquel¬<lb/>le leſdits Suiſſes ont touſiours en recommãdation,<lb/>fuſt raiſonnable, ſelon les remonſtrãces faictes par<lb/>leſdits Ambaſſadeurs, de renouueler l'alliãce auec¬<lb/>ques la couronne de France.</orig><reg>Et encore que pour l'équité, laquelle lesdits Suisses ont toujours en recommandation, fût raisonnable, selon les remontrances faites par lesdits Ambassadeurs, de renouveler l'alliance avec la couronne de France.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s176"><orig>Toutesfois il y auoit<lb/>difficulté, à raiſon que les ligues des Suiſſes ont plu¬<lb/>ſieurs alliances auecques d'autres Princes &amp; Sei¬<lb/>gneurs, leſquelles ils ont promis entretenir, &amp; à bõ¬<lb/>ne cauſe ils y ſont tenus.</orig><reg>Toutefois il y avait difficulté, à raison que les ligues des Suisses ont plusieurs alliances avec d'autres Princes et Seigneurs, lesquelles ils ont promis entretenir, et à bonne cause ils y sont tenus.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s177"><orig>Sur cela y eut grãde diſpu¬<lb/>te &amp; diſcours, mais par le moyen &amp; aduis des bons<lb/>amis fuſt aduiſé &amp; reſolu, qu'eſtant l'alliance de<lb/>France la plus ancienne, ſeroit preferee à toutes les<lb/>autres, qu'ils ont auecques autres Princes &amp; Sei¬<lb/>gneurs, comme choſe bien raiſonnable.</orig><reg resp="#relecture-claude">Sur cela y eut grande dispute et discours, mais par le moyen et avis des bons amis fut avisé et résolu, qu'étant l'alliance de France la plus ancienne, serait préférée à toutes les autres, qu'ils ont avec autres Princes et Seigneurs, comme chose bien raisonnable.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s178"><orig>Et ſi cela<lb/>ne ſe fuſt faict, ô vous peuple de France, en euſſiez<lb/>eſté la cauſe, pour n'eſtre biẽ vnis auec voſtre Roy,<lb/>dont ſont prouenus tant de ruines, perte d'hom¬<lb/>mes, &amp; infinies calamitez.</orig><reg>Et si cela ne se fût fait, ô vous peuple de France, en eussiez été la cause, pour n'être bien unis avec votre Roi, dont sont provenus tant de ruines, perte d'hommes, et infinies calamités.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s179"><orig>Pour concluſion, ſi ladi¬<lb/>cte alliãce n'euſt eſté faicte, vous eſtiez priuez d'vn<lb/>ſi loüable ſecours: comme vous verrez par l'offre<lb/>deſdits ſeigneurs Ambaſſadeurs des ligues faicts à<lb/>ſa Majeſté pour conſeruation de ſon Royaume,</orig><reg>Pour conclusion, si ladite alliance n'eût été faite, vous étiez privés d'un si louable secours: comme vous verrez par l'offre desdits seigneurs Ambassadeurs des ligues faits à sa Majesté pour conservation de son Royaume,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s180"><orig><fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$19/canvas"/><milestone unit="page" n="18"/><lb/>laquelle mettra tumeur &amp; terreur aux ennemis d'v¬<lb/>ne part &amp; d'autre.</orig><reg>laquelle mettra tumeur et terreur aux ennemis d'une part et d'autre.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s181"><orig>Mais par la grace de Dieu, &amp; la<lb/>bonté de voſtre Roy, ladicte alliance fuſt concluë<lb/>à Saleurre le vingt-deuxieſme iour de Iuillet, l'an<lb/>mil cinq cens quatre vingts &amp; deux, auec leſdictes<lb/>ligues, dont tout le peuple du pays fuſt grandemẽt<lb/>reſiouy.</orig><reg resp="#relecture-claude">Mais par la grâce de Dieu, et la bonté de votre Roi, ladite alliance fut conclue à Soleure le vingt-deuxième jour de Juillet, l'an mil cinq cent quatre-vingt-et-deux, avec lesdites ligues, dont tout le peuple du pays fut grandement réjoui.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s182"><orig>Apres furent les payemens faicts ainſi qu'il<lb/>auoit eſté accordé.</orig><reg>Après furent les paiements faits ainsi qu'il avait été accordé.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s183"><orig><lb/>ET afin qu'il ſoit notoire à vn chacun, i'ay bien<lb/>voulu deſcrire les noms des Cantons, &amp; armoiries<lb/>d'vn chacun de ceux qui ont faict ladicte alliance<lb/>auecques leſdits Ambaſſadeurs de la Majeſté du<lb/>Roy.</orig><reg>ET afin qu'il soit notoire à un chacun, j'ai bien voulu décrire les noms des Cantons, et armoiries d'un chacun de ceux qui ont fait ladite alliance avec lesdits Ambassadeurs de la Majesté du Roi.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s184"><orig>C'eſt aſſauoir Meſſeigneurs de Mãdelot Che¬<lb/>ualier des deux ordres, &amp; gouuerneur de Lyon, de<lb/>Haultefort premier Preſident de Grenoble, à ce de¬<lb/>putez par ſadicte Majeſté, auecques les Ambaſſa¬<lb/>deurs ordinaires des Ligues des Suiſſes.</orig><reg resp="#relecture-claude">C'est à savoir Messeigneurs de Mandelot Chevalier des deux ordres, et gouverneur de Lyon, de Hautefort premier Président de Grenoble, à ce députés par sadite Majesté, avec les Ambassadeurs ordinaires des Ligues des Suisses.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s185"><orig>Aſſauoir le<lb/>ſeigneur de Fleury Baron de Milly, &amp; Conſeiller en<lb/>ſon priué Conſeil.</orig><reg resp="#relecture-claude">À savoir le seigneur de Fleury Baron de Milly, et Conseiller en son privé Conseil.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s186"><orig>Et pour les Ligues des Griſons<lb/>monſieur Granger Conſeiller, &amp; Maiſtre d'hoſtel<lb/>ordinaire de ſadicte Majeſté.</orig><reg>Et pour les Ligues des Grisons monsieur Granger Conseiller, et Maître d'hôtel ordinaire de sadite Majesté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s187"><orig>Et apres les noms des<lb/>Ambaſſadeurs deſdits Cantons deputez pour venir<lb/>trouuer ſadicte Majeſté, pour iurer &amp; confirmer la¬<lb/>dicte alliance, ſuyuant la couſtume ancienne.<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$20/canvas"/><milestone unit="page" n="19"/></orig><reg>Et après les noms des Ambassadeurs desdits Cantons députés pour venir trouver sadite Majesté, pour jurer et confirmer ladite alliance, suivant la coutume ancienne.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s188"><orig><lb/>LEDIT ſieur de Fleury Ambaſſadeur fit deter¬<lb/>miner le iour, que tous les Ambaſſadeurs des Can¬<lb/>tons, Suiſſes, Griſons, &amp; alliez ſe deuoient trouuer à<lb/>Salleurre,</orig><reg resp="#relecture-claude">LEDIT sieur de Fleury Ambassadeur fit déterminer le jour, que tous les Ambassadeurs des Cantons, Suisses, Grisons, et alliés se devaient trouver à Soleure,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s189"><orig>qui fut le quatrieſme iour de Nouembre<lb/>audit an mil cinq cens quatre vingts &amp; deux, où ils<lb/>furent par luy receus fort magnifiquemẽt auecques<lb/>leurs ſuittes,</orig><reg resp="#relecture-claude">qui fut le quatrième jour de Novembre audit an mil cinq cent quatre-vingt-et-deux, où ils furent par lui reçus fort magnifiquement avec leurs suites,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s190"><orig>cela faict s'acheminerent en France, &amp;<lb/>afin qu'ils fuſſent plus commodement traictez par<lb/>les chemins, ordõna quatre Mareſchaux des logis,<lb/>qui les acconduirent iuſques à Dijon en toute ſeu¬<lb/>reté,</orig><reg resp="#relecture-claude">cela fait s'acheminèrent en France, et afin qu'ils fussent plus commodément traités par les chemins, ordonna quatre Maréchaux des logis, qui les acconduirent jusques à Dijon en toute sûreté,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s191"><orig>nonobſtant la difficulté des chemins, à cauſe<lb/>du deſbordement des eaux &amp; mauuais temps qu'il<lb/>faiſoit pour lors.</orig><reg resp="#relecture-claude">nonobstant la difficulté des chemins, à cause du débordement des eaux et mauvais temps qu'il faisait pour lors.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s192"><orig>Le Roy eſtant aduerty de la venuë<lb/>deſdits Ambaſſadeurs, enuoya au deuant d'eux les<lb/>ſeigneurs de Verenne &amp; Granger, iuſques à la ville<lb/>de Dijon, afin que ladicte ville les receuſt honnora¬<lb/>blement.</orig><reg>Le Roi étant averti de la venue desdits Ambassadeurs, envoya au devant d'eux les seigneurs de Verenne et Granger, jusques à la ville de Dijon, afin que ladite ville les reçût honorablement.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s193"><orig>Ce qui fut faict auecques ſalutation &amp; al¬<lb/>legreſſe d'artillerie, &amp; ſortirẽt les Eſcheuins &amp; prin¬<lb/>cipaux ſeigneurs fort honnorablement accompa¬<lb/>gnez pour aller au deuant d'eux, &amp; les receuoir &amp;<lb/>conduire en ladicte ville.</orig><reg>Ce qui fut fait avec salutation et allégresse d'artillerie, et sortirent les Échevins et principaux seigneurs fort honorablement accompagnés pour aller au devant d'eux, et les recevoir et conduire en ladite ville.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s194"><orig>A l'entree de laquelle<lb/>eſtoient grãd nombre d'harquebouſiers &amp; ſoldats<lb/>en fort bel ordre &amp; equipage, qui les ſalüerent, fai¬<lb/>ſans reſiouyſſance de leur bien venuë, auecques vne<lb/>infinité d'harquebouſades.</orig><reg resp="#relecture-claude">À l'entrée de laquelle étaient grand nombre d'arquebusiers et soldats en fort bel ordre et équipage, qui les saluèrent, faisant réjouissance de leur bienvenue, avec une infinité d'arquebusades.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s195"><orig>Et eſtans entrez furent<lb/>conduits aux logis pour eux ordonnez par leſdits<lb/>Eſcheuins &amp; ſeigneurs, où leur furent preſentez<lb/>confitures, hypocras, &amp; du plus excellent vin, leur<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$21/canvas"/><milestone unit="page" n="20"/><lb/>faiſant offre de la part de ſa Majeſté.</orig><reg>Et étant entrés furent conduits aux logis pour eux ordonnés par lesdits Échevins et seigneurs, où leur furent présentés confitures, hypocras, et du plus excellent vin, leur faisant offre de la part de sa Majesté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s196"><orig>Et ſuyuant ſon<lb/>tres-expres commandement de leur fournir tout<lb/>ce que leur ſeroit beſoing, adiouſtans que de leur<lb/>part il ne leur ſçauroit aduenir choſe plus agreable,<lb/>que l'alliance faicte &amp; renouuelee par la Majeſté du<lb/>Roy auec les Cantons:</orig><reg>Et suivant son très exprès commandement de leur fournir tout ce que leur serait besoin, ajoutant que de leur part il ne leur saurait advenir chose plus agréable, que l'alliance faite et renouvelée par la Majesté du Roi avec les Cantons:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s197"><orig>Leſquels leurs feirent decla¬<lb/>ration &amp; remonſtrance, que durant qu'ils ſeront en<lb/>la bonne grace du Roy, ils ſerõt touſiours prompts<lb/>à luy faire ſeruice en toutes les occaſiõs qui ſe pour¬<lb/>ront offrir.</orig><reg resp="#relecture-claude">Lesquels leur firent déclaration et remontrance, que durant qu'ils seront en la bonne grâce du Roi, ils seront toujours prompts à lui faire service en toutes les occasions qui se pourront offrir.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s198"><orig>Et le meſme iour les ſeigneurs de Verẽ¬<lb/>ne &amp; Granger ſe preſenterẽt auſdits Ambaſſadeurs<lb/>de la part de ſa Majeſté, diſant auoir charge de les<lb/>conduire à Paris,</orig><reg>Et le même jour les seigneurs de Verenne et Granger se présentèrent auxdits Ambassadeurs de la part de sa Majesté, disant avoir charge de les conduire à Paris,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s199"><orig>leur faiſant offre de les aſſiſter, &amp;<lb/>faire ſeruice en tout endroict: &amp; le lendemain les<lb/>Eſcheuins &amp; ſeigneurs de ladicte ville de Dijon in¬<lb/>uiterent à ſoupper en l'hoſtel de Monſieur le Duc<lb/>du Maine,</orig><reg resp="#relecture-claude">leur faisant offre de les assister, et faire service en tout endroit: et le lendemain les Échevins et seigneurs de ladite ville de Dijon invitèrent à souper en l'hôtel de Monsieur le Duc du Maine,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s200"><orig>gouuerneur du Duché de Bourgongne,<lb/>leſdits Ambaſſadeurs des ligues &amp; gentilshommes<lb/>de leur ſuitte, où ils furent fort honnorablement<lb/>traictez.</orig><reg>gouverneur du Duché de Bourgogne, lesdits Ambassadeurs des ligues et gentilshommes de leur suite, où ils furent fort honorablement traités.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s201"><orig>Et durant le temps qu'ils ont reſidé dans<lb/>ladicte ville, leur ont eſté faicts pluſieurs aubades &amp;<lb/>autres reſiouyſſances, auec toutes ſortes d'inſtru¬<lb/>ments.</orig><reg resp="#relecture-claude">Et durant le temps qu'ils ont résidé dans ladite ville, leur ont été faits plusieurs aubades et autres réjouissances, avec toutes sortes d'instruments.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s202"><orig><lb/>APRES toutes ces ſumptuoſitez &amp; magnificen¬<lb/>ces ledit ſeigneur de Verenne, conducteur d'vne<lb/>partie deſdits Ambaſſadeurs, ſuyuant ſa charge, de<lb/>laquelle il s'eſt ſi bien acquitté au grand contente¬<lb/>mẽt d'vn chacun d'eux,</orig><reg>APRÈS toutes ces somptuosités et magnificences ledit seigneur de Verenne, conducteur d'une partie desdits Ambassadeurs, suivant sa charge, de laquelle il s'est si bien acquitté au grand contentement d'un chacun d'eux,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s203"><orig>qu'il n'eſt poſſible de mieux<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$22/canvas"/><milestone unit="page" n="21"/><lb/>faire, les viſitant ordinairement en leurs logis, &amp; les<lb/>pouruoyant de tout ce qui leur eſtoit neceſſaire,<lb/>comme auſſi de meſme a faict le ſeigneur Granger,</orig><reg>qu'il n'est possible de mieux faire, les visitant ordinairement en leurs logis, et les pourvoyant de tout ce qui leur était nécessaire, comme aussi de même a fait le seigneur Granger,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s204"><orig><lb/>les acconduit depuis ladicte ville de Dijon iuſques<lb/>à la ville de Troye.</orig><reg resp="#relecture-claude">les acconduit depuis ladite ville de Dijon jusques à la ville de Troyes.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s205"><orig>Dequoy les ſeigneurs gouuer¬<lb/>neur &amp; les habitans d'icelle en eſtans aduertis, &amp;<lb/>par commandement expres de ſadicte Majeſté, les<lb/>receurent encores auec plus grande magnificen¬<lb/>ce que ceux de ladicte ville de Dijon,</orig><reg>De quoi les seigneurs gouverneur et les habitants d'icelle en étant avertis, et par commandement exprès de sadite Majesté, les reçurent encore avec plus grande magnificence que ceux de ladite ville de Dijon,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s206"><orig>&amp; le ſeigneur<lb/>de Touteuille, gouuerneur de ladicte ville de<lb/>Troye, leur feiſt vn treſſumptueux banquet, accõ¬<lb/>pagné de grandes reſiouyſſances &amp; allegreſſes,</orig><reg resp="#relecture-claude">et le seigneur de Touteville, gouverneur de ladite ville de Troyes, leur fit un très somptueux banquet, accompagné de grandes réjouissances et allégresses,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s207"><orig>qui<lb/>durerent le iour entier:</orig><reg resp="#relecture-claude">qui durèrent le jour entier:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s208"><orig>Et de ladicte ville de Troye<lb/>furent cõduits leſdits ſeigneurs Ambaſſadeurs iuſ¬<lb/>ques au pont de Charenton pres Paris, où ſa Maje¬<lb/>ſté auoit donné ordre de les faire receuoir.</orig><reg resp="#relecture-claude">Et de ladite ville de Troyes furent conduits lesdits seigneurs Ambassadeurs jusques au pont de Charenton près Paris, où sa Majesté avait donné ordre de les faire recevoir.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s209"><orig>Et quãd<lb/>toutes les trouppes furent là aſſemblees, leſdits ſei¬<lb/>gneurs de Mãdelot &amp; de Haultefort, leſquels ſoubz<lb/>l'authorité du Roy, auoient conclud &amp; accordé la¬<lb/>dicte alliance auec leſdictes ligues,</orig><reg resp="#relecture-claude">Et quand toutes les troupes furent là assemblées, lesdits seigneurs de Mandelot et de Hautefort, lesquels sous l'autorité du Roi, avaient conclu et accordé ladite alliance avec lesdites ligues,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s210"><orig>ſe trouuerẽt au¬<lb/>dit lieu de Charenton, pour ſe reſiouyr de leur ve¬<lb/>nue &amp; determination faicte auec les tres-puiſſants<lb/>des ligues, &amp; la ratifier ſelõ l'accord entre eux faict:<lb/>&amp; là leur fuſt appreſté vn ſumptueux feſtin pour le<lb/>diſner.</orig><reg resp="#relecture-claude">se trouvèrent audit lieu de Charenton, pour se réjouir de leur venue et détermination faite avec les très puissants des ligues, et la ratifier selon l'accord entre eux fait: et là leur fut apprêté un somptueux festin pour le dîner.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s211"><orig>Lequel receu, en remercie Dieu, &amp; loüe les<lb/>traictemens à eux faicts, cheminerẽt vers Paris auec<lb/>leſdits ſeigneurs Ambaſſadeurs.</orig><reg resp="#relecture-claude">Lequel reçu, en remercie Dieu, et loue les traitements à eux faits, cheminèrent vers Paris avec lesdits seigneurs Ambassadeurs.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s212"><orig>Et enuiron la moi¬<lb/>tié du chemin rencontrerent Meſſeigneurs le Ma¬<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$23/canvas"/><milestone unit="page" n="22"/><lb/>reſchal d'Omont &amp; de la Guiche, grand Maiſtre de<lb/>l'artillerie de France, accompagnez de pluſieurs au¬<lb/>tres ſeigneurs &amp; gentils-hommes de la part de ſa<lb/>Majeſté.</orig><reg resp="#relecture-claude">Et environ la moitié du chemin rencontrèrent Messeigneurs le Maréchal d'Aumont et de la Guiche, grand Maître de l'artillerie de France, accompagnés de plusieurs autres seigneurs et gentilshommes de la part de sa Majesté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s213"><orig>Leſquels receurent &amp; ſalüerẽt fort humai¬<lb/>nement leſdits Ambaſſadeurs, les aſſeurant auec<lb/>grandes remonſtrances &amp; accolades de la reſiouyſ¬<lb/>ſance de leur bien-venuë vers ſa Majeſté: &amp; que de<lb/>leur part eſtoient ſi contents &amp; reſiouys de ladicte<lb/>confederation faicte auec leſdits ſeigneurs des Cã¬<lb/>tons,</orig><reg resp="#relecture-claude">Lesquels reçurent et saluèrent fort humainement lesdits Ambassadeurs, les assurant avec grandes remontrances et accolades de la réjouissance de leur bienvenue vers sa Majesté: et que de leur part étaient si contents et réjouis de ladite confédération faite avec lesdits seigneurs des Cantons,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s214"><orig>que choſe plus aggreable ne leur euſt peu ad¬<lb/>uenir.</orig><reg>que chose plus agréable ne leur eût pu advenir.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s215"><orig>Et lors le treſilluſtre Cheualier, Colomnel, &amp;<lb/>Schuletheis du Canton de Lucerne, Ludwig Pfif¬<lb/>fer, comme le premier allant en ordre deuant les au¬<lb/>tres Ambaſſadeurs des Cantons &amp; leurs Coalliez,</orig><reg resp="#relecture-claude">Et lors le très illustre Chevalier, Colonel, et Schuletheis du Canton de Lucerne, Ludwig Pfiffer, comme le premier allant en ordre devant les autres Ambassadeurs des Cantons et leurs Coalliés,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s216"><orig><lb/>feiſt reſponce qu'il louoit Dieu grandement, de ce<lb/>que l'ancienne alliance de la Couronne de France<lb/>&amp; de leurs ſeigneurs ſuperieurs eſtoit renouuelee<lb/>auec ladicte Majeſté du Roy.</orig><reg>fit réponse qu'il louait Dieu grandement, de ce que l'ancienne alliance de la Couronne de France et de leurs seigneurs supérieurs était renouvelée avec ladite Majesté du Roi.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s217"><orig>De laquelle alliance<lb/>ils auoient charge, pouuoir, &amp; commandement de<lb/>leurſdits ſeigneurs &amp; ſuperieurs, ratifier, confirmer,<lb/>&amp; ſolemnellement iurer auec ſadicte Majeſté, ainſi<lb/>qu'il a eſté anciennement accouſtumé faire.</orig><reg>De laquelle alliance ils avaient charge, pouvoir, et commandement de leursdits seigneurs et supérieurs, ratifier, confirmer, et solennellement jurer avec sadite Majesté, ainsi qu'il a été anciennement accoutumé faire.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s218"><orig>Ce que<lb/>eſt de leur part treſagreable, deſirans, comme bons<lb/>&amp; tres-affectionnez, de promptement l'executer:</orig><reg>Ce que est de leur part très agréable, désirant, comme bons et très affectionnés, de promptement l'exécuter:</reg></seg><seg xml:id="briefdiscoursdel00tatt_s219"><orig><lb/>Remonſtrãt que comme leſdits ſeigneurs ont eſtez<lb/>touſiours fidelles &amp; affectionnez à la Couronne de<lb/>France, ils deſirent continuer à l'aduenir.</orig><reg>Remontrant que comme lesdits seigneurs ont été toujours fidèles et affectionnés à la Couronne de France, ils désirent continuer à l'avenir.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s220"><orig>Et ledit<lb/>ſeigneur Mareſchal d'Omont &amp; de la Guiche ac¬<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$24/canvas"/><milestone unit="page" n="23"/><lb/>compagnerẽt leſdits ſeigneurs Ambaſſadeurs vers<lb/>ladicte ville de Paris.</orig><reg resp="#relecture-claude">Et ledit seigneur Maréchal d'Aumont et de la Guiche accompagnèrent lesdits seigneurs Ambassadeurs vers ladite ville de Paris.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s221"><orig>De laquelle les Preuoſt, Eſche¬<lb/>uins, &amp; principaux officiers, Archers, &amp; leur ſuitte,<lb/>habillez de l'ancienne couleur, &amp; richement accou¬<lb/>ſtrez, ſortirẽt hors ladicte ville auecques bel ordre,</orig><reg resp="#relecture-claude">De laquelle les Prévôt, Échevins, et principaux officiers, Archers, et leur suite, habillés de l'ancienne couleur, et richement accoutrés, sortirent hors ladite ville avec bel ordre,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s222"><orig><lb/>&amp; en grand magnificence, &amp; vindrent au deuant<lb/>deſdits ſeigneurs Ambaſſadeurs, où ils feirent re¬<lb/>monſtrance tres-honnorable de leur bonne affe¬<lb/>ction,</orig><reg>et en grand magnificence, et vinrent au devant desdits seigneurs Ambassadeurs, où ils firent remontrance très honorable de leur bonne affection,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s223"><orig>ſuyuant l'ancienne intelligence &amp; amitié qui<lb/>a touſiours eſté entre leſdits habitans de ladicte vil¬<lb/>le de Paris &amp; leſdits ſeigneurs des Ligues: &amp; qu'ils<lb/>eſperent ſucceder à l'aduenir de mieux en mieux au<lb/>moyen de ladicte alliance renouuelee auec la Ma¬<lb/>jeſté du Roy.</orig><reg>suivant l'ancienne intelligence et amitié qui a toujours été entre lesdits habitants de ladite ville de Paris et lesdits seigneurs des Ligues: et qu'ils espèrent succéder à l'avenir de mieux en mieux au moyen de ladite alliance renouvelée avec la Majesté du Roi.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s224"><orig>Et faudroit, à la verité, vn long diſ¬<lb/>cours, qui voudroit particulariſer toutes les honne¬<lb/>ſtetez, gracieuſetez, &amp; magnificences qui furent fai¬<lb/>ctes par leſdits ſeigneurs Bourgeois, marchands, &amp;<lb/>habitans de ladicte ville.</orig><reg resp="#relecture-claude">Et faudrait, à la vérité, un long discours, qui voudrait particulariser toutes les honnêtetés, gracieusetés, et magnificences qui furent faites par lesdits seigneurs Bourgeois, marchands, et habitants de ladite ville.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s225"><orig>Et furent accompagnez<lb/>par leſdits ſeigneurs dedans ladicte ville, iuſques à<lb/>leur logis ſis à la rue Sainct Denys, &amp; és enuirons:<lb/>&amp; ce iour ſe paſſa auecques grande reſiouyſſance &amp;<lb/>melodie de toutes ſortes d'inſtruments.</orig><reg resp="#relecture-claude">Et furent accompagnés par lesdits seigneurs dedans ladite ville, jusques à leur logis sis à la rue Saint-Denis, et ès environs: et ce jour se passa avec grande réjouissance et mélodie de toutes sortes d'instruments.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s226"><orig><lb/>LE iour ſuyuant au matin furent ſaluez des trõ¬<lb/>pettes du Roy chacun des ſeigneurs Ambaſſa¬<lb/>deurs, &amp; apres les deputez de la ville allerent au lo¬<lb/>gis dudit ſeigneur Colomnel Pfiffer:</orig><reg resp="#relecture-claude">LE jour suivant au matin furent salués des trompettes du Roi chacun des seigneurs Ambassadeurs, et après les députés de la ville allèrent au logis dudit seigneur Colonel Pfiffer:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s227"><orig>Auquel lieu<lb/>eſtoiẽt pour lors aſſemblez tous les Ambaſſadeurs<lb/>deſdictes ligues, où ils leur furent faicts des grands<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$25/canvas"/><milestone unit="page" n="24"/><lb/>preſents des meilleurs vins, hypocras, &amp; patiſſeries,<lb/>&amp; autres choſes fort exquiſes pour faire bõne che¬<lb/>re, &amp; reſiouyſſance à eux &amp; leur ſuitte.</orig><reg resp="#relecture-claude">Auquel lieu étaient pour lors assemblés tous les Ambassadeurs desdites ligues, où ils leur furent faits des grands présents des meilleurs vins, hypocras, et pâtisseries, et autres choses fort exquises pour faire bonne chère, et réjouissance à eux et leur suite.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s228"><orig>Ce qui fuſt<lb/>continué par chacun iour ce-pendant qu'ils ont<lb/>eſté en ladicte ville de Paris.</orig><reg>Ce qui fut continué par chacun jour cependant qu'ils ont été en ladite ville de Paris.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s229"><orig>Et le meſmes leur fuſt<lb/>preſenté de la part de Madame la Ducheſſe de Lon¬<lb/>gueuille, &amp; furẽt feſtoyez en particulier de pluſieurs<lb/>Princes, Princeſſes, &amp; autres grands ſeigneurs fort<lb/>ſomptueuſement, comme il ſera dit cy apres.</orig><reg resp="#relecture-claude">Et le même leur fut présenté de la part de Madame la Duchesse de Longueville, et furent festoyés en particulier de plusieurs Princes, Princesses, et autres grands seigneurs fort somptueusement, comme il sera dit ci-après.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s230"><orig><lb/>PREMIEREMENT, le ſeigneur de Bellieure<lb/>feiſt le ieudy xxix. de Nouembre enſuyuãt, vn ſum¬<lb/>ptueux &amp; magnifique feſtin à la diſnee auſdits ſei¬<lb/>gneurs Ambaſſadeurs &amp; leur ſuitte,</orig><reg resp="#relecture-claude">PREMIÈREMENT, le seigneur de Bellièvre fit le jeudi xxix. de Novembre ensuivant, un somptueux et magnifique festin à la dînée auxdits seigneurs Ambassadeurs et leur suite,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s231"><orig>ſe reſiouyſſant<lb/>fort ioyeuſement, à cauſe que ledit ſeigneur auoit<lb/>eſté Ambaſſadeur vers leſdits ſeigneurs des ligues,<lb/>auec leſquelles il auoit prins cognoiſſance &amp; ami¬<lb/>tié eſtant audit pays: &amp; apres le diſner finy leſdits<lb/>ſeigneurs Ambaſſadeurs allerent ſaluer la Majeſté<lb/>du Roy,</orig><reg>se réjouissant fort joyeusement, à cause que ledit seigneur avait été Ambassadeur vers lesdits seigneurs des ligues, avec lesquelles il avait pris connaissance et amitié étant audit pays: et après le dîner fini lesdits seigneurs Ambassadeurs allèrent saluer la Majesté du Roi,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s232"><orig>de la Royne ſon eſpouſe, &amp; la Royne ſa<lb/>mere.</orig><reg>de la Reine son épouse, et la Reine sa mère.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s233"><orig><lb/>LE ſamedy enſuyuant Monſeigneur le Duc de<lb/>Guyſe les inuita à diſner, &amp; les enuoya querir auec¬<lb/>ques coches, &amp; tous les gẽtils hommes de leur ſuit¬<lb/>te, les receuant en ſon hoſtel magnifiquement, eſtãt<lb/>aſſiſté de pluſieurs autres Princes &amp; ſeigneurs pour<lb/>leur tenir compagnie.</orig><reg resp="#relecture-claude">LE samedi ensuivant Monseigneur le Duc de Guise les invita à dîner, et les envoya quérir avec coches, et tous les gentilshommes de leur suite, les recevant en son hôtel magnifiquement, étant assisté de plusieurs autres Princes et seigneurs pour leur tenir compagnie.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s234"><orig>Et fuſt ledit feſtin non ſeule¬<lb/>ment orné d'innumerables ſortes de viandes, mais<lb/>auſſi de toutes ſortes d'inſtruments de muſique: &amp;<fw type="quiremarks"><lb/>lors</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$26/canvas"/><milestone unit="page" n="25"/><lb/>lors ſe ſouuenant d'vne part &amp; d'autre de l'ancien¬<lb/>ne amitié de leurs predeceſſeurs fuſt promis deſlors<lb/>la continuer &amp; entretenir.</orig><reg resp="#relecture-claude">Et fut ledit festin non seulement orné d'innumérables sortes de viandes, mais aussi de toutes sortes d'instruments de musique: et lors se souvenant d'une part et d'autre de l'ancienne amitié de leurs prédécesseurs fut promis dès lors la continuer et entretenir.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s235"><orig><lb/>LE lendemain, qui fuſt le Dimenche ſuyuant,<lb/>voulant ſadicte Majeſté donner ordre à ratifier &amp;<lb/>iurer l'alliance qui auoit eſté faicte &amp; concluë par<lb/>leſdits Ambaſſadeurs deputez par ſa Majeſté en la¬<lb/>dicte ville de Saleurre,</orig><reg resp="#relecture-claude">LE lendemain, qui fut le Dimanche suivant, voulant sadite Majesté donner ordre à ratifier et jurer l'alliance qui avait été faite et conclue par lesdits Ambassadeurs députés par sa Majesté en ladite ville de Soleure,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s236"><orig>auecques les Ambaſſadeurs<lb/>deputez du pays des ligues: ordonna que cela ſe fe¬<lb/>roit en l'Egliſe noſtre Dame de Paris, qui eſt la prin¬<lb/>cipale de ladicte ville,</orig><reg resp="#relecture-claude">avec les Ambassadeurs députés du pays des ligues: ordonna que cela se ferait en l'Église Notre-Dame de Paris, qui est la principale de ladite ville,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s237"><orig>où fuſt le cœur d'icelle ſom¬<lb/>ptueuſement preparé, tant à l'endroit &amp; reſidence<lb/>de ſa Majeſté, que là où ſeroient aſſis les Ambaſſa¬<lb/>deurs deſdictes ligues.</orig><reg resp="#relecture-claude">où fut le chœur d'icelle somptueusement préparé, tant à l'endroit et résidence de sa Majesté, que là où seraient assis les Ambassadeurs desdites ligues.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s238"><orig>Sa Majeſté enuoya des co¬<lb/>ches à les receuoir &amp; conduire à ladicte Egliſe, &amp;<lb/>furẽt accompagnez de pluſieurs ſeigneurs: &amp; là aſ¬<lb/>ſiſterent tous les Ambaſſadeurs des Princes eſtran¬<lb/>gers, qui eſtoient en la Cour pour lors.</orig><reg>Sa Majesté envoya des coches à les recevoir et conduire à ladite Église, et furent accompagnés de plusieurs seigneurs: et là assistèrent tous les Ambassadeurs des Princes étrangers, qui étaient en la Cour pour lors.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s239"><orig><lb/>ET eſtans tous aſſemblez audit lieu monſieur<lb/>l'Eueſque d'Ippe celebra la Meſſe fort ſolemnelle¬<lb/>ment, auec vne incroyable harmonie de muſique:<lb/>&amp; y aſſiſterent auſſi meſſeigneurs les Reuerendiſſi¬<lb/>mes Cardinaux de Bourbon,</orig><reg resp="#relecture-claude">ET étant tous assemblés audit lieu monsieur l'Évêque d'Ippe célébra la Messe fort solennellement, avec une incroyable harmonie de musique: et y assistèrent aussi messeigneurs les Révérendissimes Cardinaux de Bourbon,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s240"><orig>de Guyſe, &amp; Birague,<lb/>&amp; apres la Meſſe dicte ſe miſt au ſiege ordõné pour<lb/>iurer ladicte alliance, deuant lequel ſe preſenterent<lb/>leſdits ſeigneurs Ambaſſadeurs des ligues: aſſiſtans<lb/>leſdits ſeigneurs de Mandelot,</orig><reg>de Guise, et Birague, et après la Messe dite se mit au siège ordonné pour jurer ladite alliance, devant lequel se présentèrent lesdits seigneurs Ambassadeurs des ligues: assistant lesdits seigneurs de Mandelot,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s241"><orig>Haultefort, &amp; Gran¬<lb/>ger, de la part du Roy.</orig><reg resp="#relecture-claude">Hautefort, et Granger, de la part du Roi.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s242"><orig>Et lors fuſt ladicte alliance<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$27/canvas"/><milestone unit="page" n="26"/><lb/>preſentee, eſcrite, &amp; ſeellee deſdits Cantons, &amp; pre¬<lb/>ſentee par Iean Iacob de Stal Secretaire de la ville<lb/>de Saleurre.</orig><reg resp="#relecture-claude">Et lors fut ladite alliance présentée, écrite, et scellée desdits Cantons, et présentée par Jean Jacob de Stal Secrétaire de la ville de Soleure.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s243"><orig>Et alors le Colomnel Pfiffer de la part<lb/>de ſon Canton de Lucerne, &amp; au nom des autres<lb/>Cantons &amp; Coalliez, fiſt entendre à ſa Majeſté par<lb/>le ſeigneur Capitaine Balthaſar de Griſſach ſon<lb/>truchement, que leurs ſeigneurs &amp; ſuperieurs les a¬<lb/>uoient enuoyez vers ſa Majeſté.</orig><reg resp="#relecture-claude">Et alors le Colonel Pfiffer de la part de son Canton de Lucerne, et au nom des autres Cantons et Coalliés, fit entendre à sa Majesté par le seigneur Capitaine Balthasar de Grissach son truchement, que leurs seigneurs et supérieurs les avaient envoyés vers sa Majesté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s244"><orig>En premier lieu,<lb/>pour luy faire la reuerẽce, &amp; pour la remercier treſ-<lb/>humblement de ce qu'elle s'eſtoit daignee de re¬<lb/>nouueler l'ancienne alliance &amp; confederation,</orig><reg resp="#relecture-claude">En premier lieu, pour lui faire la révérence, et pour la remercier très humblement de ce qu'elle s'était daignée de renouveler l'ancienne alliance et confédération,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s245"><orig>qui<lb/>auoit eſté de long temps entre les predeceſſeurs de<lb/>ſa Majeſté &amp; leurs predeceſſeurs, en laquelle eux &amp;<lb/>leur peuple ſeroient tant plus aiſément condeſcen¬<lb/>dus,</orig><reg>qui avait été de longtemps entre les prédécesseurs de sa Majesté et leurs prédécesseurs, en laquelle eux et leur peuple seraient tant plus aisément condescendus,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s246"><orig>pour la particuliere affection &amp; bonne volonté<lb/>que ſa Majeſté leur auoit touſiours demonſtree.</orig><reg>pour la particulière affection et bonne volonté que sa Majesté leur avait toujours démontrée.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s247"><orig><lb/>Auſſi par les grandes ſommes de deniers qu'elle a¬<lb/>uoit faict porter en leur pays pour les contenter de<lb/>ce qui leur eſtoit deu, tant de penſions, que d'autres<lb/>eſpeces de debtes: dont ils remercioient treshum¬<lb/>blement ſa Majeſté,</orig><reg>Aussi par les grandes sommes de deniers qu'elle avait fait porter en leur pays pour les contenter de ce qui leur était dû, tant de pensions, que d'autres espèces de dettes: dont ils remerciaient très humblement sa Majesté,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s248"><orig>laquelle ſe pourroit aſſeurer de<lb/>leur amitié, ainſi qu'ils luy feroiẽt paroiſtre en tou¬<lb/>tes occaſiõs qu'elle les voudroit employer par tous<lb/>les humbles ſeruices à eux poſſibles.</orig><reg>laquelle se pourrait assurer de leur amitié, ainsi qu'ils lui feraient paraître en toutes occasions qu'elle les voudrait employer par tous les humbles services à eux possibles.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s249"><orig>Et combien<lb/>que par ledit contract d'alliance il eſtoit porté d'en¬<lb/>uoyer vn nombre de leurs hommes iuſques à ſeize<lb/>mil, ſi eſtoit-ce, que graces à Dieu,</orig><reg>Et combien que par ledit contrat d'alliance il était porté d'envoyer un nombre de leurs hommes jusques à seize mille, si était-ce, que grâces à Dieu,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s250"><orig>leurs forces<lb/>eſtoient telles, quand ſa Majeſté en auroit de be¬<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$28/canvas"/><milestone unit="page" n="27"/><lb/>ſoing de le ſecourir auecques quarante ou cinquã¬<lb/>te mil hommes, &amp; de les rendre en vingt iours en<lb/>ſon Royaume pour les employer cõtre que ce ſoit:<lb/>auſſi de preferer leſdictes forces à toutes autres al¬<lb/>liãces qu'ils euſſent faicts auecques quelques Prin¬<lb/>ces,</orig><reg resp="#relecture-claude">leurs forces étaient telles, quand sa Majesté en aurait de besoin de le secourir avec quarante ou cinquante mille hommes, et de les rendre en vingt jours en son Royaume pour les employer contre que ce soit: aussi de préférer lesdites forces à toutes autres alliances qu'ils eussent faits avec quelques Princes,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s251"><orig>que ce ſoit depuis l'an 1522.</orig><reg>que ce soit depuis l'an 1522.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s252"><orig>Que leurs ſeigneurs<lb/>s'aſſeuroient auſſi de leur coſté que ſa Majeſté fe¬<lb/>roit le reciproque, quãd ils ſeroient enuahis &amp; mo¬<lb/>leſtez de qui que ce fuſt.</orig><reg>Que leurs seigneurs s'assuraient aussi de leur côté que sa Majesté ferait le réciproque, quand ils seraient envahis et molestés de qui que ce fût.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s253"><orig>Eſtans doncques venus icy<lb/>de la part de leurs ſeigneurs &amp; ſuperieurs, auec pou¬<lb/>uoir expres de iurer ceſte ſaincte alliance, auec in¬<lb/>tention de tenir &amp; obſeruer fidelement le contenu<lb/>d'icelle de poinct en poinct, ils eſperoient de meſ¬<lb/>me de ſadicte Majeſté.</orig><reg>Étant donc venus ici de la part de leurs seigneurs et supérieurs, avec pouvoir exprès de jurer cette sainte alliance, avec intention de tenir et observer fidèlement le contenu d'icelle de point en point, ils espéraient de même de sadite Majesté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s254"><orig>Priant Dieu là deſſus de be¬<lb/>nir vn ſi ſainct œuure, &amp; donner ſa grace, afin que<lb/>elle puiſſe longuement durer, &amp; continuer ſoubz le<lb/>regne de ſa Majeſté,</orig><reg>Priant Dieu là-dessus de bénir un si saint œuvre, et donner sa grâce, afin que elle puisse longuement durer, et continuer sous le règne de sa Majesté,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s255"><orig>&amp; à icelle donner lignee pro¬<lb/>creée d'elle, qui auec pareille affection &amp; volonté,<lb/>que celle de ſa Majeſté puiſſe perpetuer ladicte al¬<lb/>liance, &amp; à eux donner la grace de bien ſeruir &amp; aſſi¬<lb/>ſter ſadicte Majeſté en tout ce qu'elle les voudra<lb/>employer.</orig><reg resp="#relecture-claude">et à icelle donner lignée procréée d'elle, qui avec pareille affection et volonté, que celle de sa Majesté puisse perpétuer ladite alliance, et à eux donner la grâce de bien servir et assister sadite Majesté en tout ce qu'elle les voudra employer.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s256"><orig><lb/>LA deſſus le Roy par ſa propre bouche remer¬<lb/>cia fort affectionnément les ſeigneurs deputez des<lb/>ligues de la bonne amitié, volonté, &amp; affection que<lb/>eux &amp; tout leur peuple en general luy portoient, &amp;<lb/>de ce qu'ils s'eſtoient ſi promptemẽt reſolus en l'al¬<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$29/canvas"/><milestone unit="page" n="28"/><lb/>liance.</orig><reg resp="#relecture-claude">LÀ-dessus le Roi par sa propre bouche remercia fort affectionnément les seigneurs députés des ligues de la bonne amitié, volonté, et affection que eux et tout leur peuple en général lui portaient, et de ce qu'ils s'étaient si promptement résolus en l'alliance.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s257"><orig>Dont enſuyuant les veſtiges de ſes predeceſ¬<lb/>ſeurs, il les auoit recherchez, &amp; du bon recueil qu'ils<lb/>auoient faict à ſes Ambaſſadeurs: les priant de croi¬<lb/>re,</orig><reg>Dont ensuivant les vestiges de ses prédécesseurs, il les avait recherchés, et du bon recueil qu'ils avaient fait à ses Ambassadeurs: les priant de croire,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s258"><orig>que ſi iamais ſes predeceſſeurs leur auroient por¬<lb/>té bonne volonté, qu'il ne la vouloit pas ſeulement<lb/>enſuyuir, ains l'augmenter de plus en plus, ainſi que<lb/>ſa Majeſté leur feroit paroiſtre à toutes occaſions<lb/>qui ſe pourroient preſenter,</orig><reg resp="#relecture-claude">que si jamais ses prédécesseurs leur auraient porté bonne volonté, qu'il ne la voulait pas seulement ensuivir, ains l'augmenter de plus en plus, ainsi que sa Majesté leur ferait paraître à toutes occasions qui se pourraient présenter,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s259"><orig>iuſques à y employer ſa<lb/>propre perſonne, s'il eſtoit de beſoing.</orig><reg>jusques à y employer sa propre personne, s'il était de besoin.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s260"><orig>Que ſa Ma¬<lb/>jeſté les remercioit auſſi particulierement de l'offre<lb/>qu'ils luy faiſoient, que outre le nombre porté par<lb/>l'alliance ils luy offroient en cas de neceſſité de luy<lb/>enuoyer iuſques à cinquante mil hommes.</orig><reg>Que sa Majesté les remerciait aussi particulièrement de l'offre qu'ils lui faisaient, que outre le nombre porté par l'alliance ils lui offraient en cas de nécessité de lui envoyer jusques à cinquante mille hommes.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s261"><orig>Ce que<lb/>elle acceptoit auec pareille &amp; plus grande correſpõ¬<lb/>dance en leur endroit, quand ils auroient affaire de<lb/>ſes forces, iuſques à y employer ſa propre perſonne.</orig><reg>Ce que elle acceptait avec pareille et plus grande correspondance en leur endroit, quand ils auraient affaire de ses forces, jusques à y employer sa propre personne.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s262"><orig><lb/>Et d'autant que ce faict meritoit vn plus grand diſ¬<lb/>cours, ſa Majeſté commãda à monſeigneur le Car¬<lb/>dinal de Birague, Chancelier de France, de leur par¬<lb/>ler aux meſmes termes comme s'enſuit.</orig><reg>Et d'autant que ce fait méritait un plus grand discours, sa Majesté commanda à monseigneur le Cardinal de Birague, Chancelier de France, de leur parler aux mêmes termes comme s'ensuit.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s263"><orig><lb/>LES predeceſſeurs de ſa Majeſté auoient long<lb/>temps deſiré, &amp; recherché la confederation &amp; ami¬<lb/>tié des ſeigneurs des ligues, pour auoir entendu la<lb/>force d'vne tant valeureuſe &amp; vertueuſe nation,</orig><reg>LES prédécesseurs de sa Majesté avaient longtemps désiré, et recherché la confédération et amitié des seigneurs des ligues, pour avoir entendu la force d'une tant valeureuse et vertueuse nation,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s264"><orig>cõ¬<lb/>me eſt la voſtre: &amp; outre la ſincerité &amp; cõſtance que<lb/>vos peres ont monſtré aux traictez &amp; conuentions<lb/>qu'ils auoient auec la Couronne de France.</orig><reg>comme est la vôtre: et outre la sincérité et constance que vos pères ont montré aux traités et conventions qu'ils avaient avec la Couronne de France.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s265"><orig>Pour<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$30/canvas"/><milestone unit="page" n="29"/><lb/>mon regard (Meſſieurs) i'ay toutes les meſmes occa¬<lb/>ſions de vous aymer, eſtimer, cherir, &amp; embraſſer<lb/>voſtre amitié.</orig><reg>Pour mon regard (Messieurs) j'ai toutes les mêmes occasions de vous aimer, estimer, chérir, et embrasser votre amitié.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s266"><orig>Et outre, il me demeure imprimé en<lb/>la memoire, que dés mes premiers ans, comme auſ¬<lb/>ſi depuis le treſpas du feu Roy Henry, mon tres-<lb/>honnoré Seigneur &amp; pere,</orig><reg>Et outre, il me demeure imprimé en la mémoire, que dès mes premiers ans, comme aussi depuis le trépas du feu Roi Henri, mon très honoré Seigneur et père,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s267"><orig>qu'il plaiſe à Dieu tenir<lb/>en ſaincte paix: s'eſtant preſenté en ce Royaume de<lb/>ſi grandes &amp; diuerſes charges d'affaires, comme en¬<lb/>cores depuis au temps du Roy Charles mon frere,</orig><reg>qu'il plaise à Dieu tenir en sainte paix: s'étant présenté en ce Royaume de si grandes et diverses charges d'affaires, comme encore depuis au temps du Roi Charles mon frère,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s268"><orig><lb/>que Dieu abſolue, &amp; moy, entre tous les autres eſtrã¬<lb/>gers, n'auons trouué plus ferme, plus conſtante, ny<lb/>mieux à propos pour conſeruer noſtre eſtat,</orig><reg resp="#relecture-claude">que Dieu absolve, et moi, entre tous les autres étrangers, n'avons trouvé plus ferme, plus constante, ni mieux à propos pour conserver notre état,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s269"><orig>que<lb/>voſtre bonne intelligence &amp; confederation, laquel¬<lb/>le nous renouuelons de preſent.</orig><reg>que votre bonne intelligence et confédération, laquelle nous renouvelons de présent.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s270"><orig>Et particulieremẽt<lb/>ie vous diray, qu'au temps que par la volonté du¬<lb/>dit Roy Charles, mon Seigneur &amp; frere, i'ay prins la<lb/>charge &amp; adminiſtration des affaires de ce Royau¬<lb/>me, &amp; puis luy pleuſt me donner la conduitte de<lb/>toutes ſes armees.</orig><reg resp="#relecture-claude">Et particulièrement je vous dirai, qu'au temps que par la volonté dudit Roi Charles, mon Seigneur et frère, j'ai pris la charge et administration des affaires de ce Royaume, et puis lui plut me donner la conduite de toutes ses armées.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s271"><orig>Et eſtant continuellemẽt accom¬<lb/>pagné d'vn grand &amp; notable nombre de Capitai¬<lb/>nes, &amp; ſoldats de voſtre nation, i'ay paſſé auec eux<lb/>toutes les fortunes &amp; dangers qu'ordinairement la<lb/>guerre apporte, là où il pleuſt à Dieu me faire tant<lb/>de grace me dõner toutes les victoires que chacun<lb/>ſçait.</orig><reg>Et étant continuellement accompagné d'un grand et notable nombre de Capitaines, et soldats de votre nation, j'ai passé avec eux toutes les fortunes et dangers qu'ordinairement la guerre apporte, là où il plut à Dieu me faire tant de grâce me donner toutes les victoires que chacun sait.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s272"><orig>Depuis leſquelles eſtant de retour de mon<lb/>Royaume de Pologne, dont il pleuſt à Dieu m'ap¬<lb/>peller pour reuenir en ceſtuy-cy: i'ay cogneu en vo¬<lb/>ſtre nation la meſme bonne volonté vers moy,</orig><reg>Depuis lesquelles étant de retour de mon Royaume de Pologne, dont il plut à Dieu m'appeler pour revenir en cestui-ci: j'ai connu en votre nation la même bonne volonté vers moi,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s273"><orig>que<fw type="quiremarks"><lb/>D iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$31/canvas"/><milestone unit="page" n="30"/><lb/>au-parauant i'auois eſprouuee par tous les offices<lb/>d'amitié &amp; bonne voiſinance que ie pouuois deſi¬<lb/>rer, meſmes par les ſecours d'aſſiſtence de gens de<lb/>guerre que vous ay demandé.</orig><reg>que auparavant j'avais éprouvée par tous les offices d'amitié et bonne voisinance que je pouvais désirer, mêmes par les secours d'assistance de gens de guerre que vous ai demandé.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s274"><orig>Choſe qui à la verité<lb/>a faict, que de plus en plus ie vous demeure obli¬<lb/>gé, &amp; contraint de vous aimer, mais maintenant il<lb/>faut que ie confeſſe deuãt tout le monde,</orig><reg>Chose qui à la vérité a fait, que de plus en plus je vous demeure obligé, et contraint de vous aimer, mais maintenant il faut que je confesse devant tout le monde,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s275"><orig>que ceſte<lb/>bõne volõté &amp; affection, laquelle ie vous ay portee<lb/>par le paſſé, eſt redoublee par la reſolution vertueu¬<lb/>ſe qu'auez faicte, non ſeulement de vouloir confir¬<lb/>mer les anciennes capitulations d'amitié,</orig><reg resp="#relecture-claude">que cette bonne volonté et affection, laquelle je vous ai portée par le passé, est redoublée par la résolution vertueuse qu'avez faite, non seulement de vouloir confirmer les anciennes capitulations d'amitié,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s276"><orig>leſquelles<lb/>eſtoient auec noz anceſtres, mais auſſi de les auoir<lb/>encores creuës &amp; amplifiees des plus honnorables<lb/>articles que i'euſſe peu deſirer, preferant mon ami¬<lb/>tié à celle de tous autres: afin que tous les Potentats<lb/>du monde ſçachent &amp; cognoiſſent qu'il n'y a rien<lb/>plus vny,</orig><reg resp="#relecture-claude">lesquelles étaient avec nos ancêtres, mais aussi de les avoir encore crues et amplifiées des plus honorables articles que j'eusse pu désirer, préférant mon amitié à celle de tous autres: afin que tous les Potentats du monde sachent et connaissent qu'il n'y a rien plus uni,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s277"><orig>ny mieux ioint en amitié, bonne intelli¬<lb/>gence, &amp; confederation, que le Royaume de Fran¬<lb/>ce auecques les pays des ligues.</orig><reg>ni mieux joint en amitié, bonne intelligence, et confédération, que le Royaume de France avec les pays des ligues.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s278"><orig>Dequoy vous, ſei¬<lb/>gneurs Ambaſſadeurs, preſentement auez donné<lb/>vn ſi digne &amp; noble teſmoignage, que la memoire<lb/>ne s'en perdra iamais en ceſte maiſon de Frãce: qui<lb/>touſiours ſe ſouuiendra de l'honneſte &amp; vertueuſe<lb/>offre que vous faictes,</orig><reg>De quoi vous, seigneurs Ambassadeurs, présentement avez donné un si digne et noble témoignage, que la mémoire ne s'en perdra jamais en cette maison de France: qui toujours se souviendra de l'honnête et vertueuse offre que vous faites,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s279"><orig>de faire marcher incontinẽt<lb/>cinquante mil hommes de guerre pour le ſeruice de<lb/>mon Royaume, ſi beſoing eſt, contre tous les enne¬<lb/>mis qui ſe pourroient preſenter,</orig><reg>de faire marcher incontinent cinquante mille hommes de guerre pour le service de mon Royaume, si besoin est, contre tous les ennemis qui se pourraient présenter,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s280"><orig>car ceſt offre eſt ſi<lb/>grande &amp; honnorable, qu'elle me demeurera per¬<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$32/canvas"/><milestone unit="page" n="31"/><lb/>petuellement au cœur.</orig><reg resp="#relecture-claude">car cet offre est si grande et honorable, qu'elle me demeurera perpétuellement au cœur.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s281"><orig>Et pour la recognoiſtre, ie<lb/>vous aſſeure &amp; promets, en foy &amp; parole de Roy,<lb/>que s'il aduenoit choſe (qu'il ne plaiſe à Dieu) que<lb/>quelque Prince que ce ſoit,</orig><reg>Et pour la reconnaître, je vous assure et promets, en foi et parole de Roi, que s'il advenait chose (qu'il ne plaise à Dieu) que quelque Prince que ce soit,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s282"><orig>ou tel qu'il puiſſe eſtre,<lb/>ſans en exempter aucun, entreprint choſe qui fuſt<lb/>contre la liberté &amp; grãdeur de voz eſtats, d'accom¬<lb/>pagner voſtre belle armee ſuſdicte de cinquante<lb/>mil hommes que m'auez offerts,</orig><reg resp="#relecture-claude">ou tel qu'il puisse être, sans en exempter aucun, entreprît chose qui fût contre la liberté et grandeur de vos états, d'accompagner votre belle armée susdite de cinquante mille hommes que m'avez offerts,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s283"><orig>de ma propre per¬<lb/>ſonne, &amp; de vingt mil gentils-hommes, auec telles<lb/>autres &amp; ſi grandes forces &amp; moyens, que Dieu me<lb/>aura donnez, pour faire cognoiſtre que la France &amp;<lb/>le pays des Ligues bien ioincts enſemble d'vne tel¬<lb/>le amitié,</orig><reg>de ma propre personne, et de vingt mille gentilshommes, avec telles autres et si grandes forces et moyens, que Dieu me aura donnés, pour faire connaître que la France et le pays des Ligues bien joints ensemble d'une telle amitié,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s284"><orig>ſeruiront touſiours de bride, crainte, &amp;<lb/>terreur aux ennemis, tãt de l'vn que de l'autre, d'ap¬<lb/>puy &amp; retraicte aux amis, &amp; en general de toute<lb/>la Chreſtienté.</orig><reg>serviront toujours de bride, crainte, et terreur aux ennemis, tant de l'un que de l'autre, d'appui et retraite aux amis, et en général de toute la Chrétienté.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s285"><orig>Et à ceſte cauſe ie vous prie, Meſ¬<lb/>ſieurs, de retenir touſiours en voz memoires, &amp; de<lb/>redire à voz Seigneurs &amp; ſuperieurs, cõme ie vous<lb/>ay dit de cœur &amp; d'affection,</orig><reg>Et à cette cause je vous prie, Messieurs, de retenir toujours en vos mémoires, et de redire à vos Seigneurs et supérieurs, comme je vous ai dit de cœur et d'affection,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s286"><orig>que ie conſerueray<lb/>toute ma vie treſſainctement &amp; religieuſemẽt ceſte<lb/>bonne alliance &amp; confederation, comme l'vne des<lb/>plus precieuſes choſes que ie puis,</orig><reg>que je conserverai toute ma vie très saintement et religieusement cette bonne alliance et confédération, comme l'une des plus précieuses choses que je puis,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s287"><orig>&amp; veux auoir en<lb/>ce monde.</orig><reg>et veux avoir en ce monde.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s288"><orig><lb/>ET ayant finy ceſte remonſtrance, la Majeſté du<lb/>Roy &amp; leſdits Ambaſſadeurs des Ligues, iurerẽt ſo¬<lb/>lemnellement entre les mains dudit ſeigneur Re¬<lb/>uerendiſſime Cardinal de Birague,</orig><reg resp="#relecture-claude">ET ayant fini cette remontrance, la Majesté du Roi et lesdits Ambassadeurs des Ligues, jurèrent solennellement entre les mains dudit seigneur Révérendissime Cardinal de Birague,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s289"><orig>auoir ladicte al¬<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$33/canvas"/><milestone unit="page" n="32"/><lb/>liance &amp; confederation pour aggreable, &amp; promi¬<lb/>rent la garder &amp; obſeruer inuiolablement, ſelon le<lb/>contenu de chacun article.</orig><reg>avoir ladite alliance et confédération pour agréable, et promirent la garder et observer inviolablement, selon le contenu de chacun article.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s290"><orig>Et incontinent apres leſ¬<lb/>dictes ſolemnitez faictes, furent rendues graces à<lb/>Dieu, &amp; le Te Deum chãté auec grande reſiouyſſan¬<lb/>ce en la preſence deſdits Princes &amp; Seigneurs, &amp;<lb/>grande affluence de peuple, tant dedans ladicte E¬<lb/>gliſe qu'és enuirons.</orig><reg resp="#relecture-claude">Et incontinent après lesdites solennités faites, furent rendues grâces à Dieu, et le Te Deum chanté avec grande réjouissance en la présence desdits Princes et Seigneurs, et grande affluence de peuple, tant dedans ladite Église qu'ès environs.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s291"><orig>Tellement qu'il fut fort diffici¬<lb/>le au Roy &amp; auſdits ſeigneurs Ambaſſadeurs ſortir<lb/>hors d'icelle, &amp; marcher en bon ordre ſeulemẽt iuſ¬<lb/>ques à la maiſon de l'Eueſque, ioignãt ladicte Egli¬<lb/>ſe, où ſa Majeſté auoit faict appreſter le diſner pour<lb/>ſa perſonne, &amp; deſdits confederez.</orig><reg>Tellement qu'il fut fort difficile au Roi et auxdits seigneurs Ambassadeurs sortir hors d'icelle, et marcher en bon ordre seulement jusques à la maison de l'Évêque, joignant ladite Église, où sa Majesté avait fait apprêter le dîner pour sa personne, et desdits confédérés.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s292"><orig>Ce feſtin fut<lb/>royalement ſeruy &amp; ioyeuſement accomply, au<lb/>grand contentement de tous les aſſiſtans.</orig><reg>Ce festin fut royalement servi et joyeusement accompli, au grand contentement de tous les assistants.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s293"><orig>Apres le¬<lb/>quel ſa Majeſté ſe retira au Louure accõpagné deſ¬<lb/>dits Ambaſſadeurs, qui de rechef les embraſſa, &amp;<lb/>tous ceux de leur ſuitte: &amp; furẽt le ſoir meſme faicts<lb/>dans ladicte ville pluſieurs feux de ioye auec gran¬<lb/>de reſiouyſſance.<fw type="quiremarks"><lb/>LE lundy</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$34/canvas"/><milestone unit="page" n="33"/></orig><reg resp="#relecture-claude">Après lequel sa Majesté se retira au Louvre accompagné desdits Ambassadeurs, qui derechef les embrassa, et tous ceux de leur suite: et furent le soir même faits dans ladite ville plusieurs feux de joie avec grande réjouissance.</reg></seg></p>
+        <figure/>
+        <p><seg xml:id="briefdiscoursdel00tatt_s294"><orig><lb/>LE lundy enſuyuant, les Preuoſt des Marchans<lb/>&amp; Eſcheuins de ladicte ville inuiterent leſdits ſei¬<lb/>gneurs Ambaſſadeurs en la maiſon &amp; hoſtel de la<lb/>ville,</orig><reg resp="#relecture-claude">LE lundi ensuivant, les Prévôt des Marchands et Échevins de ladite ville invitèrent lesdits seigneurs Ambassadeurs en la maison et hôtel de la ville,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s295"><orig>où leur fut faict vn magnifique feſtin, auec¬<lb/>ques toutes les reſiouyſſances &amp; allegreſſes qu'il eſt<lb/>poſſible ſouhaitter: &amp; furẽt laſchez pluſieurs coups<lb/>d'artillerie,</orig><reg resp="#relecture-claude">où leur fut fait un magnifique festin, avec toutes les réjouissances et allégresses qu'il est possible souhaiter: et furent lâchés plusieurs coups d'artillerie,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s296"><orig>tellement que toute la maiſon en trem¬<lb/>bloit, &amp; outre pluſieurs ſons de tabourins, phiffres,<lb/>&amp; autres inſtruments, en la ſalle en laquelle eſtoiẽt<lb/>peinctes toutes les armoiries deſdits Cantons: &amp;<lb/>furent ſeruis audit feſtin par pluſieurs ſeigneurs,</orig><reg resp="#relecture-claude">tellement que toute la maison en tremblait, et outre plusieurs sons de tambourins, fifres, et autres instruments, en la salle en laquelle étaient peintes toutes les armoiries desdits Cantons: et furent servis audit festin par plusieurs seigneurs,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s297"><orig>les<lb/>autres pour leur tenir compagnie.</orig><reg>les autres pour leur tenir compagnie.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s298"><orig>Et ſe paſſa ainſi<lb/>la iournee fort ioyeuſement, monſtrant ſigne de<fw type="quiremarks"><lb/>E</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$35/canvas"/><milestone unit="page" n="34"/><lb/>grande ioye du renouuellement de ladicte alliance<lb/>auec leſdits Cantons, puis furent recõduits en leurs<lb/>logis dans les coches, qui les auoient amenez par<lb/>ordonnance de ladicte ville.</orig><reg>Et se passa ainsi la journée fort joyeusement, montrant signe de grande joie du renouvellement de ladite alliance avec lesdits Cantons, puis furent reconduits en leurs logis dans les coches, qui les avaient amenés par ordonnance de ladite ville.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s299"><orig><lb/>LE mardy d'apres le ſeigneur Duc de Ioyeuſe<lb/>leur feit vn magnifique feſtin en l'hoſtel de mon¬<lb/>ſieur le Duc de Montmorency, &amp; les enuoya que¬<lb/>rir iuſques en leurs logis en coches &amp; chariots, ſe¬<lb/>lon la couſtume du pays.</orig><reg>LE mardi d'après le seigneur Duc de Joyeuse leur fit un magnifique festin en l'hôtel de monsieur le Duc de Montmorency, et les envoya quérir jusques en leurs logis en coches et chariots, selon la coutume du pays.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s300"><orig>Auquel banquet aſſiſte¬<lb/>rent les Seigneurs Ducs de Guyſe, du Maine, d'El¬<lb/>bœuf, auec pluſieurs autres Princes &amp; Seigneurs, là<lb/>où il ne fut rien eſpargné de tout ce qui appartient<lb/>à faire bõne chere,</orig><reg>Auquel banquet assistèrent les Seigneurs Ducs de Guise, du Maine, d'Elbeuf, avec plusieurs autres Princes et Seigneurs, là où il ne fut rien épargné de tout ce qui appartient à faire bonne chère,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s301"><orig>en demonſtrãt grande reſiouyſ¬<lb/>ſance de ladicte alliance ainſi renouuellee auec leſ¬<lb/>dits ſeigneurs Cantons des Ligues &amp; Coalliez.</orig><reg resp="#relecture-claude">en démontrant grande réjouissance de ladite alliance ainsi renouvelée avec lesdits seigneurs Cantons des Ligues et Coalliés.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s302"><orig><lb/>LE mecredy enſuyuant Madame de Longue¬<lb/>uille voulant auſſi gratifier leſdits ſeigneurs Am¬<lb/>baſſadeurs, &amp; leur remonſtrer que l'ancienne mai¬<lb/>ſon de Longueuille a touſiours eſté en bonne ſou¬<lb/>uenãce &amp; amitié auec leſdits ſeigneurs des Ligues,</orig><reg>LE mercredi ensuivant Madame de Longueville voulant aussi gratifier lesdits seigneurs Ambassadeurs, et leur remontrer que l'ancienne maison de Longueville a toujours été en bonne souvenance et amitié avec lesdits seigneurs des Ligues,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s303"><orig><lb/>les inuita à diſner en ſon hoſtel ſis en ladicte ville<lb/>de Paris, &amp; leur feit preparer vn beau &amp; ſumptueux<lb/>feſtin de toutes ſortes de poiſſons, en grande abon¬<lb/>dance,</orig><reg resp="#relecture-claude">les invita à dîner en son hôtel sis en ladite ville de Paris, et leur fit préparer un beau et somptueux festin de toutes sortes de poissons, en grande abondance,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s304"><orig>&amp; autres choſes neceſſaires à faire bonne<lb/>chere: &amp; furent conduits &amp; reconduits en coches,<lb/>nonobſtant que ladicte Dame n'y fuſt preſente, ſi<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$36/canvas"/><milestone unit="page" n="35"/><lb/>ne laiſſerent ils pas à eſtre fort honnorablement re¬<lb/>ceus par les gentils-hommes &amp; ſeigneurs à qui elle<lb/>auoit donné charge de ce faire,</orig><reg>et autres choses nécessaires à faire bonne chère: et furent conduits et reconduits en coches, nonobstant que ladite Dame n'y fût présente, si ne laissèrent ils pas à être fort honorablement reçus par les gentilshommes et seigneurs à qui elle avait donné charge de ce faire,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s305"><orig>la volonté de la¬<lb/>quelle leſdits ſeigneurs Ambaſſadeurs eurent fort<lb/>aggreable.</orig><reg>la volonté de laquelle lesdits seigneurs Ambassadeurs eurent fort agréable.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s306"><orig><lb/>LE ieudy enſuyuant le ſeigneur Duc d'Eſper¬<lb/>non inuita pareillemẽt leſdits Seigneurs Ambaſſa¬<lb/>deurs à diſner en l'hoſtel dudit Seigneur Duc de<lb/>Montmorency,</orig><reg>LE jeudi ensuivant le seigneur Duc d'Épernon invita pareillement lesdits Seigneurs Ambassadeurs à dîner en l'hôtel dudit Seigneur Duc de Montmorency,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s307"><orig>là où ils furent auſſi traictez fort ex¬<lb/>cellemment, &amp; en fort bonne &amp; honnorable com¬<lb/>pagnie, où chacun s'efforça de vaincre l'vn l'autre à<lb/>faire meilleure chere:</orig><reg>là où ils furent aussi traités fort excellemment, et en fort bonne et honorable compagnie, où chacun s'efforça de vaincre l'un l'autre à faire meilleure chère:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s308"><orig>Mais en fin quelques ſei¬<lb/>gneurs François furent contraints ceder la victoire<lb/>auſdits ſeigneurs Ambaſſadeurs, &amp; à pluſieurs de<lb/>leur ſuitte, ainſi ſe paſſa le diſner fort ioyeuſement<lb/>au grand contentement de tous.</orig><reg>Mais enfin quelques seigneurs Français furent contraints céder la victoire auxdits seigneurs Ambassadeurs, et à plusieurs de leur suite, ainsi se passa le dîner fort joyeusement au grand contentement de tous.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s309"><orig><lb/>LE vendredy Madame de Nemours les inuita<lb/>au diſner à ſon logis, &amp; les enuoya querir en co¬<lb/>ches, là où ils furent fort magnifiquement &amp; hon¬<lb/>norablement traictez,</orig><reg>LE vendredi Madame de Nemours les invita au dîner à son logis, et les envoya quérir en coches, là où ils furent fort magnifiquement et honorablement traités,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s310"><orig>en faueur de la bonne ami¬<lb/>tié qui de long temps eſt entre leſdits Seigneurs des<lb/>Ligues &amp; monſieur le Duc de Nemours ſon mary:<lb/>où monſieur le Prince de Geneuois ſon fils leur feit<lb/>entendre,</orig><reg>en faveur de la bonne amitié qui de longtemps est entre lesdits Seigneurs des Ligues et monsieur le Duc de Nemours son mari: où monsieur le Prince de Genevois son fils leur fit entendre,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s311"><orig>qu'il n'eſtoit moins bon Suiſſe, que Fran¬<lb/>çoys.<fw type="quiremarks"><lb/>E ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$37/canvas"/><milestone unit="page" n="36"/></orig><reg>qu'il n'était moins bon Suisse, que Français.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s312"><orig><lb/>LE ſamedy le ſeigneur Duc de Neuers les inui¬<lb/>ta auſſi à diſner en ſon hoſtel auec toute leur ſuitte,<lb/>&amp; les enuoya querir en coches fort magnifique¬<lb/>ment, là où ils furent excellemmẽt traictez.</orig><reg resp="#relecture-claude">LE samedi le seigneur Duc de Nevers les invita aussi à dîner en son hôtel avec toute leur suite, et les envoya quérir en coches fort magnifiquement, là où ils furent excellemment traités.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s313"><orig>Ce que<lb/>ie puis dire, qu'ayant eſté preſent, il feit fort honno¬<lb/>rablement ſon deuoir, &amp; s'en acquita auſſi braue¬<lb/>ment que pas vn des autres:</orig><reg resp="#relecture-claude">Ce que je puis dire, qu'ayant été présent, il fit fort honorablement son devoir, et s'en acquitta aussi bravement que pas un des autres:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s314"><orig>Là où la bõne cognoiſ¬<lb/>ſance, intelligence, &amp; amitié qu'il y a touſiours euë<lb/>entre leſdits Suiſſes &amp; les Ducs de Neuers, fuſt alors<lb/>renouuellee: qui donna vn grand contentement à<lb/>tous, puis ſe departirent fort ioyeuſement.</orig><reg resp="#relecture-claude">Là où la bonne connaissance, intelligence, et amitié qu'il y a toujours eue entre lesdits Suisses et les Ducs de Nevers, fut alors renouvelée: qui donna un grand contentement à tous, puis se départirent fort joyeusement.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s315"><orig><lb/>APRES toutes ces ſumptuoſitez faictes &amp; paſ¬<lb/>ſees, les Seigneurs Ambaſſadeurs deſirans s'en re¬<lb/>tourner en leur pays, le Dimenche enſuyuãt ſe pre¬<lb/>ſenterent à la Majeſté du Roy pour en prendre cõ¬<lb/>gé.</orig><reg>APRÈS toutes ces somptuosités faites et passées, les Seigneurs Ambassadeurs désirant s'en retourner en leur pays, le Dimanche ensuivant se présentèrent à la Majesté du Roi pour en prendre congé.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s316"><orig>Ce qu'ils feirent, auec proteſtation, qu'eſtans de<lb/>retour en leur contree, que chacun d'eux rendroit<lb/>teſmoignage des honneſtes receptions &amp; traicte¬<lb/>mens qu'ils ont receus de ſa Majeſté &amp; de tout le<lb/>pays,</orig><reg>Ce qu'ils firent, avec protestation, qu'étant de retour en leur contrée, que chacun d'eux rendrait témoignage des honnêtes réceptions et traitements qu'ils ont reçus de sa Majesté et de tout le pays,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s317"><orig>afin que leſdits Seigneurs des Cãtons &amp; coal¬<lb/>liez ſe tiennent d'autant plus obligez au ſeruice de<lb/>ſa Couronne.</orig><reg resp="#relecture-claude">afin que lesdits Seigneurs des Cantons et coalliés se tiennent d'autant plus obligés au service de sa Couronne.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s318"><orig><lb/>ET ledit iour au ſoir ſadicte Majeſté enuoya par<lb/>leſdits ſeigneurs de Verennes &amp; Granger, preſenter<lb/>à chacun Ambaſſadeur vne fort belle &amp; riche chai¬<lb/>ne d'or,</orig><reg resp="#relecture-claude">ET ledit jour au soir sadite Majesté envoya par lesdits seigneurs de Verennes et Granger, présenter à chacun Ambassadeur une fort belle et riche chaîne d'or,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s319"><orig>à laquelle pendoit vne Medalle, &amp; ſur icelle<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$38/canvas"/><milestone unit="page" n="37"/><lb/>eſtoit d'vne part l'effigie de ſa Majeſté pourtraicte,<lb/>&amp; de l'autre les mots qui s'enſuyuent, AVITO<lb/>FOEDERE CVM HELVETIIS RHOETIS¬<lb/>QVE RENOVATO,</orig><reg resp="#relecture-claude">à laquelle pendait une Médaille, et sur icelle était d'une part l'effigie de sa Majesté portraite, et de l'autre les mots qui s'ensuivent, AVITO FOEDERE CUM HELVETIIS RHOETISQUE RENOVATO,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s320"><orig>Anno 1582.</orig><reg>Anno 1582.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s321"><orig>Finalement<lb/>eſtant bien liberalement preſentees de ſa Majeſté:</orig><reg>Finalement étant bien libéralement présentées de sa Majesté:</reg></seg><seg xml:id="briefdiscoursdel00tatt_s322"><orig><lb/>Le lendemain, qui fuſt le lundy, furent payez &amp; ac¬<lb/>quitez tous les deſpens, par eux &amp; toute leur com¬<lb/>pagnie, faicts en ladicte ville de Paris, dont ils com¬<lb/>mencerent de partir auec vn grand contentement.</orig><reg>Le lendemain, qui fut le lundi, furent payés et acquittés tous les dépens, par eux et toute leur compagnie, faits en ladite ville de Paris, dont ils commencèrent de partir avec un grand contentement.</reg></seg></p>
+        <p><seg xml:id="briefdiscoursdel00tatt_s323"><orig><lb/>QVI ſera de la part d'eux tant d'obligation à<lb/>leurs Seigneurs &amp; ſuperieurs des Ligues, ſelon l'an¬<lb/>cienne couſtume, de ſe tenir pour obligez en gene¬<lb/>ral: recognoiſtre les biens, honneurs, &amp; bonnes re¬<lb/>ceptions faicts à leurs particuliers.</orig><reg>QUI sera de la part d'eux tant d'obligation à leurs Seigneurs et supérieurs des Ligues, selon l'ancienne coutume, de se tenir pour obligés en général: reconnaître les biens, honneurs, et bonnes réceptions faits à leurs particuliers.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s324"><orig>Leſquels ont eſté<lb/>fort bien &amp; honnorablement receus de ſa Majeſté,<lb/>&amp; des Princes, grands Seigneurs, &amp; generallement<lb/>de ſon peuple, plus que ie ne ſçaurois dire ne re¬<lb/>monſtrer.<fw type="quiremarks"><lb/>E iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$39/canvas"/><milestone unit="page" n="38"/></orig><reg>Lesquels ont été fort bien et honorablement reçus de sa Majesté, et des Princes, grands Seigneurs, et généralement de son peuple, plus que je ne saurais dire ne remontrer.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s325">
+            <orig><lb/>BENEVENVSII CORDELIER<lb/>IOANNIS IAMET TYPOGRAPHI<lb/>Regij correctoris de fœdere Gallorum<lb/>cum Heluetiis nuper renouato,</orig>
+            <reg resp="#relecture-claude">BENEVENUSII CORDELIER JOANNIS JAMET TYPOGRAPHI Regii correctoris de fœdere Gallorum cum Helvetiis nuper renovato,</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s326">
+            <orig><lb/>VERSVS.</orig>
+            <reg>VERSUS.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s327">
+              <orig><lb/><hi rend="drop-capital">Q</hi>Vòd Rex Heluetios renouato fœdere Gallis</orig>
+              <reg resp="#relecture-claude">QUod Rex Helvetios renovato fœdere Gallis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s328">
+              <orig><lb/>Iunxerit, hinc regni ſtabiliuntur opes.</orig>
+              <reg>Junxerit, hinc regni stabiliuntur opes.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s329">
+              <orig><lb/>Tutus ab Anglorũ rabie, Germanica tẽnes,</orig>
+              <reg resp="#relecture-claude">Tutus ab Anglorum rabie, Germanica temnes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s330">
+              <orig><lb/>Hiſpaníque tibi bella timenda prius.</orig>
+              <reg resp="#relecture-claude">Hispanique tibi bella timenda prius.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s331">
+              <orig><lb/>Regi vota pio iamiam vos ſoluite Galli,</orig>
+              <reg resp="#relecture-claude">Regi vota pio jamjam vos solvite Galli,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s332">
+              <orig><lb/>Cuius conſilio commoda tanta manent.</orig>
+              <reg>Cujus consilio commoda tanta manent.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s333">
+              <orig><lb/>Fœdera tanta Deus cæli, terræque creator</orig>
+              <reg>Fœdera tanta Deus cæli, terræque creator</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s334">
+              <orig><lb/>Annumeret ſeclis integra perpetuis:</orig>
+              <reg resp="#relecture-claude">Annumeret sæclis integra perpetuis:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s335">
+              <orig><lb/>Vtilius Gallis quid enim contingere poſſet,</orig>
+              <reg>Utilius Gallis quid enim contingere posset,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s336">
+              <orig><lb/>Heluetico quàm ſit robore fulta manus?</orig>
+              <reg>Helvetico quam sit robore fulta manus?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s337">
+              <orig><lb/>Quæ regio in terris illorum fortia neſcit</orig>
+              <reg>Quæ regio in terris illorum fortia nescit</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s338">
+              <orig><lb/>Prælia? gens hosti vertere terga nequit.</orig>
+              <reg resp="#relecture-claude">Prœlia? gens hosti vertere terga nequit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s339">
+              <orig><lb/>Vincere ſed nouit, ſeu certæ occumbere morti:</orig>
+              <reg resp="#relecture-claude">Vincere sed novit, seu certæ occumbere morti:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s340">
+              <orig><lb/>Tam virtus illis est veneranda viris.</orig>
+              <reg>Tam virtus illis est veneranda viris.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s341">
+              <orig><lb/>Vos igitur Galli quos talia fœdera iungunt</orig>
+              <reg>Vos igitur Galli quos talia fœdera jungunt</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s342">
+              <orig><lb/>Fortibus Heluetiis, gaudia vera beent.</orig>
+              <reg resp="#relecture-claude">Fortibus Helvetiis, gaudia vera beent.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s343">
+              <orig><lb/>Gallia nobilitas bellis conſumpta diurnis</orig>
+              <reg>Gallia nobilitas bellis consumpta diurnis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s344">
+              <orig><lb/>Restauret vires ad pia facta ſuas.</orig>
+              <reg>Restauret vires ad pia facta suas.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s345">
+              <orig><lb/>Rustica ſimplicitas, vrbes ac oppida, dextras</orig>
+              <reg>Rustica simplicitas, urbes ac oppida, dextras</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscoursdel00tatt_s346">
+              <orig><lb/>Heluetiis iungant tempus in omne ſuas.</orig>
+              <reg>Helvetiis jungant tempus in omne suas.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$40/canvas"/>
+        <head>
+          <seg xml:id="briefdiscoursdel00tatt_s347">
+            <orig><lb/>EXTRAICT DV PRIVILEGE<lb/>DV ROY.</orig>
+            <reg>EXTRAIT DU PRIVILÈGE DU ROI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="briefdiscoursdel00tatt_s348"><orig><lb/><hi rend="drop-capital">I</hi>L eſt permis à Iean Mettayer, maiſtre<lb/>Imprimeur demeurant à Paris, faire im¬<lb/>primer vne ou pluſieurs fois, Vn brief<lb/>Diſcours de l'alliãce renouuellee par ſa Ma¬<lb/>jesté auec les puiſſants &amp; libres Potentats des Cantons<lb/>des Suiſſes,</orig><reg>IL est permis à Jean Mettayer, maître Imprimeur demeurant à Paris, faire imprimer une ou plusieurs fois, Un bref Discours de l'alliance renouvelée par sa Majesté avec les puissants et libres Potentats des Cantons des Suisses,</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s349"><orig>Griſons, &amp; leurs Coalliez, compoſé par<lb/>Charles Tatt, gentilhomme du pays des Griſons:</orig><reg resp="#relecture-claude">Grisons, et leurs Coalliés, composé par Charles Tatt, gentilhomme du pays des Grisons:</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s350"><orig>Et def¬<lb/>fenſes ſont faictes à tous autres de n'imprimer, vẽ¬<lb/>dre ou debiter ledit brief diſcours aillieurs impri¬<lb/>mé, ſans le congé &amp; permiſſion dudit Mettayer,</orig><reg>Et défenses sont faites à tous autres de n'imprimer, vendre ou débiter ledit bref discours ailleurs imprimé, sans le congé et permission dudit Mettayer,</reg></seg><seg xml:id="briefdiscoursdel00tatt_s351"><orig><lb/>dans ſix ans entiers &amp; conſecutifs, à conter du iour<lb/>de la premiere impreſſion, ainſi qu'il eſt plus à plain<lb/>contenu és lettres dudit priuilege.</orig><reg resp="#relecture-claude">dans six ans entiers et consécutifs, à compter du jour de la première impression, ainsi qu'il est plus à plein contenu ès lettres dudit privilège.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s352"><orig>Donné à Paris le<lb/>vingt-troiſieſme iour de Nouembre mil cinq cens<lb/>quatre vingts &amp; quatre.</orig><reg resp="#relecture-claude">Donné à Paris le vingt-troisième jour de Novembre mil cinq cent quatre-vingt-et-quatre.</reg></seg></p>
+        <signed>
+          <seg xml:id="briefdiscoursdel00tatt_s353">
+            <orig><lb/>Signé par le Conſeil,<lb/>BARTHELEMY.</orig>
+            <reg>Signé par le Conseil, BARTHÉLEMY.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$44/canvas"/>
+        <list>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s354">
+              <orig><lb/>LES CANTONS.</orig>
+              <reg>LES CANTONS.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s355">
+              <orig><lb/>1<lb/>Lucerne.</orig>
+              <reg>1 Lucerne.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s356">
+              <orig><lb/>Monſeigneur Ludo¬<lb/>uic Phiffer, Schult¬<lb/>heiſs.</orig>
+              <reg>Monseigneur Ludovic Phiffer, Schultheiss.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s357">
+              <orig><lb/>2<lb/>Vri.</orig>
+              <reg>2 Uri.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s358">
+              <orig><lb/>Le ſeigneur Iean zũ<lb/>Brunnen, Amman, &amp;<lb/>Peter Guiſler Landt¬<lb/>fendrich.</orig>
+              <reg resp="#relecture-claude">Le seigneur Jean zum Brunnen, Amman, et Peter Guisler Landtfendrich.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s359">
+              <orig><lb/>3<lb/>Schvvitz.</orig>
+              <reg resp="#relecture-claude">3 Schwytz.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s360">
+              <orig><lb/>Les Seigneurs Bal¬<lb/>thaſſar Kyth, &amp; Ruo¬<lb/>dolph Truobbach.</orig>
+              <reg>Les Seigneurs Balthassar Kyth, et Ruodolph Truobbach.</reg>
+            </seg>
+          </item>
+          <item><seg xml:id="briefdiscoursdel00tatt_s361"><orig><lb/>4<lb/>Vndervvalden.</orig><reg resp="#relecture-claude">4 Unterwalden.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s362"><orig><lb/>Les Seigneurs Mel¬<lb/>cher Luſſy.</orig><reg>Les Seigneurs Melcher Lussy.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s363"><orig>Amman.</orig><reg>Amman.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s364"><orig><lb/>Et Capitaine Mel¬<lb/>cher von Fluo.</orig><reg>Et Capitaine Melcher von Fluo.</reg></seg></item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s365">
+              <orig><lb/>5<lb/>Zug.</orig>
+              <reg>5 Zug.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s366">
+              <orig><lb/>Le Seigneur Gaſpar<lb/>Meyenberg.</orig>
+              <reg>Le Seigneur Gaspard Meyenberg.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s367">
+              <orig><lb/>6<lb/>Glaris.</orig>
+              <reg>6 Glaris.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s368">
+              <orig><lb/>Le Seigneur Capitai¬<lb/>ne Fridolin Schuo¬<lb/>ler.</orig>
+              <reg>Le Seigneur Capitaine Fridolin Schuoler.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s369">
+              <orig><lb/>7<lb/>Baſle.</orig>
+              <reg>7 Bâle.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s370">
+              <orig><lb/>Le Seigneur Marx<lb/>Ruſſinger.</orig>
+              <reg>Le Seigneur Marx Russinger.</reg>
+            </seg>
+          </item>
+        </list>
+        <figure/>
+        <list>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s371">
+              <orig><lb/>8<lb/>Fribourg.</orig>
+              <reg>8 Fribourg.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s372">
+              <orig><lb/>Le Seigneur Vlrich<lb/>d'Engelſperg.</orig>
+              <reg>Le Seigneur Ulrich d'Engelsperg.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s373">
+              <orig><lb/>9<lb/>Solothurn.</orig>
+              <reg>9 Solothurn.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s374">
+              <orig><lb/>Le Seigneur Hieroſ¬<lb/>me de Roll.</orig>
+              <reg>Le Seigneur Jérôme de Roll.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s375">
+              <orig><lb/>10<lb/>Schaffuſen.</orig>
+              <reg resp="#relecture-claude">10 Schaffhausen.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s376">
+              <orig><lb/>Le Seigneur Iean Cõ¬<lb/>rad Meyer, Bourger¬<lb/>meyſter.</orig>
+              <reg>Le Seigneur Jean Conrad Meyer, Bourgermeyster.</reg>
+            </seg>
+          </item>
+          <item><seg xml:id="briefdiscoursdel00tatt_s377"><orig><lb/>11<lb/>Appentzel.</orig><reg resp="#relecture-claude">11 Appenzell.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s378"><orig><lb/>Le Seigneur Ioachim<lb/>Meggeli.</orig><reg>Le Seigneur Joachim Meggeli.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s379"><orig>Landtam¬<lb/>man.</orig><reg>Landtamman.</reg></seg></item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s380">
+              <orig><lb/>LES COALLIES.</orig>
+              <reg resp="#relecture-claude">LES COALLIÉS.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s381">
+              <orig><lb/>12<lb/>Sainct Gall.</orig>
+              <reg resp="#relecture-claude">12 Saint-Gall.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s382">
+              <orig><lb/>Pour l'Abbé, le<lb/>Seigneur Balthaſſar<lb/>Tſchudi.</orig>
+              <reg>Pour l'Abbé, le Seigneur Balthassar Tschudi.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s383">
+              <orig><lb/>13<lb/>Sainct Gall.</orig>
+              <reg resp="#relecture-claude">13 Saint-Gall.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s384">
+              <orig><lb/>Pour la ville, le Sei¬<lb/>gneur Leonhard Zo¬<lb/>likofer.</orig>
+              <reg>Pour la ville, le Seigneur Leonhard Zolikofer.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s385">
+              <orig><lb/>14<lb/>Ligue Griſe.</orig>
+              <reg>14 Ligue Grise.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s386">
+              <orig><lb/>Le Seigneur Sebaſtiã<lb/>Caſtelberg, Landt¬<lb/>richter.</orig>
+              <reg>Le Seigneur Sebastian Castelberg, Landtrichter.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s387">
+              <orig><lb/>15<lb/>Ligue de L'hoſtel<lb/>Dieu.</orig>
+              <reg>15 Ligue de L'hôtel Dieu.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s388">
+              <orig><lb/>Le Seigneur Iacob<lb/>Plant.</orig>
+              <reg>Le Seigneur Jacob Plant.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s389">
+              <orig><lb/>16<lb/>Ligue des dix Iu¬<lb/>riſdictions.</orig>
+              <reg>16 Ligue des dix Juridictions.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s390">
+              <orig><lb/>Le Seigneur Flory<lb/>Sprecher, Landtam¬<lb/>man.</orig>
+              <reg resp="#relecture-claude">Le Seigneur Flory Sprecher, Landtamman.</reg>
+            </seg>
+          </item>
+          <item><seg xml:id="briefdiscoursdel00tatt_s391"><orig><lb/>17<lb/>Vallais.</orig><reg>17 Valais.</reg></seg><seg xml:id="briefdiscoursdel00tatt_s392"><orig><lb/>Les Seigneurs Iean in<lb/>Alben, Landt-haupt¬<lb/>man.</orig><reg>Les Seigneurs Jean in Alben, Landt-hauptman.</reg></seg> <seg xml:id="briefdiscoursdel00tatt_s393"><orig>Et Anthoine<lb/>Mayencet, &amp; George<lb/>vff der Fluo.</orig><reg resp="#relecture-claude">Et Antoine Mayencet, et George uff der Fluo.</reg></seg></item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s394">
+              <orig><lb/>18<lb/>Mulhuſen.</orig>
+              <reg resp="#relecture-claude">18 Mulhouse.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s395">
+              <orig><lb/>Le Seigneur Peter<lb/>Ziegler.</orig>
+              <reg>Le Seigneur Peter Ziegler.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="briefdiscoursdel00tatt_s396">
+              <orig><lb/>19<lb/>Biell.</orig>
+              <reg resp="#relecture-claude">19 Biel.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s397">
+              <orig><lb/>Le Seigneur Chriſto¬<lb/>phle Vvyttenbach.</orig>
+              <reg resp="#relecture-claude">Le Seigneur Christophe Wyttenbach.</reg>
+            </seg>
+            <seg xml:id="briefdiscoursdel00tatt_s398">
+              <orig><lb/>Meyer.</orig>
+              <reg>Meyer.</reg>
+            </seg>
+          </item>
+        </list>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$45/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0047.jp2/full/max/0/default.jpg" n="47" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$46/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscoursdel00tatt%2Fbriefdiscoursdel00tatt_jp2.zip%2Fbriefdiscoursdel00tatt_jp2%2Fbriefdiscoursdel00tatt_0048.jp2/full/max/0/default.jpg" n="48" corresp="https://iiif.archive.org/iiif/briefdiscoursdel00tatt$47/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
