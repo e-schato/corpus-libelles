@@ -1,0 +1,1311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Trompette portant l'exil et passeport des iesvites.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0115</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Trompette portant l'exil et passeport des iesvites.</title>
+          <date when="1594">1594</date>
+          <extent>[8] p. 15 cm.</extent>
+          <idno type="OCLC">71018522</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1594t</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">trompetteportant00unse</idno>
+                <idno type="ARK">ark:/13960/t17m5q73m</idno>
+                <ref target="https://archive.org/details/trompetteportant00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/trompetteportant00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0115</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$8/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$9/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$10/canvas"/>
+        <head>
+          <seg xml:id="trompetteportant00unse_s1">
+            <orig><lb/>TROMPETTE<lb/>PORTANT<lb/>L'EXIL ET PASSEPORT<lb/>DES IESVITES.</orig>
+            <reg resp="#relecture-claude">TROMPETTE PORTANT L'EXIL ET PASSEPORT DES JÉSUITES.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s2">
+              <orig><lb/><hi rend="drop-capital">C</hi>'Eſt à ce coup, faux hypocrites,</orig>
+              <reg cert="low">C'Est à ce coup, faux hypocrites,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s3">
+              <orig><lb/>Que vos entrepriſes maudites</orig>
+              <reg cert="high">Que vos entreprises maudites</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s4">
+              <orig><lb/>Se decouurẽt aux yeux de tous:</orig>
+              <reg cert="high">Se découvrent aux yeux de tous:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s5">
+              <orig><lb/>Nous voyõs l'effect des paroles,</orig>
+              <reg cert="high">Nous voyons l'effet des paroles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s6">
+              <orig><lb/>Que les langues non Eſpagnoles</orig>
+              <reg cert="high">Que les langues non Espagnoles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s7">
+              <orig><lb/>Nous auoient predites de vous.</orig>
+              <reg cert="high">Nous avaient prédites de vous.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s8">
+              <orig><lb/>Donques, ô ſecte ſanguinaire,</orig>
+              <reg resp="#relecture-claude">Donques, ô secte sanguinaire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s9">
+              <orig><lb/>Noſtre Prince à tous debonnaire</orig>
+              <reg cert="low">Notre Prince à tous débonnaire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s10">
+              <orig><lb/>N'a ſceu flechir vos cœurs d'acier!</orig>
+              <reg cert="high">N'a su fléchir vos cœurs d'acier!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s11">
+              <orig><lb/>Hé quoy? voſtre aſſaſine enuie</orig>
+              <reg cert="low">Hé quoi? votre assassine envie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s12">
+              <orig><lb/>Ne ſ'eſt elle encore aſſouuie</orig>
+              <reg cert="high">Ne s'est elle encore assouvie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s13">
+              <orig><lb/>Par le ſang de ſon Deuancier?</orig>
+              <reg resp="#relecture-claude">Par le sang de son Devancier?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s14">
+              <orig><lb/>Vous faites aux plus ſimples croire</orig>
+              <reg cert="high">Vous faites aux plus simples croire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s15">
+              <orig><lb/>Qu'on acquiert l'eternelle gloire</orig>
+              <reg cert="high">Qu'on acquiert l'éternelle gloire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s16">
+              <orig><lb/>En meurtriſſant les Oincts de Dieu</orig>
+              <reg resp="#relecture-claude">En meurtrissant les Oints de Dieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s17">
+              <orig><lb/>Par vos confeßions damnables,</orig>
+              <reg cert="high">Par vos confessions damnables,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A</fw>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$11/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s18">
+              <orig><lb/>Ces maximes abominables,</orig>
+              <reg cert="high">Ces maximes abominables,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s19">
+              <orig><lb/>En ceſte France ont trouué lieu,</orig>
+              <reg cert="high">En cette France ont trouvé lieu,</reg>
+            </seg>
+          </l>
+        </lg>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1594t</note>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s20">
+              <orig><lb/>Mais ſi par vn droict ſacrilege</orig>
+              <reg cert="high">Mais si par un droit sacrilège</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s21">
+              <orig><lb/>Voſtre pernicieux College</orig>
+              <reg cert="high">Votre pernicieux Collège</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s22">
+              <orig><lb/>Vn Nom celeſte vſurpe à tort:</orig>
+              <reg cert="high">Un Nom céleste usurpe à tort:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s23">
+              <orig><lb/>Il ne faut pas qu'on ſ'eſmerueille,</orig>
+              <reg cert="high">Il ne faut pas qu'on s'émerveille,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s24">
+              <orig><lb/>Si voſtre impieté conſeille</orig>
+              <reg cert="high">Si votre impiété conseille</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s25">
+              <orig><lb/>De pourchaſſer des Rois la mort.</orig>
+              <reg cert="high">De pourchasser des Rois la mort.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s26">
+              <orig><lb/>Ames au ſac de France nees,</orig>
+              <reg resp="#relecture-claude">Âmes au sac de France nées,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s27">
+              <orig><lb/>Vous penſiez bien par vos menees</orig>
+              <reg cert="low">Vous pensiez bien par vos menées</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s28">
+              <orig><lb/>Voir les Caſtillans vos amis</orig>
+              <reg resp="#relecture-claude">Voir les Castillans vos amis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s29">
+              <orig><lb/>Captiuer du tout ceſte ville,</orig>
+              <reg cert="high">Captiver du tout cette ville,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s30">
+              <orig><lb/>Et la rendre à la fin ſeruile</orig>
+              <reg cert="high">Et la rendre à la fin servile</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s31">
+              <orig><lb/>A leur Roy qui vous y a mis.</orig>
+              <reg cert="high">À leur Roi qui vous y a mis.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s32">
+              <orig><lb/>Amateurs de ſang &amp; de troubles,</orig>
+              <reg cert="high">Amateurs de sang et de troubles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s33">
+              <orig><lb/>De cueur &amp; de veſtemens doubles,</orig>
+              <reg cert="low">De cœur et de vêtements doubles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s34">
+              <orig><lb/>En France trop long temps ſoufferts,</orig>
+              <reg cert="high">En France trop longtemps soufferts,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s35">
+              <orig><lb/>Vous penſiez par vos artifices</orig>
+              <reg cert="high">Vous pensiez par vos artifices</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s36">
+              <orig><lb/>Couurir vos ſanglans malefices:</orig>
+              <reg cert="low">Couvrir vos sanglants maléfices:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s37">
+              <orig><lb/>Mais ils ſont en fin deſcouuerts.</orig>
+              <reg cert="low">Mais ils sont enfin découverts.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s38">
+              <orig><lb/>Qui ne ſçait l'impoſteur langage</orig>
+              <reg cert="high">Qui ne sait l'imposteur langage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s39">
+              <orig><lb/>Dont vous enchantiez le courage</orig>
+              <reg cert="high">Dont vous enchantiez le courage</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$12/canvas"/>
+        <note type="handwritten"><lb/>51-327</note>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s40">
+              <orig><lb/>Des enfans par ruſe attirez,</orig>
+              <reg resp="#relecture-claude">Des enfants par ruse attirés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s41">
+              <orig><lb/>Ne leur rempliſſans les aureilles</orig>
+              <reg cert="low">Ne leur remplissant les oreilles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s42">
+              <orig><lb/>Que des fabuleuſes merueilles</orig>
+              <reg cert="high">Que des fabuleuses merveilles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s43">
+              <orig><lb/>De ce Roy que vous adorez?</orig>
+              <reg cert="high">De ce Roi que vous adorez?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s44">
+              <orig><lb/>Quantesfois pour mettre en ceruelle</orig>
+              <reg cert="low">Quantes fois pour mettre en cervelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s45">
+              <orig><lb/>Par quelque admirable nouuelle</orig>
+              <reg cert="high">Par quelque admirable nouvelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s46">
+              <orig><lb/>Le peuple amy de nouueauté,</orig>
+              <reg cert="high">Le peuple ami de nouveauté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s47">
+              <orig><lb/>Auez vous ſemé que l'Infante</orig>
+              <reg resp="#relecture-claude">Avez vous semé que l'Infante</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s48">
+              <orig><lb/>Venoit pompeuſe &amp; triomphante</orig>
+              <reg cert="high">Venait pompeuse et triomphante</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s49">
+              <orig><lb/>Prendre à Paris la Royauté?</orig>
+              <reg cert="high">Prendre à Paris la Royauté?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s50">
+              <orig><lb/>Quelles fraudes inuſitees</orig>
+              <reg resp="#relecture-claude">Quelles fraudes inusitées</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s51">
+              <orig><lb/>Ne furent par vous inuentees</orig>
+              <reg cert="high">Ne furent par vous inventées</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s52">
+              <orig><lb/>Pour depoſſeder noſtre Roy</orig>
+              <reg resp="#relecture-claude">Pour déposséder notre Roi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s53">
+              <orig><lb/>De ſon Royaume hereditaire,</orig>
+              <reg cert="high">De son Royaume héréditaire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s54">
+              <orig><lb/>Et voir ſon Eſtat tributaire</orig>
+              <reg cert="high">Et voir son État tributaire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s55">
+              <orig><lb/>Au ioug de l'Eſpagnole loy?</orig>
+              <reg cert="high">Au joug de l'Espagnole loi?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s56">
+              <orig><lb/>Combien d'impietez extremes,</orig>
+              <reg cert="high">Combien d'impiétés extrêmes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s57">
+              <orig><lb/>Combien de furieux blaſphemes</orig>
+              <reg cert="high">Combien de furieux blasphèmes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s58">
+              <orig><lb/>Auez vous à tort prononcez,</orig>
+              <reg resp="#relecture-claude">Avez vous à tort prononcés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s59">
+              <orig><lb/>Calomnians noſtre bon Prince,</orig>
+              <reg cert="high">Calomniant notre bon Prince,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s60">
+              <orig><lb/>Et deſirans de ſa Prouince</orig>
+              <reg cert="high">Et désirant de sa Province</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s61">
+              <orig><lb/>Voir les fondemens renuerſez?</orig>
+              <reg resp="#relecture-claude">Voir les fondements renversés?</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$13/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s62">
+              <orig><lb/>Depuis voyans vos entrepriſes</orig>
+              <reg cert="high">Depuis voyant vos entreprises</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s63">
+              <orig><lb/>Ne pouuoir à fin eſtre miſes,</orig>
+              <reg cert="high">Ne pouvoir à fin être mises,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s64">
+              <orig><lb/>Vous auez le conſeil donné</orig>
+              <reg cert="high">Vous avez le conseil donné</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s65">
+              <orig><lb/>A ceſte ame deſeſperee,</orig>
+              <reg cert="low">À cette âme désespérée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s66">
+              <orig><lb/>Qui ſa dextre auoit preparee</orig>
+              <reg resp="#relecture-claude">Qui sa dextre avait préparée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s67">
+              <orig><lb/>Au coup par les Cieux deſtourné.</orig>
+              <reg cert="low">Au coup par les Cieux détourné.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s68">
+              <orig><lb/>Que l'air, le feu, l'onde &amp; la terre</orig>
+              <reg cert="high">Que l'air, le feu, l'onde et la terre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s69">
+              <orig><lb/>Pourſuiuent d'vne forte guerre</orig>
+              <reg cert="high">Poursuivent d'une forte guerre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s70">
+              <orig><lb/>Ce ſecond aſſaſſin Clement.</orig>
+              <reg resp="#relecture-claude">Ce second assassin Clément.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s71">
+              <orig><lb/>Qu'on voye apres luy ſes complices</orig>
+              <reg cert="high">Qu'on voie après lui ses complices</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s72">
+              <orig><lb/>Entre les plus cruels ſupplices</orig>
+              <reg cert="high">Entre les plus cruels supplices</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s73">
+              <orig><lb/>Finir leurs iours horriblement,</orig>
+              <reg cert="high">Finir leurs jours horriblement,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s74">
+              <orig><lb/>Vous ce pendant, Ames loyales,</orig>
+              <reg resp="#relecture-claude">Vous cependant, Âmes loyales,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s75">
+              <orig><lb/>Qui gardez les trois fleurs Royales</orig>
+              <reg cert="high">Qui gardez les trois fleurs Royales</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s76">
+              <orig><lb/>Empraintes au plus vif du cueur,</orig>
+              <reg resp="#relecture-claude">Empreintes au plus vif du cœur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s77">
+              <orig><lb/>Preſeruez de telles canailles</orig>
+              <reg cert="high">Préservez de telles canailles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s78">
+              <orig><lb/>Le Roy, qui en tant de batailles</orig>
+              <reg cert="high">Le Roi, qui en tant de batailles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s79">
+              <orig><lb/>Eſt touſiours demeuré vainqueur.</orig>
+              <reg cert="high">Est toujours demeuré vainqueur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s80">
+              <orig><lb/>Le vieil TYRAN de l'Iberie</orig>
+              <reg cert="high">Le vieil TYRAN de l'Ibérie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s81">
+              <orig><lb/>Sentant ſa ieune ardeur perie,</orig>
+              <reg cert="high">Sentant sa jeune ardeur périe,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s82">
+              <orig><lb/>N'a plus qu'aux trahiſons recours:</orig>
+              <reg cert="high">N'a plus qu'aux trahisons recours:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s83">
+              <orig><lb/>Il entretient les Seminaires</orig>
+              <reg resp="#relecture-claude">Il entretient les Séminaires</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$14/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s84">
+              <orig><lb/>De ces Eſpions ſanguinaires,</orig>
+              <reg cert="high">De ces Espions sanguinaires,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s85">
+              <orig><lb/>Qui guettent le Roy tous les iours,</orig>
+              <reg cert="high">Qui guettent le Roi tous les jours,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s86">
+              <orig><lb/>Donques vous qui tremblez de crainte</orig>
+              <reg resp="#relecture-claude">Donques vous qui tremblez de crainte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s87">
+              <orig><lb/>De voir du Roy la vie eſteinte,</orig>
+              <reg cert="high">De voir du Roi la vie éteinte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s88">
+              <orig><lb/>Et la France auec luy mourir,</orig>
+              <reg cert="high">Et la France avec lui mourir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s89">
+              <orig><lb/>Que tardez vous, Sujets fidelles,</orig>
+              <reg cert="low">Que tardez vous, Sujets fidèles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s90">
+              <orig><lb/>Que ſur ces troupes criminelles</orig>
+              <reg cert="high">Que sur ces troupes criminelles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s91">
+              <orig><lb/>Promptement vous n'allez courir?</orig>
+              <reg cert="high">Promptement vous n'allez courir?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s92">
+              <orig><lb/>Comme on tenoit pour heretiques</orig>
+              <reg cert="high">Comme on tenait pour hérétiques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s93">
+              <orig><lb/>Ceux qui deſcouuroient les pratiques</orig>
+              <reg resp="#relecture-claude">Ceux qui découvraient les pratiques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s94">
+              <orig><lb/>De leurs eſprits ſeditieux:</orig>
+              <reg resp="#relecture-claude">De leurs esprits séditieux:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s95">
+              <orig><lb/>Tenez pour Eſpagnols de race</orig>
+              <reg cert="high">Tenez pour Espagnols de race</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s96">
+              <orig><lb/>Ceux qui vouloiẽt qu'on leur fiſt grace,</orig>
+              <reg cert="high">Ceux qui voulaient qu'on leur fît grâce,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s97">
+              <orig><lb/>Et les chaſſez auecques eux.</orig>
+              <reg resp="#relecture-claude">Et les chassez avecques eux.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="trompetteportant00unse_s98">
+            <orig><lb/>Le Paſſeport.</orig>
+            <reg cert="low">Le Passeport.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s99">
+              <orig><lb/><hi rend="drop-capital">G</hi>Ardes des infernales portes.</orig>
+              <reg cert="high">GArdes des infernales portes.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s100">
+              <orig><lb/>Deffermez vos ſerrures fortes</orig>
+              <reg cert="high">Défermez vos serrures fortes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s101">
+              <orig><lb/>Et laiſſez librement paſſer</orig>
+              <reg cert="high">Et laissez librement passer</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s102">
+              <orig><lb/>Les Ieſuites, voſtre engence,</orig>
+              <reg resp="#relecture-claude">Les Jésuites, votre engeance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s103">
+              <orig><lb/>Que les cieux par iuſte vengence</orig>
+              <reg resp="#relecture-claude">Que les cieux par juste vengeance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s104">
+              <orig><lb/>Hors de la France ont fait chaſſer.</orig>
+              <reg cert="high">Hors de la France ont fait chasser.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s105">
+              <orig><lb/>Comme autres fois vous leur ſeruiſtes</orig>
+              <reg resp="#relecture-claude">Comme autrefois vous leur servîtes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s106">
+              <orig><lb/>De conducteurs &amp; les ſuiuiſtes</orig>
+              <reg resp="#relecture-claude">De conducteurs et les suivîtes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s107">
+              <orig><lb/>Lors qu'enuoyez de vos enfers,</orig>
+              <reg resp="#relecture-claude">Lorsqu'envoyés de vos enfers,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$15/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s108">
+              <orig><lb/>Ils vindrent dedans noſtre terre</orig>
+              <reg cert="low">Ils vinrent dedans notre terre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s109">
+              <orig><lb/>Allumer la ciuile guerre,</orig>
+              <reg cert="low">Allumer la civile guerre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s110">
+              <orig><lb/>Source de tous nos maux ſoufferts:</orig>
+              <reg cert="high">Source de tous nos maux soufferts:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s111">
+              <orig><lb/>Maintenant de pareille ſorte</orig>
+              <reg cert="high">Maintenant de pareille sorte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s112">
+              <orig><lb/>Vous deuez leur ſeruir d'eſcorte,</orig>
+              <reg resp="#relecture-claude">Vous devez leur servir d'escorte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s113">
+              <orig><lb/>Et chez vous mener prontement</orig>
+              <reg resp="#relecture-claude">Et chez vous mener promptement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s114">
+              <orig><lb/>Leurs ames de vous tant aimees,</orig>
+              <reg cert="high">Leurs âmes de vous tant aimées,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s115">
+              <orig><lb/>Qui de vos cauernes fermees</orig>
+              <reg resp="#relecture-claude">Qui de vos cavernes fermées</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s116">
+              <orig><lb/>Sont abſentes trop longuement.</orig>
+              <reg cert="high">Sont absentes trop longuement.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s117">
+              <orig><lb/>Et vous, ô bandes Sataniques,</orig>
+              <reg cert="high">Et vous, ô bandes Sataniques,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s118">
+              <orig><lb/>Allez aux manoirs Plutoniques</orig>
+              <reg resp="#relecture-claude">Allez aux manoirs Plutoniques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s119">
+              <orig><lb/>Reuoir voſtre antique ſejour:</orig>
+              <reg cert="high">Revoir votre antique séjour:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s120">
+              <orig><lb/>Noſtre France par vous deſtruite,</orig>
+              <reg cert="high">Notre France par vous détruite,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s121">
+              <orig><lb/>Ne ſouhaite moins voſtre fuite</orig>
+              <reg cert="high">Ne souhaite moins votre fuite</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s122">
+              <orig><lb/>Quelle abhorre voſtre retour.</orig>
+              <reg resp="#relecture-claude">Qu'elle abhorre votre retour.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="trompetteportant00unse_s123">
+            <orig><lb/>TOST ET LOIN.</orig>
+            <reg cert="low">TÔT ET LOIN.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="trompetteportant00unse_s124">
+            <orig><lb/>Sur le Plaidoyé de M. ARNAVLD.</orig>
+            <reg resp="#relecture-claude">Sur le Plaidoyer de M. ARNAULD.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s125">
+              <orig><lb/><hi rend="drop-capital">T</hi>V ne pouuois, ARNAVLD, plus à clair teſ¬<lb/>moigner</orig>
+              <reg resp="#relecture-claude">TU ne pouvais, ARNAULD, plus à clair témoigner</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s126">
+              <orig><lb/>Ton zele enuers le Roy, que d'vne ame hardie</orig>
+              <reg cert="high">Ton zèle envers le Roi, que d'une âme hardie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s127">
+              <orig><lb/>Tonner en plein Senat contre la perfidie</orig>
+              <reg cert="high">Tonner en plein Sénat contre la perfidie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s128">
+              <orig><lb/>De ceux qu'vn pront exil deuſt de France éloigner.</orig>
+              <reg cert="low">De ceux qu'un prompt exil dût de France éloigner.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s129">
+              <orig><lb/>Ils veulent pour neant la Ieuneſſe enſeigner,</orig>
+              <reg resp="#relecture-claude">Ils veulent pour néant la Jeunesse enseigner,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s130">
+              <orig><lb/>Ce ſont leurs vœus publics, mais leur ſecrette enuie</orig>
+              <reg cert="low">Ce sont leurs vœux publics, mais leur secrète envie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s131">
+              <orig><lb/>Tend aux ſucceſſions, dont le gain les conuie,</orig>
+              <reg cert="high">Tend aux successions, dont le gain les convie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s132">
+              <orig><lb/>Car telles gens comme eux ne ſont rien ſans gaigner.</orig>
+              <reg cert="high">Car telles gens comme eux ne sont rien sans gagner.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$16/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s133">
+              <orig><lb/>Soit que d'vn iuste exil leurs crimes ſe puniſſent,</orig>
+              <reg cert="high">Soit que d'un juste exil leurs crimes se punissent,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s134">
+              <orig><lb/>Soit qu'en France arrestez, de France ils nous ban¬<lb/>niſſent,</orig>
+              <reg resp="#relecture-claude">Soit qu'en France arrêtés, de France ils nous bannissent,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s135">
+              <orig><lb/>Tes eſcrits à iamais les feront diffamer.</orig>
+              <reg cert="high">Tes écrits à jamais les feront diffamer.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s136">
+              <orig><lb/>Là vraye ignominie aux playes eſt ſemblable:</orig>
+              <reg resp="#relecture-claude">La vraie ignominie aux plaies est semblable:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s137">
+              <orig><lb/>Bien qu'à la fin le temps les face refermer,</orig>
+              <reg resp="#relecture-claude">Bien qu'à la fin le temps les fasse refermer,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s138">
+              <orig><lb/>Touſiours la cicatrice apparoiſt remarquable.</orig>
+              <reg cert="high">Toujours la cicatrice apparaît remarquable.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="trompetteportant00unse_s139">
+            <orig><lb/>Sur le Plaidoyé de M. DOLLE.</orig>
+            <reg resp="#relecture-claude">Sur le Plaidoyer de M. DOLLÉ.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s140">
+              <orig><lb/><hi rend="drop-capital">Q</hi>Ve ie priſe, Dollé, ton genereux courage,</orig>
+              <reg resp="#relecture-claude">QUe je prise, Dollé, ton généreux courage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s141">
+              <orig><lb/>Qui t'a fait oppoſer d'vne conſtante voix</orig>
+              <reg cert="high">Qui t'a fait opposer d'une constante voix</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s142">
+              <orig><lb/>Aux deſſeints malheureux des aſſaiſſins de Rois,</orig>
+              <reg resp="#relecture-claude">Aux desseins malheureux des assassins de Rois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s143">
+              <orig><lb/>Qui nagueres au noſtre ont voulu faire outrage.</orig>
+              <reg cert="low">Qui naguères au nôtre ont voulu faire outrage.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s144">
+              <orig><lb/>Quiconque en tels perils vſe d'vn froid langage,</orig>
+              <reg cert="high">Quiconque en tels périls use d'un froid langage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s145">
+              <orig><lb/>Et deſire apporter trop de douceur aux loix,</orig>
+              <reg cert="high">Et désire apporter trop de douceur aux lois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s146">
+              <orig><lb/>Quelque ſemblant qu'il face, il hait le nom Gaulois</orig>
+              <reg resp="#relecture-claude">Quelque semblant qu'il fasse, il hait le nom Gaulois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s147">
+              <orig><lb/>Et l'or venu d'Eſpaigne à l'Eſpaignol l'engage.</orig>
+              <reg resp="#relecture-claude">Et l'or venu d'Espagne à l'Espagnol l'engage.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s148">
+              <orig><lb/>C'eſt n'aimer point l'Eſtat, &amp; ſe vanter à tort,</orig>
+              <reg cert="high">C'est n'aimer point l'État, et se vanter à tort,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s149">
+              <orig><lb/>D'Eſtre fidele au Roy, c'eſt pourchaſſer ſa mort</orig>
+              <reg cert="low">D'Être fidèle au Roi, c'est pourchasser sa mort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s150">
+              <orig><lb/>D'eſtre pour ceux qu'on voit ſur ſa vie entreprẽdre.</orig>
+              <reg cert="high">D'être pour ceux qu'on voit sur sa vie entreprendre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s151">
+              <orig><lb/>On ne peut craindre aſſez pour conſeruer le ROY:</orig>
+              <reg cert="low">On ne peut craindre assez pour conserver le ROI:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s152">
+              <orig><lb/>Il faut tous delateurs en telle cauſe entendre,</orig>
+              <reg cert="high">Il faut tous délateurs en telle cause entendre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s153">
+              <orig><lb/>Et meſme aux vains rapports adjouster quelque foy,</orig>
+              <reg cert="high">Et même aux vains rapports ajouter quelque foi,</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$17/canvas"/>
+        <head>
+          <seg xml:id="trompetteportant00unse_s154">
+            <orig><lb/>EPIGRAMME.</orig>
+            <reg cert="low">ÉPIGRAMME.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s155">
+              <orig><lb/><hi rend="drop-capital">P</hi>Our punir ſelon leurs merites</orig>
+              <reg cert="high">POur punir selon leurs mérites</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s156">
+              <orig><lb/>Ces pernitieux hypocrites,</orig>
+              <reg resp="#relecture-claude">Ces pernicieux hypocrites,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s157">
+              <orig><lb/>Qui perdent les jeunes eſprits,</orig>
+              <reg cert="high">Qui perdent les jeunes esprits,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s158">
+              <orig><lb/>Ie ne ſuis d'auis qu'on les chaſſe</orig>
+              <reg cert="high">Je ne suis d'avis qu'on les chasse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s159">
+              <orig><lb/>Il ſuffit, pourueu qu'on leur face</orig>
+              <reg resp="#relecture-claude">Il suffit, pourvu qu'on leur fasse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s160">
+              <orig><lb/>Ce qu'ils font aux meilleurs eſcrits.</orig>
+              <reg cert="high">Ce qu'ils font aux meilleurs écrits.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="trompetteportant00unse_s161">
+            <orig><lb/>Autre, fait le 12. jour de Decembre<lb/>auant l'Arreſt.</orig>
+            <reg cert="high">Autre, fait le 12. jour de Décembre avant l'Arrêt.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trompetteportant00unse_s162">
+              <orig><lb/><hi rend="drop-capital">C</hi>ES maſſacreurs de Rois mespriſans nos menaces</orig>
+              <reg cert="high">CES massacreurs de Rois méprisant nos menaces</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s163">
+              <orig><lb/>Des Bedeaux du Recteur craignent autant les<lb/>maſſes,</orig>
+              <reg cert="low">Des Bedeaux du Recteur craignent autant les masses,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s164">
+              <orig><lb/>Que les raiſons d'Arnaud, &amp; les vers de Ioly:</orig>
+              <reg resp="#relecture-claude">Que les raisons d'Arnaud, et les vers de Joly:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s165">
+              <orig><lb/>Le moyen d'affoiblir leurs garniſons ſi fortes,</orig>
+              <reg cert="high">Le moyen d'affaiblir leurs garnisons si fortes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s166">
+              <orig><lb/>C'est de faire vn matin entrer dedans leurs portes</orig>
+              <reg cert="high">C'est de faire un matin entrer dedans leurs portes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trompetteportant00unse_s167">
+              <orig><lb/>Les Bedeaux de Rapin, &amp; ceux de Lugoly.</orig>
+              <reg cert="low">Les Bedeaux de Rapin, et ceux de Lugoly.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="trompetteportant00unse_s168">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trompetteportant00unse%2Ftrompetteportant00unse_jp2.zip%2Ftrompetteportant00unse_jp2%2Ftrompetteportant00unse_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/trompetteportant00unse$27/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
