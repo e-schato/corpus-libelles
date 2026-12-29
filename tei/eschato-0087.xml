@@ -1,0 +1,298 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La ligve tres-sainte, tres-chrestienne, &amp; tres-catholique.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="42">42 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0087</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <notesStmt>
+        <note type="missing">Pages absentes de la numérisation : 2 après la vue 29.</note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>La ligve tres-sainte, tres-chrestienne, &amp; tres-catholique.</title>
+          <date when="1589">1589</date>
+          <extent>31 p. 16 cm.</extent>
+          <idno type="OCLC">62881201</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589Lig</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">laligvetres00unse</idno>
+                <idno type="ARK">ark:/13960/t1nh02525</idno>
+                <ref target="https://archive.org/details/laligvetres00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/laligvetres00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-18">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-18">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-18">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0087</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/laligvetres00unse$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/laligvetres00unse$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/laligvetres00unse$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/laligvetres00unse$3/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>J^H PRAT</stamp>
+        </note>
+        <note type="handwritten"><lb/>120-80</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/laligvetres00unse$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/laligvetres00unse$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/laligvetres00unse$6/canvas"/>
+        <note type="handwritten"><lb/>37</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="laligvetres00unse_s1">
+              <orig><lb/>LA LIGVE</orig>
+              <reg resp="#relecture-claude">LA LIGUE</reg>
+            </seg>
+            <seg xml:id="laligvetres00unse_s2">
+              <orig><lb/>TRES-SAINTE,</orig>
+              <reg resp="#relecture-claude">TRÈS SAINTE,</reg>
+            </seg>
+            <seg xml:id="laligvetres00unse_s3">
+              <orig><lb/>TRES-CHRESTIENNE,</orig>
+              <reg resp="#relecture-claude">TRÈS CHRÉTIENNE,</reg>
+            </seg>
+            <seg xml:id="laligvetres00unse_s4">
+              <orig><lb/>&amp; tres-Catholique.</orig>
+              <reg cert="low">et très Catholique.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>D</note>
+        <note type="handwritten"><lb/>211</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/laligvetres00unse$7/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589 Lig</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/laligvetres00unse$8/canvas"/>
+        <note type="handwritten"><lb/>55-289</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="laligvetres00unse_s5">
+            <orig><lb/>LA LIGVE<lb/>TRES-SAINCTE,<lb/>TRES-CHRESTIENNE,<lb/>&amp; Tres-Catholique.</orig>
+            <reg resp="#relecture-claude">LA LIGUE TRÈS SAINTE, TRÈS CHRÉTIENNE, et Très Catholique.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="laligvetres00unse_s6"><orig><lb/><hi rend="drop-capital">I</hi>E n'entreprends point de<lb/>propoſer vne Ligue des<lb/>Catholiques, entre-meſlée<lb/>des ennemis de la Meſſe, ains<lb/>vne Ligue plus neceſſaire,<lb/>tres-vtile à la conſeruation<lb/>de la Meſſe,</orig><reg resp="#relecture-claude">JE n'entreprends point de proposer une Ligue des Catholiques, entremêlée des ennemis de la Messe, ains une Ligue plus nécessaire, très utile à la conservation de la Messe,</reg></seg> <seg xml:id="laligvetres00unse_s7"><orig>&amp; les Eſtats des<lb/>Roys, Princes &amp; Republi¬<lb/>ques Catholiques Apoſtoli¬<lb/>ques Romains, affin de s'op¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/laligvetres00unse$9/canvas"/><milestone unit="page" n="4"/><lb/>poſer à la tyrannie &amp; infe¬<lb/>ction Diabolique de Satan,</orig><reg resp="#relecture-claude">et les États des Rois, Princes et Républiques Catholiques Apostoliques Romains, afin de s'opposer à la tyrannie et infection Diabolique de Satan,</reg></seg><seg xml:id="laligvetres00unse_s8"><orig><lb/>&amp; de ſes adherans, qui ſont<lb/>les vrays Ennemis de la veri¬<lb/>té, &amp; du repos public &amp; ge¬<lb/>neral de la Chreſtienté, d'au¬<lb/>tant qu'il ne faut plus mettre<lb/>en doubte que Dieu ne nous<lb/>aye faict veoir &amp; cognoiſtre<lb/>par les fleaux de ſa Iuſtice,</orig><reg resp="#relecture-claude">et de ses adhérents, qui sont les vrais Ennemis de la vérité, et du repos public et général de la Chrétienté, d'autant qu'il ne faut plus mettre en doute que Dieu ne nous ait fait voir et connaître par les fléaux de sa Justice,</reg></seg><seg xml:id="laligvetres00unse_s9"><orig><lb/>qu'il a permis eſtre exercée<lb/>en la punition des tresmalins<lb/>Ennemis de la Foy de Ieſus-<lb/>Chriſt, &amp; Rebelles des Maje¬<lb/>ſtez Imperialles, treſ-Chre¬<lb/>ſtiennes &amp; Catholiques,</orig><reg resp="#relecture-claude">qu'il a permis être exercée en la punition des très malins Ennemis de la Foi de Jésus-Christ, et Rebelles des Majestés Impériales, très Chrétiennes et Catholiques,</reg></seg><seg xml:id="laligvetres00unse_s10"><orig><lb/>nonobſtant leurs Ligues, aſ¬<lb/>ſiſtez de quelques grands<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/laligvetres00unse$10/canvas"/><milestone unit="page" n="5"/><lb/>Princes Catholiques Ro¬<lb/>mains, croyant ſe mieux<lb/>maintenir en leurs Eſtats, &amp;<lb/>s'accroiſtre ſur leurs voiſins,</orig><reg cert="low">nonobstant leurs Ligues, assistés de quelques grands Princes Catholiques Romains, croyant se mieux maintenir en leurs États, et s'accroître sur leurs voisins,</reg></seg><seg xml:id="laligvetres00unse_s11"><orig><lb/>ſans auoir aucun ſujet, ains la<lb/>ſeule ambition les aueugle:</orig><reg cert="high">sans avoir aucun sujet, ains la seule ambition les aveugle:</reg></seg><seg xml:id="laligvetres00unse_s12"><orig><lb/>Et en fin Dieu qui diſpoſe de<lb/>tout leur fait cognoiſtre que<lb/>en vain ils trauaillent, puis<lb/>que tous leurs deſſeins ſont<lb/>allez en fumée.</orig><reg resp="#relecture-claude">Et enfin Dieu qui dispose de tout leur fait connaître que en vain ils travaillent, puisque tous leurs desseins sont allés en fumée.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s13"><orig><lb/>Il eſt conſtant que du Re¬<lb/>gne du grand Roy François<lb/>I. du nom. ont commencé les<lb/>Hereſies, qui furent ſouſte¬<lb/>nues par quelques Princes<lb/>des Allemagnes,</orig><reg resp="#relecture-claude">Il est constant que du Règne du grand Roi François I. du nom. ont commencé les Hérésies, qui furent soutenues par quelques Princes des Allemagnes,</reg></seg> <seg xml:id="laligvetres00unse_s14"><orig>qui ont eſté<lb/>cauſe de tant de malheur à la<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/laligvetres00unse$11/canvas"/><milestone unit="page" n="6"/><lb/>Chreſtienté, &amp; par ſucceſ¬<lb/>ſion de temps la France en a<lb/>eſté ruynée, &amp; pluſieurs<lb/>Royaumes ont banny la<lb/>Meſſe &amp; autre pour auoir<lb/>moyen de ſe maintenir en<lb/>leur injuſte rebellion contre<lb/>leurs Princes Souuerains,</orig><reg cert="low">qui ont été cause de tant de malheur à la Chrétienté, et par succession de temps la France en a été ruinée, et plusieurs Royaumes ont banni la Messe et autre pour avoir moyen de se maintenir en leur injuste rébellion contre leurs Princes Souverains,</reg></seg> <seg xml:id="laligvetres00unse_s15"><orig>pu¬<lb/>niſſant de mort ceux qui ſont<lb/>deſcouuerts eſtre Catholi¬<lb/>ques Apoſtoliques &amp; Ro¬<lb/>mains.</orig><reg cert="high">punissant de mort ceux qui sont découverts être Catholiques Apostoliques et Romains.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s16"><orig><lb/>Et durant ledit Regne du¬<lb/>dit grand Roy François, à<lb/>cauſe des grandes guerres<lb/>que ſa Majeſté auoit auec<lb/>l'Empereur Charles V. ledit<lb/>Roy fit vne Ligue auec le<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/laligvetres00unse$12/canvas"/><milestone unit="page" n="7"/><lb/>grand Turc (ennemy iuré du<lb/>nom Chreſtien) laquelle Li¬<lb/>gue a duré &amp; continué iuſ¬<lb/>qu'à preſent,</orig><reg resp="#relecture-claude">Et durant ledit Règne dudit grand Roi François, à cause des grandes guerres que sa Majesté avait avec l'Empereur Charles V. ledit Roi fit une Ligue avec le grand Turc (ennemi juré du nom Chrétien) laquelle Ligue a duré et continué jusqu'à présent,</reg></seg> <seg xml:id="laligvetres00unse_s17"><orig>ſans qu'elle aye<lb/>iamais apporté à la France<lb/>aucune commodité, ſinon<lb/>vn grand bien auſdits Turcs,<lb/>qui ſe ſont emparez de plu¬<lb/>ſieurs Royaumes Chreſtiens,</orig><reg resp="#relecture-claude">sans qu'elle ait jamais apporté à la France aucune commodité, sinon un grand bien auxdits Turcs, qui se sont emparés de plusieurs Royaumes Chrétiens,</reg></seg><seg xml:id="laligvetres00unse_s18"><orig><lb/>&amp; iuſqu'en Hongrie, au grãd<lb/>detriment de la Chreſtienté,<lb/>&amp; depuis telle Ligue iamais<lb/>la France n'a proſperé, mais a<lb/>eſté affligée de tant de guer¬<lb/>res eſtrangeres &amp; ciuilles,</orig><reg resp="#relecture-claude">et jusqu'en Hongrie, au grand détriment de la Chrétienté, et depuis telle Ligue jamais la France n'a prospéré, mais a été affligée de tant de guerres étrangères et civiles,</reg></seg><seg xml:id="laligvetres00unse_s19"><orig><lb/>que ſans la miſericorde de<lb/>Dieu (qui n'a voulu permet¬<lb/>tre qu'vn Royaume cy-de¬<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/laligvetres00unse$13/canvas"/><milestone unit="page" n="8"/><lb/>uant tant puiſſant, &amp; ou la<lb/>Foy de Ieſus-Chriſt a eſté ſi<lb/>viuement maintenuë) fuſt<lb/>par les pechez de quelques<lb/>particuliers,</orig><reg resp="#relecture-claude">que sans la miséricorde de Dieu (qui n'a voulu permettre qu'un Royaume ci-devant tant puissant, et où la Foi de Jésus-Christ a été si vivement maintenue) fût par les péchés de quelques particuliers,</reg></seg> <seg xml:id="laligvetres00unse_s20"><orig>deſmembré &amp;<lb/>reduict à neant, &amp; ſoubs la ti¬<lb/>rannie des meſchans.</orig><reg cert="low">démembré et réduit à néant, et sous la tyrannie des méchants.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s21"><orig><lb/>Qui peut mettre en doute<lb/>que ſi le Pape, l'Empereur, les<lb/>Roys de France, d'Eſpagne<lb/>&amp; Pollogne faiſoient vne Li¬<lb/>gue offenſiue &amp; deffenſiue,<lb/>&amp; perpetuelle contre tous<lb/>ceux qui ſont Ennemis de<lb/>leur Religion Catholique<lb/>Apoſtolique &amp; Romaine,</orig><reg resp="#relecture-claude">Qui peut mettre en doute que si le Pape, l'Empereur, les Rois de France, d'Espagne et Pologne faisaient une Ligue offensive et défensive, et perpétuelle contre tous ceux qui sont Ennemis de leur Religion Catholique Apostolique et Romaine,</reg></seg><seg xml:id="laligvetres00unse_s22"><orig><lb/>que tous les autres Princes &amp;<lb/>Republiques Chreſtiennes<fw type="quiremarks"><lb/>qui</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/laligvetres00unse$14/canvas"/><milestone unit="page" n="9"/><lb/>qui ont la Meſſe en leurs<lb/>Eſtats, ne fuſſent treſ-volon¬<lb/>tiers deſireux de ſe joindre en<lb/>vne ſi ſaincte entrepriſe,</orig><reg cert="high">que tous les autres Princes et Républiques Chrétiennes qui ont la Messe en leurs États, ne fussent très volontiers désireux de se joindre en une si sainte entreprise,</reg></seg> <seg xml:id="laligvetres00unse_s23"><orig>dau¬<lb/>tant qu'ils ſeroient à couuert,<lb/>&amp; n'auroient plus ſubject de<lb/>craindre que le Roy d'Eſpa¬<lb/>gne ſe rendiſt Monarque de<lb/>toute la Chreſtienté, ainſi<lb/>que pluſieurs craignent,</orig><reg cert="high">d'autant qu'ils seraient à couvert, et n'auraient plus sujet de craindre que le Roi d'Espagne se rendît Monarque de toute la Chrétienté, ainsi que plusieurs craignent,</reg></seg> <seg xml:id="laligvetres00unse_s24"><orig>&amp;<lb/>encore redouteroient moins<lb/>la puiſſance Mahometane, &amp;<lb/>ceux qui ſont Ennemis de la<lb/>Meſſe, qui ſe diſent Chre¬<lb/>ſtiens: car ſi vne ſi neceſſaire<lb/>Ligue eſtoit faicte,</orig><reg resp="#relecture-claude">et encore redouteraient moins la puissance Mahométane, et ceux qui sont Ennemis de la Messe, qui se disent Chrétiens: car si une si nécessaire Ligue était faite,</reg></seg> <seg xml:id="laligvetres00unse_s25"><orig>qui dou¬<lb/>tera que Dieu ne la beniſſe,<lb/>puis qu'elle ſeroit pour l'aug¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/laligvetres00unse$15/canvas"/><milestone unit="page" n="10"/><lb/>mentation de ſa ſaincte Foy<lb/>&amp; de ſon Egliſe, &amp; pour le<lb/>repos public de ſes ſubjects<lb/>les Princes Chreſtiens.</orig><reg resp="#relecture-claude">qui doutera que Dieu ne la bénisse, puisqu'elle serait pour l'augmentation de sa sainte Foi et de son Église, et pour le repos public de ses sujets les Princes Chrétiens.</reg></seg></p>
+        <p>
+          <seg xml:id="laligvetres00unse_s26">
+            <orig><lb/>Mais quelques-vns pour¬<lb/>roient dire, par quel moyen<lb/>ſe pourra faire vne Ligue tel¬<lb/>le, que chaque Prince peuſt<lb/>entrer auec ſeureté, de n'eſtre<lb/>plus moleſté ny troublé en<lb/>ſon Eſtat à l'aduenir, &amp; quel<lb/>proffict en pourroient tirer,<lb/>s'aſſubjectiſſant à vne ſi gran¬<lb/>de Ligue perpetuelle.</orig>
+            <reg resp="#relecture-claude">Mais quelques-uns pourraient dire, par quel moyen se pourra faire une Ligue telle, que chaque Prince pût entrer avec sûreté, de n'être plus molesté ni troublé en son État à l'avenir, et quel profit en pourraient tirer, s'assujettissant à une si grande Ligue perpétuelle.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laligvetres00unse_s27"><orig><lb/>Quand à la ſeureté, elle ſe¬<lb/>roit bien aiſée, d'autant que<lb/>chaque Roy, ou Prince Sou¬<lb/>uerain ſeroit aſſeuré que ſi<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/laligvetres00unse$16/canvas"/><milestone unit="page" n="11"/><lb/>quelqu'vn qui ne ſeroit de la¬<lb/>dite Ligue s'ingeroit d'en at¬<lb/>taquer vn,</orig><reg resp="#relecture-claude">Quant à la sûreté, elle serait bien aisée, d'autant que chaque Roi, ou Prince Souverain serait assuré que si quelqu'un qui ne serait de ladite Ligue s'ingérait d'en attaquer un,</reg></seg> <seg xml:id="laligvetres00unse_s28"><orig>tous les autres ſe¬<lb/>roient tenus de le deffendre,<lb/>&amp; par ce moyen ils ſeroient<lb/>deſchargez de tant de fraiz<lb/>extraordinaires qu'ils font,<lb/>pour ſe garder de leurs voi¬<lb/>ſins,</orig><reg cert="high">tous les autres seraient tenus de le défendre, et par ce moyen ils seraient déchargés de tant de frais extraordinaires qu'ils font, pour se garder de leurs voisins,</reg></seg> <seg xml:id="laligvetres00unse_s29"><orig>&amp; n'auroient plus ſubjet<lb/>de faire tant de leuées de de¬<lb/>niers ſur leurs ſubiects, &amp;<lb/>n'auroient nulle crainte que<lb/>en leurs Eſtats ſe peuſt faire<lb/>des conſpirations pour eſtre<lb/>depoſſedez: en fin ſeroit la<lb/>vraye ſeureté de leurs vies &amp;<lb/>Eſtats,</orig><reg cert="low">et n'auraient plus sujet de faire tant de levées de deniers sur leurs sujets, et n'auraient nulle crainte que en leurs États se pût faire des conspirations pour être dépossédés: enfin serait la vraie sûreté de leurs vies et États,</reg></seg> <seg xml:id="laligvetres00unse_s30"><orig>&amp; pourroient déchar¬<lb/>ger leurs peuples, &amp; mainte¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/laligvetres00unse$17/canvas"/><milestone unit="page" n="12"/><lb/>nir bonne &amp; brieue Iuſtice,<lb/>faire bien &amp; deuëment ſer¬<lb/>uir Dieu, &amp; obeyr à ſes ſaints<lb/>Commandements.</orig><reg resp="#relecture-claude">et pourraient décharger leurs peuples, et maintenir bonne et brève Justice, faire bien et dûment servir Dieu, et obéir à ses saints Commandements.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s31"><orig><lb/>Et quand au proffict, il ſe¬<lb/>roit grand, car à fraiz com¬<lb/>muns de ladite Ligue &amp; cha¬<lb/>cun à pro rata de ſon pouuoir<lb/>contribueroit pour faire que<lb/>l'Empereur, &amp; le Roy tres-<lb/>Chreſtien peuſſent contrain¬<lb/>dre leurs ſubjects Rebelles &amp;<lb/>Heretiques à l'obeyſſance de<lb/>l'Egliſe:</orig><reg resp="#relecture-claude">Et quant au profit, il serait grand, car à frais communs de ladite Ligue et chacun à prorata de son pouvoir contribuerait pour faire que l'Empereur, et le Roi très Chrétien pussent contraindre leurs sujets Rebelles et Hérétiques à l'obéissance de l'Église:</reg></seg> <seg xml:id="laligvetres00unse_s32"><orig>Et pareille ayde ſe¬<lb/>roit auſſi donnée au Roy<lb/>d'Eſpagne.</orig><reg cert="high">Et pareille aide serait aussi donnée au Roi d'Espagne.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s33"><orig><lb/>Mais faudroit commencer<lb/>en Allemagne, &amp; apres en<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/laligvetres00unse$18/canvas"/><milestone unit="page" n="13"/><lb/>France, &amp; en fin en Flandres,<lb/>cela faict, la Ligue auiſeroit à<lb/>qui l'on voudroit attaquer,<lb/>ſoit Mahometiſtes ou Here¬<lb/>tiques.</orig><reg resp="#relecture-claude">Mais faudrait commencer en Allemagne, et après en France, et enfin en Flandres, cela fait, la Ligue aviserait à qui l'on voudrait attaquer, soit Mahométistes ou Hérétiques.</reg></seg> <seg xml:id="laligvetres00unse_s34"><orig>Et quand aux con¬<lb/>queſtes, elles ſeroient parta¬<lb/>gées à chacun ſelon la dé¬<lb/>pence qu'il auroit contribué,<lb/>les accommodant ſelon leur<lb/>bienſeance, de ſorte que cha¬<lb/>cun euſt occaſion de conti¬<lb/>nuer à la contribution d'vne<lb/>ſi ſaincte entrepriſe,</orig><reg resp="#relecture-claude">Et quant aux conquêtes, elles seraient partagées à chacun selon la dépense qu'il aurait contribué, les accommodant selon leur bienséance, de sorte que chacun eût occasion de continuer à la contribution d'une si sainte entreprise,</reg></seg> <seg xml:id="laligvetres00unse_s35"><orig>laquelle<lb/>ſe pourroit maintenir perpe¬<lb/>tuelle, ſi chaque Prince vou¬<lb/>loit quitter tout autre ambi¬<lb/>tion, car par ce moyen en<lb/>bref toute la Chreſtienté ſe¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/laligvetres00unse$19/canvas"/><milestone unit="page" n="14"/><lb/>roit vuide d'Hereſie,</orig><reg cert="high">laquelle se pourrait maintenir perpétuelle, si chaque Prince voulait quitter tout autre ambition, car par ce moyen en bref toute la Chrétienté serait vide d'Hérésie,</reg></seg> <seg xml:id="laligvetres00unse_s36"><orig>chaque<lb/>Souuerain craint &amp; redouté<lb/>de ſes ſubjets, &amp; les ſubjects<lb/>bien-heureux de ſe veoir li¬<lb/>bres en la Religion, qui ne ſe¬<lb/>roit plus vilipendée, &amp; la<lb/>Meſſe ſeroit eſtablie ainſi<lb/>qu'elle eſtoit par le paſſé,</orig><reg cert="high">chaque Souverain craint et redouté de ses sujets, et les sujets bienheureux de se voir libres en la Religion, qui ne serait plus vilipendée, et la Messe serait établie ainsi qu'elle était par le passé,</reg></seg> <seg xml:id="laligvetres00unse_s37"><orig>&amp;<lb/>alors l'on pourroit plus libre¬<lb/>ment éuiter pluſieurs abus<lb/>en la vie des Eccleſiaſtiques,<lb/>&amp; faire reuiure l'ancienne<lb/>diſcipline militaire, tant en<lb/>Mer qu'en Terre,</orig><reg resp="#relecture-claude">et alors l'on pourrait plus librement éviter plusieurs abus en la vie des Ecclésiastiques, et faire revivre l'ancienne discipline militaire, tant en Mer qu'en Terre,</reg></seg> <seg xml:id="laligvetres00unse_s38"><orig>auec la cha¬<lb/>rité requiſe, &amp; alors Dieu<lb/>nous feroit la grace de pro¬<lb/>ſperer de iour en iour, &amp;<lb/>beaucoup qui ſont diſtraits<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/laligvetres00unse$20/canvas"/><milestone unit="page" n="15"/><lb/>de l'Egliſe Romaine par des<lb/>maximes deliberées d'Eſtat,</orig><reg cert="high">avec la charité requise, et alors Dieu nous ferait la grâce de prospérer de jour en jour, et beaucoup qui sont distraits de l'Église Romaine par des maximes délibérées d'État,</reg></seg><seg xml:id="laligvetres00unse_s39"><orig><lb/>ſe reüniront derechef, &amp;<lb/>tous les Princes Chreſtiens<lb/>biens vnis &amp; auec bon ordre<lb/>&amp; diſcipline, conquerroient<lb/>tout ce que les Mahometans<lb/>ont vſurpé de la Chreſtienté,</orig><reg resp="#relecture-claude">se réuniront derechef, et tous les Princes Chrétiens bien unis et avec bon ordre et discipline, conquerraient tout ce que les Mahométans ont usurpé de la Chrétienté,</reg></seg><seg xml:id="laligvetres00unse_s40"><orig><lb/>&amp; particulierement Ieruſa¬<lb/>lem, ou eſt le vray Sainct Se¬<lb/>pulchre de Ieſus-Chriſt.</orig><reg cert="low">et particulièrement Jérusalem, où est le vrai Saint Sépulcre de Jésus-Christ.</reg></seg></p>
+        <p>
+          <seg xml:id="laligvetres00unse_s41">
+            <orig><lb/>Mais s'il arriuoit que quel¬<lb/>que Prince de la Ligue vou¬<lb/>luſt faire la guerre à vn Prin¬<lb/>ce de l'vnion, tous les autres<lb/>Ligues ſeroient tenus de le<lb/>deffendre à fraiz communs,<lb/>&amp; par ce moyen nul n'oſe¬<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/laligvetres00unse$21/canvas"/><milestone unit="page" n="16"/><lb/>roit attenter à troubler le re¬<lb/>pos vniuerſel de la Chre¬<lb/>ſtienté.</orig>
+            <reg resp="#relecture-claude">Mais s'il arrivait que quelque Prince de la Ligue voulût faire la guerre à un Prince de l'union, tous les autres Ligués seraient tenus de le défendre à frais communs, et par ce moyen nul n'oserait attenter à troubler le repos universel de la Chrétienté.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laligvetres00unse_s42"><orig><lb/>Alors le commerce ſeroit<lb/>libre à vn chacun, tant par<lb/>Mer que par Terre, en puniſ¬<lb/>ſant les voleurs tout ſeroit li¬<lb/>bre, &amp; particulierement ſi les<lb/>Soldats eſtoient employez,<lb/>&amp; bien payez:</orig><reg resp="#relecture-claude">Alors le commerce serait libre à un chacun, tant par Mer que par Terre, en punissant les voleurs tout serait libre, et particulièrement si les Soldats étaient employés, et bien payés:</reg></seg> <seg xml:id="laligvetres00unse_s43"><orig>Et quant en<lb/>Mer, ils auroient moyen<lb/>d'exterminer les Corſaires,<lb/>&amp; ſur tout ſi les Anglois &amp;<lb/>Hollandois eſtoient vne fois<lb/>arreſtez à la deffence de leur<lb/>pays,</orig><reg resp="#relecture-claude">Et quant en Mer, ils auraient moyen d'exterminer les Corsaires, et surtout si les Anglais et Hollandais étaient une fois arrêtés à la défense de leur pays,</reg></seg> <seg xml:id="laligvetres00unse_s44"><orig>ne pouuant plus auoir<lb/>François ny Allemans, &amp;<lb/>que les Villes d'Algier, eſtu¬<fw type="quiremarks"><lb/>ues en</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/laligvetres00unse$22/canvas"/><milestone unit="page" n="17"/><lb/>ues en Barbarie fuſſent con¬<lb/>quiſes (ce qui ſeroit fort faci¬<lb/>le à vne ſi puiſſante Ligue)<lb/>alors tous les Peuples beni¬<lb/>roient leurs Princes de les<lb/>maintenir en paix,</orig><reg resp="#relecture-claude">ne pouvant plus avoir Français ni Allemands, et que les Villes d'Alger, étuves en Barbarie fussent conquises (ce qui serait fort facile à une si puissante Ligue) alors tous les Peuples béniraient leurs Princes de les maintenir en paix,</reg></seg> <seg xml:id="laligvetres00unse_s45"><orig>&amp; en peu<lb/>d'années la France &amp; l'Alle¬<lb/>magne, &amp; autres pays ſub¬<lb/>jects à eſtre ruynez par la<lb/>guerre, qui ne procede que<lb/>de tant de nouuelles oppi¬<lb/>nions &amp; ſextes,</orig><reg resp="#relecture-claude">et en peu d'années la France et l'Allemagne, et autres pays sujets à être ruinés par la guerre, qui ne procède que de tant de nouvelles opinions et sectes,</reg></seg> <seg xml:id="laligvetres00unse_s46"><orig>ſe remettront<lb/>en richeſſes &amp; biens par le<lb/>moyen de la paix, &amp; de la li¬<lb/>berté du traffic, qui eſt le<lb/>vray moyen d'enrichir les<lb/>Peuples, par l'amitié &amp; bon¬<lb/>ne intelligence que chacun<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/laligvetres00unse$23/canvas"/><milestone unit="page" n="18"/><lb/>auroit auec les autres Na¬<lb/>tions leurs Aliez,</orig><reg cert="low">se remettront en richesses et biens par le moyen de la paix, et de la liberté du trafic, qui est le vrai moyen d'enrichir les Peuples, par l'amitié et bonne intelligence que chacun aurait avec les autres Nations leurs Alliés,</reg></seg> <seg xml:id="laligvetres00unse_s47"><orig>&amp; alors ſe¬<lb/>roit renouuelé le Siecle d'Or<lb/>en toute la Chreſtienté.</orig><reg cert="high">et alors serait renouvelé le Siècle d'Or en toute la Chrétienté.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s48"><orig><lb/>C'eſt la vraye Ligue que<lb/>chacun bon Chreſtien Ca¬<lb/>tholique Apoſtolique Ro¬<lb/>main doibt deſirer, &amp; non la<lb/>Ligue ſuppoſée, dicte la Li¬<lb/>gue Neceſſaire,</orig><reg resp="#relecture-claude">C'est la vraie Ligue que chacun bon Chrétien Catholique Apostolique Romain doit désirer, et non la Ligue supposée, dite la Ligue Nécessaire,</reg></seg> <seg xml:id="laligvetres00unse_s49"><orig>contre les<lb/>perturbateurs du repos de<lb/>l'Eſtat: car cela n'eſt conue¬<lb/>nable à vn Roy tres-Chre¬<lb/>ſtien, Fils Aiſné de l'Egliſe<lb/>Romaine, qui eſt la vraye<lb/>Egliſe que Ieſus Chriſt nous<lb/>a laiſſé,</orig><reg cert="low">contre les perturbateurs du repos de l'État: car cela n'est convenable à un Roi très Chrétien, Fils Aîné de l'Église Romaine, qui est la vraie Église que Jésus Christ nous a laissé,</reg></seg> <seg xml:id="laligvetres00unse_s50"><orig>&amp; que par S^t.</orig><reg resp="#relecture-claude">et que par Saint</reg></seg> <seg xml:id="laligvetres00unse_s51"><orig>Pierre<lb/>&amp; tous les Apoſtres a eſté<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/laligvetres00unse$24/canvas"/><milestone unit="page" n="19"/><lb/>annoncé, &amp; qui dure par<lb/>ſucceſſion de Pape en Pape<lb/>depuis ſix cens ans en çà, &amp;<lb/>durera iuſques à la fin du<lb/>monde, malgré Satan &amp; ſes<lb/>adherans Mahometans &amp;<lb/>Heretiques.</orig><reg resp="#relecture-claude">Pierre et tous les Apôtres a été annoncé, et qui dure par succession de Pape en Pape depuis six cents ans en çà, et durera jusques à la fin du monde, malgré Satan et ses adhérents Mahométans et Hérétiques.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s52"><orig><lb/>Qui ſeroit le Souuerain<lb/>qui pourroit refuſer d'entrer<lb/>en vne ſi proffitable vnion<lb/>ſans eſtre mal-voulu de<lb/>Dieu &amp; des Hommes, car<lb/>ſans offencer Dieu ils pour¬<lb/>roient acquerir de grands<lb/>biens ſur les Infidelles,</orig><reg resp="#relecture-claude">Qui serait le Souverain qui pourrait refuser d'entrer en une si profitable union sans être mal voulu de Dieu et des Hommes, car sans offenser Dieu ils pourraient acquérir de grands biens sur les Infidèles,</reg></seg> <seg xml:id="laligvetres00unse_s53"><orig>beau¬<lb/>coup plus qu'aux guerres<lb/>qu'ils s'amuſent à faire, qui<lb/>ne ſeruent qu'à vuider leurs<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/laligvetres00unse$25/canvas"/><milestone unit="page" n="20"/><lb/>threſors, perdre des Soldats,<lb/>rogner les ſubjects, &amp; ſe<lb/>damner en matiere d'Eſtat,</orig><reg cert="low">beaucoup plus qu'aux guerres qu'ils s'amusent à faire, qui ne servent qu'à vider leurs trésors, perdre des Soldats, rogner les sujets, et se damner en matière d'État,</reg></seg><seg xml:id="laligvetres00unse_s54"><orig><lb/>car ils donnent ayde d'hom¬<lb/>mes &amp; d'argent à ceux qui<lb/>dans leurs ames deſirent non<lb/>ſeulement que la Meſſe fuſt<lb/>abolie, mais qu'il ny eut Ca¬<lb/>tholique Apoſtolique Ro¬<lb/>main qui n'eut dans le ventre<lb/>vn Cocodril,</orig><reg resp="#relecture-claude">car ils donnent aide d'hommes et d'argent à ceux qui dans leurs âmes désirent non seulement que la Messe fût abolie, mais qu'il n'y eût Catholique Apostolique Romain qui n'eût dans le ventre un Cocodril,</reg></seg> <seg xml:id="laligvetres00unse_s55"><orig>le plus grand<lb/>qui ait iamais eſté dedans le<lb/>Nil.</orig><reg cert="high">le plus grand qui ait jamais été dedans le Nil.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s56"><orig><lb/>O qu'il feroit beau voir<lb/>l'Empereur aſſiſté par lon¬<lb/>guerie des Roys de France,<lb/>Pologne, &amp; de tous les autres<lb/>Roys qui portent tiltre de<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/laligvetres00unse$26/canvas"/><milestone unit="page" n="21"/><lb/>Chreſtiens,</orig><reg cert="high">Ô qu'il ferait beau voir l'Empereur assisté par longuerie des Rois de France, Pologne, et de tous les autres Rois qui portent titre de Chrétiens,</reg></seg> <seg xml:id="laligvetres00unse_s57"><orig>s'ils ſe vouloient<lb/>derechef reünir à l'Egliſe<lb/>Romaine, &amp; ſuiure l'aduis de<lb/>ce Braue Capitaine le Sieur<lb/>de la Nouë, qui en a ſi perti¬<lb/>nemment écrit,</orig><reg resp="#relecture-claude">s'ils se voulaient derechef réunir à l'Église Romaine, et suivre l'avis de ce Brave Capitaine le Sieur de la Noue, qui en a si pertinemment écrit,</reg></seg> <seg xml:id="laligvetres00unse_s58"><orig>pour en trois<lb/>années reduire l'ennemy<lb/>commun en Scythie.</orig><reg cert="high">pour en trois années réduire l'ennemi commun en Scythie.</reg></seg></p>
+        <p>
+          <seg xml:id="laligvetres00unse_s59">
+            <orig><lb/>Alors remettre l'Empe¬<lb/>reur en ſon throſne en la<lb/>grande ville de conſtantino¬<lb/>ple, où il feroit ſa reſidance,<lb/>&amp; continuër l'eſlection de<lb/>l'Empire comme a eſté faict<lb/>iuſques à preſent, &amp; partager<lb/>les Royaumes &amp; autres ter¬<lb/>res comme il eſt dit cy-de¬<lb/>uant.<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/laligvetres00unse$27/canvas"/><milestone unit="page" n="22"/></orig>
+            <reg resp="#relecture-claude">Alors remettre l'Empereur en son trône en la grande ville de Constantinople, où il ferait sa résidence, et continuer l'élection de l'Empire comme a été fait jusques à présent, et partager les Royaumes et autres terres comme il est dit ci-devant.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laligvetres00unse_s60"><orig><lb/>Il ſe trouuera pluſieurs<lb/>eſprits fantaſtiques, &amp; peu<lb/>enclinez au repos &amp; tran¬<lb/>quilité publique, qui n'ont<lb/>autre paſſion dans l'ame que<lb/>de voir le feu embraſer la<lb/>deſolée chreſtienté,</orig><reg cert="low">Il se trouvera plusieurs esprits fantastiques, et peu enclinés au repos et tranquillité publique, qui n'ont autre passion dans l'âme que de voir le feu embraser la désolée chrétienté,</reg></seg> <seg xml:id="laligvetres00unse_s61"><orig>&amp; ſur<lb/>tout la pauure France, cui¬<lb/>dant par ce moyen eſtre<lb/>employez, &amp; priez de vou¬<lb/>loir accepter quelques char¬<lb/>ges, bien qu'indignes d'eſtre<lb/>ſeulement Soldats,</orig><reg resp="#relecture-claude">et surtout la pauvre France, cuidant par ce moyen être employés, et priés de vouloir accepter quelques charges, bien qu'indignes d'être seulement Soldats,</reg></seg> <seg xml:id="laligvetres00unse_s62"><orig>car in¬<lb/>continent que la guerre ci¬<lb/>uille eſt allumée, il n'y à ſim¬<lb/>ple Soldadin qui ne preſume<lb/>meriter vn Regiment, &amp; vn<lb/>ſimple cheual Leger deman¬<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/laligvetres00unse$28/canvas"/><milestone unit="page" n="23"/><lb/>de vne compagnie,</orig><reg resp="#relecture-claude">car incontinent que la guerre civile est allumée, il n'y a simple Soldadin qui ne présume mériter un Régiment, et un simple cheval Léger demande une compagnie,</reg></seg> <seg xml:id="laligvetres00unse_s63"><orig>&amp; qui à<lb/>dix mille liures de rente:</orig><reg resp="#relecture-claude">et qui a dix mille livres de rente:</reg></seg><seg xml:id="laligvetres00unse_s64"><orig><lb/>Bien qu'il n'aye iamais obey<lb/>il veut eſtre Mareſchal de<lb/>camp, ou Gouuerneur d'vne<lb/>place la plus importante du<lb/>Royaume, affin de pouuoir<lb/>picorer, piller, rançonner,<lb/>violer ſes propres parents,<lb/>alliez &amp; voiſins:</orig><reg resp="#relecture-claude">Bien qu'il n'ait jamais obéi il veut être Maréchal de camp, ou Gouverneur d'une place la plus importante du Royaume, afin de pouvoir picorer, piller, rançonner, violer ses propres parents, alliés et voisins:</reg></seg> <seg xml:id="laligvetres00unse_s65"><orig>Et ſi le chef<lb/>du party à qui il aura donné<lb/>ſa Foy ne luy permet d'ainſi<lb/>continüer, il change de par¬<lb/>ty.</orig><reg cert="high">Et si le chef du parti à qui il aura donné sa Foi ne lui permet d'ainsi continuer, il change de parti.</reg></seg> <seg xml:id="laligvetres00unse_s66"><orig>Voila la vie de tels guer¬<lb/>riers, qui ne ſont vtiles qu'a<lb/>eux-meſmes.</orig><reg resp="#relecture-claude">Voilà la vie de tels guerriers, qui ne sont utiles qu'à eux-mêmes.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s67"><orig><lb/>Mais ſi tous les ſuſdits<lb/>Roys &amp; Potentats eſtoient<gap reason="missing" unit="page" quantity="2"/><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/laligvetres00unse$29/canvas"/><milestone unit="page" n="26"/><lb/>réponds à ceux-là, qu'vne<lb/>telle Ligue ſeroit cauſe que<lb/>les Souuerains ſeroient ſoi¬<lb/>gneux d'employer les grãds,<lb/>les moindres, &amp; les petits, ſe¬<lb/>lon leur capacité :</orig><reg cert="low">Mais si tous les susdits Rois et Potentats étaient réponds à ceux-là, qu'une telle Ligue serait cause que les Souverains seraient soigneux d'employer les grands, les moindres, et les petits, selon leur capacité:</reg></seg> <seg xml:id="laligvetres00unse_s68"><orig>Les vns<lb/>au Gouuernement des Ar¬<lb/>mées Naualles, &amp; les autres<lb/>en celles de terre: &amp; ſur les<lb/>conqueſtes leſdicts Souue¬<lb/>rains les pourroient recom¬<lb/>penſer,</orig><reg cert="low">Les uns au Gouvernement des Armées Navales, et les autres en celles de terre: et sur les conquêtes lesdits Souverains les pourraient récompenser,</reg></seg> <seg xml:id="laligvetres00unse_s69"><orig>ainſi que faiſoient les<lb/>Anciens Romains, pourueu<lb/>qu'on les vouluſt imiter en<lb/>ce qu'ils faiſoient de vertu¬<lb/>eux, y faiſant obſeruer l'or¬<lb/>dre &amp; l'obeyſſance,</orig><reg cert="high">ainsi que faisaient les Anciens Romains, pourvu qu'on les voulût imiter en ce qu'ils faisaient de vertueux, y faisant observer l'ordre et l'obéissance,</reg></seg> <seg xml:id="laligvetres00unse_s70"><orig>les bien<lb/>payer &amp; bien chaſtier, tant<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/laligvetres00unse$30/canvas"/><milestone unit="page" n="27"/><lb/>grands que petits, ne par¬<lb/>donner à nuls, &amp; particulie¬<lb/>rement les couuerts &amp; pol¬<lb/>trons, qui rendent les places<lb/>ſans les deffendre iuſques à<lb/>l'extremité:</orig><reg cert="low">les bien payer et bien châtier, tant grands que petits, ne pardonner à nuls, et particulièrement les couverts et poltrons, qui rendent les places sans les défendre jusques à l'extrémité:</reg></seg> <seg xml:id="laligvetres00unse_s71"><orig>Ceux qui déro¬<lb/>bent la paye des Soldats, &amp;<lb/>les Cappitaines qui ont des<lb/>Paſſe-volants, &amp; autres qui<lb/>dérobent les Souuerains,<lb/>mais ſur tout faudroit punir<lb/>de mort tous blaſphema¬<lb/>teurs du Nom de Dieu, de la<lb/>Vierge, &amp; des Saincts, mais<lb/>ſans nulle remiſſion, de quel¬<lb/>que qualité qu'ils fuſſent.</orig><reg resp="#relecture-claude">Ceux qui dérobent la paye des Soldats, et les Capitaines qui ont des Passe-volants, et autres qui dérobent les Souverains, mais surtout faudrait punir de mort tous blasphémateurs du Nom de Dieu, de la Vierge, et des Saints, mais sans nulle rémission, de quelque qualité qu'ils fussent.</reg></seg><seg xml:id="laligvetres00unse_s72"><orig><lb/>Alors Dieu feroit la grace<lb/>aux Chreſtiens d'acquerir<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/laligvetres00unse$31/canvas"/><milestone unit="page" n="28"/><lb/>gloire, honneurs &amp; biens, &amp;<lb/>à la fin leur donneroit pour<lb/>recompenſe la gloire éter¬<lb/>nelle, &amp; à tous ceux qui<lb/>iroient en vne ſi Saincte en¬<lb/>trepriſe,</orig><reg cert="low">Alors Dieu ferait la grâce aux Chrétiens d'acquérir gloire, honneurs et biens, et à la fin leur donnerait pour récompense la gloire éternelle, et à tous ceux qui iraient en une si Sainte entreprise,</reg></seg> <seg xml:id="laligvetres00unse_s73"><orig>qui ſeroit de longue<lb/>durée à cauſe de tant d'enne¬<lb/>mis qui enuironnent la Naſ¬<lb/>ſelle de la vraye Religion<lb/>Catholique Apoſtolique &amp;<lb/>Romaine, laquelle a eſté pre¬<lb/>ſte à faire naufrage,</orig><reg resp="#relecture-claude">qui serait de longue durée à cause de tant d'ennemis qui environnent la Nacelle de la vraie Religion Catholique Apostolique et Romaine, laquelle a été prête à faire naufrage,</reg></seg> <seg xml:id="laligvetres00unse_s74"><orig>ſans la<lb/>Prouidence Diuine.</orig><reg cert="high">sans la Providence Divine.</reg></seg></p>
+        <p><seg xml:id="laligvetres00unse_s75"><orig><lb/>Et pendant que les gents<lb/>de guerre feroient leur deb¬<lb/>uoir pour la Foy de Ieſus-<lb/>Chriſt, faudroit que les Ec¬<lb/>cleſiaſtiques ſe rengiſſent vn<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/laligvetres00unse$32/canvas"/><milestone unit="page" n="29"/><lb/>peu, quittans leurs habits de<lb/>ſoye, les carroſſes dorées,<lb/>tant de valets &amp; cheuaux, &amp;<lb/>mutes de chiens:</orig><reg resp="#relecture-claude">Et pendant que les gens de guerre feraient leur devoir pour la Foi de Jésus-Christ, faudrait que les Ecclésiastiques se rangissent un peu, quittant leurs habits de soie, les carrosses dorées, tant de valets et chevaux, et meutes de chiens:</reg></seg> <seg xml:id="laligvetres00unse_s76"><orig>Et pour y<lb/>mieux paruenir, reçeuoir<lb/>tout à faict le Concile de<lb/>Trente, &amp; le faire bien ob¬<lb/>ſeruer, &amp; chaſtier les viſions<lb/>en tous les ordres, &amp; les ran¬<lb/>ger à imiter vn S^t.</orig><reg resp="#relecture-claude">Et pour y mieux parvenir, recevoir tout à fait le Concile de Trente, et le faire bien observer, et châtier les visions en tous les ordres, et les ranger à imiter un Saint</reg></seg> <seg xml:id="laligvetres00unse_s77"><orig>Charles<lb/>Borromée, quant aux Cardi¬<lb/>naux, Archeueſques, Eueſ¬<lb/>ques, Abbez &amp; Prieurs, Ab¬<lb/>beſſes &amp; Prieuſes, &amp; que par<lb/>leurs bons exemples les Re¬<lb/>ligieux &amp; Religieuſes fiſſent<lb/>mieux leur debuoir qu'ils ne<lb/>font à preſent,</orig><reg resp="#relecture-claude">Charles Borromée, quant aux Cardinaux, Archevêques, Évêques, Abbés et Prieurs, Abbesses et Prieuses, et que par leurs bons exemples les Religieux et Religieuses fissent mieux leur devoir qu'ils ne font à présent,</reg></seg> <seg xml:id="laligvetres00unse_s78"><orig>&amp; que noſtre<fw type="quiremarks"><lb/>D iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/laligvetres00unse$33/canvas"/><milestone unit="page" n="30"/><lb/>Sainct Pere le Pape les reigle<lb/>en ſorte, que les quatre Man¬<lb/>dians ne ſoient plus en diſpu¬<lb/>te à qui obſerue mieux la<lb/>Reigle, car cela eſt cauſe que<lb/>il y en à qui patiſſent pour y<lb/>en auoir trop,</orig><reg resp="#relecture-claude">et que notre Saint Père le Pape les règle en sorte, que les quatre Mendiants ne soient plus en dispute à qui observe mieux la Règle, car cela est cause que il y en a qui pâtissent pour y en avoir trop,</reg></seg> <seg xml:id="laligvetres00unse_s79"><orig>à la foulle du<lb/>peuple.</orig><reg cert="high">à la foule du peuple.</reg></seg></p>
+        <p>
+          <seg xml:id="laligvetres00unse_s80">
+            <orig><lb/>Et quand aux Moines de<lb/>l'Ordre de S. Benoiſt, &amp; au¬<lb/>tres qui ſont dudit Ordre, les<lb/>reigler en ſorte, que ceux qui<lb/>entreront en tels Ordres<lb/>ſoient reformez, &amp; tous en<lb/>vne ſeule Reigle, habit, &amp; vn<lb/>ſeul General en chaque Or¬<lb/>dre, &amp; non comme aux qua¬<lb/>tre Mandians, qui ſont plus<pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/laligvetres00unse$34/canvas"/><milestone unit="page" n="31"/><lb/>de vingt Generaux.</orig>
+            <reg resp="#relecture-claude">Et quant aux Moines de l'Ordre de S. Benoît, et autres qui sont dudit Ordre, les régler en sorte, que ceux qui entreront en tels Ordres soient réformés, et tous en une seule Règle, habit, et un seul Général en chaque Ordre, et non comme aux quatre Mendiants, qui sont plus de vingt Généraux.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laligvetres00unse_s81"><orig><lb/>Faudroit auſſi que tous les<lb/>Souuerains rengeaſſent la iu¬<lb/>ſtice, qui eſt à preſent exer¬<lb/>cée comme Dieu ſçait, &amp;<lb/>qu'il y à autant de perſonnes<lb/>qui viuent de la chicanerie, y<lb/>compris les Huiſſiers &amp; Ser¬<lb/>gents, que le reſte du peuple<lb/>ne ſont en ſi grand nombre:</orig><reg resp="#relecture-claude">Faudrait aussi que tous les Souverains rangeassent la justice, qui est à présent exercée comme Dieu sait, et qu'il y a autant de personnes qui vivent de la chicanerie, y compris les Huissiers et Sergents, que le reste du peuple ne sont en si grand nombre:</reg></seg><seg xml:id="laligvetres00unse_s82"><orig><lb/>Alors ſeroit la Ligue ſaincte,<lb/>tres-Chreſtienne &amp; tres-Ca¬<lb/>tholique aſſeurée &amp; perpe¬<lb/>tuelle, qui ſeroit le vray mo¬<lb/>yen de contenter les gens de<lb/>bien, les Grands, les moyens<lb/>&amp; les petits, chacun ſelon<lb/>ſon merite.</orig><reg cert="low">Alors serait la Ligue sainte, très Chrétienne et très Catholique assurée et perpétuelle, qui serait le vrai moyen de contenter les gens de bien, les Grands, les moyens et les petits, chacun selon son mérite.</reg></seg> <seg xml:id="laligvetres00unse_s83"><orig>Ainſi ſoit-il.</orig><reg cert="high">Ainsi soit-il.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/laligvetres00unse$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/laligvetres00unse$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/laligvetres00unse$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/laligvetres00unse$38/canvas"/>
+        <note type="handwritten"><lb/>50</note>
+        <note type="stamp">
+          <stamp><lb/>THE<lb/>NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/laligvetres00unse$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/laligvetres00unse$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laligvetres00unse%2Flaligvetres00unse_jp2.zip%2Flaligvetres00unse_jp2%2Flaligvetres00unse_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/laligvetres00unse$41/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Edict du Roy sur la pacification des troubles de son royaume : faict le XXIII iour de Mars M.D. LXVIII., contenant aussi confirmation d'autre semblable Edict du XIX iour de Mars mil cinq cens soixate deux.</title>
+        <author>
+          <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="24">24 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0046</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+          </author>
+          <title>Edict du Roy sur la pacification des troubles de son royaume : faict le XXIII iour de Mars M.D. LXVIII., contenant aussi confirmation d'autre semblable Edict du XIX iour de Mars mil cinq cens soixate deux.</title>
+          <publisher>Estienne (imprimerie)</publisher>
+          <date when="1568">1568</date>
+          <extent>[22] p. ;17 cm.</extent>
+          <idno type="OCLC">11933942</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1561fr no.28</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">edictduroysurlap00fran_0</idno>
+                <idno type="ARK">ark:/13960/t0jt52n08</idno>
+                <ref target="https://archive.org/details/edictduroysurlap00fran_0">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/edictduroysurlap00fran_0/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-12">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-12">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-12">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0046</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$0/canvas"/>
+        <note type="handwritten"><lb/>23.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="edictduroysurlap00fran_0_s1">
+              <orig><lb/>Edict du Roy ſur</orig>
+              <reg cert="low">Édit du Roi sur</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s2">
+              <orig><lb/>LA PACIFICATION</orig>
+              <reg cert="high">LA PACIFICATION</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s3">
+              <orig><lb/>DES TROVBLES DE SON</orig>
+              <reg resp="#relecture-claude">DES TROUBLES DE SON</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s4">
+              <orig><lb/>Royaume, faict le XXIII iour de</orig>
+              <reg cert="low">Royaume, fait le XXIII jour de</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s5">
+              <orig><lb/>Mars M. D. LXVIII. contenant</orig>
+              <reg cert="low">Mars M. D. LXVIII. contenant</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s6">
+              <orig><lb/>auſſi confirmation d'autre ſem¬<lb/>blable Edict du XIX iour de</orig>
+              <reg cert="low">aussi confirmation d'autre semblable Édit du XIX jour de</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s7">
+              <orig><lb/>Mars mil cinq cens ſoixãte deux.</orig>
+              <reg resp="#relecture-claude">Mars mil cinq cent soixante-deux.</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s8">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s9">
+              <orig><lb/>Par Rob. Eſtienne Imprimeur du Roy.</orig>
+              <reg cert="high">Par Rob. Estienne Imprimeur du Roi.</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s10">
+              <orig><lb/>M. D. LXVIII.</orig>
+              <reg cert="low">M. D. LXVIII.</reg>
+            </seg>
+            <seg xml:id="edictduroysurlap00fran_0_s11">
+              <orig><lb/>Auec priuilege dudict Seigneur.</orig>
+              <reg cert="high">Avec privilège dudit Seigneur.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>no. 28</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$1/canvas"/>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$2/canvas"/>
+        <head>
+          <seg xml:id="edictduroysurlap00fran_0_s12">
+            <orig><lb/>EDICT DV ROY SVR<lb/>la pacification des troubles de ſon<lb/>Royaume, faict le vingtroiſieme iour<lb/>de Mars mil cinq cens ſoixãte huict:<lb/>contenant außi confirmatiõ d'aultre<lb/>ſemblable Edict du dixneufieme iour<lb/>de Mars, M. D. LXII.</orig>
+            <reg resp="#relecture-claude">ÉDIT DU ROI SUR la pacification des troubles de son Royaume, fait le vingt-troisième jour de Mars mil cinq cent soixante-huit: contenant aussi confirmation d'autre semblable Édit du dix-neuvième jour de Mars, M. D. LXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="edictduroysurlap00fran_0_s13"><orig><lb/><hi rend="drop-capital">C</hi>HARLES par la<lb/>grace de Dieu Roy<lb/>de France, A tous<lb/>ceulx qui ces pre¬<lb/>ſentes lettres ver¬<lb/>ront, Salut.</orig><reg cert="low">CHARLES par la grâce de Dieu Roi de France, À tous ceux qui ces présentes lettres verront, Salut.</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s14"><orig>Conſi¬<lb/>derant les grands maulx &amp; calami¬<lb/>tez aduenus par les troubles &amp; guer<lb break="no"/>res, deſquelles noſtre Royaume a<lb/>eſté depuis quelque temps, &amp; eſt<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$3/canvas"/><lb/>encores de preſent affligé: &amp; pre¬<lb/>uoyant la deſolation qui pourroit<lb/>cy apres aduenir,</orig><reg resp="#relecture-claude">Considérant les grands maux et calamités advenus par les troubles et guerres, desquelles notre Royaume a été depuis quelque temps, et est encore de présent affligé: et prévoyant la désolation qui pourrait ci-après advenir,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s15"><orig>ſi par la grace &amp;<lb/>miſericorde de noſtre Seigneur leſ¬<lb/>dicts troubles n'eſtoyent prompte¬<lb/>ment pacifiez:</orig><reg resp="#relecture-claude">si par la grâce et miséricorde de notre Seigneur lesdits troubles n'étaient promptement pacifiés:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s16"><orig>NOVS pour à iceulx<lb/>mettre fin, remedier aux afflictions<lb/>qui en procedent, remettre, &amp; faire<lb/>viure nos ſubiects en paix, vnion,<lb/>repos &amp; concorde, comme touſ¬<lb/>iours a eſté noſtre intention:</orig><reg resp="#relecture-claude">NOUS pour à iceux mettre fin, remédier aux afflictions qui en procèdent, remettre, et faire vivre nos sujets en paix, union, repos et concorde, comme toujours a été notre intention:</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s17"><orig><lb/>SÇAVOIR faiſons, Que a¬<lb/>pres auoir ſur ce prins l'aduis &amp; cõ¬<lb/>ſeil de la Royne noſtre treſchere &amp;<lb/>treshonoree Dame &amp; mere, de nos<lb/>treſchers &amp; treſamez Freres les Duc<lb/>d'Anjou noſtre Lieutenãt general,</orig><reg resp="#relecture-claude">SAVOIR faisons, Que après avoir sur ce pris l'avis et conseil de la Reine notre très chère et très honorée Dame et mère, de nos très chers et très amés Frères les Duc d'Anjou notre Lieutenant général,</reg></seg><seg xml:id="edictduroysurlap00fran_0_s18"><orig><lb/>&amp; Duc d'Alençõ Princes de noſtre<lb/>ſang, &amp; autres grands &amp; notables<lb/>perſonnages de noſtre Conſeil pri¬<lb/>ué: par leur aduis &amp; conſeil, pour<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$4/canvas"/><lb/>les cauſes &amp; raiſons deſſuſdictes,</orig><reg resp="#relecture-claude">et Duc d'Alençon Princes de notre sang, et autres grands et notables personnages de notre Conseil privé: par leur avis et conseil, pour les causes et raisons dessusdites,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s19"><orig>&amp;<lb/>autres bõnes &amp; grandes conſidera¬<lb/>tions à ce nous mouuans, Auons<lb/>en confirmant entant que beſoing<lb/>ſeroit de nouueau noſtre Edict de<lb/>Pacification du dixneufieme Mars<lb/>mil cinq cens ſoixante deux,</orig><reg resp="#relecture-claude">et autres bonnes et grandes considérations à ce nous mouvants, Avons en confirmant en tant que besoin serait de nouveau notre Édit de Pacification du dix-neuvième Mars mil cinq cent soixante-deux,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s20"><orig>pour<lb/>eſtre obſerué en tous &amp; chaſcun ſes<lb/>poincts &amp; articles, tout ainſi que ſi<lb/>de mot à mot ils eſtoyent cy tranſ¬<lb/>cripts &amp; inſerez, dict, declaré,</orig><reg resp="#relecture-claude">pour être observé en tous et chacun ses points et articles, tout ainsi que si de mot à mot ils étaient ci transcrits et insérés, dit, déclaré,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s21"><orig>ſta¬<lb/>tué &amp; ordonné, diſons, declarons,<lb/>ſtatuons &amp; ordonnons, voulons &amp;<lb/>nous plaiſt ce qui ſ'enſuit:</orig><reg cert="high">statué et ordonné, disons, déclarons, statuons et ordonnons, voulons et nous plaît ce qui s'ensuit:</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="edictduroysurlap00fran_0_s22">
+            <orig><lb/>A SÇAVOIR,</orig>
+            <reg cert="low">À SAVOIR,</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="edictduroysurlap00fran_0_s23"><orig><lb/>QVE tous ceulx de la Religion<lb/>pretẽdue reformee, ioyſſent dudict<lb/>Edict de Pacification purement &amp;<lb/>ſimplemẽt, &amp; qu'il ſoit executé en<lb/>tous ſes poincts &amp; articles ſelon ſa<lb/>premiere forme &amp; teneur,</orig><reg cert="low">QUE tous ceux de la Religion prétendue réformée, jouissent dudit Édit de Pacification purement et simplement, et qu'il soit exécuté en tous ses points et articles selon sa première forme et teneur,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s24"><orig>leuant &amp;<fw type="quiremarks"><lb/>A.iij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$5/canvas"/><lb/>oſtant toutes reſtrinctions, modi¬<lb/>fications, declarations &amp; interpre¬<lb/>tations qui ont eſté faictes depuis<lb/>le iour &amp; date d'iceluy, iuſques à la<lb/>publication de ces preſentes.</orig><reg resp="#relecture-claude">levant et ôtant toutes restrictions, modifications, déclarations et interprétations qui ont été faites depuis le jour et date d'icelui, jusques à la publication de ces présentes.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s25"><orig><lb/>ET quant aux Gentils-hõmes &amp;<lb/>Seigneurs qui ſont de la qualité de<lb/>ceulx qui peuuent faire preſcher en<lb/>leurs maiſons ſuyuant ledict Edict<lb/>de Pacification, nous aſſeurãt qu'ils<lb/>ne ferõt choſe qui preiudicie à no¬<lb/>ſtre ſeruice ſoubs couleur &amp; pre¬<lb/>texte deſdicts preſches, &amp; n'en abu¬<lb/>ſeront:</orig><reg cert="low">ET quant aux Gentilshommes et Seigneurs qui sont de la qualité de ceux qui peuvent faire prêcher en leurs maisons suivant ledit Édit de Pacification, nous assurant qu'ils ne feront chose qui préjudicie à notre service sous couleur et prétexte desdits prêches, et n'en abuseront:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s26"><orig>Nous leuons &amp; oſtons tou¬<lb/>tes reſtrinctions, tant pour leur re¬<lb/>gard, que pour ceulx qui y vou¬<lb/>dront aller.</orig><reg resp="#relecture-claude">Nous levons et ôtons toutes restrictions, tant pour leur regard, que pour ceux qui y voudront aller.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s27"><orig><lb/>D'AVANTAIGE les Gentils-hõ¬<lb/>mes &amp; Seigneurs du pays de Prouẽ¬<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$6/canvas"/><lb/>ce de la qualité ſuſdicte, ioyront du<lb/>benefice dudict Edict, &amp; pourront<lb/>en ce faiſant faire preſcher en leurs<lb/>maiſons,</orig><reg resp="#relecture-claude">DAVANTAGE les Gentilshommes et Seigneurs du pays de Provence de la qualité susdite, jouiront du bénéfice dudit Édit, et pourront en ce faisant faire prêcher en leurs maisons,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s28"><orig>comme ceulx des autres<lb/>prouinces, eſtans de la ſuſdicte qua¬<lb/>lité: &amp; neantmoins pour le regard<lb/>de la Conté &amp; Seneſchauſſee dudict<lb/>Prouence, il n'y aura autre lieu que<lb/>celuy de Merindol.</orig><reg resp="#relecture-claude">comme ceux des autres provinces, étant de la susdite qualité: et néanmoins pour le regard de la Comté et Sénéchaussée dudit Provence, il n'y aura autre lieu que celui de Mérindol.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s29"><orig><lb/>QVE chaſcun de ceulx de ladicte<lb/>Religion, retourneront &amp; ſeront<lb/>conſeruez, maintenus &amp; gardez<lb/>ſoubs noſtre protection en tous<lb/>leurs biens, honneurs, eſtats, char¬<lb/>ges, offices &amp; dignitez, de quelque<lb/>qualité qu'ils ſoyent:</orig><reg resp="#relecture-claude">QUE chacun de ceux de ladite Religion, retourneront et seront conservés, maintenus et gardés sous notre protection en tous leurs biens, honneurs, états, charges, offices et dignités, de quelque qualité qu'ils soient:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s30"><orig>Nonobſtant<lb/>tous Edicts, Lettres patentes, de¬<lb/>crets, ſaiſies, procedures, iugemens,<lb/>ſentences, arreſts contre eulx, tant<lb/>viuans que morts, donnez depuis le<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$7/canvas"/><lb/>commencement de ceſte derniere<lb/>eleuation, &amp; execution d'iceulx:</orig><reg resp="#relecture-claude">Nonobstant tous Édits, Lettres patentes, décrets, saisies, procédures, jugements, sentences, arrêts contre eux, tant vivants que morts, donnés depuis le commencement de cette dernière élévation, et exécution d'iceux:</reg></seg><seg xml:id="edictduroysurlap00fran_0_s31"><orig><lb/>Tant pour le faict de ladicte Reli¬<lb/>gion, leuee &amp; ſolde d'eſtrangers,<lb/>collectes de deniers, enroollemens<lb/>d'hommes, voyages &amp; ambaſſades<lb/>aux pays eſtranges,</orig><reg resp="#relecture-claude">Tant pour le fait de ladite Religion, levée et solde d'étrangers, collectes de deniers, enrôlements d'hommes, voyages et ambassades aux pays étranges,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s32"><orig>&amp; dedãs ceſtuy<lb/>noſtre Royaume, auant &amp; durant<lb/>les derniers troubles, par le com¬<lb/>mandement de noſtre Couſin le<lb/>Prince de Condé, que pour les ar¬<lb/>mes prinſes à ceſte occaſion,</orig><reg cert="low">et dedans cestui notre Royaume, avant et durant les derniers troubles, par le commandement de notre Cousin le Prince de Condé, que pour les armes prises à cette occasion,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s33"><orig>&amp; ce<lb/>qui ſ'en eſt enſuyui:</orig><reg cert="low">et ce qui s'en est ensuivi:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s34"><orig>Leſquels nous<lb/>declarons nuls &amp; de nul effect, ſans<lb/>ce que pour raiſon de ce eulx, ny<lb/>leurs enfans, heritiers &amp; ayans cau¬<lb/>ſe ſoyent aucunement empeſchez<lb/>en la ioyſſance deſdicts biens &amp; hõ¬<lb/>neurs,</orig><reg resp="#relecture-claude">Lesquels nous déclarons nuls et de nul effet, sans ce que pour raison de ce eux, ni leurs enfants, héritiers et ayant cause soient aucunement empêchés en la jouissance desdits biens et honneurs,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s35"><orig>ne qu'ils ſoyẽt tenus en pren¬<lb/>dre de nous autre prouiſion que<lb/>ceſdictes preſentes, par leſquelles<fw type="quiremarks"><lb/>nous</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$8/canvas"/><lb/>nous mettons leurs perſonnes &amp;<lb/>biens en pleine liberté,</orig><reg cert="low">ne qu'ils soient tenus en prendre de nous autre provision que cesdites présentes, par lesquelles nous mettons leurs personnes et biens en pleine liberté,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s36"><orig>les deſchar¬<lb/>geant de toutes prinſes de villes,<lb/>ports d'armes, aſſemblees, ſaiſies &amp;<lb/>prinſes de nos deniers &amp; finances,<lb/>eſtabliſſement de Iuſtice entre eulx,</orig><reg resp="#relecture-claude">les déchargeant de toutes prises de villes, ports d'armes, assemblées, saisies et prises de nos deniers et finances, établissement de Justice entre eux,</reg></seg><seg xml:id="edictduroysurlap00fran_0_s37"><orig><lb/>iugemens &amp; execution d'icelle.</orig><reg cert="high">jugements et exécution d'icelle.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s38"><orig><lb/>ET à fin qu'il ne ſoit doubté de<lb/>la droicte intention de noſtredict<lb/>Couſin le Prince de Condé, Auons<lb/>dict &amp; declaré, diſons &amp; declarons,<lb/>Que nous tenons &amp; reputons ice¬<lb/>luy noſtredict Couſin pour noſtre<lb/>bon parent,</orig><reg resp="#relecture-claude">ET afin qu'il ne soit douté de la droite intention de notredit Cousin le Prince de Condé, Avons dit et déclaré, disons et déclarons, Que nous tenons et réputons icelui notredit Cousin pour notre bon parent,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s39"><orig>fidelle ſubiect &amp; ſerui¬<lb/>teur, comme de meſme nous tenõs<lb/>tous les Seigneurs, Cheualiers, Gen¬<lb/>tils-hõmes, &amp; autres habitãs des vil¬<lb/>les, cõmunautez, bourgades,</orig><reg resp="#relecture-claude">fidèle sujet et serviteur, comme de même nous tenons tous les Seigneurs, Chevaliers, Gentilshommes, et autres habitants des villes, communautés, bourgades,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s40"><orig>&amp; au¬<lb/>tres lieux de noſtredict Royaume,<lb/>pays &amp; obeiſſance, qui l'ont ſuyui,<fw type="quiremarks"><lb/>B.j.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$9/canvas"/><lb/>ſecouru &amp; accompaigné en ceſte<lb/>preſente guerre, &amp; durant ces tu¬<lb/>multes,</orig><reg resp="#relecture-claude">et autres lieux de notredit Royaume, pays et obéissance, qui l'ont suivi, secouru et accompagné en cette présente guerre, et durant ces tumultes,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s41"><orig>en quelque part que ce ſoit<lb/>de cedict Royaume, pour nos bõs<lb/>&amp; loyaulx ſubiects &amp; ſeruiteurs.</orig><reg resp="#relecture-claude">en quelque part que ce soit de cedit Royaume, pour nos bons et loyaux sujets et serviteurs.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s42"><orig><lb/>ET demourera noſtredict Cou¬<lb/>ſin quicte &amp; deſchargé, comme par<lb/>ces preſentes ſignees de noſtre main<lb/>nous le quictons &amp; deſchargeons<lb/>de tous les deniers qui ont eſté par<lb/>luy,</orig><reg resp="#relecture-claude">ET demeurera notredit Cousin quitte et déchargé, comme par ces présentes signées de notre main nous le quittons et déchargeons de tous les deniers qui ont été par lui,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s43"><orig>ou par ſon commandement &amp;<lb/>ordõnance pris &amp; leuez en nos Re¬<lb/>ceptes generales &amp; particulieres,<lb/>quelsques ſommes qu'ils ſe puiſſent<lb/>monter: &amp; ſemblablemẽt de ceulx<lb/>qui ont eſté,</orig><reg resp="#relecture-claude">ou par son commandement et ordonnance pris et levés en nos Recettes générales et particulières, quelques sommes qu'ils se puissent monter: et semblablement de ceux qui ont été,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s44"><orig>ainſi que dict eſt, par<lb/>luy, ou de ſon ordonnance auſſi<lb/>pris &amp; leuez des communautez, vil¬<lb/>les, argenteries, rentes &amp; reuenus<lb/>des Egliſes, &amp; autres par luy em¬<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$10/canvas"/><lb/>ployez en l'occaſion de ceſte pre¬<lb/>ſente guerre:</orig><reg resp="#relecture-claude">ainsi que dit est, par lui, ou de son ordonnance aussi pris et levés des communautés, villes, argenteries, rentes et revenus des Églises, et autres par lui employés en l'occasion de cette présente guerre:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s45"><orig>Sans ce que luy, les ſiẽs,<lb/>ne ceulx qui ont eſté par luy cõmis<lb/>à la leuee deſdicts deniers, (leſquels,<lb/>&amp; ſemblablement ceulx qui les ont<lb/>fournis &amp; baillez,</orig><reg resp="#relecture-claude">Sans ce que lui, les siens, ne ceux qui ont été par lui commis à la levée desdits deniers, (lesquels, et semblablement ceux qui les ont fournis et baillés,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s46"><orig>en demeureront<lb/>quictes &amp; deſchargez, &amp; leſquels<lb/>nous en quictons &amp; deſchargeons)<lb/>en puiſſent eſtre aucunement recer¬<lb/>chez pour le preſent ny pour l'ad¬<lb/>uenir: ny auſſi pour la fabrication<lb/>de la monnoye,</orig><reg resp="#relecture-claude">en demeureront quittes et déchargés, et lesquels nous en quittons et déchargeons) en puissent être aucunement recherchés pour le présent ni pour l'avenir: ni aussi pour la fabrication de la monnaie,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s47"><orig>fonte d'artillerie,<lb/>cõfection de pouldres &amp; ſalpeſtres,<lb/>fortifications de villes, demolitions<lb/>faictes pour leſdictes fortifications<lb/>par le commandement d'iceluy no¬<lb/>ſtredict Couſin en toutes les villes<lb/>de noſtre Royaume &amp; pays de no¬<lb/>ſtre obeiſſance: &amp; generalement de<lb/>toutes autres demolitions,</orig><reg resp="#relecture-claude">fonte d'artillerie, confection de poudres et salpêtres, fortifications de villes, démolitions faites pour lesdites fortifications par le commandement d'icelui notredit Cousin en toutes les villes de notre Royaume et pays de notre obéissance: et généralement de toutes autres démolitions,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s48"><orig>ſans ce<lb/>qu'on en puiſſe pretendre aucune<fw type="quiremarks"><lb/>B.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$11/canvas"/><lb/>choſe à l'aduenir: dont les corps &amp;<lb/>habitans d'icelles demeurerõt ſem¬<lb/>blablement deſchargez, &amp; iceulx en<lb/>deſchargeõs par ceſdictes preſentes.</orig><reg resp="#relecture-claude">sans ce qu'on en puisse prétendre aucune chose à l'avenir: dont les corps et habitants d'icelles demeureront semblablement déchargés, et iceux en déchargeons par cesdites présentes.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s49"><orig><lb/>ET ne pourront aucuns de nos<lb/>ſubiects quereler ny faire pourſuyte<lb/>d'aucuns fruicts, reuenus, arrierages<lb/>de rentes, deniers, &amp; autres meubles<lb/>qu'ils pretendroyent leur auoir eſté<lb/>prins &amp; leuez ſur eux,</orig><reg resp="#relecture-claude">ET ne pourront aucuns de nos sujets quereller ni faire poursuite d'aucuns fruits, revenus, arrérages de rentes, deniers, et autres meubles qu'ils prétendraient leur avoir été pris et levés sur eux,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s50"><orig>ny autres dõ¬<lb/>maiges faicts depuis le commence¬<lb/>mẽt de ces troubles iuſques au iour<lb/>de la publication de ces preſentes<lb/>faictes aux deux camps &amp; armees:</orig><reg cert="low">ni autres dommages faits depuis le commencement de ces troubles jusques au jour de la publication de ces présentes faites aux deux camps et armées:</reg></seg><seg xml:id="edictduroysurlap00fran_0_s51"><orig><lb/>Qui ſera pour le regard du Parle¬<lb/>ment de Paris, trois iours apres la<lb/>date de ceſdictes preſentes: &amp; pour<lb/>le regard des autres Parlemẽts, huict<lb/>iours apres la date de ceſdictes pre¬<lb/>ſentes: dedans lequel temps ſera<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$12/canvas"/><lb/>mandé en toute diligẽce à nos Gou<lb break="no"/>uerneurs &amp; Lieutenans generaulx,</orig><reg resp="#relecture-claude">Qui sera pour le regard du Parlement de Paris, trois jours après la date de cesdites présentes: et pour le regard des autres Parlements, huit jours après la date de cesdites présentes: dedans lequel temps sera mandé en toute diligence à nos Gouverneurs et Lieutenants généraux,</reg></seg><seg xml:id="edictduroysurlap00fran_0_s52"><orig><lb/>de le faire incontinent publier &amp;<lb/>obſeruer chaſcun en tous les lieux<lb/>&amp; endroicts de ſon gouuernement<lb/>où il appartiendra, ſans attendre la<lb/>publication deſdictes Cours: à ce<lb/>que nul n'en pretẽde cauſe d'igno¬<lb/>rance,</orig><reg cert="low">de le faire incontinent publier et observer chacun en tous les lieux et endroits de son gouvernement où il appartiendra, sans attendre la publication desdites Cours: à ce que nul n'en prétende cause d'ignorance,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s53"><orig>&amp; que plus promptement<lb/>toutes voyes d'hoſtilité, prinſes &amp;<lb/>demolitions d'vne part &amp; d'autre<lb/>ceſſent.</orig><reg cert="low">et que plus promptement toutes voies d'hostilité, prises et démolitions d'une part et d'autre cessent.</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s54"><orig>Declarãt deſapreſent que<lb/>toutes demolitions, prinſes &amp; rauiſ¬<lb/>ſemens de biens meubles, &amp; autres<lb/>actes d'hoſtilité qui ſe feront depuis<lb/>ledict temps, ſont ſubiects à reſti¬<lb/>tution &amp; reparation.</orig><reg resp="#relecture-claude">Déclarant dès à présent que toutes démolitions, prises et ravissements de biens meubles, et autres actes d'hostilité qui se feront depuis ledit temps, sont sujets à restitution et réparation.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s55"><orig><lb/>MANDONS auſſi à nos Cours<lb/>de Parlemens, Que incontinent a¬<lb/>pres ledict Edict receu, ils ayẽt, tou¬<fw type="quiremarks"><lb/>B.iij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$13/canvas"/><lb/>tes choſes ceſſantes, à iceluy noſtre¬<lb/>dict Edict faire publier &amp; enregi¬<lb/>ſtrer en noſdictes Cours,</orig><reg resp="#relecture-claude">MANDONS aussi à nos Cours de Parlements, Que incontinent après ledit Édit reçu, ils aient, toutes choses cessantes, à icelui notredit Édit faire publier et enregistrer en nosdites Cours,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s56"><orig>ſelon ſa<lb/>forme &amp; teneur: &amp; à nos Procu¬<lb/>reurs generaulx reſpectiuemẽt d'en<lb/>requerir &amp; pourſuyure la publica¬<lb/>tion, ſans y faire aucune difficulté,</orig><reg resp="#relecture-claude">selon sa forme et teneur: et à nos Procureurs généraux respectivement d'en requérir et poursuivre la publication, sans y faire aucune difficulté,</reg></seg><seg xml:id="edictduroysurlap00fran_0_s57"><orig><lb/>vſer de longueur, ny attendre de<lb/>nous autre iuſſion ou mandement:<lb/>pour, comme dict eſt, mettre plus<lb/>prompte fin à toutes inimitiez, rã¬<lb/>cunes &amp; hoſtilitez.</orig><reg cert="low">user de longueur, ni attendre de nous autre jussion ou mandement: pour, comme dit est, mettre plus prompte fin à toutes inimitiés, rancunes et hostilités.</reg></seg></p>
+        <p>
+          <seg xml:id="edictduroysurlap00fran_0_s58">
+            <orig><lb/>ENTENDONS d'auantaige que<lb/>la ville &amp; reſſort de la Preuoſté &amp; Vi<lb break="no"/>conté de Paris ſoyent &amp; demeurent<lb/>exempts de tout exercice de ladicte<lb/>Religion, ſuyuant le cõtenu audict<lb/>Edict de Pacification, demeurant<lb/>iceluy en ſa premiere force &amp; vi¬<lb/>gueur.</orig>
+            <reg resp="#relecture-claude">ENTENDONS davantage que la ville et ressort de la Prévôté et Vicomté de Paris soient et demeurent exempts de tout exercice de ladite Religion, suivant le contenu audit Édit de Pacification, demeurant icelui en sa première force et vigueur.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$14/canvas"/>
+        <p><seg xml:id="edictduroysurlap00fran_0_s59"><orig><lb/>ET voulons ſemblablement que<lb/>apres la publicatiõ de ceſdictes pre¬<lb/>ſentes faicte en noſtre Cour de Par¬<lb/>lement de Paris, &amp; és deux camps,<lb/>ceulx de ladicte Religion deſarmẽt<lb/>promptement &amp; ſeparẽt leurs for¬<lb/>ces,</orig><reg resp="#relecture-claude">ET voulons semblablement que après la publication de cesdites présentes faite en notre Cour de Parlement de Paris, et ès deux camps, ceux de ladite Religion désarment promptement et séparent leurs forces,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s60"><orig>pour ſe retirer, &amp; que les vil¬<lb/>les &amp; places occupees ſoyent prõ¬<lb/>ptement rendues &amp; remiſes en leur<lb/>premier eſtat &amp; commerce, auec<lb/>toutes les artilleries &amp; munitions<lb/>qui ſeront en nature: comme auſ¬<lb/>ſi les maiſons des particuliers qui<lb/>ont eſté occupees,</orig><reg cert="high">pour se retirer, et que les villes et places occupées soient promptement rendues et remises en leur premier état et commerce, avec toutes les artilleries et munitions qui seront en nature: comme aussi les maisons des particuliers qui ont été occupées,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s61"><orig>ſoyent reſpecti¬<lb/>uement rendues à ceulx à qui elles<lb/>appartiendront: &amp; tous priſon¬<lb/>niers, ſoit de guerre, ou pour le faict<lb/>de la Religion, ſoyent ſemblable¬<lb/>ment remis en liberté de leurs per¬<lb/>ſonnes &amp; biens,</orig><reg cert="low">soient respectivement rendues à ceux à qui elles appartiendront: et tous prisonniers, soit de guerre, ou pour le fait de la Religion, soient semblablement remis en liberté de leurs personnes et biens,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s62"><orig>ſans payer aucune<lb/>rançon.</orig><reg cert="high">sans payer aucune rançon.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$15/canvas"/>
+        <p><seg xml:id="edictduroysurlap00fran_0_s63"><orig><lb/>ET à fin que cy apres toutes oc¬<lb/>caſions de troubles, tumultes &amp; ſe¬<lb/>ditions ceſſent, &amp; pour mieux recõ¬<lb/>cilier &amp; vnir les intentions &amp; vo¬<lb/>lontez de noſdicts ſubiects les vns<lb/>enuers les autres,</orig><reg resp="#relecture-claude">ET afin que ci-après toutes occasions de troubles, tumultes et séditions cessent, et pour mieux réconcilier et unir les intentions et volontés de nosdits sujets les uns envers les autres,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s64"><orig>&amp; de ceſte vnion<lb/>maintenir plus facilement l'obeiſ¬<lb/>ſance que tous nous doiuent, A¬<lb/>uons ordonné &amp; ordonnons, en¬<lb/>tendons, voulõs &amp; nous plaiſt, que<lb/>toutes iniures &amp; offenſes que l'ini¬<lb/>quité du temps,</orig><reg cert="high">et de cette union maintenir plus facilement l'obéissance que tous nous doivent, Avons ordonné et ordonnons, entendons, voulons et nous plaît, que toutes injures et offenses que l'iniquité du temps,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s65"><orig>&amp; les occaſions qui<lb/>en ſont ſuruenues ont peu faire nai¬<lb/>ſtre entre noſdicts ſubiects, &amp; tou¬<lb/>tes autres choſes paſſees &amp; cauſees<lb/>de ces preſens tumultes,</orig><reg cert="low">et les occasions qui en sont survenues ont pu faire naître entre nosdits sujets, et toutes autres choses passées et causées de ces présents tumultes,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s66"><orig>demeure¬<lb/>ront eſteinctes, comme mortes, en¬<lb/>ſeuelies &amp; non aduenues:</orig><reg cert="low">demeureront éteintes, comme mortes, ensevelies et non advenues:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s67"><orig>Defendãt<lb/>treſexpreſſément ſur peine de la vie<lb/>à tous noſdicts ſubiects, de quelque<lb/>eſtat &amp; qualité qu'ils ſoyent, Qu'ils<fw type="quiremarks"><lb/>n'ayent</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$16/canvas"/><lb/>n'ayent à ſ'attacher,</orig><reg cert="low">Défendant très expressément sur peine de la vie à tous nosdits sujets, de quelque état et qualité qu'ils soient, Qu'ils n'aient à s'attacher,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s68"><orig>iniurier, ny pro¬<lb/>uoquer l'vn l'autre par reproche de<lb/>ce qui eſt paſſé, diſputer, quereler<lb/>ny cõteſter enſemble d'aucũ faict,<lb/>offenſer ny oultrager de faict ny de<lb/>parolle: mais ſe contenir &amp; viure<lb/>paiſiblemẽt enſemble,</orig><reg resp="#relecture-claude">injurier, ni provoquer l'un l'autre par reproche de ce qui est passé, disputer, quereller ni contester ensemble d'aucun fait, offenser ni outrager de fait ni de parole: mais se contenir et vivre paisiblement ensemble,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s69"><orig>comme fre¬<lb/>res, amis &amp; cõcitoyens: ſur peine à<lb/>ceulx qui y contreuiendront, &amp; qui<lb/>ſeront cauſe &amp; motifs de l'iniure &amp;<lb/>offenſe qui aduiendroit, d'eſtre ſur<lb/>le chãp,</orig><reg cert="low">comme frères, amis et concitoyens: sur peine à ceux qui y contreviendront, et qui seront cause et motifs de l'injure et offense qui adviendrait, d'être sur le champ,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s70"><orig>&amp; ſans aultre forme de pro¬<lb/>cés, punis ſelon la rigueur de noſtre<lb/>preſente Ordonnance.</orig><reg resp="#relecture-claude">et sans autre forme de procès, punis selon la rigueur de notre présente Ordonnance.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s71"><orig><lb/>ET pour faire ceſſer tout ſcrupule<lb/>&amp; doubte, noſdicts ſubiects ſe de¬<lb/>partiront &amp; deſiſteront de toutes<lb/>aſſociations qu'ils ont dedans &amp; de¬<lb/>hors ce Royaume,</orig><reg cert="low">ET pour faire cesser tout scrupule et doute, nosdits sujets se départiront et désisteront de toutes associations qu'ils ont dedans et dehors ce Royaume,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s72"><orig>&amp; ne feront do¬<lb/>reſnauãt aucunes leuees de deniers,<fw type="quiremarks"><lb/>C.j.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$17/canvas"/><lb/>enroollemens d'hommes, cõgrega¬<lb/>tions, ny autres aſſemblees que cel¬<lb/>les qui ſont permiſes par ce preſent<lb/>Edict,</orig><reg resp="#relecture-claude">et ne feront dorénavant aucunes levées de deniers, enrôlements d'hommes, congrégations, ni autres assemblées que celles qui sont permises par ce présent Édit,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s73"><orig>&amp; ſans armes:</orig><reg cert="high">et sans armes:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s74"><orig>Ce que nous<lb/>leur prohibons &amp; defendons auſſi,<lb/>ſur peine d'eſtre punis rigoureuſe¬<lb/>ment, &amp; comme contempteurs &amp;<lb/>infracteurs de nos commandemens<lb/>&amp; ordonnances.</orig><reg cert="high">Ce que nous leur prohibons et défendons aussi, sur peine d'être punis rigoureusement, et comme contempteurs et infracteurs de nos commandements et ordonnances.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s75"><orig><lb/>LEVR defendant en oultre treſ¬<lb/>expreſſément, &amp; ſur les meſmes pei¬<lb/>nes, de ne troubler, moleſter ny in¬<lb/>quieter les Eccleſiaſtiques en la cele¬<lb/>bration du diuin ſeruice,</orig><reg resp="#relecture-claude">LEUR défendant en outre très expressément, et sur les mêmes peines, de ne troubler, molester ni inquiéter les Ecclésiastiques en la célébration du divin service,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s76"><orig>ioyſſance<lb/>&amp; perception des fruicts &amp; reuenus<lb/>de leurs benefices, dixmes, &amp; tous<lb/>autres droicts &amp; deuoirs qui leur ap¬<lb/>partiennent: ſans que ceulx de ladi¬<lb/>cte Religion puiſſent ſ'ayder,</orig><reg resp="#relecture-claude">jouissance et perception des fruits et revenus de leurs bénéfices, dîmes, et tous autres droits et devoirs qui leur appartiennent: sans que ceux de ladite Religion puissent s'aider,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s77"><orig>pren¬<lb/>dre ne retenir aucũ temple ou egli¬<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$18/canvas"/><lb/>ſe deſdicts gens Eccleſiaſtiques: leſ¬<lb/>quels nous entendõs eſtre deſmain¬<lb/>tenant remis en leurs egliſes, mai¬<lb/>ſons,</orig><reg resp="#relecture-claude">prendre ne retenir aucun temple ou église desdits gens Ecclésiastiques: lesquels nous entendons être dès maintenant remis en leurs églises, maisons,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s78"><orig>biens, dixmes, poſſeſſions &amp;<lb/>reuenus, pour en ioyr &amp; vſer tout<lb/>ainſi qu'ils faiſoyent auparauãt ces<lb/>tumultes, faire &amp; continuer le ſer¬<lb/>uice diuin &amp; accouſtumé par eulx<lb/>en leurſdictes egliſes,</orig><reg resp="#relecture-claude">biens, dîmes, possessions et revenus, pour en jouir et user tout ainsi qu'ils faisaient auparavant ces tumultes, faire et continuer le service divin et accoutumé par eux en leursdites églises,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s79"><orig>ſans moleſte<lb/>ny empeſchement quelconque.</orig><reg resp="#relecture-claude">sans moleste ni empêchement quelconque.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s80"><orig><lb/>VOVLONS, ordonnons, &amp; nous<lb/>plaiſt, que le contenu cy deſſus, en¬<lb/>ſemble noſtredict premier Edict<lb/>de Pacification, auquel ces preſen¬<lb/>tes ſe referent,</orig><reg resp="#relecture-claude">VOULONS, ordonnons, et nous plaît, que le contenu ci-dessus, ensemble notredit premier Édit de Pacification, auquel ces présentes se réfèrent,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s81"><orig>&amp; ſont cõfirmatiues<lb/>d'iceluy, ſoyent inuiolablement en¬<lb/>tretenus, gardez &amp; obſeruez par<lb/>tous les lieux &amp; endroicts de noſtre<lb/>Royaume, iuſques à ce qu'il ait pleu<lb/>à Dieu nous faire la grace que nos<fw type="quiremarks"><lb/>C.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$19/canvas"/><lb/>ſubiects ſoyent reünis en vne meſ¬<lb/>me Religion.</orig><reg resp="#relecture-claude">et sont confirmatives d'icelui, soient inviolablement entretenus, gardés et observés par tous les lieux et endroits de notre Royaume, jusques à ce qu'il ait plu à Dieu nous faire la grâce que nos sujets soient réunis en une même Religion.</reg></seg></p>
+        <p><seg xml:id="edictduroysurlap00fran_0_s82"><orig><lb/>SI DONNONS en mãdemẽt à nos<lb/>amez &amp; feaulx les gens tenans nos<lb/>Cours de Parlements, Chambres de<lb/>nos comptes, Cours de nos aydes,<lb/>Baillis, Seneſchaulx,</orig><reg resp="#relecture-claude">SI DONNONS en mandement à nos amés et féaux les gens tenants nos Cours de Parlements, Chambres de nos comptes, Cours de nos aides, Baillis, Sénéchaux,</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s83"><orig>&amp; aultres nos<lb/>Iuſticiers &amp; officiers qu'il appartiẽ¬<lb/>dra, ou leurs Lieutenãs, Que ceſtuy<lb/>noſtre preſent Edict &amp; Ordonnan¬<lb/>ce ils facent lire, publier &amp; enregi¬<lb/>ſtrer en leurs Cours &amp; iuriſdictions,</orig><reg resp="#relecture-claude">et autres nos Justiciers et officiers qu'il appartiendra, ou leurs Lieutenants, Que cestui notre présent Édit et Ordonnance ils fassent lire, publier et enregistrer en leurs Cours et juridictions,</reg></seg><seg xml:id="edictduroysurlap00fran_0_s84"><orig><lb/>&amp; iceluy entretenir, &amp; faire entre¬<lb/>tenir, garder &amp; obſeruer inuiola¬<lb/>blement de poinct en poinct, &amp; du<lb/>contenu ioyr &amp; vſer pleinement &amp;<lb/>paiſiblemẽt ceulx qu'il appartiẽdra,</orig><reg cert="low">et icelui entretenir, et faire entretenir, garder et observer inviolablement de point en point, et du contenu jouir et user pleinement et paisiblement ceux qu'il appartiendra,</reg></seg><seg xml:id="edictduroysurlap00fran_0_s85"><orig><lb/>ceſſans &amp; faiſans ceſſer tous trou¬<lb/>bles &amp; empeſchemens au contraire.</orig><reg cert="low">cessant et faisant cesser tous troubles et empêchements au contraire.</reg></seg><seg xml:id="edictduroysurlap00fran_0_s86"><orig><lb/>Car tel eſt noſtre plaiſir.</orig><reg cert="high">Car tel est notre plaisir.</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s87"><orig>En teſ¬<pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$20/canvas"/><lb/>moin de ce nous auons ſigné ces<lb/>preſentes de noſtre main, &amp; à icelles<lb/>faict mettre noſtre ſeel.</orig><reg resp="#relecture-claude">En témoin de ce nous avons signé ces présentes de notre main, et à icelles fait mettre notre sceau.</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s88"><orig>Donné à<lb/>Paris le vingtroiſieme iour de Mars<lb/>l'an de grace mil cinq cens ſoixante<lb/>huict, &amp; de noſtre regne le huict¬<lb/>ieſme.</orig><reg resp="#relecture-claude">Donné à Paris le vingt-troisième jour de Mars l'an de grâce mil cinq cent soixante-huit, et de notre règne le huitième.</reg></seg></p>
+        <signed>
+          <seg xml:id="edictduroysurlap00fran_0_s89">
+            <orig><lb/>Ainſi ſigné, CHARLES.</orig>
+            <reg cert="high">Ainsi signé, CHARLES.</reg>
+          </seg>
+        </signed>
+        <signed>
+          <seg xml:id="edictduroysurlap00fran_0_s90">
+            <orig><lb/>Et au deſſoubs,<lb/>Par le Roy en ſon Conſeil,<lb/>ROBERTET.</orig>
+            <reg resp="#relecture-claude">Et au dessous, Par le Roi en son Conseil, ROBERTET.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p>
+          <seg xml:id="edictduroysurlap00fran_0_s91">
+            <orig><lb/>Et ſeellé ſur double queüe de ci¬<lb/>re iaulne.</orig>
+            <reg resp="#relecture-claude">Et scellé sur double queue de cire jaune.</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="edictduroysurlap00fran_0_s92">
+            <orig><lb/>LEVES, publiees &amp; enregiſtrees,<lb/>oy ſur ce, &amp; ce requerant le Procureur<lb/>general du Roy, à Paris en Parlement le<lb/>vingtſeptieſme iour de Mars l'an mil<lb/>cinq cens ſoixante huict.</orig>
+            <reg resp="#relecture-claude">LUES, publiées et enregistrées, ouï sur ce, et ce requérant le Procureur général du Roi, à Paris en Parlement le vingt-septième jour de Mars l'an mil cinq cent soixante-huit.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="edictduroysurlap00fran_0_s93">
+            <orig><lb/>Signé,<lb/>DV TILLET.</orig>
+            <reg cert="low">Signé, DU TILLET.</reg>
+          </seg>
+        </signed>
+        <fw type="quiremarks"><lb/>C.iij.</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$21/canvas"/>
+        <head>
+          <seg xml:id="edictduroysurlap00fran_0_s94">
+            <orig><lb/>EXTRAICT DV<lb/>Priuilege.</orig>
+            <reg resp="#relecture-claude">EXTRAIT DU Privilège.</reg>
+          </seg>
+        </head>
+        <p rend="styled"><seg xml:id="edictduroysurlap00fran_0_s95"><orig><lb/>PAR Priuilege ſpecial du Roy, donné à Paris le<lb/>XXIII iour de Mars M. D. LXVIII, ſigné Par le<lb/>Roy en ſon Conſeil, ROBERTET, &amp; ſeellé du<lb/>grand ſeel dudict Seigneur, en cire iaulne ſur ſimple<lb/>queuë: confirmatif des Lettres patentes dudict Seigneur<lb/>donnees à S. Germain en Laye le VIII.</orig><reg resp="#relecture-claude">PAR Privilège spécial du Roi, donné à Paris le XXIII jour de Mars M. D. LXVIII, signé Par le Roi en son Conseil, ROBERTET, et scellé du grand sceau dudit Seigneur, en cire jaune sur simple queue: confirmatif des Lettres patentes dudit Seigneur données à S. Germain-en-Laye le VIII.</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s96"><orig>Octobre M.<lb/>D. LXI. ſignees Par le Roy, vous Monſieur le<lb/>Chancelier preſent, DE L'AVBESPINE, ſeellees<lb/>comme deſſus, &amp; verifiees en la Cour de Parlement à<lb/>Paris le XVIII. iour de Feburier audict an:</orig><reg resp="#relecture-claude">Octobre M. D. LXI. signées Par le Roi, vous Monsieur le Chancelier présent, DE L'AUBÉPINE, scellées comme dessus, et vérifiées en la Cour de Parlement à Paris le XVIII. jour de Février audit an:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s97"><orig>Il eſt per¬<lb/>mis à Robert Estienne ſon Imprimeur ordinaire, d'im¬<lb/>primer ou faire imprimer, vendre &amp; debiter ce preſent<lb/>Edict n'agueres faict pour la pacification des<lb/>troubles de ce Royaume:</orig><reg resp="#relecture-claude">Il est permis à Robert Estienne son Imprimeur ordinaire, d'imprimer ou faire imprimer, vendre et débiter ce présent Édit naguères fait pour la pacification des troubles de ce Royaume:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s98"><orig>Sans qu'autres Librai¬<lb/>res &amp; imprimeurs, le puiſſent imprimer, ne faire impri¬<lb/>mer, ſans ſon congé, permißion &amp; conſentement, durant<lb/>le temps contenu eſdictes patentes:</orig><reg resp="#relecture-claude">Sans qu'autres Libraires et imprimeurs, le puissent imprimer, ne faire imprimer, sans son congé, permission et consentement, durant le temps contenu èsdites patentes:</reg></seg> <seg xml:id="edictduroysurlap00fran_0_s99"><orig>Sur peine aux contre¬<lb/>uenants de confiſcation de ce qu'ils en auroyẽt imprimé,<lb/>&amp; d'amende arbitraire.</orig><reg resp="#relecture-claude">Sur peine aux contrevenants de confiscation de ce qu'ils en auraient imprimé, et d'amende arbitraire.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictduroysurlap00fran_0%2Fedictduroysurlap00fran_0_jp2.zip%2Fedictduroysurlap00fran_0_jp2%2Fedictduroysurlap00fran_0_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/edictduroysurlap00fran_0$23/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

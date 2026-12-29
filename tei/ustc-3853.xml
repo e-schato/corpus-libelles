@@ -1,57 +1,195 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Declaration du Roy, par laqvelle il deffend de ne faire presche, assemblées, ny administrations de sacrementz de la nouuelle religion, pretêdüe reformée, en sa court ne suitte, ny es maisons de sa maiesté.</title>
+        <author>
+          <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+        </author>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
           <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
           <name>e-schato</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="8">8 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">ustc-3853</idno>
-        <date when="2026-12-28">2026-12-28</date>
+        <date when="2026-12-29">2026-12-29</date>
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+          </author>
           <title>Declaration du Roy, par laqvelle il deffend de ne faire presche, assemblées, ny administrations de sacrementz de la nouuelle religion, pretêdüe reformée, en sa court ne suitte, ny es maisons de sa maiesté.</title>
+          <publisher>Dallier, Jean</publisher>
           <date when="1563">1563</date>
+          <extent>[6] p. 16 cm.</extent>
           <idno type="USTC">3853</idno>
-          <distributor>Internet Archive</distributor>
-          <idno type="scan">declarationduroy00fran_1</idno>
-          <ref target="https://archive.org/download/declarationduroy00fran_1/declarationduroy00fran_1.pdf">Numérisation utilisée</ref>
+          <idno type="OCLC">61290680</idno>
+          <ref target="https://www.ustc.ac.uk/editions/3853">Universal Short Title Catalogue</ref>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1561fr no.10</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">declarationduroy00fran_1</idno>
+                <idno type="ARK">ark:/13960/t1vf27k31</idno>
+                <ref target="https://archive.org/details/declarationduroy00fran_1">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/declarationduroy00fran_1/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue : les corrections proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-10">Publication dans le corpus e-schato sous l'identifiant ustc-3853</change>
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant ustc-3853</change>
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant ustc-3853</change>
@@ -59,6 +197,7 @@
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant ustc-3853</change>
       <change when="2026-12-11">Republication dans le corpus e-schato sous l'identifiant ustc-3853</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant ustc-3853</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-3853</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -78,7 +217,7 @@
             </seg>
             <seg xml:id="declarationduroy00fran_1_s3">
               <orig><lb/>il deffend de ne faire preſche, aſſem¬<lb/>blées, ny adminiſtrations de ſacre¬<lb/>mentz de la nouuelle Religion, pre¬<lb/>tẽdüe reformée, en ſa Court ne ſuit¬<lb/>te, ny es maiſons de ſa maieſté.</orig>
-              <reg resp="#relecture-norm">il défend de ne faire prêche, assemblées, ni administrations de sacrements de la nouvelle Religion, prétendue réformée, en sa Cour ni suite, ni ès maisons de sa majesté.</reg>
+              <reg resp="#relecture-norm">il défend de ne faire prêche, assemblées, ni administrations de sacrements de la nouvelle Religion, prétendue réformée, en sa Cour ne suite, ni ès maisons de sa majesté.</reg>
             </seg>
             <seg xml:id="declarationduroy00fran_1_s4">
               <orig><lb/>A PARIS,</orig>
@@ -112,7 +251,7 @@
             <reg cert="high">De par le Roi.</reg>
           </seg>
         </head>
-        <p><seg xml:id="declarationduroy00fran_1_s10"><orig><lb/><hi rend="drop-capital">L</hi>E Roy<lb/>eſtant<lb/>biẽ re¬<lb/>cordz<lb/>&amp; me¬<lb/>mora¬<lb/>tifz de<lb/>ce que<lb/>en trai<lb/>ctant<lb/>dernie<lb/>remt des poinctz &amp; articles accor¬<lb/>dez par l'Edict de la pacification des<lb/>troubles, il fut aduiſé &amp; deliberé que<lb/>a ſa Court &amp; ſuitte, &amp; ſemblablemẽt<fw type="quiremarks"><lb/>A ii</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationduroy00fran_1%2Fdeclarationduroy00fran_1_jp2.zip%2Fdeclarationduroy00fran_1_jp2%2Fdeclarationduroy00fran_1_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/declarationduroy00fran_1$3/canvas"/><lb/>aux maiſons de ſa maieſté:</orig><reg resp="#relecture-norm">Le Roi étant bien records et mémoratifs de ce qu'en traitant dernièrement des points et articles accordés par l'Édit de la pacification des troubles, il fut avisé et délibéré qu'à sa Cour et suite, et semblablement aux maisons de sa majesté:</reg></seg> <seg xml:id="declarationduroy00fran_1_s11"><orig>Ne ſe¬<lb/>roient faictz aucuns preſches, aſſem¬<lb/>blées, ny adminiſtrations de Sacre¬<lb/>mens de la religion pretendüe refor¬<lb/>mée, non plus qu'en la ville preuoſté<lb/>&amp; viconté de Paris.</orig><reg resp="#relecture-norm">Ne seraient faits aucuns prêches, assemblées, ni administrations de Sacrements de la religion prétendue réformée, non plus qu'en la ville prévôté et vicomté de Paris.</reg></seg> <seg xml:id="declarationduroy00fran_1_s12"><orig>Dont &amp; de la¬<lb/>quelle exemption &amp; reſeruation de<lb/>ladicte Court, &amp; ſuitte de ſa maieſté,<lb/>Enſemble de ſes maiſõs, pour le faict<lb/>deſdictes preſches, aſſemblées &amp; ad¬<lb/>miniſtrations de Sacremens, de ladi¬<lb/>cte Religion: il ne fut lors faicte au¬<lb/>cune mention par ledict Edict de<lb/>paix:</orig><reg resp="#relecture-norm">Dont et de laquelle exemption et réservation de ladite Cour, et suite de sa majesté, Ensemble de ses maisons, pour le fait desdites prêches, assemblées et administrations de Sacrements, de ladite Religion: il ne fut lors faite aucune mention par ledit Édit de paix:</reg></seg> <seg xml:id="declarationduroy00fran_1_s13"><orig>Pour certains bons reſpectz &amp;<lb/>conſiderations.</orig><reg cert="high">Pour certains bons respects et considérations.</reg></seg> <seg xml:id="declarationduroy00fran_1_s14"><orig>A quoy deſirant ſa<lb/>maieſté pouruoir à preſent, elle a par<lb/>l'aduis de la Royne ſa mere, des Prin¬<lb/>ces de ſon ſang, &amp; Seigneurs de ſon<lb/>Conſeil, declaré &amp; ordonné,</orig><reg resp="#relecture-norm">À quoi désirant sa majesté pourvoir à présent, elle a par l'avis de la Reine sa mère, des Princes de son sang, et Seigneurs de son Conseil, déclaré et ordonné,</reg></seg> <seg xml:id="declarationduroy00fran_1_s15"><orig>decla¬<lb/>re &amp; ordonne, veult &amp; entend, qu'en<lb/>ſa Court &amp; ſuitte, &amp; ſemblablement<pb facs="https://iiif.archive.org/image/iiif/3/declarationduroy00fran_1%2Fdeclarationduroy00fran_1_jp2.zip%2Fdeclarationduroy00fran_1_jp2%2Fdeclarationduroy00fran_1_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/declarationduroy00fran_1$4/canvas"/><lb/>en ſes maiſons, aucuns preſches, aſ¬<lb/>ſemblées, ny adminiſtrations de Sa¬<lb/>cremẽs de ladicte religion pretẽdüe<lb/>reformée ne ſeront doreſnauant ne<lb/>cy apres faictz,</orig><reg resp="#relecture-norm">déclare et ordonne, veut et entend, qu'en sa Cour et suite, et semblablement en ses maisons, aucuns prêches, assemblées, ni administrations de Sacrements de ladite religion prétendue réformée ne seront dorénavant ni ci-après faits,</reg></seg> <seg xml:id="declarationduroy00fran_1_s16"><orig>en quelque ſorte que<lb/>ce ſoit, nõ plus qu'eſdictes Ville, Pre¬<lb/>uoſté &amp; Viconté de Paris, qui par le¬<lb/>dict Edict de paix en ſont par expres<lb/>exceptez &amp; reſeruez.</orig><reg resp="#relecture-norm">en quelque sorte que ce soit, non plus qu'èsdites Ville, Prévôté et Vicomté de Paris, qui par ledit Édit de paix en sont par exprès exceptés et réservés.</reg></seg> <seg xml:id="declarationduroy00fran_1_s17"><orig>Ce que ſadicte<lb/>maieſté inhibe &amp; defend treſex¬<lb/>preſſement à tous ſes ſubiectz, de<lb/>quelque qualité ou condition qu'ilz<lb/>ſoiẽt, ſur peine aux contreuenans de<lb/>encourir es peines portées &amp; decla¬<lb/>rées par ledict Edict de la paix.</orig><reg resp="#relecture-norm">Ce que sadite majesté inhibe et défend très expressément à tous ses sujets, de quelque qualité ou condition qu'ils soient, sur peine aux contrevenants d'encourir ès peines portées et déclarées par ledit Édit de la paix.</reg></seg> <seg xml:id="declarationduroy00fran_1_s18"><orig>En¬<lb/>ioignant ſadicte maieſté au Preuoſt<lb/>de ſon hoſtel de faire publier ceſte<lb/>preſente declaration &amp; ordonnance<lb/>à ſon de trompe &amp; cry publicq, tant<lb/>en ceſte preſente Court &amp; ſuitte,</orig><reg resp="#relecture-norm">Enjoignant sadite majesté au Prévôt de son hôtel de faire publier cette présente déclaration et ordonnance à son de trompe et cri public, tant en cette présente Cour et suite,</reg></seg> <seg xml:id="declarationduroy00fran_1_s19"><orig>que<lb/>par tout ou beſoing ſera, &amp; icelle fai¬<fw type="quiremarks"><lb/>A iii</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationduroy00fran_1%2Fdeclarationduroy00fran_1_jp2.zip%2Fdeclarationduroy00fran_1_jp2%2Fdeclarationduroy00fran_1_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/declarationduroy00fran_1$5/canvas"/><lb/>re obſeruer &amp; entretenir inuiolable¬<lb/>ment, la faiſant reiterer &amp; renouuel¬<lb/>ler de huit en huit iours.</orig><reg resp="#relecture-norm">que partout où besoin sera, et icelle faire observer et entretenir inviolablement, la faisant réitérer et renouveler de huit en huit jours.</reg></seg></p>
+        <p><seg xml:id="declarationduroy00fran_1_s10"><orig><lb/><hi rend="drop-capital">L</hi>E Roy<lb/>eſtant<lb/>biẽ re¬<lb/>cordz<lb/>&amp; me¬<lb/>mora¬<lb/>tifz de<lb/>ce que<lb/>en trai<lb break="no"/>ctant<lb/>dernie<lb/>remt des poinctz &amp; articles accor¬<lb/>dez par l'Edict de la pacification des<lb/>troubles, il fut aduiſé &amp; deliberé que<lb/>a ſa Court &amp; ſuitte, &amp; ſemblablemẽt<fw type="quiremarks"><lb/>A ii</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationduroy00fran_1%2Fdeclarationduroy00fran_1_jp2.zip%2Fdeclarationduroy00fran_1_jp2%2Fdeclarationduroy00fran_1_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/declarationduroy00fran_1$3/canvas"/><lb/>aux maiſons de ſa maieſté:</orig><reg resp="#relecture-norm">LE Roi étant bien records et mémoratifs de ce qu'en traitant dernièrement des points et articles accordés par l'Édit de la pacification des troubles, il fut avisé et délibéré qu'à sa Cour et suite, et semblablement aux maisons de sa majesté:</reg></seg> <seg xml:id="declarationduroy00fran_1_s11"><orig>Ne ſe¬<lb/>roient faictz aucuns preſches, aſſem¬<lb/>blées, ny adminiſtrations de Sacre¬<lb/>mens de la religion pretendüe refor¬<lb/>mée, non plus qu'en la ville preuoſté<lb/>&amp; viconté de Paris.</orig><reg resp="#relecture-norm">Ne seraient faits aucuns prêches, assemblées, ni administrations de Sacrements de la religion prétendue réformée, non plus qu'en la ville prévôté et vicomté de Paris.</reg></seg> <seg xml:id="declarationduroy00fran_1_s12"><orig>Dont &amp; de la¬<lb/>quelle exemption &amp; reſeruation de<lb/>ladicte Court, &amp; ſuitte de ſa maieſté,<lb/>Enſemble de ſes maiſõs, pour le faict<lb/>deſdictes preſches, aſſemblées &amp; ad¬<lb/>miniſtrations de Sacremens, de ladi¬<lb/>cte Religion: il ne fut lors faicte au¬<lb/>cune mention par ledict Edict de<lb/>paix:</orig><reg resp="#relecture-norm">Dont et de laquelle exemption et réservation de ladite Cour, et suite de sa majesté, Ensemble de ses maisons, pour le fait desdites prêches, assemblées et administrations de Sacrements, de ladite Religion: il ne fut lors faite aucune mention par ledit Édit de paix:</reg></seg> <seg xml:id="declarationduroy00fran_1_s13"><orig>Pour certains bons reſpectz &amp;<lb/>conſiderations.</orig><reg cert="high">Pour certains bons respects et considérations.</reg></seg> <seg xml:id="declarationduroy00fran_1_s14"><orig>A quoy deſirant ſa<lb/>maieſté pouruoir à preſent, elle a par<lb/>l'aduis de la Royne ſa mere, des Prin¬<lb/>ces de ſon ſang, &amp; Seigneurs de ſon<lb/>Conſeil, declaré &amp; ordonné,</orig><reg resp="#relecture-norm">À quoi désirant sa majesté pourvoir à présent, elle a par l'avis de la Reine sa mère, des Princes de son sang, et Seigneurs de son Conseil, déclaré et ordonné,</reg></seg> <seg xml:id="declarationduroy00fran_1_s15"><orig>decla¬<lb/>re &amp; ordonne, veult &amp; entend, qu'en<lb/>ſa Court &amp; ſuitte, &amp; ſemblablement<pb facs="https://iiif.archive.org/image/iiif/3/declarationduroy00fran_1%2Fdeclarationduroy00fran_1_jp2.zip%2Fdeclarationduroy00fran_1_jp2%2Fdeclarationduroy00fran_1_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/declarationduroy00fran_1$4/canvas"/><lb/>en ſes maiſons, aucuns preſches, aſ¬<lb/>ſemblées, ny adminiſtrations de Sa¬<lb/>cremẽs de ladicte religion pretẽdüe<lb/>reformée ne ſeront doreſnauant ne<lb/>cy apres faictz,</orig><reg resp="#relecture-norm">déclare et ordonne, veut et entend, qu'en sa Cour et suite, et semblablement en ses maisons, aucuns prêches, assemblées, ni administrations de Sacrements de ladite religion prétendue réformée ne seront dorénavant ne ci-après faits,</reg></seg> <seg xml:id="declarationduroy00fran_1_s16"><orig>en quelque ſorte que<lb/>ce ſoit, nõ plus qu'eſdictes Ville, Pre¬<lb/>uoſté &amp; Viconté de Paris, qui par le¬<lb/>dict Edict de paix en ſont par expres<lb/>exceptez &amp; reſeruez.</orig><reg resp="#relecture-norm">en quelque sorte que ce soit, non plus qu'èsdites Ville, Prévôté et Vicomté de Paris, qui par ledit Édit de paix en sont par exprès exceptés et réservés.</reg></seg> <seg xml:id="declarationduroy00fran_1_s17"><orig>Ce que ſadicte<lb/>maieſté inhibe &amp; defend treſex¬<lb/>preſſement à tous ſes ſubiectz, de<lb/>quelque qualité ou condition qu'ilz<lb/>ſoiẽt, ſur peine aux contreuenans de<lb/>encourir es peines portées &amp; decla¬<lb/>rées par ledict Edict de la paix.</orig><reg resp="#relecture-norm">Ce que sadite majesté inhibe et défend très expressément à tous ses sujets, de quelque qualité ou condition qu'ils soient, sur peine aux contrevenants d'encourir ès peines portées et déclarées par ledit Édit de la paix.</reg></seg> <seg xml:id="declarationduroy00fran_1_s18"><orig>En¬<lb/>ioignant ſadicte maieſté au Preuoſt<lb/>de ſon hoſtel de faire publier ceſte<lb/>preſente declaration &amp; ordonnance<lb/>à ſon de trompe &amp; cry publicq, tant<lb/>en ceſte preſente Court &amp; ſuitte,</orig><reg resp="#relecture-norm">Enjoignant sadite majesté au Prévôt de son hôtel de faire publier cette présente déclaration et ordonnance à son de trompe et cri public, tant en cette présente Cour et suite,</reg></seg> <seg xml:id="declarationduroy00fran_1_s19"><orig>que<lb/>par tout ou beſoing ſera, &amp; icelle fai¬<fw type="quiremarks"><lb/>A iii</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationduroy00fran_1%2Fdeclarationduroy00fran_1_jp2.zip%2Fdeclarationduroy00fran_1_jp2%2Fdeclarationduroy00fran_1_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/declarationduroy00fran_1$5/canvas"/><lb/>re obſeruer &amp; entretenir inuiolable¬<lb/>ment, la faiſant reiterer &amp; renouuel¬<lb/>ler de huit en huit iours.</orig><reg resp="#relecture-norm">que partout où besoin sera, et icelle faire observer et entretenir inviolablement, la faisant réitérer et renouveler de huit en huit jours.</reg></seg></p>
         <dateline>
           <seg xml:id="declarationduroy00fran_1_s20">
             <orig><lb/>Faict au Bois de Vincennes le dix-<lb/>neufieſme iour de Iuing, mil cinq<lb/>cens ſoixante trois.</orig>

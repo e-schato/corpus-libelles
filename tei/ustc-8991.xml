@@ -1,18 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Coppie des lettres envoyees a monsieur le cardinal de Bourbon et à monseigneur le duc de Guyse</title>
+        <author>
+          <persName>Sixte V, pape (1520-1590)</persName>
+        </author>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
           <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
           <name>e-schato</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="12">12 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">ustc-8991</idno>
@@ -20,43 +33,176 @@
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
+          <author>
+            <persName>Sixte V, pape (1520-1590)</persName>
+          </author>
           <title>Coppie des lettres envoyees a monsieur le cardinal de Bourbon et à monseigneur le duc de Guyse</title>
+          <publisher>Millot, Didier</publisher>
           <date when="1588">1588</date>
           <idno type="USTC">8991</idno>
-          <distributor>Internet Archive</distributor>
-          <idno type="scan">coppiedeslettres00sixt</idno>
-          <ref target="https://archive.org/download/coppiedeslettres00sixt/coppiedeslettres00sixt.pdf">Numérisation utilisée</ref>
+          <idno type="OCLC">79359900</idno>
+          <ref target="https://www.ustc.ac.uk/editions/8991">Universal Short Title Catalogue</ref>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">coppiedeslettres00sixt</idno>
+                <idno type="ARK">ark:/13960/t6b28hj2m</idno>
+                <ref target="https://archive.org/details/coppiedeslettres00sixt">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/coppiedeslettres00sixt/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79609b">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue : les corrections proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="DigitizationArtefactZone">
+            <catDesc>élément étranger au livre, dû à la numérisation</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-06">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-06">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-06">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-29" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-10">Publication dans le corpus e-schato sous l'identifiant ustc-8991</change>
       <change when="2026-12-11">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
       <change when="2026-12-11">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
       <change when="2026-12-12">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
       <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
       <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-8991</change>
     </revisionDesc>
@@ -174,7 +320,7 @@
             <reg resp="#relecture-norm">Sixte Pape cinquième.</reg>
           </seg>
         </head>
-        <p><seg xml:id="coppiedeslettres00sixt_s27"><orig><lb/><hi rend="drop-capital">N</hi>OSTRE treſ-aimé<lb/>fils, ſalut, &amp; benedi¬<lb/>ction Apoſtolique.</orig><reg resp="#relecture-norm">NOTRE très aimé fils, salut, et bénédiction Apostolique.</reg></seg><seg xml:id="coppiedeslettres00sixt_s28"><orig><lb/>Tout ce que l'on<lb/>peut attendre de<lb/>ſecours &amp; eſperer<lb/>de ſalut aux affai¬<lb/>res de France, doit premierement eſtre<lb/>demandé de la ſouueraine bonté de<lb/>Dieu:</orig><reg cert="high">Tout ce que l'on peut attendre de secours et espérer de salut aux affaires de France, doit premièrement être demandé de la souveraine bonté de Dieu:</reg></seg> <seg xml:id="coppiedeslettres00sixt_s29"><orig>Et puis y applicquer (entant que<lb/>faire ſe peut) les remedes par conſeils<lb/>&amp; labeurs humains.</orig><reg resp="#relecture-norm">Et puis y appliquer (en tant que faire se peut) les remèdes par conseils et labeurs humains.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s30"><orig>Ce que de noſtre<lb/>part nous ne ceſſons de faire auec con¬<lb/>tinuels pleurs &amp; lamentations.</orig><reg cert="high">Ce que de notre part nous ne cessons de faire avec continuels pleurs et lamentations.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s31"><orig>Mais<pb facs="https://iiif.archive.org/image/iiif/3/coppiedeslettres00sixt%2Fcoppiedeslettres00sixt_jp2.zip%2Fcoppiedeslettres00sixt_jp2%2Fcoppiedeslettres00sixt_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/coppiedeslettres00sixt$8/canvas"/><milestone unit="page" n="7"/><lb/>entre tous les remedes que nous y pou<lb/>uons en ce temps apporter, nous n'en<lb/>congnoiſſons de plus propre, que d'a¬<lb/>uoir quelque Cardinal pour Legat, par<lb/>l'authorité &amp; trauail duquel ſoit dõné<lb/>ſecours &amp; aide, tant à la cauſe de Dieu,<lb/>qu'à vos ſainctes entreprinſes &amp; ver¬<lb/>tueux deſſeings.</orig><reg resp="#relecture-norm">Mais entre tous les remèdes que nous y pouvons en ce temps apporter, nous n'en connaissons de plus propre, que d'avoir quelque Cardinal pour Légat, par l'autorité et travail duquel soit donné secours et aide, tant à la cause de Dieu, qu'à vos saintes entreprises et vertueux desseins.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s32"><orig>Leſquels certaine¬<lb/>mẽt chacun congnoiſt ſe referer au ſa¬<lb/>lut &amp; repos du Royaume, &amp; à la tran¬<lb/>quillité de la religiõ Catholique (ſans<lb/>laquelle s'eſt fait totalement de la Frã¬<lb/>ce) Et pour ceſte cauſe nous auons ce<lb/>iourd'huy fait &amp; crée Cardinal de la<lb/>S. Egliſe Romaine,</orig><reg resp="#relecture-norm">Lesquels certainement chacun connaît se référer au salut et repos du Royaume, et à la tranquillité de la religion Catholique (sans laquelle c'est fait totalement de la France) Et pour cette cause nous avons ce jourd'hui fait et créé Cardinal de la S. Église Romaine,</reg></seg> <seg xml:id="coppiedeslettres00sixt_s33"><orig>&amp; eſtably Legat,<lb/>noſtre frere, le venerable Eueſque de<lb/>Brix.</orig><reg cert="low">et établi Légat, notre frère, le vénérable Évêque de Brix.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s34"><orig>Duquel en cét affaire nous ſça¬<lb/>uons veritablement que congnoiſſez<lb/>l'entiere foy, prudence &amp; pieté.</orig><reg resp="#relecture-norm">Duquel en cette affaire nous savons véritablement que connaissez l'entière foi, prudence et piété.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s35"><orig>Vous<lb/>vſerez de ſa puiſſance &amp; authorité és<lb/>choſes, principalement eſquelles vous<lb/>cõgnoiſtrez en eſtre beſoing.</orig><reg cert="low">Vous userez de sa puissance et autorité ès choses, principalement esquelles vous connaîtrez en être besoin.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s36"><orig>Et ſ'il y a,<lb/>ou ſuruient quelque autre choſe d'a¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedeslettres00sixt%2Fcoppiedeslettres00sixt_jp2.zip%2Fcoppiedeslettres00sixt_jp2%2Fcoppiedeslettres00sixt_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/coppiedeslettres00sixt$9/canvas"/><milestone unit="page" n="8"/><lb/>uantage, que nous puiſſions ou deuiõs<lb/>faire, aduertiſſez nous en librement.</orig><reg resp="#relecture-norm">Et s'il y a, ou survient quelque autre chose davantage, que nous puissions ou devions faire, avertissez-nous-en librement.</reg></seg><seg xml:id="coppiedeslettres00sixt_s37"><orig><lb/>Car nous ne manquerons iamais à la<lb/>cauſe pour laquelle nous ſçauons que<lb/>vous trauaillez.</orig><reg cert="high">Car nous ne manquerons jamais à la cause pour laquelle nous savons que vous travaillez.</reg></seg></p>
+        <p><seg xml:id="coppiedeslettres00sixt_s27"><orig><lb/><hi rend="drop-capital">N</hi>OSTRE treſ-aimé<lb/>fils, ſalut, &amp; benedi¬<lb/>ction Apoſtolique.</orig><reg resp="#relecture-norm">NOTRE très aimé fils, salut, et bénédiction Apostolique.</reg></seg><seg xml:id="coppiedeslettres00sixt_s28"><orig><lb/>Tout ce que l'on<lb/>peut attendre de<lb/>ſecours &amp; eſperer<lb/>de ſalut aux affai¬<lb/>res de France, doit premierement eſtre<lb/>demandé de la ſouueraine bonté de<lb/>Dieu:</orig><reg cert="high">Tout ce que l'on peut attendre de secours et espérer de salut aux affaires de France, doit premièrement être demandé de la souveraine bonté de Dieu:</reg></seg> <seg xml:id="coppiedeslettres00sixt_s29"><orig>Et puis y applicquer (entant que<lb/>faire ſe peut) les remedes par conſeils<lb/>&amp; labeurs humains.</orig><reg resp="#relecture-norm">Et puis y appliquer (en tant que faire se peut) les remèdes par conseils et labeurs humains.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s30"><orig>Ce que de noſtre<lb/>part nous ne ceſſons de faire auec con¬<lb/>tinuels pleurs &amp; lamentations.</orig><reg cert="high">Ce que de notre part nous ne cessons de faire avec continuels pleurs et lamentations.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s31"><orig>Mais<pb facs="https://iiif.archive.org/image/iiif/3/coppiedeslettres00sixt%2Fcoppiedeslettres00sixt_jp2.zip%2Fcoppiedeslettres00sixt_jp2%2Fcoppiedeslettres00sixt_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/coppiedeslettres00sixt$8/canvas"/><milestone unit="page" n="7"/><lb/>entre tous les remedes que nous y pou<lb break="no"/>uons en ce temps apporter, nous n'en<lb/>congnoiſſons de plus propre, que d'a¬<lb/>uoir quelque Cardinal pour Legat, par<lb/>l'authorité &amp; trauail duquel ſoit dõné<lb/>ſecours &amp; aide, tant à la cauſe de Dieu,<lb/>qu'à vos ſainctes entreprinſes &amp; ver¬<lb/>tueux deſſeings.</orig><reg resp="#relecture-norm">Mais entre tous les remèdes que nous y pouvons en ce temps apporter, nous n'en connaissons de plus propre, que d'avoir quelque Cardinal pour Légat, par l'autorité et travail duquel soit donné secours et aide, tant à la cause de Dieu, qu'à vos saintes entreprises et vertueux desseins.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s32"><orig>Leſquels certaine¬<lb/>mẽt chacun congnoiſt ſe referer au ſa¬<lb/>lut &amp; repos du Royaume, &amp; à la tran¬<lb/>quillité de la religiõ Catholique (ſans<lb/>laquelle s'eſt fait totalement de la Frã¬<lb/>ce) Et pour ceſte cauſe nous auons ce<lb/>iourd'huy fait &amp; crée Cardinal de la<lb/>S. Egliſe Romaine,</orig><reg resp="#relecture-norm">Lesquels certainement chacun connaît se référer au salut et repos du Royaume, et à la tranquillité de la religion Catholique (sans laquelle c'est fait totalement de la France) Et pour cette cause nous avons ce jourd'hui fait et créé Cardinal de la S. Église Romaine,</reg></seg> <seg xml:id="coppiedeslettres00sixt_s33"><orig>&amp; eſtably Legat,<lb/>noſtre frere, le venerable Eueſque de<lb/>Brix.</orig><reg cert="low">et établi Légat, notre frère, le vénérable Évêque de Brix.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s34"><orig>Duquel en cét affaire nous ſça¬<lb/>uons veritablement que congnoiſſez<lb/>l'entiere foy, prudence &amp; pieté.</orig><reg resp="#relecture-norm">Duquel en cette affaire nous savons véritablement que connaissez l'entière foi, prudence et piété.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s35"><orig>Vous<lb/>vſerez de ſa puiſſance &amp; authorité és<lb/>choſes, principalement eſquelles vous<lb/>cõgnoiſtrez en eſtre beſoing.</orig><reg cert="low">Vous userez de sa puissance et autorité ès choses, principalement esquelles vous connaîtrez en être besoin.</reg></seg> <seg xml:id="coppiedeslettres00sixt_s36"><orig>Et ſ'il y a,<lb/>ou ſuruient quelque autre choſe d'a¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedeslettres00sixt%2Fcoppiedeslettres00sixt_jp2.zip%2Fcoppiedeslettres00sixt_jp2%2Fcoppiedeslettres00sixt_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/coppiedeslettres00sixt$9/canvas"/><milestone unit="page" n="8"/><lb/>uantage, que nous puiſſions ou deuiõs<lb/>faire, aduertiſſez nous en librement.</orig><reg resp="#relecture-norm">Et s'il y a, ou survient quelque autre chose davantage, que nous puissions ou devions faire, avertissez-nous-en librement.</reg></seg><seg xml:id="coppiedeslettres00sixt_s37"><orig><lb/>Car nous ne manquerons iamais à la<lb/>cauſe pour laquelle nous ſçauons que<lb/>vous trauaillez.</orig><reg cert="high">Car nous ne manquerons jamais à la cause pour laquelle nous savons que vous travaillez.</reg></seg></p>
         <p>
           <seg xml:id="coppiedeslettres00sixt_s38">
             <orig><lb/>Donné à Rome, à Sainct Marc, ſous<lb/>l'anneau du Peſcheur, le quinzieſme<lb/>iour de Iuillet, l'an mil cinq cens quatre<lb/>vingts &amp; huict, &amp; de noſtre Pontificat le<lb/>quatrieſme.</orig>

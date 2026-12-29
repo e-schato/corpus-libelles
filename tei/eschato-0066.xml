@@ -1,0 +1,652 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Exhortation faicte par Monseignevr l'Archidvc d'A vstrie, gouuerneur &amp; capitaine general des pays bas aux Estats generaux desdits pays. Item les poincts &amp; articles proposez par sadicte Altez e aux Estats generaux, auec La harangue de messire Elbert Leoninus ...</title>
+        <author>
+          <persName>Matthias, Holy Roman Emperor (1557-1619)</persName>
+        </author>
+        <author>
+          <persName>Leeuw, Engelbert de</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="24">24 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0066</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Matthias, Holy Roman Emperor (1557-1619)</persName>
+          </author>
+          <author>
+            <persName>Leeuw, Engelbert de</persName>
+          </author>
+          <title>Exhortation faicte par Monseignevr l'Archidvc d'A vstrie, gouuerneur &amp; capitaine general des pays bas aux Estats generaux desdits pays. Item les poincts &amp; articles proposez par sadicte Altez e aux Estats generaux, auec La harangue de messire Elbert Leoninus ...</title>
+          <publisher>Rigaud, Benoît</publisher>
+          <date when="1579">1579</date>
+          <extent>16 p. 17 cm.</extent>
+          <idno type="OCLC">63517762</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1579m</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">exhortationfaict00matt</idno>
+                <idno type="ARK">ark:/13960/t3713g55q</idno>
+                <ref target="https://archive.org/details/exhortationfaict00matt">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/exhortationfaict00matt/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PQuoted">
+            <catDesc>longue citation détachée du texte : <gi>quote</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Item">
+            <catDesc>élément de liste : <gi>item</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-12">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-12">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-12">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0066</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$1/canvas"/>
+        <note type="handwritten"><lb/>c. cpt</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$4/canvas"/>
+        <note type="handwritten"><lb/>pays bas 27. feurl in 12.</note>
+        <note type="handwritten"><lb/>1579</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="exhortationfaict00matt_s1">
+              <orig><lb/>EXHORTATION</orig>
+              <reg cert="high">EXHORTATION</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s2">
+              <orig><lb/>FAICTE PAR MONSEI¬<lb/>GNEVR L'ARCHIDVC D'AV¬<lb/>ſtrie, gouuerneur &amp; capitaine</orig>
+              <reg resp="#relecture-claude">FAITE PAR MONSEIGNEUR L'ARCHIDUC D'AUtriche, gouverneur et capitaine</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s3">
+              <orig><lb/>general des pays bas aux</orig>
+              <reg resp="#relecture-claude">général des Pays-Bas aux</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s4">
+              <orig><lb/>Eſtats generaux deſ¬<lb/>dits pays.</orig>
+              <reg cert="low">États généraux desdits pays.</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s5">
+              <orig><lb/>Item les poincts &amp; articles propoſez par ſa¬<lb/>dicte Alteze aux Eſtats generaux, auec</orig>
+              <reg resp="#relecture-claude">Item les points et articles proposés par sadite Altesse aux États généraux, avec</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s6">
+              <orig><lb/>la harangue de meßire Elbert Leoninus</orig>
+              <reg cert="low">la harangue de messire Elbert Leoninus</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s7">
+              <orig><lb/>docteur es droicts &amp; conſeiller d'eſtat.</orig>
+              <reg cert="low">docteur ès droits et conseiller d'état.</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s8">
+              <orig><lb/>A LYON.</orig>
+              <reg cert="high">À LYON.</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s9">
+              <orig><lb/>Par Benoiſt Rigaud.</orig>
+              <reg resp="#relecture-claude">Par Benoît Rigaud.</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s10">
+              <orig><lb/>1579.</orig>
+              <reg cert="high">1579.</reg>
+            </seg>
+            <seg xml:id="exhortationfaict00matt_s11">
+              <orig><lb/>AVEC PERMISSION.</orig>
+              <reg cert="high">AVEC PERMISSION.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>x</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$5/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1579m</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$6/canvas"/>
+        <note type="handwritten"><lb/>48-1127</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s12">
+            <orig><lb/>EXHORTATIO GENERA¬<lb/>LIBVS ORDINIBVS BEL¬<lb/>giæ facta per ſuam ſerenitatem<lb/>vndecima Aprilis.</orig>
+            <reg resp="#relecture-claude">EXHORTATIO GENERALIBUS ORDINIBUS BELgiæ facta per suam serenitatem undecima Aprilis.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s13"><orig><lb/><hi rend="drop-capital">A</hi>NIMADVERTENDO magnam Reipub.<lb/>perturbationem atque inconuenientia &amp; pe¬<lb/>ricula quæ inde ſecuta ſunt, &amp; niſi prouidea¬<lb/>tur, adhuc ſecutura vidẽtur, præhabito conſi¬<lb/>lio: vtile &amp; neceſſarium viſum fuit,</orig><reg resp="#relecture-claude">ANIMADVERTENDO magnam Reipub. perturbationem atque inconvenientia et pericula quæ inde secuta sunt, et nisi provideatur, adhuc secutura videntur, præhabito consilio: utile et necessarium visum fuit,</reg></seg> <seg xml:id="exhortationfaict00matt_s14"><orig>pro cõſer¬<lb/>uatione ditionum conuocare, &amp; tenere præſentẽ generalem<lb/>ordinum conuentum, vt communi deliberatione &amp; reſolu¬<lb/>tione prouinciæ calamitatibus liberentur,</orig><reg resp="#relecture-claude">pro conservatione ditionum convocare, et tenere præsentem generalem ordinum conventum, ut communi deliberatione et resolutione provinciæ calamitatibus liberentur,</reg></seg> <seg xml:id="exhortationfaict00matt_s15"><orig>ſubditorum ani¬<lb/>mi coniungatur, &amp; ordo Reipubl. talis constituatur, qui di<lb break="no"/>tionum ſaluti &amp; proſperitati eſt conueniens, tam quoad re¬<lb/>ligionem, iustitiam,</orig><reg resp="#relecture-claude">subditorum animi conjungatur, et ordo Reipubl. talis constituatur, qui ditionum saluti et prosperitati est conveniens, tam quoad religionem, justitiam,</reg></seg> <seg xml:id="exhortationfaict00matt_s16"><orig>&amp; ordinem politicum, quam quoad pa<lb break="no"/>cem iucundam ſeu bellum continuandum, ſumptúſque in<lb/>eam rem neceſſarios ſuppeditãdos.</orig><reg resp="#relecture-claude">et ordinem politicum, quam quoad pacem jucundam seu bellum continuandum, sumptusque in eam rem necessarios suppeditandos.</reg></seg> <seg xml:id="exhortationfaict00matt_s17"><orig>Et cum videã istũ cele¬<lb/>berrimũ conuentũ, nõ poſſum nõ maximas habere gratias,<lb/>&amp; prouincijs quæ Legatos ſuos huc destinauerunt, &amp; ipſis<lb/>Legatis quæ tanta promptitudine hic præſentes comparẽt.</orig><reg resp="#relecture-claude">Et cum videam istum celeberrimum conventum, non possum non maximas habere gratias, et provinciis quæ Legatos suos huc destinaverunt, et ipsis Legatis quæ tanta promptitudine hic præsentes comparent.</reg></seg><seg xml:id="exhortationfaict00matt_s18"><orig><lb/>Requirẽdo, rogandóque vt quiſque ſigillatim eadem prom¬<lb/>ptitudine &amp; alacritate, id quod ſui officij eſt diligenter &amp;<lb/>fideliter exequatur, &amp; depoſitis affectibus &amp; priuati com¬<lb/>pendij cupiditate in eo incumbat,</orig><reg resp="#relecture-claude">Requirendo, rogandoque ut quisque singillatim eadem promptitudine et alacritate, id quod sui officii est diligenter et fideliter exsequatur, et depositis affectibus et privati compendii cupiditate in eo incumbat,</reg></seg> <seg xml:id="exhortationfaict00matt_s19"><orig>vt in hoc conceſſu vtilis<lb/>&amp; idonea reſolutio capiatur, per quam omnia rectè diſpo¬<lb/>nantur, &amp; prouinciæ prouinciales eorúmque facultates in<lb/>tuto collocentur,</orig><reg resp="#relecture-claude">ut in hoc concessu utilis et idonea resolutio capiatur, per quam omnia recte disponantur, et provinciæ provinciales eorumque facultates in tuto collocentur,</reg></seg> <seg xml:id="exhortationfaict00matt_s20"><orig>in quo, vt certiùs procedatur ſcripto com¬<lb/>prehendimus quædam generalia capita &amp; principales ar¬<lb/>ticulos, quos exhibemus, vt in communi ſtatuatis id quod<lb/>ſaluti &amp; conſeruationi Reipubl. deprehendetur,</orig><reg resp="#relecture-claude">in quo, ut certius procedatur scripto comprehendimus quædam generalia capita et principales articulos, quos exhibemus, ut in communi statuatis id quod saluti et conservationi Reipubl. deprehendetur,</reg></seg> <seg xml:id="exhortationfaict00matt_s21"><orig>eſſe vti¬<fw type="quiremarks"><lb/>A 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$7/canvas"/><milestone unit="page" n="4"/><lb/>lißimum.</orig><reg resp="#relecture-claude">esse utilissimum.</reg></seg> <seg xml:id="exhortationfaict00matt_s22"><orig>Ego qui me difficili ac periculoſo tempore ordi¬<lb/>nibus coniunxi, &amp; ab illis gratanter receptus ſum, nullum<lb/>ſtudium, officiumq́; prætermittam in procuranda vtilitate<lb/>publica, omníſque felicitatis ſeu infelicitatis &amp; pericu¬<lb/>lorum participem &amp; ſocium me præbebo ſemper.</orig><reg resp="#relecture-claude">Ego qui me difficili ac periculoso tempore ordinibus conjunxi, et ab illis gratanter receptus sum, nullum studium, officiumque prætermittam in procuranda utilitate publica, omnisque felicitatis seu infelicitatis et periculorum participem et socium me præbebo semper.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s23">
+            <orig><lb/>Tranſlation de ladicte Exhortation.</orig>
+            <reg cert="low">Translation de ladite Exhortation.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s24"><orig><lb/><hi rend="drop-capital">M</hi>ESSIEVRS, conſiderant le deſordre &amp;<lb/>grande confuſion des affaires publiques,<lb/>auec les inconueniẽs &amp; perils enſuyuis, &amp;<lb/>que (s'il n'y eſt pourueu) encores pourroient ſur¬<lb/>uenir: apres meure deliberation du Conſeil,</orig><reg resp="#relecture-claude">MESSIEURS, considérant le désordre et grande confusion des affaires publiques, avec les inconvénients et périls ensuivis, et que (s'il n'y est pourvu) encore pourraient survenir: après mûre délibération du Conseil,</reg></seg> <seg xml:id="exhortationfaict00matt_s25"><orig>a eſté<lb/>trouué conuenable &amp; neceſſaire pour la conſerua¬<lb/>tion des pays, de faire conuocation, &amp; tenir ceſte<lb/>aſſemblee generale des Eſtats, à fin que par com¬<lb/>mun aduis &amp; reſolution les pays puiſſent vne<lb/>fois eſtre deſchargez des calamitez,</orig><reg resp="#relecture-claude">a été trouvé convenable et nécessaire pour la conservation des pays, de faire convocation, et tenir cette assemblée générale des États, afin que par commun avis et résolution les pays puissent une fois être déchargés des calamités,</reg></seg> <seg xml:id="exhortationfaict00matt_s26"><orig>auec recõcilia¬<lb/>tiõ des ſubiects &amp; ordre de la Republique, tel qu'il<lb/>eſt conuenable à la proſperité des pays, tant au re¬<lb/>gard de la religion, iuſtice,</orig><reg resp="#relecture-claude">avec réconciliation des sujets et ordre de la République, tel qu'il est convenable à la prospérité des pays, tant au regard de la religion, justice,</reg></seg> <seg xml:id="exhortationfaict00matt_s27"><orig>&amp; police, que au regard<lb/>du traicté de la paix, ou continuation de la guerre,<lb/>&amp; frais, &amp; deſpens à ce neceſſaires.</orig><reg cert="high">et police, que au regard du traité de la paix, ou continuation de la guerre, et frais, et dépens à ce nécessaires.</reg></seg> <seg xml:id="exhortationfaict00matt_s28"><orig>Et voyant ceſte<lb/>honorable aſſemblee, ne puis aſſez remercier les<lb/>prouinces qui ont ici enuoyé leurs deputez, enſem<lb break="no"/>ble leſdicts deputez, qui auec vne ſi grande prom¬<lb/>ptitude ſe ſont trouuez ici: requerant &amp; priãt q̃ de<lb/>ſemblable prõptitude vn chacũ ſe vueille acquiter<lb/>fidelemẽt en ſa charge,</orig><reg resp="#relecture-claude">Et voyant cette honorable assemblée, ne puis assez remercier les provinces qui ont ici envoyé leurs députés, ensemble lesdits députés, qui avec une si grande promptitude se sont trouvés ici: requérant et priant que de semblable promptitude un chacun se veuille acquitter fidèlement en sa charge,</reg></seg> <seg xml:id="exhortationfaict00matt_s29"><orig>&amp; delaiſſant toutes paſsiõs<lb/>&amp; reſpects particuliers trauailler, à fin qu'en ceſte<lb/>aſſemblee ſoit prinſe vne bonne &amp; fructueuſe reſo¬<lb/>lution, par laquelle toutes choſes ſoyent redreſſees,</orig><reg resp="#relecture-claude">et délaissant toutes passions et respects particuliers travailler, afin qu'en cette assemblée soit prise une bonne et fructueuse résolution, par laquelle toutes choses soient redressées,</reg></seg><seg xml:id="exhortationfaict00matt_s30"><orig><fw type="quiremarks"><lb/>&amp; les</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$8/canvas"/><milestone unit="page" n="5"/><lb/>&amp; les prouinces &amp; manãts d'icelles, auec leurs biẽs<lb/>aſſeurez.</orig><reg cert="high">et les provinces et manants d'icelles, avec leurs biens assurés.</reg></seg> <seg xml:id="exhortationfaict00matt_s31"><orig>Et à fin de proceder par meilleur ordre a¬<lb/>uons faict dreſſer par eſcrit aucuns principaux<lb/>poincts &amp; articles enſuyuãs.</orig><reg resp="#relecture-claude">Et afin de procéder par meilleur ordre avons fait dresser par écrit aucuns principaux points et articles ensuivants.</reg></seg> <seg xml:id="exhortationfaict00matt_s32"><orig>Priant que vn chacun<lb/>&amp; tous enſemble les vueillez ſoigneuſement adui¬<lb/>ſer, à fin que par commun accord puiſſe eſtre ordõ¬<lb/>né ce qu'eſt le plus ſalutaire pour le bien public.</orig><reg resp="#relecture-claude">Priant que un chacun et tous ensemble les veuillez soigneusement aviser, afin que par commun accord puisse être ordonné ce qu'est le plus salutaire pour le bien public.</reg></seg><seg xml:id="exhortationfaict00matt_s33"><orig><lb/>Moy qui en temps dangereux ſuis venu par deça,<lb/>&amp; ay eſtê ſi amiablemẽt receu, ne delaiſſeray aucu<lb break="no"/>ne choſe pour procurer l'vtilité publique, &amp; pour<lb/>demeurer participant de toutes bõnes &amp; mauuai¬<lb/>ſes fortunes qui pourront ſuruenir.</orig><reg resp="#relecture-claude">Moi qui en temps dangereux suis venu par deçà, et ai été si amiablement reçu, ne délaisserai aucune chose pour procurer l'utilité publique, et pour demeurer participant de toutes bonnes et mauvaises fortunes qui pourront survenir.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s34">
+            <orig><lb/>S'ENSVYVENT LES POINCTS<lb/>&amp; articles propoſez par ſon Alteze aux Eſtatz<lb/>generaux l'vnzieſme d'Apuril<lb/>1579.</orig>
+            <reg resp="#relecture-claude">S'ENSUIVENT LES POINTS et articles proposés par son Altesse aux États généraux l'onzième d'Avril 1579.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s35"><orig><lb/><hi rend="drop-capital">P</hi>REMIEREMENT quæ chacun ſe vueille<lb/>eſuertuer de maintenir la confederation &amp;<lb/>accord general des prouinces.</orig><reg resp="#relecture-claude">PREMIÈREMENT que chacun se veuille évertuer de maintenir la confédération et accord général des provinces.</reg></seg> <seg xml:id="exhortationfaict00matt_s36"><orig>Et comme<lb/>aucuns ſemblent s'en vouloir retirer &amp; diſioindre,<lb/>ſous pretexte des traicts particuliers de librement<lb/>declarer quelles prouinces veulent demourer ioin¬<lb/>ctes &amp; vnies auec la generalité,</orig><reg resp="#relecture-claude">Et comme aucuns semblent s'en vouloir retirer et disjoindre, sous prétexte des traits particuliers de librement déclarer quelles provinces veulent demeurer jointes et unies avec la généralité,</reg></seg> <seg xml:id="exhortationfaict00matt_s37"><orig>pour par effect &amp;<lb/>vnanimement aſsiſter l'vn &amp; l'autre de conſeil, ar¬<lb/>gent &amp; autres choſes neceſſaires, pour reſiſter au<lb/>commun ennemy.</orig><reg cert="high">pour par effet et unanimement assister l'un et l'autre de conseil, argent et autres choses nécessaires, pour résister au commun ennemi.</reg></seg></p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s38">
+            <orig><lb/>Item de faire tout debuoir poſsible par bonnes<lb/>remonſtrances &amp; preſentations aſſeurees, ou au¬<lb/>trement d'induire les prouinces defaillantes a ce<lb/>qu'ils vueillẽt demeurer en l'vnion generale a l'ef¬<lb/>fect ſuſdict.<fw type="quiremarks"><lb/>A 3</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$9/canvas"/><milestone unit="page" n="6"/></orig>
+            <reg resp="#relecture-claude">Item de faire tout devoir possible par bonnes remontrances et présentations assurées, ou autrement d'induire les provinces défaillantes à ce qu'ils veuillent demeurer en l'union générale à l'effet susdit.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="exhortationfaict00matt_s39"><orig><lb/>Et neantmoins ce pendant dreſſer entre les au¬<lb/>tres prouinces demeurãs auec la generalité vne au¬<lb/>tre &amp; ſi eſtroicte vnion comme ſelon la conſerua¬<lb/>tion,</orig><reg resp="#relecture-claude">Et néanmoins cependant dresser entre les autres provinces demeurant avec la généralité une autre et si étroite union comme selon la conservation,</reg></seg> <seg xml:id="exhortationfaict00matt_s40"><orig>&amp; repos des pays &amp; eſtat des affaires qui eſt<lb/>à preſent, ſera trouué conuenable tant au regard<lb/>de la conduite de guerre q̃ des affaires politiques.</orig><reg resp="#relecture-claude">et repos des pays et état des affaires qui est à présent, sera trouvé convenable tant au regard de la conduite de guerre que des affaires politiques.</reg></seg></p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s41">
+            <orig><lb/>Que par icelle vnion les prouinces s'obligent<lb/>d'accepter &amp; executer eſgalement les moyens ge¬<lb/>neraux deſia long temps propoſez auec telle aug¬<lb/>mentation que par commun conſentemẽt &amp; pour<lb/>l'aſſeurance des pays ſe pourra accorder.</orig>
+            <reg cert="low">Que par icelle union les provinces s'obligent d'accepter et exécuter également les moyens généraux déjà longtemps proposés avec telle augmentation que par commun consentement et pour l'assurance des pays se pourra accorder.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="exhortationfaict00matt_s42"><orig><lb/>Et ce ſans preiudice des priuileges &amp; prerogati<lb break="no"/>ues d'vne chacune prouince veu q̃ leſdicts moyens<lb/>s'accordent &amp; executent non par autorité ou com¬<lb/>mandement,</orig><reg resp="#relecture-claude">Et ce sans préjudice des privilèges et prérogatives d'une chacune province vu que lesdits moyens s'accordent et exécutent non par autorité ou commandement,</reg></seg> <seg xml:id="exhortationfaict00matt_s43"><orig>ny au prouffit des ſuperieurs mais en<lb/>vertu de l'alliance &amp; vnion pour mener vne guer¬<lb/>re cõmune &amp; conſeruer les priuileges biens &amp; vies<lb/>d'vn chacun.</orig><reg resp="#relecture-claude">ni au profit des supérieurs mais en vertu de l'alliance et union pour mener une guerre commune et conserver les privilèges biens et vies d'un chacun.</reg></seg></p>
+        <p><seg xml:id="exhortationfaict00matt_s44"><orig><lb/>Et pour remedier aux diuiſions, diſſentions &amp;<lb/>inimities, ſe repreſentans iournellement a cauſe de<lb/>la religion es prouinces la ou les deux religions<lb/>s'y exercent d'aduiſer s'il ne conuient dreſſer vne<lb/>religion frede raiſonnable &amp; equitable pour eſtre<lb/>obſeruee en inuiolablemẽt,</orig><reg resp="#relecture-claude">Et pour remédier aux divisions, dissensions et inimitiés, se représentant journellement à cause de la religion ès provinces là où les deux religions s'y exercent d'aviser s'il ne convient dresser une religion frede raisonnable et équitable pour être observée en inviolablement,</reg></seg> <seg xml:id="exhortationfaict00matt_s45"><orig>à l'aſſeurance &amp; repos<lb/>d'vn chacun.</orig><reg cert="high">à l'assurance et repos d'un chacun.</reg></seg></p>
+        <p><seg xml:id="exhortationfaict00matt_s46"><orig><lb/>Et pource que les affaires de guerre requierent<lb/>celerité &amp; ne peuuent eſtre dilayez ſans grãd dom¬<lb/>mage &amp; dangier de la generalité: ſemble conuenir<lb/>que chacune prouince enuoye d'ores en auãt aux<lb/>eſtatz generaux leurs deputez hommes de bon¬<lb/>ne experience,</orig><reg resp="#relecture-claude">Et pource que les affaires de guerre requièrent célérité et ne peuvent être dilayés sans grand dommage et danger de la généralité: semble convenir que chacune province envoie dorénavant aux états généraux leurs députés hommes de bonne expérience,</reg></seg> <seg xml:id="exhortationfaict00matt_s47"><orig>authorité &amp; zelateurs de la pa¬<lb/>trie, auec authoriſatiõ ſuffiſante pour ouyr debat¬<fw type="quiremarks"><lb/>tre</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$10/canvas"/><milestone unit="page" n="7"/><lb/>tre, &amp; en cas de beſoing determiner &amp; reſoudre ſur<lb/>toutes occurrences.</orig><reg cert="low">autorité et zélateurs de la patrie, avec autorisation suffisante pour ouïr débattre, et en cas de besoin déterminer et résoudre sur toutes occurrences.</reg></seg></p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s48">
+            <orig><lb/>Et quãt au traicté de la paix de ſuiure les points,<lb/>articles &amp; conditions, par les eſtatz aſſemblez en<lb/>ceſte ville accordez &amp; arreſtez.</orig>
+            <reg resp="#relecture-claude">Et quant au traité de la paix de suivre les points, articles et conditions, par les états assemblés en cette ville accordés et arrêtés.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s49">
+            <orig><lb/>Et pour euiter la cõfuſion aduenue par faute de<lb/>diſcipline militaire, d'obeiſſance &amp; de iuſtice, faire<lb/>certain eſtat pour le payement des gens de guerre,<lb/>&amp; remettre ſon Alteze, les deputez des eſtats, les<lb/>Gouuerneurs &amp; magiſtrats en telle authorité qu'il<lb/>appartient.</orig>
+            <reg cert="low">Et pour éviter la confusion advenue par faute de discipline militaire, d'obéissance et de justice, faire certain état pour le paiement des gens de guerre, et remettre son Altesse, les députés des états, les Gouverneurs et magistrats en telle autorité qu'il appartient.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s50">
+            <orig><lb/>Item d'aduiſer comment lon pourra cependant<lb/>qu'on beſongnera à la paix, dreſſer quelque camp<lb/>de bons ſoldatz tant de cheual que de pied.</orig>
+            <reg resp="#relecture-claude">Item d'aviser comment l'on pourra cependant qu'on besognera à la paix, dresser quelque camp de bons soldats tant de cheval que de pied.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s51">
+            <orig><lb/>Et que deuant toutes choſes ſoit trouué moyen<lb/>de ſecourir ceux de Maeſtricht.</orig>
+            <reg resp="#relecture-claude">Et que devant toutes choses soit trouvé moyen de secourir ceux de Maastricht.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s52">
+            <orig><lb/>S'ENSVIT LA HARANGVE<lb/>qu'a eu Meſſire Elbert Leoninus docteur es<lb/>droictz &amp; Conſeiller d'eſtat.</orig>
+            <reg resp="#relecture-claude">S'ENSUIT LA HARANGUE qu'a eu Messire Elbert Leoninus docteur ès droits et Conseiller d'état.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s53"><orig><lb/><hi rend="drop-capital">M</hi>ESSIEVRS vous auez ouy la propoſi¬<lb/>tion &amp; remonſtrance faicte par ſon Alteze<lb/>&amp; par icelle aſſez entendu l'eſtat &amp; neceſ¬<lb/>ſité des affaires publiques,</orig><reg resp="#relecture-claude">MESSIEURS vous avez ouï la proposition et remontrance faite par son Altesse et par icelle assez entendu l'état et nécessité des affaires publiques,</reg></seg> <seg xml:id="exhortationfaict00matt_s54"><orig>eſtãs de telle importan¬<lb/>ce q̃ cõbien q̃ les Eſtats generaux ayẽt eſté autreſ¬<lb/>fois aſſemblez toutesfois ne c'eſt iamais repreſen¬<lb/>tee ſemblable neceſsité ou difficulté de ſi grãd pois<lb/>comme en ceſte aſſemblee.</orig><reg resp="#relecture-claude">étant de telle importance que combien que les États généraux aient été autrefois assemblés toutefois ne s'est jamais représentée semblable nécessité ou difficulté de si grand poids comme en cette assemblée.</reg></seg> <seg xml:id="exhortationfaict00matt_s55"><orig>Car cy deuant les con¬<lb/>uocations &amp; aſſemblees generales ont eſté faictes<lb/>ou pour receuoir auec ioye publique quelque nou¬<lb/>ueau Seigneur &amp; Prince ou pour aſsiſter à la reſi¬<lb/>gnation des prouinces faicte par feu de haute me¬<fw type="quiremarks"><lb/>moire</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$11/canvas"/><milestone unit="page" n="8"/><lb/>moire l'Empereur Charles cinquieme à ſon fils<lb/>&amp; heritier noſtre prince ou autres occaſions ſem¬<lb/>blables,</orig><reg resp="#relecture-claude">Car ci-devant les convocations et assemblées générales ont été faites ou pour recevoir avec joie publique quelque nouveau Seigneur et Prince ou pour assister à la résignation des provinces faite par feu de haute mémoire l'Empereur Charles cinquième à son fils et héritier notre prince ou autres occasions semblables,</reg></seg> <seg xml:id="exhortationfaict00matt_s56"><orig>lors que les pays eſtoiẽt entre eux en paix<lb/>repos &amp; proſperité.</orig><reg resp="#relecture-claude">lorsque les pays étaient entre eux en paix repos et prospérité.</reg></seg> <seg xml:id="exhortationfaict00matt_s57"><orig>Or à preſent ceſte aſſemblee ſe<lb/>tient en temps fort dangereux, &amp; quand les pro¬<lb/>uinces ſont troublees, affligees, gaſtees, inuahies &amp;<lb/>oppreſſees des Eſpagnols &amp; autres ennemis,</orig><reg resp="#relecture-claude">Or à présent cette assemblée se tient en temps fort dangereux, et quand les provinces sont troublées, affligées, gâtées, envahies et oppressées des Espagnols et autres ennemis,</reg></seg> <seg xml:id="exhortationfaict00matt_s58"><orig>&amp; ce<lb/>pour aduiſer à la conſeruation de noz vies, biens,<lb/>femmes, &amp; enfans contre le dangier eminent, &amp;<lb/>pour euiter vne ſeruitude perpetuelle &amp; inſuppor¬<lb/>table,</orig><reg resp="#relecture-claude">et ce pour aviser à la conservation de nos vies, biens, femmes, et enfants contre le danger éminent, et pour éviter une servitude perpétuelle et insupportable,</reg></seg> <seg xml:id="exhortationfaict00matt_s59"><orig>auec la ruine totale des pays, laquelle eſt ap¬<lb/>parente &amp; deuant la porte, ſi on veult demourer en<lb/>deſordre &amp; chacun s'opiniatrer ſans appaiſer les diſ<lb break="no"/>ſenſsions inteſtines obeir &amp; promptement contri¬<lb/>buer &amp; cõme il eſt requis.</orig><reg resp="#relecture-claude">avec la ruine totale des pays, laquelle est apparente et devant la porte, si on veut demeurer en désordre et chacun s'opiniâtrer sans apaiser les dissensions intestines obéir et promptement contribuer et comme il est requis.</reg></seg> <seg xml:id="exhortationfaict00matt_s60"><orig>Mais ſi voz Seigneuries<lb/>(auſquels ſe fient &amp; remettent toutes les prouin¬<lb/>ces) veulent en ceſte aſſemblee proceder ronde¬<lb/>ment &amp; de bon zele &amp; monſtrer par effect l'affe¬<lb/>ction que chacun doibt porter au maintenemẽt de<lb/>la patrie: il y à bon moyen (non obſtãt les difficul¬<lb/>tez ſuſdites) de redreſſer les affaires &amp; nõ ſeulemẽt<lb/>ſecourir noz compatriots &amp; confederez eſtroicte¬<lb/>ment aſsiegez,</orig><reg resp="#relecture-claude">Mais si vos Seigneuries (auxquels se fient et remettent toutes les provinces) veulent en cette assemblée procéder rondement et de bon zèle et montrer par effet l'affection que chacun doit porter au maintènement de la patrie: il y a bon moyen (nonobstant les difficultés susdites) de redresser les affaires et non seulement secourir nos compatriotes et confédérés étroitement assiégés,</reg></seg> <seg xml:id="exhortationfaict00matt_s61"><orig>ains auſsi d'euiter tous autres dan¬<lb/>giers &amp; perils &amp; remettre les ſubiectz de brief en<lb/>repos &amp; proſperité, par ordre d'vne bõne guerre &amp;<lb/>aſſeuree paix,</orig><reg resp="#relecture-claude">ains aussi d'éviter tous autres dangers et périls et remettre les sujets de bref en repos et prospérité, par ordre d'une bonne guerre et assurée paix,</reg></seg> <seg xml:id="exhortationfaict00matt_s62"><orig>laquelle s'enſuiura neceſſairement ſi<lb/>l'ennemy voit q̃ demeuriõs vniz &amp; d'accord, &amp; que<lb/>auec vne cõſtance ſoyons deliberez d'ẽployer par<lb/>effect tous les moyẽs q̃ Dieu nous permet pour gar<lb break="no"/>der noz corps,</orig><reg resp="#relecture-claude">laquelle s'ensuivra nécessairement si l'ennemi voit que demeurons unis et d'accord, et que avec une constance soyons délibérés d'employer par effet tous les moyens que Dieu nous permet pour garder nos corps,</reg></seg> <seg xml:id="exhortationfaict00matt_s63"><orig>biẽs &amp; priuileges, auec liberté legi¬<lb/>me: ou au contraire ſi nous nous monſtrons crain¬<lb/>tifs &amp; puſillanimes ou cedons en quelque choſe par<fw type="quiremarks"><lb/>peur</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$12/canvas"/><milestone unit="page" n="9"/><lb/>peur nous augmenterons la ſuperbye &amp; inſolence<lb/>de noz ennemis &amp; redoublerons noz miſeres &amp; ca<lb break="no"/>lamitez,</orig><reg resp="#relecture-claude">biens et privilèges, avec liberté légitime: ou au contraire si nous nous montrons craintifs et pusillanimes ou cédons en quelque chose par peur nous augmenterons la superbe et insolence de nos ennemis et redoublerons nos misères et calamités,</reg></seg> <seg xml:id="exhortationfaict00matt_s64"><orig>à raiſon dequoy il conuient conſiderer<lb/>ce que les anciens ont bien dict.</orig><reg cert="high">à raison de quoi il convient considérer ce que les anciens ont bien dit.</reg></seg></p>
+        <quote><seg xml:id="exhortationfaict00matt_s65"><orig><lb/>Cupidis libertatis tum demum de conditionibus pacis<lb/>agendum, cum aut hoſtiũ copias vicerint, aut ſuum<lb/>robur illorum viribus æquauerint.</orig><reg resp="#relecture-claude">Cupidis libertatis tum demum de conditionibus pacis agendum, cum aut hostium copias vicerint, aut suum robur illorum viribus æquaverint.</reg></seg> <seg xml:id="exhortationfaict00matt_s66"><orig>Tãdem enim om¬<lb/>nes pacem habituri ſunt qualem finem belli fecerint.</orig><reg cert="low">Tandem enim omnes pacem habituri sunt qualem finem belli fecerint.</reg></seg></quote>
+        <p><seg xml:id="exhortationfaict00matt_s67"><orig><lb/>Pour à quoy nous cõformer Dieu le createur nous<lb/>à donné l'opportunité à l'endroict du ſecours re¬<lb/>quis par ceux de Maeſtricht l'eſquelz ſi nous aban¬<lb/>donnõs &amp; laiſſons tomber miſerablemẽt es mains<lb/>des ennemys,</orig><reg resp="#relecture-claude">Pour à quoi nous conformer Dieu le créateur nous a donné l'opportunité à l'endroit du secours requis par ceux de Maastricht lesquels si nous abandonnons et laissons tomber misérablement ès mains des ennemis,</reg></seg> <seg xml:id="exhortationfaict00matt_s68"><orig>il nous voudront donner loy en fai¬<lb/>ſant la paix encommencee à Cologne, au contrai¬<lb/>re ſi nous nous efforçons vnanimemẽt de les ſecou¬<lb/>rir (comme pouuõs &amp; ſommes obligez) nous em¬<lb/>porterons l'honneur &amp; ſe contenteront les enne¬<lb/>mis auec conditions raiſonnables telles que voul¬<lb/>drons propoſer.</orig><reg resp="#relecture-claude">il nous voudront donner loi en faisant la paix encommencée à Cologne, au contraire si nous nous efforçons unanimement de les secourir (comme pouvons et sommes obligés) nous emporterons l'honneur et se contenteront les ennemis avec conditions raisonnables telles que voudrons proposer.</reg></seg> <seg xml:id="exhortationfaict00matt_s69"><orig>Priant pourtant de la part de ſon<lb/>Alteze &amp; Seigneurs aſsiſtans qu'il plaiſe à voz ſei¬<lb/>gneuries peſer l'affaire &amp; y remedier promptemẽt<lb/>cõme il appartiẽt,</orig><reg resp="#relecture-claude">Priant pourtant de la part de son Altesse et Seigneurs assistants qu'il plaise à vos seigneuries peser l'affaire et y remédier promptement comme il appartient,</reg></seg> <seg xml:id="exhortationfaict00matt_s70"><orig>voꝰ aſſeurãt q̃ iamais lõ ne pour¬<lb/>ra faire exploicts plus vtiles ou plus honorables, &amp;<lb/>que iamais ne ſe preſentera telle occaſion de vous<lb/>cõſeruer cõme celle d'a preſent: car à vn coup vous<lb/>vous acquiterez de voſtre obligation,</orig><reg resp="#relecture-claude">vous assurant que jamais l'on ne pourra faire exploits plus utiles ou plus honorables, et que jamais ne se présentera telle occasion de vous conserver comme celle d'à présent: car à un coup vous vous acquitterez de votre obligation,</reg></seg> <seg xml:id="exhortationfaict00matt_s71"><orig>&amp; ſerment<lb/>vers voz alliez &amp; compatriotz qui ſe ſont ſi vail¬<lb/>lamment portez &amp; ſe portent encores contre l'en¬<lb/>nemy commun, &amp; quant &amp; quant maintiendrez<lb/>vne ville principale &amp; de telle importance dont en<lb/>ceſte cõiuncture depẽd le bien &amp; aſſeurãce de tous<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$13/canvas"/><milestone unit="page" n="10"/><lb/>les pays,</orig><reg resp="#relecture-claude">et serment vers vos alliés et compatriotes qui se sont si vaillamment portés et se portent encore contre l'ennemi commun, et quant et quant maintiendrez une ville principale et de telle importance dont en cette conjoncture dépend le bien et assurance de tous les pays,</reg></seg> <seg xml:id="exhortationfaict00matt_s72"><orig>&amp; par la meſme voye vous deliurerez les<lb/>prouinces de toute oppreſsion des ennemys &amp; au¬<lb/>rez le vray moyen pour ſoulager les pauures ſub¬<lb/>iects ſi longtemps affligez par vne bonne &amp; aſſeu¬<lb/>ree paix laquelle veritablement ſuiura,</orig><reg cert="low">et par la même voie vous délivrerez les provinces de toute oppression des ennemis et aurez le vrai moyen pour soulager les pauvres sujets si longtemps affligés par une bonne et assurée paix laquelle véritablement suivra,</reg></seg> <seg xml:id="exhortationfaict00matt_s73"><orig>ſi ladi¬<lb/>cte ville de Maeſtricht eſt ſecourue &amp; maintenue.</orig><reg resp="#relecture-claude">si ladite ville de Maastricht est secourue et maintenue.</reg></seg><seg xml:id="exhortationfaict00matt_s74"><orig><lb/>Surquoy il conuient auoir eſgard,.</orig><reg resp="#relecture-claude">Sur quoi il convient avoir égard,.</reg></seg> <seg xml:id="exhortationfaict00matt_s75"><orig>Et ſi les pro¬<lb/>uinces ont cy deuãt au temps du Duc d'Alue com¬<lb/>mãdeur maieur &amp; autres oppreſſeurs de leur liber¬<lb/>té accordé ſi volontairement millions à leurs plus<lb/>grãdes oppreſsions.</orig><reg resp="#relecture-claude">Et si les provinces ont ci-devant au temps du Duc d'Albe commandeur majeur et autres oppresseurs de leur liberté accordé si volontairement millions à leurs plus grandes oppressions.</reg></seg> <seg xml:id="exhortationfaict00matt_s76"><orig>Il eſt plus que raiſonnable de<lb/>faire à preſent dauantage &amp; montrer par effect l'af¬<lb/>fection que chacun porte au bien publicq, cõmu¬<lb/>ne liberté, &amp; à la conſeruation des corps, biens,<lb/>femmes &amp; enfans: aquoy il y a bon moyẽ de pour¬<lb/>uoir ſi la volõté y eſt auec l'ordre d'executer.</orig><reg resp="#relecture-claude">Il est plus que raisonnable de faire à présent davantage et montrer par effet l'affection que chacun porte au bien public, commune liberté, et à la conservation des corps, biens, femmes et enfants: à quoi il y a bon moyen de pourvoir si la volonté y est avec l'ordre d'exécuter.</reg></seg> <seg xml:id="exhortationfaict00matt_s77"><orig>Car<lb/>tous dommages &amp; inconueniẽs aduenuz du paſsé<lb/>ne ſont procedez par faute de moyen ou inſuffiſan<lb break="no"/>ce des prouinces, ny par la puiſſance &amp; forces des<lb/>ennemis,</orig><reg resp="#relecture-claude">Car tous dommages et inconvénients advenus du passé ne sont procédés par faute de moyen ou insuffisance des provinces, ni par la puissance et forces des ennemis,</reg></seg> <seg xml:id="exhortationfaict00matt_s78"><orig>ains par nonchalance, deſordre &amp; faute de<lb/>determination, &amp; retardement des contributions<lb/>neceſſaires, &amp; ſi du temps paſsé les prouinces eſtãs<lb/>encores ſeparees chaſcune à eu le moyen de ſe def¬<lb/>fendre a part &amp; mener ouuertes guerres cõtre Rois<lb/>&amp; grandz potentats cõme monſtrent les hiſtoires<lb/>de ceux de Brabant,</orig><reg resp="#relecture-claude">ains par nonchalance, désordre et faute de détermination, et retardement des contributions nécessaires, et si du temps passé les provinces étant encore séparées chacune a eu le moyen de se défendre à part et mener ouvertes guerres contre Rois et grands potentats comme montrent les histoires de ceux de Brabant,</reg></seg> <seg xml:id="exhortationfaict00matt_s79"><orig>de Gueldres, de Flandres, d'V¬<lb/>trecht, Friſe, &amp; d'autres dont les exemples ſont ſi<lb/>notables, &amp; de freſche memoire, qu'il n'eſt be¬<lb/>ſoing d'en faire diſcours.</orig><reg resp="#relecture-claude">de Gueldres, de Flandres, d'Utrecht, Frise, et d'autres dont les exemples sont si notables, et de fraîche mémoire, qu'il n'est besoin d'en faire discours.</reg></seg> <seg xml:id="exhortationfaict00matt_s80"><orig>Il ſera reputé à vne perpe¬<lb/>tuelle honte &amp; blaſme ſi toutes leſdites riches pro¬<lb/>uinces eſtants vnies &amp; aſſemblees ne ſçauent trou¬<lb/>uer moyen de ſe maintenir,</orig><reg cert="low">Il sera réputé à une perpétuelle honte et blâme si toutes lesdites riches provinces étant unies et assemblées ne savent trouver moyen de se maintenir,</reg></seg> <seg xml:id="exhortationfaict00matt_s81"><orig>&amp; dreſſer vne notable<fw type="quiremarks"><lb/>armee</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$14/canvas"/><milestone unit="page" n="11"/><lb/>armee pour ſecourir auec tant d'opportunitéz la<lb/>dicte ville de Maeſtricht en mettant quelque bon<lb/>ordre au reſte des affaires.</orig><reg resp="#relecture-claude">et dresser une notable armée pour secourir avec tant d'opportunités ladite ville de Maastricht en mettant quelque bon ordre au reste des affaires.</reg></seg> <seg xml:id="exhortationfaict00matt_s82"><orig>Priant pourtãt derechef<lb/>que voz Seigneuries ſe vueillent eſuertuer en ce¬<lb/>ſte conioncture, ſans laiſſer paſſer la preſente occa¬<lb/>ſion qui ne reuiendra iamais,</orig><reg resp="#relecture-claude">Priant pourtant derechef que vos Seigneuries se veuillent évertuer en cette conjoncture, sans laisser passer la présente occasion qui ne reviendra jamais,</reg></seg> <seg xml:id="exhortationfaict00matt_s83"><orig>&amp; qu'il vous plaiſe<lb/>prendre vne prompte fructueuſe &amp; ſalutaire reſo¬<lb/>lution ſur les poincts &amp; articles propoſez par ſon<lb/>Alteze, principalement &amp; deuant toutes choſes<lb/>ſur l'ordre de la guerre &amp; ſur le ſecours de ceux de<lb/>Maeſtricht ſans entrer en diſpute des priuileges ou<lb/>autres choſes particulieres veu que ceſte guerre<lb/>concerne eſgalement toutes les prouinces,</orig><reg resp="#relecture-claude">et qu'il vous plaise prendre une prompte fructueuse et salutaire résolution sur les points et articles proposés par son Altesse, principalement et devant toutes choses sur l'ordre de la guerre et sur le secours de ceux de Maastricht sans entrer en dispute des privilèges ou autres choses particulières vu que cette guerre concerne également toutes les provinces,</reg></seg> <seg xml:id="exhortationfaict00matt_s84"><orig>&amp; que<lb/>de la prompte reſolution des articles ſuſditcts lon<lb/>attent vne heureuſe &amp; louable fin de ceſte miſe¬<lb/>rable guerre auec la paix aſſeuree: ou autrement<lb/>ne deuons attendre choſe que par vne longue &amp;<lb/>durable guerre,</orig><reg resp="#relecture-claude">et que de la prompte résolution des articles susdits l'on attend une heureuse et louable fin de cette misérable guerre avec la paix assurée: ou autrement ne devons attendre chose que par une longue et durable guerre,</reg></seg> <seg xml:id="exhortationfaict00matt_s85"><orig>auoir vne infinité de dommages<lb/>&amp; calamitez dont pouuons preſentement deli¬<lb/>urer les pays &amp; ſubiects par vne bonne &amp; briefue<lb/>guerre de trois ou quatre mois.</orig><reg cert="low">avoir une infinité de dommages et calamités dont pouvons présentement délivrer les pays et sujets par une bonne et brève guerre de trois ou quatre mois.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="exhortationfaict00matt_s86">
+            <orig><lb/>FIN.<fw type="quiremarks"><lb/>B 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$15/canvas"/><milestone unit="page" n="12"/></orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s87">
+            <orig><lb/>Les Deputez.</orig>
+            <reg cert="low">Les Députés.</reg>
+          </seg>
+        </head>
+        <list>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s88">
+              <orig><lb/>Monſieur le Duc d'Aſcot.</orig>
+              <reg cert="high">Monsieur le Duc d'Ascot.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s89">
+              <orig><lb/>Monſieur l'Abbé de ſainct Gertrud.</orig>
+              <reg cert="low">Monsieur l'Abbé de saint Gertrud.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s90">
+              <orig><lb/>Monſieur de Marolles.</orig>
+              <reg cert="low">Monsieur de Marolles.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s91">
+              <orig><lb/>Monſieur de Beaurepair.</orig>
+              <reg cert="high">Monsieur de Beaurepair.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s92">
+              <orig><lb/>Monſieur de Ridiuen.</orig>
+              <reg resp="#relecture-claude">Monsieur de Ridiven.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s93">
+              <orig><lb/>Monſieur de Caldenbrocq.</orig>
+              <reg cert="high">Monsieur de Caldenbrocq.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s94">
+              <orig><lb/>Monſieur de Foexvin.</orig>
+              <reg cert="high">Monsieur de Foexvin.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s95">
+              <orig><lb/>Monſieur de Grobendonck.</orig>
+              <reg cert="high">Monsieur de Grobendonck.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s96">
+              <orig><lb/>Monſieur de Mekerke.</orig>
+              <reg cert="low">Monsieur de Mekerke.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="exhortationfaict00matt_s97">
+              <orig><lb/>Monſieur de Vanderuille.</orig>
+              <reg resp="#relecture-claude">Monsieur de Vanderville.</reg>
+            </seg>
+          </item>
+        </list>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s98">
+            <orig><lb/>Poinsts &amp; Articles cõcludz &amp; aduiſez pour eſtre pro¬<lb/>poſez par les Seigneurs deputez des Estatz gene¬<lb/>raux des pays bas de Flandres, en l'aſſemblee qui ſe<lb/>tiendra à Coulogne, pour moyenner &amp; arrester vne<lb/>bonne &amp; perdurable paix entre la Maiesté Ca¬<lb/>tholique, &amp; Estats ſuſdicts.</orig>
+            <reg resp="#relecture-claude">Points et Articles conclus et avisés pour être proposés par les Seigneurs députés des États généraux des Pays-Bas de Flandres, en l'assemblée qui se tiendra à Cologne, pour moyenner et arrêter une bonne et perdurable paix entre la Majesté Catholique, et États susdits.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s99">
+            <orig><lb/>I.</orig>
+            <reg cert="high">I.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s100"><orig><lb/>Premierement ſera accordé vne oubliance per¬<lb/>petuelle des deux coſtez, de tout ce qui ſe peut a¬<lb/>uoir eſté faict depuis les dernieres altercations,</orig><reg resp="#relecture-claude">Premièrement sera accordé une oubliance perpétuelle des deux côtés, de tout ce qui se peut avoir été fait depuis les dernières altercations,</reg></seg> <seg xml:id="exhortationfaict00matt_s101"><orig>&amp; à<lb/>cauſe d'icelle, en quelque maniere ou lieu que ce<lb/>ſoit, tant en general, qu'en particulier, ſans en faire<lb/>aucune mention, reproches ny recherches,</orig><reg cert="high">et à cause d'icelle, en quelque manière ou lieu que ce soit, tant en général, qu'en particulier, sans en faire aucune mention, reproches ni recherches,</reg></seg> <seg xml:id="exhortationfaict00matt_s102"><orig>comme<lb/>de choſes non aduenues, &amp; dreſſeront à ceſt effect<lb/>edicts &amp; placarts pertinents, contenans inhibitions<lb/>&amp; deffenſes à tous de rien reprocher mutuellemẽt<lb/>à l'occaſion des choſes paſſees.</orig><reg cert="low">comme de choses non advenues, et dresseront à cet effet édits et placards pertinents, contenant inhibitions et défenses à tous de rien reprocher mutuellement à l'occasion des choses passées.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s103">
+            <orig><lb/>II.</orig>
+            <reg cert="high">II.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s104">
+            <orig><lb/>Que ſa Maieſté ratifiera &amp; aura pour aggreable<fw type="quiremarks"><lb/>ce qui</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$16/canvas"/><milestone unit="page" n="13"/><lb/>ce qui a eſté faict, ordonnê, decreté, conclud, &amp; ar¬<lb/>reſté, pourueu &amp; conferé, &amp; autrement beſongné<lb/>par monſieur l'Archiduc Mathias, les Eſtats &amp; Cõ¬<lb/>ſeil d'eſtat, tant concernant l'eſtat de la guerre, que<lb/>la police.</orig>
+            <reg resp="#relecture-claude">Que sa Majesté ratifiera et aura pour agréable ce qui a été fait, ordonné, décrété, conclu, et arrêté, pourvu et conféré, et autrement besogné par monsieur l'Archiduc Mathias, les États et Conseil d'état, tant concernant l'état de la guerre, que la police.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s105">
+            <orig><lb/>III.</orig>
+            <reg cert="high">III.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s106">
+            <orig><lb/>Que toutes gens de guerre Eſpagnols, Italiens,<lb/>Bourguignõs, Allemãs, Eſcoſſois, Anglois, &amp; tous<lb/>autres eſtrangers indifferemmẽt d'vne part &amp; d'au¬<lb/>tre ſortiront de ces pays promptement.</orig>
+            <reg cert="low">Que toutes gens de guerre Espagnols, Italiens, Bourguignons, Allemands, Écossois, Anglais, et tous autres étrangers indifféremment d'une part et d'autre sortiront de ces pays promptement.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s107">
+            <orig><lb/>IIII.</orig>
+            <reg cert="high">IIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s108">
+            <orig><lb/>Et au lieu d'iceux eſtrangiers ſerõt remis és vil¬<lb/>les &amp; fortereſſes où beſoing ſera, naturels de ces<lb/>pays bas, par adueu &amp; agreatiõ des Eſtats generaux<lb/>&amp; ſignamment de la prouince où lon les mettra.</orig>
+            <reg resp="#relecture-claude">Et au lieu d'iceux étrangers seront remis ès villes et forteresses où besoin sera, naturels de ces Pays-Bas, par aveu et agréation des États généraux et signamment de la province où l'on les mettra.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s109">
+            <orig><lb/>V.</orig>
+            <reg cert="high">V.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s110"><orig><lb/>Leſquels outre la fidelité au Roy, comme Sei¬<lb/>gneur legitime &amp; naturel.</orig><reg cert="high">Lesquels outre la fidélité au Roi, comme Seigneur légitime et naturel.</reg></seg> <seg xml:id="exhortationfaict00matt_s111"><orig>Iureront auſsi la fidelité<lb/>la patrie &amp; Eſtats generaux, &amp; notamment d'en¬<lb/>tretenir les poincts en ceſte pacification d'vne part<lb/>&amp; d'autre concluz &amp; arreſtez.</orig><reg resp="#relecture-claude">Jureront aussi la fidélité la patrie et États généraux, et notamment d'entretenir les points en cette pacification d'une part et d'autre conclus et arrêtés.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s112">
+            <orig><lb/>VI.</orig>
+            <reg cert="high">VI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s113"><orig><lb/>Que tous priſonniers, tant d'vne part que d'au¬<lb/>tre, ſans aucune rãçon, ſeront relaſchez, leſquels a¬<lb/>uant la cõmunication de ceſte paix ne ſe ſeront au¬<lb/>trement obligez,</orig><reg resp="#relecture-claude">Que tous prisonniers, tant d'une part que d'autre, sans aucune rançon, seront relâchés, lesquels avant la communication de cette paix ne se seront autrement obligés,</reg></seg> <seg xml:id="exhortationfaict00matt_s114"><orig>meſmes le Conte de Bures ren¬<lb/>uoyé par deça bien entendu, qu'ils ſeront tenus de<lb/>payer reſpectiuement les deſpẽces, &amp; pareillement<lb/>les rãçons accordees auant ceſte communication.</orig><reg resp="#relecture-claude">mêmes le Comte de Bures renvoyé par deçà bien entendu, qu'ils seront tenus de payer respectivement les dépenses, et pareillement les rançons accordées avant cette communication.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s115">
+            <orig><lb/>VII.</orig>
+            <reg cert="high">VII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s116">
+            <orig><lb/>Qu vn chacun ſera remis &amp; rentrera en ſes biẽs<lb/>meubles &amp; immeubles, non diſtraicts ny alienez.<fw type="quiremarks"><lb/>B 3</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$17/canvas"/><milestone unit="page" n="14"/></orig>
+            <reg resp="#relecture-claude">Qu'un chacun sera remis et rentrera en ses biens meubles et immeubles, non distraits ni aliénés.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s117">
+            <orig><lb/>VIII.</orig>
+            <reg cert="high">VIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s118">
+            <orig><lb/>Et la reſtitutiõ des biẽs immeubles alienez ſera<lb/>liquidee en conformité de la pacification de Gand.</orig>
+            <reg resp="#relecture-claude">Et la restitution des biens immeubles aliénés sera liquidée en conformité de la pacification de Gand.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s119">
+            <orig><lb/>IX.</orig>
+            <reg cert="high">IX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s120">
+            <orig><lb/>Auſsi pourront tous naturels du pays librement<lb/>retourner &amp; demeurer en iceux pays, moyennant<lb/>qu'ils facent ſerment de fidelité tant au Roy com¬<lb/>me à la patrie &amp; Eſtats generaux, &amp; meſmes d'en¬<lb/>tretenir tous les poincts &amp; articles de ceſte paci¬<lb/>fication.</orig>
+            <reg resp="#relecture-claude">Aussi pourront tous naturels du pays librement retourner et demeurer en iceux pays, moyennant qu'ils fassent serment de fidélité tant au Roi comme à la patrie et États généraux, et mêmes d'entretenir tous les points et articles de cette pacification.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s121">
+            <orig><lb/>X.</orig>
+            <reg cert="high">X.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s122">
+            <orig><lb/>Et ce fera reſtitution des biens tant en Bourgõ¬<lb/>gne, Luxembourg, Hollande, Zelande, que autres<lb/>lieux où la pacification de Gand n'auroit eſté ac¬<lb/>complie, tant à lendroit des Eccleſiaſtiques, que<lb/>autres, le tout en cõformité de ladicte pacification.</orig>
+            <reg resp="#relecture-claude">Et se fera restitution des biens tant en Bourgogne, Luxembourg, Hollande, Zélande, que autres lieux où la pacification de Gand n'aurait été accomplie, tant à l'endroit des Ecclésiastiques, que autres, le tout en conformité de ladite pacification.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s123">
+            <orig><lb/>XI.</orig>
+            <reg cert="high">XI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s124">
+            <orig><lb/>Item ſeront ladicte pacification de Gand, vnion<lb/>&amp; edict perpetuel, &amp; autres aſſeurances enſuyuies,<lb/>obſeruuees en tous autres poincts &amp; articles.</orig>
+            <reg resp="#relecture-claude">Item seront ladite pacification de Gand, union et édit perpétuel, et autres assurances ensuivies, observées en tous autres points et articles.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s125">
+            <orig><lb/>XII.</orig>
+            <reg cert="high">XII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s126"><orig><lb/>Sauf, que les prouinces où la Religiõ frede a eſté<lb/>acceptee, tout demeurera en eſtat &amp; cõformité de<lb/>ladicte Religion frede, ſans y cõtreuenir d'vne ou<lb/>d autre partie,</orig><reg resp="#relecture-claude">Sauf, que les provinces où la Religion frede a été acceptée, tout demeurera en état et conformité de ladite Religion frede, sans y contrevenir d'une ou d'autre partie,</reg></seg> <seg xml:id="exhortationfaict00matt_s127"><orig>iuſques à ce que par l'aſſemblee des<lb/>Eſtats generaux autrement ſera pourueu, comme<lb/>pour le plus grand bien &amp; repos des prouinces, re¬<lb/>ſpectiuement ſera trouué conuenir.</orig><reg cert="high">jusqu'à ce que par l'assemblée des États généraux autrement sera pourvu, comme pour le plus grand bien et repos des provinces, respectivement sera trouvé convenir.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s128">
+            <orig><lb/>XII.</orig>
+            <reg cert="high">XII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s129">
+            <orig><lb/>Que le gouuernement general deſdicts pays de¬<lb/>meurera és mains de monſeigneur l'Archiduc Ma¬<lb/>thias, n'eſtoit que par aduenture ſa Maieſté y vou¬<fw type="quiremarks"><lb/>ſiſt</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$18/canvas"/><milestone unit="page" n="15"/><lb/>fiſt enuoyer quelques vns de ſes enfans legitimes.</orig>
+            <reg resp="#relecture-claude">Que le gouvernement général desdits pays demeurera ès mains de monseigneur l'Archiduc Mathias, n'était que par aventure sa Majesté y voulût envoyer quelques-uns de ses enfants légitimes.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s130">
+            <orig><lb/>XIIII.</orig>
+            <reg cert="high">XIIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s131">
+            <orig><lb/>Item qu'aduenant le treſpas de mõſeigneur l'Ar¬<lb/>chiduc, ou que l'occaſion ſe preſentaſt qu'il le vou¬<lb/>lut retirer ailleurs, ſadicte Maieſté pourra commet¬<lb/>tre autre Gouuerneur de ſon ſang legitime aggrea<lb break="no"/>ble auſdicts Eſtats.</orig>
+            <reg resp="#relecture-claude">Item qu'advenant le trépas de monseigneur l'Archiduc, ou que l'occasion se présentât qu'il le voulût retirer ailleurs, sadite Majesté pourra commettre autre Gouverneur de son sang légitime agréable auxdits États.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s132">
+            <orig><lb/>XV.</orig>
+            <reg cert="high">XV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s133"><orig><lb/>Que nuls ſeront admis pour eſtre Gouuerneurs<lb/>des prouinces, villes, chaſteaux &amp; fortereſſes, pour<lb/>eſtre capitaines ou chefs de gẽs de guerre, ni pareil¬<lb/>lemẽt aux Cõſeils d'eſtat priué des finances,</orig><reg cert="low">Que nuls seront admis pour être Gouverneurs des provinces, villes, châteaux et forteresses, pour être capitaines ou chefs de gens de guerre, ni pareillement aux Conseils d'état privé des finances,</reg></seg> <seg xml:id="exhortationfaict00matt_s134"><orig>ou au¬<lb/>tres offices d'importãce, fors que naturels &amp; bien<lb/>qualifiez du pays, ou autres ayãs ſuiuy le party des<lb/>Eſtats cõme deſſus, qui pareillemẽt &amp; auãt leur re¬<lb/>ception ſeront tenus de iurer ſolennellement ceſte<lb/>paix &amp; appoinctement,</orig><reg cert="low">ou autres offices d'importance, fors que naturels et bien qualifiés du pays, ou autres ayant suivi le parti des États comme dessus, qui pareillement et avant leur réception seront tenus de jurer solennellement cette paix et appointement,</reg></seg> <seg xml:id="exhortationfaict00matt_s135"><orig>&amp; promettre par ſerement,<lb/>au cas qu'ils apperceuſſent ſe traicter quelque cho<lb break="no"/>ſe au preiudice d'iceluy, d'en faire aduertance aux<lb/>Eſtats particuliers des prouinces,</orig><reg resp="#relecture-claude">et promettre par serment, au cas qu'ils aperçussent se traiter quelque chose au préjudice d'icelui, d'en faire avertance aux États particuliers des provinces,</reg></seg> <seg xml:id="exhortationfaict00matt_s136"><orig>à peine d'eſtre<lb/>tenuz pour pariures &amp; infames.</orig><reg cert="low">à peine d'être tenus pour parjures et infâmes.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="exhortationfaict00matt_s137">
+            <orig><lb/>XVI.</orig>
+            <reg cert="high">XVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="exhortationfaict00matt_s138"><orig><lb/>Que ſa Maieſtê ratifiera toutes conſtitutiõs de<lb/>rentes, penſions, &amp; autres obligations, aſſeurances,<lb/>tailles &amp; impoſitions que leſdicts Eſtats ont fait &amp;<lb/>paſſé,</orig><reg cert="low">Que sa Majesté ratifiera toutes constitutions de rentes, pensions, et autres obligations, assurances, tailles et impositions que lesdits États ont fait et passé,</reg></seg> <seg xml:id="exhortationfaict00matt_s139"><orig>ferõt &amp; paſſeront enuers tous &amp; chacuns qui<lb/>les ont aſsiſté &amp; fourny, aſsiſteront &amp; fourniront<lb/>des deniers, pour ſuruenir à leurs neceſsitez &amp;<lb/>payemens de debtes,</orig><reg cert="low">feront et passeront envers tous et chacuns qui les ont assisté et fourni, assisteront et fourniront des deniers, pour survenir à leurs nécessités et paiements de dettes,</reg></seg> <seg xml:id="exhortationfaict00matt_s140"><orig>cõtractees à cauſe de la guer¬<lb/>re &amp; troubles paſſez, en conformité du xviij. arti¬<lb/>cle de l'edict perpetuel.</orig><reg resp="#relecture-claude">contractées à cause de la guerre et troubles passés, en conformité du xviii. article de l'édit perpétuel.</reg></seg></p>
+        <p><seg xml:id="exhortationfaict00matt_s141"><orig><lb/>Et pour autant que les Eſtats ſe trouuẽt obligez<fw type="quiremarks"><lb/>à la</fw><pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$19/canvas"/><milestone unit="page" n="16"/><lb/>à la ſereniſs. royne d'Angleterre, pour la bõne ami¬<lb/>tié, voiſinãce &amp; aſsiſtãce dont elle a vſé en leur en¬<lb/>droit,</orig><reg resp="#relecture-claude">Et pour autant que les États se trouvent obligés à la séréniss. reine d'Angleterre, pour la bonne amitié, voisinance et assistance dont elle a usé en leur endroit,</reg></seg> <seg xml:id="exhortationfaict00matt_s142"><orig>pour le biẽ du pays, ſera cõprinſe en ce traicté<lb/>d'vne part &amp; d'autre, en corroboratiõ des anciẽnes<lb/>alliãces, conſeruees touſiours entre les Princes,</orig><reg resp="#relecture-claude">pour le bien du pays, sera comprise en ce traité d'une part et d'autre, en corroboration des anciennes alliances, conservées toujours entre les Princes,</reg></seg> <seg xml:id="exhortationfaict00matt_s143"><orig>tãt<lb/>d'icelle Couronne, que la maiſon de Bourgongne.</orig><reg resp="#relecture-claude">tant d'icelle Couronne, que la maison de Bourgogne.</reg></seg></p>
+        <p>
+          <seg xml:id="exhortationfaict00matt_s144">
+            <orig><lb/>Que pareillement ſera comprins audict traicté<lb/>mõſieur le duc d'Anjou frere du Roy treſchreſtien,<lb/>cõme defenſeur de la liberté du pays bas, auec la re¬<lb/>cognoiſſance de ſon Alteſſe, qui tant liberallement<lb/>&amp; valeureuſement s'eſt employe à la defenſe &amp; cõ¬<lb/>ſeruation d'iceux.</orig>
+            <reg resp="#relecture-claude">Que pareillement sera compris audit traité monsieur le duc d'Anjou frère du Roi très chrétien, comme défenseur de la liberté du Pays-Bas, avec la reconnaissance de son Altesse, qui tant libéralement et valeureusement s'est employé à la défense et conservation d'iceux.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="exhortationfaict00matt_s145"><orig><lb/>Lon ſuppliera ſa Sainctetê, &amp; Maieſté Imperia¬<lb/>le, le Roy treſchreſtien, mõſieur le duc d'Anjou de¬<lb/>fenſeur de la liberté des pays bas, les Archeueſques<lb/>de Coulogne,</orig><reg resp="#relecture-claude">L'on suppliera sa Sainteté, et Majesté Impériale, le Roi très chrétien, monsieur le duc d'Anjou défenseur de la liberté des Pays-Bas, les Archevêques de Cologne,</reg></seg> <seg xml:id="exhortationfaict00matt_s146"><orig>de Treues, &amp; le duc de Cleues, cõme<lb/>zelateurs du bien &amp; repos de la Republique Chre¬<lb/>ſtienne, qu'il leur plaiſe tenir la main à ce que ce<lb/>traictê &amp; appoinctemẽt ſoit en tous les poincts ef¬<lb/>fectué,</orig><reg resp="#relecture-claude">de Trèves, et le duc de Clèves, comme zélateurs du bien et repos de la République Chrétienne, qu'il leur plaise tenir la main à ce que ce traité et appointement soit en tous les points effectué,</reg></seg> <seg xml:id="exhortationfaict00matt_s147"><orig>accomply &amp; inuiolablement obſeruê.</orig><reg cert="low">accompli et inviolablement observé.</reg></seg></p>
+        <p><seg xml:id="exhortationfaict00matt_s148"><orig><lb/>Et ſi en l'executiõ &amp; accõpliſſement des poincts<lb/>de ladicte pacificatiõ &amp; qui en depend, ſourdoit au¬<lb/>cune difficulté ou differẽt à vuyder apres la retrai¬<lb/>cte reelle deſdicts eſtrãgers &amp; remiſe deſdictes vil¬<lb/>les &amp; places fortes,</orig><reg resp="#relecture-claude">Et si en l'exécution et accomplissement des points de ladite pacification et qui en dépend, sourdait aucune difficulté ou différend à vider après la retraite réelle desdits étrangers et remise desdites villes et places fortes,</reg></seg> <seg xml:id="exhortationfaict00matt_s149"><orig>ſadicte Maieſté &amp; Eſtats des ꝓ¬<lb/>uinces deputerõt reſpectiuement cõmiſſaires pour<lb/>entẽdre, appoincter &amp; executer tout ce qui pour¬<lb/>roit reſter.</orig><reg resp="#relecture-claude">sadite Majesté et États des provinces députeront respectivement commissaires pour entendre, appointer et exécuter tout ce qui pourrait rester.</reg></seg> <seg xml:id="exhortationfaict00matt_s150"><orig>Et ſera ce preſent traictê &amp; appoin¬<lb/>ctement confirmé par ſermẽt reciprocque, ſolennel<lb/>&amp; ſur les ſainctes Euãgiles, &amp; par ſa Maieſté aggree<lb/>&amp; approuué en dedans le moys de May prochain,<lb/>ou pluſtoſt ſi faire ce peut.</orig><reg resp="#relecture-claude">Et sera ce présent traité et appointement confirmé par serment réciproque, solennel et sur les saintes Évangiles, et par sa Majesté agréé et approuvé en dedans le mois de Mai prochain, ou plus tôt si faire se peut.</reg></seg> <seg xml:id="exhortationfaict00matt_s151"><orig>1579.</orig><reg cert="high">1579.</reg></seg> <seg xml:id="exhortationfaict00matt_s152"><orig>9. d'Apuril.</orig><reg resp="#relecture-claude">9. d'Avril.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="exhortationfaict00matt_s153">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/exhortationfaict00matt%2Fexhortationfaict00matt_jp2.zip%2Fexhortationfaict00matt_jp2%2Fexhortationfaict00matt_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/exhortationfaict00matt$23/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

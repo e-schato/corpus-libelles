@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Articles accordez et jurez en l'assemblee des estats du pais de Languedoc</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="22">22 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-62591</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Articles accordez et jurez en l'assemblee des estats du pais de Languedoc</title>
+          <date when="1589">1589</date>
+          <idno type="USTC">62591</idno>
+          <idno type="OCLC">567798209</idno>
+          <ref target="https://www.ustc.ac.uk/editions/62591">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">articlesaccordez00pari</idno>
+                <idno type="ARK">ark:/13960/t53f5f79b</idno>
+                <ref target="https://archive.org/details/articlesaccordez00pari">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/articlesaccordez00pari/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79632v">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-09">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-09">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-09">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-62591</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$3/canvas"/>
+        <note type="handwritten"><lb/>6249</note>
+        <note type="handwritten"><lb/>Acc. 85-199 (3-13)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$4/canvas"/>
+        <note type="handwritten"><lb/>3 - 13</note>
+        <note type="handwritten"><lb/>Réunion tres rare. Certaines<lb/>pieces semblent inconnues</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$8/canvas"/>
+        <note type="handwritten"><lb/>27526</note>
+        <note type="handwritten"><lb/>wing</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="articlesaccordez00pari_s1">
+              <orig><lb/>ARTICLES</orig>
+              <reg cert="high">ARTICLES</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s2">
+              <orig><lb/>ACCORDEZ ET IVREZ,</orig>
+              <reg resp="#relecture-claude">ACCORDÉS ET JURÉS,</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s3">
+              <orig><lb/>en l'aſſemblee des Eſtats du païs de</orig>
+              <reg cert="high">en l'assemblée des États du pays de</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s4">
+              <orig><lb/>Languedoc: faicte dans la ville de</orig>
+              <reg cert="high">Languedoc: faite dans la ville de</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s5">
+              <orig><lb/>LAVAVR, pour l'Vnion des ha¬<lb/>bitans Catholiques dudict païs.</orig>
+              <reg resp="#relecture-claude">LAVAUR, pour l'Union des habitants Catholiques dudit pays.</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s6">
+              <orig><lb/>Enſemble l'Arrest de la Cour du Parlement de</orig>
+              <reg cert="high">Ensemble l'Arrêt de la Cour du Parlement de</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s7">
+              <orig><lb/>Toloſe, portant confirmation, &amp; authori¬<lb/>ſation deſdicts Articles.</orig>
+              <reg resp="#relecture-claude">Toulouse, portant confirmation, et autorisation desdits Articles.</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s8">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s9">
+              <orig><lb/>Chez Guillaume Chaudiere, ruë S. Iacques,</orig>
+              <reg cert="high">Chez Guillaume Chaudière, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s10">
+              <orig><lb/>à l'enſeigne du Temps, &amp; de l'Homme</orig>
+              <reg cert="high">à l'enseigne du Temps, et de l'Homme</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s11">
+              <orig><lb/>ſauuage.</orig>
+              <reg cert="high">sauvage.</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s12">
+              <orig><lb/>M. D. XC.</orig>
+              <reg cert="high">M. D. XC.</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s13">
+              <orig><lb/>Iouxte la coppie imprimee à Lyon, par Iehan Pillehotte.</orig>
+              <reg resp="#relecture-claude">Jouxte la copie imprimée à Lyon, par Jean Pillehotte.</reg>
+            </seg>
+            <seg xml:id="articlesaccordez00pari_s14">
+              <orig><lb/>AVEC PERMISSION.</orig>
+              <reg cert="high">AVEC PERMISSION.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$9/canvas"/>
+        <note type="handwritten"><lb/>Acc. 85-199 (12)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$10/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head><seg xml:id="articlesaccordez00pari_s15"><orig><lb/>ARTICLES ACCORDEZ<lb/>&amp; iurez en l'aſſemblee generale des<lb/>Eſtats de Languedoc, tenus à<lb/>Lauaur le 17.</orig><reg resp="#relecture-claude">ARTICLES ACCORDÉS et jurés en l'assemblée générale des États de Languedoc, tenus à Lavaur le 17.</reg></seg> <seg xml:id="articlesaccordez00pari_s16"><orig>Decembre<lb/>1589.</orig><reg cert="high">Décembre 1589.</reg></seg></head>
+        <p><seg xml:id="articlesaccordez00pari_s17"><orig><lb/><hi rend="drop-capital">N</hi>OVS iurons &amp; promettons<lb/>à Dieu &amp; à la Vierge Ma¬<lb/>rie ſa ſaincte &amp; glorieuſe<lb/>Mere, aux Saincts &amp; Sain¬<lb/>ctes de Paradis, de ne iamais recon¬<lb/>gnoiſtre Roy en France qu'il ne ſoit<lb/>Catholique,</orig><reg resp="#relecture-claude">NOUS jurons et promettons à Dieu et à la Vierge Marie sa sainte et glorieuse Mère, aux Saints et Saintes de Paradis, de ne jamais reconnaître Roi en France qu'il ne soit Catholique,</reg></seg> <seg xml:id="articlesaccordez00pari_s18"><orig>oingt, ſacré &amp; couronné,<lb/>&amp; qu'il n'ait prins le ſceptre des mains<lb/>de l'Egliſe Catholique, Apoſtolique<lb/>&amp; Romaine, ſuyuant ce qu'a eſté<lb/>touſiours obſerué depuis l'eſtabliſſe¬<lb/>ment de ce Royaume.<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$11/canvas"/><milestone unit="page" n="4"/></orig><reg resp="#relecture-claude">oint, sacré et couronné, et qu'il n'ait pris le sceptre des mains de l'Église Catholique, Apostolique et Romaine, suivant ce qu'a été toujours observé depuis l'établissement de ce Royaume.</reg></seg></p>
+        <p><seg xml:id="articlesaccordez00pari_s19"><orig><lb/>Et d'autant que le Roy de Nauar¬<lb/>re, comme heretique, excommunié,<lb/>&amp; relaps, a eſté declaré par noſtre<lb/>Sainct Pere indigne de ſucceder à la<lb/>Couronne de France: ayant eſté dés<lb/>ſon enfance chef, &amp; protecteur des<lb/>Heretiques:</orig><reg cert="high">Et d'autant que le Roi de Navarre, comme hérétique, excommunié, et relaps, a été déclaré par notre Saint Père indigne de succéder à la Couronne de France: ayant été dès son enfance chef, et protecteur des Hérétiques:</reg></seg> <seg xml:id="articlesaccordez00pari_s20"><orig>Nous iurons auſſi, &amp;<lb/>promettons de ne le recongnoiſtre<lb/>pour Roy, &amp; ne luy obeïr aucune¬<lb/>ment, ny à autre Heretique, ou fau¬<lb/>teur des Heretiques.</orig><reg resp="#relecture-claude">Nous jurons aussi, et promettons de ne le reconnaître pour Roi, et ne lui obéir aucunement, ni à autre Hérétique, ou fauteur des Hérétiques.</reg></seg></p>
+        <p><seg xml:id="articlesaccordez00pari_s21"><orig><lb/>Les ſuſdicts Articles, ont eſté iurez<lb/>pendant l'aſſemblee deſdicts Eſtats:<lb/>tant par Monſeigneur de Ioyeuſe,<lb/>Mareſchal de France, Gouuerneur<lb/>&amp; Lieutenant general de l'Eſtat en<lb/>cedict païs,</orig><reg resp="#relecture-claude">Les susdits Articles, ont été jurés pendant l'assemblée desdits États: tant par Monseigneur de Joyeuse, Maréchal de France, Gouverneur et Lieutenant général de l'État en cedit pays,</reg></seg> <seg xml:id="articlesaccordez00pari_s22"><orig>&amp; autres Sieurs Commiſ¬<lb/>ſaires, Preſidens auec ledict Sieur<lb/>auſdicts Eſtats, Meſſieurs les deputez<lb/>de la Cour de Parlement de Toloſe,<pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$12/canvas"/><milestone unit="page" n="5"/><lb/>que par Meſſieurs des trois Eſtats<lb/>dudict païs: entre les mains de Meſ¬<lb/>ſire Alexandre de Bardis,</orig><reg resp="#relecture-claude">et autres Sieurs Commissaires, Présidents avec ledit Sieur auxdits États, Messieurs les députés de la Cour de Parlement de Toulouse, que par Messieurs des trois États dudit pays: entre les mains de Messire Alexandre de Bardis,</reg></seg> <seg xml:id="articlesaccordez00pari_s23"><orig>Eueſque de<lb/>ſainct Papoul, dans l'Egliſe des Cor¬<lb/>deliers de la ville de Lauaur, le dix-<lb/>ſeptieſme iour de Decembre, mil<lb/>cinq cens quatre vingtz neuf.</orig><reg resp="#relecture-claude">Évêque de saint Papoul, dans l'Église des Cordeliers de la ville de Lavaur, le dix-septième jour de Décembre, mil cinq cent quatre-vingt-neuf.</reg></seg> <seg xml:id="articlesaccordez00pari_s24"><orig>Ainſi<lb/>que plus à plain eſt ſpecifié dans le<lb/>regiſtre dudict païs.</orig><reg resp="#relecture-claude">Ainsi que plus à plein est spécifié dans le registre dudit pays.</reg></seg></p>
+        <signed>
+          <seg xml:id="articlesaccordez00pari_s25">
+            <orig><lb/>Signé,<lb/>FIEVBET.</orig>
+            <reg cert="high">Signé, FIEUBET.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesaccordez00pari_s26">
+            <orig><lb/>Extraict des Regiſtres de Parlement.</orig>
+            <reg cert="low">Extrait des Registres de Parlement.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesaccordez00pari_s27"><orig><lb/><hi rend="drop-capital">V</hi>EV la Requeſte preſentee<lb/>par le Syndic du pays de<lb/>Lãguedoc, enſemble le pro¬<lb/>cés verbal des Eſtats generaux dudict<lb/>pays, tenus à Lauaur, ceſte preſente<lb/>annee.</orig><reg resp="#relecture-claude">VU la Requête présentée par le Syndic du pays de Languedoc, ensemble le procès verbal des États généraux dudit pays, tenus à Lavaur, cette présente année.</reg></seg> <seg xml:id="articlesaccordez00pari_s28"><orig>Et les articles iurez en l'aſſem¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$13/canvas"/><milestone unit="page" n="6"/><lb/>blee deſdicts Eſtats, le dixſeptieſme<lb/>de ce mois.</orig><reg resp="#relecture-claude">Et les articles jurés en l'assemblée desdits États, le dix-septième de ce mois.</reg></seg> <seg xml:id="articlesaccordez00pari_s29"><orig>LA COVR, les Cham¬<lb/>bres aſſemblees, a ordõné &amp; ordonne<lb/>que leſdicts Articles ſeront enregi¬<lb/>ſtrez és Regiſtres d'icelle, &amp; le conte¬<lb/>nu en iceux gardé &amp; obſerué.</orig><reg resp="#relecture-claude">LA COUR, les Chambres assemblées, a ordonné et ordonne que lesdits Articles seront enregistrés ès Registres d'icelle, et le contenu en iceux gardé et observé.</reg></seg> <seg xml:id="articlesaccordez00pari_s30"><orig>Et à ces<lb/>fins toutes perſonnes de quelque<lb/>qualité &amp; condition qu'elles ſoient,<lb/>ſeront tenuës de les iurer en la forme<lb/>contenuë audict procés verbal deſ¬<lb/>dicts Eſtats.</orig><reg cert="low">Et à ces fins toutes personnes de quelque qualité et condition qu'elles soient, seront tenues de les jurer en la forme contenue audit procès verbal desdits États.</reg></seg> <seg xml:id="articlesaccordez00pari_s31"><orig>Et neantmoins que ceux<lb/>qui ſeront refuſans de faire ledict ſer¬<lb/>ment, ou qui contreuiendront à ice¬<lb/>luy: ſouſtenans de faict ou de parole<lb/>le party du Roy de Nauarre,</orig><reg cert="low">Et néanmoins que ceux qui seront refusants de faire ledit serment, ou qui contreviendront à icelui: soutenant de fait ou de parole le parti du Roi de Navarre,</reg></seg> <seg xml:id="articlesaccordez00pari_s32"><orig>au pre¬<lb/>iudice de la ſaincte Vnion des Ca¬<lb/>tholiques, ſeront punis comme re¬<lb/>belles crimineux de leſe Majeſté, &amp;<lb/>proditeurs de leur patrie &amp; Religion.</orig><reg resp="#relecture-claude">au préjudice de la sainte Union des Catholiques, seront punis comme rebelles crimineux de lèse-Majesté, et proditeurs de leur patrie et Religion.</reg></seg><seg xml:id="articlesaccordez00pari_s33"><orig><lb/>Enjoignant à tous Seneſchaux, Bail¬<lb/>lifs ou leurs Lieutenans, &amp; autres Iu¬<pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$14/canvas"/><milestone unit="page" n="7"/><lb/>ges &amp; Magiſtrats de ce reſſort, en¬<lb/>querir diligemment des contrauen¬<lb/>tions, proceder contre les coulpables<lb/>ainſi qu'il appartiendra.</orig><reg resp="#relecture-claude">Enjoignant à tous Sénéchaux, Baillis ou leurs Lieutenants, et autres Juges et Magistrats de ce ressort, enquérir diligemment des contraventions, procéder contre les coupables ainsi qu'il appartiendra.</reg></seg> <seg xml:id="articlesaccordez00pari_s34"><orig>Et aduertir la<lb/>Cour du deuoir qu'ils y auront faict.</orig><reg cert="high">Et avertir la Cour du devoir qu'ils y auront fait.</reg></seg><seg xml:id="articlesaccordez00pari_s35"><orig><lb/>Prononcé en Parlement, le vingt-<lb/>deuxieſme iour de Decembre, mil<lb/>cinq cens quatre vingts neuf.</orig><reg resp="#relecture-claude">Prononcé en Parlement, le vingt-deuxième jour de Décembre, mil cinq cent quatre-vingt-neuf.</reg></seg></p>
+        <signed>
+          <seg xml:id="articlesaccordez00pari_s36">
+            <orig><lb/>Signé,<lb/>DV TORNOER.</orig>
+            <reg cert="high">Signé, DU TORNOER.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$15/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$16/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$17/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesaccordez00pari%2Farticlesaccordez00pari_jp2.zip%2Farticlesaccordez00pari_jp2%2Farticlesaccordez00pari_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/articlesaccordez00pari$21/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

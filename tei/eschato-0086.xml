@@ -1,0 +1,335 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La Lettre du roy de Nauarre et de d'Espernon, enuoyee aux Rochelois, où sont contenus tous leurs dessains &amp; entreprises, &amp; comme elle a esté trouuée à vn heretique prins à Poitiers. Et comme elle a esté communiquée à M. le duc de Mayenne</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="36">36 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0086</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>La Lettre du roy de Nauarre et de d'Espernon, enuoyee aux Rochelois, où sont contenus tous leurs dessains &amp; entreprises, &amp; comme elle a esté trouuée à vn heretique prins à Poitiers. Et comme elle a esté communiquée à M. le duc de Mayenne</title>
+          <date when="1589">1589</date>
+          <idno type="OCLC">224444437</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Toronto</settlement>
+            <repository>University of Toronto, Thomas Fisher Rare Book Library</repository>
+            <idno type="cote">AHK-1189</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lalettreduroyden00pari</idno>
+                <idno type="ARK">ark:/13960/t9w09ws2s</idno>
+                <ref target="https://archive.org/details/lalettreduroyden00pari">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lalettreduroyden00pari/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+          <category xml:id="DigitizationArtefactZone">
+            <catDesc>élément étranger au livre, dû à la numérisation</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-17">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-17">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-17">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0086</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$1/canvas"/>
+        <note type="stamp"><stamp><lb/>Ex Libris<lb/>PROFESSOR J. S. WILL</stamp></note>
+        <note type="handwritten"><lb/>15</note>
+        <note type="handwritten"><lb/>RB 6076</note>
+        <note type="stamp"><stamp><lb/>VELUT · ARBOR · ÆVO<lb/>Library<lb/>of the<lb/>University of Toronto</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$2/canvas"/>
+        <fw type="digitisation-artefact"><lb/>Digitized by the lnternet Archive<lb/>in 2011 with funding from<lb/>University of Toronto<lb/>nttp:! www. archive orgſdetailsſlalettreduroydenOOpari</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$8/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$9/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$10/canvas"/>
+          <ab>
+            <seg xml:id="lalettreduroyden00pari_s1">
+              <orig><lb/>LA LETTRE</orig>
+              <reg cert="high">LA LETTRE</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s2">
+              <orig><lb/>DV ROY DE NAVAR¬<lb/>RE ET DE D'ESPERNON,</orig>
+              <reg cert="low">DU ROI DE NAVARRE ET DE D'ÉPERNON,</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s3">
+              <orig><lb/>enuoyee aux Rochelois, où</orig>
+              <reg cert="low">envoyée aux Rochelois, où</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s4">
+              <orig><lb/>ſont contenus tous leurs deſ¬<lb/>ſains &amp; entrepriſes, &amp; comme</orig>
+              <reg cert="low">sont contenus tous leurs desseins et entreprises, et comme</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s5">
+              <orig><lb/>elle a eſté trouuée à vn hereti¬<lb/>que prins à Poitiers.</orig>
+              <reg cert="low">elle a été trouvée à un hérétique pris à Poitiers.</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s6">
+              <orig><lb/>Et comme elle a eſté communiquée à</orig>
+              <reg cert="high">Et comme elle a été communiquée à</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s7">
+              <orig><lb/>M. le Duc de Mayenne.</orig>
+              <reg cert="high">M. le Duc de Mayenne.</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s8">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s9">
+              <orig><lb/>Chez Hubert Velu, deuant le</orig>
+              <reg cert="high">Chez Hubert Velu, devant le</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s10">
+              <orig><lb/>College de Bon cout.</orig>
+              <reg resp="#relecture-claude">Collège de Boncourt.</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s11">
+              <orig><lb/>1589.</orig>
+              <reg cert="high">1589.</reg>
+            </seg>
+            <seg xml:id="lalettreduroyden00pari_s12">
+              <orig><lb/>Auec per mißion.</orig>
+              <reg resp="#relecture-claude">Avec permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$11/canvas"/>
+        <p>
+          <seg xml:id="lalettreduroyden00pari_s13">
+            <orig><lb/><hi rend="drop-capital">C</hi>Eſte preſente Lettre a eſté<lb/>veüe &amp; leüe par Meſſieurs<lb/>de la Saincte Vnion.<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$12/canvas"/><milestone unit="page" n="3"/></orig>
+            <reg cert="low">Cette présente Lettre a été vue et lue par Messieurs de la Sainte Union.</reg>
+          </seg>
+        </p>
+      </div></div>
+      <div>
+        <head>
+          <seg xml:id="lalettreduroyden00pari_s14">
+            <orig><lb/>LA LETTRE DV ROY<lb/>de Nauarre &amp; de d'Eſpernon, en¬<lb/>uoyée aux Rochelois, ou eſt contenu<lb/>toutes leurs entreprinſes, &amp; comme<lb/>elle a eſté trouuée à vn heretique<lb/>prins à Poitiers.</orig>
+            <reg resp="#relecture-claude">LA LETTRE DU ROI de Navarre et de d'Épernon, envoyée aux Rochelois, où est contenu toutes leurs entreprises, et comme elle a été trouvée à un hérétique pris à Poitiers.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lalettreduroyden00pari_s15"><orig><lb/><hi rend="drop-capital">H</hi>ENRY de Bour¬<lb/>bon ſ'eſtant reti¬<lb/>ré auec ſon armee<lb/>és enuirons de la<lb/>ville de Rouen, ta¬<lb/>chãt à la ſurpren¬<lb/>dre, &amp; en cõtinuant ſe rendre mai¬<lb/>ſtre &amp; poſſeſſeur de la Normandie,</orig><reg resp="#relecture-claude">HENRI de Bourbon s'étant retiré avec son armée ès environs de la ville de Rouen, tâchant à la surprendre, et en continuant se rendre maître et possesseur de la Normandie,</reg></seg><seg xml:id="lalettreduroyden00pari_s16"><orig><lb/>&amp; apres de toute la France, ayant<lb/>conuoqué en ſon conſeil les plus<lb/>grans &amp; redoutez de ſon camp he¬<lb/>retique, il leur communique ſes af¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$13/canvas"/><milestone unit="page" n="4"/><lb/>faires de plus grande importance,</orig><reg resp="#relecture-claude">et après de toute la France, ayant convoqué en son conseil les plus grands et redoutés de son camp hérétique, il leur communique ses affaires de plus grande importance,</reg></seg><seg xml:id="lalettreduroyden00pari_s17"><orig><lb/>nommément les moyens deſquels<lb/>il pretẽdoit vſer pour abolir &amp; ex¬<lb/>tirper la ſaincte Religion Catholi¬<lb/>que, Apoſtolique &amp; Romaine, &amp;<lb/>ſe reſoult par deliberation de con¬<lb/>ſeil,</orig><reg resp="#relecture-claude">nommément les moyens desquels il prétendait user pour abolir et extirper la sainte Religion Catholique, Apostolique et Romaine, et se résout par délibération de conseil,</reg></seg> <seg xml:id="lalettreduroyden00pari_s18"><orig>d'enuoyer lettres par toutes les<lb/>villes de ce Royaume, principale¬<lb/>ment en celles qui tiennẽt ſon par¬<lb/>ty, &amp; aux autres, où il a des hõmes<lb/>de ſa religion,</orig><reg cert="high">d'envoyer lettres par toutes les villes de ce Royaume, principalement en celles qui tiennent son parti, et aux autres, où il a des hommes de sa religion,</reg></seg> <seg xml:id="lalettreduroyden00pari_s19"><orig>ou qui ſous vne peau<lb/>hipocrite &amp; vn faux maſque, deſi¬<lb/>rẽt luy faire poſceder le ſceptre de<lb/>ce Royaume de France, affin qu'ils<lb/>mettent toute peine &amp; diligence à<lb/>luy gaigner des hommes,</orig><reg resp="#relecture-claude">ou qui sous une peau hypocrite et un faux masque, désirent lui faire posséder le sceptre de ce Royaume de France, afin qu'ils mettent toute peine et diligence à lui gagner des hommes,</reg></seg> <seg xml:id="lalettreduroyden00pari_s20"><orig>à eſpion¬<lb/>ner ce que font les Catholiques, &amp;<lb/>à regarder attentiuemẽt comment<lb/>il pourra iouer finemẽt ſa tragedie<lb/>à noſtre dam &amp; perte, &amp; tyrãniſer<lb/>l'Egliſe de Ieſus Chriſt.</orig><reg resp="#relecture-claude">à espionner ce que font les Catholiques, et à regarder attentivement comment il pourra jouer finement sa tragédie à notre dam et perte, et tyranniser l'Église de Jésus Christ.</reg></seg> <seg xml:id="lalettreduroyden00pari_s21"><orig>Ceſte cho¬<lb/>ſe arreſtee entr'eux, il met poſtes &amp;<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$14/canvas"/><milestone unit="page" n="5"/><lb/>eſpiõs en païs: &amp; entre autres lieux,<lb/>ſçachant que la Rochelle eſtoit ſa<lb/>principalle retraitte, &amp; le fort de<lb/>ſon refuge,</orig><reg resp="#relecture-claude">Cette chose arrêtée entre eux, il met postes et espions en pays: et entre autres lieux, sachant que La Rochelle était sa principale retraite, et le fort de son refuge,</reg></seg> <seg xml:id="lalettreduroyden00pari_s22"><orig>&amp; que les Rochelois le<lb/>tenoiẽt depuis la mort de ſon beau<lb/>frere pour Roy de Frãce, &amp; auoiẽt<lb/>toute leur eſperance en luy, pour<lb/>les entretenir touſiours en telle ami<lb break="no"/>tié,</orig><reg resp="#relecture-claude">et que les Rochelois le tenaient depuis la mort de son beau-frère pour Roi de France, et avaient toute leur espérance en lui, pour les entretenir toujours en telle amitié,</reg></seg> <seg xml:id="lalettreduroyden00pari_s23"><orig>leur fait eſcrire vne miſſiue, par<lb/>laquelle il leur mãde ſa volonté, &amp;<lb/>les aduertit de ce qu'ils ont affaire<lb/>contre les Catholiques, en la ſorte<lb/>que pourrez veoir par la lecture de<lb/>ladicte miſſiue,</orig><reg resp="#relecture-claude">leur fait écrire une missive, par laquelle il leur mande sa volonté, et les avertit de ce qu'ils ont à faire contre les Catholiques, en la sorte que pourrez voir par la lecture de ladite missive,</reg></seg> <seg xml:id="lalettreduroyden00pari_s24"><orig>de laquelle la te¬<lb/>neur enſuit.</orig><reg cert="high">de laquelle la teneur ensuit.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lalettreduroyden00pari_s25">
+            <orig><lb/>Subſcreption.</orig>
+            <reg resp="#relecture-claude">Subscription.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lalettreduroyden00pari_s26">
+            <orig><lb/>A nos amez &amp; feaux les habitans<lb/>de la Rochelle.</orig>
+            <reg resp="#relecture-claude">À nos amés et féaux les habitants de La Rochelle.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lalettreduroyden00pari_s27">
+            <orig><lb/>Contenu de la Lettre.</orig>
+            <reg cert="high">Contenu de la Lettre.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lalettreduroyden00pari_s28"><orig><lb/><hi rend="drop-capital">N</hi>Os feaux, ce n'eſt d'apreſent<lb/>que ie congnois le zelle que<lb/>vous auez à l'Egliſe des fidelles, &amp;<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$15/canvas"/><milestone unit="page" n="6"/><lb/>le bon vouloir que me portez, me<lb/>ayant ſubuenu de vos moyens,</orig><reg resp="#relecture-claude">Nos féaux, ce n'est d'à présent que je connais le zèle que vous avez à l'Église des fidèles, et le bon vouloir que me portez, me ayant subvenu de vos moyens,</reg></seg> <seg xml:id="lalettreduroyden00pari_s29"><orig>aux<lb/>plus vrgentes &amp; precipitantes af¬<lb/>faires de la preſente guerre, occa¬<lb/>ſion que i'ay tenu touſiours &amp; tien¬<lb/>dray conte de la conſeruation de<lb/>voſtre liberté &amp; de vos vies,</orig><reg resp="#relecture-claude">aux plus urgentes et précipitantes affaires de la présente guerre, occasion que j'ai tenu toujours et tiendrai compte de la conservation de votre liberté et de vos vies,</reg></seg> <seg xml:id="lalettreduroyden00pari_s30"><orig>&amp; par<lb/>meſme moyen, vous feray partici¬<lb/>per d'heure à autre de ce qui ſe fera<lb/>par deça, &amp; par tous les lieux où ie<lb/>m'achemineray, pour extirper la<lb/>loy Papiſtique &amp; Romaine,</orig><reg cert="low">et par même moyen, vous ferai participer d'heure à autre de ce qui se fera par deçà, et par tous les lieux où je m'acheminerai, pour extirper la loi Papistique et Romaine,</reg></seg> <seg xml:id="lalettreduroyden00pari_s31"><orig>cõme<lb/>i'ay deſia bien commencé.</orig><reg cert="high">comme j'ai déjà bien commencé.</reg></seg> <seg xml:id="lalettreduroyden00pari_s32"><orig>Ie ſuis<lb/>fort aiſe de ce que m'auez mandé<lb/>auoir découuert du reuoltement<lb/>d'aucũs des voſtres, qui ſe vouloiẽt<lb/>démentir de leur foy, &amp; nous eſtre<lb/>cõtraires par menees &amp; pratiques,</orig><reg resp="#relecture-claude">Je suis fort aise de ce que m'avez mandé avoir découvert du révoltement d'aucuns des vôtres, qui se voulaient démentir de leur foi, et nous être contraires par menées et pratiques,</reg></seg><seg xml:id="lalettreduroyden00pari_s33"><orig><lb/>&amp; treuue fort bõ de ce que les auez<lb/>fait reſtraindre, ne faillez à tirer<lb/>d'eux les auteurs de la cóſpiration<lb/>par belles promeſſes, puis ſçachant<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$16/canvas"/><milestone unit="page" n="7"/><lb/>leur ſecret,</orig><reg resp="#relecture-claude">et trouve fort bon de ce que les avez fait restreindre, ne faillez à tirer d'eux les auteurs de la conspiration par belles promesses, puis sachant leur secret,</reg></seg> <seg xml:id="lalettreduroyden00pari_s34"><orig>vous en ferez ce que ver<lb break="no"/>rez eſtre bon à faire.</orig><reg resp="#relecture-claude">vous en ferez ce que verrez être bon à faire.</reg></seg> <seg xml:id="lalettreduroyden00pari_s35"><orig>I'ay bonne eſ¬<lb/>perance de me rendre poſſeſſeur de<lb/>Normandie, nonobſtãt les empeſ¬<lb/>chemẽs de nos ennemis, qui ſe veu¬<lb/>lent oppoſer à mes deſſains.</orig><reg resp="#relecture-claude">J'ai bonne espérance de me rendre possesseur de Normandie, nonobstant les empêchements de nos ennemis, qui se veulent opposer à mes desseins.</reg></seg> <seg xml:id="lalettreduroyden00pari_s36"><orig>I'ay<lb/>touſiours cinquãte eſpions en cam¬<lb/>pagne, qui ne font qu'alleiner les<lb/>pratiques de nos contrediſans: &amp; ſi<lb/>ay tant fait par le moyen de quel¬<lb/>ques vns de nos cõfederez,</orig><reg resp="#relecture-claude">J'ai toujours cinquante espions en campagne, qui ne font qu'alleiner les pratiques de nos contredisants: et si ai tant fait par le moyen de quelques uns de nos confédérés,</reg></seg> <seg xml:id="lalettreduroyden00pari_s37"><orig>que plu¬<lb/>ſieurs faignans tenir le party con¬<lb/>traire, nous ont dõné leur cœur, &amp;<lb/>ne demandent qu'à nous rendre<lb/>maiſtres d'aucunes places, quãd on<lb/>ne ſe doutera point d'eux.</orig><reg resp="#relecture-claude">que plusieurs feignant tenir le parti contraire, nous ont donné leur cœur, et ne demandent qu'à nous rendre maîtres d'aucunes places, quand on ne se doutera point d'eux.</reg></seg> <seg xml:id="lalettreduroyden00pari_s38"><orig>Ie feray<lb/>touſiours teſte à l'ennemy: mais ie<lb/>ſuis foible d'infanterie, quant à ma<lb/>cauallerie elle eſt en bon nombre,<lb/>neãtmoins ie crains d'eſtre enuirõ¬<lb/>né des ennemis, qui ſe renforcẽt de<lb/>iour à autre.</orig><reg cert="high">Je ferai toujours tête à l'ennemi: mais je suis faible d'infanterie, quant à ma cavalerie elle est en bon nombre, néanmoins je crains d'être environné des ennemis, qui se renforcent de jour à autre.</reg></seg> <seg xml:id="lalettreduroyden00pari_s39"><orig>Si ie pouuois gaigner<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$17/canvas"/><milestone unit="page" n="8"/><lb/>la Picardie, ie ferois bien mes affai¬<lb/>res.</orig><reg cert="high">Si je pouvais gagner la Picardie, je ferais bien mes affaires.</reg></seg> <seg xml:id="lalettreduroyden00pari_s40"><orig>Ceux de Dieppe ſont à ma de¬<lb/>uotion, mais ie doute qu'au beſoin<lb/>ils ne me faillent, pourautant qu'ils<lb/>ont peur que ie face entrer l'An¬<lb/>glois en leurs cartiers, ce que ie vou<lb break="no"/>drois bien auoir fait.</orig><reg resp="#relecture-claude">Ceux de Dieppe sont à ma dévotion, mais je doute qu'au besoin ils ne me faillent, pour autant qu'ils ont peur que je fasse entrer l'Anglais en leurs quartiers, ce que je voudrais bien avoir fait.</reg></seg> <seg xml:id="lalettreduroyden00pari_s41"><orig>Toutesfois ſi<lb/>ce n'eſt par ce coſté ce ſera par au¬<lb/>tre lieu duquel on ne ſe doute, où<lb/>Monſieur le Duc d'Eſpernon tien<lb break="no"/>dra la main ſecrettement, y faiſant<lb/>tel deuoir, que nos affaires iront de<lb/>biẽ en mieux.</orig><reg resp="#relecture-claude">Toutefois si ce n'est par ce côté ce sera par autre lieu duquel on ne se doute, où Monsieur le Duc d'Épernon tiendra la main secrètement, y faisant tel devoir, que nos affaires iront de bien en mieux.</reg></seg> <seg xml:id="lalettreduroyden00pari_s42"><orig>I'ay receu lettres du¬<lb/>dit Sieur d'Eſpernon, de ce qu'il a<lb/>fait contre les Papiſtes de Blois &amp;<lb/>Tours, &amp; comme il les a chapitrez,<lb/>&amp; l'ordre qu'il a mis aux priſon¬<lb/>niers captiuez du temps des Eſtats,<lb/>que la Chatre eſperoit enleuer.</orig><reg resp="#relecture-claude">J'ai reçu lettres dudit Sieur d'Épernon, de ce qu'il a fait contre les Papistes de Blois et Tours, et comme il les a chapitrés, et l'ordre qu'il a mis aux prisonniers captivés du temps des États, que la Châtre espérait enlever.</reg></seg> <seg xml:id="lalettreduroyden00pari_s43"><orig>Les<lb/>Pariſiens ne iouyront pas de leur<lb/>Roy comme ils penſoient, car ie les<lb/>ay deuãcez, &amp; fait ſi bien qu'à pei¬<fw type="quiremarks"><lb/>ne</fw><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$18/canvas"/><milestone unit="page" n="9"/><lb/>ne ſe pourra il ſans noſtre licence<lb/>acheminer vers eux.</orig><reg cert="low">Les Parisiens ne jouiront pas de leur Roi comme ils pensaient, car je les ai devancés, et fait si bien qu'à peine se pourra il sans notre licence acheminer vers eux.</reg></seg> <seg xml:id="lalettreduroyden00pari_s44"><orig>I'atten lettres<lb/>d'Angleterre, &amp; finãces, dõt m'ay¬<lb/>de la Royne, pour la ſolde de no¬<lb/>ſtre camp.</orig><reg resp="#relecture-claude">J'attends lettres d'Angleterre, et finances, dont m'aide la Reine, pour la solde de notre camp.</reg></seg> <seg xml:id="lalettreduroyden00pari_s45"><orig>I'eſpere auſſi auoir de<lb/>bref lettres d'Allemagne, &amp; autres<lb/>lettres de la part du Sieur d Eſper¬<lb/>non pour choſe de cõſequẽce, que<lb/>ie ne declareray qu'apres le coup<lb/>dõné.</orig><reg cert="low">J'espère aussi avoir de bref lettres d'Allemagne, et autres lettres de la part du Sieur d'Épernon pour chose de conséquence, que je ne déclarerai qu'après le coup donné.</reg></seg> <seg xml:id="lalettreduroyden00pari_s46"><orig>Et cela fait, ie vous feray par¬<lb/>ticiper de nos nouuelles.</orig><reg cert="high">Et cela fait, je vous ferai participer de nos nouvelles.</reg></seg> <seg xml:id="lalettreduroyden00pari_s47"><orig>Cependãt<lb/>tenez vous ſur vos gardes, &amp; me<lb/>mandez ſouuẽt ce qu'aurez fait.</orig><reg cert="low">Cependant tenez vous sur vos gardes, et me mandez souvent ce qu'aurez fait.</reg></seg> <seg xml:id="lalettreduroyden00pari_s48"><orig>Et<lb/>au bas eſt eſcrit.</orig><reg cert="high">Et au bas est écrit.</reg></seg> <seg xml:id="lalettreduroyden00pari_s49"><orig>De l'armee des fidel¬<lb/>les, ce ſeptieſme iour de Septembre mil<lb/>cinq cens quatre vingts neuf.</orig><reg resp="#relecture-claude">De l'armée des fidèles, ce septième jour de Septembre mil cinq cent quatre-vingt-neuf.</reg></seg></p>
+        <signed>
+          <seg xml:id="lalettreduroyden00pari_s50">
+            <orig><lb/>Signees<lb/>Henry.</orig>
+            <reg resp="#relecture-claude">Signées Henri.</reg>
+          </seg>
+        </signed>
+        </div><div><p><seg xml:id="lalettreduroyden00pari_s51"><orig><lb/>VOILA en ſomme ce que con¬<lb/>tiẽt ceſte belle miſſiue enuoyee de<lb/>la part du Nauarrois auſdits Ro¬<lb/>chelois.</orig><reg resp="#relecture-claude">VOILÀ en somme ce que contient cette belle missive envoyée de la part du Navarrois auxdits Rochelois.</reg></seg> <seg xml:id="lalettreduroyden00pari_s52"><orig>Eſtant donc icelle baillee à<lb/>vn huguenot bien ſeur &amp; fidelle à<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$19/canvas"/><milestone unit="page" n="10"/><lb/>ſon maiſtre, qui ſçauoit les détroits<lb/>&amp; paſſages, &amp; qui eſtoit habitué à<lb/>Poictiers: ce pauure huguenot ſe<lb/>charge de la faire tenir aux Sei¬<lb/>gneurs du lieu,</orig><reg resp="#relecture-claude">Étant donc icelle baillée à un huguenot bien sûr et fidèle à son maître, qui savait les détroits et passages, et qui était habitué à Poitiers: ce pauvre huguenot se charge de la faire tenir aux Seigneurs du lieu,</reg></seg> <seg xml:id="lalettreduroyden00pari_s53"><orig>comme à ceux deſ¬<lb/>quels il auoit fort bonne cognoiſ¬<lb/>ſance, &amp; le plus diligemment qu'il<lb/>peut s'achemine vers eux.</orig><reg cert="high">comme à ceux desquels il avait fort bonne connaissance, et le plus diligemment qu'il peut s'achemine vers eux.</reg></seg> <seg xml:id="lalettreduroyden00pari_s54"><orig>Quand<lb/>ce pauure diable fut aux portes de<lb/>Poictiers, par lequel lieu il auoit<lb/>voulu prendre ſon chemin, il eſt ar¬<lb/>reſté des capitaines catholiques, &amp;<lb/>interrogé où il alloit,</orig><reg resp="#relecture-claude">Quand ce pauvre diable fut aux portes de Poitiers, par lequel lieu il avait voulu prendre son chemin, il est arrêté des capitaines catholiques, et interrogé où il allait,</reg></seg> <seg xml:id="lalettreduroyden00pari_s55"><orig>&amp; s'il portoit<lb/>point de lettres qui fuſſent preiudi<lb break="no"/>ciables, le mignon effrontément<lb/>reſpond, qu'il venoit de Paris, &amp;<lb/>auoit long temps ſeiourné auec les<lb/>Catholiques dudit lieu,</orig><reg resp="#relecture-claude">et s'il portait point de lettres qui fussent préjudiciables, le mignon effrontément répond, qu'il venait de Paris, et avait longtemps séjourné avec les Catholiques dudit lieu,</reg></seg> <seg xml:id="lalettreduroyden00pari_s56"><orig>tãt à cauſe<lb/>de ſes affaires, que pource qu'il ne<lb/>s'eſtoit oſé mettre en chemin à l'oc<lb break="no"/>caſion des grãdes compagnies qui<lb/>eſtoient ſur les champs, deſtrouſ¬<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$20/canvas"/><milestone unit="page" n="11"/><lb/>ſant &amp; captiuant tous ceux qu'ils<lb/>trouuoient: au reſte,</orig><reg resp="#relecture-claude">tant à cause de ses affaires, que pource qu'il ne s'était osé mettre en chemin à l'occasion des grandes compagnies qui étaient sur les champs, détroussant et captivant tous ceux qu'ils trouvaient: au reste,</reg></seg> <seg xml:id="lalettreduroyden00pari_s57"><orig>qu'il s'en reue¬<lb/>noit a Poictiers pour y ſeiourner<lb/>comme deuant, &amp; n'auoit nulles<lb/>lettres.</orig><reg resp="#relecture-claude">qu'il s'en revenait à Poitiers pour y séjourner comme devant, et n'avait nulles lettres.</reg></seg> <seg xml:id="lalettreduroyden00pari_s58"><orig>De fortune, eſtoit vn mar¬<lb/>chant honneſte homme à ladicte<lb/>porte, qui dés long temps cognoiſ¬<lb/>ſoit les menees &amp; pratiques du ſu¬<lb/>pliant, &amp; ſçauoit qu'il auoit touſ¬<lb/>iours eſté vray huguenot &amp; eſpiõ,</orig><reg resp="#relecture-claude">De fortune, était un marchant honnête homme à ladite porte, qui dès longtemps connaissait les menées et pratiques du suppliant, et savait qu'il avait toujours été vrai huguenot et espion,</reg></seg><seg xml:id="lalettreduroyden00pari_s59"><orig><lb/>au moyen dequoy il prit le gallant<lb/>par le collet, &amp; luy ayant fait faire<lb/>trois ou quatre tours, s'eſcria, Meſ¬<lb/>ſieurs, ne vous amuſez aux parolles<lb/>trompeuſes de ce mignon,</orig><reg cert="low">au moyen de quoi il prit le galant par le collet, et lui ayant fait faire trois ou quatre tours, s'écria, Messieurs, ne vous amusez aux paroles trompeuses de ce mignon,</reg></seg> <seg xml:id="lalettreduroyden00pari_s60"><orig>car c'eſt<lb/>vn huguenot, &amp; vient du camp du<lb/>Roy de Nauarre, aſſurez vous qu'il<lb/>a quelques lettres.</orig><reg cert="high">car c'est un huguenot, et vient du camp du Roi de Navarre, assurez vous qu'il a quelques lettres.</reg></seg> <seg xml:id="lalettreduroyden00pari_s61"><orig>Et luy de le nier,<lb/>toutesfois à la pluralité des voix ce<lb/>huguenot eſt fouillé, &amp; dans le re¬<lb/>ply &amp; bordure de ſes chauſſes ceſte<lb/>lettre Nauarroiſe eſt trouuee,</orig><reg cert="high">Et lui de le nier, toutefois à la pluralité des voix ce huguenot est fouillé, et dans le repli et bordure de ses chausses cette lettre Navarroise est trouvée,</reg></seg> <seg xml:id="lalettreduroyden00pari_s62"><orig>qui<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$21/canvas"/><milestone unit="page" n="12"/><lb/>fut bien peneux &amp; eſtonné, ie vous<lb/>le laiſſe à penſer: à l'inſtant le hu¬<lb/>guenot eſt conſtitué priſonnier, &amp;<lb/>luy ayant preſenté la queſtion,</orig><reg resp="#relecture-claude">qui fut bien peneux et étonné, je vous le laisse à penser: à l'instant le huguenot est constitué prisonnier, et lui ayant présenté la question,</reg></seg> <seg xml:id="lalettreduroyden00pari_s63"><orig>il<lb/>confeſſe toute la debte, &amp; autres<lb/>choſes qu'il auoit à dire de bouche<lb/>à pluſieurs trahiſtres couuerts, du<lb/>party du Biarnois: de façon que<lb/>lon fiſt auſſi toſt vne recerche par<lb/>la ville &amp; par les maiſons: &amp; apres<lb/>que ladite miſſiue eut eſté veue par<lb/>les chefs de la Iuſtice pour en don¬<lb/>ner leur aduis,</orig><reg resp="#relecture-claude">il confesse toute la dette, et autres choses qu'il avait à dire de bouche à plusieurs traîtres couverts, du parti du Béarnais: de façon que l'on fit aussitôt une recherche par la ville et par les maisons: et après que ladite missive eut été vue par les chefs de la Justice pour en donner leur avis,</reg></seg> <seg xml:id="lalettreduroyden00pari_s64"><orig>elle eſt enuoyee à<lb/>Monſeigneur le Duc de Mayenne,<lb/>pour luy faire cognoiſtre les prati¬<lb/>ques ordinaires de ſes ennemis &amp;<lb/>des noſtres: toutesfois ledit Sieur<lb/>Duc ne c'eſt beaucoup ſoucié de<lb/>telles menees,</orig><reg resp="#relecture-claude">elle est envoyée à Monseigneur le Duc de Mayenne, pour lui faire connaître les pratiques ordinaires de ses ennemis et des nôtres: toutefois ledit Sieur Duc ne s'est beaucoup soucié de telles menées,</reg></seg> <seg xml:id="lalettreduroyden00pari_s65"><orig>ſçachant bien les<lb/>moyens, cõme auec l'ayde de Dieu<lb/>il doit chauſſer l'eſperon aux here¬<lb/>tiques, &amp; empeſcher la deſcente de<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$22/canvas"/><milestone unit="page" n="13"/><lb/>leur ſecours.</orig><reg cert="low">sachant bien les moyens, comme avec l'aide de Dieu il doit chausser l'éperon aux hérétiques, et empêcher la descente de leur secours.</reg></seg> <seg xml:id="lalettreduroyden00pari_s66"><orig>Cependant nous de¬<lb/>uons de noſtre part mõſtrer le zele<lb/>que nous auons à la ſaincte foy Ca¬<lb/>tholique, &amp; aduis des inuaſions &amp;<lb/>ſubtiles entrepriſes de nos ennemis<lb/>eſtre touſiours aux aguets,</orig><reg resp="#relecture-claude">Cependant nous devons de notre part montrer le zèle que nous avons à la sainte foi Catholique, et avis des invasions et subtiles entreprises de nos ennemis être toujours aux aguets,</reg></seg> <seg xml:id="lalettreduroyden00pari_s67"><orig>&amp; ne noꝰ<lb/>fier qu'à gens, deſquels la fidelité &amp;<lb/>preudhommie eſt cognue de lon¬<lb/>gue main, afin de ne tõber aux lacs<lb/>que lon nous prepare de iour à au¬<lb/>tre.</orig><reg resp="#relecture-claude">et ne nous fier qu'à gens, desquels la fidélité et prud'homie est connue de longue main, afin de ne tomber aux lacs que l'on nous prépare de jour à autre.</reg></seg> <seg xml:id="lalettreduroyden00pari_s68"><orig>Car il y a tant d'hommes ſuſ¬<lb/>pects, tant de trahiſtres couuerts,<lb/>tant d'heretiques maſquez, &amp; tant<lb/>d'hõmes aiſez à eſtre gaignez par<lb/>argent, que tel nõbre des meſchãs<lb/>excede celuy des gens de bien,</orig><reg cert="low">Car il y a tant d'hommes suspects, tant de traîtres couverts, tant d'hérétiques masqués, et tant d'hommes aisés à être gagnés par argent, que tel nombre des méchants excède celui des gens de bien,</reg></seg> <seg xml:id="lalettreduroyden00pari_s69"><orig>les<lb/>exemples ſont patens, &amp; veoit on<lb/>beaucoup de telles gens aux villes<lb/>de Frãce, &amp; meſmes en l'armee, ou<lb/>tel faindra eſtre de la part des Ca¬<lb/>tholiques,</orig><reg resp="#relecture-claude">les exemples sont patents, et voit on beaucoup de telles gens aux villes de France, et mêmes en l'armée, où tel feindra être de la part des Catholiques,</reg></seg> <seg xml:id="lalettreduroyden00pari_s70"><orig>&amp; vouloir viure &amp; mou¬<lb/>rir pour la loy Apoſtolique &amp; Ro¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$23/canvas"/><milestone unit="page" n="14"/><lb/>maine, qui auſſi toſt que ſoubs telle<lb/>proteſtatiõ on luy aura baillé quel¬<lb/>que forte place à garder,</orig><reg resp="#relecture-claude">et vouloir vivre et mourir pour la loi Apostolique et Romaine, qui aussitôt que sous telle protestation on lui aura baillé quelque forte place à garder,</reg></seg> <seg xml:id="lalettreduroyden00pari_s71"><orig>auec hõ¬<lb/>mes, argent &amp; munitions, tournera<lb/>viſage, &amp; pour quelque preſent &amp;<lb/>don de l'ennemy, il luy liurera le<lb/>lieu &amp; ſe mettra de ſon party: cela<lb/>ſe peut aſſez verifier par celuy qui<lb/>tenoit le fort de Meulan,</orig><reg resp="#relecture-claude">avec hommes, argent et munitions, tournera visage, et pour quelque présent et don de l'ennemi, il lui livrera le lieu et se mettra de son parti: cela se peut assez vérifier par celui qui tenait le fort de Meulan,</reg></seg> <seg xml:id="lalettreduroyden00pari_s72"><orig>&amp; au pre¬<lb/>cedẽt, par le Capitaine la Mothe,<lb/>lequel faignoit eſtre diſgracié de<lb/>Henry de Vallois, &amp; faiſoit (cõme<lb/>lon dit ordinairement) le fin, pour<lb/>iouer les deux: ce qu'il a cuidé exe¬<lb/>cuter à noſtre detrimẽt,</orig><reg resp="#relecture-claude">et au précédent, par le Capitaine la Mothe, lequel feignait être disgracié de Henri de Valois, et faisait (comme l'on dit ordinairement) le fin, pour jouer les deux: ce qu'il a cuidé exécuter à notre détriment,</reg></seg> <seg xml:id="lalettreduroyden00pari_s73"><orig>&amp; à la rui¬<lb/>ne des habitans de Corbeil qui de¬<lb/>couurirẽt ſa trahiſon, qui euſt eſté<lb/>punie aigremẽt, s'il ne ſe fuſt ſauué<lb/>par vne feneſtre, s'eſtant acquis vn<lb/>deshõneur perpetuel,</orig><reg resp="#relecture-claude">et à la ruine des habitants de Corbeil qui découvrirent sa trahison, qui eût été punie aigrement, s'il ne se fût sauvé par une fenêtre, s'étant acquis un déshonneur perpétuel,</reg></seg> <seg xml:id="lalettreduroyden00pari_s74"><orig>&amp; vn renom<lb/>de trahiſtre: qui nous aprẽdra à ne<lb/>nous fier doreſenauãt ſi legeremẽt<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$24/canvas"/><milestone unit="page" n="15"/><lb/>à ſes ſemblables, &amp; à ceux qui le<lb/>voudront imiter, pour par leurs ru¬<lb/>ſes &amp; ſubtilitez noꝰ mettre és mains<lb/>de l'ennemy,</orig><reg resp="#relecture-claude">et un renom de traître: qui nous apprendra à ne nous fier dorénavant si légèrement à ses semblables, et à ceux qui le voudront imiter, pour par leurs ruses et subtilités nous mettre ès mains de l'ennemi,</reg></seg> <seg xml:id="lalettreduroyden00pari_s75"><orig>comme fit iadis aux<lb/>Gabins Sextus Tarquinius, car ce<lb/>Prince cauteleux, depité de ce qu'i¬<lb/>ceux Gabins ne pouuoient eſtre<lb/>ſurmontez par Tarquin l'orgueil¬<lb/>leux ſon pere,</orig><reg resp="#relecture-claude">comme fit jadis aux Gabins Sextus Tarquinius, car ce Prince cauteleux, dépité de ce qu'iceux Gabins ne pouvaient être surmontés par Tarquin l'orgueilleux son père,</reg></seg> <seg xml:id="lalettreduroyden00pari_s76"><orig>&amp; que leur ville ne<lb/>pouuoit eſtre priſe &amp; adiointe à<lb/>l'Empire Romain par les armes, ſe<lb/>tranſporte par deuers leſdits Ga¬<lb/>bins, &amp; leur donne à entendre qu'il<lb/>fuioit l'inhumanité de ſon pere,</orig><reg resp="#relecture-claude">et que leur ville ne pouvait être prise et adjointe à l'Empire Romain par les armes, se transporte par devers lesdits Gabins, et leur donne à entendre qu'il fuyait l'inhumanité de son père,</reg></seg> <seg xml:id="lalettreduroyden00pari_s77"><orig>&amp;<lb/>leur ayant diſcouru les afflictions<lb/>qu'il auoit endurees volõtairemẽt,<lb/>trouua moyẽ petit à petit, par dou¬<lb/>ces faintiſes, d'auoir la bõne grace<lb/>d'vn chacun,</orig><reg resp="#relecture-claude">et leur ayant discouru les afflictions qu'il avait endurées volontairement, trouva moyen petit à petit, par douces feintises, d'avoir la bonne grâce d'un chacun,</reg></seg> <seg xml:id="lalettreduroyden00pari_s78"><orig>en ſorte qu'il paruint<lb/>à auoir le gouuernement de tout.</orig><reg cert="high">en sorte qu'il parvint à avoir le gouvernement de tout.</reg></seg><seg xml:id="lalettreduroyden00pari_s79"><orig><lb/>Lors enuoya vn ſien familier à ſon<lb/>pere, pour luy faire entendre cõme<pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$25/canvas"/><milestone unit="page" n="16"/><lb/>les Gabins eſtoient en ſa puiſſance<lb/>&amp; qu'il vouloit qu'il en ſiſt.</orig><reg resp="#relecture-claude">Lors envoya un sien familier à son père, pour lui faire entendre comme les Gabins étaient en sa puissance et qu'il voulait qu'il en fît.</reg></seg> <seg xml:id="lalettreduroyden00pari_s80"><orig>De ce¬<lb/>ſte franduleuſe inuẽtion, Tarquin<lb/>l'orgueilleux recreé &amp; reſiouy, ne<lb/>ſe fiant toutesfois du tout au meſ¬<lb/>ſager, ne donna aucune reſponſe,<lb/>ains le mena en ſon iardin, &amp; auec<lb/>vn baſton rõpit les teſtes aux plus<lb/>grans &amp; plus hauts pauots qui fuſ¬<lb/>ſent en iceluy.</orig><reg resp="#relecture-claude">De cette frauduleuse invention, Tarquin l'orgueilleux récréé et réjoui, ne se fiant toutefois du tout au messager, ne donna aucune réponse, ains le mena en son jardin, et avec un bâton rompit les têtes aux plus grands et plus hauts pavots qui fussent en icelui.</reg></seg> <seg xml:id="lalettreduroyden00pari_s81"><orig>Quand le meſſager<lb/>fut retourné, luy recita tout ainſi<lb/>qu'il auoit veu: à quoy le ieune Prin<lb break="no"/>ce iugea incõtinẽt de la volõté de<lb/>ſon pere, qui eſtoit,</orig><reg resp="#relecture-claude">Quand le messager fut retourné, lui récita tout ainsi qu'il avait vu: à quoi le jeune Prince jugea incontinent de la volonté de son père, qui était,</reg></seg> <seg xml:id="lalettreduroyden00pari_s82"><orig>qu'il enuoyaſt<lb/>en exil, ou qu'il fit mourir les plus<lb/>grãs d'entre les Gabiẽs: ce qu'il fiſt,<lb/>&amp; liura la ville, &amp; les ſoldats qui la<lb/>deffendoient, quaſi tous liez &amp; en¬<lb/>chainez.</orig><reg resp="#relecture-claude">qu'il envoyât en exil, ou qu'il fît mourir les plus grands d'entre les Gabiens: ce qu'il fit, et livra la ville, et les soldats qui la défendaient, quasi tous liés et enchaînés.</reg></seg> <seg xml:id="lalettreduroyden00pari_s83"><orig>Parquoy, Meſſieurs, nous<lb/>y deuons prẽdre garde, &amp; à l'exem¬<lb/>ple d'autruy, nous nous ferons ſa¬<lb/>ges.</orig><reg cert="high">Par quoi, Messieurs, nous y devons prendre garde, et à l'exemple d'autrui, nous nous ferons sages.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="lalettreduroyden00pari_s84">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lalettreduroyden00pari%2Flalettreduroyden00pari_jp2.zip%2Flalettreduroyden00pari_jp2%2Flalettreduroyden00pari_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/lalettreduroyden00pari$35/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

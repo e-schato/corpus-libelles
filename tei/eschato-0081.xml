@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discovrs de ce qvi s'est faict et passe en la ville d'Orleans,</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="44">44 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0081</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discovrs de ce qvi s'est faict et passe en la ville d'Orleans,</title>
+          <date when="1589">1589</date>
+          <extent>14 p. 16 cm.</extent>
+          <idno type="OCLC">59668884</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589d</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discovrsdece00unse</idno>
+                <idno type="ARK">ark:/13960/t0ht81r8w</idno>
+                <ref target="https://archive.org/details/discovrsdece00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discovrsdece00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0081</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$6/canvas"/>
+        <note type="handwritten"><lb/>169</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="discovrsdece00unse_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg resp="#relecture-claude">DISCOURS</reg>
+            </seg>
+            <seg xml:id="discovrsdece00unse_s2">
+              <orig><lb/>DE CE QVI S'EST</orig>
+              <reg cert="high">DE CE QUI S'EST</reg>
+            </seg>
+            <seg xml:id="discovrsdece00unse_s3">
+              <orig><lb/>FAICT ET PASSE EN LA</orig>
+              <reg resp="#relecture-claude">FAIT ET PASSÉ EN LA</reg>
+            </seg>
+            <seg xml:id="discovrsdece00unse_s4">
+              <orig><lb/>ville d'Orleans, par Monſieur le</orig>
+              <reg cert="high">ville d'Orléans, par Monsieur le</reg>
+            </seg>
+            <seg xml:id="discovrsdece00unse_s5">
+              <orig><lb/>Cheualier d'Aumalle, &amp; les ha¬<lb/>bitans d'icelle, contre les gou¬<lb/>uerneurs de la Citadelle, &amp; au¬<lb/>tres qui eſtoient à l'entour de la¬<lb/>dicte ville.</orig>
+              <reg cert="low">Chevalier d'Aumalle, et les habitants d'icelle, contre les gouverneurs de la Citadelle, et autres qui étaient à l'entour de ladite ville.</reg>
+            </seg>
+            <seg xml:id="discovrsdece00unse_s6">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg cert="low">M. D. LXXXIX.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>† Claude de Lorraine</note>
+        <note type="handwritten"><lb/>NN.4.</note>
+        <note type="handwritten"><lb/>5 14</note>
+        <note type="handwritten"><lb/>2</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$7/canvas"/>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589d</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$8/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+        <note type="handwritten"><lb/>170</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsdece00unse_s7">
+            <orig><lb/>DISCOVRS DE CE QVI<lb/>s'eſt fait &amp; paſſé en la ville d'Or¬<lb/>leans, par monſieur le Cheualier<lb/>d'Aumalle &amp; les habitans d'icel¬<lb/>le, contre les gouuerneurs de la<lb/>Citadelle, &amp; autres qui eſtoient<lb/>à l'entour de ladicte ville.</orig>
+            <reg resp="#relecture-claude">DISCOURS DE CE QUI s'est fait et passé en la ville d'Orléans, par monsieur le Chevalier d'Aumalle et les habitants d'icelle, contre les gouverneurs de la Citadelle, et autres qui étaient à l'entour de ladite ville.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discovrsdece00unse_s8"><orig><lb/><hi rend="drop-capital">C</hi>Ombien que la<lb/>maiſon de Meſ¬<lb/>ſieurs d'Aumalle,<lb/>ainſi que celle de<lb/>Meſſieurs de Guy<lb break="no"/>ſe, ait touſiours<lb/>eſté tenue pour l'vne des plus Ca¬<lb/>tholiques, des plus zelee,</orig><reg resp="#relecture-claude">COmbien que la maison de Messieurs d'Aumalle, ainsi que celle de Messieurs de Guise, ait toujours été tenue pour l'une des plus Catholiques, des plus zélée,</reg></seg> <seg xml:id="discovrsdece00unse_s9"><orig>&amp; affecti¬<lb/>onnee au repos du public de Fran¬<lb/>ce, comme ils ont demonſtré par<lb/>le deuoir qu'ils ont faict de porter<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$9/canvas"/><milestone unit="page" n="4"/><lb/>les armes pour la defenſe de la reli¬<lb/>gion Chreſtienne,</orig><reg cert="low">et affectionnée au repos du public de France, comme ils ont démontré par le devoir qu'ils ont fait de porter les armes pour la défense de la religion Chrétienne,</reg></seg> <seg xml:id="discovrsdece00unse_s10"><orig>iuſques au ha¬<lb/>zard de leurs biens &amp; vies: &amp; par<lb/>conſequent, qu'il ne ſoit grand be¬<lb/>ſoin auiourd'huy, de publier par<lb/>eſcript leurs actes Heroiques:</orig><reg resp="#relecture-claude">jusques au hasard de leurs biens et vies: et par conséquent, qu'il ne soit grand besoin aujourd'hui, de publier par écrit leurs actes Héroïques:</reg></seg> <seg xml:id="discovrsdece00unse_s11"><orig>Ce<lb/>nonobſtant à fin de ne deſrober<lb/>l'honneur à qui il appartient, i'ay<lb/>trouué expedient faire vne petite<lb/>deſcription de la proueſſe &amp; vail¬<lb/>lantiſe que feit Monſieur le che¬<lb/>ualier d'Aumalle,</orig><reg resp="#relecture-claude">Ce nonobstant afin de ne dérober l'honneur à qui il appartient, j'ai trouvé expédient faire une petite description de la prouesse et vaillantise que fit Monsieur le chevalier d'Aumalle,</reg></seg> <seg xml:id="discovrsdece00unse_s12"><orig>pres de la ville<lb/>d'Orleans, pour en laquelle ſ'a¬<lb/>cheminer, il monta a cheual en la<lb/>ville de Paris, auec vn aſſez petit<lb/>nombre d'hommes trois ou quatre<lb/>iours apres qu'il euſt receu aduer¬<lb/>tiſſement de la mort de feu Mon¬<lb/>ſieur le Duc de Guyſe,</orig><reg resp="#relecture-claude">près de la ville d'Orléans, pour en laquelle s'acheminer, il monta à cheval en la ville de Paris, avec un assez petit nombre d'hommes trois ou quatre jours après qu'il eût reçu avertissement de la mort de feu Monsieur le Duc de Guise,</reg></seg> <seg xml:id="discovrsdece00unse_s13"><orig>&amp; le Cardi¬<lb/>nal, ſes couſins germains, du pre¬<lb/>mier iour qu'il fut arriué, en ladite<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$10/canvas"/><note type="handwritten"><lb/>171</note><milestone unit="page" n="5"/><lb/>ville ayant parlementé auec les ha¬<lb/>bitans, &amp; eut aſſeurãce de leur part<lb/>qu'ils viuroient,</orig><reg cert="high">et le Cardinal, ses cousins germains, du premier jour qu'il fut arrivé, en ladite ville ayant parlementé avec les habitants, et eut assurance de leur part qu'ils vivraient,</reg></seg> <seg xml:id="discovrsdece00unse_s14"><orig>&amp; mouroient a¬<lb/>uec luy, pour ſouſtenir la querelle<lb/>de l'Egliſe, il ſ'efforce par doulx<lb/>moyẽs de gaigner l'Entraguet, fre¬<lb/>re de monſieur d'Antrague,</orig><reg resp="#relecture-claude">et mourraient avec lui, pour soutenir la querelle de l'Église, il s'efforce par doux moyens de gagner l'Entraguet, frère de monsieur d'Antrague,</reg></seg> <seg xml:id="discovrsdece00unse_s15"><orig>qui<lb/>commandoit dedans la Cytadelle,<lb/>voyãt que par douceur, il ne pou¬<lb/>uoit rien faire auec luy, il ſe deli¬<lb/>bera de l'auoir par force, &amp; le trai¬<lb/>cter le plus rudement qu'il luy ſe¬<lb/>roit poſſible,</orig><reg resp="#relecture-claude">qui commandait dedans la Citadelle, voyant que par douceur, il ne pouvait rien faire avec lui, il se délibéra de l'avoir par force, et le traiter le plus rudement qu'il lui serait possible,</reg></seg> <seg xml:id="discovrsdece00unse_s16"><orig>a la mode de la guerre<lb/>&amp; comme il meritoit, à raiſon qu'il<lb/>auoit tourné ſa iaquette, c'eſt a dire<lb/>qu'il auoit faulſé la promeſſe qu'il<lb/>auoit faicte à feu mondict ſieur le<lb/>Duc de Guyſe,</orig><reg cert="low">à la mode de la guerre et comme il méritait, à raison qu'il avait tourné sa jaquette, c'est-à-dire qu'il avait faussé la promesse qu'il avait faite à feu mondit sieur le Duc de Guise,</reg></seg> <seg xml:id="discovrsdece00unse_s17"><orig>de ne iamais ſe ſepa¬<lb/>rer d'auec luy, &amp; parce qu'il y a à la¬<lb/>dite citadelle d'Orleans deux por¬<lb/>tes, l'vne du coſté de la ville, &amp; l'au¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$11/canvas"/><milestone unit="page" n="6"/><lb/>tre des champs par laquelle le gou¬<lb/>uerneur pouuoit faire entrer tel<lb/>nombre de gens de guerre que bon<lb/>luy eut ſemblé,</orig><reg resp="#relecture-claude">de ne jamais se séparer d'avec lui, et parce qu'il y a à ladite citadelle d'Orléans deux portes, l'une du côté de la ville, et l'autre des champs par laquelle le gouverneur pouvait faire entrer tel nombre de gens de guerre que bon lui eût semblé,</reg></seg> <seg xml:id="discovrsdece00unse_s18"><orig>pour couper la gor<lb break="no"/>ge en vne belle nuict, a ceux de la<lb/>ville: monſieur le Cheualier d'Au¬<lb/>malle, auec l'aduis &amp; conſeil des<lb/>gouuerneurs feit faire des barica¬<lb/>des du coſté de la porte,</orig><reg resp="#relecture-claude">pour couper la gorge en une belle nuit, à ceux de la ville: monsieur le Chevalier d'Aumalle, avec l'avis et conseil des gouverneurs fit faire des barricades du côté de la porte,</reg></seg> <seg xml:id="discovrsdece00unse_s19"><orig>qui reſ¬<lb/>pond à la ville, releuees d'vne telle<lb/>terrace, qu'ils n'euſſent peu ſortir<lb/>aucunement de ladicte citadelle,<lb/>pour offenſer ceux de la ville,</orig><reg cert="low">qui répond à la ville, relevées d'une telle terrasse, qu'ils n'eussent pu sortir aucunement de ladite citadelle, pour offenser ceux de la ville,</reg></seg> <seg xml:id="discovrsdece00unse_s20"><orig>apres<lb/>ces barricades terracees, mondict<lb/>Sieur le Cheualier feit approcher<lb/>l'artillerie qui battoit de telle fu¬<lb/>rie qu'elle fut deſmantelee, &amp; deſ¬<lb/>couuerte iuſques à des caſmathes,</orig><reg resp="#relecture-claude">après ces barricades terrassées, mondit Sieur le Chevalier fit approcher l'artillerie qui battait de telle furie qu'elle fut démantelée, et découverte jusques à des casemates,</reg></seg><seg xml:id="discovrsdece00unse_s21"><orig><lb/>dedans leſquelles ſe retiroient les<lb/>ſoldats pour eſtre a couuert, &amp; vne<lb/>tour qui tomba ſur eux, i'entens tãt<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$12/canvas"/><note type="handwritten"><lb/>172</note><milestone unit="page" n="7"/><lb/>de ceux qui eſtoient dedãs que de¬<lb/>hors tellement que pluſieurs y laiſ¬<lb/>ſerent la vie.</orig><reg cert="high">dedans lesquelles se retiraient les soldats pour être à couvert, et une tour qui tomba sur eux, j'entends tant de ceux qui étaient dedans que dehors tellement que plusieurs y laissèrent la vie.</reg></seg> <seg xml:id="discovrsdece00unse_s22"><orig>Monſieur le Cheualier<lb/>d'Aumalle eſtimãt que ladite tour<lb/>eſtoit tõbee ſur ſes ennemis par in¬<lb/>inſpiratiõ diuine, pour luy donner<lb/>aduertiſſement qu'il faiſoit bon de<lb/>les cõbatre,</orig><reg resp="#relecture-claude">Monsieur le Chevalier d'Aumalle estimant que ladite tour était tombée sur ses ennemis par inspiration divine, pour lui donner avertissement qu'il faisait bon de les combattre,</reg></seg> <seg xml:id="discovrsdece00unse_s23"><orig>print reſolutiõ auec les<lb/>citoyẽs &amp; tel petit nombre de gẽs<lb/>de guerre qu'il pouuoit auoir auec<lb/>luy, de ſortir hors de la ville, pour<lb/>leur liurer le combat,</orig><reg resp="#relecture-claude">prit résolution avec les citoyens et tel petit nombre de gens de guerre qu'il pouvait avoir avec lui, de sortir hors de la ville, pour leur livrer le combat,</reg></seg> <seg xml:id="discovrsdece00unse_s24"><orig>ſur leſquels<lb/>il ſe iecta, &amp; de telle furie qu'il tail¬<lb/>la le reſte des Suyſſes qui y auoient<lb/>eſté enuoyez, auec quelques com¬<lb/>pagnies de caualeries &amp; autres,</orig><reg resp="#relecture-claude">sur lesquels il se jeta, et de telle furie qu'il tailla le reste des Suisses qui y avaient été envoyés, avec quelques compagnies de cavaleries et autres,</reg></seg> <seg xml:id="discovrsdece00unse_s25"><orig>pour<lb/>taſcher d'entrer dedans ladicte vil¬<lb/>le d'Orleans, ce qui fut faict le iour<lb/>de ieudy dernier de ce mois, &amp; dés<lb/>le lendemain Monſieur le cheua¬<lb/>lier feit ſortir quelques cõpagnies<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$13/canvas"/><milestone unit="page" n="8"/><lb/>de ladicte ville,</orig><reg resp="#relecture-claude">pour tâcher d'entrer dedans ladite ville d'Orléans, ce qui fut fait le jour de jeudi dernier de ce mois, et dès le lendemain Monsieur le chevalier fit sortir quelques compagnies de ladite ville,</reg></seg> <seg xml:id="discovrsdece00unse_s26"><orig>pour aller loger ez<lb/>faulx-bourgs &amp; es autres lieux ou<lb/>s'eſtoient campé ſes ennemis.</orig><reg resp="#relecture-claude">pour aller loger ès faubourgs et ès autres lieux où s'étaient campé ses ennemis.</reg></seg></p>
+        <p><seg xml:id="discovrsdece00unse_s27"><orig><lb/>I'ay voulu faire vn petit narré<lb/>du bon heur aduenu nouuellemẽt<lb/>aux Catholiques de la France, non<lb/>pour leur donner aduertiſſement<lb/>de s'enfler &amp; s'enorgueillir com¬<lb/>me font les vollages habitans de ce<lb/>monde,</orig><reg resp="#relecture-claude">J'ai voulu faire un petit narré du bonheur advenu nouvellement aux Catholiques de la France, non pour leur donner avertissement de s'enfler et s'enorgueillir comme font les volages habitants de ce monde,</reg></seg> <seg xml:id="discovrsdece00unse_s28"><orig>qui s'oublient ſouuent<lb/>quand ils voyient au commence¬<lb/>ment d'vne guerre, eſtre gratifiez<lb/>&amp; fauoriſez de Dieu, ains pluſtoſt<lb/>pour les inciter de s'humilier &amp;<lb/>prier le tout-puiſſant de plus en<lb/>plus,</orig><reg resp="#relecture-claude">qui s'oublient souvent quand ils voient au commencement d'une guerre, être gratifiés et favorisés de Dieu, ains plutôt pour les inciter de s'humilier et prier le tout-puissant de plus en plus,</reg></seg> <seg xml:id="discovrsdece00unse_s29"><orig>que ſon bon plaiſir ſoit les<lb/>aſſiſter de ſa grace, à celle fin qu'ils<lb/>puiſſent obtenir victoire à l'en¬<lb/>contre de leurs ennemis: car on a<lb/>veu &amp; cogneu pluſieurs fois en la<lb/>guerre,</orig><reg cert="high">que son bon plaisir soit les assister de sa grâce, à celle fin qu'ils puissent obtenir victoire à l'encontre de leurs ennemis: car on a vu et connu plusieurs fois en la guerre,</reg></seg> <seg xml:id="discovrsdece00unse_s30"><orig>qu'vne bonne priere vaut<fw type="quiremarks"><lb/>plus</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$14/canvas"/><note type="handwritten"><lb/>173</note><milestone unit="page" n="9"/><lb/>plus que ne pourroient faire tous<lb/>les canons, les harquebuzades, les<lb/>piſtoles, les couſtelaſſes, &amp; les lan¬<lb/>ces, deſquelles ſe ſeruẽt ordinaire¬<lb/>ment ceux qui font profeſſion des<lb/>armes pour tuer.</orig><reg resp="#relecture-claude">qu'une bonne prière vaut plus que ne pourraient faire tous les canons, les arquebusades, les pistoles, les coutelasses, et les lances, desquelles se servent ordinairement ceux qui font profession des armes pour tuer.</reg></seg> <seg xml:id="discovrsdece00unse_s31"><orig>Et parce qu'il y a<lb/>des Catholicques de la ville de Pa¬<lb/>ris, qui ont fait &amp; d'autres qui pour¬<lb/>roient faire comme eux, ſcrupule<lb/>de bailler argent, pour intenter &amp;<lb/>ſouſtenir vne guerre,</orig><reg cert="low">Et parce qu'il y a des Catholiques de la ville de Paris, qui ont fait et d'autres qui pourraient faire comme eux, scrupule de bailler argent, pour intenter et soutenir une guerre,</reg></seg> <seg xml:id="discovrsdece00unse_s32"><orig>allencontre<lb/>de ſon Prince &amp; Roy, entendu<lb/>qu'il eſt commandé a tous ſes vaſ¬<lb/>ſaux de luy obeir, &amp; en pluſieurs<lb/>endroits de l'Eſcripture ſaincte, i'ay<lb/>biẽ voulu inſerer en ceſt endroict,</orig><reg resp="#relecture-claude">à l'encontre de son Prince et Roi, entendu qu'il est commandé à tous ses vassaux de lui obéir, et en plusieurs endroits de l'Écriture sainte, j'ai bien voulu insérer en cet endroit,</reg></seg><seg xml:id="discovrsdece00unse_s33"><orig><lb/>la reſolution qui fut donnee tou¬<lb/>chant ceſte matiere, par Meſſieurs<lb/>les Docteurs de la faculté, en la<lb/>Theologie à Paris, qui ſe ſont trou<lb break="no"/>uez en leur aſſemblee,</orig><reg resp="#relecture-claude">la résolution qui fut donnée touchant cette matière, par Messieurs les Docteurs de la faculté, en la Théologie à Paris, qui se sont trouvés en leur assemblée,</reg></seg> <seg xml:id="discovrsdece00unse_s34"><orig>iuſques au<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$15/canvas"/><milestone unit="page" n="10"/><lb/>nombre de cinquante, leſquels ont<lb/>arreſté &amp; cõclud, qu'il eſt bien loi¬<lb/>ſible a vn ſubiect de ſe retirer<lb/>de l'obeiſſance de ſon Roy, iuſ¬<lb/>ques à contribuer aux frais qu'il<lb/>conuient faire,</orig><reg resp="#relecture-claude">jusques au nombre de cinquante, lesquels ont arrêté et conclu, qu'il est bien loisible à un sujet de se retirer de l'obéissance de son Roi, jusques à contribuer aux frais qu'il convient faire,</reg></seg> <seg xml:id="discovrsdece00unse_s35"><orig>pour intenter guer¬<lb/>re à l'encontre de luy, quand il a<lb/>rompu le ſerment qu'il a faict à ſon<lb/>ſacre.</orig><reg cert="high">pour intenter guerre à l'encontre de lui, quand il a rompu le serment qu'il a fait à son sacre.</reg></seg></p>
+        <p><seg xml:id="discovrsdece00unse_s36"><orig><lb/>Et d'auantage pour faire enten¬<lb/>dre à tous les Catholicques de la<lb/>Frãce, que la guerre qui ſi conduit<lb/>auiourd'huy n'eſt fõdee ſur vn pro¬<lb/>fit ou bien ſur vne affection parti¬<lb/>culiere de la maiſon de meſſieurs<lb/>de Lorraine,</orig><reg resp="#relecture-claude">Et davantage pour faire entendre à tous les Catholiques de la France, que la guerre qui s'y conduit aujourd'hui n'est fondée sur un profit ou bien sur une affection particulière de la maison de messieurs de Lorraine,</reg></seg> <seg xml:id="discovrsdece00unse_s37"><orig>comme quelques af¬<lb/>fectionnez de la France ont mis &amp;<lb/>peuuent mettre en auant, par vne<lb/>hayne mortelle qu'ils leur portent<lb/>ains ſur le bien du public, &amp; de la<lb/>Chreſtienté,</orig><reg cert="low">comme quelques affectionnés de la France ont mis et peuvent mettre en avant, par une haine mortelle qu'ils leur portent ains sur le bien du public, et de la Chrétienté,</reg></seg> <seg xml:id="discovrsdece00unse_s38"><orig>laquelle ſe ſent inter¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$16/canvas"/><note type="handwritten"><lb/>174</note><milestone unit="page" n="11"/><lb/>eſſee &amp; offenſee grandement, de la<lb/>part de Henry de Vallois troizi¬<lb/>eſme, pour la main violente qu'il<lb/>a mis, ou faict mettre ſur ſes deux<lb/>protecteurs,</orig><reg resp="#relecture-claude">laquelle se sent intéressée et offensée grandement, de la part de Henri de Valois troisième, pour la main violente qu'il a mis, ou fait mettre sur ses deux protecteurs,</reg></seg> <seg xml:id="discovrsdece00unse_s39"><orig>&amp; principalement, ſur<lb/>le Cardinal de Guyſe, en conſide¬<lb/>ration duquel le clergé de France<lb/>ne faict, &amp; ne doit faire conſcien¬<lb/>ce de contribuer à largẽt pour faire<lb/>la guerre a l'encontre du Roy,</orig><reg resp="#relecture-claude">et principalement, sur le Cardinal de Guise, en considération duquel le clergé de France ne fait, et ne doit faire conscience de contribuer à l'argent pour faire la guerre à l'encontre du Roi,</reg></seg> <seg xml:id="discovrsdece00unse_s40"><orig>à fin<lb/>de luy monſtrer, qu'il à cõmis vne<lb/>grande offence contre la maieſté<lb/>diuine, d'auoir faict maſſacrer ce<lb/>pillier de l'Egliſe, contre la forme<lb/>&amp; ſolemnité de Iuſtice,</orig><reg resp="#relecture-claude">afin de lui montrer, qu'il a commis une grande offense contre la majesté divine, d'avoir fait massacrer ce pilier de l'Église, contre la forme et solennité de Justice,</reg></seg> <seg xml:id="discovrsdece00unse_s41"><orig>monſtrant<lb/>le chemin a ſes ſubiets, de la negli¬<lb/>ger &amp; vilipender, qui eſt le plus<lb/>grand heritage, qu'vn Roy pour¬<lb/>roit faire à ſa coronne.</orig><reg resp="#relecture-claude">montrant le chemin à ses sujets, de la négliger et vilipender, qui est le plus grand héritage, qu'un Roi pourrait faire à sa couronne.</reg></seg> <seg xml:id="discovrsdece00unse_s42"><orig>Car quand<lb/>la iuſtice n'eſt point adminiſtree<lb/>en vn Royaume, il ſ'en faict vn re¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$17/canvas"/><milestone unit="page" n="12"/><lb/>ceptacle a voleurs, a larrons, meur¬<lb/>triers, &amp; paillards, les habitans d'i¬<lb/>celuy,</orig><reg cert="low">Car quand la justice n'est point administrée en un Royaume, il s'en fait un réceptacle à voleurs, à larrons, meurtriers, et paillards, les habitants d'icelui,</reg></seg> <seg xml:id="discovrsdece00unse_s43"><orig>ne ſe ſoucians de commet¬<lb/>tre tous les actes inciuiles &amp; ruines<lb/>qui leur viennent en la fantaſie,<lb/>parce qu'ils ſçauent qu'il n'en ſerõt<lb/>punis &amp; chaſtiez.</orig><reg resp="#relecture-claude">ne se souciant de commettre tous les actes incivils et ruines qui leur viennent en la fantaisie, parce qu'ils savent qu'ils n'en seront punis et châtiés.</reg></seg> <seg xml:id="discovrsdece00unse_s44"><orig>Les habitans de<lb/>la France, ont occaſion de regret¬<lb/>ter le feu Roy Charles de Vallois,<lb/>que Dieu abſolue, autant que Roy<lb/>qu'ils pourroient auoir eu, car il e¬<lb/>ſtoit fort grand amateur de Iuſtice,</orig><reg resp="#relecture-claude">Les habitants de la France, ont occasion de regretter le feu Roi Charles de Valois, que Dieu absolve, autant que Roi qu'ils pourraient avoir eu, car il était fort grand amateur de Justice,</reg></seg><seg xml:id="discovrsdece00unse_s45"><orig><lb/>comme il a demonſtré, par l'admi¬<lb/>niſtratiõ qu'il en a faict faire &amp; telle<lb/>que ſes vaſſaux n'ont eu grãde oc¬<lb/>caſiõ ſe plaindre de luy, car il a pra¬<lb/>tiqué inuiolablement les deux bel¬<lb/>les vertus deſquelles tous Roys doi<lb break="no"/>uẽt eſtre douez &amp; decorez,</orig><reg resp="#relecture-claude">comme il a démontré, par l'administration qu'il en a fait faire et telle que ses vassaux n'ont eu grande occasion se plaindre de lui, car il a pratiqué inviolablement les deux belles vertus desquelles tous Rois doivent être doués et décorés,</reg></seg> <seg xml:id="discovrsdece00unse_s46"><orig>qui ſont<lb/>pieté &amp; Iuſtice, portees par ſa deui¬<lb/>ſe, car il a vſé de grande douceur &amp;<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$18/canvas"/><note type="handwritten"><lb/>175</note><lb/>humanité, vers ceux qui ſe ſont hu?<lb/>miliez deuant luy &amp; qui l'ont reco¬<lb/>gnu,</orig><reg resp="#relecture-claude">qui sont piété et Justice, portées par sa devise, car il a usé de grande douceur et humanité, vers ceux qui se sont humiliés devant lui et qui l'ont reconnu,</reg></seg> <seg xml:id="discovrsdece00unse_s47"><orig>les embraſſant ainſi que faict<lb/>vn bon pere de famille ſes enfans,<lb/>quand ils recognoiſſent leur faute,<lb/>&amp; qui luy portent telle obeiſſance,<lb/>qu'ils doibuẽt,</orig><reg cert="low">les embrassant ainsi que fait un bon père de famille ses enfants, quand ils reconnaissent leur faute, et qui lui portent telle obéissance, qu'ils doivent,</reg></seg> <seg xml:id="discovrsdece00unse_s48"><orig>mais il n'a voulu que<lb/>ſes vaſſaux ayent abuſé de ſa dou¬<lb/>ceur &amp; clemence, car il a touſiours<lb/>faict punir, &amp; le plus rigoreuſemẽt<lb/>qu'il luy a eſté poſſible,</orig><reg resp="#relecture-claude">mais il n'a voulu que ses vassaux aient abusé de sa douceur et clémence, car il a toujours fait punir, et le plus rigoureusement qu'il lui a été possible,</reg></seg> <seg xml:id="discovrsdece00unse_s49"><orig>ceux qu'il a<lb/>trouué paſſer les limites de rayſon<lb/>&amp; d'honeſteté, cõmandant &amp; bien<lb/>expreſſemẽt à tous les adminiſtra¬<lb/>teurs de ſa iuſtice, vſer de rigueur de<lb/>ceux qu'ils trouueroient auoir de¬<lb/>linqué,</orig><reg cert="low">ceux qu'il a trouvé passer les limites de raison et d'honnêteté, commandant et bien expressément à tous les administrateurs de sa justice, user de rigueur de ceux qu'ils trouveraient avoir délinqué,</reg></seg> <seg xml:id="discovrsdece00unse_s50"><orig>&amp; n'auoir acception non<lb/>plus du grand que du petit, &amp; du<lb/>riche que du pauure.</orig><reg resp="#relecture-claude">et n'avoir acception non plus du grand que du petit, et du riche que du pauvre.</reg></seg> <seg xml:id="discovrsdece00unse_s51"><orig>Si Henry de<lb/>Vallois troizieſme, ſe fuſt gouuer¬<lb/>né ainſi que ſon frere il n'y ſuruiẽ¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$19/canvas"/><milestone unit="page" n="14"/><lb/>droit en ſon Royaume, tãt de trou¬<lb/>bles comme vn chacun iuge qu'il y<lb/>aura,</orig><reg resp="#relecture-claude">Si Henri de Valois troisième, se fût gouverné ainsi que son frère il n'y surviendrait en son Royaume, tant de troubles comme un chacun juge qu'il y aura,</reg></seg> <seg xml:id="discovrsdece00unse_s52"><orig>a raiſon que ſes ſubiects n'euſ¬<lb/>ſent prins laudace &amp; la hardieſſe de<lb/>ſ'entretuer, &amp; maſſacrer comme ils<lb/>font tout les iours, &amp; qu'ils ſont<lb/>pour faire,</orig><reg resp="#relecture-claude">à raison que ses sujets n'eussent pris l'audace et la hardiesse de s'entretuer, et massacrer comme ils font tous les jours, et qu'ils sont pour faire,</reg></seg> <seg xml:id="discovrsdece00unse_s53"><orig>ſuyuant l'exemple que<lb/>Henry troizieſme, leur à donné<lb/>quand il a faict ſon carnage de ce<lb/>piller d'Egliſe, &amp; deſchargé ſa fu¬<lb/>rie ſur le corps, du feu Cardinal de<lb/>Guyſe,</orig><reg resp="#relecture-claude">suivant l'exemple que Henri troisième, leur a donné quand il a fait son carnage de ce pilier d'Église, et déchargé sa furie sur le corps, du feu Cardinal de Guise,</reg></seg> <seg xml:id="discovrsdece00unse_s54"><orig>que Dieu abſolue.</orig><reg resp="#relecture-claude">que Dieu absolve.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$20/canvas"/>
+        <note type="handwritten"><lb/>176</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$21/canvas"/>
+        <note type="handwritten"><lb/>- hss -</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdece00unse%2Fdiscovrsdece00unse_jp2.zip%2Fdiscovrsdece00unse_jp2%2Fdiscovrsdece00unse_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/discovrsdece00unse$43/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,59 +1,201 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Declaratio causarum quibus serenissumus rex Navarrae, primus regni Francorum sanguinis princeps eiusdemque regni heraes etc. externum militum conscribere coactus est, in quo et totius huius postremis civilis belli fontes et causae breviter aperiuntur</title>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-claude">
           <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
           <name>Claude (Anthropic)</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">ustc-2212649</idno>
-        <date when="2026-12-28">2026-12-28</date>
+        <date when="2026-12-29">2026-12-29</date>
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
           <title>Declaratio causarum quibus serenissumus rex Navarrae, primus regni Francorum sanguinis princeps eiusdemque regni heraes etc. externum militum conscribere coactus est, in quo et totius huius postremis civilis belli fontes et causae breviter aperiuntur</title>
+          <pubPlace ref="https://www.geonames.org/3006787">La Rochelle</pubPlace>
           <date when="1587">1587</date>
           <idno type="USTC">2212649</idno>
-          <distributor>BSB München</distributor>
-          <idno type="scan">bsb10157909_p1-16</idno>
-          <ref target="https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10157909&amp;nr=1&amp;ersteseite=1&amp;letzteseite=16">Numérisation utilisée</ref>
+          <idno type="OCLC">645571334</idno>
+          <ref target="https://www.ustc.ac.uk/editions/2212649">Universal Short Title Catalogue</ref>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">4 Diss. 2968#Beibd.38</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10157909_p1-16</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10157909-9</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10157909">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10157909/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="medium">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb305924220">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+        </listBibl>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-13">Publication dans le corpus e-schato sous l'identifiant ustc-2212649</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant ustc-2212649</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-2212649</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -136,7 +278,7 @@
         <fw type="runningTitle"><lb/>S. REGIS NAVARRAE.</fw>
         <fw type="runningTitle"><lb/>S. REGIS NAVARRAE.</fw>
         <fw type="runningTitle"><lb/>DECLARATIO</fw>
-        <p><seg xml:id="bsb10157909_p1-16_s154"><orig><lb/>TV, CHRISTE, ſumme Rex &amp; Imperator noſter, adſis<lb/>numine &amp; brachio tuo: &amp; virgâ tua ferrea confringe ho¬<lb/>ſtes tuos, tanquam vas figuli: vt te, quẽ priuatim publicé¬<lb/>que inter arma hoſtiléſque terrores coluimus, pacificè<lb/>tandem cum omnibus populis liberéque colamus.</orig><reg resp="#relecture-claude">TU, CHRISTE, summe Rex et Imperator noster, adsis numine et brachio tuo: et virga tua ferrea confringe hostes tuos, tanquam vas figuli: ut te, quem privatim publiceque inter arma hostilesque terrores coluimus, pacifice tandem cum omnibus populis libereque colamus.</reg></seg> <seg xml:id="bsb10157909_p1-16_s155"><orig>Vos<lb/>autem Chriſtiani REGES &amp; PRINCIPES, vos pij, vos<lb/>boni, Chriſtianos labores noſtros, Chriſtianis precibus<fw type="quiremarks"><lb/>B iij</fw><fw type="quiremarks"><lb/>veſtris</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10157909_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10157909/canvas/14"/><milestone unit="page" n="14"/><lb/>veſtris ſubleuate.</orig><reg resp="#relecture-claude">Vos autem Christiani REGES et PRINCIPES, vos pii, vos boni, Christianos labores nostros, Christianis precibus vestris sublevate.</reg></seg> <seg xml:id="bsb10157909_p1-16_s156"><orig>Et vos DVCES, &amp; MILITES noſtri,<lb/>qui non tam nobis, quàm Regi Regum DEO militatis:<lb/>qui patrum auorúmque gloriæ virtutíque ſuccreuiſtis,<lb/>ad veſtram gloriam alacres conſurgite: inanium homi¬<lb/>num inanes &amp; ipſos impetus,</orig><reg resp="#relecture-claude">Et vos DUCES, et MILITES nostri, qui non tam nobis, quam Regi Regum DEO militatis: qui patrum avorumque gloriæ virtutique succrevistis, ad vestram gloriam alacres consurgite: inanium hominum inanes et ipsos impetus,</reg></seg> <seg xml:id="bsb10157909_p1-16_s157"><orig>bene auſi, contemnite: &amp;<lb/>cùm rerum humanarum maximum momentum ſit,<lb/>quàm propitio, quàm auerſo gerantur Numine, hoc iam<lb/>pro certo habete, hoc, quod geſturi eſtis bellum,</orig><reg resp="#relecture-claude">bene ausi, contemnite: et cum rerum humanarum maximum momentum sit, quam propitio, quam averso gerantur Numine, hoc jam pro certo habete, hoc, quod gesturi estis bellum,</reg></seg> <seg xml:id="bsb10157909_p1-16_s158"><orig>Duce &amp;<lb/>auſpice CHRISTO vos geſturos.</orig><reg resp="#relecture-claude">Duce et auspice CHRISTO vos gesturos.</reg></seg> <seg xml:id="bsb10157909_p1-16_s159"><orig>Sanctum itaque bel¬<lb/>lum, ſanctè gerite: inter voſmetipſos pacem, amicitiam<lb/>colite: ordine cuncta &amp; ex imperio iuſto gerite: ſacri Im¬<lb/>perij fines, ſacri vobis &amp; ſancti ſint: amicos amicè habe¬<lb/>te,</orig><reg resp="#relecture-claude">Sanctum itaque bellum, sancte gerite: inter vosmetipsos pacem, amicitiam colite: ordine cuncta et ex imperio justo gerite: sacri Imperii fines, sacri vobis et sancti sint: amicos amice habete,</reg></seg> <seg xml:id="bsb10157909_p1-16_s160"><orig>&amp; eos, Nobis, vobiſq́ue modeſtia veſtra ex amicis<lb/>amiciores reddite: in hoſtem quam primùm magno ani¬<lb/>mo tendite: in eum iuſta odia veſtra iuſtè exercete: eum<lb/>denique fortiter perdite,</orig><reg resp="#relecture-claude">et eos, Nobis, vobisque modestia vestra ex amicis amiciores reddite: in hostem quam primum magno animo tendite: in eum justa odia vestra juste exercete: eum denique fortiter perdite,</reg></seg> <seg xml:id="bsb10157909_p1-16_s161"><orig>&amp; cum DEO feliciter conficite.</orig><reg resp="#relecture-claude">et cum Deo feliciter conficite.</reg></seg><seg xml:id="bsb10157909_p1-16_s162"><orig><lb/>Vos &amp; ab hominibus ampla præmia, à DEO æterna cœ¬<lb/>leſtiaq́ue gaudia manent.</orig><reg resp="#relecture-claude">Vos et ab hominibus ampla præmia, a Deo æterna cœlestiaque gaudia manent.</reg></seg> <seg xml:id="bsb10157909_p1-16_s163"><orig>Datum Rupellis 10.</orig><reg cert="high">Datum Rupellis 10.</reg></seg> <seg xml:id="bsb10157909_p1-16_s164"><orig>Iulij<lb/>M. D. LXXXVII.</orig><reg resp="#relecture-claude">Julii M. D. LXXXVII.</reg></seg></p>
+        <p><seg xml:id="bsb10157909_p1-16_s154"><orig><lb/>TV, CHRISTE, ſumme Rex &amp; Imperator noſter, adſis<lb/>numine &amp; brachio tuo: &amp; virgâ tua ferrea confringe ho¬<lb/>ſtes tuos, tanquam vas figuli: vt te, quẽ priuatim publicé¬<lb/>que inter arma hoſtiléſque terrores coluimus, pacificè<lb/>tandem cum omnibus populis liberéque colamus.</orig><reg resp="#relecture-claude">TU, CHRISTE, summe Rex et Imperator noster, adsis numine et brachio tuo: et virga tua ferrea confringe hostes tuos, tanquam vas figuli: ut te, quem privatim publiceque inter arma hostilesque terrores coluimus, pacifice tandem cum omnibus populis libereque colamus.</reg></seg> <seg xml:id="bsb10157909_p1-16_s155"><orig>Vos<lb/>autem Chriſtiani REGES &amp; PRINCIPES, vos pij, vos<lb/>boni, Chriſtianos labores noſtros, Chriſtianis precibus<fw type="quiremarks"><lb/>B iij</fw><fw type="quiremarks"><lb/>veſtris</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10157909_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10157909/canvas/14"/><milestone unit="page" n="14"/><lb/>veſtris ſubleuate.</orig><reg resp="#relecture-claude">Vos autem Christiani REGES et PRINCIPES, vos pii, vos boni, Christianos labores nostros, Christianis precibus vestris sublevate.</reg></seg> <seg xml:id="bsb10157909_p1-16_s156"><orig>Et vos DVCES, &amp; MILITES noſtri,<lb/>qui non tam nobis, quàm Regi Regum DEO militatis:<lb/>qui patrum auorúmque gloriæ virtutíque ſuccreuiſtis,<lb/>ad veſtram gloriam alacres conſurgite: inanium homi¬<lb/>num inanes &amp; ipſos impetus,</orig><reg resp="#relecture-claude">Et vos DUCES, et MILITES nostri, qui non tam nobis, quam Regi Regum DEO militatis: qui patrum avorumque gloriæ virtutique succrevistis, ad vestram gloriam alacres consurgite: inanium hominum inanes et ipsos impetus,</reg></seg> <seg xml:id="bsb10157909_p1-16_s157"><orig>bene auſi, contemnite: &amp;<lb/>cùm rerum humanarum maximum momentum ſit,<lb/>quàm propitio, quàm auerſo gerantur Numine, hoc iam<lb/>pro certo habete, hoc, quod geſturi eſtis bellum,</orig><reg resp="#relecture-claude">bene ausi, contemnite: et cum rerum humanarum maximum momentum sit, quam propitio, quam averso gerantur Numine, hoc jam pro certo habete, hoc, quod gesturi estis bellum,</reg></seg> <seg xml:id="bsb10157909_p1-16_s158"><orig>Duce &amp;<lb/>auſpice CHRISTO vos geſturos.</orig><reg resp="#relecture-claude">Duce et auspice CHRISTO vos gesturos.</reg></seg> <seg xml:id="bsb10157909_p1-16_s159"><orig>Sanctum itaque bel¬<lb/>lum, ſanctè gerite: inter voſmetipſos pacem, amicitiam<lb/>colite: ordine cuncta &amp; ex imperio iuſto gerite: ſacri Im¬<lb/>perij fines, ſacri vobis &amp; ſancti ſint: amicos amicè habe¬<lb/>te,</orig><reg resp="#relecture-claude">Sanctum itaque bellum, sancte gerite: inter vosmetipsos pacem, amicitiam colite: ordine cuncta et ex imperio justo gerite: sacri Imperii fines, sacri vobis et sancti sint: amicos amice habete,</reg></seg> <seg xml:id="bsb10157909_p1-16_s160"><orig>&amp; eos, Nobis, vobiſq́ue modeſtia veſtra ex amicis<lb/>amiciores reddite: in hoſtem quam primùm magno ani¬<lb/>mo tendite: in eum iuſta odia veſtra iuſtè exercete: eum<lb/>denique fortiter perdite,</orig><reg resp="#relecture-claude">et eos, Nobis, vobisque modestia vestra ex amicis amiciores reddite: in hostem quam primum magno animo tendite: in eum justa odia vestra juste exercete: eum denique fortiter perdite,</reg></seg> <seg xml:id="bsb10157909_p1-16_s161"><orig>&amp; cum DEO feliciter conficite.</orig><reg resp="#relecture-claude">et cum DEO feliciter conficite.</reg></seg><seg xml:id="bsb10157909_p1-16_s162"><orig><lb/>Vos &amp; ab hominibus ampla præmia, à DEO æterna cœ¬<lb/>leſtiaq́ue gaudia manent.</orig><reg resp="#relecture-claude">Vos et ab hominibus ampla præmia, a DEO æterna cœlestiaque gaudia manent.</reg></seg> <seg xml:id="bsb10157909_p1-16_s163"><orig>Datum Rupellis 10.</orig><reg cert="high">Datum Rupellis 10.</reg></seg> <seg xml:id="bsb10157909_p1-16_s164"><orig>Iulij<lb/>M. D. LXXXVII.</orig><reg resp="#relecture-claude">Julii M. D. LXXXVII.</reg></seg></p>
         <fw type="runningTitle"><lb/>DECLAR. S. REGIS NAV.</fw>
         <signed>
           <seg xml:id="bsb10157909_p1-16_s165">

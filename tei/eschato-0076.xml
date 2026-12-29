@@ -1,0 +1,648 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Resolvtions que lon espere de voir estre arrestees en la presente conuocation des estats de ce royaume.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0076</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Resolvtions que lon espere de voir estre arrestees en la presente conuocation des estats de ce royaume.</title>
+          <date when="1588">1588</date>
+          <extent>15, [1] p. 17 cm.</extent>
+          <idno type="OCLC">68623133</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1588rer</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">resolvtionsquelo00unse</idno>
+                <idno type="ARK">ark:/13960/t9770wf2d</idno>
+                <ref target="https://archive.org/details/resolvtionsquelo00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/resolvtionsquelo00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-08">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0076</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$0/canvas"/>
+        <note type="handwritten"><lb/>375</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="resolvtionsquelo00unse_s1">
+              <orig><lb/>RESOLVTIONS</orig>
+              <reg resp="#relecture-claude">RÉSOLUTIONS</reg>
+            </seg>
+            <seg xml:id="resolvtionsquelo00unse_s2">
+              <orig><lb/>QVE LON ESPERE</orig>
+              <reg resp="#relecture-claude">QUE L'ON ESPÈRE</reg>
+            </seg>
+            <seg xml:id="resolvtionsquelo00unse_s3">
+              <orig><lb/>DE VOIR ESTRE</orig>
+              <reg resp="#relecture-claude">DE VOIR ÊTRE</reg>
+            </seg>
+            <seg xml:id="resolvtionsquelo00unse_s4">
+              <orig><lb/>arreſtees en la preſente</orig>
+              <reg cert="low">arrêtées en la présente</reg>
+            </seg>
+            <seg xml:id="resolvtionsquelo00unse_s5">
+              <orig><lb/>conuocation des Eſtats</orig>
+              <reg resp="#relecture-claude">convocation des États</reg>
+            </seg>
+            <seg xml:id="resolvtionsquelo00unse_s6">
+              <orig><lb/>de ce Royaume.</orig>
+              <reg cert="high">de ce Royaume.</reg>
+            </seg>
+            <seg xml:id="resolvtionsquelo00unse_s7">
+              <orig><lb/>M. D. LXXXVIII.</orig>
+              <reg cert="low">M. D. LXXXVIII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>L.18783<lb/>H.2515</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$1/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1588res</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$2/canvas"/>
+        <note type="handwritten"><lb/>55-289</note>
+        <note type="handwritten"><lb/>376</note>
+        <milestone unit="page" n="2"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s8">
+            <orig><lb/>RESOLVTIONS QVE<lb/>L'ON ESPERE DE VOIR<lb/>eſtre arreſtees en la preſente<lb/>conuocation generalle des<lb/>Eſtats de ce Royaume.</orig>
+            <reg resp="#relecture-claude">RÉSOLUTIONS QUE L'ON ESPÈRE DE VOIR être arrêtées en la présente convocation générale des États de ce Royaume.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s9">
+            <orig><lb/>1.</orig>
+            <reg cert="high">1.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s10"><orig><lb/><hi rend="drop-capital">L</hi>E Roy donne bõne<lb/>eſperance de cõfir¬<lb/>mer &amp; authoriſer<lb/>tout ce qui ſera ad¬<lb/>uiſé par le commun<lb/>conſentement des<lb/>trois Eſtats eſtoit v¬<lb/>tile &amp; profitable pour la conſeruation<lb/>tant de l'Egliſe Gallicane,</orig><reg resp="#relecture-claude">LE Roi donne bonne espérance de confirmer et autoriser tout ce qui sera avisé par le commun consentement des trois États était utile et profitable pour la conservation tant de l'Église Gallicane,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s11"><orig>que de ſa cou¬<lb/>ronne &amp; de ſon peuple, ſans ſouffrir<lb/>qu'il y ſoit en maniere quelconque con¬<lb/>treuenu.</orig><reg cert="high">que de sa couronne et de son peuple, sans souffrir qu'il y soit en manière quelconque contrevenu.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s12">
+            <orig><lb/>2.</orig>
+            <reg cert="high">2.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s13"><orig><lb/>L'on eſpere auſſi que leſdicts Eſtats<lb/>remercieront tres humblemẽt la maie¬<lb/>ſté du Roy de ſa ſaincte volonté, &amp; pour<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$3/canvas"/><milestone unit="page" n="4"/><lb/>recognoiſſance luy offrirõt d'employer<lb/>leurs perſonnes,</orig><reg resp="#relecture-claude">L'on espère aussi que lesdits États remercieront très humblement la majesté du Roi de sa sainte volonté, et pour reconnaissance lui offriront d'employer leurs personnes,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s14"><orig>biens &amp; vies, pour faire<lb/>executer tout ce qui ſera arreſté &amp; re¬<lb/>ſolu en ladicte conuocation generalle,<lb/>ſans ſouffrir que ceux qui ont accou¬<lb/>ſtumé de faire leur profit particulier des<lb/>calamitez publiques,</orig><reg resp="#relecture-claude">biens et vies, pour faire exécuter tout ce qui sera arrêté et résolu en ladite convocation générale, sans souffrir que ceux qui ont accoutumé de faire leur profit particulier des calamités publiques,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s15"><orig>contreuiennent<lb/>(ſelon leur façon accouſtumee) aux bõs<lb/>reglemens qui ſeront arreſtez en ladi¬<lb/>cte aſſemblee.</orig><reg cert="low">contreviennent (selon leur façon accoutumée) aux bons règlements qui seront arrêtés en ladite assemblée.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s16">
+            <orig><lb/>3.</orig>
+            <reg cert="high">3.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s17"><orig><lb/>L'on ſ'attend auſſi qu'il ſera mis bon<lb/>ordre au faict de la religion, ſans en ſou¬<lb/>frir d'autre que la Catholique, Apoſto¬<lb/>lique &amp; Romaine: ſans permettre que<lb/>les bons Catholiques ſouffrent iamais<lb/>ce piteux ſpectacle,</orig><reg resp="#relecture-claude">L'on s'attend aussi qu'il sera mis bon ordre au fait de la religion, sans en souffrir d'autre que la Catholique, Apostolique et Romaine: sans permettre que les bons Catholiques souffrent jamais ce piteux spectacle,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s18"><orig>que de voir exercer<lb/>deuant leurs yeux en tout ce Royaume<lb/>vne pretendue religion, qu'ils ont du<lb/>tout en horreur.</orig><reg cert="high">que de voir exercer devant leurs yeux en tout ce Royaume une prétendue religion, qu'ils ont du tout en horreur.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s19">
+            <orig><lb/>4.</orig>
+            <reg cert="high">4.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s20"><orig><lb/>Mais parce que les hereſies ont eſté<lb/>introduictes en France par la negligen¬<lb/>ce d'aucuns Prelats &amp; Paſteurs de l'E¬<lb/>gliſe, qui ne ſe ſont trauaillez à biẽ faire<lb/>leurs charges,</orig><reg resp="#relecture-claude">Mais parce que les hérésies ont été introduites en France par la négligence d'aucuns Prélats et Pasteurs de l'Église, qui ne se sont travaillés à bien faire leurs charges,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s21"><orig>&amp; ſont demeurez inutiles<lb/>au beſoin, &amp; par l'ignorance de quel¬<pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$4/canvas"/><note type="handwritten"><lb/>377</note><milestone unit="page" n="5"/><lb/>ques autres: leſquelles fautes ſont adue¬<lb/>nues de ce qu'on a pourueu aux Eueſ¬<lb/>chez &amp; Archeueſchez &amp; autres benefi¬<lb/>ces electifs,</orig><reg resp="#relecture-claude">et sont demeurés inutiles au besoin, et par l'ignorance de quelques autres: lesquelles fautes sont advenues de ce qu'on a pourvu aux Évêchés et Archevêchés et autres bénéfices électifs,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s22"><orig>perſonnages qui n'eſtoient<lb/>propres à telles dignitez: tous leſquels<lb/>inconueniens &amp; autres qui en dependẽt,<lb/>ſont prouenuz de ce que l'on a cy deuãt<lb/>oſté les elections,</orig><reg resp="#relecture-claude">personnages qui n'étaient propres à telles dignités: tous lesquels inconvénients et autres qui en dépendent, sont provenus de ce que l'on a ci-devant ôté les élections,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s23"><orig>&amp; a lon ceſſé d'eſlire<lb/>perſonnages notables pour eſtre chefs<lb/>de l'Egliſe, leſquels ſouloient eſtre purs<lb/>&amp; nets de toute auarice, &amp; treſcharita¬<lb/>bles &amp; de bon exemple: lon s'attend<lb/>que pour reformer l'Egliſe Catholique,</orig><reg resp="#relecture-claude">et a l'on cessé d'élire personnages notables pour être chefs de l'Église, lesquels soulaient être purs et nets de toute avarice, et très charitables et de bon exemple: l'on s'attend que pour réformer l'Église Catholique,</reg></seg><seg xml:id="resolvtionsquelo00unse_s24"><orig><lb/>les Eſtats requerront que les cõcordats<lb/>&amp; tous autres decrets attribuans aux<lb/>Princes la nomination des Eueſchez &amp;<lb/>autres benefices electifs, ſoyent reuoc¬<lb/>quez &amp; anulez,</orig><reg resp="#relecture-claude">les États requerront que les concordats et tous autres décrets attribuant aux Princes la nomination des Évêchés et autres bénéfices électifs, soient révoqués et annulés,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s25"><orig>&amp; que les elections ſoiẽt<lb/>remiſes comme elles eſtoyent en la pri¬<lb/>mitiue Egliſe.</orig><reg cert="high">et que les élections soient remises comme elles étaient en la primitive Église.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s26">
+            <orig><lb/>5.</orig>
+            <reg cert="high">5.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s27"><orig><lb/>Que le dernier Concile general, cele¬<lb/>bré ſouz la conduite du ſainct Eſprit,<lb/>ſuyuant les Conciles anciens tenus par<lb/>l'Egliſe vniuerſelle, ſera diligemmẽt ob¬<lb/>ſerué,</orig><reg resp="#relecture-claude">Que le dernier Concile général, célébré sous la conduite du Saint-Esprit, suivant les Conciles anciens tenus par l'Église universelle, sera diligemment observé,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s28"><orig>tant pour l'obſeruation de la Reli¬<lb/>gion Catholique, &amp; de la diſcipline Ec¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$5/canvas"/><milestone unit="page" n="6"/><lb/>cleſiaſtique, qu'autres bons &amp; proffita¬<lb/>bles reglemens arreſtez en iceluy Con¬<lb/>cile: en exceptãt toutesfois ce qui pour¬<lb/>roit eſtre contre les libertez de l'Egliſe<lb/>Gallicane.</orig><reg resp="#relecture-claude">tant pour l'observation de la Religion Catholique, et de la discipline Ecclésiastique, qu'autres bons et profitables règlements arrêtés en icelui Concile: en exceptant toutefois ce qui pourrait être contre les libertés de l'Église Gallicane.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s29">
+            <orig><lb/>6.</orig>
+            <reg cert="high">6.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s30"><orig><lb/>Que les Archeueſques ſeront con¬<lb/>traints d'aſſembler leurs Synodes pro¬<lb/>uinciaux de trois ans en trois ans, cõme<lb/>ils ont commencé par cy deuant à fai¬<lb/>re.</orig><reg resp="#relecture-claude">Que les Archevêques seront contraints d'assembler leurs Synodes provinciaux de trois ans en trois ans, comme ils ont commencé par ci-devant à faire.</reg></seg> <seg xml:id="resolvtionsquelo00unse_s31"><orig>Et ce qui y a deſia eſté &amp; ſera par<lb/>apres arreſté, ſoit mis à deuë execution.</orig><reg cert="low">Et ce qui y a déjà été et sera par après arrêté, soit mis à due exécution.</reg></seg><seg xml:id="resolvtionsquelo00unse_s32"><orig><lb/>Là ſera eſtablie la vraye police &amp; refor¬<lb/>mation des vies &amp; mœurs des Eccleſia¬<lb/>ſtiques, afin qu'ils ſoyent de bonne do¬<lb/>ctrine, pour l'inſtruction du peuple,</orig><reg resp="#relecture-claude">Là sera établie la vraie police et réformation des vies et mœurs des Ecclésiastiques, afin qu'ils soient de bonne doctrine, pour l'instruction du peuple,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s33"><orig>&amp;<lb/>de bon exemple pour inciter vn chacun<lb/>à viure en bon Chreſtien, &amp; au ſurplus<lb/>de conuerſation honneſte &amp; conuena¬<lb/>ble à l'eſtat Eccleſiaſtique.</orig><reg cert="low">et de bon exemple pour inciter un chacun à vivre en bon Chrétien, et au surplus de conversation honnête et convenable à l'état Ecclésiastique.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s34">
+            <orig><lb/>7</orig>
+            <reg cert="high">7</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s35">
+            <orig><lb/>Le Roy deffendra à toutes perſonnes<lb/>de quelque rang &amp; qualité qu'ils ſoient,<lb/>de non luy venir parler d'affaires quel¬<lb/>conques durãt la Meſſe &amp; ſeruice diuin,<lb/>ſi ce n'eſtoit de choſes qui dependiſſent<lb/>de l'ordre &amp; ceremonies dudict ſeruice.</orig>
+            <reg cert="low">Le Roi défendra à toutes personnes de quelque rang et qualité qu'ils soient, de non lui venir parler d'affaires quelconques durant la Messe et service divin, si ce n'était de choses qui dépendissent de l'ordre et cérémonies dudit service.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s36">
+            <orig><lb/>8</orig>
+            <reg cert="high">8</reg>
+          </seg>
+        </head>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$6/canvas"/>
+        <milestone unit="page" n="7"/>
+        <note type="handwritten"><lb/>378</note>
+        <p><seg xml:id="resolvtionsquelo00unse_s37"><orig><lb/>Mais parce que ſous pretexte de def¬<lb/>fendre l'Egliſe contre les ſectateurs des<lb/>opinions nouuelles, lon a bien fort cõ¬<lb/>mencé à la ruiner en vendant les biens<lb/>d'icelle,</orig><reg cert="low">Mais parce que sous prétexte de défendre l'Église contre les sectateurs des opinions nouvelles, l'on a bien fort commencé à la ruiner en vendant les biens d'icelle,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s38"><orig>ayant toutesfois l'experience<lb/>teſmoigné depuis vingts ans, que tous<lb/>les deniers leuez ſur icelle, qui ſont tou¬<lb/>tesfois d'vne ſomme exceſſiue &amp; exor¬<lb/>bitante,</orig><reg resp="#relecture-claude">ayant toutefois l'expérience témoigné depuis vingt ans, que tous les deniers levés sur icelle, qui sont toutefois d'une somme excessive et exorbitante,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s39"><orig>ſont reuenus à neant par vn iuſte<lb/>iugement de Dieu, qui ne veut ſouffrir<lb/>que les biens dediez &amp; deſtinez à ſon E¬<lb/>gliſe, ſoyẽt employez aux guerres,</orig><reg resp="#relecture-claude">sont revenus à néant par un juste jugement de Dieu, qui ne veut souffrir que les biens dédiés et destinés à son Église, soient employés aux guerres,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s40"><orig>où l'õ<lb/>faict profeſſion de reſpandre le ſang hu¬<lb/>main:</orig><reg cert="high">où l'on fait profession de répandre le sang humain:</reg></seg> <seg xml:id="resolvtionsquelo00unse_s41"><orig>Chacun s'attend que par l'aduis<lb/>des trois eſtats confirmez par l'auctorité<lb/>du Roy, il ſera deffendu à l'aduenir de<lb/>ne leuer deniers n'y choſes quelconques<lb/>ſur l'Egliſe: &amp; que tous ceux qui en bail¬<lb/>leront aduis,</orig><reg resp="#relecture-claude">Chacun s'attend que par l'avis des trois états confirmés par l'autorité du Roi, il sera défendu à l'avenir de ne lever deniers ni choses quelconques sur l'Église: et que tous ceux qui en bailleront avis,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s42"><orig>ou qui voudront vendre le<lb/>temporel d'icelle, &amp; qui s'en entremet¬<lb/>tront directement ou indirectement, ſe¬<lb/>ront declarez excommuniez ſuyuant les<lb/>anciens decrets &amp; Conciles de l'Egliſe.</orig><reg resp="#relecture-claude">ou qui voudront vendre le temporel d'icelle, et qui s'en entremettront directement ou indirectement, seront déclarés excommuniés suivant les anciens décrets et Conciles de l'Église.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s43">
+            <orig><lb/>9</orig>
+            <reg cert="high">9</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s44">
+            <orig><lb/>Que les dixmes deües à Dieu &amp; à ſon<lb/>Egliſe ſeront payees ſans aucun contre¬<lb/>dit ny empeſchement.</orig>
+            <reg resp="#relecture-claude">Que les dîmes dues à Dieu et à son Église seront payées sans aucun contredit ni empêchement.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s45">
+            <orig><lb/>10</orig>
+            <reg cert="high">10</reg>
+          </seg>
+        </head>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$7/canvas"/>
+        <milestone unit="page" n="8"/>
+        <p><seg xml:id="resolvtionsquelo00unse_s46"><orig><lb/>Mais parce que la foy Chreſtienne<lb/>pourroit grandement eſtre endomma¬<lb/>gee par les Turcs &amp; infidelles, &amp; autres<lb/>qui tiennent opinions contraires à no¬<lb/>ſtre ſaincte foy Catholique: la Maieſté<lb/>du Roy ſera ſuppliee par leſdits trois<lb/>Eſtats,</orig><reg resp="#relecture-claude">Mais parce que la foi Chrétienne pourrait grandement être endommagée par les Turcs et infidèles, et autres qui tiennent opinions contraires à notre sainte foi Catholique: la Majesté du Roi sera suppliée par lesdits trois États,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s47"><orig>de ſe departir de la pretendue al¬<lb/>liance qu'elle a auec le grand Turc, &amp;<lb/>autres Princes deſuoyez de la foy: &amp;<lb/>permettra aux ſeigneurs, gentils-hõmes<lb/>&amp; Capitaines qui font profeſſiõ des ar¬<lb/>mes en ſon Royaume,</orig><reg resp="#relecture-claude">de se départir de la prétendue alliance qu'elle a avec le grand Turc, et autres Princes dévoyés de la foi: et permettra aux seigneurs, gentilshommes et Capitaines qui font profession des armes en son Royaume,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s48"><orig>d'aller combattre<lb/>contre leſdits Turcs &amp; infideles: à la<lb/>charge toutesfois de retourner en Fran¬<lb/>ce lors que ſa Majeſté les cõtremandera.</orig><reg resp="#relecture-claude">d'aller combattre contre lesdits Turcs et infidèles: à la charge toutefois de retourner en France lorsque sa Majesté les contremandera.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s49">
+            <orig><lb/>11</orig>
+            <reg cert="high">11</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s50"><orig><lb/>Et d'autant que c'eſt és Courts ſouue¬<lb/>raines principallement, où la vraye &amp;<lb/>ſaincte Religion Catholique, Apoſtoli¬<lb/>que &amp; Romaine doit reluire: les Eſtats<lb/>requerront que leſdictes Courts ſouue¬<lb/>raines ſoient compoſees pour la moitié<lb/>de gens d'Egliſe,</orig><reg resp="#relecture-claude">Et d'autant que c'est ès Cours souveraines principalement, où la vraie et sainte Religion Catholique, Apostolique et Romaine doit reluire: les États requerront que lesdites Cours souveraines soient composées pour la moitié de gens d'Église,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s51"><orig>qui ſoyent de bonne<lb/>doctrine &amp; erudition, &amp; de vie qui puiſſe<lb/>ſeruir de bon exemple à vn chacun.</orig><reg resp="#relecture-claude">qui soient de bonne doctrine et érudition, et de vie qui puisse servir de bon exemple à un chacun.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s52">
+            <orig><lb/>12</orig>
+            <reg cert="high">12</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s53"><orig><lb/>Sera auſſi reſolu par l'aduis de tous<fw type="quiremarks"><lb/>les</fw><pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$8/canvas"/><note type="handwritten"><lb/>379</note><milestone unit="page" n="9"/><lb/>les Eſtats, que les Roys &amp; Princes, ny<lb/>leurs peuples &amp; ſubiects, ne peuuẽt auoir<lb/>paix quelconque entre eux-meſmes,</orig><reg cert="low">Sera aussi résolu par l'avis de tous les États, que les Rois et Princes, ni leurs peuples et sujets, ne peuvent avoir paix quelconque entre eux-mêmes,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s54"><orig>ſi<lb/>premierement ils ne l'ont auec Dieu &amp;<lb/>auec ſon Egliſe: &amp; partant chacun s'ab¬<lb/>ſtiendra de plus toucher aux biens Ec¬<lb/>cleſiaſtiques, meſmement contre la vo¬<lb/>lonté du Clergé,</orig><reg resp="#relecture-claude">si premièrement ils ne l'ont avec Dieu et avec son Église: et partant chacun s'abstiendra de plus toucher aux biens Ecclésiastiques, mêmement contre la volonté du Clergé,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s55"><orig>le conſentemẽt duquel<lb/>toutesfois ne pourra eſtre eſtimé valable<lb/>ſinon que ledict Clergé ſoit biẽ &amp; deüe¬<lb/>ment aſſemblé ſelon l'ancienne forme.</orig><reg resp="#relecture-claude">le consentement duquel toutefois ne pourra être estimé valable sinon que ledit Clergé soit bien et dûment assemblé selon l'ancienne forme.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s56">
+            <orig><lb/>13</orig>
+            <reg cert="high">13</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s57"><orig><lb/>Apres que le faict de la Religion &amp; de<lb/>l'Egliſe aura eſté bien eſtably, l'on eſpere<lb/>que les Eſtats ſuppliront tres humble¬<lb/>ment le Roy, que tous les iours il baille<lb/>audience à tous ceux qui ſe voudront<lb/>preſenter à ſa Majeſté,</orig><reg resp="#relecture-claude">Après que le fait de la Religion et de l'Église aura été bien établi, l'on espère que les États supplieront très humblement le Roi, que tous les jours il baille audience à tous ceux qui se voudront présenter à sa Majesté,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s58"><orig>pour ſe plaindre<lb/>des grands abus &amp; extorſiõs qui ſe com¬<lb/>mettent ordinairement.</orig><reg cert="high">pour se plaindre des grands abus et extorsions qui se commettent ordinairement.</reg></seg> <seg xml:id="resolvtionsquelo00unse_s59"><orig>Et ſeront les<lb/>cõplaignãs ouys en parlãt à haute voix,<lb/>ſi bon leur ſemble, afin que chacun en¬<lb/>tende les plaintes qu'ils feront: ou bien<lb/>en parlant ſecrettemẽt au Roy pour luy<lb/>dire particulierement les mal-uerſatiõs<lb/>de tous ceux qui peuuent abuſer en leurs<lb/>charges &amp; offices: &amp; receuoir les autres<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$9/canvas"/><milestone unit="page" n="10"/><lb/>bons aduertiſſemens que chacun baille¬<lb/>roit à ſa Majeſté,</orig><reg resp="#relecture-claude">Et seront les complaignants ouïs en parlant à haute voix, si bon leur semble, afin que chacun entende les plaintes qu'ils feront: ou bien en parlant secrètement au Roi pour lui dire particulièrement les malversations de tous ceux qui peuvent abuser en leurs charges et offices: et recevoir les autres bons avertissements que chacun baillerait à sa Majesté,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s60"><orig>ſi l'accez y eſtoit facile:<lb/>&amp; que pour faciliter telles audiences le<lb/>Roy à l'iſſue de la Meſſe employera vne<lb/>heure entiere à eſcouter tous ceux qui<lb/>voudront parler à luy,</orig><reg resp="#relecture-claude">si l'accès y était facile: et que pour faciliter telles audiences le Roi à l'issue de la Messe emploiera une heure entière à écouter tous ceux qui voudront parler à lui,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s61"><orig>&amp; vne heure de¬<lb/>uant ſoupper.</orig><reg resp="#relecture-claude">et une heure devant souper.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s62">
+            <orig><lb/>14</orig>
+            <reg cert="high">14</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s63"><orig><lb/>L'on eſpere auſſi que le Roy accorde¬<lb/>ra tres-volontiers d'aſſiſter le plus ſou¬<lb/>uent qu'il pourra à ſon Conſeil, &amp; meſ¬<lb/>mes viſitera ſouuent ſes Courts ſouue¬<lb/>raines,</orig><reg resp="#relecture-claude">L'on espère aussi que le Roi accordera très volontiers d'assister le plus souvent qu'il pourra à son Conseil, et mêmes visitera souvent ses Cours souveraines,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s64"><orig>où il tiendra ſon lict de iuſtice, &amp;<lb/>prendra ſoigneuſement garde à ce que<lb/>ceux ſur leſquels il ſe repoſe, pour ren¬<lb/>dre à chacun ce qui luy appartient,</orig><reg cert="high">où il tiendra son lit de justice, et prendra soigneusement garde à ce que ceux sur lesquels il se repose, pour rendre à chacun ce qui lui appartient,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s65"><orig>ne<lb/>facent le contraire de ce qui leur eſt en¬<lb/>chargé.</orig><reg cert="low">ne fassent le contraire de ce qui leur est enchargé.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s66">
+            <orig><lb/>15</orig>
+            <reg cert="high">15</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s67"><orig><lb/>Plaira au Roy ne receuoir en ſon Cõ¬<lb/>ſeil ſinõ les ſeigneurs &amp; autres notables<lb/>perſonnages qui ſont remarquez pour<lb/>leur preud'hommie, &amp; pour auoir touſ¬<lb/>iours conſtamment embraſſé la Religiõ<lb/>Catholique,</orig><reg resp="#relecture-claude">Plaira au Roi ne recevoir en son Conseil sinon les seigneurs et autres notables personnages qui sont remarqués pour leur prud'homie, et pour avoir toujours constamment embrassé la Religion Catholique,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s68"><orig>Apoſtolique &amp; Romaine,<lb/>ſans eſtre entachez d'auarice: &amp; ſeront<lb/>mis hors dudict Conſeil du Roy tous<lb/>ceux qui ont fait profeſſion des opiniõs<pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$10/canvas"/><milestone unit="page" n="11"/><note type="handwritten"><lb/>380</note><lb/>nouuelles: &amp; meſmes qui ont baillé les ou¬<lb/>uertures de prendre à chacune legere occa¬<lb/>ſion de vendre les biens de l'Egliſe,</orig><reg resp="#relecture-claude">Apostolique et Romaine, sans être entachés d'avarice: et seront mis hors dudit Conseil du Roi tous ceux qui ont fait profession des opinions nouvelles: et mêmes qui ont baillé les ouvertures de prendre à chacune légère occasion de vendre les biens de l'Église,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s69"><orig>ou autre¬<lb/>mẽt ſe ſont declarez ſans aucun zele ny affe¬<lb/>ction à la Religion Catholique.</orig><reg resp="#relecture-claude">ou autrement se sont déclarés sans aucun zèle ni affection à la Religion Catholique.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s70">
+            <orig><lb/>16</orig>
+            <reg cert="high">16</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s71"><orig><lb/>Parce que l'on a veu manifeſtement, que<lb/>ceux qui achetoient leurs offices en gros, les<lb/>reuendoient en deſtail, il ſera deffendu de<lb/>non plus vendre ny achepter les offices de<lb/>Iudicature,</orig><reg resp="#relecture-claude">Parce que l'on a vu manifestement, que ceux qui achetaient leurs offices en gros, les revendaient en détail, il sera défendu de non plus vendre ni acheter les offices de Judicature,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s72"><orig>d'Aduocats &amp; Procureurs du<lb/>Roy, ains vacations aduenãs y ſera pourueu<lb/>de perſonnages notables &amp; ſuffisãs, &amp; de<lb/>preud'hommie experimentee.</orig><reg resp="#relecture-claude">d'Avocats et Procureurs du Roi, ains vacations advenant y sera pourvu de personnages notables et suffisants, et de prud'homie expérimentée.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s73">
+            <orig><lb/>17</orig>
+            <reg cert="high">17</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s74">
+            <orig><lb/>Tous offices ſerõt ſupprimez la vacation<lb/>d'iceux aduenant, iuſques à ce qu'ils ſoient<lb/>reduits au nombre qu'ils eſtoient du temps<lb/>de Loys douzieſme.</orig>
+            <reg resp="#relecture-claude">Tous offices seront supprimés la vacation d'iceux advenant, jusques à ce qu'ils soient réduits au nombre qu'ils étaient du temps de Louis douzième.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s75">
+            <orig><lb/>18</orig>
+            <reg cert="high">18</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s76">
+            <orig><lb/>Aucuns nouueaux Officiers ne s'erige¬<lb/>ront ſous quelque pretexte que ce ſoit.</orig>
+            <reg cert="low">Aucuns nouveaux Officiers ne s'érigeront sous quelque prétexte que ce soit.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s77">
+            <orig><lb/>19</orig>
+            <reg cert="high">19</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s78">
+            <orig><lb/>Serõt veus les regiſtres des Courts ſouue¬<lb/>raines, &amp; tout ce qui aura eſté paſſé par iuſ¬<lb/>ſions redoublees, ſera caſſé &amp; reuoqué, cõ¬<lb/>me paſſé par importunité des pourſuiuans.</orig>
+            <reg resp="#relecture-claude">Seront vus les registres des Cours souveraines, et tout ce qui aura été passé par jussions redoublées, sera cassé et révoqué, comme passé par importunité des poursuivants.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s79">
+            <orig><lb/>20</orig>
+            <reg cert="high">20</reg>
+          </seg>
+        </head>
+        <fw type="quiremarks"><lb/>B ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$11/canvas"/>
+        <milestone unit="page" n="12"/>
+        <p><seg xml:id="resolvtionsquelo00unse_s80"><orig><lb/>Seront choiſis iuſques au nõbre de vingts<lb/>Preſidens &amp; Conſeillers des plus entiers &amp;<lb/>mieux renõmez que l'on pourra recouurer<lb/>és Cours ſouueraines de ce Royaume,</orig><reg resp="#relecture-claude">Seront choisis jusques au nombre de vingt Présidents et Conseillers des plus entiers et mieux renommés que l'on pourra recouvrer ès Cours souveraines de ce Royaume,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s81"><orig>auſ¬<lb/>quels ſerõt ordõnez ſalaires cõpetans, entre<lb/>leſquels il aura deux notables perſonnages,<lb/>faiſans la charge, l'vn du Procureur General,<lb/>&amp; l'autre d'Aduocat du Roy: &amp; leur ſera or¬<lb/>donné vne chãbre dedans l'enceinte du Pa¬<lb/>lais de Paris,</orig><reg resp="#relecture-claude">auxquels seront ordonnés salaires compétents, entre lesquels il aura deux notables personnages, faisant la charge, l'un du Procureur Général, et l'autre d'Avocat du Roi: et leur sera ordonné une chambre dedans l'enceinte du Palais de Paris,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s82"><orig>en laquelle chambre ceux qui<lb/>auront à ſe plaindre des officiers qui ſont<lb/>en tout le Royaume de France, pourront<lb/>faire leurs plaintes pour les abus, exactions,</orig><reg cert="high">en laquelle chambre ceux qui auront à se plaindre des officiers qui sont en tout le Royaume de France, pourront faire leurs plaintes pour les abus, exactions,</reg></seg><seg xml:id="resolvtionsquelo00unse_s83"><orig><lb/>concuſſions &amp; autres maluerſations, dont<lb/>les autres Officiers tant des Courts ſouue¬<lb/>raines qu'autres pourroient eſtre accuſez: &amp;<lb/>ſerõt en ladicte chambre iugez tous les ſuſ¬<lb/>dicts differens en dernier reſſort.</orig><reg resp="#relecture-claude">concussions et autres malversations, dont les autres Officiers tant des Cours souveraines qu'autres pourraient être accusés: et seront en ladite chambre jugés tous les susdits différends en dernier ressort.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s84">
+            <orig><lb/>Moyens pour acquitter le Roy.</orig>
+            <reg cert="high">Moyens pour acquitter le Roi.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s85">
+            <orig><lb/>21</orig>
+            <reg cert="high">21</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s86"><orig><lb/>Parce que tous les moyens cy deuant re¬<lb/>cherchez pour acquitter les debtes du Roy<lb/>ne peuuent eſtre qu'inutiles, ſi la deſpẽſe ſu¬<lb/>perflue cõtinue ainſi qu'elle a faict: les Eſtats<lb/>ſupplirõt la Maieſté de leur cõmuniquer le¬<lb/>ſtat &amp; la deſpẽſe,</orig><reg resp="#relecture-claude">Parce que tous les moyens ci-devant recherchés pour acquitter les dettes du Roi ne peuvent être qu'inutiles, si la dépense superflue continue ainsi qu'elle a fait: les États supplieront la Majesté de leur communiquer l'état et la dépense,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s87"><orig>tãt ordinaire qu'extraordi¬<lb/>naire, pour eſtablir les reglemẽs qui s'ẽſuiuẽt.</orig><reg resp="#relecture-claude">tant ordinaire qu'extraordinaire, pour établir les règlements qui s'ensuivent.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s88">
+            <orig><lb/>22</orig>
+            <reg cert="high">22</reg>
+          </seg>
+        </head>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$12/canvas"/>
+        <note type="handwritten"><lb/>381</note>
+        <milestone unit="page" n="13"/>
+        <p><seg xml:id="resolvtionsquelo00unse_s89"><orig><lb/>Toutes les penſions que ſa Maieſté dõne aux<lb/>eſtrangers, deſquels lon ſe pourra bien paſſer,<lb/>pourueu que le Royaume ſoit bien policé en<lb/>ſoy, ſerõt caſſees &amp; reuoquees: ou ſi ſa Maieſté ne<lb/>veut vſer d'vne caſſation ouuerte,</orig><reg resp="#relecture-claude">Toutes les pensions que sa Majesté donne aux étrangers, desquels l'on se pourra bien passer, pourvu que le Royaume soit bien policé en soi, seront cassées et révoquées: ou si sa Majesté ne veut user d'une cassation ouverte,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s90"><orig>elle pourra<lb/>prendre excuſe legitime ſur la pauureté de ſon<lb/>peuple affoibly des guerres continuelles.</orig><reg resp="#relecture-claude">elle pourra prendre excuse légitime sur la pauvreté de son peuple affaibli des guerres continuelles.</reg></seg> <seg xml:id="resolvtionsquelo00unse_s91"><orig>Et ſi<lb/>tels eſtrangers vouloient murmurer, &amp; forger<lb/>des meſcontentemens pour la reuocation de tel¬<lb/>les penſions, iuſques à venir aux armes, les Eſtats<lb/>de France promettront d'employer tous leurs<lb/>moyens pour les repouſſer &amp; rechaſſer.</orig><reg resp="#relecture-claude">Et si tels étrangers voulaient murmurer, et forger des mécontentements pour la révocation de telles pensions, jusques à venir aux armes, les États de France promettront d'employer tous leurs moyens pour les repousser et rechasser.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s92">
+            <orig><lb/>23</orig>
+            <reg cert="high">23</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s93"><orig><lb/>Les penſions qui ont eſté ordonnees par im¬<lb/>portunité à pluſieurs ſeigneurs de ce Royaume,<lb/>ſeront retranchees à la raiſon de leurs merites,<lb/>ou du tout reuoquees, ſi le cas le requiert.</orig><reg resp="#relecture-claude">Les pensions qui ont été ordonnées par importunité à plusieurs seigneurs de ce Royaume, seront retranchées à la raison de leurs mérites, ou du tout révoquées, si le cas le requiert.</reg></seg> <seg xml:id="resolvtionsquelo00unse_s94"><orig>Et où<lb/>ils voudroient murmurer, les Eſtats fourniront<lb/>au Roy toutes choſes neceſſaires, pour les redui¬<lb/>re à l'obeiſſance qu'ils doiuent.</orig><reg cert="high">Et où ils voudraient murmurer, les États fourniront au Roi toutes choses nécessaires, pour les réduire à l'obéissance qu'ils doivent.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s95">
+            <orig><lb/>24</orig>
+            <reg cert="high">24</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s96"><orig><lb/>Entre les Officiers domeſtiques de ſa Majeſté<lb/>ſeront choiſis ceux qui luy ſeront neceſſaires, &amp;<lb/>tous ceux qui ſe trouuerõt ſuperflus &amp; inutiles,<lb/>&amp; meſmes ceux qui n'apportẽt que mauuais exẽ<lb break="no"/>ple &amp; diſſolutiõ: &amp; les blaſphemateurs du nom<lb/>de Dieu,</orig><reg resp="#relecture-claude">Entre les Officiers domestiques de sa Majesté seront choisis ceux qui lui seront nécessaires, et tous ceux qui se trouveront superflus et inutiles, et mêmes ceux qui n'apportent que mauvais exemple et dissolution: et les blasphémateurs du nom de Dieu,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s97"><orig>baſteleurs, nigromenciens &amp; autres sẽ¬<lb/>blables gens de perditiõ, ſeront caſſez &amp; chaſſez<lb/>hors de ſa Court.</orig><reg resp="#relecture-claude">bateleurs, nigromanciens et autres semblables gens de perdition, seront cassés et chassés hors de sa Cour.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s98">
+            <orig><lb/>25</orig>
+            <reg cert="high">25</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s99"><orig><lb/>Recherche ſera faicte de ceux qui ſont venuz<lb/>pauures au ſeruice du Roy, &amp; leſquels ſe ſont<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$13/canvas"/><milestone unit="page" n="41"/><lb/>enrichis cependãt que ſa maieſté s'endebtoit, &amp;<lb/>ſerõt les exceſſiues richeſſes de tels mauuais ſer¬<lb/>uiteurs employees à l'acquit des debtes de ſadi¬<lb/>cte maieſte,</orig><reg resp="#relecture-claude">Recherche sera faite de ceux qui sont venus pauvres au service du Roi, et lesquels se sont enrichis cependant que sa majesté s'endettait, et seront les excessives richesses de tels mauvais serviteurs employées à l'acquit des dettes de sadite majesté,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s100"><orig>comme eſtãs telles iniuſtes richeſſes<lb/>acquiſes &amp; tirees de la ſubſtance du pauure peu¬<lb/>ple, &amp; ſcandaleuſement diſtraittes par moyens<lb/>obliques hors du fons des finances du Roy.</orig><reg resp="#relecture-claude">comme étant telles injustes richesses acquises et tirées de la substance du pauvre peuple, et scandaleusement distraites par moyens obliques hors du fonds des finances du Roi.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s101">
+            <orig><lb/>26</orig>
+            <reg cert="high">26</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s102">
+            <orig><lb/>Serõt examinez les gages que prennẽt les Of¬<lb/>ficiers en ce Royaume, &amp; ceux qui ſe trouuerõt<lb/>auoir gages ou penſions exceſſiues, en ſouffrirõt<lb/>retranchement conuenable, eu eſgard à leur la¬<lb/>beur &amp; à leur merite.</orig>
+            <reg cert="low">Seront examinés les gages que prennent les Officiers en ce Royaume, et ceux qui se trouveront avoir gages ou pensions excessives, en souffriront retranchement convenable, eu égard à leur labeur et à leur mérite.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s103">
+            <orig><lb/>27</orig>
+            <reg cert="high">27</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s104">
+            <orig><lb/>Sera deffendu à tous Princes, Seigneurs, &amp; au¬<lb/>tres quelconques, de ne demander aubeines ny<lb/>confiſcations, ny autres dons quelconques: ains<lb/>ſe contenter des gages qui leur ſeront ordõnez,</orig>
+            <reg resp="#relecture-claude">Sera défendu à tous Princes, Seigneurs, et autres quelconques, de ne demander aubaines ni confiscations, ni autres dons quelconques: ains se contenter des gages qui leur seront ordonnés,</reg>
+          </seg>
+          <seg xml:id="resolvtionsquelo00unse_s105">
+            <orig><lb/>ſelõ les eſtats &amp; charges qu'ils tiẽdront: le tout<lb/>iuſques à ce que toutes les debtes du Roy ſoient<lb/>bien &amp; deüement acquitees.</orig>
+            <reg resp="#relecture-claude">selon les états et charges qu'ils tiendront: le tout jusques à ce que toutes les dettes du Roi soient bien et dûment acquittées.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s106">
+            <orig><lb/>28</orig>
+            <reg cert="high">28</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s107"><orig><lb/>Toutes deſpenſes ſuperflues eſtãs en ce poinct<lb/>retranchees, les Eſtats verront apres les charges<lb/>neceſſaires, payees &amp; acquittees, quel fons pour¬<lb/>ra demeurer,</orig><reg resp="#relecture-claude">Toutes dépenses superflues étant en ce point retranchées, les États verront après les charges nécessaires, payées et acquittées, quel fonds pourra demeurer,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s108"><orig>afin d'en employer le plus que l'on<lb/>pourra au rachapt du domaine du Roy, &amp; des<lb/>aydes alienees &amp; rentes cõſtituees, &amp; autres de¬<lb/>btes de ſa maieſté.</orig><reg resp="#relecture-claude">afin d'en employer le plus que l'on pourra au rachat du domaine du Roi, et des aides aliénées et rentes constituées, et autres dettes de sa majesté.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s109">
+            <orig><lb/>29</orig>
+            <reg cert="high">29</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s110"><orig><lb/>Le Clergé deüement aſſemblé apres auoir eſté<lb/>deſchargé de toutes decimes pour l'aduenir, ad¬<pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$14/canvas"/><milestone unit="page" n="15"/><note type="handwritten"><lb/>382</note><lb/>uiſera les moyẽs par leſquels il pourra rachepter<lb/>toutes les rẽtes conſtituees ſur ledict Clergé,</orig><reg resp="#relecture-claude">Le Clergé dûment assemblé après avoir été déchargé de toutes décimes pour l'avenir, avisera les moyens par lesquels il pourra racheter toutes les rentes constituées sur ledit Clergé,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s111"><orig>&amp;<lb/>ayder à l'acquit des debtes du Roy, ſelõ la bõne<lb/>volõté que tous ſubiects doiuẽt à leurs Princes.</orig><reg cert="high">et aider à l'acquit des dettes du Roi, selon la bonne volonté que tous sujets doivent à leurs Princes.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s112">
+            <orig><lb/>30</orig>
+            <reg cert="high">30</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s113"><orig><lb/>Sera faict le procez à tous les Financiers &amp;<lb/>Threſoriers, ou leurs Commis, qui ont notoire¬<lb/>mẽt billõné &amp; deſrobé les finãces du Roy, &amp; leſ¬<lb/>quels eſtoient pauures &amp; ſouffreteux,</orig><reg cert="low">Sera fait le procès à tous les Financiers et Trésoriers, ou leurs Commis, qui ont notoirement billonné et dérobé les finances du Roi, et lesquels étaient pauvres et souffreteux,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s114"><orig>lors qu'ils<lb/>ſont entrez au maniemẽt de telles charges, &amp; qui<lb/>ſont à preſent riches par les larcins qu'ils ont<lb/>commis &amp; deſguiſement dont ils ont vſé.</orig><reg resp="#relecture-claude">lorsqu'ils sont entrés au maniement de telles charges, et qui sont à présent riches par les larcins qu'ils ont commis et déguisement dont ils ont usé.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s115">
+            <orig><lb/>31</orig>
+            <reg cert="high">31</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s116"><orig><lb/>Mais d'autant que quelques vns ne ſçauent<lb/>autre ſecret pour l'acquit des debtes du Roy ſi¬<lb/>non en ſe ruant ſur les biẽs de l'Egliſe, les Eccle¬<lb/>ſiaſtiques ſont deliberez de faire grandes plain¬<lb/>tes,</orig><reg resp="#relecture-claude">Mais d'autant que quelques-uns ne savent autre secret pour l'acquit des dettes du Roi sinon en se ruant sur les biens de l'Église, les Ecclésiastiques sont délibérés de faire grandes plaintes,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s117"><orig>&amp; remonſtrer le deſeſpoir auquel ils ſeront<lb/>reduits, ſi lon continue à diſſiper leurs biẽs, cõ¬<lb/>me l'on a accouſtumé: &amp; meſmes ils ſe delibe¬<lb/>rent de faire bien penſer que s'ils n'eſtoiẽt point<lb/>de l'Egliſe,</orig><reg cert="low">et remontrer le désespoir auquel ils seront réduits, si l'on continue à dissiper leurs biens, comme l'on a accoutumé: et mêmes ils se délibèrent de faire bien penser que s'ils n'étaient point de l'Église,</reg></seg> <seg xml:id="resolvtionsquelo00unse_s118"><orig>ils auroient autre profeſſion, en la¬<lb/>quelle profeſſion ils tiendroient quelques biens<lb/>qui ne ſeroient ſubiects à eſtre pris de puiſſance<lb/>abſoluë, comme les Finãciers l'ont perſuadé iuſ¬<lb/>ques à preſent.</orig><reg resp="#relecture-claude">ils auraient autre profession, en laquelle profession ils tiendraient quelques biens qui ne seraient sujets à être pris de puissance absolue, comme les Financiers l'ont persuadé jusques à présent.</reg></seg> <seg xml:id="resolvtionsquelo00unse_s119"><orig>Et là deſſus ils deliberent de s'at¬<lb/>tacher rudement aux ſuſdicts Finãciers, qui for¬<lb/>gent les neceſſitez du Roy telles qu'ils veulent,<lb/>&amp; ſe monſtrent n'auoir ny Dieu ny Loy de¬<lb/>uant les yeux, veu qu'ils ſont autheurs de la<lb/>ruine de l'Egliſe.</orig><reg cert="low">Et là-dessus ils délibèrent de s'attacher rudement aux susdits Financiers, qui forgent les nécessités du Roi telles qu'ils veulent, et se montrent n'avoir ni Dieu ni Loi devant les yeux, vu qu'ils sont auteurs de la ruine de l'Église.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/resolvtionsquelo00unse%2Fresolvtionsquelo00unse_jp2.zip%2Fresolvtionsquelo00unse_jp2%2Fresolvtionsquelo00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/resolvtionsquelo00unse$15/canvas"/>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s120">
+            <orig><lb/>Pour la tranquillité &amp; commodité publique.</orig>
+            <reg cert="high">Pour la tranquillité et commodité publique.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s121">
+            <orig><lb/>32</orig>
+            <reg cert="high">32</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s122">
+            <orig><lb/>Les trois Eſtats ſe deliberent de requerir, &amp;<lb/>on eſpere que le Roy leur accordera, que le nom¬<lb/>bre de ſes hommes d'armes ſoit arreſté, &amp; qu'ils<lb/>ſoient bien payez de leur ſolde, ſans prẽdre choſe<lb/>quelcõque ſur le plat pays, ſinon de gré à gré.</orig>
+            <reg resp="#relecture-claude">Les trois États se délibèrent de requérir, et on espère que le Roi leur accordera, que le nombre de ses hommes d'armes soit arrêté, et qu'ils soient bien payés de leur solde, sans prendre chose quelconque sur le plat pays, sinon de gré à gré.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s123">
+            <orig><lb/>33</orig>
+            <reg cert="high">33</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s124">
+            <orig><lb/>Que defenſes ſoyent faictes à tous gens de<lb/>guerre, &amp; meſmement aux gentils-hommes, de<lb/>ne prendre aucune ferme de l'Egliſe.</orig>
+            <reg resp="#relecture-claude">Que défenses soient faites à tous gens de guerre, et mêmement aux gentilshommes, de ne prendre aucune ferme de l'Église.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s125">
+            <orig><lb/>34</orig>
+            <reg cert="high">34</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="resolvtionsquelo00unse_s126">
+            <orig><lb/>Que l'vſage du fil d'or &amp; d'argent ſoit reſerué<lb/>aux Princes, Ducs, Marquis &amp; Comptes, &amp; que<lb/>les ſimples gentils-hommes &amp; autres ayent à<lb/>s'habiler ſi modeſtement, que les deſpenſes ſu¬<lb/>perflues ne les contraignent de faire choſes indi¬<lb/>gnes &amp; malſeantes au degré de nobleſſe.</orig>
+            <reg resp="#relecture-claude">Que l'usage du fil d'or et d'argent soit réservé aux Princes, Ducs, Marquis et Comtes, et que les simples gentilshommes et autres aient à s'habiller si modestement, que les dépenses superflues ne les contraignent de faire choses indignes et malséantes au degré de noblesse.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="resolvtionsquelo00unse_s127">
+            <orig><lb/>35</orig>
+            <reg cert="high">35</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="resolvtionsquelo00unse_s128"><orig><lb/>L'on attend encores pluſieurs autres Regle¬<lb/>mens, leſquels eſtans bien receuz, reparerõt tou¬<lb/>tes les ruines paſſees.</orig><reg resp="#relecture-claude">L'on attend encore plusieurs autres Règlements, lesquels étant bien reçus, répareront toutes les ruines passées.</reg></seg> <seg xml:id="resolvtionsquelo00unse_s129"><orig>Mais ſi l'on faict le contrai¬<lb/>re, lon ne doit pas moins craindre qu'vne ſub¬<lb/>uerſion entiere de tout ceſt Eſtat.</orig><reg cert="low">Mais si l'on fait le contraire, l'on ne doit pas moins craindre qu'une subversion entière de tout cet État.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="resolvtionsquelo00unse_s130">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

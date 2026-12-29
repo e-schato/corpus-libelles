@@ -1,59 +1,202 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Arrest de la Covr de Parlement : pour faire vendre les biens des Huguenots /</title>
+        <author>
+          <orgName>France. Parlement (Paris)</orgName>
+        </author>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
           <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
           <name>e-schato</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="10">10 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">eschato-0024</idno>
-        <date when="2026-12-28">2026-12-28</date>
+        <date when="2026-12-29">2026-12-29</date>
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Parlement (Paris)</orgName>
+          </author>
           <title>Arrest de la Covr de Parlement : pour faire vendre les biens des Huguenots /</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>R. Thierry</publisher>
           <date when="1589">1589</date>
-          <distributor>Internet Archive</distributor>
-          <idno type="scan">arrestdelacovrde00fran_1</idno>
-          <ref target="https://archive.org/download/arrestdelacovrde00fran_1/arrestdelacovrde00fran_1.pdf">Numérisation utilisée</ref>
+          <extent>8 p. ;17 cm.</extent>
+          <idno type="OCLC">4898975</idno>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589f no.1</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">arrestdelacovrde00fran_1</idno>
+                <idno type="ARK">ark:/13960/t8sb9gw89</idno>
+                <ref target="https://archive.org/details/arrestdelacovrde00fran_1">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/arrestdelacovrde00fran_1/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Lindsay and Neu, French political pamphlets 1547-1648, no. 1496</bibl>
+          <bibl>Brit. Mus. French books, 1470-1600, p. 338</bibl>
+        </listBibl>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue : les corrections proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-12">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-12">Publication dans le corpus e-schato sous l'identifiant eschato-0024</change>
       <change when="2026-12-12">Republication dans le corpus e-schato sous l'identifiant eschato-0024</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant eschato-0024</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant eschato-0024</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -106,7 +249,7 @@
         </div>
         <pb facs="https://iiif.archive.org/image/iiif/3/arrestdelacovrde00fran_1%2Farrestdelacovrde00fran_1_jp2.zip%2Farrestdelacovrde00fran_1_jp2%2Farrestdelacovrde00fran_1_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/arrestdelacovrde00fran_1$3/canvas"/>
         <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>326<lb/>1589 f</note>
-        <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
         <pb facs="https://iiif.archive.org/image/iiif/3/arrestdelacovrde00fran_1%2Farrestdelacovrde00fran_1_jp2.zip%2Farrestdelacovrde00fran_1_jp2%2Farrestdelacovrde00fran_1_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/arrestdelacovrde00fran_1$4/canvas"/>
         <note type="handwritten"><lb/>tullut</note>
         <milestone unit="page" n="3"/>

@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Edict et declaration faicte par le Roy Charles IX de ce nom : sur la pacification des troubles de ce Royaume</title>
+        <author>
+          <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+        </author>
+        <author>
+          <persName>Gibier, Eloi</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="22">22 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0034</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Roi (1560-1574 : Charles IX)</orgName>
+          </author>
+          <author>
+            <persName>Gibier, Eloi</persName>
+          </author>
+          <title>Edict et declaration faicte par le Roy Charles IX de ce nom : sur la pacification des troubles de ce Royaume</title>
+          <date when="1563">1563</date>
+          <idno type="OCLC">13322249</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">edictetdeclarati00fran</idno>
+                <idno type="ARK">ark:/13960/t2p56qz0s</idno>
+                <ref target="https://archive.org/details/edictetdeclarati00fran">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/edictetdeclarati00fran/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-09">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-09">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-09">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0034</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$1/canvas"/>
+        <note type="stamp"><stamp><lb/>OMNIVM LVX CIVIVM<lb/>MDCCCLII<lb/>MDCCCLXXVIII<lb/>BOSTON<lb/>PUBLIC<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$2/canvas"/>
+        <note type="handwritten"><lb/>Cave R</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="edictetdeclarati00fran_s1">
+              <orig><lb/>EDICT</orig>
+              <reg resp="#relecture-claude">ÉDIT</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s2">
+              <orig><lb/>ET DECLARATION</orig>
+              <reg cert="low">ET DÉCLARATION</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s3">
+              <orig><lb/>FAICTE PAR LE ROY</orig>
+              <reg resp="#relecture-claude">FAITE PAR LE ROI</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s4">
+              <orig><lb/>CHARLES IX. DE CE NOM</orig>
+              <reg cert="high">CHARLES IX. DE CE NOM</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s5">
+              <orig><lb/>ſur la pacification des troubles</orig>
+              <reg cert="high">sur la pacification des troubles</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s6">
+              <orig><lb/>de ce Royaume.</orig>
+              <reg cert="high">de ce Royaume.</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s7">
+              <orig><lb/>M. D. LXIII.</orig>
+              <reg cert="low">M. D. LXIII.</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s8">
+              <orig><lb/>Par Eloy Gibier, pour Robert Estienne Imprimeur du Roy.</orig>
+              <reg resp="#relecture-claude">Par Éloi Gibier, pour Robert Estienne Imprimeur du Roi.</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s9">
+              <orig><lb/>AVEC PRIVILEGE DVDICT</orig>
+              <reg resp="#relecture-claude">AVEC PRIVILÈGE DUDIT</reg>
+            </seg>
+            <seg xml:id="edictetdeclarati00fran_s10">
+              <orig><lb/>Seigneur.</orig>
+              <reg resp="#relecture-claude">Seigneur.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>27638</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$3/canvas"/>
+        <note type="handwritten"><lb/>RB DC116.5.F7 1563 nos 1-14</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="edictetdeclarati00fran_s11">
+            <orig><lb/>EXTRAICT DV PRIVILEGE.</orig>
+            <reg resp="#relecture-claude">EXTRAIT DU PRIVILÈGE.</reg>
+          </seg>
+        </head>
+        <p rend="styled"><seg xml:id="edictetdeclarati00fran_s12"><orig><lb/>PAR Priuilege ſpecial du Roy, donné au Camp pres<lb/>Orleans le XXV. iour de Mars M. D. LXII. ſigné Par le<lb/>Roy en ſon Conſeil, De l'Aubeſpine, &amp; ſeellé du grãd<lb/>ſeel dudict Seigneur,</orig><reg resp="#relecture-claude">PAR Privilège spécial du Roi, donné au Camp près Orléans le XXV. jour de Mars M. D. LXII. signé Par le Roi en son Conseil, De l'Aubépine, et scellé du grand sceau dudit Seigneur,</reg></seg> <seg xml:id="edictetdeclarati00fran_s13"><orig>en cire iaulne ſur ſimple queue: confir¬<lb/>matif des lettres patentes dudict Seigneur donnees au para¬<lb/>uant à S. Germain en Laye le VIII.</orig><reg resp="#relecture-claude">en cire jaune sur simple queue: confirmatif des lettres patentes dudit Seigneur données auparavant à S. Germain en Laye le VIII.</reg></seg> <seg xml:id="edictetdeclarati00fran_s14"><orig>Octobre, M. D. LXI.<lb/>ſignees Par le Roy, vous Monſieur le Chancelier pre¬<lb/>ſent, De l'Aubeſpine, ſeellees comme deſſus, &amp; verifiees<lb/>en la Cour de Parlement à Paris le XVIII. iour de Feb¬<lb/>urier audict an:</orig><reg resp="#relecture-claude">Octobre, M. D. LXI. signées Par le Roi, vous Monsieur le Chancelier présent, De l'Aubépine, scellées comme dessus, et vérifiées en la Cour de Parlement à Paris le XVIII. jour de Février audit an:</reg></seg> <seg xml:id="edictetdeclarati00fran_s15"><orig>Il eſt permis à Robert Estienne ſon impri¬<lb/>meur, d'imprimer ou faire imprimer, vendre &amp; debiter ce<lb/>preſent Edict n'agueres faict pour la pacification des<lb/>troubles de ce Royaume:</orig><reg resp="#relecture-claude">Il est permis à Robert Estienne son imprimeur, d'imprimer ou faire imprimer, vendre et débiter ce présent Édit naguères fait pour la pacification des troubles de ce Royaume:</reg></seg> <seg xml:id="edictetdeclarati00fran_s16"><orig>Sans qu'aultres imprimeurs<lb/>quelsconques le puiſſent imprimer, ne faire imprimer ſans ſon<lb/>congé, permißion &amp; conſentement, de trois mois apres l'im¬<lb/>preßion d'iceluy par luy faiste:</orig><reg resp="#relecture-claude">Sans qu'autres imprimeurs quelconques le puissent imprimer, ne faire imprimer sans son congé, permission et consentement, de trois mois après l'impression d'icelui par lui faite:</reg></seg> <seg xml:id="edictetdeclarati00fran_s17"><orig>Sur peine aux contreuenants<lb/>de confiſcation de ce qu'ils en auroyent imprimé, &amp; d'amen¬<lb/>de arbitraire.</orig><reg resp="#relecture-claude">Sur peine aux contrevenants de confiscation de ce qu'ils en auraient imprimé, et d'amende arbitraire.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$4/canvas"/>
+        <head>
+          <seg xml:id="edictetdeclarati00fran_s18">
+            <orig><lb/>EDICT ET DECLA¬<lb/>RATION FAICTE PAR LE<lb/>Roy Charles IX. de ce nom ſur la pacification des trou¬<lb/>bles de ce Royaume.</orig>
+            <reg resp="#relecture-claude">ÉDIT ET DÉCLARATION FAITE PAR LE Roi Charles IX. de ce nom sur la pacification des troubles de ce Royaume.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="edictetdeclarati00fran_s19"><orig><lb/><hi rend="drop-capital">C</hi>HARLES par la grace de Dieu<lb/>Roy de France, A tous ceux qui<lb/>ces preſentes lettres verrõt.</orig><reg cert="high">CHARLES par la grâce de Dieu Roi de France, À tous ceux qui ces présentes lettres verront.</reg></seg> <seg xml:id="edictetdeclarati00fran_s20"><orig>Salut.</orig><reg cert="high">Salut.</reg></seg><seg xml:id="edictetdeclarati00fran_s21"><orig><lb/>Chaſcun a veu &amp; cogneu comme<lb/>il a pleu à noſtre Seigneur depuis<lb/>quelques annes en ça, permettre<lb/>que ceſtuy noſtre Royaume ait eſté affligé &amp; trauail¬<lb/>lé de beaucoup de troubles,</orig><reg resp="#relecture-claude">Chacun a vu et connu comme il a plu à notre Seigneur depuis quelques années en çà, permettre que cestui notre Royaume ait été affligé et travaillé de beaucoup de troubles,</reg></seg> <seg xml:id="edictetdeclarati00fran_s22"><orig>ſeditions &amp; tumultes en¬<lb/>tre nos ſubiects eſleuez &amp; ſuſcitez de la diuerſité des<lb/>opinions pour le faict de la Religion &amp; ſcrupule de<lb/>leurs conſciences.</orig><reg resp="#relecture-claude">séditions et tumultes entre nos sujets élevés et suscités de la diversité des opinions pour le fait de la Religion et scrupule de leurs consciences.</reg></seg> <seg xml:id="edictetdeclarati00fran_s23"><orig>Pour à quoy pouruoir, &amp; empeſ¬<lb/>cher que ce feu ne s'allumaſt d'auantage, ont eſté cy<lb/>deuant faictes pluſieurs aſſemblees &amp; conuocations<lb/>des plus grands &amp; notables perſonnages de noſtre<lb/>Royaume,</orig><reg resp="#relecture-claude">Pour à quoi pourvoir, et empêcher que ce feu ne s'allumât davantage, ont été ci-devant faites plusieurs assemblées et convocations des plus grands et notables personnages de notre Royaume,</reg></seg> <seg xml:id="edictetdeclarati00fran_s24"><orig>&amp; par leur bon conſeil &amp; aduis faicts plu¬<lb/>ſieurs Edicts &amp; ordonnances ſelon le beſoin &amp; la ne¬<lb/>ceſſité qui s'offroit: eſtimãt par là preuenir le mal,</orig><reg cert="low">et par leur bon conseil et avis faits plusieurs Édits et ordonnances selon le besoin et la nécessité qui s'offrait: estimant par là prévenir le mal,</reg></seg> <seg xml:id="edictetdeclarati00fran_s25"><orig>&amp;<lb/>aller au deuant de l'inconuenient qui y pendoit.</orig><reg cert="high">et aller au devant de l'inconvénient qui y pendait.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s26"><orig><lb/>Toutesfois la malice du temps a voulu, &amp; noſtre<lb/>Seigneur a auſſi par ſon iugement incogneu (prouo¬<lb/>qué, comme il fault croire, de nos fautes &amp; pechez,)<lb/>laſcher la bride auſdicts tumultes: de façon que l'on<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$5/canvas"/><lb/>eſt venu à mettre les mains aux armes,</orig><reg resp="#relecture-claude">Toutefois la malice du temps a voulu, et notre Seigneur a aussi par son jugement inconnu (provoqué, comme il faut croire, de nos fautes et péchés,) lâcher la bride auxdits tumultes: de façon que l'on est venu à mettre les mains aux armes,</reg></seg> <seg xml:id="edictetdeclarati00fran_s27"><orig>ſi auant qu'il<lb/>en ſont ſortis infinis meurtres, vengeances, pilleries,<lb/>forcemens &amp; ſaccagemens de villes, ruines de tem¬<lb/>ples &amp; egliſes, batailles donnees,</orig><reg resp="#relecture-claude">si avant qu'il en sont sortis infinis meurtres, vengeances, pilleries, forcements et saccagements de villes, ruines de temples et églises, batailles données,</reg></seg> <seg xml:id="edictetdeclarati00fran_s28"><orig>&amp; tant d'aultres<lb/>maulx, calamitez, &amp; deſolations commiſes &amp; exer¬<lb/>cees en diuers endroicts: que continuant ce mal, &amp;<lb/>voyant tant d'eſtrangers deſia en noſtredict Royau¬<lb/>me,</orig><reg resp="#relecture-claude">et tant d'autres maux, calamités, et désolations commises et exercées en divers endroits: que continuant ce mal, et voyant tant d'étrangers déjà en notredit Royaume,</reg></seg> <seg xml:id="edictetdeclarati00fran_s29"><orig>ſçachant auſſi les preparatifs faicts pour en in¬<lb/>troduire d'aduantage, la ruine euidente d'iceluy eſtre<lb/>ineuitable: ioinct la grande &amp; irreparable perte,</orig><reg resp="#relecture-claude">sachant aussi les préparatifs faits pour en introduire davantage, la ruine évidente d'icelui être inévitable: joint la grande et irréparable perte,</reg></seg> <seg xml:id="edictetdeclarati00fran_s30"><orig>qu'à<lb/>noſtre treſgrand regret nous auons faicte, depuis<lb/>ces tumultes commencez, de tant de Princes, Sei¬<lb/>gneurs, Cheualiers de noſtre ordre, grands Capitai¬<lb/>nes &amp; gens de guerre: qui eſt,</orig><reg resp="#relecture-claude">qu'à notre très grand regret nous avons faite, depuis ces tumultes commencés, de tant de Princes, Seigneurs, Chevaliers de notre ordre, grands Capitaines et gens de guerre: qui est,</reg></seg> <seg xml:id="edictetdeclarati00fran_s31"><orig>ſoubs la main de Dieu,<lb/>le vray ſouſtien, appuy, defenſe &amp; protection de ce¬<lb/>ſte noſtre Couronne, &amp; vn argument à nos voiſins,<lb/>qui auroyent mauuaiſe volonté,</orig><reg cert="high">sous la main de Dieu, le vrai soutien, appui, défense et protection de cette notre Couronne, et un argument à nos voisins, qui auraient mauvaise volonté,</reg></seg> <seg xml:id="edictetdeclarati00fran_s32"><orig>de nous entamer &amp;<lb/>inuahir, comme nous en auons eſté &amp; ſommes me¬<lb/>nacez.</orig><reg resp="#relecture-claude">de nous entamer et envahir, comme nous en avons été et sommes menacés.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s33"><orig><lb/>CE que par nous conſideré, cherchants tous re¬<lb/>medes poſſibles, (encores que, graces à Dieu, nos for¬<lb/>ces ſoyent grandes, &amp; qu'en apparence celles des<lb/>hommes ne nous defaillent:) voyant neantmoins<lb/>que tout le mal &amp; incõuenient qui ſort de ceſte guer¬<lb/>re,</orig><reg resp="#relecture-claude">CE que par nous considéré, cherchant tous remèdes possibles, (encore que, grâces à Dieu, nos forces soient grandes, et qu'en apparence celles des hommes ne nous défaillent:) voyant néanmoins que tout le mal et inconvénient qui sort de cette guerre,</reg></seg> <seg xml:id="edictetdeclarati00fran_s34"><orig>tourne à la diminution &amp; dommage de noſtre<lb/>Royaume: &amp; ayant experimenté, auec noſtre gran¬<lb/>de perte, tel remede n'y eſtre propre ne conuenable,<pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$6/canvas"/><lb/>(eſtant la maladie cachee dedans les entrailles &amp;<lb/>eſprits de noſtre peuple:) Auons eſtimé que le meil¬<lb/>leur &amp; plus vtile qu'y pouuions appliquer,</orig><reg resp="#relecture-claude">tourne à la diminution et dommage de notre Royaume: et ayant expérimenté, avec notre grande perte, tel remède n'y être propre ne convenable, (étant la maladie cachée dedans les entrailles et esprits de notre peuple:) Avons estimé que le meilleur et plus utile qu'y pouvions appliquer,</reg></seg> <seg xml:id="edictetdeclarati00fran_s35"><orig>eſtoit,<lb/>(comme Prince Treſchreſtien, dont nous portons<lb/>le nom,) auoir recours à l'infinie grace &amp; bonté de<lb/>noſtre Seigneur, &amp; auecques ſon bon aide trouuer<lb/>moyen de pacifier par noſtre douceur l'aigreur de<lb/>ceſte maladie:</orig><reg resp="#relecture-claude">était, (comme Prince Très chrétien, dont nous portons le nom,) avoir recours à l'infinie grâce et bonté de notre Seigneur, et avec son bon aide trouver moyen de pacifier par notre douceur l'aigreur de cette maladie:</reg></seg> <seg xml:id="edictetdeclarati00fran_s36"><orig>En rappelant &amp; reconciliant les vo¬<lb/>lontez de noſdicts ſubiects à vne vnion, &amp; à la reco¬<lb/>gnoiſſance qu'ils doiuent tous à noſtre obeiſſance,<lb/>à l'honneur de Dieu, bien, ſalut &amp; conſeruation de<lb/>ceſtuy noſtre Royaume:</orig><reg cert="low">En rappelant et réconciliant les volontés de nosdits sujets à une union, et à la reconnaissance qu'ils doivent tous à notre obéissance, à l'honneur de Dieu, bien, salut et conservation de cestui notre Royaume:</reg></seg> <seg xml:id="edictetdeclarati00fran_s37"><orig>En pouruoyant de moyen<lb/>qui puiſſe retenir &amp; cõtenter noſdicts ſubiects:</orig><reg cert="high">En pourvoyant de moyen qui puisse retenir et contenter nosdits sujets:</reg></seg> <seg xml:id="edictetdeclarati00fran_s38"><orig>Eſpe¬<lb/>rant que le temps, le fruict d'vn bon, ſainct, libre &amp;<lb/>general ou national Concile, &amp; la vertu de noſtre<lb/>maiorité prochaine, conduicte &amp; dirigee par la<lb/>main &amp; grace de noſtre Seigneur (qui par ſa bonté a<lb/>eu touſiours ſoing &amp; garde de ceſte Couronne,) y<lb/>apporteront cy apres le ſeur &amp; vray eſtabliſſement à<lb/>ſon honneur &amp; gloire,</orig><reg resp="#relecture-claude">Espérant que le temps, le fruit d'un bon, saint, libre et général ou national Concile, et la vertu de notre majorité prochaine, conduite et dirigée par la main et grâce de notre Seigneur (qui par sa bonté a eu toujours soin et garde de cette Couronne,) y apporteront ci-après le sûr et vrai établissement à son honneur et gloire,</reg></seg> <seg xml:id="edictetdeclarati00fran_s39"><orig>repos &amp; tranquillité de noſ¬<lb/>dicts peuples &amp; ſubiects.</orig><reg cert="high">repos et tranquillité de nosdits peuples et sujets.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s40"><orig><lb/>SVR quoy auons bien voulu prendre le bon &amp;<lb/>prudent conſeil de la Royne noſtre treſchere &amp; treſ¬<lb/>honoree Dame &amp; mere, de nos treſchers &amp; treſa¬<lb/>mez Couſins les Cardinal de Bourbon,</orig><reg resp="#relecture-claude">SUR quoi avons bien voulu prendre le bon et prudent conseil de la Reine notre très chère et très honorée Dame et mère, de nos très chers et très amés Cousins les Cardinal de Bourbon,</reg></seg> <seg xml:id="edictetdeclarati00fran_s41"><orig>Prince de<lb/>Condé, Duc de Montpẽſier, &amp; Prince de la Roche¬<lb/>ſur yon, Princes de noſtre ſang: auſſi de nos treſchers<fw type="quiremarks"><lb/>A.iij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$7/canvas"/><lb/>&amp; treſamez Couſins les Cardinal de Guyſe,</orig><reg resp="#relecture-claude">Prince de Condé, Duc de Montpensier, et Prince de la Roche-sur-yon, Princes de notre sang: aussi de nos très chers et très amés Cousins les Cardinal de Guise,</reg></seg> <seg xml:id="edictetdeclarati00fran_s42"><orig>Duc<lb/>d'Aumale, Duc de Montmorency Cõneſtable, Pairs<lb/>de France:</orig><reg cert="low">Duc d'Aumale, Duc de Montmorency Connétable, Pairs de France:</reg></seg> <seg xml:id="edictetdeclarati00fran_s43"><orig>Duc d'Eſtampes, Mareſchaulx de Briſſac<lb/>&amp; de Bordillon, Sieurs d'Andelot, de Sanſac, de<lb/>Sipierre, &amp; autres bons &amp; grands perſonnages de<lb/>noſtre Cõſeil priué: qui tous ont eſté d'aduis &amp; trou¬<lb/>ué raiſonnable, pour le bien public de ceſtuy noſtre<lb/>Royaume, faire &amp; ordonner ce qui s'enſuit,</orig><reg resp="#relecture-claude">Duc d'Étampes, Maréchaux de Brissac et de Bourdillon, Sieurs d'Andelot, de Sansac, de Cipierre, et autres bons et grands personnages de notre Conseil privé: qui tous ont été d'avis et trouvé raisonnable, pour le bien public de cestui notre Royaume, faire et ordonner ce qui s'ensuit,</reg></seg></p>
+        <p>
+          <seg xml:id="edictetdeclarati00fran_s44">
+            <orig><lb/>SCAVOIR faiſons, que Nous ſuyuant iceluy<lb/>leur bon conſeil, &amp; pour les cauſes, raiſons &amp; conſi¬<lb/>derations deſſuſdictes, &amp; aultres bonnes &amp; grandes<lb/>à ce nous mouuants, Auons dict, declairé, ſtatué &amp;<lb/>ordonné, diſons, declairons, ſtatuons &amp; ordõnons,<lb/>voulons &amp; nous plaiſt,</orig>
+            <reg resp="#relecture-claude">SAVOIR faisons, que Nous suivant icelui leur bon conseil, et pour les causes, raisons et considérations dessusdites, et autres bonnes et grandes à ce nous mouvant, Avons dit, déclaré, statué et ordonné, disons, déclarons, statuons et ordonnons, voulons et nous plaît,</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="edictetdeclarati00fran_s45"><orig><lb/>Que doreſnauant tous Gentils-hommes qui ſont<lb/>Barons, Chaſtelains, haults Iuſticiers, &amp; Seigneurs<lb/>tenants plein fief de haubert, &amp; chaſcun d'eulx puiſ¬<lb/>ſent viure en leurs maiſons (eſquelles ils habiteront)<lb/>en liberté de leurs cõſciences,</orig><reg resp="#relecture-claude">Que dorénavant tous Gentilshommes qui sont Barons, Châtelains, hauts Justiciers, et Seigneurs tenant plein fief de haubert, et chacun d'eux puissent vivre en leurs maisons (esquelles ils habiteront) en liberté de leurs consciences,</reg></seg> <seg xml:id="edictetdeclarati00fran_s46"><orig>&amp; exercice de la Reli¬<lb/>gion, qu'ils diſent reformee, auecques leur famille &amp;<lb/>ſubiects, qui librement &amp; ſans aucune contraincte<lb/>s'y voudront trouuer.</orig><reg cert="high">et exercice de la Religion, qu'ils disent réformée, avec leur famille et sujets, qui librement et sans aucune contrainte s'y voudront trouver.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s47"><orig><lb/>Et les autres Gentils-hommes ayants fief, auſſi en<lb/>leurs maiſons, pour eulx &amp; leurs familles tant ſeule¬<lb/>ment: moyennant qu'ils ne ſoyent demourans es vil¬<lb/>les, bourgs &amp; villages des Seigneurs haults Iuſticiers,<lb/>aultres que nous:</orig><reg resp="#relecture-claude">Et les autres Gentilshommes ayant fief, aussi en leurs maisons, pour eux et leurs familles tant seulement: moyennant qu'ils ne soient demeurant ès villes, bourgs et villages des Seigneurs hauts Justiciers, autres que nous:</reg></seg> <seg xml:id="edictetdeclarati00fran_s48"><orig>Auquel cas, ils ne pourront eſdicts<pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$8/canvas"/><lb/>lieux faire exercice de ladicte Religion, ſi n'eſt par<lb/>permiſſion &amp; congé de leurſdicts Seigneurs haults<lb/>Iuſticiers, &amp; non aultrement.</orig><reg resp="#relecture-claude">Auquel cas, ils ne pourront èsdits lieux faire exercice de ladite Religion, si n'est par permission et congé de leursdits Seigneurs hauts Justiciers, et non autrement.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s49"><orig><lb/>Qu'en chaſcun Bailliage, Seneſchauſſee &amp; Gou¬<lb/>uernement tenant lieu de Bailliage, comme Peron¬<lb/>ne, Montdidier, Roye, &amp; la Rochelle, &amp; autres de<lb/>ſemblable nature, reſſortiſſant nuemẽt &amp; ſans moyẽ<lb/>en nos Cours de Parlements:</orig><reg resp="#relecture-claude">Qu'en chacun Bailliage, Sénéchaussée et Gouvernement tenant lieu de Bailliage, comme Péronne, Montdidier, Roye, et la Rochelle, et autres de semblable nature, ressortissant nuement et sans moyen en nos Cours de Parlements:</reg></seg> <seg xml:id="edictetdeclarati00fran_s50"><orig>Nous ordonnerons à<lb/>la requeſte deſdicts de la Religiõ vne ville, aux faulx¬<lb/>bourgs de laquelle l'exercice de ladicte Religion ſe<lb/>pourra faire de tous ceulx du reſſort qui y voudront<lb/>aller, &amp; non autrement ny ailleurs.</orig><reg resp="#relecture-claude">Nous ordonnerons à la requête desdits de la Religion une ville, aux faubourgs de laquelle l'exercice de ladite Religion se pourra faire de tous ceux du ressort qui y voudront aller, et non autrement ni ailleurs.</reg></seg></p>
+        <p>
+          <seg xml:id="edictetdeclarati00fran_s51">
+            <orig><lb/>Et neantmoins, chaſcun pourra viure &amp; demou¬<lb/>rer par tout en ſa maiſon libremẽt, ſans eſtre recher¬<lb/>ché ne moleſté, forcé ne contrainct pour le faict de<lb/>ſa conſcience.</orig>
+            <reg resp="#relecture-claude">Et néanmoins, chacun pourra vivre et demeurer partout en sa maison librement, sans être recherché ne molesté, forcé ne contraint pour le fait de sa conscience.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="edictetdeclarati00fran_s52"><orig><lb/>Qu'en toutes les villes, leſquelles ladicte Religion<lb/>eſtoit iuſques au VII. de ce preſent mois de Mars ex¬<lb/>ercee, oultre les aultres villes, qui ſerõt,</orig><reg resp="#relecture-claude">Qu'en toutes les villes, lesquelles ladite Religion était jusques au VII. de ce présent mois de Mars exercée, outre les autres villes, qui seront,</reg></seg> <seg xml:id="edictetdeclarati00fran_s53"><orig>ainſi que dict<lb/>eſt, particulierement ſpecifiees deſdicts Bailliages &amp;<lb/>Seneſchaucees: le meſme exercice ſera cõtinué en vn<lb/>ou deux lieux dedans ladicte ville,</orig><reg resp="#relecture-claude">ainsi que dit est, particulièrement spécifiées desdits Bailliages et Sénéchaussées: le même exercice sera continué en un ou deux lieux dedans ladite ville,</reg></seg> <seg xml:id="edictetdeclarati00fran_s54"><orig>tel ou tels que par<lb/>nous ſera ordõné.</orig><reg cert="high">tel ou tels que par nous sera ordonné.</reg></seg> <seg xml:id="edictetdeclarati00fran_s55"><orig>Sans que ceulx de ladicte Religiõ<lb/>puiſſent s'aider, prendre ne retenir aucun temple ne<lb/>egliſe des gens Eccleſiaſtiques: leſquels nous enten¬<lb/>dons eſtre des maintenãt remis en leurs egliſes,</orig><reg resp="#relecture-claude">Sans que ceux de ladite Religion puissent s'aider, prendre ne retenir aucun temple ne église des gens Ecclésiastiques: lesquels nous entendons être dès maintenant remis en leurs églises,</reg></seg> <seg xml:id="edictetdeclarati00fran_s56"><orig>mai¬<lb/>ſons, biens, poſſeſſions &amp; reuenus, pour en iouir &amp;<pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$9/canvas"/><lb/>vſer tout ainſi qu'ils faiſoyent au parauãt ces tumul¬<lb/>tes: faire &amp; continuer le ſeruice diuin &amp; accouſtumé<lb/>par eux en leurſdictes egliſes,</orig><reg resp="#relecture-claude">maisons, biens, possessions et revenus, pour en jouir et user tout ainsi qu'ils faisaient auparavant ces tumultes: faire et continuer le service divin et accoutumé par eux en leursdites églises,</reg></seg> <seg xml:id="edictetdeclarati00fran_s57"><orig>ſans moleſte ne empeſ¬<lb/>chemẽt quelcõque: ne auſſi qu'ils puiſſent pretendre<lb/>aucune choſe des demolitions qui y ont eſté faictes.</orig><reg resp="#relecture-claude">sans moleste ne empêchement quelconque: ne aussi qu'ils puissent prétendre aucune chose des démolitions qui y ont été faites.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s58"><orig><lb/>Entendons auſſi que la ville &amp; reſſort de la Preuo¬<lb/>ſté &amp; Viconté de Paris ſoyent &amp; demeurent exempts<lb/>de tout exercice de ladicte Religion.</orig><reg cert="low">Entendons aussi que la ville et ressort de la Prévôté et Vicomté de Paris soient et demeurent exempts de tout exercice de ladite Religion.</reg></seg> <seg xml:id="edictetdeclarati00fran_s59"><orig>Et que neant¬<lb/>moins ceulx qui ont leurs maiſons &amp; reuenus dedãs<lb/>ladicte ville &amp; reſſort, puiſſent retourner en leurſdi¬<lb/>ctes maiſons, &amp; iouir de leurſdicts biens paiſible¬<lb/>ment: ſans eſtre forcez ne contraincts,</orig><reg resp="#relecture-claude">Et que néanmoins ceux qui ont leurs maisons et revenus dedans ladite ville et ressort, puissent retourner en leursdites maisons, et jouir de leursdits biens paisiblement: sans être forcés ne contraints,</reg></seg> <seg xml:id="edictetdeclarati00fran_s60"><orig>recherchez ne<lb/>moleſtez du paſſé, ne pour l'aduenir, pour le faict de<lb/>leurs conſciences.</orig><reg resp="#relecture-claude">recherchés ne molestés du passé, ne pour l'avenir, pour le fait de leurs consciences.</reg></seg></p>
+        <p>
+          <seg xml:id="edictetdeclarati00fran_s61">
+            <orig><lb/>Toutes villes ſeront remiſes en leur premier eſtat<lb/>&amp; libre cõmerce, &amp; tous eſtrangers mis &amp; renuoyez<lb/>hors ceſtuy noſtre Royaume, le pluſtoſt que faire ſe<lb/>pourra.</orig>
+            <reg resp="#relecture-claude">Toutes villes seront remises en leur premier état et libre commerce, et tous étrangers mis et renvoyés hors cestui notre Royaume, le plus tôt que faire se pourra.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="edictetdeclarati00fran_s62"><orig><lb/>ET pour rendre les volontez de noſdicts ſubiects<lb/>plus contentes &amp; ſatisfaictes, ordonnons, voulons<lb/>auſſi &amp; nous plaiſt, que chaſcun d'eulx retourne, &amp;<lb/>ſoit conſerué,</orig><reg resp="#relecture-claude">ET pour rendre les volontés de nosdits sujets plus contentes et satisfaites, ordonnons, voulons aussi et nous plaît, que chacun d'eux retourne, et soit conservé,</reg></seg> <seg xml:id="edictetdeclarati00fran_s63"><orig>maintenu &amp; gardé ſoubs noſtre pro¬<lb/>tection en tous ſes biens, honneurs, eſtats, charges<lb/>&amp; offices, de quelque qualité qu'ils ſoyent:</orig><reg cert="high">maintenu et gardé sous notre protection en tous ses biens, honneurs, états, charges et offices, de quelque qualité qu'ils soient:</reg></seg> <seg xml:id="edictetdeclarati00fran_s64"><orig>Nonob¬<lb/>ſtant tous decrets, ſaiſies, procedures, iugements, ſen<lb break="no"/>tences, arreſts contre eux donnez, depuis le treſpas<lb/>du feu Roy Henri noſtre treshonoré Seigneur &amp;<fw type="quiremarks"><lb/>pere</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$10/canvas"/><lb/>pere de louable memoire,</orig><reg resp="#relecture-claude">Nonobstant tous décrets, saisies, procédures, jugements, sentences, arrêts contre eux donnés, depuis le trépas du feu Roi Henri notre très honoré Seigneur et père de louable mémoire,</reg></seg> <seg xml:id="edictetdeclarati00fran_s65"><orig>&amp; execution d'iceulx: tant<lb/>pour le faict de la Religion, voyages faicts dedans &amp;<lb/>dehors ce Royaume par le commandement de no¬<lb/>ſtredict Couſin le Prince de Condé,</orig><reg resp="#relecture-claude">et exécution d'iceux: tant pour le fait de la Religion, voyages faits dedans et dehors ce Royaume par le commandement de notredit Cousin le Prince de Condé,</reg></seg> <seg xml:id="edictetdeclarati00fran_s66"><orig>que pour les ar¬<lb/>mes priſes à ceſte occaſion, &amp; ce qui s'en eſt enſuyui:<lb/>leſquels nous auons declarez &amp; declarons nuls &amp; de<lb/>nul effect.</orig><reg resp="#relecture-claude">que pour les armes prises à cette occasion, et ce qui s'en est ensuivi: lesquels nous avons déclarés et déclarons nuls et de nul effet.</reg></seg> <seg xml:id="edictetdeclarati00fran_s67"><orig>Sans ce que pour raiſon d'iceulx, eulx ne<lb/>leurs enfans, heritiers &amp; ayants cauſe ſoyent aucu¬<lb/>nement empeſchez en la iouiſſance de leurſdicts<lb/>biens &amp; honneurs,</orig><reg resp="#relecture-claude">Sans ce que pour raison d'iceux, eux ne leurs enfants, héritiers et ayants cause soient aucunement empêchés en la jouissance de leursdits biens et honneurs,</reg></seg> <seg xml:id="edictetdeclarati00fran_s68"><orig>ne qu'ils ſoyent tenus en prendre<lb/>ne obtenir de nous aultre prouiſion que ces preſen¬<lb/>tes, par leſquelles nous mettons leurs perſonnes &amp;<lb/>biens en pleine liberté.</orig><reg resp="#relecture-claude">ne qu'ils soient tenus en prendre ne obtenir de nous autre provision que ces présentes, par lesquelles nous mettons leurs personnes et biens en pleine liberté.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s69"><orig><lb/>ET à fin qu'il ne ſoit doubté de la ſincerité &amp;<lb/>droicte intention de noſtredict Couſin le Prince de<lb/>Condé, Auons dict &amp; declairé, diſons &amp; declairons<lb/>que nous reputõs iceluy noſtredict Couſin pour no¬<lb/>ſtre bon parent,</orig><reg resp="#relecture-claude">ET afin qu'il ne soit douté de la sincérité et droite intention de notredit Cousin le Prince de Condé, Avons dit et déclaré, disons et déclarons que nous réputons icelui notredit Cousin pour notre bon parent,</reg></seg> <seg xml:id="edictetdeclarati00fran_s70"><orig>fidele ſubiect &amp; ſeruiteur, cõme auſ¬<lb/>ſi nous tenons tous les Seigneurs, Cheualiers, Gen¬<lb/>tils-hommes, &amp; autres habitans des villes, commu¬<lb/>nautez, bourgades,</orig><reg cert="high">fidèle sujet et serviteur, comme aussi nous tenons tous les Seigneurs, Chevaliers, Gentilshommes, et autres habitants des villes, communautés, bourgades,</reg></seg> <seg xml:id="edictetdeclarati00fran_s71"><orig>&amp; aultres lieux de nos Royaume<lb/>&amp; pays de noſtre obeiſſance, qui l'ont ſuyui, ſecou¬<lb/>ru, aidé &amp; accompagné en ceſte preſente guerre, &amp;<lb/>durãt ceſdicts tumultes,</orig><reg resp="#relecture-claude">et autres lieux de nos Royaume et pays de notre obéissance, qui l'ont suivi, secouru, aidé et accompagné en cette présente guerre, et durant cesdits tumultes,</reg></seg> <seg xml:id="edictetdeclarati00fran_s72"><orig>en quelque part &amp; lieu que<lb/>ſoit de noſtre dict Royaume, pour nos bõs &amp; loyaux<lb/>ſubiects &amp; ſeruiteurs:</orig><reg resp="#relecture-claude">en quelque part et lieu que soit de notredit Royaume, pour nos bons et loyaux sujets et serviteurs:</reg></seg> <seg xml:id="edictetdeclarati00fran_s73"><orig>Croyant &amp; eſtimant que ce<lb/>qui a eſté faict cy deuant par noſdicts ſubiects, tant<fw type="quiremarks"><lb/>B.j.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$11/canvas"/><lb/>pour le faict des armes, qu'eſtabliſſement de la Iuſti¬<lb/>ce miſe entre eulx, iugements &amp; execution d'icelle, a<lb/>eſté faict à bonne fin &amp; intention, &amp; pour noſtre<lb/>ſeruice.</orig><reg resp="#relecture-claude">Croyant et estimant que ce qui a été fait ci-devant par nosdits sujets, tant pour le fait des armes, qu'établissement de la Justice mise entre eux, jugements et exécution d'icelle, a été fait à bonne fin et intention, et pour notre service.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s74"><orig><lb/>Ordonnons auſſi, voulons &amp; nous plaiſt, Que<lb/>noſtredict Couſin le Prince de Condé demeure qui¬<lb/>cte, &amp; par ces preſentes ſignees de noſtre main le qui¬<lb/>ctons de tous les deniers qui ont eſté par luy,</orig><reg resp="#relecture-claude">Ordonnons aussi, voulons et nous plaît, Que notredit Cousin le Prince de Condé demeure quitte, et par ces présentes signées de notre main le quittons de tous les deniers qui ont été par lui,</reg></seg> <seg xml:id="edictetdeclarati00fran_s75"><orig>&amp; par<lb/>ſon commandement &amp; ordonnance prins &amp; leuez<lb/>en nos Receptes &amp; de nos Finances, à quelque ſom¬<lb/>me qu'ils ſe puiſſent monter.</orig><reg resp="#relecture-claude">et par son commandement et ordonnance pris et levés en nos Recettes et de nos Finances, à quelque somme qu'ils se puissent monter.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s76"><orig><lb/>Et ſemblablemẽt qu'il demeure deſchargé de ceulx<lb/>qui ont eſté, ainſi que dict eſt, par luy &amp; ſon ordon¬<lb/>nance auſſi prins, &amp; leuez des Communautez, villes,<lb/>argenteries, rentes, reuenus des egliſes, &amp; aultres de<lb/>par luy employez pour l'occaſiõ de la preſente guer¬<lb/>re:</orig><reg resp="#relecture-claude">Et semblablement qu'il demeure déchargé de ceux qui ont été, ainsi que dit est, par lui et son ordonnance aussi pris, et levés des Communautés, villes, argenteries, rentes, revenus des églises, et autres de par lui employés pour l'occasion de la présente guerre:</reg></seg> <seg xml:id="edictetdeclarati00fran_s77"><orig>Sans ce que luy, les ſiens, ny ceulx qui ont eſté par<lb/>luy commis à la leuee deſdicts deniers, (leſquels, &amp;<lb/>ſemblablemẽt ceulx qui les ont fournis &amp; baillez,</orig><reg cert="low">Sans ce que lui, les siens, ni ceux qui ont été par lui commis à la levée desdits deniers, (lesquels, et semblablement ceux qui les ont fournis et baillés,</reg></seg> <seg xml:id="edictetdeclarati00fran_s78"><orig>en<lb/>demourerõt quictes &amp; deſchargez:) en puiſſent eſtre<lb/>aucunemẽt recherchez pour le preſent, ne pour l'ad¬<lb/>uenir: n'auſſi de la fabrication de la monnoye,</orig><reg resp="#relecture-claude">en demeureront quittes et déchargés:) en puissent être aucunement recherchés pour le présent, ne pour l'avenir: n'aussi de la fabrication de la monnaie,</reg></seg> <seg xml:id="edictetdeclarati00fran_s79"><orig>fon¬<lb/>te d'artillerie, confection de pouldres &amp; ſalpeſtres,<lb/>fortifications de villes, demolitions faictes pour leſ¬<lb/>dictes fortifications par le commandement d'iceluy<lb/>noſtredict Couſin le Prince de Condé en toutes vil¬<lb/>les de ceſtuy noſtre Royaume &amp; pays de noſtre<pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$12/canvas"/><lb/>obeiſſance.</orig><reg resp="#relecture-claude">fonte d'artillerie, confection de poudres et salpêtres, fortifications de villes, démolitions faites pour lesdites fortifications par le commandement d'icelui notredit Cousin le Prince de Condé en toutes villes de cestui notre Royaume et pays de notre obéissance.</reg></seg> <seg xml:id="edictetdeclarati00fran_s80"><orig>Dont les corps &amp; habitants d'icelles vil¬<lb/>les demoureront auſſi deſchargez, &amp; iceulx en deſ¬<lb/>chargeons par ceſdictes preſentes.</orig><reg resp="#relecture-claude">Dont les corps et habitants d'icelles villes demeureront aussi déchargés, et iceux en déchargeons par cesdites présentes.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s81"><orig><lb/>Que tous priſonniers, ſoit de guerre, ou pour le<lb/>faict de la Religion, ſeront reſpectiuement mis en li¬<lb/>berté de leurs perſonnes &amp; biens, ſans payer aucune<lb/>rançon:</orig><reg cert="high">Que tous prisonniers, soit de guerre, ou pour le fait de la Religion, seront respectivement mis en liberté de leurs personnes et biens, sans payer aucune rançon:</reg></seg> <seg xml:id="edictetdeclarati00fran_s82"><orig>En ce non comprins les volleurs, brigands,<lb/>larrons &amp; meurtriers, leſquels ne ſeront comprins<lb/>en ceſdictes preſentes.</orig><reg resp="#relecture-claude">En ce non compris les voleurs, brigands, larrons et meurtriers, lesquels ne seront compris en cesdites présentes.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s83"><orig><lb/>ET pourautant que nous deſirons ſinguliere¬<lb/>ment que toutes les occaſions de ces troubles, tumul¬<lb/>tes &amp; ſeditions ceſſent, reconcilier &amp; vnir les inten¬<lb/>tions &amp; volontez de noſdicts ſubiects les vns enuers<lb/>les aultres,</orig><reg resp="#relecture-claude">ET pour autant que nous désirons singulièrement que toutes les occasions de ces troubles, tumultes et séditions cessent, réconcilier et unir les intentions et volontés de nosdits sujets les uns envers les autres,</reg></seg> <seg xml:id="edictetdeclarati00fran_s84"><orig>&amp; de ceſte vnion maintenir plus facile¬<lb/>ment l'obeiſſance que les vns &amp; les aultres nous doi¬<lb/>uent:</orig><reg resp="#relecture-claude">et de cette union maintenir plus facilement l'obéissance que les uns et les autres nous doivent:</reg></seg> <seg xml:id="edictetdeclarati00fran_s85"><orig>Auons ordonné &amp; ordonnons, entendõs, vou¬<lb/>lons &amp; nous plaiſt,</orig><reg resp="#relecture-claude">Avons ordonné et ordonnons, entendons, voulons et nous plaît,</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s86"><orig><lb/>Que toutes iniures &amp; offenſes que l'iniquité du<lb/>temps, &amp; les occaſions qui en ſont ſuruenues, ont<lb/>peu faire naiſtre entre noſdicts ſubiects, &amp; toutes<lb/>aultres choſes paſſees &amp; cauſees de ces preſens tu¬<lb/>multes, demeureront eſteinctes, comme mortes, en¬<lb/>ſeuelies &amp; non aduenues:</orig><reg resp="#relecture-claude">Que toutes injures et offenses que l'iniquité du temps, et les occasions qui en sont survenues, ont pu faire naître entre nosdits sujets, et toutes autres choses passées et causées de ces présents tumultes, demeureront éteintes, comme mortes, ensevelies et non advenues:</reg></seg> <seg xml:id="edictetdeclarati00fran_s87"><orig>Defendant treſeſtroicte¬<lb/>ment ſur peine de la vie à tous noſdicts ſubiects, de<lb/>quelque eſtat &amp; qualité qu'ils ſoyent, qu'ils n'ayent à<lb/>s'attacher,</orig><reg cert="low">Défendant très étroitement sur peine de la vie à tous nosdits sujets, de quelque état et qualité qu'ils soient, qu'ils n'aient à s'attacher,</reg></seg> <seg xml:id="edictetdeclarati00fran_s88"><orig>iniurier ne prouoquer l'vn l'autre par re¬<lb/>proche de ce qui eſt paſſé, diſputer, quereler, ne con¬<fw type="quiremarks"><lb/>B.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$13/canvas"/><lb/>teſter enſemble du faict de la Religion, offenſer ne<lb/>oultrager de faict ne de parolle: mais ſe contenir &amp;<lb/>viure paiſiblement enſemble,</orig><reg resp="#relecture-claude">injurier ne provoquer l'un l'autre par reproche de ce qui est passé, disputer, quereller, ne contester ensemble du fait de la Religion, offenser ne outrager de fait ne de parole: mais se contenir et vivre paisiblement ensemble,</reg></seg> <seg xml:id="edictetdeclarati00fran_s89"><orig>comme freres, amis &amp;<lb/>concitoyens:</orig><reg cert="high">comme frères, amis et concitoyens:</reg></seg> <seg xml:id="edictetdeclarati00fran_s90"><orig>Sur peine à ceulx qui y contreuiendrõt,<lb/>&amp; qui ſeront cauſe &amp; motifs de l'iniure &amp; offenſe qui<lb/>aduiendroit, d'eſtre ſur le champ, &amp; ſans aultre for¬<lb/>me de proces, punis ſelon la rigueur de noſtre preſen¬<lb/>te Ordonnance.</orig><reg cert="low">Sur peine à ceux qui y contreviendront, et qui seront cause et motifs de l'injure et offense qui adviendrait, d'être sur le champ, et sans autre forme de procès, punis selon la rigueur de notre présente Ordonnance.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s91"><orig><lb/>En conſideration auſſi de laquelle, &amp; du conte¬<lb/>nu cy deſſus, &amp; pour faire ceſſer tout ſcrupule &amp;<lb/>doubte, noſdicts ſubiects ſe departiront &amp; deſiſte¬<lb/>ront de toutes aſſociations qu'ils ont dedans &amp; de¬<lb/>hors ce Royaume &amp; ne feront doreſenauant aucu¬<lb/>nes leuees de deniers,</orig><reg resp="#relecture-claude">En considération aussi de laquelle, et du contenu ci-dessus, et pour faire cesser tout scrupule et doute, nosdits sujets se départiront et désisteront de toutes associations qu'ils ont dedans et dehors ce Royaume et ne feront dorénavant aucunes levées de deniers,</reg></seg> <seg xml:id="edictetdeclarati00fran_s92"><orig>enrollemẽs d'hommes, congre¬<lb/>gations ne aſſemblees aultres que deſſus, &amp; ſans ar¬<lb/>mes:</orig><reg resp="#relecture-claude">enrôlements d'hommes, congrégations ne assemblées autres que dessus, et sans armes:</reg></seg> <seg xml:id="edictetdeclarati00fran_s93"><orig>Ce que nous leur prohibons &amp; defendons auſſi<lb/>ſur peine d'eſtre punis rigoureuſement, &amp; comme<lb/>contempteurs &amp; infracteurs de nos commãdemens<lb/>&amp; ordonnances.</orig><reg resp="#relecture-claude">Ce que nous leur prohibons et défendons aussi sur peine d'être punis rigoureusement, et comme contempteurs et infracteurs de nos commandements et ordonnances.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s94"><orig><lb/>SI DONNONS en mandement par ces<lb/>meſmes preſentes à nos amez &amp; feaux les gens tenãs<lb/>nos Courts de Parlemens, Chambre de nos Cõptes,<lb/>Courts de nos Aydes,</orig><reg resp="#relecture-claude">SI DONNONS en mandement par ces mêmes présentes à nos amés et féaux les gens tenant nos Cours de Parlements, Chambre de nos Comptes, Cours de nos Aides,</reg></seg> <seg xml:id="edictetdeclarati00fran_s95"><orig>Baillifs, Seneſchaulx, &amp; autres<lb/>nos Iuſticiers &amp; Officiers qu'il appartiendra, ou à<lb/>leurs Lieutenants, Que ceſte noſtre preſente Decla¬<lb/>ration &amp; ordonnance ils facent lire,</orig><reg resp="#relecture-claude">Baillis, Sénéchaux, et autres nos Justiciers et Officiers qu'il appartiendra, ou à leurs Lieutenants, Que cette notre présente Déclaration et ordonnance ils fassent lire,</reg></seg> <seg xml:id="edictetdeclarati00fran_s96"><orig>publier &amp; enre¬<lb/>giſtrer en leurs Courts &amp; Iuriſdictions, &amp; icelle en¬<pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$14/canvas"/><lb/>tretenir &amp; faire entretenir, garder &amp; obſeruer inuio¬<lb/>lablement de poinct en poinct,</orig><reg resp="#relecture-claude">publier et enregistrer en leurs Cours et Juridictions, et icelle entretenir et faire entretenir, garder et observer inviolablement de point en point,</reg></seg> <seg xml:id="edictetdeclarati00fran_s97"><orig>&amp; du contenu iouir<lb/>&amp; vſer pleinemẽt &amp; paiſiblement ceulx qu'il appar¬<lb/>tiendra: ceſſants &amp; faiſants ceſſer tous troubles &amp;<lb/>empeſchements au contraire.</orig><reg resp="#relecture-claude">et du contenu jouir et user pleinement et paisiblement ceux qu'il appartiendra: cessant et faisant cesser tous troubles et empêchements au contraire.</reg></seg></p>
+        <p><seg xml:id="edictetdeclarati00fran_s98"><orig><lb/>Car tel eſt noſtre plaiſir.</orig><reg cert="high">Car tel est notre plaisir.</reg></seg> <seg xml:id="edictetdeclarati00fran_s99"><orig>En teſmoing de ce nous<lb/>auons faict mettre noſtre ſeel à ceſdictes preſentes.</orig><reg resp="#relecture-claude">En témoin de ce nous avons fait mettre notre sceau à cesdites présentes.</reg></seg></p>
+        <dateline>
+          <seg xml:id="edictetdeclarati00fran_s100">
+            <orig><lb/>Donné à Amboiſe le XIX. iour de Mars, l'an de<lb/>grace mil cinq cens ſoixante &amp; deux, &amp; de noſtre re¬<lb/>gne le troiſieme.</orig>
+            <reg cert="high">Donné à Amboise le XIX. jour de Mars, l'an de grâce mil cinq cents soixante et deux, et de notre règne le troisième.</reg>
+          </seg>
+        </dateline>
+        <signed>
+          <seg xml:id="edictetdeclarati00fran_s101">
+            <orig><lb/>Signé CHARLES.</orig>
+            <reg cert="high">Signé CHARLES.</reg>
+          </seg>
+        </signed>
+        </div><div><p>
+          <seg xml:id="edictetdeclarati00fran_s102">
+            <orig><lb/>Et au deſſous,</orig>
+            <reg cert="low">Et au-dessous,</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="edictetdeclarati00fran_s103">
+            <orig><lb/>Par le Roy en ſon Conſeil, ROBERTET.</orig>
+            <reg cert="high">Par le Roi en son Conseil, ROBERTET.</reg>
+          </seg>
+        </signed>
+        </div><div><p>
+          <seg xml:id="edictetdeclarati00fran_s104">
+            <orig><lb/>Et ſeellé en cire iaulne à double queue de parche¬<lb/>min pendant.</orig>
+            <reg resp="#relecture-claude">Et scellé en cire jaune à double queue de parchemin pendant.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$15/canvas"/>
+        <p><seg xml:id="edictetdeclarati00fran_s105"><orig><lb/>LECTA, publicata &amp; regiſtrata, audito Procu¬<lb/>ratore Generali Regis, in præſentia ſuperilluſtrium<lb/>Principum ac Dominorum Cardinalis à Borbonio,<lb/>&amp; Ducis Montiſpenſerij, ad hoc ſpecialiter à Domi¬<lb/>no noſtro Rege Chriſtianiſſimo miſſorum.</orig><reg resp="#relecture-claude">LECTA, publicata et registrata, audito Procuratore Generali Regis, in præsentia superillustrium Principum ac Dominorum Cardinalis a Borbonio, et Ducis Montispenserii, ad hoc specialiter a Domino nostro Rege Christianissimo missorum.</reg></seg> <seg xml:id="edictetdeclarati00fran_s106"><orig>Pariſiis<lb/>in Parlamento die XXVII. menſis Martij, anno Do¬<lb/>mini milleſimo quingenteſimo ſexageſimo ſecun¬<lb/>do, ante Paſcha.</orig><reg resp="#relecture-claude">Parisiis in Parlamento die XXVII. mensis Martii, anno Domini millesimo quingentesimo sexagesimo secundo, ante Pascha.</reg></seg></p>
+        <signed>
+          <seg xml:id="edictetdeclarati00fran_s107">
+            <orig><lb/>DV TILLET.</orig>
+            <reg cert="high">DU TILLET.</reg>
+          </seg>
+        </signed>
+        </div><div><p>
+          <seg xml:id="edictetdeclarati00fran_s108">
+            <orig><lb/>LECTA ſimiliter, publicata &amp; regiſtrata,<lb/>audito Procuratore Generali Regis, in Camera ra¬<lb/>tionum Regiarum, anno &amp; die ſupradictis.</orig>
+            <reg resp="#relecture-claude">LECTA similiter, publicata et registrata, audito Procuratore Generali Regis, in Camera rationum Regiarum, anno et die supradictis.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="edictetdeclarati00fran_s109">
+            <orig><lb/>FROMAGET.</orig>
+            <reg cert="high">FROMAGET.</reg>
+          </seg>
+        </signed>
+        </div><div><p rend="styled">
+          <seg xml:id="edictetdeclarati00fran_s110">
+            <orig><lb/>Leues, publiees &amp; enregiſtrees à la Cour des Aydes, oy<lb/>&amp; conſentãt le Procureur General du Roy, le XXVII. iour<lb/>de Mars, 1562, auant Paſques.</orig>
+            <reg resp="#relecture-claude">Lues, publiées et enregistrées à la Cour des Aides, ouï et consentant le Procureur Général du Roi, le XXVII. jour de Mars, 1562, avant Pâques.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <signed>
+          <seg xml:id="edictetdeclarati00fran_s111">
+            <orig><lb/>LE SVEVR.</orig>
+            <reg resp="#relecture-claude">LE SUEUR.</reg>
+          </seg>
+        </signed>
+        <note type="handwritten"><lb/>Leues pliees &amp; &amp; enriſtrees a la<lb/>cour des Aydes oy et conſentãt le procureur<lb/>General du Roy le</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$16/canvas"/>
+        <note type="handwritten"><lb/>Leues publees et en enrgiſtrees a la cour<lb/>x<lb/>des Aydes oy et conſentãt le procureur General du Roy<lb/>du Roy le xxxvii iour de mar auant paſques</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$17/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/edictetdeclarati00fran%2Fedictetdeclarati00fran_jp2.zip%2Fedictetdeclarati00fran_jp2%2Fedictetdeclarati00fran_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/edictetdeclarati00fran$21/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

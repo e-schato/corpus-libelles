@@ -1,0 +1,569 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brief discours sur la vie et trespas de feu messire Françoys duc de Montmorancy,...</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="46">46 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0064</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Brief discours sur la vie et trespas de feu messire Françoys duc de Montmorancy,...</title>
+          <date when="1579">1579</date>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">briefdiscourssur00pidl</idno>
+                <idno type="ARK">ark:/13960/t1vd7hc8m</idno>
+                <ref target="https://archive.org/details/briefdiscourssur00pidl">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/briefdiscourssur00pidl/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0064</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$2/canvas"/>
+        <note type="handwritten"><lb/>27316</note>
+        <note type="handwritten"><lb/>2</note>
+        <note type="handwritten"><lb/>wdpa</note>
+        <note type="handwritten"><lb/>[La Jessée (Jean de)]?</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$8/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$9/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$10/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$11/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$12/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$13/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$14/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$15/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$16/canvas"/>
+        <note type="handwritten"><lb/>liu. 108. du Ret<lb/>p. 25.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="briefdiscourssur00pidl_s1">
+              <orig><lb/>BRIEF DISCOVRS,</orig>
+              <reg resp="#relecture-claude">BREF DISCOURS,</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s2">
+              <orig><lb/>SVR LA VIE ET</orig>
+              <reg cert="high">SUR LA VIE ET</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s3">
+              <orig><lb/>TRESPAS, DE FEV</orig>
+              <reg resp="#relecture-claude">TRÉPAS, DE FEU</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s4">
+              <orig><lb/>MESSIRE FRANÇOIS</orig>
+              <reg resp="#relecture-claude">MESSIRE FRANÇOIS</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s5">
+              <orig><lb/>Duc de Montmorency, Pair, &amp;</orig>
+              <reg cert="high">Duc de Montmorency, Pair, et</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s6">
+              <orig><lb/>Mareſchal de France: &amp; Gouuer¬<lb/>neur de l'Iſle de France.</orig>
+              <reg cert="low">Maréchal de France: et Gouverneur de l'Île de France.</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s7">
+              <orig><lb/>P. I. D. L. G.</orig>
+              <reg cert="high">P. I. D. L. G.</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s8">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s9">
+              <orig><lb/>Par Pierre Cheuillot Imprimeur de¬<lb/>meurant deuant le petit Na¬<lb/>uarre, à l'Image S. Iean</orig>
+              <reg cert="low">Par Pierre Chevillot Imprimeur demeurant devant le petit Navarre, à l'Image S. Jean</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s10">
+              <orig><lb/>l'Euangeliſte.</orig>
+              <reg resp="#relecture-claude">l'Évangéliste.</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s11">
+              <orig><lb/>M. D. LXXIX.</orig>
+              <reg cert="low">M. D. LXXIX.</reg>
+            </seg>
+            <seg xml:id="briefdiscourssur00pidl_s12">
+              <orig><lb/>AVEC PRIVILEGE.</orig>
+              <reg cert="low">AVEC PRIVILÈGE.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>10</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$17/canvas"/>
+        <note type="handwritten"><lb/>Acc 85-199(2)</note>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$18/canvas"/>
+        <head>
+          <seg xml:id="briefdiscourssur00pidl_s13">
+            <orig><lb/>BRIEF DISCOVRS<lb/>SVR LA VIE, ET TRES¬<lb/>pas, de feu Meſſire Francois Duc<lb/>de Montmorency, Pair, &amp; Ma¬<lb/>reſchal de France: &amp; Gouuerneur<lb/>de l'Iſle d'icelle.</orig>
+            <reg resp="#relecture-claude">BREF DISCOURS SUR LA VIE, ET TRÉpas, de feu Messire François Duc de Montmorency, Pair, et Maréchal de France: et Gouverneur de l'Île d'icelle.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="briefdiscourssur00pidl_s14"><orig><lb/><hi rend="drop-capital">I</hi>E veux diſcourir ſuccincte¬<lb/>ment ſur la vie, &amp; treſpas de<lb/>feu Meſſire François De<lb/>Montmorency: iaçoit que la plus<lb/>part d'entre nous ſoit deuëment<lb/>informée de l'ancienneté, &amp; gran¬<lb/>deur de ſa maiſon, &amp; de ſa race.</orig><reg resp="#relecture-claude">JE veux discourir succinctement sur la vie, et trépas de feu Messire François De Montmorency: jaçoit que la plupart d'entre nous soit dûment informée de l'ancienneté, et grandeur de sa maison, et de sa race.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s15"><orig>Son<lb/>Pere fuſt Meſſire Anne de Mont¬<lb/>morency, premierement Grand<lb/>Maiſtre, &amp; Mareſchal de France, &amp;<lb/>puis Conneſtable.</orig><reg cert="low">Son Père fut Messire Anne de Montmorency, premièrement Grand Maître, et Maréchal de France, et puis Connétable.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s16"><orig>Sa merueilleuſe<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$19/canvas"/><milestone unit="page" n="4"/><lb/>experience aux affaires, auec la ſa¬<lb/>geſſe, &amp; longue continuité des ſer¬<lb/>uices qu'il a faits à ceſte Couronne,<lb/>ne ſçauroient auoir eu vn plus inſi¬<lb/>gne teſmoignage de ſa preud'ho¬<lb/>mie,</orig><reg cert="low">Sa merveilleuse expérience aux affaires, avec la sagesse, et longue continuité des services qu'il a faits à cette Couronne, ne sauraient avoir eu un plus insigne témoignage de sa prud'homie,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s17"><orig>que ceſte playe (trop plus ho¬<lb/>norable, que mortelle) qu'il receut<lb/>aagé de quatre vingts ans, à la ba¬<lb/>taille de ſainct Denys, eſtant Chef,<lb/>&amp; Lieutenant general de l'armée<lb/>du Roy: &amp; mourãt toſt aprez,</orig><reg resp="#relecture-claude">que cette plaie (trop plus honorable, que mortelle) qu'il reçut âgé de quatre-vingts ans, à la bataille de Saint-Denis, étant Chef, et Lieutenant général de l'armée du Roi: et mourant tôt après,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s18"><orig>non<lb/>ſans dementir par vne fin ſi heu¬<lb/>reuſe la ſiniſtre opinion de ſes en¬<lb/>uieux, &amp; calomniateurs.</orig><reg resp="#relecture-claude">non sans démentir par une fin si heureuse la sinistre opinion de ses envieux, et calomniateurs.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s19"><orig>Sous le re¬<lb/>gne de François premier du nom il<lb/>eſpouſa Madame Magdaleine de<lb/>Sauoye, encore viuante.</orig><reg resp="#relecture-claude">Sous le règne de François premier du nom il épousa Madame Madeleine de Savoie, encore vivante.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s20"><orig>D'icelle<lb/>il eut pluſieurs fils &amp; filles: deſquels<lb/>François de Montmorency eſtoit<lb/>l'aiſné, &amp; naſquit à Paris l'an mil<lb/>cinq cens trente &amp; vn, ayant pour<lb/>ſes Parrains le grand Roy François,<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$20/canvas"/><milestone unit="page" n="5"/><lb/>&amp; François de Bourbon Conte de<lb/>ſainct Paul.</orig><reg resp="#relecture-claude">D'icelle il eut plusieurs fils et filles: desquels François de Montmorency était l'aîné, et naquit à Paris l'an mil cinq cent trente-et-un, ayant pour ses Parrains le grand Roi François, et François de Bourbon Comte de Saint-Pol.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s21"><orig>Cependant ſon Pere<lb/>eſtant ores auancé, ores aſſailly de<lb/>Fortune, il acreuſt en age, &amp; di¬<lb/>gnité: meſmemẽt alors que le Roy<lb/>Henry venãt à ſucceder au Royau¬<lb/>me,</orig><reg resp="#relecture-claude">Cependant son Père étant ores avancé, ores assailli de Fortune, il accrut en âge, et dignité: mêmement alors que le Roi Henri venant à succéder au Royaume,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s22"><orig>il n'oublia point les bons de¬<lb/>uoirs, &amp; trauaux, qu'auoit ſuppor¬<lb/>té Monſieur le Cõneſtable: lequel<lb/>il honoroit du commun nom de<lb/>Compere, ayant tenu ſur les fonts<lb/>vn ſien autre fils.</orig><reg cert="low">il n'oublia point les bons devoirs, et travaux, qu'avait supporté Monsieur le Connétable: lequel il honorait du commun nom de Compère, ayant tenu sur les fonts un sien autre fils.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s23"><orig>Cependant il fait<lb/>exercer l'aiſné aux affaires, &amp; le deſ¬<lb/>diant au ſeruice de ſon Prince, fiſt<lb/>tant qu'il pratiqua aiſément le ma¬<lb/>riage d'entre Madame Diane L.<lb/>de France, &amp; ce ſien premier fils:<lb/>nonobſtant les difficultez, &amp; pre¬<lb/>tentes d'vn autre party beaucoup<lb/>moindre.</orig><reg resp="#relecture-claude">Cependant il fait exercer l'aîné aux affaires, et le dédiant au service de son Prince, fit tant qu'il pratiqua aisément le mariage d'entre Madame Diane L. de France, et ce sien premier fils: nonobstant les difficultés, et prétentes d'un autre parti beaucoup moindre.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s24"><orig>Ce qui aduint l'an mil<lb/>cinq cens cinquante deux.</orig><reg resp="#relecture-claude">Ce qui advint l'an mil cinq cent cinquante-deux.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s25"><orig>Alors il<lb/>fuſt fait Gouuerneur de la ville de<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$21/canvas"/><milestone unit="page" n="6"/><lb/>Paris, &amp; Iſle de France.</orig><reg resp="#relecture-claude">Alors il fut fait Gouverneur de la ville de Paris, et Île de France.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s26"><orig>Depuis nos<lb/>guerres ciuiles prenant origine &amp;<lb/>accroiſſement auec le temps, il ne<lb/>ſ'eſt iamais monſtré autre que vray<lb/>ſubiet, &amp; ſeruiteur de nos Roys:<lb/>ayant eu fuſt en paix, fuſt en guer¬<lb/>re, beaucoup de belles charges, &amp;<lb/>commiſſions, tant dedans que de¬<lb/>hors ce Royaume.</orig><reg cert="high">Depuis nos guerres civiles prenant origine et accroissement avec le temps, il ne s'est jamais montré autre que vrai sujet, et serviteur de nos Rois: ayant eu fût en paix, fût en guerre, beaucoup de belles charges, et commissions, tant dedans que dehors ce Royaume.</reg></seg></p>
+        <p><seg xml:id="briefdiscourssur00pidl_s27"><orig><lb/>IL s'eſt trouué en perſonne aux<lb/>batailles, &amp; rencontres plus ſigna¬<lb/>lées, pendãt noz malheureux trou¬<lb/>bles, &amp; diſſentions inteſtines: meſ¬<lb/>mes quand la ville de Blois fuſt re¬<lb/>priſe par les Catholiques,</orig><reg resp="#relecture-claude">IL s'est trouvé en personne aux batailles, et rencontres plus signalées, pendant nos malheureux troubles, et dissensions intestines: mêmes quand la ville de Blois fut reprise par les Catholiques,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s28"><orig>&amp; la Cour<lb/>s'y trouuãt toſt apres, le Roy Char¬<lb/>les neufieſme le crea Mareſchal de<lb/>France, l'an mil cinq cens ſoixante<lb/>&amp; deux.</orig><reg resp="#relecture-claude">et la Cour s'y trouvant tôt après, le Roi Charles neuvième le créa Maréchal de France, l'an mil cinq cent soixante-et-deux.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s29"><orig>Le ſoing, &amp; la preuoyance,<lb/>dont il vſa depuis eſtant employé<lb/>aux guerres, à touſiours confirmé la<lb/>bonne intention, &amp; fidelité de luy,<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$22/canvas"/><milestone unit="page" n="7"/><lb/>&amp; des ſiens.</orig><reg resp="#relecture-claude">Le soin, et la prévoyance, dont il usa depuis étant employé aux guerres, a toujours confirmé la bonne intention, et fidélité de lui, et des siens.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s30"><orig>Car à la premiere batail<lb break="no"/>le qui fuſt donnee à Dreux en l'an<lb/>que deſſus, non ſeulement Mon¬<lb/>ſieur le Coneſtable s'y trouua,<lb/>y eſtant arreſté priſonnier de ceux<lb/>du party contraire: mais y auoit<lb/>auſſi amené quatre de ſes fils,</orig><reg resp="#relecture-claude">Car à la première bataille qui fut donnée à Dreux en l'an que dessus, non seulement Monsieur le Connétable s'y trouva, y étant arrêté prisonnier de ceux du parti contraire: mais y avait aussi amené quatre de ses fils,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s31"><orig>teſ¬<lb/>moins Gabriel de Mont-morancy,<lb/>ſieur de Mombron, qui eſtoit le<lb/>quatrieſme, &amp; y fuſt tué parmy la<lb/>meſleé.</orig><reg resp="#relecture-claude">témoins Gabriel de Montmorency, sieur de Mombron, qui était le quatrième, et y fut tué parmi la mêlée.</reg></seg></p>
+        <p>
+          <seg xml:id="briefdiscourssur00pidl_s32">
+            <orig><lb/>Quand les ſeconds troubles ſe<lb/>rallumerent en France, Monſieur le<lb/>Coneſtable nõ moins chargé d'hõ¬<lb/>neurs, que d'ãneés, ſe preſenta har¬<lb/>dimẽt à la teſte des ennemis, &amp; fuſt<lb/>bleſſé à mort, ainſi que nous auons<lb/>de-ja mis en auant, l'an mil cinq cẽs<lb/>ſoixante-ſept.</orig>
+            <reg resp="#relecture-claude">Quand les seconds troubles se rallumèrent en France, Monsieur le Connétable non moins chargé d'honneurs, que d'années, se présenta hardiment à la tête des ennemis, et fut blessé à mort, ainsi que nous avons déjà mis en avant, l'an mil cinq cent soixante-sept.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="briefdiscourssur00pidl_s33"><orig><lb/>Et auſſi ſçauons-nous tresbien en<lb/>quel deuoir ſe miſt Monſieur de<lb/>Mont-morency, ſon fils, ſans la cõ¬<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$23/canvas"/><milestone unit="page" n="8"/><lb/>duitte, &amp; ſageſſe duquel, il eſt cer¬<lb/>tain que l'artillerie, &amp; les Suyſſes du<lb/>Roy, eſtoiẽt treſ-mal gardez.</orig><reg resp="#relecture-claude">Et aussi savons-nous très bien en quel devoir se mit Monsieur de Montmorency, son fils, sans la conduite, et sagesse duquel, il est certain que l'artillerie, et les Suisses du Roi, étaient très mal gardés.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s34"><orig>Tou¬<lb/>tesfois la calomnie qui aboye vo¬<lb/>lontiets la vertu, n'a ceſſé de liurer<lb/>touſiours quelques trauerſes à ce<lb/>bon Seigneur: lequel nonobſtant<lb/>la deuotion,</orig><reg resp="#relecture-claude">Toutefois la calomnie qui aboie volontiers la vertu, n'a cessé de livrer toujours quelques traverses à ce bon Seigneur: lequel nonobstant la dévotion,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s35"><orig>&amp; affectueuſe volon¬<lb/>té, qu'il a eu au bien de la France, &amp;<lb/>de noz Roys, ainſi qu'il l'a fait pa¬<lb/>roiſtre où les occaſions ſe ſont of¬<lb/>fertes: ne s'eſt peu garantir des alga¬<lb/>rades,</orig><reg resp="#relecture-claude">et affectueuse volonté, qu'il a eu au bien de la France, et de nos Rois, ainsi qu'il l'a fait paraître où les occasions se sont offertes: ne s'est pu garantir des algarades,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s36"><orig>&amp; perils, qui ſuyuent com¬<lb/>munément ceux qui ſont erigez en<lb/>quelque eminente dignité.</orig><reg resp="#relecture-claude">et périls, qui suivent communément ceux qui sont érigés en quelque éminente dignité.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s37"><orig>Mais<lb/>pource que nous auons veu à noz<lb/>portes ce qui en eſt aduenu, &amp; qu'il<lb/>n'eſt ia beſoin de rafrechir la me¬<lb/>moire de ces playes, ie me contan¬<lb/>teray de prier ceux qui ont aymé le<lb/>nom,</orig><reg resp="#relecture-claude">Mais pource que nous avons vu à nos portes ce qui en est advenu, et qu'il n'est jà besoin de rafraîchir la mémoire de ces plaies, je me contenterai de prier ceux qui ont aimé le nom,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s38"><orig>&amp; debonnaireté de feu Mon¬<lb/>ſieur le Mareſchal, de ſe repreſenter<fw type="quiremarks"><lb/>la</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$24/canvas"/><milestone unit="page" n="9"/><lb/>la conſtante patience, ou patiente<lb/>conſtance, dont il s'eſt preualu en<lb/>ſes dernieres aduerſitez: iuſques à<lb/>ſurmonter par ſes modeſtes com¬<lb/>portemẽs l'audace,</orig><reg resp="#relecture-claude">et débonnaireté de feu Monsieur le Maréchal, de se représenter la constante patience, ou patiente constance, dont il s'est prévalu en ses dernières adversités: jusques à surmonter par ses modestes comportements l'audace,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s39"><orig>&amp; inimitié meſ¬<lb/>mes de ceux qui ſembloyent eſtre<lb/>peu affectez au bien de ſa maiſon.</orig><reg cert="high">et inimitié mêmes de ceux qui semblaient être peu affectés au bien de sa maison.</reg></seg><seg xml:id="briefdiscourssur00pidl_s40"><orig><lb/>Ce que ie luy attribueray à treſ¬<lb/>grãde louange, &amp; ne veux obmet¬<lb/>tre d'inſerer icy quelques vers d'vn<lb/>Poëte de ce temps, qui daigna bien<lb/>vn iour recommander ſes vertus en<lb/>ceſte façon.</orig><reg resp="#relecture-claude">Ce que je lui attribuerai à très grande louange, et ne veux omettre d'insérer ici quelques vers d'un Poète de ce temps, qui daigna bien un jour recommander ses vertus en cette façon.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s41">
+              <orig><lb/>Ce Duc Atheniẽ, Chef de ſa Republique</orig>
+              <reg cert="high">Ce Duc Athénien, Chef de sa République</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s42">
+              <orig><lb/>Ce braue Alcibiade, vn des foudres de</orig>
+              <reg cert="high">Ce brave Alcibiade, un des foudres de</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s43">
+              <orig><lb/>Mars,</orig>
+              <reg cert="high">Mars,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s44">
+              <orig><lb/>Qui guerroya pour elle en mille &amp; mille<lb/>pars:</orig>
+              <reg resp="#relecture-claude">Qui guerroya pour elle en mille et mille parts:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s45">
+              <orig><lb/>Vid frauder laſchement ſa valeur He¬<lb/>roique.</orig>
+              <reg resp="#relecture-claude">Vit frauder lâchement sa valeur Héroïque.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$25/canvas"/>
+        <milestone unit="page" n="10"/>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s46">
+              <orig><lb/>Le Perſe auoit receu ce Capitaine A¬<lb/>tique,</orig>
+              <reg resp="#relecture-claude">Le Perse avait reçu ce Capitaine Attique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s47">
+              <orig><lb/>Quand banny de ſa terre il guida ſes ſou¬<lb/>dars</orig>
+              <reg resp="#relecture-claude">Quand banni de sa terre il guida ses soudards</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s48">
+              <orig><lb/>Contre ſes fiers hayneurs: qui par la fui¬<lb/>te eſpars</orig>
+              <reg resp="#relecture-claude">Contre ses fiers haineurs: qui par la fuite épars</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s49">
+              <orig><lb/>Acreurent (luy remis) ſon heur, &amp; gloire<lb/>antique.</orig>
+              <reg cert="low">Accrurent (lui remis) son heur, et gloire antique.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s50">
+              <orig><lb/>Ore pourtant, Seigneur, que l'on te</orig>
+              <reg cert="high">Ore pourtant, Seigneur, que l'on te</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s51">
+              <orig><lb/>tend le bras,</orig>
+              <reg cert="high">tend le bras,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s52">
+              <orig><lb/>Tu plais au lieu de nuire: &amp; ſi retourne¬<lb/>ras</orig>
+              <reg cert="high">Tu plais au lieu de nuire: et si retourneras</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s53">
+              <orig><lb/>Non cõme Alcibiade, en exil volõtaire,</orig>
+              <reg cert="high">Non comme Alcibiade, en exil volontaire,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s54">
+              <orig><lb/>Où traiſtrement il fuſt aſſaſſiné des</orig>
+              <reg resp="#relecture-claude">Où traîtrement il fut assassiné des</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s55">
+              <orig><lb/>ſiens:</orig>
+              <reg cert="high">siens:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s56">
+              <orig><lb/>Mais en tes digniteZ, pour ſuruiure au</orig>
+              <reg cert="high">Mais en tes dignités, pour survivre au</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s57">
+              <orig><lb/>contraire</orig>
+              <reg cert="high">contraire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s58">
+              <orig><lb/>Plus craint des Ennemis, &amp; moins hay</orig>
+              <reg cert="low">Plus craint des Ennemis, et moins haï</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s59">
+              <orig><lb/>des tiens.</orig>
+              <reg cert="high">des tiens.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$26/canvas"/>
+        <milestone unit="page" n="11"/>
+        <p><seg xml:id="briefdiscourssur00pidl_s60"><orig><lb/>Apres que Dieu permit que le<lb/>Roy fuſt retourné de Poloigne, &amp;<lb/>qu'on euſt meurement examiné le<lb/>fait de Meſſieurs les Mareſchaulx<lb/>de Montmorency, &amp; de Coſſé: cha¬<lb/>cun de nous peuſt facilement co¬<lb/>gnoiſtre en quelle recommenda¬<lb/>tion ils eſtoient à ſa Maieſté,</orig><reg resp="#relecture-claude">Après que Dieu permit que le Roi fût retourné de Pologne, et qu'on eût mûrement examiné le fait de Messieurs les Maréchaux de Montmorency, et de Cossé: chacun de nous put facilement connaître en quelle recommandation ils étaient à sa Majesté,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s61"><orig>puis<lb/>qu'ils furent ſi heureuſement eſlar¬<lb/>gis à leur aduantage, &amp; contante¬<lb/>ment.</orig><reg resp="#relecture-claude">puisqu'ils furent si heureusement élargis à leur avantage, et contentement.</reg></seg></p>
+        <p>
+          <seg xml:id="briefdiscourssur00pidl_s62">
+            <orig><lb/>Et de fait on a veu depuis com¬<lb/>bien grande a eſté la douceur, &amp;<lb/>prudence dudit ſieur de Montmo¬<lb/>rency: du cõſeil, &amp; ſageſſe duquel<lb/>on s'eſt ſoigneuſement ſeruy, quãd<lb/>l'vrgence des affaires le requeroit.</orig>
+            <reg cert="low">Et de fait on a vu depuis combien grande a été la douceur, et prudence dudit sieur de Montmorency: du conseil, et sagesse duquel on s'est soigneusement servi, quand l'urgence des affaires le requérait.</reg>
+          </seg>
+          <seg xml:id="briefdiscourssur00pidl_s63">
+            <orig><lb/>Auſſi eſtoit-ce vn perſonnage de<lb/>merite, de valeur, &amp; de lettres: &amp;<lb/>digne des eſtats qu'il honoroit plꝰ<lb break="no"/>toſt, qu'il fuſt honoré par eux.</orig>
+            <reg cert="low">Aussi était-ce un personnage de mérite, de valeur, et de lettres: et digne des états qu'il honorait plutôt, qu'il fût honoré par eux.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="briefdiscourssur00pidl_s64"><orig><lb/>Or d'autant que ce monde eſt v¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$27/canvas"/><milestone unit="page" n="12"/><lb/>ne eſtrange Chimere, ou pour<lb/>mieux dire vn gouffre de miſeres,<lb/>&amp; calamitez, qui n'eſpargnent nõ<lb/>plus les nobles, que les artiſans, &amp;<lb/>les riches, que les pauures: il ne<lb/>faut s'eſtonner ſi les Princes, &amp; Sei¬<lb/>gneurs, encourent maints deſa¬<lb/>ſtres, &amp; inconueniens.</orig><reg resp="#relecture-claude">Or d'autant que ce monde est une étrange Chimère, ou pour mieux dire un gouffre de misères, et calamités, qui n'épargnent non plus les nobles, que les artisans, et les riches, que les pauvres: il ne faut s'étonner si les Princes, et Seigneurs, encourent maints désastres, et inconvénients.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s65"><orig>Et pour ne<lb/>tirer en longueur ce petit diſcours,<lb/>ie diray en paſſant que Dieu a viſi¬<lb/>té non ſeulement de ces verges icy<lb/>feu Monſieur le Mareſchal, mais<lb/>encore de certaines maladies que<lb/>luy ont engendré les peines, &amp; faſ¬<lb/>cheries qu'il a autresfois enduré.</orig><reg cert="high">Et pour ne tirer en longueur ce petit discours, je dirai en passant que Dieu a visité non seulement de ces verges ici feu Monsieur le Maréchal, mais encore de certaines maladies que lui ont engendré les peines, et fâcheries qu'il a autrefois enduré.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s66"><orig>Ie<lb/>tairay le mal des gouſtes, auſquel¬<lb/>les il eſtoit ordinairement ſubiet:<lb/>&amp; m'arreſteray ſur ce qui auoit plus<lb/>alteré ſa ſanté depuis quelques<lb/>iours.</orig><reg resp="#relecture-claude">Je tairai le mal des gouttes, auxquelles il était ordinairement sujet: et m'arrêterai sur ce qui avait plus altéré sa santé depuis quelques jours.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s67"><orig>Car eſtant n'aguieres lo¬<lb/>gé au Louure, il ſentit inopinemẽt<lb/>les attaintes comme d'vne ſoudai¬<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$28/canvas"/><milestone unit="page" n="13"/><lb/>ne apoplexie, &amp; eſuanouyſſement<lb/>treſdangereux.</orig><reg resp="#relecture-claude">Car étant naguères logé au Louvre, il sentit inopinément les atteintes comme d'une soudaine apoplexie, et évanouissement très dangereux.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s68"><orig>Au moyen dequoy<lb/>on eſtimoit qu'il fuſt deſia mort,<lb/>&amp; n'euſt eſté le prompt ſecours dõt<lb/>il fuſt aſſiſté, &amp; les remedes plus cõ¬<lb/>uenables deſquels on ſe peuſt ad¬<lb/>uiſer, il n'y auoit pas grand' appa¬<lb/>rence de ſa gueriſon: qui a eſté auſ¬<lb/>ſi telle quelle pour vn peu de tẽps.</orig><reg resp="#relecture-claude">Au moyen de quoi on estimait qu'il fût déjà mort, et n'eût été le prompt secours dont il fut assisté, et les remèdes plus convenables desquels on se put aviser, il n'y avait pas grand' apparence de sa guérison: qui a été aussi telle quelle pour un peu de temps.</reg></seg><seg xml:id="briefdiscourssur00pidl_s69"><orig><lb/>Et de fait à peine s'eſtoit-il retiré<lb/>dans ſa maiſon d'Eſcoan, que la<lb/>nouuelle fuſt qu'il eſtoit rencheut<lb/>en vne ſemblable, ou pire mala¬<lb/>die.</orig><reg resp="#relecture-claude">Et de fait à peine s'était-il retiré dans sa maison d'Écouen, que la nouvelle fut qu'il était renchu en une semblable, ou pire maladie.</reg></seg></p>
+        <p><seg xml:id="briefdiscourssur00pidl_s70"><orig><lb/>De maniere que luy deſcendant<lb/>du cerueau, &amp; venant à rengreger<lb/>de iour à autre, elle luy cauſa vne<lb/>apoſtume aux poulmons, iuſques<lb/>à luy offencer le cœur peu à peu: &amp;<lb/>finalement le contraignit aller de<lb/>vie à treſpas,</orig><reg resp="#relecture-claude">De manière que lui descendant du cerveau, et venant à rengréger de jour à autre, elle lui causa une apostume aux poumons, jusques à lui offenser le cœur peu à peu: et finalement le contraignit aller de vie à trépas,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s71"><orig>le ſixieſme iour du<lb/>mois de May l'an de grace mil cinq<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$29/canvas"/><milestone unit="page" n="14"/><lb/>cens ſeptante &amp; neuf, enuiron les<lb/>ſept heures du matin.</orig><reg resp="#relecture-claude">le sixième jour du mois de Mai l'an de grâce mil cinq cent septante-et-neuf, environ les sept heures du matin.</reg></seg></p>
+        <p><seg xml:id="briefdiscourssur00pidl_s72"><orig><lb/>Voyla en ſomme comment ce<lb/>debonnaire Seigneut a veſcu, &amp;<lb/>quel a eſté l'accident de ſa mort:<lb/>eſtant decedé ſur la quarante &amp;<lb/>neufieſme anneé de ſon aage, au<lb/>treſ-grand regret de ſes parents, &amp;<lb/>amys.</orig><reg resp="#relecture-claude">Voilà en somme comment ce débonnaire Seigneur a vécu, et quel a été l'accident de sa mort: étant décédé sur la quarante-et-neuvième année de son âge, au très grand regret de ses parents, et amis.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s73"><orig>Entre leſquels i'oſeray bien<lb/>mettre la meilleure partie de la<lb/>Court, &amp; les plus grands Seigneurs<lb/>de ce Royaume.</orig><reg resp="#relecture-claude">Entre lesquels j'oserai bien mettre la meilleure partie de la Cour, et les plus grands Seigneurs de ce Royaume.</reg></seg> <seg xml:id="briefdiscourssur00pidl_s74"><orig>Mais à fin que ie<lb/>ſoy des premiers qui aguillonne les<lb/>bons eſprits à n'oublier la memoire<lb/>de celuy qui durant ſa vie s'eſt fait<lb/>aymer de ſes ennemys meſmes,</orig><reg resp="#relecture-claude">Mais afin que je sois des premiers qui aiguillonne les bons esprits à n'oublier la mémoire de celui qui durant sa vie s'est fait aimer de ses ennemis mêmes,</reg></seg> <seg xml:id="briefdiscourssur00pidl_s75"><orig>&amp;<lb/>qui a beaucoup merité de la Choſe<lb/>publique: i'ay bruſquement esbou¬<lb/>ché ceſt Epitaphe, ſuyuant le peu de<lb/>loiſir que les Imprimeurs m'en ont<lb/>donné.<pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$30/canvas"/><milestone unit="page" n="15"/></orig><reg resp="#relecture-claude">et qui a beaucoup mérité de la Chose publique: j'ai brusquement ébauché cet Épitaphe, suivant le peu de loisir que les Imprimeurs m'en ont donné.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="briefdiscourssur00pidl_s76">
+            <orig><lb/>EPITAPHE DE FEV<lb/>MESSIRE FRANÇOIS<lb/>de Montmorancy.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE FEU MESSIRE FRANÇOIS de Montmorency.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s77">
+              <orig><lb/><hi rend="drop-capital">N</hi>Y l'apaſt, ny le fiel, de l'execra¬<lb/>ble vice,</orig>
+              <reg resp="#relecture-claude">NI l'appât, ni le fiel, de l'exécrable vice,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s78">
+              <orig><lb/>Ni l'orgueil, ni le heurt, d'vne<lb/>infame traiſon,</orig>
+              <reg cert="high">Ni l'orgueil, ni le heurt, d'une infâme traison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s79">
+              <orig><lb/>Ni le dueil, ny les pleurs, de ta propre<lb/>maiſon,</orig>
+              <reg cert="high">Ni le deuil, ni les pleurs, de ta propre maison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s80">
+              <orig><lb/>Ni le ſoing, ni l'ennuy, du publique ſer¬<lb/>uice.</orig>
+              <reg cert="high">Ni le soin, ni l'ennui, du publique service.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s81">
+              <orig><lb/>Ni la peur, ni l'aſſaut, de la forte in¬<lb/>iuſtice,</orig>
+              <reg cert="high">Ni la peur, ni l'assaut, de la forte injustice,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s82">
+              <orig><lb/>Ni le fleau, ni l'effroy, de la ſimple rai¬<lb/>ſon,</orig>
+              <reg cert="low">Ni le fléau, ni l'effroi, de la simple raison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s83">
+              <orig><lb/>Ni l'eſtat, ni l'eſchec, de ſi dure ſaiſon,</orig>
+              <reg cert="high">Ni l'état, ni l'échec, de si dure saison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s84">
+              <orig><lb/>Ni l'art, ni la fierté, du libre malefice.</orig>
+              <reg resp="#relecture-claude">Ni l'art, ni la fierté, du libre maléfice.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s85">
+              <orig><lb/>Ni l'affront, ni l'abboy, du Vulgai¬<lb/>re odieux,</orig>
+              <reg resp="#relecture-claude">Ni l'affront, ni l'aboi, du Vulgaire odieux,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$31/canvas"/>
+        <milestone unit="page" n="16"/>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s86">
+              <orig><lb/>Ni l'ire, ni le cours, de Mars iniurieux,</orig>
+              <reg cert="high">Ni l'ire, ni le cours, de Mars injurieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s87">
+              <orig><lb/>Ni l'effort, ni l'eſmoy, de la ſuperbe En¬<lb/>uie:</orig>
+              <reg cert="high">Ni l'effort, ni l'émoi, de la superbe Envie:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s88">
+              <orig><lb/>Ne peurent tant iadis, que maugré</orig>
+              <reg resp="#relecture-claude">Ne purent tant jadis, que maugré</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s89">
+              <orig><lb/>leurs ſuppos,</orig>
+              <reg cert="low">leurs suppôts,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s90">
+              <orig><lb/>(O grand Montmorancy) tes valeurs</orig>
+              <reg resp="#relecture-claude">(O grand Montmorency) tes valeurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s91">
+              <orig><lb/>&amp; ton los,</orig>
+              <reg cert="high">et ton los,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="briefdiscourssur00pidl_s92">
+              <orig><lb/>Ne rendent à ta mort vne immortelle<lb/>vie.</orig>
+              <reg cert="high">Ne rendent à ta mort une immortelle vie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="briefdiscourssur00pidl_s93">
+            <orig><lb/>Fin du Diſcours.</orig>
+            <reg cert="high">Fin du Discours.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$44/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/briefdiscourssur00pidl%2Fbriefdiscourssur00pidl_jp2.zip%2Fbriefdiscourssur00pidl_jp2%2Fbriefdiscourssur00pidl_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/briefdiscourssur00pidl$45/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La Defaite de dix-sept compagnies de gens de pied, &amp; trois cẽs cheuaux du Comte de Brienne.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0085</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>La Defaite de dix-sept compagnies de gens de pied, &amp; trois cẽs cheuaux du Comte de Brienne.</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>N. Nivelle et R. Thierry</publisher>
+          <date when="1589">1589</date>
+          <extent>12 p. 16 cm.</extent>
+          <idno type="OCLC">58599063</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589f no.12</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">ladefaite00unse</idno>
+                <idno type="ARK">ark:/13960/t6n06jn2q</idno>
+                <ref target="https://archive.org/details/ladefaite00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/ladefaite00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-08">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0085</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/ladefaite00unse$0/canvas"/>
+        <note type="handwritten"><lb/>no. 12</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="ladefaite00unse_s1">
+              <orig><lb/>LA</orig>
+              <reg cert="high">LA</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s2">
+              <orig><lb/>DEFAITE DE</orig>
+              <reg cert="low">DÉFAITE DE</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s3">
+              <orig><lb/>DIX-SEPT COMPA¬<lb/>gnies de gens de pied, &amp; trois cẽs</orig>
+              <reg cert="low">DIX-SEPT COMPAGnies de gens de pied, et trois cents</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s4">
+              <orig><lb/>cheuaux du Comte de Brienne.</orig>
+              <reg cert="low">chevaux du Comte de Brienne.</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s5">
+              <orig><lb/>Par Monſeigneur le Duc de Mayenne</orig>
+              <reg cert="high">Par Monseigneur le Duc de Mayenne</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s6">
+              <orig><lb/>Pair &amp; Lieutenant general de l'E¬<lb/>ſtat Royal, &amp; Couronne de France.</orig>
+              <reg cert="high">Pair et Lieutenant général de l'État Royal, et Couronne de France.</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s7">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s8">
+              <orig><lb/>Chez Nicolas NIVELLE, ruë S. Iaques,</orig>
+              <reg resp="#relecture-claude">Chez Nicolas NIVELLE, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s9">
+              <orig><lb/>aux deux Colonnes.</orig>
+              <reg cert="high">aux deux Colonnes.</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s10">
+              <orig><lb/>Et Rolin THIERRY, ruë des Anglois,</orig>
+              <reg cert="high">Et Rolin THIERRY, rue des Anglais,</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s11">
+              <orig><lb/>pres la place Maubert.</orig>
+              <reg cert="high">près la place Maubert.</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s12">
+              <orig><lb/>Libraire &amp; Imprimeur de la ſaincte Vnion.</orig>
+              <reg cert="high">Libraire et Imprimeur de la sainte Union.</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s13">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg cert="low">M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="ladefaite00unse_s14">
+              <orig><lb/>AVEC PRIVILEGE</orig>
+              <reg resp="#relecture-claude">AVEC PRIVILÈGE</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/ladefaite00unse$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/ladefaite00unse$2/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head><seg xml:id="ladefaite00unse_s15"><orig><lb/>ADVIS TRES-VERITA¬<lb/>BLE APORTE' PAR LE<lb/>Sieur de Chaſeul à Meßieurs du<lb/>Conſeil General de l'Vnion à Paris,<lb/>de la victoire obtenuë ſur le Comte<lb/>de Brienne &amp; troupes de Henry de<lb/>Valois, par Monſeigneur le Duc de<lb/>Mayenne, le 26.</orig><reg resp="#relecture-claude">AVIS TRÈS VÉRITABLE APPORTÉ PAR LE Sieur de Chaseul à Messieurs du Conseil Général de l'Union à Paris, de la victoire obtenue sur le Comte de Brienne et troupes de Henri de Valois, par Monseigneur le Duc de Mayenne, le 26.</reg></seg> <seg xml:id="ladefaite00unse_s16"><orig>Auril, 1589.</orig><reg cert="high">Avril, 1589.</reg></seg></head>
+        <p><seg xml:id="ladefaite00unse_s17"><orig><lb/><hi rend="drop-capital">L</hi>E Mercredy vingt-<lb/>ſixieſme iour d'Auril,<lb/>Mõſieur l'Archeueſ¬<lb/>que de Lyon eſcriuit<lb/>à Monſieur le Duc de Mayenne,<lb/>pour le faict des priſonniers d'Am¬<lb/>boiſe, par vn laquais qu'il auoit em¬<lb/>prunté du Gaſt, Capitaine du Cha¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/ladefaite00unse$3/canvas"/><milestone unit="page" n="4"/><lb/>ſteau.</orig><reg resp="#relecture-claude">LE Mercredi vingt-sixième jour d'Avril, Monsieur l'Archevêque de Lyon écrivit à Monsieur le Duc de Mayenne, pour le fait des prisonniers d'Amboise, par un laquais qu'il avait emprunté du Gast, Capitaine du Château.</reg></seg> <seg xml:id="ladefaite00unse_s18"><orig>Ce Laquais paſſant par ſainct<lb/>Ouyn du Bois, qui eſt à vne lieuë &amp;<lb/>demie dudict Amboiſe, fut arreſté<lb/>par le Comte de Brienne, qui ou¬<lb/>urit &amp; leut les lettres,</orig><reg resp="#relecture-claude">Ce Laquais passant par Saint-Ouen-du-Bois, qui est à une lieue et demie dudit Amboise, fut arrêté par le Comte de Brienne, qui ouvrit et lut les lettres,</reg></seg> <seg xml:id="ladefaite00unse_s19"><orig>&amp; le renuoya<lb/>audict Sieur Duc de Mayenne, qui<lb/>apres auoir ouy le raport dudit La¬<lb/>quais &amp; tenu Conſeil, ſe reſolut, en¬<lb/>cores qu'il y euſt de grãdes difficul¬<lb/>tez,</orig><reg cert="high">et le renvoya audit Sieur Duc de Mayenne, qui après avoir ouï le rapport dudit Laquais et tenu Conseil, se résolut, encore qu'il y eût de grandes difficultés,</reg></seg> <seg xml:id="ladefaite00unse_s20"><orig>d'aller attaquer les troupes du¬<lb/>dict Comte de Brienne qui eſtoiẽt<lb/>de trois cens cheuaux, &amp; plus de<lb/>quatorze à quinze cens harquebu¬<lb/>ziers ſoubs dixſept enſeignes,</orig><reg cert="low">d'aller attaquer les troupes dudit Comte de Brienne qui étaient de trois cents chevaux, et plus de quatorze à quinze cents arquebusiers sous dix-sept enseignes,</reg></seg> <seg xml:id="ladefaite00unse_s21"><orig>dont<lb/>il y en auoit ſix arborees du regi¬<lb/>ment de Picardie, &amp; vnze nouuel¬<lb/>les compagnies, dont les drapeaux<lb/>ſe faiſoiẽt à Tours.</orig><reg resp="#relecture-claude">dont il y en avait six arborées du régiment de Picardie, et onze nouvelles compagnies, dont les drapeaux se faisaient à Tours.</reg></seg> <seg xml:id="ladefaite00unse_s22"><orig>Ledit Sieur Duc<lb/>de Mayenne ayant aduis que le lo¬<lb/>gis dudict Comte ſe pouuoit for¬<lb/>cer en vn iour ou deux, partit à vnze<pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/ladefaite00unse$4/canvas"/><milestone unit="page" n="5"/><lb/>heures de nuict de Vendoſme,</orig><reg resp="#relecture-claude">Ledit Sieur Duc de Mayenne ayant avis que le logis dudit Comte se pouvait forcer en un jour ou deux, partit à onze heures de nuit de Vendôme,</reg></seg> <seg xml:id="ladefaite00unse_s23"><orig>&amp; fit<lb/>ſon rendez-vous à trois lieuës de là,<lb/>où les troupes qu'il auoit mandees<lb/>de huict cens bonnes lãces, &amp; deux<lb/>mil harquebuziers choiſis, ſe trou¬<lb/>uerẽt à l'aube du iour,</orig><reg resp="#relecture-claude">et fit son rendez-vous à trois lieues de là, où les troupes qu'il avait mandées de huit cents bonnes lances, et deux mille arquebusiers choisis, se trouvèrent à l'aube du jour,</reg></seg> <seg xml:id="ladefaite00unse_s24"><orig>auec leſquel¬<lb/>les faiſant mener deux Couleurines<lb/>pour battre ledit Chaſteau de ſaint<lb/>Ouyn, dãs lequel eſtoit ledit Cõte<lb/>de Briẽne, y arriua ſur les deux heu¬<lb/>res apres midy.</orig><reg resp="#relecture-claude">avec lesquelles faisant mener deux Couleurines pour battre ledit Château de Saint-Ouen, dans lequel était ledit Comte de Brienne, y arriva sur les deux heures après midi.</reg></seg> <seg xml:id="ladefaite00unse_s25"><orig>Ledict Sieur Duc de<lb/>Mayenne prit ceſt equipage, ſ'at¬<lb/>tendant que les forces de Henry<lb/>de Valois &amp; celles de d'Eſpernon<lb/>fort proches, &amp; qui pouuoiẽt eſtre<lb/>à luy en quatre ou cinq heures, viẽ¬<lb/>droient ſecourir le Comte, &amp; qu'il<lb/>auroit à les cõbatre, à quoy il eſtoit<lb/>bien reſolu.</orig><reg cert="low">Ledit Sieur Duc de Mayenne prit cet équipage, s'attendant que les forces de Henri de Valois et celles de d'Épernon fort proches, et qui pouvaient être à lui en quatre ou cinq heures, viendraient secourir le Comte, et qu'il aurait à les combattre, à quoi il était bien résolu.</reg></seg> <seg xml:id="ladefaite00unse_s26"><orig>Par les chemins furent<lb/>chargees les troupes qui eſtoient<lb/>eſcartees dans les hameaux d'alen¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/ladefaite00unse$5/canvas"/><milestone unit="page" n="6"/><lb/>tour, &amp; desfaictes iuſques au nom¬<lb/>bre de ſept à huit cens hommes,</orig><reg resp="#relecture-claude">Par les chemins furent chargées les troupes qui étaient écartées dans les hameaux d'alentour, et défaites jusques au nombre de sept à huit cents hommes,</reg></seg> <seg xml:id="ladefaite00unse_s27"><orig>tãt<lb/>de pied que de cheual, &amp; les autres<lb/>faiſans leur retraite dãs ledict Cha¬<lb/>ſteau, furent pareillement attaquez<lb/>&amp; ſi viuemẽt preſſez, qu'il ne ſ'y en<lb/>ſauua que quatre à cinq cẽs auec le<lb/>Comte &amp; ſa cauallerie.</orig><reg resp="#relecture-claude">tant de pied que de cheval, et les autres faisant leur retraite dans ledit Château, furent pareillement attaqués et si vivement pressés, qu'il ne s'y en sauva que quatre à cinq cents avec le Comte et sa cavalerie.</reg></seg> <seg xml:id="ladefaite00unse_s28"><orig>Incontinẽt<lb/>la place fut inueſtie, &amp; deux coule¬<lb/>urines miſes en batterie ſur vne<lb/>chauſſee à cẽt pas pres:</orig><reg resp="#relecture-claude">Incontinent la place fut investie, et deux couleurines mises en batterie sur une chaussée à cent pas près:</reg></seg> <seg xml:id="ladefaite00unse_s29"><orig>Et cõmença<lb/>la batterie le Vẽdredy à ſept heures<lb/>du matin, &amp; les aſſiegez ſe defendi¬<lb/>rent deux iours.</orig><reg cert="high">Et commença la batterie le Vendredi à sept heures du matin, et les assiégés se défendirent deux jours.</reg></seg> <seg xml:id="ladefaite00unse_s30"><orig>Le Tyran auec ſes<lb/>trouppes, &amp; ledict d'Eſpernon<lb/>ſorty de Blois, firent quelque con¬<lb/>tenãce de vouloir ſecourir les aſſie¬<lb/>gez.</orig><reg cert="low">Le Tyran avec ses troupes, et ledit d'Épernon sorti de Blois, firent quelque contenance de vouloir secourir les assiégés.</reg></seg> <seg xml:id="ladefaite00unse_s31"><orig>Ledict Sieur Duc de Mayenne<lb/>les attendit, plus deſireux de les cõ¬<lb/>batre pour le bõ ſuccez qu'il en eſ¬<lb/>peroit, que de prẽdre la place, &amp; ce<pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/ladefaite00unse$6/canvas"/><milestone unit="page" n="7"/><lb/>qui eſtoit dedans.</orig><reg cert="high">Ledit Sieur Duc de Mayenne les attendit, plus désireux de les combattre pour le bon succès qu'il en espérait, que de prendre la place, et ce qui était dedans.</reg></seg> <seg xml:id="ladefaite00unse_s32"><orig>Eſtãt auſſi aduer¬<lb/>ty au meſme tẽps, que le Prince de<lb/>Bearn auoit paſſé la riuiere de Loire,<lb/>&amp; qu'il eſtoit deſia aduancé à huict<lb/>ou neuf lieuës pres de luy:</orig><reg resp="#relecture-claude">Étant aussi averti au même temps, que le Prince de Béarn avait passé la rivière de Loire, et qu'il était déjà avancé à huit ou neuf lieues près de lui:</reg></seg> <seg xml:id="ladefaite00unse_s33"><orig>Il mãda<lb/>en diligẽce au reſte de ſes trouppes,<lb/>tant de pied que de cheual, qui<lb/>eſtoient pres de Vendoſme, de ſ'en<lb/>venir auec deux canõs, &amp; qu'ils euſ¬<lb/>ſent à laiſſer les bagages aux faux¬<lb/>bourgs de Vendoſme,</orig><reg resp="#relecture-claude">Il manda en diligence au reste de ses troupes, tant de pied que de cheval, qui étaient près de Vendôme, de s'en venir avec deux canons, et qu'ils eussent à laisser les bagages aux faubourgs de Vendôme,</reg></seg> <seg xml:id="ladefaite00unse_s34"><orig>auec le reſte<lb/>de l'artillerie, pouldres &amp; munitiõs<lb/>gardees par deux cens ſoldats, Se<lb/>promettant que toutes ces forces<lb/>miſes enſemble, ſuffiroient pour<lb/>cõbatre les ennemis,</orig><reg resp="#relecture-claude">avec le reste de l'artillerie, poudres et munitions gardées par deux cents soldats, Se promettant que toutes ces forces mises ensemble, suffiraient pour combattre les ennemis,</reg></seg> <seg xml:id="ladefaite00unse_s35"><orig>leſquels tou¬<lb/>tesfois ne firent l'effort qu'ils mon¬<lb/>ſtroient vouloir faire.</orig><reg cert="high">lesquels toutefois ne firent l'effort qu'ils montraient vouloir faire.</reg></seg> <seg xml:id="ladefaite00unse_s36"><orig>Au contraire<lb/>ſouffrirent la reddition de la place,<lb/>qui fut telle, que les aſſiegez n'en<lb/>pouuans plus, demãderent à parle¬<pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/ladefaite00unse$7/canvas"/><milestone unit="page" n="8"/><lb/>menter, &amp; firẽt ſortir l'vn des prin¬<lb/>cipaux d'entre eux pour c'eſt effet,</orig><reg resp="#relecture-claude">Au contraire souffrirent la reddition de la place, qui fut telle, que les assiégés n'en pouvant plus, demandèrent à parlementer, et firent sortir l'un des principaux d'entre eux pour cet effet,</reg></seg><seg xml:id="ladefaite00unse_s37"><orig><lb/>lequel ne peut obtenir autre com¬<lb/>poſitiõ, ſinõ que le Comte de Briẽ¬<lb/>ne feroit rendre l'vn de noz Princes<lb/>priſonniers ſ'il pouuoit, &amp; tant luy<lb/>que les Gentils-hõmes qui eſtoient<lb/>à ſa ſuitte &amp; les ſoldats,</orig><reg resp="#relecture-claude">lequel ne put obtenir autre composition, sinon que le Comte de Brienne ferait rendre l'un de nos Princes prisonniers s'il pouvait, et tant lui que les Gentilshommes qui étaient à sa suite et les soldats,</reg></seg> <seg xml:id="ladefaite00unse_s38"><orig>ne porte¬<lb/>roient d'vn an les armes contre ce<lb/>party, luy demeuré priſonnier de<lb/>Monſieur le Duc de Mayenne, les<lb/>Gentils-hommes ſortis auec leurs<lb/>armes &amp; cheuaux,</orig><reg cert="low">ne porteraient d'un an les armes contre ce parti, lui demeuré prisonnier de Monsieur le Duc de Mayenne, les Gentilshommes sortis avec leurs armes et chevaux,</reg></seg> <seg xml:id="ladefaite00unse_s39"><orig>&amp; les ſoldalts a¬<lb/>uec l'eſpee &amp; la dague ſans harque¬<lb/>buſes &amp; fourniment, la plus part<lb/>des ſoldats ſe ſont mis dans les trou¬<lb/>pes de Monſieur de Mayenne,</orig><reg resp="#relecture-claude">et les soldats avec l'épée et la dague sans arquebuses et fourniment, la plupart des soldats se sont mis dans les troupes de Monsieur de Mayenne,</reg></seg> <seg xml:id="ladefaite00unse_s40"><orig>le<lb/>ſurplus ſ'eſt retiré deſarmé &amp; en ſi<lb/>mauuais equipage, qu'ils ne ſont<lb/>plus à craindre, quand ils ne vou¬<lb/>droiẽt pas tenir leur foy.</orig><reg cert="high">le surplus s'est retiré désarmé et en si mauvais équipage, qu'ils ne sont plus à craindre, quand ils ne voudraient pas tenir leur foi.</reg></seg> <seg xml:id="ladefaite00unse_s41"><orig>A la ſortie<fw type="quiremarks"><lb/>il y</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/ladefaite00unse$8/canvas"/><milestone unit="page" n="9"/><lb/>il y eut quelque confuſion &amp; de¬<lb/>ſordre qui prouint de ceux de de¬<lb/>dãs, leſquels de crainte auãt la capi¬<lb/>tulatiõ arreſtee, ſe iettoiẽt és mains<lb/>de nos ſoldats,</orig><reg resp="#relecture-claude">À la sortie il y eut quelque confusion et désordre qui provint de ceux de dedans, lesquels de crainte avant la capitulation arrêtée, se jetaient ès mains de nos soldats,</reg></seg> <seg xml:id="ladefaite00unse_s42"><orig>aucuns deſquels fu¬<lb/>rent mal traictez, au grand regret<lb/>de Monſieur de Mayenne, &amp; con¬<lb/>tre la volonté des Capitaines meſ¬<lb/>mes, qui en chaſtierent &amp; tuerent<lb/>deux ou trois à l'inſtãt,</orig><reg cert="high">aucuns desquels furent mal traités, au grand regret de Monsieur de Mayenne, et contre la volonté des Capitaines mêmes, qui en châtièrent et tuèrent deux ou trois à l'instant,</reg></seg> <seg xml:id="ladefaite00unse_s43"><orig>pour mon¬<lb/>ſtrer aux ennemis qu'on ne veut<lb/>point enfraindre la foy promiſe, ny<lb/>ſuiure l'exẽple de la deſloyauté de<lb/>leur maiſtre.</orig><reg resp="#relecture-claude">pour montrer aux ennemis qu'on ne veut point enfreindre la foi promise, ni suivre l'exemple de la déloyauté de leur maître.</reg></seg> <seg xml:id="ladefaite00unse_s44"><orig>C'eſt exploit a fait per¬<lb/>dre onze ou douze cens des meil¬<lb/>leurs harquebuziers qu'euſſent nos<lb/>ennemis, Plus de cent bons che¬<lb/>uaux &amp; quatre cens autres cheuaux<lb/>qui appartenoient aux harquebu¬<lb/>ſiers à cheual,</orig><reg resp="#relecture-claude">Cet exploit a fait perdre onze ou douze cents des meilleurs arquebusiers qu'eussent nos ennemis, Plus de cent bons chevaux et quatre cents autres chevaux qui appartenaient aux arquebusiers à cheval,</reg></seg> <seg xml:id="ladefaite00unse_s45"><orig>&amp; ſix drappeaux des<lb/>leurs qui eſt tout ce qu'ils en auoiẽt,<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/ladefaite00unse$9/canvas"/><milestone unit="page" n="10"/><lb/>le reſte eſtant encores à Tours, leſ¬<lb/>quels ont eſté apportez à Paris, &amp;<lb/>miſes en l'Egliſe de noſtre Dame,</orig><reg resp="#relecture-claude">et six drapeaux des leurs qui est tout ce qu'ils en avaient, le reste étant encore à Tours, lesquels ont été apportés à Paris, et mises en l'Église de Notre-Dame,</reg></seg><seg xml:id="ladefaite00unse_s46"><orig><lb/>auec les ſemblables gaignez ſur les<lb/>ennemis de la foy.</orig><reg resp="#relecture-claude">avec les semblables gagnés sur les ennemis de la foi.</reg></seg> <seg xml:id="ladefaite00unse_s47"><orig>Et d'auantage il<lb/>faict veoir que les bruits qu'ils fai¬<lb/>ſoient courir par tout de leurs for¬<lb/>ces &amp; de noſtre foibleſſe, ſont faux,<lb/>ou bien, que comme nous auons<lb/>plus de Iuſtice en noſtre cauſe,</orig><reg resp="#relecture-claude">Et davantage il fait voir que les bruits qu'ils faisaient courir partout de leurs forces et de notre faiblesse, sont faux, ou bien, que comme nous avons plus de Justice en notre cause,</reg></seg><seg xml:id="ladefaite00unse_s48"><orig><lb/>nous auons plus de courage &amp; de<lb/>reſolution qu'eux, &amp; auec l'ayde de<lb/>Dieu, aſſez de forces pour les com¬<lb/>batre Eſt à noter que lors qu'ils fu¬<lb/>rent aſſaillis,</orig><reg cert="high">nous avons plus de courage et de résolution qu'eux, et avec l'aide de Dieu, assez de forces pour les combattre Est à noter que lorsqu'ils furent assaillis,</reg></seg> <seg xml:id="ladefaite00unse_s49"><orig>ils penſoient faire grã¬<lb/>de iniure aux noſtres de les appeller<lb/>Papaux &amp; Pariſiens, comme à la ve¬<lb/>rité le nõ de Catholique eſt odieux<lb/>en l'armee de ce Tyrã,</orig><reg resp="#relecture-claude">ils pensaient faire grande injure aux nôtres de les appeler Papaux et Parisiens, comme à la vérité le nom de Catholique est odieux en l'armée de ce Tyran,</reg></seg> <seg xml:id="ladefaite00unse_s50"><orig>lequel le Di¬<lb/>manche enſuiuant alla viſiter le<lb/>Prince de Bearn à trois lieuës pres<pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/ladefaite00unse$10/canvas"/><milestone unit="page" n="11"/><lb/>de Tours, &amp; enſemblement firent<lb/>veuë de leurs forces.</orig><reg cert="high">lequel le Dimanche ensuivant alla visiter le Prince de Béarn à trois lieues près de Tours, et ensemblement firent vue de leurs forces.</reg></seg> <seg xml:id="ladefaite00unse_s51"><orig>Ceſte defaite<lb/>eſt d'autant plus ſignalee, outre que<lb/>les ennemis y ont fait perte de leurs<lb/>meilleurs hommes, que celà eſt ar¬<lb/>riué à leur teſte, à ſçauoir à douze<lb/>lieuës de Blois, à vne lieuë &amp; demie<lb/>d'Amboiſe, &amp; à quatre de Tours.</orig><reg cert="low">Cette défaite est d'autant plus signalée, outre que les ennemis y ont fait perte de leurs meilleurs hommes, que cela est arrivé à leur tête, à savoir à douze lieues de Blois, à une lieue et demie d'Amboise, et à quatre de Tours.</reg></seg><seg xml:id="ladefaite00unse_s52"><orig><lb/>Et ledict ſieur Duc de Mayenne eſ¬<lb/>loigné du reſte de ſõ armee de neuf<lb/>grandes lieuës.</orig><reg cert="high">Et ledit sieur Duc de Mayenne éloigné du reste de son armée de neuf grandes lieues.</reg></seg> <seg xml:id="ladefaite00unse_s53"><orig>Et eſt choſe admi¬<lb/>rable que ce Prince fut dix-neuf<lb/>heures auec les armes touſiours à<lb/>cheual, &amp; quarãte heures ſans auoir<lb/>pain ny aucuns viures.</orig><reg cert="high">Et est chose admirable que ce Prince fut dix-neuf heures avec les armes toujours à cheval, et quarante heures sans avoir pain ni aucuns vivres.</reg></seg> <seg xml:id="ladefaite00unse_s54"><orig>Et neant¬<lb/>moins vn ſeul des ſiẽs n'en fit plain¬<lb/>te, tãt ils auoient tous le courage de<lb/>combattre les ennemis de Dieu &amp;<lb/>de ſa ſaincte religion:</orig><reg resp="#relecture-claude">Et néanmoins un seul des siens n'en fit plainte, tant ils avaient tous le courage de combattre les ennemis de Dieu et de sa sainte religion:</reg></seg> <seg xml:id="ladefaite00unse_s55"><orig>On eſpere a¬<lb/>uec ſa ſaincte grace, que ce beau cõ¬<lb/>mencemẽt ſera ſuiuy d'vn tres-heu¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/ladefaite00unse$11/canvas"/><milestone unit="page" n="12"/><lb/>reux ſuccez, &amp; que bien toſt on en<lb/>receura de tres-bonnes nouuelles.</orig><reg cert="low">On espère avec sa sainte grâce, que ce beau commencement sera suivi d'un très heureux succès, et que bientôt on en recevra de très bonnes nouvelles.</reg></seg></p>
+        <dateline>
+          <seg xml:id="ladefaite00unse_s56">
+            <orig><lb/>Du camp de Montoire, le premier<lb/>iour de May, 1589.</orig>
+            <reg cert="high">Du camp de Montoire, le premier jour de Mai, 1589.</reg>
+          </seg>
+        </dateline>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/ladefaite00unse$12/canvas"/>
+        <head>
+          <seg xml:id="ladefaite00unse_s57">
+            <orig><lb/>Extraict du priuilege.</orig>
+            <reg cert="high">Extrait du privilège.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="ladefaite00unse_s58"><orig><lb/><hi rend="drop-capital">P</hi>AR priuilege donné &amp; octroyé, par<lb/>Meſſieurs du Conſeil general de la<lb/>ſaincte Vnion des Catholiques: à<lb/> Nicolas Niuelle, &amp; Rolin Thierry,<lb/>Libraire &amp; Imprimeur:</orig><reg resp="#relecture-claude">PAR privilège donné et octroyé, par Messieurs du Conseil général de la sainte Union des Catholiques: à Nicolas Nivelle, et Rolin Thierry, Libraire et Imprimeur:</reg></seg> <seg xml:id="ladefaite00unse_s59"><orig>Il leur eſt permis d'im¬<lb/>primer:</orig><reg cert="high">Il leur est permis d'imprimer:</reg></seg> <seg xml:id="ladefaite00unse_s60"><orig>La Defaicte de dix-ſept compagnies, &amp;c.</orig><reg cert="high">La Défaite de dix-sept compagnies, etc.</reg></seg> <seg xml:id="ladefaite00unse_s61"><orig>Et<lb/>tout ce qui ſera ordonné &amp; procedera d'iceluy.</orig><reg cert="low">Et tout ce qui sera ordonné et procédera d'icelui.</reg></seg><seg xml:id="ladefaite00unse_s62"><orig><lb/>Et ſont faictes deffences à tous autres Libraires<lb/>&amp; Imprimeurs, d'imprimer ou faire impri¬<lb/>mer, ny expoſer en vente ledict Diſcours, ou<lb/>ce qui ſera faict &amp; arreſté doreſnauant audict<lb/>Conſeil,</orig><reg cert="low">Et sont faites défenses à tous autres Libraires et Imprimeurs, d'imprimer ou faire imprimer, ni exposer en vente ledit Discours, ou ce qui sera fait et arrêté dorénavant audit Conseil,</reg></seg> <seg xml:id="ladefaite00unse_s63"><orig>ſur peine de confiſcatiõ des exemplai¬<lb/>res, &amp; d'amende extraordinaire, ainſi que plus<lb/>plein eſt contenu par ledict Priuilege.</orig><reg cert="high">sur peine de confiscation des exemplaires, et d'amende extraordinaire, ainsi que plus plein est contenu par ledit Privilège.</reg></seg> <seg xml:id="ladefaite00unse_s64"><orig>Donné<lb/>Paris, le 18.</orig><reg cert="high">Donné Paris, le 18.</reg></seg> <seg xml:id="ladefaite00unse_s65"><orig>Auril, 1589.</orig><reg cert="high">Avril, 1589.</reg></seg></p>
+        <signed>
+          <seg xml:id="ladefaite00unse_s66">
+            <orig><lb/>Signé,<lb/>SENAVLT.</orig>
+            <reg resp="#relecture-claude">Signé, SENAULT.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/ladefaite00unse$13/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/ladefaite00unse$14/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladefaite00unse%2Fladefaite00unse_jp2.zip%2Fladefaite00unse_jp2%2Fladefaite00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/ladefaite00unse$15/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

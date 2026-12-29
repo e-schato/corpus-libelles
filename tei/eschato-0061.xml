@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours veritable sur ce qui est aduenu touchant l'alborote &amp; esmotion des Espaignolz mvtinez es isles de Zelande incontinent apres la prinse de Ziericzee, le second de Juilet. 1576.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="48">48 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0061</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discours veritable sur ce qui est aduenu touchant l'alborote &amp; esmotion des Espaignolz mvtinez es isles de Zelande incontinent apres la prinse de Ziericzee, le second de Juilet. 1576.</title>
+          <publisher>par Michiel de Hamont</publisher>
+          <date when="1576">1576</date>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Den Haag</settlement>
+            <repository>Koninklijke Bibliotheek</repository>
+            <idno type="cote">Pflt 252</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">ned-kbn-all-00014124-001</idno>
+                <idno type="ARK">ark:/13960/t0vq5tt3t</idno>
+                <ref target="https://archive.org/details/ned-kbn-all-00014124-001">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+          <category xml:id="DigitizationArtefactZone">
+            <catDesc>élément étranger au livre, dû à la numérisation</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-20">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-20">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-20">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0061</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0000.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$0/canvas"/>
+        <note type="stamp"><stamp><lb/>PAMFLET<lb/>252</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0001.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0002.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0003.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0004.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0005.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0006.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$6/canvas"/>
+        <note type="stamp"><stamp><lb/>PAMFLET<lb/>252</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0007.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0008.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$8/canvas"/>
+        <note type="handwritten"><lb/>Biblioth GJ. De Servais<lb/>16</note>
+        <note type="handwritten"><lb/>252</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0009.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$9/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0010.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$10/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0011.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$11/canvas"/>
+          <ab>
+            <seg xml:id="ned-kbn-all-00014124-001_s1">
+              <orig><lb/>Diſcours veritable ſur ce qui</orig>
+              <reg cert="high">Discours véritable sur ce qui</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s2">
+              <orig><lb/>eſt aduenu touchant l'alborote</orig>
+              <reg cert="low">est advenu touchant l'alborote</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s3">
+              <orig><lb/>&amp; eſmotion des Eſpaignolz</orig>
+              <reg cert="low">et émotion des Espagnols</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s4">
+              <orig><lb/>MVTINEZ ES ISLES DE ZELANDE</orig>
+              <reg resp="#relecture-claude">MUTINÉS ÈS ÎLES DE ZÉLANDE</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s5">
+              <orig><lb/>incontinent apres la prinſe de Ziericzee,</orig>
+              <reg resp="#relecture-claude">incontinent après la prise de Zierikzee,</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s6">
+              <orig><lb/>le ſecond de Iuilet. 1576.</orig>
+              <reg resp="#relecture-claude">le second de Juillet. 1576.</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s7">
+              <orig><lb/>Auec Priuilege de ſa Maieſté.</orig>
+              <reg cert="high">Avec Privilège de sa Majesté.</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s8">
+              <orig><lb/>¶ Imprimé en la Ville de Bruxelles, par Michiel</orig>
+              <reg cert="low">¶ Imprimé en la Ville de Bruxelles, par Michiel</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s9">
+              <orig><lb/>de Hamont, Imprimeur juré</orig>
+              <reg cert="high">de Hamont, Imprimeur juré</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s10">
+              <orig><lb/>de ſa Maieſté, l'An.</orig>
+              <reg cert="high">de sa Majesté, l'An.</reg>
+            </seg>
+            <seg xml:id="ned-kbn-all-00014124-001_s11">
+              <orig><lb/>1576.</orig>
+              <reg cert="high">1576.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>T 140</note>
+        <note type="handwritten"><lb/>K. 252.</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0012.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$12/canvas"/>
+        <note type="stamp"><stamp><lb/>KONINKL.<lb/>BIBLIOTHEEK<lb/>TE 'SHAGE.</stamp></note>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0013.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$13/canvas"/>
+        <head>
+          <seg xml:id="ned-kbn-all-00014124-001_s12">
+            <orig><lb/>DISCOVRS VERITABLE SVR CE QVI<lb/>eſt aduenu, touchant l'alborote &amp; eſmotion des Eſ¬<lb/>paignolz mutinéz es Iſles de Zelande incontinent a¬<lb/>pres la prinſe de Ziericzee, le ſecond<lb/>de Iuillet 1576.</orig>
+            <reg resp="#relecture-claude">DISCOURS VÉRITABLE SUR CE QUI est advenu, touchant l'alborote et émotion des Espagnols mutinés ès Îles de Zélande incontinent après la prise de Zierikzee, le second de Juillet 1576.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s13"><orig><lb/><hi rend="drop-capital">L</hi>ORS que lon eſtoit encoires deuant la<lb/>ville de Ziericzee, les ſoldatz Eſpaignolz<lb/>eſtants audict ſiege, declairoient à plaine<lb/>bouche ouuertement, que incontinent la<lb/>rendition de ladicte ville,</orig><reg resp="#relecture-claude">LORS que l'on était encore devant la ville de Zierikzee, les soldats Espagnols étant audit siège, déclaraient à pleine bouche ouvertement, que incontinent la rendition de ladite ville,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s14"><orig>ilz ſe vouloient<lb/>retirer &amp; ſe venir refreſchir en Brabant, &amp;<lb/>nõmeement en la ville de Bruxelles, où ilz diſoient auoir<lb/>eſté mal traictez, vſants de pluſieurs brauades &amp; propos<lb/>plains de menaces.</orig><reg resp="#relecture-claude">ils se voulaient retirer et se venir rafraîchir en Brabant, et nommément en la ville de Bruxelles, où ils disaient avoir été mal traités, usant de plusieurs bravades et propos pleins de menaces.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s15"><orig><lb/>Dont Meiſſeigneurs du Conſeil d'Eſtat commis per ſa<lb/>Maieſté au gouuernement general des Pays depardeça<lb/>aduertiz, cognoiſſants que par là, la victoire que lon deb¬<lb/>uoit eſperer de l'ennemy en vſant de l'occaſion preſente<lb/>(ſelon que ledict ennemy eſtoit preſsé) auoient par touts<lb/>moyens procuré d'empeſcher ce deſſeing,</orig><reg resp="#relecture-claude">Dont Messeigneurs du Conseil d'État commis par sa Majesté au gouvernement général des Pays de par deçà avertis, connaissant que par là, la victoire que l'on devait espérer de l'ennemi en usant de l'occasion présente (selon que ledit ennemi était pressé) avaient par tous moyens procuré d'empêcher ce dessein,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s16"><orig>en taſchant de<lb/>donner contentement tant à eulx que aux Walons &amp; aul¬<lb/>tres ayants ſerui en ce ſiege.</orig><reg resp="#relecture-claude">en tâchant de donner contentement tant à eux que aux Wallons et autres ayant servi en ce siège.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s17"><orig><lb/>Tellemẽt que leſdicts Seigneurs du Conſeil, pour ob¬<lb/>uier à ceſte mutinerie apparente, auroient declairé eſtre<lb/>contents que les cent mil florins dõnez par ceulx de ladi¬<lb/>cte ville de Ziericzee,</orig><reg resp="#relecture-claude">Tellement que lesdits Seigneurs du Conseil, pour obvier à cette mutinerie apparente, auraient déclaré être contents que les cent mille florins donnés par ceux de ladite ville de Zierikzee,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s18"><orig>fuſſent repartiz entierement ſans<lb/>rien reſeruer entre leſdicts gens de guerre, ayants aſſiſté<lb/>audict ſiege, &amp; que oultre ce, lon procederoit au deſcõpte<lb/>deſdicts ſoldatz auec ſecours telz que ſeroiẽt en leur pou¬<lb/>uoir,</orig><reg resp="#relecture-claude">fussent repartis entièrement sans rien réserver entre lesdits gens de guerre, ayant assisté audit siège, et que outre ce, l'on procéderait au décompte desdits soldats avec secours tels que seraient en leur pouvoir,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s19"><orig>dont en raiſon ſe debuoyent bien conſenter leſdicts<lb/>ſoldatz.<fw type="quiremarks"><lb/>A ij.</fw><fw type="quiremarks"><lb/>Ce</fw></orig><reg cert="low">dont en raison se devaient bien consenter lesdits soldats.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0014.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$14/canvas"/>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s20"><orig><lb/>Ce non obſtant, leſdictz Eſpaignolz amutinez auroiẽt<lb/>chaſsé leurs Capitaines &amp; Officiers, abandonnants les<lb/>lieux de leurs gardes &amp; forts, &amp; ſeroient en bien grande<lb/>furie paſsé oultre en Brabant,</orig><reg resp="#relecture-claude">Ce nonobstant, lesdits Espagnols amutinés auraient chassé leurs Capitaines et Officiers, abandonnant les lieux de leurs gardes et forts, et seraient en bien grande furie passé outre en Brabant,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s21"><orig>où ayant confirmé leur con<lb break="no"/>iuration ſoubz le Sacrament de la Meſſe faicte en leur che<lb break="no"/>min, ſont venus à Herentals.</orig><reg resp="#relecture-claude">où ayant confirmé leur conjuration sous le Sacrement de la Messe faite en leur chemin, sont venus à Herentals.</reg></seg></p>
+        <p>
+          <seg xml:id="ned-kbn-all-00014124-001_s22">
+            <orig><lb/>Auquel lieu par ordõnance deſdicts Seigneurs du Cõ¬<lb/>ſeil, s'eſt trouué vers eulx en perſonne Monſieur le Conte<lb/>de Mansfelt, auec pouuoir &amp; inſtruction, leur ayant de la<lb/>part d'iceulx Seigneurs offert tout ce que raiſonnablemẽt<lb/>ilz pouuoient demander, &amp; qui eſtoit au pouuoir deſdicts<lb/>Seigneurs.</orig>
+            <reg resp="#relecture-claude">Auquel lieu par ordonnance desdits Seigneurs du Conseil, s'est trouvé vers eux en personne Monsieur le Comte de Mansfeld, avec pouvoir et instruction, leur ayant de la part d'iceux Seigneurs offert tout ce que raisonnablement ils pouvaient demander, et qui était au pouvoir desdits Seigneurs.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s23"><orig><lb/>Si comme Pardon de leur meſuz:</orig><reg resp="#relecture-claude">Si comme Pardon de leur mésus:</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s24"><orig>Leur part és cent mil<lb/>florins de Ziericzee: trois paies des premiers deniers qui<lb/>viendriont d'Eſpaigne, ou aultrement ſeroient au pou¬<lb/>uoir deſdicts du Conſeil, auec monſtre generale,</orig><reg resp="#relecture-claude">Leur part ès cent mille florins de Zierikzee: trois paies des premiers deniers qui viendraient d'Espagne, ou autrement seraient au pouvoir desdits du Conseil, avec montre générale,</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s25"><orig><lb/>Ce que n'ayants voulu accepter, demanderent pluſi¬<lb/>eurs choſes impertinentes &amp; non faiſables: ſi cõme, Oul¬<lb/>tre leurdict payement total, augmentation de ſoulde:</orig><reg resp="#relecture-claude">Ce que n'ayant voulu accepter, demandèrent plusieurs choses impertinentes et non faisables: si comme, Outre leurdit paiement total, augmentation de solde:</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s26"><orig>Au¬<lb/>ſsi quelque bonne ville en leur pouuoir, tant que lon au¬<lb/>roit deſcompté, &amp; qu'ilz ſeroient du tout contentez, &amp;<lb/>aultres choſez impertinentes.</orig><reg resp="#relecture-claude">Aussi quelque bonne ville en leur pouvoir, tant que l'on aurait décompté, et qu'ils seraient du tout contentés, et autres choses impertinentes.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s27"><orig><lb/>Et cõbien qu'ilz euſſent promis eſtants en vne ville, de<lb/>ſe quieter, attẽdant la reſponſe de meſdicts Seigneurs, ne¬<lb/>antmoins ne ceſſoient brauiſer,</orig><reg resp="#relecture-claude">Et combien qu'ils eussent promis étant en une ville, de se quiéter, attendant la réponse de mesdits Seigneurs, néanmoins ne cessaient braviser,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s28"><orig>veuillants touſiours oc¬<lb/>cuper ledict Bruxelles, &amp; de faict auroient eſcript lettres<lb/>au magiſtrat de Malines, demandants paſſaige paer ladicte<lb/>ville,</orig><reg resp="#relecture-claude">veuillant toujours occuper ledit Bruxelles, et de fait auraient écrit lettres au magistrat de Malines, demandant passage par ladite ville,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s29"><orig>&amp; logement d'vne nuict ſeulement, diſants qu'il cõ¬<lb/>uenoit ainſi pour acheuer leur voyage, ce que leur fuſt re¬<lb/>ſusé par leſdicts de Malines, aſsiſtez lors d'vne enſeigne de<fw type="quiremarks"><lb/>Wa¬</fw><pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0015.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$15/canvas"/><lb/>walons,</orig><reg resp="#relecture-claude">et logement d'une nuit seulement, disant qu'il convenait ainsi pour achever leur voyage, ce que leur fut refusé par lesdits de Malines, assistés lors d'une enseigne de wallons,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s30"><orig>que lon auoit enuoyé à leurs ſecours.</orig><reg cert="low">que l'on avait envoyé à leurs secours.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s31"><orig><lb/>Quoy voyant, ſeroient par dehors ladicte ville paſsé<lb/>oultre, &amp; venu loger à Grimberghe, deux lieues dudict<lb/>Bruxelles, ou furent enuoyees lettres dudict Seigneur<lb/>Conte de Mansfelt en reſponſe de leurſdictes pretenſiõs,</orig><reg resp="#relecture-claude">Quoi voyant, seraient par dehors ladite ville passé outre, et venu loger à Grimberghe, deux lieues dudit Bruxelles, où furent envoyées lettres dudit Seigneur Comte de Mansfeld en réponse de leursdites prétentions,</reg></seg><seg xml:id="ned-kbn-all-00014124-001_s32"><orig><lb/>qui furent portees par le Capitaine Monteſdoca, qui alla<lb/>vers eux, auquel dõnerent quelques replicques non ſans<lb/>demonſtratiõ de ſe vouloir renger à la raiſon,</orig><reg resp="#relecture-claude">qui furent portées par le Capitaine Montesdoca, qui alla vers eux, auquel donnèrent quelques répliques non sans démonstration de se vouloir ranger à la raison,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s33"><orig>promectãts<lb/>ne bouger de là, &amp; y attendre la reſolution du Conſeil.</orig><reg resp="#relecture-claude">promettant ne bouger de là, et y attendre la résolution du Conseil.</reg></seg></p>
+        <p>
+          <seg xml:id="ned-kbn-all-00014124-001_s34">
+            <orig><lb/>Au lieu de ſatisfaire à leurdicte promeſſe, partent incõ¬<lb/>tinent, tirants au villaige d'Aſſche, &amp; aultres lieux alen¬<lb/>tour dudict Bruxellez, auec menaces d'y entrer par force,</orig>
+            <reg resp="#relecture-claude">Au lieu de satisfaire à leurdite promesse, partent incontinent, tirant au village d'Assche, et autres lieux alentour dudit Bruxelles, avec menaces d'y entrer par force,</reg>
+          </seg>
+          <seg xml:id="ned-kbn-all-00014124-001_s35">
+            <orig><lb/>&amp; faire pluſieurs vengeãces, qui a donné occaſion au peu¬<lb/>ple de s'eſleuer, prendre les armes, &amp; ſe preparer pour ſe<lb/>mettre en defenſe contre force &amp; violence.</orig>
+            <reg cert="high">et faire plusieurs vengeances, qui a donné occasion au peuple de s'élever, prendre les armes, et se préparer pour se mettre en défense contre force et violence.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s36"><orig><lb/>Et depuis a derechief eſté enuoyé vers leſdicts amuti¬<lb/>nez ledict Monteſdoca, lequel ilz ont rechaſsé furieuſem̃t<lb/>à coups de harquebouzes, ſans le vouloir eſcouter.</orig><reg resp="#relecture-claude">Et depuis a derechief été envoyé vers lesdits amutinés ledit Montesdoca, lequel ils ont rechassé furieusement à coups de arquebuses, sans le vouloir écouter.</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s37"><orig>Ne¬<lb/>antmoins apres l'ont remandé par lettres, pour ſe trouuer<lb/>vers eulx, comme il a faict le lendemain audict Aſſche, &amp;<lb/>luy promirent qu'ilz s'aſſambleroient illecq, pour incõti¬<lb/>nent enuoyer toute reſponſe &amp; reſolution, dont ilz don¬<lb/>nerent grande aſſeurance.</orig><reg resp="#relecture-claude">Néanmoins après l'ont remandé par lettres, pour se trouver vers eux, comme il a fait le lendemain audit Assche, et lui promirent qu'ils s'assembleraient illec, pour incontinent envoyer toute réponse et résolution, dont ils donnèrent grande assurance.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s38"><orig><lb/>Au cõtraire dequoy, &amp; au lieu d'enuoyer leur dicte reſ¬<lb/>ponſe, au meſme iour ſont partiz de là, &amp; à l'impourueu<lb/>donné l'aſſault par diuers coſtez à la ville d'Aloſt,</orig><reg resp="#relecture-claude">Au contraire de quoi, et au lieu d'envoyer leurdite réponse, au même jour sont partis de là, et à l'impourvu donné l'assaut par divers côtés à la ville d'Alost,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s39"><orig>y faiſant<lb/>toute hoſtilité, &amp; tué pluſieurs, tant paiſans que bourge¬<lb/>ois, meſmes pendu deuant la porte de la Ville vng ſerge¬<lb/>ant officier du Roy.</orig><reg resp="#relecture-claude">y faisant toute hostilité, et tué plusieurs, tant paysans que bourgeois, mêmes pendu devant la porte de la Ville un sergent officier du Roi.</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s40"><orig>Tellement que de nuict ſeroient en¬<lb/>trez de force &amp; hoſtilemẽt en ladicte ville, auec cris eſpou¬<fw type="quiremarks"><lb/>uen¬</fw><pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0016.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$16/canvas"/><lb/>uẽtables, faiſants les inſolences que bon leur a ſemblé.</orig><reg resp="#relecture-claude">Tellement que de nuit seraient entrés de force et hostilement en ladite ville, avec cris épouvantables, faisant les insolences que bon leur a semblé.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s41"><orig><lb/>Ce que a donné treſiuſte occaſion auſdicts Seigneurs<lb/>du Conſeil (voyãt leur deſobeiſſance ſi obſtinee, &amp; preiu¬<lb/>diciable au ſeruice de Dieu &amp; du Roy) pour les meſuz &amp;<lb/>actes ſuſdicts,</orig><reg resp="#relecture-claude">Ce que a donné très juste occasion auxdits Seigneurs du Conseil (voyant leur désobéissance si obstinée, et préjudiciable au service de Dieu et du Roi) pour les mésus et actes susdits,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s42"><orig>meſmement qu'ils continuoient encoires<lb/>leurs menaces ſur les villes de Bruxelles, Anuers, Malines,<lb/>de les declairer deſobeiſſants, rebelles &amp; ennemis du Roy<lb/>&amp; du pays,</orig><reg resp="#relecture-claude">mêmement qu'ils continuaient encore leurs menaces sur les villes de Bruxelles, Anvers, Malines, de les déclarer désobéissants, rebelles et ennemis du Roi et du pays,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s43"><orig>entendant proceder à leur chaſtoy tel que ſera<lb/>trouué conuenir pour les remectre en l'obeiſſance de ſa<lb/>Maieſté, &amp; des chiefs que ſa Maieſté leur a commis,</orig><reg resp="#relecture-claude">entendant procéder à leur châtoi tel que sera trouvé convenir pour les remettre en l'obéissance de sa Majesté, et des chefs que sa Majesté leur a commis,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s44"><orig>pour<lb/>auſſi faire ceſſer plus grandes reuoltes des ſubiects, ſe voy¬<lb/>ants ainſi indignement &amp; ſans leurs merites traictez des<lb/>propres gents de guerre de ſa Maieſté,</orig><reg resp="#relecture-claude">pour aussi faire cesser plus grandes révoltes des sujets, se voyant ainsi indignement et sans leurs mérites traités des propres gens de guerre de sa Majesté,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s45"><orig>qui les debuoient<lb/>defendre.</orig><reg cert="low">qui les devaient défendre.</reg></seg></p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s46"><orig><lb/>Et partant comme ceſte voye de declaratiõ ne s'extend<lb/>ailleurs ny à aultre fin, que contre leſdicts amutinez, ay¬<lb/>ants ſi violentemẽt traicté les ſubiectz de ſa Maieſté,</orig><reg resp="#relecture-claude">Et partant comme cette voie de déclaration ne s'étend ailleurs ni à autre fin, que contre lesdits amutinés, ayant si violentement traité les sujets de sa Majesté,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s47"><orig>meſ¬<lb/>dicts Seigneurs ont bien voulu le faire entẽdre par tout,<lb/>afin que chaſcun ſcache le grand tort deſdictz amutinez,<lb/>&amp; auec quel fondement leſdicts Seigneurs ont eſté con¬<lb/>trainctz à faire ladicte declaration,</orig><reg resp="#relecture-claude">mesdits Seigneurs ont bien voulu le faire entendre partout, afin que chacun sache le grand tort desdits amutinés, et avec quel fondement lesdits Seigneurs ont été contraints à faire ladite déclaration,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s48"><orig>&amp; de proceder contre<lb/>eux par la voye qu'ilz ſont d'intentiõ faire pour conſeruer<lb/>les pays, &amp; trouuer moyen de renger leſdictz amutinez<lb/>à la raiſon,</orig><reg resp="#relecture-claude">et de procéder contre eux par la voie qu'ils sont d'intention faire pour conserver les pays, et trouver moyen de ranger lesdits amutinés à la raison,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s49"><orig>&amp; en l'obeiſſance &amp; debuoir qu'ilz doibuent<lb/>au ſeruice de ſa Maieſté, &amp; non (comme leſdictz amuti¬<lb/>nez s'efforcent faulſement perſuader aux autres ſoldatz)<lb/>en intention de fruſtrer les gents de guerre de leur iuſte<lb/>payement,</orig><reg resp="#relecture-claude">et en l'obéissance et devoir qu'ils doivent au service de sa Majesté, et non (comme lesdits amutinés s'efforcent faussement persuader aux autres soldats) en intention de frustrer les gens de guerre de leur juste paiement,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s50"><orig>ſoyent Eſpaignolz, walons, Allemans haults<lb/>&amp; bas, &amp; autres de quelque natiõ qu'ilz ſoyẽt, aux quelz<lb/>lon entend ſatisfaire de leurdict deu, auec aſſeurance que<lb/>leſdictz Seigneurs donneront tout ordre,</orig><reg resp="#relecture-claude">soient Espagnols, wallons, Allemands hauts et bas, et autres de quelque nation qu'ils soient, auxquels l'on entend satisfaire de leurdit dû, avec assurance que lesdits Seigneurs donneront tout ordre,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s51"><orig>que ſoit cepen¬<lb/>dãt raiſonnablemẽt pourueu à leurs preſtz &amp; ſecours, tãt<fw type="quiremarks"><lb/>que</fw><pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0017.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$17/canvas"/><lb/>que les deſcomptes faictz, &amp; prouiſions de ſa Maieſté ve¬<lb/>nues, enſemble aſſiſtence des Eſtatz,</orig><reg cert="high">que soit cependant raisonnablement pourvu à leurs prêts et secours, tant que les décomptes faits, et provisions de sa Majesté venues, ensemble assistance des États,</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s52"><orig>ilz ayent moyen de<lb/>ſatisfaire à touts, comme eſt l'intention de ſa Maieſté, &amp;<lb/>la leur.</orig><reg resp="#relecture-claude">ils aient moyen de satisfaire à tous, comme est l'intention de sa Majesté, et la leur.</reg></seg></p>
+        <p>
+          <seg xml:id="ned-kbn-all-00014124-001_s53">
+            <orig><lb/>Defendant bien expreſſement par ſa Maieſté, pour n'al<lb break="no"/>lumer le feu plus de ce qu'il n'eſt, que perſonne quel qu'il<lb/>ſoit, gents de guerre, ny aultre quel qu'il ſoit, n'ait à ſe<lb/>ioindre, ou tenter quelque choſe ſur villes, fortereſſes, vil¬<lb/>laiges, ou ſubiectz, en façon que ce ſoit.</orig>
+            <reg resp="#relecture-claude">Défendant bien expressément par sa Majesté, pour n'allumer le feu plus de ce qu'il n'est, que personne quel qu'il soit, gens de guerre, ni autre quel qu'il soit, n'ait à se joindre, ou tenter quelque chose sur villes, forteresses, villages, ou sujets, en façon que ce soit.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="ned-kbn-all-00014124-001_s54"><orig><lb/>Commandant pareillement à touts Chiefz &amp; Capitai¬<lb/>nes de gents de guerre, de tenir en bon ordre &amp; diſcipline<lb/>leurſdictz gents, ſans les ſouffrir ſortir de leurs garniſons,</orig><reg resp="#relecture-claude">Commandant pareillement à tous Chefs et Capitaines de gens de guerre, de tenir en bon ordre et discipline leursdits gens, sans les souffrir sortir de leurs garnisons,</reg></seg><seg xml:id="ned-kbn-all-00014124-001_s55"><orig><lb/>ny faire deſordres quelzconcques, &amp; à touts Gouuer¬<lb/>neurs, Officiers, Magiſtratz des pays &amp; villes, auſſi aux ſub¬<lb/>iectz, de ne toucher aux perſonnes des gents de guerre,</orig><reg resp="#relecture-claude">ni faire désordres quelconques, et à tous Gouverneurs, Officiers, Magistrats des pays et villes, aussi aux sujets, de ne toucher aux personnes des gens de guerre,</reg></seg><seg xml:id="ned-kbn-all-00014124-001_s56"><orig><lb/>eſtants en leurs garniſons, &amp; non eſtants alborotez ny<lb/>mutinez, afin que lon viue en bonne paix &amp; vnion paren¬<lb/>ſemble, comme il conuiẽt à ſubiectz &amp; perſonnes eſtants<lb/>au ſerment &amp; ſeruice de ſa Maieſté.</orig><reg resp="#relecture-claude">étant en leurs garnisons, et non étant alborotés ni mutinés, afin que l'on vive en bonne paix et union par ensemble, comme il convient à sujets et personnes étant au serment et service de sa Majesté.</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s57"><orig>Faict à Bruxelles, le<lb/>ſecond jour du mois d'Auſt.</orig><reg resp="#relecture-claude">Fait à Bruxelles, le second jour du mois d'Août.</reg></seg> <seg xml:id="ned-kbn-all-00014124-001_s58"><orig>1576.</orig><reg cert="high">1576.</reg></seg></p>
+        <signed>
+          <seg xml:id="ned-kbn-all-00014124-001_s59">
+            <orig><lb/>Par ordonnance de Meſdicts<lb/>Seigneurs du Conſeil d'Eſtat.</orig>
+            <reg cert="high">Par ordonnance de Mesdits Seigneurs du Conseil d'État.</reg>
+          </seg>
+        </signed>
+        <signed>
+          <seg xml:id="ned-kbn-all-00014124-001_s60">
+            <orig><lb/>Et ſoubzſigné,<lb/>Berti.</orig>
+            <reg resp="#relecture-claude">Et soussigné, Berti.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0018.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0019.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0020.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0021.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0022.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0023.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0024.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0025.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0026.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0027.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0028.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0029.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0030.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0031.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0032.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0033.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0034.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0035.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0036.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0037.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0038.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0039.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0040.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0041.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0042.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0043.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0044.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$44/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0045.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$45/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0046.jp2/full/max/0/default.jpg" n="47" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$46/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ned-kbn-all-00014124-001%2Fned-kbn-all-00014124-001_jp2.zip%2Fned-kbn-all-00014124-001_jp2%2Fned-kbn-all-00014124-001_0047.jp2/full/max/0/default.jpg" n="48" corresp="https://iiif.archive.org/iiif/ned-kbn-all-00014124-001$47/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

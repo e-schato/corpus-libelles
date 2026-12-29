@@ -1,0 +1,389 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discovrs de l'ordre tenv par les habitans de la ville de Rouen, à l'entrée du Roy nostre Sire. Auec les harangues y prononcees à sa Reception</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0070</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discovrs de l'ordre tenv par les habitans de la ville de Rouen, à l'entrée du Roy nostre Sire. Auec les harangues y prononcees à sa Reception</title>
+          <date when="1588">1588</date>
+          <idno type="OCLC">567726065</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discovrsdelordre00pari</idno>
+                <idno type="ARK">ark:/13960/t7tm7wp55</idno>
+                <ref target="https://archive.org/details/discovrsdelordre00pari">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discovrsdelordre00pari/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0070</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$3/canvas"/>
+        <note type="handwritten"><lb/>6249</note>
+        <note type="handwritten"><lb/>Acc. 85-199 (3-13)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$4/canvas"/>
+        <note type="handwritten"><lb/>3-13</note>
+        <note type="handwritten"><lb/>Réunion très rare. Certaines<lb/>pieces semblent inconnues</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$8/canvas"/>
+        <note type="handwritten"><lb/>27321</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="discovrsdelordre00pari_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg resp="#relecture-claude">DISCOURS</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s2">
+              <orig><lb/>DE L'ORDRE</orig>
+              <reg cert="high">DE L'ORDRE</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s3">
+              <orig><lb/>TENV PAR LES HA¬<lb/>bitans de la Ville de Rouen, à l'en¬<lb/>trée du Roy noſtre Sire.</orig>
+              <reg resp="#relecture-claude">TENU PAR LES HAbitants de la Ville de Rouen, à l'entrée du Roi notre Sire.</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s4">
+              <orig><lb/>Auec les Harengues y prononcees</orig>
+              <reg resp="#relecture-claude">Avec les Harangues y prononcées</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s5">
+              <orig><lb/>à ſa Reception.</orig>
+              <reg cert="low">à sa Réception.</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s6">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s7">
+              <orig><lb/>Iouxte l'Exẽplaire imprimé à Rouen</orig>
+              <reg resp="#relecture-claude">Jouxte l'Exemplaire imprimé à Rouen</reg>
+            </seg>
+            <seg xml:id="discovrsdelordre00pari_s8">
+              <orig><lb/>1588.</orig>
+              <reg cert="low">1588.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>4</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$9/canvas"/>
+        <note type="handwritten"><lb/>Acc. 85-199(4)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$10/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsdelordre00pari_s9">
+            <orig><lb/>DISCOVRS DE L'OR¬<lb/>dre tenu par les habitans de la<lb/>Ville de Rouen, à l'entreé du<lb/>Roy noſtre Sire.</orig>
+            <reg resp="#relecture-claude">DISCOURS DE L'ORdre tenu par les habitants de la Ville de Rouen, à l'entrée du Roi notre Sire.</reg>
+          </seg>
+          <seg xml:id="discovrsdelordre00pari_s10">
+            <orig><lb/>Auec les Harengues y prononcees<lb/>à ſa Reception.</orig>
+            <reg resp="#relecture-claude">Avec les Harangues y prononcées à sa Réception.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discovrsdelordre00pari_s11"><orig><lb/><hi rend="drop-capital">I</hi>L y a vn Autheur renõ¬<lb/>mé aux lettres propha¬<lb/>nes, qu'on appelle Clã¬<lb/>golius qui a donné des<lb/>epitaphes a toutes les nations Frã¬<lb/>çoiſes, afin par iceux faire cognoi¬<lb/>ſtre aux lecteurs à quoy tous les<lb/>habitans de la France ſont autres<lb/>de nature, &amp; de quelle humeur ils<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$11/canvas"/><milestone unit="page" n="4"/><lb/>ſont compoſez:</orig><reg resp="#relecture-claude">IL y a un Auteur renommé aux lettres profanes, qu'on appelle Clangolius qui a donné des épitaphes à toutes les nations Françaises, afin par iceux faire connaître aux lecteurs à quoi tous les habitants de la France sont autres de nature, et de quelle humeur ils sont composés:</reg></seg> <seg xml:id="discovrsdelordre00pari_s12"><orig>Au premier rang<lb/>il met ceux qui habitent l'Iſle de<lb/>France, comme les citoyens de Pa¬<lb/>ris, leſquels ils appellẽt religieux,<lb/>c'eſt à dire deuots, qu'à bon droit<lb/>&amp; iuſte cauſe il à ainſi nommé,</orig><reg resp="#relecture-claude">Au premier rang il met ceux qui habitent l'Île de France, comme les citoyens de Paris, lesquels ils appellent religieux, c'est-à-dire dévots, qu'à bon droit et juste cause il a ainsi nommé,</reg></seg> <seg xml:id="discovrsdelordre00pari_s13"><orig>car<lb/>ſi on veut noter &amp; peſer leur ma¬<lb/>niere de faire &amp; de viure, on trou¬<lb/>uera indubitablement qu'ils me¬<lb/>ritent porter le nom de deuot par<lb/>deſſus tous les citoyens des autres<lb/>Prouinces,</orig><reg resp="#relecture-claude">car si on veut noter et peser leur manière de faire et de vivre, on trouvera indubitablement qu'ils méritent porter le nom de dévot par dessus tous les citoyens des autres Provinces,</reg></seg> <seg xml:id="discovrsdelordre00pari_s14"><orig>à raiſon des actes de<lb/>deuotion qu'ils font quant ils ſont<lb/>aſsiſtant au diuin ſeruice, pour<lb/>prier Dieu: &amp; pluſieurs autres œu¬<lb/>ures memorables, leſquels ſi ie<lb/>voulois icy raconter,</orig><reg resp="#relecture-claude">à raison des actes de dévotion qu'ils font quand ils sont assistant au divin service, pour prier Dieu: et plusieurs autres œuvres mémorables, lesquels si je voulais ici raconter,</reg></seg> <seg xml:id="discovrsdelordre00pari_s15"><orig>le papier me<lb/>defaudroit pluſtoſt que la matie¬<lb/>re.</orig><reg resp="#relecture-claude">le papier me défaudrait plutôt que la matière.</reg></seg> <seg xml:id="discovrsdelordre00pari_s16"><orig>Apres qu'il a parlé des Pari¬<lb/>ſiens, il fait mention des Normans<lb/>qu'il appelle fins, à cauſe de la fineſ¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$12/canvas"/><milestone unit="page" n="5"/><lb/>ſe de laquelle ils vſent en toutes<lb/>leurs actions, par le moyen deſ¬<lb/>quelles ils ſe gouuernent ſi fine¬<lb/>ment, que bien à grande peine on<lb/>les peut tromper &amp; engeoller.</orig><reg resp="#relecture-claude">Après qu'il a parlé des Parisiens, il fait mention des Normands qu'il appelle fins, à cause de la finesse de laquelle ils usent en toutes leurs actions, par le moyen desquelles ils se gouvernent si finement, que bien à grande peine on les peut tromper et enjôler.</reg></seg></p>
+        <p><seg xml:id="discovrsdelordre00pari_s17"><orig><lb/>En conſideration de ce natu¬<lb/>rel, que l'Autheur ſuſnommé don¬<lb/>ne aux Normans, &amp; d'vn autre en¬<lb/>core que l'on trouue par eſcript,<lb/>s'eſtre acquis par le moyen de<lb/>leur patrie qu'ils habitent,</orig><reg resp="#relecture-claude">En considération de ce naturel, que l'Auteur susnommé donne aux Normands, et d'un autre encore que l'on trouve par écrit, s'être acquis par le moyen de leur patrie qu'ils habitent,</reg></seg> <seg xml:id="discovrsdelordre00pari_s18"><orig>qui eſt<lb/>la Normandie, laquelle eſt enui¬<lb/>ronnee de mer, autant que Pro¬<lb/>uince qui ſoit en France, &amp; par<lb/>conſequent que ſes lieux marins,<lb/>ou l'air eſt ordinairement gros &amp;<lb/>eſpais,</orig><reg resp="#relecture-claude">qui est la Normandie, laquelle est environnée de mer, autant que Province qui soit en France, et par conséquent que ses lieux marins, où l'air est ordinairement gros et épais,</reg></seg> <seg xml:id="discovrsdelordre00pari_s19"><orig>à raiſon des brouillars qui<lb/>y dominent, il s'y engendre des<lb/>hommes groſsiers, forts, robu¬<lb/>ſtes, &amp; reſolus.</orig><reg resp="#relecture-claude">à raison des brouillards qui y dominent, il s'y engendre des hommes grossiers, forts, robustes, et résolus.</reg></seg></p>
+        <p><seg xml:id="discovrsdelordre00pari_s20"><orig><lb/>Or ayant parlé des mœurs de<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$13/canvas"/><milestone unit="page" n="6"/><lb/>ceſte nation, ie veux icy vous fai¬<lb/>re vn petit diſcours de l'honneſte<lb/>reception que meſsieurs de la ville<lb/>de Rouẽ ont fait à noſtre Roy,</orig><reg cert="low">Or ayant parlé des mœurs de cette nation, je veux ici vous faire un petit discours de l'honnête réception que messieurs de la ville de Rouen ont fait à notre Roi,</reg></seg> <seg xml:id="discovrsdelordre00pari_s21"><orig>le¬<lb/>quel ils ont demonſtré reſpecter<lb/>grandement, d'autant qu'ils luy<lb/>ſont allé faire la reuerence iuſque<lb/>en la ville de Vernon, ou ils ſe<lb/>ſont offerts d'employer à ſon ſer¬<lb/>uice,</orig><reg resp="#relecture-claude">lequel ils ont démontré respecter grandement, d'autant qu'ils lui sont allé faire la révérence jusque en la ville de Vernon, où ils se sont offerts d'employer à son service,</reg></seg> <seg xml:id="discovrsdelordre00pari_s22"><orig>non ſeulement leurs perſon¬<lb/>nes, toutesfois &amp; quantes que ſon<lb/>bon plaiſir ſeroit de leur commã¬<lb/>der, ains auſsi tous les biens qu'il<lb/>à pleu au Tout-puiſſant leur<lb/>mettre en poſſeſsion,</orig><reg resp="#relecture-claude">non seulement leurs personnes, toutes fois et quantes que son bon plaisir serait de leur commander, ains aussi tous les biens qu'il a plu au Tout-puissant leur mettre en possession,</reg></seg> <seg xml:id="discovrsdelordre00pari_s23"><orig>&amp; pour don¬<lb/>ner aſſeurance à ſa Majeſté, que<lb/>la parolle qu'ils luy auoient pro¬<lb/>feree à Vernon eſtoit veritable, &amp;<lb/>non diſsimulee le iour qu'ils fu¬<lb/>rent aduertis qu'il vouloit ſortir<lb/>de Vernon,</orig><reg cert="low">et pour donner assurance à sa Majesté, que la parole qu'ils lui avaient proférée à Vernon était véritable, et non dissimulée le jour qu'ils furent avertis qu'il voulait sortir de Vernon,</reg></seg> <seg xml:id="discovrsdelordre00pari_s24"><orig>pour s'acheminer en<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$14/canvas"/><milestone unit="page" n="7"/><lb/>la ville de Rouen, tous les habi¬<lb/>tans furent au deuant de luy pour<lb/>le moins vne lieue loing, chacun<lb/>en ſon rang ſelon ſes demerites,</orig><reg resp="#relecture-claude">pour s'acheminer en la ville de Rouen, tous les habitants furent au devant de lui pour le moins une lieue loin, chacun en son rang selon ses démérites,</reg></seg><seg xml:id="discovrsdelordre00pari_s25"><orig><lb/>pour luy faire les honneurs que<lb/>l'on à de couſtume à vn Roy, qui<lb/>veut faire entree en quelque ville<lb/>de ſon obeyſſance.</orig><reg resp="#relecture-claude">pour lui faire les honneurs que l'on a de coutume à un Roi, qui veut faire entrée en quelque ville de son obéissance.</reg></seg> <seg xml:id="discovrsdelordre00pari_s26"><orig>En premier lieu<lb/>le tiers eſtat marchoit en bon e¬<lb/>quippage &amp; bien munis d'armes,<lb/>demonſtrans d'Amitié, qu'ils<lb/>eſtoient preſts &amp; appareillez de<lb/>viure &amp; mourir à ſes pieds.</orig><reg resp="#relecture-claude">En premier lieu le tiers état marchait en bon équipage et bien munis d'armes, démontrant d'Amitié, qu'ils étaient prêts et appareillés de vivre et mourir à ses pieds.</reg></seg> <seg xml:id="discovrsdelordre00pari_s27"><orig>Meſ¬<lb/>ſieurs du Parlement de Rouen le<lb/>ſaluerent d'vne harangue fort di¬<lb/>ſorte, de laquelle le Roy receut vn<lb/>grand cõtentemenr en ſon eſprit:<lb/>car premierement ils le remercie¬<lb/>rent de ce qu'il luy auoit pleuſt &amp;<lb/>a ſes predeceſſeurs Roys de les cõ¬<lb/>ſtituer en l'eſtat qu'ils exerçoient,</orig><reg resp="#relecture-claude">Messieurs du Parlement de Rouen le saluèrent d'une harangue fort diserte, de laquelle le Roi reçut un grand contentement en son esprit: car premièrement ils le remercièrent de ce qu'il lui avait plu et à ses prédécesseurs Rois de les constituer en l'état qu'ils exerçaient,</reg></seg><seg xml:id="discovrsdelordre00pari_s28"><orig><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$15/canvas"/><milestone unit="page" n="8"/><lb/>promettans auec vne proteſtation<lb/>ſolemnelle de ſi bien adminiſtrer<lb/>ſa Iuſtice ã l'aduenir, que ſa Maje¬<lb/>ſté auroit occaſion de s'en contẽ¬<lb/>ter.</orig><reg resp="#relecture-claude">promettant avec une protestation solennelle de si bien administrer sa Justice à l'avenir, que sa Majesté aurait occasion de s'en contenter.</reg></seg> <seg xml:id="discovrsdelordre00pari_s29"><orig>Les Gouuerneurs de la ville<lb/>feirent auſsi le debuoir de bons &amp;<lb/>loyaux ſubiects, car ils luy porte¬<lb/>rent les clefs de la ville, laſſeurant<lb/>que non ſeulement ils luy ouuri¬<lb/>roient les portes toutesfois &amp; quã<lb break="no"/>tes qu'il y voudroit entrer,</orig><reg resp="#relecture-claude">Les Gouverneurs de la ville firent aussi le devoir de bons et loyaux sujets, car ils lui portèrent les clefs de la ville, l'assurant que non seulement ils lui ouvriraient les portes toutes fois et quantes qu'il y voudrait entrer,</reg></seg> <seg xml:id="discovrsdelordre00pari_s30"><orig>ains<lb/>auſsi leurs maiſons &amp; coffres pour<lb/>luy bailler telle ſomme de deniers<lb/>qu'il plairoit à ſa Majeſté leur de¬<lb/>mander.</orig><reg cert="low">ains aussi leurs maisons et coffres pour lui bailler telle somme de deniers qu'il plairait à sa Majesté leur demander.</reg></seg> <seg xml:id="discovrsdelordre00pari_s31"><orig>Ils ſe ſont bientoſt acquit¬<lb/>té de la promeſſe qu'ils auoient<lb/>faicte au Roy à ſon entree, car des<lb/>premiers iours qu'il fut arriué, ils<lb/>luy ont fait vn preſent d'vne aſſez<lb/>groſſe ſomme de denirs, par le<lb/>moyen de laquelle ils ont rendu<lb/>le Roy content &amp; ioyeux.<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$16/canvas"/><milestone unit="page" n="9"/></orig><reg resp="#relecture-claude">Ils se sont bientôt acquitté de la promesse qu'ils avaient faite au Roi à son entrée, car des premiers jours qu'il fut arrivé, ils lui ont fait un présent d'une assez grosse somme de deniers, par le moyen de laquelle ils ont rendu le Roi content et joyeux.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsdelordre00pari_s32">
+            <orig><lb/>HARANGVE<lb/>FAICTE PAR MES¬<lb/>ſieurs du Parlement de<lb/>Rouen au Roy.</orig>
+            <reg resp="#relecture-claude">HARANGUE FAITE PAR MESsieurs du Parlement de Rouen au Roi.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discovrsdelordre00pari_s33"><orig><lb/><hi rend="drop-capital">S</hi>IRE, combiẽ que nous<lb/>ſoyons contraints de<lb/>confeſſer, ie dis nous<lb/>qui demandons eſtre<lb/>au rang de vos bons &amp; loyaux ſu¬<lb/>iects, que vous eſtes pourueu d'v¬<lb/>ne Couronne nompareille en no¬<lb/>bleſſe,</orig><reg resp="#relecture-claude">SIRE, combien que nous soyons contraints de confesser, je dis nous qui demandons être au rang de vos bons et loyaux sujets, que vous êtes pourvu d'une Couronne nonpareille en noblesse,</reg></seg> <seg xml:id="discovrsdelordre00pari_s34"><orig>ce neantmoins il nous faut<lb/>croire que vous la tenez d'vn plus<lb/>grand Monarque, encore que<lb/>vous neſtes qui à puiſſance &amp; d'al¬<lb/>terer voſtre eſtat quant bon luy<lb/>ſemble,</orig><reg resp="#relecture-claude">ce néanmoins il nous faut croire que vous la tenez d'un plus grand Monarque, encore que vous n'êtes qui a puissance et d'altérer votre état quand bon lui semble,</reg></seg> <seg xml:id="discovrsdelordre00pari_s35"><orig>&amp; de troubler voſtre per¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$17/canvas"/><milestone unit="page" n="10"/><lb/>ſonne, comme l'ayant rendue ſu¬<lb/>iecte à vne infinité qu'il y à de paſ¬<lb/>ſions humaines, au moyẽ dequoy<lb/>vous n'auez occaſion de vous tant<lb/>contriſter,</orig><reg resp="#relecture-claude">et de troubler votre personne, comme l'ayant rendue sujette à une infinité qu'il y a de passions humaines, au moyen de quoi vous n'avez occasion de vous tant contrister,</reg></seg> <seg xml:id="discovrsdelordre00pari_s36"><orig>qu'il vous en ſoit de pis,<lb/>ſi ceſte maraſtre &amp; ennemye mor¬<lb/>telle de la vie humaine, qu'on ap¬<lb/>pelle melancholie, vous à depuis<lb/>peu de temps viſité,</orig><reg resp="#relecture-claude">qu'il vous en soit de pis, si cette marâtre et ennemie mortelle de la vie humaine, qu'on appelle mélancolie, vous a depuis peu de temps visité,</reg></seg> <seg xml:id="discovrsdelordre00pari_s37"><orig>car tout ainſi<lb/>qu'vn vaſſal ne doit ioüer à la de¬<lb/>ſeſperade quand il ſe voit tourmẽ¬<lb/>té par ſon Prince, ſoit en ſes biens<lb/>ſoit en ſon corps.</orig><reg resp="#relecture-claude">car tout ainsi qu'un vassal ne doit jouer à la désespérade quand il se voit tourmenté par son Prince, soit en ses biens soit en son corps.</reg></seg> <seg xml:id="discovrsdelordre00pari_s38"><orig>En cas ſembla¬<lb/>ble vn Roy ne ſe doit deſarmer de<lb/>ceſte tant belle &amp; heroicque vertu<lb/>qu'on appelle Patience, ſi ſon eſ¬<lb/>prit a eſté enueloppé de quelque<lb/>faſcherie,</orig><reg cert="low">En cas semblable un Roi ne se doit désarmer de cette tant belle et héroïque vertu qu'on appelle Patience, si son esprit a été enveloppé de quelque fâcherie,</reg></seg> <seg xml:id="discovrsdelordre00pari_s39"><orig>ſe perſuadant que ceſt<lb/>le Tout-puiſſant qui permet qu'il<lb/>ſoit picqué de tels aiguillons pour<lb/>quelque grand bien, &amp; pour veoir<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$18/canvas"/><milestone unit="page" n="11"/><lb/>s'il ſera conſtant, afin de le rendre<lb/>plus ydoine &amp; capable de iouyr<lb/>de la Couronne du Royaume des<lb/>Cieux ineſtimable.<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$19/canvas"/><milestone unit="page" n="12"/></orig><reg resp="#relecture-claude">se persuadant que c'est le Tout-puissant qui permet qu'il soit piqué de tels aiguillons pour quelque grand bien, et pour voir s'il sera constant, afin de le rendre plus idoine et capable de jouir de la Couronne du Royaume des Cieux inestimable.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsdelordre00pari_s40">
+            <orig><lb/>HARANGVE FAICTE<lb/>au Roy, par le Clergé de la<lb/>ville de Rouen.</orig>
+            <reg resp="#relecture-claude">HARANGUE FAITE au Roi, par le Clergé de la ville de Rouen.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discovrsdelordre00pari_s41"><orig><lb/><hi rend="drop-capital">S</hi>IRE, les ſçauans en la<lb/>Philoſophie naturelle,<lb/>nous enſeignent qu'il<lb/>y à vne telle ſympathie<lb/>entre le corps &amp; ſes membres, que<lb/>quant le chef eſt touché de quel¬<lb/>que douleur,</orig><reg resp="#relecture-claude">SIRE, les savants en la Philosophie naturelle, nous enseignent qu'il y a une telle sympathie entre le corps et ses membres, que quand le chef est touché de quelque douleur,</reg></seg> <seg xml:id="discovrsdelordre00pari_s42"><orig>que toutes les parties<lb/>deſquelles il eſt compoſé s'en reſ¬<lb/>ſentent, combien que comme<lb/>vos membres &amp; ſubiects obeyſ¬<lb/>ſans, nous ne puiſsions faire autre¬<lb/>ment que nous ne ſoyons faſchez<lb/>&amp; contriſtez,</orig><reg resp="#relecture-claude">que toutes les parties desquelles il est composé s'en ressentent, combien que comme vos membres et sujets obéissants, nous ne puissions faire autrement que nous ne soyons fâchés et contristés,</reg></seg> <seg xml:id="discovrsdelordre00pari_s43"><orig>en voyant voſtre eſ¬<lb/>prit enueloppé de melancholie, ce<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$20/canvas"/><milestone unit="page" n="13"/><lb/>nonobſtant, nous ne ſommes ve¬<lb/>nus vers voſtre Majeſté pour luy<lb/>faire la foy &amp; hommage que nous<lb/>luy debuons,</orig><reg resp="#relecture-claude">en voyant votre esprit enveloppé de mélancolie, ce nonobstant, nous ne sommes venus vers votre Majesté pour lui faire la foi et hommage que nous lui devons,</reg></seg> <seg xml:id="discovrsdelordre00pari_s44"><orig>afin de rẽgreger vo¬<lb/>ſtre mal, ains pluſtoſt pour taſcher<lb/>de le diminuer, par le moyen des<lb/>prieres &amp; oraiſons que nous pro¬<lb/>teſtons de preſenter au Recteur de<lb/>lumiere,</orig><reg resp="#relecture-claude">afin de rengréger votre mal, ains plutôt pour tâcher de le diminuer, par le moyen des prières et oraisons que nous protestons de présenter au Recteur de lumière,</reg></seg> <seg xml:id="discovrsdelordre00pari_s45"><orig>à celle fin que ſon bon<lb/>plaiſir ſoit vous donner bien toſt<lb/>allegeance telle que deſirez.</orig><reg cert="high">à celle fin que son bon plaisir soit vous donner bientôt allégeance telle que désirez.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$21/canvas"/>
+        <head>
+          <seg xml:id="discovrsdelordre00pari_s46">
+            <orig><lb/>SONNET AV ROY.</orig>
+            <reg cert="high">SONNET AU ROI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s47">
+              <orig><lb/>D'vne aiſle d'or la victoire empennee</orig>
+              <reg cert="high">D'une aile d'or la victoire empennée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s48">
+              <orig><lb/>Porte par l'air, Sire, voſtre renom,</orig>
+              <reg cert="high">Porte par l'air, Sire, votre renom,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s49">
+              <orig><lb/>Depuis le lieu où ſe leue Appollon,</orig>
+              <reg cert="high">Depuis le lieu où se lève Apollon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s50">
+              <orig><lb/>Iuſques au bord de la mer reculee.</orig>
+              <reg cert="high">Jusques au bord de la mer reculée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s51">
+              <orig><lb/>Voſtre vertu eſt par elle illuſtree,</orig>
+              <reg resp="#relecture-claude">Votre vertu est par elle illustrée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s52">
+              <orig><lb/>De la grandeur de voſtre Royal nom,</orig>
+              <reg cert="high">De la grandeur de votre Royal nom,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s53">
+              <orig><lb/>Comme au matin noſtre rond horiſon</orig>
+              <reg resp="#relecture-claude">Comme au matin notre rond horizon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s54">
+              <orig><lb/>Eſt eſclaircy par l'Aurore empourpree.</orig>
+              <reg cert="high">Est éclairci par l'Aurore empourprée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s55">
+              <orig><lb/>C'eſt ce qui fait qu'adonc audacieux</orig>
+              <reg cert="high">C'est ce qui fait qu'adonc audacieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s56">
+              <orig><lb/>Ie la veux ſuyure, &amp; monter dans les cieux,</orig>
+              <reg cert="high">Je la veux suivre, et monter dans les cieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s57">
+              <orig><lb/>Mais c'eſt en vain, ſans voſtre faueur, Sire.</orig>
+              <reg cert="high">Mais c'est en vain, sans votre faveur, Sire.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s58">
+              <orig><lb/>Sans elle rien, auec elle ie puis</orig>
+              <reg cert="high">Sans elle rien, avec elle je puis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s59">
+              <orig><lb/>Voſtre victoire, &amp; de nos ennemys</orig>
+              <reg resp="#relecture-claude">Votre victoire, et de nos ennemis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelordre00pari_s60">
+              <orig><lb/>L'effort ſuperbe chanter deſſus ma lyre.</orig>
+              <reg resp="#relecture-claude">L'effort superbe chanter dessus ma lyre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelordre00pari%2Fdiscovrsdelordre00pari_jp2.zip%2Fdiscovrsdelordre00pari_jp2%2Fdiscovrsdelordre00pari_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/discovrsdelordre00pari$27/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

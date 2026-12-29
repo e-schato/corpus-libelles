@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Trahison descouverte de Henry de Valois sur la vendition de la ville de Bologne à Jezabel royne d'Angleterre</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-10934</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Trahison descouverte de Henry de Valois sur la vendition de la ville de Bologne à Jezabel royne d'Angleterre</title>
+          <publisher>Jouin, Michel</publisher>
+          <date when="1589">1589</date>
+          <extent>[2], 1 (i.e. 11) p. 16 cm.</extent>
+          <idno type="USTC">10934</idno>
+          <idno type="OCLC">71053532</idno>
+          <ref target="https://www.ustc.ac.uk/editions/10934">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589tra</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">trahisondescouue00joui</idno>
+                <idno type="ARK">ark:/13960/t9f53301w</idno>
+                <ref target="https://archive.org/details/trahisondescouue00joui">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/trahisondescouue00joui/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k8406628">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-10934</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$0/canvas"/>
+          <ab>
+            <seg xml:id="trahisondescouue00joui_s1">
+              <orig><lb/>TRAHISON</orig>
+              <reg cert="high">TRAHISON</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s2">
+              <orig><lb/>DESCOVVERTE DE</orig>
+              <reg resp="#relecture-claude">DÉCOUVERTE DE</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s3">
+              <orig><lb/>HENRY DE VALOIS, SVR LA</orig>
+              <reg cert="high">HENRI DE VALOIS, SUR LA</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s4">
+              <orig><lb/>vendition de la ville de Bolo¬<lb/>gne à Iezabel Royne</orig>
+              <reg resp="#relecture-claude">vendition de la ville de Boulogne à Jézabel Reine</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s5">
+              <orig><lb/>d'Angleterre.</orig>
+              <reg cert="high">d'Angleterre.</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s6">
+              <orig><lb/>Auec le nombre des vaiſſeaux pleins d'or &amp;</orig>
+              <reg cert="high">Avec le nombre des vaisseaux pleins d'or et</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s7">
+              <orig><lb/>d'argent prins par ceux de la ville de Bo¬<lb/>logne, enuoyez par Iezabel audit</orig>
+              <reg resp="#relecture-claude">d'argent pris par ceux de la ville de Boulogne, envoyés par Jézabel audit</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s8">
+              <orig><lb/>de Valois.</orig>
+              <reg cert="high">de Valois.</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s9">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s10">
+              <orig><lb/>Chez Michel Ioüin, ruë Sainct Iacques</orig>
+              <reg cert="high">Chez Michel Jouin, rue Saint Jacques</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s11">
+              <orig><lb/>à la Souche.</orig>
+              <reg cert="high">à la Souche.</reg>
+            </seg>
+            <seg xml:id="trahisondescouue00joui_s12">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg cert="low">M. D. LXXXIX.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>L. 18933<lb/>H. 2854</note>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$1/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589 tra</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="trahisondescouue00joui_s13">
+            <orig><lb/>AV LECTEVR.</orig>
+            <reg cert="high">AU LECTEUR.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="trahisondescouue00joui_s14">
+              <orig><lb/><hi rend="drop-capital">L</hi> ECTEVR ly ce diſcours demonſtrant<lb/>les menees</orig>
+              <reg resp="#relecture-claude">LECTEUR lis ce discours démontrant les menées</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trahisondescouue00joui_s15">
+              <orig><lb/>De Henry de Valois fauteur de tous meſ¬<lb/>chans</orig>
+              <reg resp="#relecture-claude">De Henri de Valois fauteur de tous méchants</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trahisondescouue00joui_s16">
+              <orig><lb/>Perfide, deſloyal, hay des bonnes gens</orig>
+              <reg cert="low">Perfide, déloyal, haï des bonnes gens</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="trahisondescouue00joui_s17">
+              <orig><lb/>Et trouueras que Dieu n'ayme ſes deſtinees</orig>
+              <reg resp="#relecture-claude">Et trouveras que Dieu n'aime ses destinées</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$2/canvas"/>
+        <note type="handwritten"><lb/>55-289</note>
+        <milestone unit="page" n="1"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="trahisondescouue00joui_s18">
+            <orig><lb/>TRAHISON DESCOV¬<lb/>VERTE DE HENRY DE VA¬<lb/>lois, ſur la vendition de la ville de<lb/>Boulogne, à Ieſabel Royne<lb/>d'Angleterre.</orig>
+            <reg resp="#relecture-claude">TRAHISON DÉCOUVERTE DE HENRI DE VAlois, sur la vendition de la ville de Boulogne, à Jézabel Reine d'Angleterre.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="trahisondescouue00joui_s19"><orig><lb/><hi rend="drop-capital">C</hi>Hacun doibt e¬<lb/>ſtre ſeur, que le<lb/>vint ſeptieſme iour<lb/>de Ianuier, dernier<lb/>paſſé, arriua en la<lb/>ville de Bolongne,<lb/>vn Anglois en¬<lb/>uoyé de la part de<lb/>la Royne d'Angleterre, auec deux vaiſ¬<lb/>ſeaux, plains d'or &amp; d'argent qu'il ame¬<lb/>noit, &amp; auoit ſemblablement vn pac¬<lb/>quet de lettres.</orig><reg resp="#relecture-claude">CHacun doit être sûr, que le vingt-septième jour de Janvier, dernier passé, arriva en la ville de Boulogne, un Anglais envoyé de la part de la Reine d'Angleterre, avec deux vaisseaux, pleins d'or et d'argent qu'il amenait, et avait semblablement un paquet de lettres.</reg></seg> <seg xml:id="trahisondescouue00joui_s20"><orig>Or eſtãt entré en la ville<lb/>il demanda à parler à monſieur le Cap¬<lb/>pitaine de Bernay, le Gouuerneur, mais<lb/>il ne peut parler a luy, ne meſme faire<lb/>ſes affaires ſelon ſon deſir (cõme il pre¬<lb/>tondoit) car les habitans auoient eſté<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$3/canvas"/><milestone unit="page" n="2"/><lb/>aduertis quelque temps deuant par le<lb/>Seigneur Detray,</orig><reg resp="#relecture-claude">Or étant entré en la ville il demanda à parler à monsieur le Capitaine de Bernay, le Gouverneur, mais il ne put parler à lui, ne même faire ses affaires selon son désir (comme il prétendait) car les habitants avaient été avertis quelque temps devant par le Seigneur Detray,</reg></seg> <seg xml:id="trahisondescouue00joui_s21"><orig>Lieutenant du Cap¬<lb/>pitaine de Bernay ſuſdict, qu'il debuoit<lb/>arriuer gens d'Angleterre, pour ſe ren¬<lb/>dre maiſtres de leur ville, pour ce que<lb/>Henry de Valois,</orig><reg resp="#relecture-claude">Lieutenant du Capitaine de Bernay susdit, qu'il devait arriver gens d'Angleterre, pour se rendre maîtres de leur ville, pour ce que Henri de Valois,</reg></seg> <seg xml:id="trahisondescouue00joui_s22"><orig>pendant qu'il eſtoit<lb/>Roy de France, l'auoit vẽdue a la Roy¬<lb/>ne d'Angleterre, &amp; auoit ſuborné de<lb/>Bernay le Gouuerneur deſſuſnommé,<lb/>pour luy liurer: ce que de Bernay luy a¬<lb/>uoit promis,</orig><reg resp="#relecture-claude">pendant qu'il était Roi de France, l'avait vendue à la Reine d'Angleterre, et avait suborné de Bernay le Gouverneur dessus nommé, pour lui livrer: ce que de Bernay lui avait promis,</reg></seg> <seg xml:id="trahisondescouue00joui_s23"><orig>ayant eſté tant par les dõs<lb/>de Henry de Valois, que de la Royne<lb/>d'Angleterre, ſuborné, &amp; gaigné, pour<lb/>a quoy obuier ils auoient tué &amp; mis a<lb/>mort leur Gouuerneur,</orig><reg resp="#relecture-claude">ayant été tant par les dons de Henri de Valois, que de la Reine d'Angleterre, suborné, et gagné, pour à quoi obvier ils avaient tué et mis à mort leur Gouverneur,</reg></seg> <seg xml:id="trahisondescouue00joui_s24"><orig>affin de n'eſtre<lb/>trahis par luy, pour Henry de Valois,<lb/>à cauſe de la Royne d'Angleterre, de la<lb/>quelle ils voyoient de iour à autre, ce<lb/>gouuerneur recepuoir preſent,</orig><reg resp="#relecture-claude">afin de n'être trahis par lui, pour Henri de Valois, à cause de la Reine d'Angleterre, de laquelle ils voyaient de jour à autre, ce gouverneur recevoir présent,</reg></seg> <seg xml:id="trahisondescouue00joui_s25"><orig>dõc ceſt<lb/>Anglois faché de n'auoir point trouué<lb/>le Gouuerneur, &amp; de ce trop importun<lb/>pour ſon proffit (que ie parle ainſi) cõ¬<lb/>bien qu'il ne s'apperceut que on ſceut<lb/>ce qu'il venoit faire en ceſte ville,</orig><reg resp="#relecture-claude">donc cet Anglais fâché de n'avoir point trouvé le Gouverneur, et de ce trop importun pour son profit (que je parle ainsi) combien qu'il ne s'aperçut que on sut ce qu'il venait faire en cette ville,</reg></seg> <seg xml:id="trahisondescouue00joui_s26"><orig>ſe ha¬<lb/>zarda de parler au Seigneur Detray Li¬<lb/>eutenant du Cappitaine de Bernay, &amp;<pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$4/canvas"/><milestone unit="page" n="3"/><lb/>gouuerneur (comme penſoit ceſt An¬<lb/>glois) en ſon abſence ſi bien que il parla<lb/>à luy,</orig><reg resp="#relecture-claude">se hasarda de parler au Seigneur Detray Lieutenant du Capitaine de Bernay, et gouverneur (comme pensait cet Anglais) en son absence si bien que il parla à lui,</reg></seg> <seg xml:id="trahisondescouue00joui_s27"><orig>&amp; penſoit que ce Lieutenant euſt<lb/>eſté auſſi ſuborné par Henry de Valois<lb/>iadis Roy de France, &amp; la Royne d'An¬<lb/>gleterre, ce que toutesfois n'eſtoit pas<lb/>&amp; ſur ceſte penſee s'aſſeurant,</orig><reg resp="#relecture-claude">et pensait que ce Lieutenant eût été aussi suborné par Henri de Valois jadis Roi de France, et la Reine d'Angleterre, ce que toutefois n'était pas et sur cette pensée s'assurant,</reg></seg> <seg xml:id="trahisondescouue00joui_s28"><orig>il declare<lb/>a ce Lieutenant pourquoy il eſtoit ve¬<lb/>nu, &amp; luy conte les intelligẽces de Hẽry<lb/>de Valois auec la Royne d'Angleterre,<lb/>en forme de deuis,</orig><reg resp="#relecture-claude">il déclare à ce Lieutenant pourquoi il était venu, et lui conte les intelligences de Henri de Valois avec la Reine d'Angleterre, en forme de devis,</reg></seg> <seg xml:id="trahisondescouue00joui_s29"><orig>&amp; luy dict auſſi qu'il<lb/>arriuoit deux vaiſſeaux pleins d'or &amp; d'ar<lb break="no"/>gent, &amp; puis apres luy bailla le pacquet<lb/>de lettres lequel ayant ouuert &amp; leu, il<lb/>trouua en eſcript ce que ceſt Anglois<lb/>luy auoit dict de bouche,</orig><reg resp="#relecture-claude">et lui dit aussi qu'il arrivait deux vaisseaux pleins d'or et d'argent, et puis après lui bailla le paquet de lettres lequel ayant ouvert et lu, il trouva en écrit ce que cet Anglais lui avait dit de bouche,</reg></seg> <seg xml:id="trahisondescouue00joui_s30"><orig>&amp; apprint que<lb/>la Royne d'Angleterre enuoyoit deux<lb/>milliõs vn d'or &amp; l'autre d'argẽt à Hen¬<lb/>ry de Valois, pour faire la guerre cõtre<lb/>les Catholiques.</orig><reg resp="#relecture-claude">et apprit que la Reine d'Angleterre envoyait deux millions un d'or et l'autre d'argent à Henri de Valois, pour faire la guerre contre les Catholiques.</reg></seg> <seg xml:id="trahisondescouue00joui_s31"><orig>Or ce Lieutenant a¬<lb/>yant oy, leu, &amp; veu tout cela, il feit ſem¬<lb/>blant a ceſt Anglois d'eſtre bien aiſe de<lb/>ces nouuelles, &amp; dict à ceſt Anglois<lb/>qu'il allaſt faire haſter ces vaiſſeaux<lb/>d'approcher &amp; venir a bort,</orig><reg resp="#relecture-claude">Or ce Lieutenant ayant ouï, lu, et vu tout cela, il fit semblant à cet Anglais d'être bien aise de ces nouvelles, et dit à cet Anglais qu'il allât faire hâter ces vaisseaux d'approcher et venir à bord,</reg></seg> <seg xml:id="trahisondescouue00joui_s32"><orig>de quoy<lb/>c'eſt Anglois bien aiſe, s'en va les fai¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$5/canvas"/><milestone unit="page" n="4"/><lb/>re haſter, &amp; auſſi toſt qu'il fuſt ſorti hors<lb/>de la ville, le Lieutenant va communi¬<lb/>quer ces lettres aux principaux de la<lb/>ville pour demonſtrer que ce dõt il les<lb/>auoit aduertis deuant eſtoit vray,</orig><reg resp="#relecture-claude">de quoi cet Anglais bien aise, s'en va les faire hâter, et aussitôt qu'il fut sorti hors de la ville, le Lieutenant va communiquer ces lettres aux principaux de la ville pour démontrer que ce dont il les avait avertis devant était vrai,</reg></seg> <seg xml:id="trahisondescouue00joui_s33"><orig>leſ¬<lb/>quels ayant veu ces lettres, demande¬<lb/>rent au Lieutenãt s'il auoit faict reſpõ¬<lb/>ce à ces lettres, lequel leur dict que nõ,<lb/>mais ſeullement auoit dict à ceſt An¬<lb/>glois qu'il feit haſter ces vaiſſeaux,</orig><reg resp="#relecture-claude">lesquels ayant vu ces lettres, demandèrent au Lieutenant s'il avait fait réponse à ces lettres, lequel leur dit que non, mais seulement avait dit à cet Anglais qu'il fît hâter ces vaisseaux,</reg></seg> <seg xml:id="trahisondescouue00joui_s34"><orig>ce<lb/>que les habitans trouuerent fort mau¬<lb/>uais au commencement, mais quand il<lb/>leur euſt dict pourquoy il l'auoit faict,<lb/>ils trouuerent bonne ceſte reſponce,</orig><reg resp="#relecture-claude">ce que les habitants trouvèrent fort mauvais au commencement, mais quand il leur eut dit pourquoi il l'avait fait, ils trouvèrent bonne cette réponse,</reg></seg> <seg xml:id="trahisondescouue00joui_s35"><orig>&amp;<lb/>delibererent vnanimemẽt, oyant la rai¬<lb/>ſon pour laquelle ce Lieutenant l'auoit<lb/>faict (qui eſtoit de ſe mettre trouppe de<lb/>gẽs au bort de la mer, &amp; tirer ſur ces vaiſ<lb break="no"/>ſeaux affin de les faire ſubmerger dedãs<lb/>la mer) d'y aller,</orig><reg resp="#relecture-claude">et délibérèrent unanimement, oyant la raison pour laquelle ce Lieutenant l'avait fait (qui était de se mettre troupe de gens au bord de la mer, et tirer sur ces vaisseaux afin de les faire submerger dedans la mer) d'y aller,</reg></seg> <seg xml:id="trahisondescouue00joui_s36"><orig>ce qu'ils feirent &amp; tire¬<lb/>rent ſur ces vaiſſeaux &amp; les feirent ſub¬<lb/>merger, &amp; ne feirent cela pour au¬<lb/>tre raiſon, ſinon pource qu'ils crai¬<lb/>gnoient tous que au lieu d'argent de¬<lb/>dans ſes vaiſſeaux n'y euſt eu des gẽs<lb/>cachez,</orig><reg resp="#relecture-claude">ce qu'ils firent et tirèrent sur ces vaisseaux et les firent submerger, et ne firent cela pour autre raison, sinon pource qu'ils craignaient tous que au lieu d'argent dedans ces vaisseaux n'y eût eu des gens cachés,</reg></seg> <seg xml:id="trahisondescouue00joui_s37"><orig>leſquels entrez dedans la ville,<pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$6/canvas"/><milestone unit="page" n="5"/><lb/>s'ils euſſent peu comme ils pretendoiẽt<lb/>par apres par le moyẽ du gouuerneur,<lb/>ſi on ne l'euſt tué, &amp; qu'on n'euſt faict<lb/>accroire a ceſt Anglois qu'il n'y eſtoit<lb/>pas,</orig><reg resp="#relecture-claude">lesquels entrés dedans la ville, s'ils eussent pu comme ils prétendaient par après par le moyen du gouverneur, si on ne l'eût tué, et qu'on n'eût fait accroire à cet Anglais qu'il n'y était pas,</reg></seg> <seg xml:id="trahisondescouue00joui_s38"><orig>&amp; qu'il s'eſtoit allé promener à<lb/>deux lieues de là, &amp; fuſſent ſortis apres,<lb/>&amp; ſe fuſſent rendus maiſtres de la ville:<lb/>car ſe ſont ruzes &amp; ſtratagemes de guer<lb break="no"/>re qui ſe praticquent tous les iours en<lb/>guerre,</orig><reg resp="#relecture-claude">et qu'il s'était allé promener à deux lieues de là, et fussent sortis après, et se fussent rendus maîtres de la ville: car ce sont ruses et stratagèmes de guerre qui se pratiquent tous les jours en guerre,</reg></seg> <seg xml:id="trahisondescouue00joui_s39"><orig>qui ſeruirent beaucoup aux<lb/>Grecs à prendre la grand Cité de<lb/>Troye, eſtans entrez en icelle dedãs vn<lb/>grand cheual de Bois, dans le vẽtre du¬<lb/>quel y auoit grande abondance de ſol¬<lb/>dats armez,</orig><reg cert="low">qui servirent beaucoup aux Grecs à prendre la grand Cité de Troie, étant entrés en icelle dedans un grand cheval de Bois, dans le ventre duquel y avait grande abondance de soldats armés,</reg></seg> <seg xml:id="trahisondescouue00joui_s40"><orig>&amp; par ce moyen là la prin¬<lb/>drent.</orig><reg resp="#relecture-claude">et par ce moyen là la prirent.</reg></seg> <seg xml:id="trahisondescouue00joui_s41"><orig>Mais le bon Dieu qui cognoiſt<lb/>toutes choſes ne permit pas qu'il aduint<lb/>aucun mal à ceſte ville Catholique, ains<lb/>a fict que de iour en autre on cognoi¬<lb/>ſtra comme Henry de Valois eſt plus<lb/>heretique qu'autre,</orig><reg resp="#relecture-claude">Mais le bon Dieu qui connaît toutes choses ne permit pas qu'il advînt aucun mal à cette ville Catholique, ains a fait que de jour en autre on connaîtra comme Henri de Valois est plus hérétique qu'autre,</reg></seg> <seg xml:id="trahisondescouue00joui_s42"><orig>&amp; qu'il adhere, &amp; à<lb/>touſiours adheré pluſtoſt a la Royne<lb/>d'Angleterre, treſcruelle huguenote,<lb/>qu'a nul autre Roy ne prince Catholi¬<lb/>que, laquelle luy a apprins a maſſacrer<lb/>les Prinees Catholiques cõme Meſſei¬<lb/>gneurs les Cardinal &amp; Duc de Guyſe,</orig><reg resp="#relecture-claude">et qu'il adhère, et a toujours adhéré plutôt à la Reine d'Angleterre, très cruelle huguenote, qu'à nul autre Roi ne prince Catholique, laquelle lui a appris à massacrer les Princes Catholiques comme Messeigneurs les Cardinal et Duc de Guise,</reg></seg><seg xml:id="trahisondescouue00joui_s43"><orig><fw type="quiremarks"><lb/>A iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$7/canvas"/><milestone unit="page" n="6"/><lb/>leſquels il na fait maſſacrer en la ville de<lb/>Blois pour autre cauſe, ſinon pour ce q̃<lb/>ces bõs princes ſouſtenoiẽt l'Egliſe &amp; le<lb/>peuple, &amp; s'en rẽdoient les protecteurs,</orig><reg resp="#relecture-claude">lesquels il n'a fait massacrer en la ville de Blois pour autre cause, sinon pour ce que ces bons princes soutenaient l'Église et le peuple, et s'en rendaient les protecteurs,</reg></seg><seg xml:id="trahisondescouue00joui_s44"><orig><lb/>cõme au cõtraire, luy ſe rend faulteur &amp;<lb/>appuy des Ateiſtes, hereticques, poli¬<lb/>ticques, inuenteurs, exacteurs, ronge¬<lb/>peuples, &amp; de toute autre maniere &amp;<lb/>ſorte de ces gens qu'il a touſiours eu,</orig><reg resp="#relecture-claude">comme au contraire, lui se rend fauteur et appui des Athéistes, hérétiques, politiques, inventeurs, exacteurs, rongepeuples, et de toute autre manière et sorte de ces gens qu'il a toujours eu,</reg></seg> <seg xml:id="trahisondescouue00joui_s45"><orig>&amp;<lb/>a encores aupres de luy, qui ne vallent<lb/>pas le pendre, leſquels il a touſiours<lb/>conſeruez &amp; aymez, en obſeruant en<lb/>toutes manieres les deportemẽs, faicts,</orig><reg cert="high">et a encore auprès de lui, qui ne valent pas le pendre, lesquels il a toujours conservés et aimés, en observant en toutes manières les déportements, faits,</reg></seg><seg xml:id="trahisondescouue00joui_s46"><orig><lb/>&amp; geſtes de Mahomet lequel eſcript qu'il<lb/>faut tyranniſer le peuple cõme il a faict,<lb/>qu'il faut tantoſt fauoriſer l'vn, tantoſt<lb/>l'autre nager entre deux eaux,</orig><reg resp="#relecture-claude">et gestes de Mahomet lequel écrit qu'il faut tyranniser le peuple comme il a fait, qu'il faut tantôt favoriser l'un, tantôt l'autre nager entre deux eaux,</reg></seg> <seg xml:id="trahisondescouue00joui_s47"><orig>eſtre touſ<lb break="no"/>iours des plus forts, eſtre traiſtre, perfi¬<lb/>de, deſloyal, poltrõ, heretique, Ateiſte,<lb/>faire daces, tailles, impoſts ſur tout, &amp;<lb/>iuſques ſur les choſes les plus villaines<lb/>&amp; abſens iuſques a l'exemple de celuy<lb/>qui en faiſoit ſur le piſſat,</orig><reg resp="#relecture-claude">être toujours des plus forts, être traître, perfide, déloyal, poltron, hérétique, Athéiste, faire daces, tailles, impôts sur tout, et jusques sur les choses les plus vilaines et absents jusques à l'exemple de celui qui en faisait sur le pissat,</reg></seg> <seg xml:id="trahisondescouue00joui_s48"><orig>en diſant &amp;<lb/>recitant le poëte Satyrique, L'odeur &amp;<lb/>ſenteur de l'argent eſt bonne de quelle<lb/>choſe qu'elle puiſſe prouenir, ce qu'il a<fw type="quiremarks"><lb/>fait</fw><pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$8/canvas"/><milestone unit="page" n="7"/><lb/>fait tant qu'il a regné,</orig><reg resp="#relecture-claude">en disant et récitant le poète Satirique, L'odeur et senteur de l'argent est bonne de quelle chose qu'elle puisse provenir, ce qu'il a fait tant qu'il a régné,</reg></seg> <seg xml:id="trahisondescouue00joui_s49"><orig>&amp; mis à executiõ<lb/>tant &amp; ſi longnemẽt, que Dieu ſ'en deſ¬<lb/>plaiſant, a incité le peuple à ſe bander<lb/>contre luy reellement &amp; actuellement<lb/>ſ'vnir enſemble,</orig><reg resp="#relecture-claude">et mis à exécution tant et si longuement, que Dieu s'en déplaisant, a incité le peuple à se bander contre lui réellement et actuellement s'unir ensemble,</reg></seg> <seg xml:id="trahisondescouue00joui_s50"><orig>colliger argent pour<lb/>ſouldoyer hommes d'armes pour luy<lb/>faire guerre, &amp; le depoſſeder de ſa cou¬<lb/>ronne, comme en eſtãt indigne, à quoy<lb/>il faut tendre,</orig><reg resp="#relecture-claude">colliger argent pour soudoyer hommes d'armes pour lui faire guerre, et le déposséder de sa couronne, comme en étant indigne, à quoi il faut tendre,</reg></seg> <seg xml:id="trahisondescouue00joui_s51"><orig>&amp; prier Dieu tout bon &amp;<lb/>tout puiſſant de nous en donner &amp; o¬<lb/>ctroyer vn autre, qui ſoit protecteur de<lb/>l'Egliſe, &amp; deffenſeur du Peuple, com¬<lb/>me eſt Monſeigneur le Duc du Meine,</orig><reg resp="#relecture-claude">et prier Dieu tout bon et tout puissant de nous en donner et octroyer un autre, qui soit protecteur de l'Église, et défenseur du Peuple, comme est Monseigneur le Duc du Maine,</reg></seg><seg xml:id="trahisondescouue00joui_s52"><orig><lb/>Prince treſ-genereux, &amp; qui a mieux<lb/>merité la couronne de France que nul<lb/>de tous les Valeſiens, ie paſſe tous les<lb/>Bourbons auſſi, exceptant Reuerend<lb/>pere en Dieu Monſeigneur le Cardinal<lb/>de Bourbon,</orig><reg resp="#relecture-claude">Prince très généreux, et qui a mieux mérité la couronne de France que nul de tous les Valésiens, je passe tous les Bourbons aussi, exceptant Révérend père en Dieu Monseigneur le Cardinal de Bourbon,</reg></seg> <seg xml:id="trahisondescouue00joui_s53"><orig>lequel, comme ie croy,<lb/>octroyera de bonne volonté à Monſei¬<lb/>gneur le Duc du Meine le iuſte herita¬<lb/>ge &amp; ſucceſſion qu'il a à la Coronne de<lb/>Frãce pour empeſcher que tous les au¬<lb/>tres,</orig><reg resp="#relecture-claude">lequel, comme je crois, octroiera de bonne volonté à Monseigneur le Duc du Maine le juste héritage et succession qu'il a à la Couronne de France pour empêcher que tous les autres,</reg></seg> <seg xml:id="trahisondescouue00joui_s54"><orig>ſes parents, tous heretiques n'y ap¬<lb/>prochent, &amp; pour en bãnir du tout cet<lb/>heretique, excommunié, &amp; baſtard de<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$9/canvas"/><milestone unit="page" n="8"/><lb/>Roy de Nauarre, &amp; le priuer &amp; repouſ¬<lb/>ſer,</orig><reg cert="high">ses parents, tous hérétiques n'y approchent, et pour en bannir du tout cet hérétique, excommunié, et bâtard de Roi de Navarre, et le priver et repousser,</reg></seg> <seg xml:id="trahisondescouue00joui_s55"><orig>de peur qu'il n'y entre: car ſ'il y eſtoit<lb/>vne fois entré, il mettroit toutes les vil¬<lb/>les Catholiques &amp; les habitans d'icel¬<lb/>les à feu &amp; à ſang, &amp; Dieu,</orig><reg cert="high">de peur qu'il n'y entre: car s'il y était une fois entré, il mettrait toutes les villes Catholiques et les habitants d'icelles à feu et à sang, et Dieu,</reg></seg> <seg xml:id="trahisondescouue00joui_s56"><orig>comme ie<lb/>croy, le fera, quoy que dient &amp; facent<lb/>courir par le monde quelque politiques<lb/>cachez, &amp; quelques Catholiques à gros<lb/>grain, leſquels on deburoit tous bruſler<lb/>dans vn meſme feu,</orig><reg resp="#relecture-claude">comme je crois, le fera, quoi que disent et fassent courir par le monde quelques politiques cachés, et quelques Catholiques à gros grain, lesquels on devrait tous brûler dans un même feu,</reg></seg> <seg xml:id="trahisondescouue00joui_s57"><orig>&amp; mettre en cẽdre<lb/>les herezies, non pas ſeullement en pa¬<lb/>pier, car ce n'eſt pas aſſez, &amp; pour vray<lb/>dire rien, mais actuellement &amp; de faict,<lb/>pour leſquelles reduire en cendre,</orig><reg cert="low">et mettre en cendre les hérésies, non pas seulement en papier, car ce n'est pas assez, et pour vrai dire rien, mais actuellement et de fait, pour lesquelles réduire en cendre,</reg></seg> <seg xml:id="trahisondescouue00joui_s58"><orig>&amp;<lb/>conuertir a neant, on veoit Meſſieurs<lb/>de la ville de Paris prendre peine treſ¬<lb/>grande, affin d'y paruenir, &amp; y paruien¬<lb/>dront, comme ie croy, eſtans venus à<lb/>bonne fin par cy deuant de leurs affai¬<lb/>res,</orig><reg resp="#relecture-claude">et convertir à néant, on voit Messieurs de la ville de Paris prendre peine très grande, afin d'y parvenir, et y parviendront, comme je crois, étant venus à bonne fin par ci-devant de leurs affaires,</reg></seg> <seg xml:id="trahisondescouue00joui_s59"><orig>&amp; ayant tant faict, que preſque deſ¬<lb/>ia les notables villes &amp; Parlements de<lb/>tout le royaume de France, ſe ſont vnis<lb/>auec eux, comme Thoulouze, Rouen,</orig><reg cert="high">et ayant tant fait, que presque déjà les notables villes et Parlements de tout le royaume de France, se sont unis avec eux, comme Toulouse, Rouen,</reg></seg><seg xml:id="trahisondescouue00joui_s60"><orig><lb/>Dijon, Amiens, &amp; pluſieurs autres vil¬<lb/>les, &amp; toutes (que ie dis ainſi) ſinon cel¬<lb/>les qui n'ont point eſté aduerties des<pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$10/canvas"/><milestone unit="page" n="9"/><lb/>meſchancetez de ce malheureux Hen¬<lb/>ry de Valois,</orig><reg cert="low">Dijon, Amiens, et plusieurs autres villes, et toutes (que je dis ainsi) sinon celles qui n'ont point été averties des méchancetés de ce malheureux Henri de Valois,</reg></seg> <seg xml:id="trahisondescouue00joui_s61"><orig>auſſi ont ils eu recours à<lb/>Dieu, qui gouuerne tout, l'ont inuoc¬<lb/>qué, &amp; ont dict ce que nous debuons<lb/>dire tous auec le Pſalmiſte royal Da¬<lb/>uid, mon Dieu ſauue nous,</orig><reg resp="#relecture-claude">aussi ont-ils eu recours à Dieu, qui gouverne tout, l'ont invoqué, et ont dit ce que nous devons dire tous avec le Psalmiste royal David, mon Dieu sauve-nous,</reg></seg> <seg xml:id="trahisondescouue00joui_s62"><orig>guide nous,<lb/>gouuerne nous en ton nõ &amp; en ta voye,<lb/>deliure nous de ceux qui nous perſe¬<lb/>cutent, &amp; decharge nous de tous nos<lb/>maux: &amp; apres qu'ils ont faict ces prie¬<lb/>res eux meſmes,</orig><reg resp="#relecture-claude">guide-nous, gouverne-nous en ton nom et en ta voie, délivre-nous de ceux qui nous persécutent, et décharge-nous de tous nos maux: et après qu'ils ont fait ces prières eux-mêmes,</reg></seg> <seg xml:id="trahisondescouue00joui_s63"><orig>ils ont faict faire par<lb/>toutes ſortes de gens, meſmes par des<lb/>petits enfans, tous nuds pieds, ce qu'on<lb/>faict tous les iours comme vn chacun<lb/>peut veoir,</orig><reg cert="low">ils ont fait faire par toutes sortes de gens, mêmes par des petits enfants, tous nus pieds, ce qu'on fait tous les jours comme un chacun peut voir,</reg></seg> <seg xml:id="trahisondescouue00joui_s64"><orig>&amp; ſans cela nous n'aurions<lb/>pas toutes choſes ſi a ſouhait comme<lb/>nous auons, &amp; pouuons dire, que Dieu<lb/>nous a bien aydez en ceſte affaire cy de<lb/>ceſte ville de Bologne,</orig><reg resp="#relecture-claude">et sans cela nous n'aurions pas toutes choses si à souhait comme nous avons, et pouvons dire, que Dieu nous a bien aidés en cette affaire ci de cette ville de Boulogne,</reg></seg> <seg xml:id="trahisondescouue00joui_s65"><orig>vendue ſans<lb/>doubte a la Royne d'Angleterre, par<lb/>Hẽry de Valois, par le moyẽ de ce me¬<lb/>chant &amp; damné Ambaſſadeur d'An¬<lb/>gleterre, Edouart Staffart, leſquels ſi<lb/>par la grace de Dieu n'euſſent eſté deſ¬<lb/>couuerts infalliblement les Anglois ſe<lb/>fuſſent ioincts par le moyẽ de ceſte vil¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$11/canvas"/><milestone unit="page" n="10"/><lb/>le là auec Henry de Valois iadis Roy<lb/>de France,</orig><reg resp="#relecture-claude">vendue sans doute à la Reine d'Angleterre, par Henri de Valois, par le moyen de ce méchant et damné Ambassadeur d'Angleterre, Édouard Stafford, lesquels si par la grâce de Dieu n'eussent été découverts infailliblement les Anglais se fussent joints par le moyen de cette ville là avec Henri de Valois jadis Roi de France,</reg></seg> <seg xml:id="trahisondescouue00joui_s66"><orig>&amp; nous euſſent faict grand<lb/>peur, mais cõme ie viens de dire, Dieu<lb/>mercy nous ſommes hors de ce mal,<lb/>qui (ſi Dieu n'y euſt pourueu) eſtoit<lb/>pour tomber ſur noſtre teſte.</orig><reg cert="high">et nous eussent fait grand peur, mais comme je viens de dire, Dieu merci nous sommes hors de ce mal, qui (si Dieu n'y eût pourvu) était pour tomber sur notre tête.</reg></seg> <seg xml:id="trahisondescouue00joui_s67"><orig>Parquoy<lb/>il faut rẽdre grandes graces à Dieu, le¬<lb/>quel faict que nous remportons touſ¬<lb/>iours victoire ſur nos ennemis, &amp; que<lb/>nous deſcouurons de iour à autre les<lb/>intelligences &amp; conniuences que Hẽ¬<lb/>ry de Valois iadis Roy de France pra¬<lb/>tiquoit,</orig><reg resp="#relecture-claude">Par quoi il faut rendre grandes grâces à Dieu, lequel fait que nous remportons toujours victoire sur nos ennemis, et que nous découvrons de jour à autre les intelligences et connivences que Henri de Valois jadis Roi de France pratiquait,</reg></seg> <seg xml:id="trahisondescouue00joui_s68"><orig>tandis qu'il l'eſtoit auec la Roy¬<lb/>ne d'Angleterre, cruelle huguenotte,<lb/>&amp; plus cruelle qu'aucuue de qui on aye<lb/>ouy parler, car elle perſecute ſi ſeuere¬<lb/>ment &amp; inpitoyablement les bons Ca¬<lb/>tholiques,</orig><reg resp="#relecture-claude">tandis qu'il l'était avec la Reine d'Angleterre, cruelle huguenote, et plus cruelle qu'aucune de qui on ait ouï parler, car elle persécute si sévèrement et impitoyablement les bons Catholiques,</reg></seg> <seg xml:id="trahisondescouue00joui_s69"><orig>ſans auoir eſgard à la quali¬<lb/>té, que ſeroit choſe pitoiable d'en par¬<lb/>ler: car elle cloue les vns aux roues des<lb/>charretes, les autres les bruſle, leur tire<lb/>le cœur hors du ventre,</orig><reg resp="#relecture-claude">sans avoir égard à la qualité, que serait chose pitoyable d'en parler: car elle cloue les uns aux roues des charrettes, les autres les brûle, leur tire le cœur hors du ventre,</reg></seg> <seg xml:id="trahisondescouue00joui_s70"><orig>leur met de la<lb/>poudre à canon dedans les oreilles,<lb/>narinnes, bouche, yeux, &amp; autres per¬<lb/>tuis du corps des hommes &amp; femmes<lb/>&amp; puis apres alume du feu dedans.</orig><reg resp="#relecture-claude">leur met de la poudre à canon dedans les oreilles, narines, bouche, yeux, et autres pertuis du corps des hommes et femmes et puis après allume du feu dedans.</reg></seg> <seg xml:id="trahisondescouue00joui_s71"><orig>Bref<lb/>les faict mourir plus cruellement qu'el¬<pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$12/canvas"/><milestone unit="page" n="1"/><lb/>le peut penſer, ce qu'elle à apprins a Hẽ¬<lb/>ry de Valois, qui a taſché, cõme hereti¬<lb/>que qu'il eſt, à nous en faire autãt, mais<lb/>il n'a peu, car Dieu qui eſt pour nous<lb/>ne la pas permis, lequel ſelõ ce que nous<lb/>le prions exauce nos prieres.</orig><reg resp="#relecture-claude">Bref les fait mourir plus cruellement qu'elle peut penser, ce qu'elle a appris à Henri de Valois, qui a tâché, comme hérétique qu'il est, à nous en faire autant, mais il n'a pu, car Dieu qui est pour nous ne l'a pas permis, lequel selon ce que nous le prions exauce nos prières.</reg></seg> <seg xml:id="trahisondescouue00joui_s72"><orig>Et en ſou¬<lb/>uenance de ces biens faicts qui iournel<lb break="no"/>lement ſe monſtrent à nous &amp; nous ad¬<lb/>uiennent, il l'en faut remercier, comme<lb/>i'eſpere que vous ferez de voſtre coſté,</orig><reg resp="#relecture-claude">Et en souvenance de ces bienfaits qui journellement se montrent à nous et nous adviennent, il l'en faut remercier, comme j'espère que vous ferez de votre côté,</reg></seg><seg xml:id="trahisondescouue00joui_s73"><orig><lb/>&amp; moy du mien, &amp; le prirez que ſelon<lb/>ſa clemence couſtumiere, il aye pitié de<lb/>vous tous Chaholiques qui le deffen¬<lb/>dent, &amp; le faictes ie vous prie par pro¬<lb/>ceſsiõs,</orig><reg resp="#relecture-claude">et moi du mien, et le prierez que selon sa clémence coutumière, il ait pitié de vous tous Catholiques qui le défendent, et le faites je vous prie par processions,</reg></seg> <seg xml:id="trahisondescouue00joui_s74"><orig>deuotes oraiſons, prieres, ieuſ¬<lb/>nes, comme vn chacun de nous doibt<lb/>faire le ſainct temps de Careſme appro¬<lb/>chant ce que auez commencé de faire,<lb/>mais ie vous prie de continuer &amp; prier<lb/>Dieu qu'il vous conduiſe &amp; guide en ſa<lb/>voye,</orig><reg cert="high">dévotes oraisons, prières, jeûnes, comme un chacun de nous doit faire le saint temps de Carême approchant ce que avez commencé de faire, mais je vous prie de continuer et prier Dieu qu'il vous conduise et guide en sa voie,</reg></seg> <seg xml:id="trahisondescouue00joui_s75"><orig>&amp; vous face ce bien que veniez à<lb/>bonne fin de vos affaires qui vous re¬<lb/>ſtent, &amp; remportiez la victoire contre<lb/>Henry de Valois, iadis Roy de France,</orig><reg resp="#relecture-claude">et vous fasse ce bien que veniez à bonne fin de vos affaires qui vous restent, et remportiez la victoire contre Henri de Valois, jadis Roi de France,</reg></seg><seg xml:id="trahisondescouue00joui_s76"><orig><lb/>&amp; tous ſes adherẽs nos ennemis, Dieu<lb/>nous en face la grace, ainſi ſoit il.</orig><reg resp="#relecture-claude">et tous ses adhérents nos ennemis, Dieu nous en fasse la grâce, ainsi soit-il.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="trahisondescouue00joui_s77">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$13/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$14/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/trahisondescouue00joui%2Ftrahisondescouue00joui_jp2.zip%2Ftrahisondescouue00joui_jp2%2Ftrahisondescouue00joui_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/trahisondescouue00joui$15/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

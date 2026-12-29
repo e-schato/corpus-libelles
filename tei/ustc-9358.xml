@@ -1,60 +1,188 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Articles des plaintes et doleances dv pevple, sur lesquelles est fondee l'occasiõ de la guerre presente.</title>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-claude">
           <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
           <name>Claude (Anthropic)</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">ustc-9358</idno>
-        <date when="2026-12-28">2026-12-28</date>
+        <date when="2026-12-29">2026-12-29</date>
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
           <title>Articles des plaintes et doleances dv pevple, sur lesquelles est fondee l'occasiõ de la guerre presente.</title>
           <date when="1567">1567</date>
+          <extent>[16] p. 13 cm.</extent>
           <idno type="USTC">9358</idno>
-          <distributor>Internet Archive</distributor>
-          <idno type="scan">articlesdesplain00unse</idno>
-          <ref target="https://archive.org/download/articlesdesplain00unse/articlesdesplain00unse.pdf">Numérisation utilisée</ref>
+          <idno type="OCLC">55070798</idno>
+          <ref target="https://www.ustc.ac.uk/editions/9358">Universal Short Title Catalogue</ref>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1567a</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">articlesdesplain00unse</idno>
+                <idno type="ARK">ark:/13960/t6xw9th0v</idno>
+                <ref target="https://archive.org/details/articlesdesplain00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/articlesdesplain00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-13">Publication dans le corpus e-schato sous l'identifiant ustc-9358</change>
       <change when="2026-12-13">Republication dans le corpus e-schato sous l'identifiant ustc-9358</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant ustc-9358</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-9358</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -88,7 +216,9 @@
           </ab>
         </div>
         <pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$1/canvas"/>
-        <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
         <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1567a</note>
         <pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$2/canvas"/>
         <note type="handwritten"><lb/>47-2035</note>
@@ -109,7 +239,7 @@
             <reg cert="high">ARTICLE I.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesdesplain00unse_s11"><orig><lb/>Que contre les remonſtrances des Eſtats<lb/>generaux, tenus dernieremẽt en la ville d'Or¬<lb/>leans, &amp; contre tout droict diuin &amp; humain,<lb/>le Conſeil du Roy eſt rempli de gens ayans<lb/>ſerment à vn eſtranger: comme Cardinaux &amp;<lb/>Eueſques,</orig><reg resp="#relecture-claude">Que contre les remontrances des États généraux, tenus dernièrement en la ville d'Orléans, et contre tout droit divin et humain, le Conseil du Roi est rempli de gens ayant serment à un étranger: comme Cardinaux et Évêques,</reg></seg> <seg xml:id="articlesdesplain00unse_s12"><orig>obligez par ſermẽt au Pape de Ro¬<lb/>me, &amp; par conſequent diſpenſez &amp; exempts<lb/>de la fidelité qu'ils doiuent au Roy:</orig><reg cert="low">obligez par serment au Pape de Rome, et par conséquent dispensez et exempts de la fidélité qu'ils doivent au Roi:</reg></seg> <seg xml:id="articlesdesplain00unse_s13"><orig>Et outre¬<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$3/canvas"/><lb/>plus eſt farci de gens diffamez notoirement<lb/>de treſmauuais meſnage &amp; adminiſtration de<lb/>ſes finaces conuerties à leur profit, outre plu¬<lb/>ſieurs exactions faites ſur les particuliers,</orig><reg resp="#relecture-claude">Et outre plus est farci de gens diffamés notoirement de très mauvais ménage et administration de ses finances converties à leur profit, outre plusieurs exactions faites sur les particuliers,</reg></seg> <seg xml:id="articlesdesplain00unse_s14"><orig>cõ¬<lb/>me ſur ceux qui ont pris à ferme les aydes,<lb/>ſubſides, &amp; autres deniers, appartenans audict<lb/>Seigneur.</orig><reg cert="low">comme sur ceux qui ont pris à ferme les aides, subsides, et autres deniers, appartenant audit Seigneur.</reg></seg></p>
+        <p><seg xml:id="articlesdesplain00unse_s11"><orig><lb/>Que contre les remonſtrances des Eſtats<lb/>generaux, tenus dernieremẽt en la ville d'Or¬<lb/>leans, &amp; contre tout droict diuin &amp; humain,<lb/>le Conſeil du Roy eſt rempli de gens ayans<lb/>ſerment à vn eſtranger: comme Cardinaux &amp;<lb/>Eueſques,</orig><reg resp="#relecture-claude">Que contre les remontrances des États généraux, tenus dernièrement en la ville d'Orléans, et contre tout droit divin et humain, le Conseil du Roi est rempli de gens ayant serment à un étranger: comme Cardinaux et Évêques,</reg></seg> <seg xml:id="articlesdesplain00unse_s12"><orig>obligez par ſermẽt au Pape de Ro¬<lb/>me, &amp; par conſequent diſpenſez &amp; exempts<lb/>de la fidelité qu'ils doiuent au Roy:</orig><reg cert="low">obligez par serment au Pape de Rome, et par conséquent dispensez et exempts de la fidélité qu'ils doivent au Roi:</reg></seg> <seg xml:id="articlesdesplain00unse_s13"><orig>Et outre-<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$3/canvas"/><lb/>plus eſt farci de gens diffamez notoirement<lb/>de treſmauuais meſnage &amp; adminiſtration de<lb/>ſes finaces conuerties à leur profit, outre plu¬<lb/>ſieurs exactions faites ſur les particuliers,</orig><reg resp="#relecture-claude">Et outre plus est farci de gens diffamés notoirement de très mauvais ménage et administration de ses finances converties à leur profit, outre plusieurs exactions faites sur les particuliers,</reg></seg> <seg xml:id="articlesdesplain00unse_s14"><orig>cõ¬<lb/>me ſur ceux qui ont pris à ferme les aydes,<lb/>ſubſides, &amp; autres deniers, appartenans audict<lb/>Seigneur.</orig><reg cert="low">comme sur ceux qui ont pris à ferme les aides, subsides, et autres deniers, appartenant audit Seigneur.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -183,7 +313,7 @@
             <reg cert="high">IX.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesdesplain00unse_s45"><orig><lb/>Que contre la foy promiſe par le Roy en la<lb/>derniere aſſemblee des Eſtats generaux, con¬<lb/>fermee par les Edicts ci deſſus mentionnez,<lb/>ſur la permiſſion de la liberté des conſciences:<lb/>leſdicts Perturbateurs ont attrait l'armee des<lb/>Suiſſes iuſques aux enuirons de Paris: mis les<lb/>armes par l'autorité du Roy entre les mains<lb/>des Pariſiens,</orig><reg resp="#relecture-claude">Que contre la foi promise par le Roi en la dernière assemblée des États généraux, confirmée par les Édits ci-dessus mentionnés, sur la permission de la liberté des consciences: lesdits Perturbateurs ont attrait l'armée des suisses jusques aux environs de Paris: mis les armes par l'autorité du Roi entre les mains des Parisiens,</reg></seg> <seg xml:id="articlesdesplain00unse_s46"><orig>de la main deſquels lon auoit eu<lb/>tant de peine d'oſter leſdictes armes apres les<pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$7/canvas"/><lb/>autres troubles appaiſez:</orig><reg cert="low">de la main desquels l'on avait eu tant de peine d'ôter lesdites armes après les autres troubles apaisés:</reg></seg> <seg xml:id="articlesdesplain00unse_s47"><orig>Et en outre ordonné<lb/>au meſme lieu les monſtres generales de la<lb/>gendarmerie: de laquelle les bandes conduites<lb/>par les Capitaines de la Religion Romaine,<lb/>deuoyent les faire en armes, &amp; les autres en<lb/>robe: argument certain &amp; apparent de l'exe¬<lb/>cution appareillee de leur mauuaiſe volonté.</orig><reg cert="low">Et en outre ordonné au même lieu les monstres générales de la gendarmerie: de laquelle les bandes conduites par les Capitaines de la Religion Romaine, devaient les faire en armes, et les autres en robe: argument certain et apparent de l'exécution appareillée de leur mauvaise volonté.</reg></seg></p>
+        <p><seg xml:id="articlesdesplain00unse_s45"><orig><lb/>Que contre la foy promiſe par le Roy en la<lb/>derniere aſſemblee des Eſtats generaux, con¬<lb/>fermee par les Edicts ci deſſus mentionnez,<lb/>ſur la permiſſion de la liberté des conſciences:<lb/>leſdicts Perturbateurs ont attrait l'armee des<lb/>Suiſſes iuſques aux enuirons de Paris: mis les<lb/>armes par l'autorité du Roy entre les mains<lb/>des Pariſiens,</orig><reg resp="#relecture-claude">Que contre la foi promise par le Roi en la dernière assemblée des États généraux, confirmée par les Édits ci-dessus mentionnés, sur la permission de la liberté des consciences: lesdits Perturbateurs ont attrait l'armée des Suisses jusques aux environs de Paris: mis les armes par l'autorité du Roi entre les mains des Parisiens,</reg></seg> <seg xml:id="articlesdesplain00unse_s46"><orig>de la main deſquels lon auoit eu<lb/>tant de peine d'oſter leſdictes armes apres les<pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$7/canvas"/><lb/>autres troubles appaiſez:</orig><reg cert="low">de la main desquels l'on avait eu tant de peine d'ôter lesdites armes après les autres troubles apaisés:</reg></seg> <seg xml:id="articlesdesplain00unse_s47"><orig>Et en outre ordonné<lb/>au meſme lieu les monſtres generales de la<lb/>gendarmerie: de laquelle les bandes conduites<lb/>par les Capitaines de la Religion Romaine,<lb/>deuoyent les faire en armes, &amp; les autres en<lb/>robe: argument certain &amp; apparent de l'exe¬<lb/>cution appareillee de leur mauuaiſe volonté.</orig><reg cert="low">Et en outre ordonné au même lieu les monstres générales de la gendarmerie: de laquelle les bandes conduites par les Capitaines de la Religion Romaine, devaient les faire en armes, et les autres en robe: argument certain et apparent de l'exécution appareillée de leur mauvaise volonté.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -192,7 +322,7 @@
             <reg cert="high">X.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesdesplain00unse_s49"><orig><lb/>Que ſur le poinct de ladicte execution, &amp;<lb/>comme le temps &amp; effect de la conſpiration<lb/>ſembloit eſtre paruenu à ſa maturité, le Cardi¬<lb/>nal de Lorraine,</orig><reg cert="low">Que sur le point de ladite exécution, et comme le temps et effet de la conspiration semblait être parvenu à sa maturité, le Cardinal de Lorraine,</reg></seg> <seg xml:id="articlesdesplain00unse_s50"><orig>apres pluſieurs diligences &amp;<lb/>importunitez fruſtratoirement faites par ci<lb/>deuant au Conſeil du Roy, de faire ſigner &amp;<lb/>receuoir le Cõcile de Trente par tout ce roy¬<lb/>aume,</orig><reg resp="#relecture-claude">après plusieurs diligences et importunités frustratoirement faites par ci-devant au Conseil du Roi, de faire signer et recevoir le Concile de Trente par tout ce royaume,</reg></seg> <seg xml:id="articlesdesplain00unse_s51"><orig>fit approcher de Paris le Legat du Pape,<lb/>nommé le Cardinal de la Croix, pour y appor¬<lb/>ter ledict Concile, &amp; le publier par tout.</orig><reg cert="low">fit approcher de Paris le Legat du Pape, nommé le Cardinal de la Croix, pour y apporter ledit Concile, et le publier par tout.</reg></seg> <seg xml:id="articlesdesplain00unse_s52"><orig>Qui<lb/>monſtre euidemment, que ledict Cardinal de<lb/>la Croix a bien eſté la meſche, mais celuy de<lb/>Lorraine, la main &amp; le boutefeu de la guerre<lb/>preſente.</orig><reg resp="#relecture-claude">Qui montre évidemment, que ledit Cardinal de la Croix a bien été la mèche, mais celui de Lorraine, la main et le boutefeu de la guerre présente.</reg></seg></p>
+        <p><seg xml:id="articlesdesplain00unse_s49"><orig><lb/>Que ſur le poinct de ladicte execution, &amp;<lb/>comme le temps &amp; effect de la conſpiration<lb/>ſembloit eſtre paruenu à ſa maturité, le Cardi¬<lb/>nal de Lorraine,</orig><reg cert="low">Que sur le point de ladite exécution, et comme le temps et effet de la conspiration semblait être parvenu à sa maturité, le Cardinal de Lorraine,</reg></seg> <seg xml:id="articlesdesplain00unse_s50"><orig>apres pluſieurs diligences &amp;<lb/>importunitez fruſtratoirement faites par ci<lb/>deuant au Conſeil du Roy, de faire ſigner &amp;<lb/>receuoir le Cõcile de Trente par tout ce roy¬<lb/>aume,</orig><reg resp="#relecture-claude">après plusieurs diligences et importunités frustratoirement faites par ci-devant au Conseil du Roi, de faire signer et recevoir le Concile de Trente par tout ce royaume,</reg></seg> <seg xml:id="articlesdesplain00unse_s51"><orig>fit approcher de Paris le Legat du Pape,<lb/>nommé le Cardinal de la Croix, pour y appor¬<lb/>ter ledict Concile, &amp; le publier par tout.</orig><reg resp="#relecture-claude">fit approcher de Paris le Légat du Pape, nommé le Cardinal de la Croix, pour y apporter ledit Concile, et le publier partout.</reg></seg> <seg xml:id="articlesdesplain00unse_s52"><orig>Qui<lb/>monſtre euidemment, que ledict Cardinal de<lb/>la Croix a bien eſté la meſche, mais celuy de<lb/>Lorraine, la main &amp; le boutefeu de la guerre<lb/>preſente.</orig><reg resp="#relecture-claude">Qui montre évidemment, que ledit Cardinal de la Croix a bien été la mèche, mais celui de Lorraine, la main et le boutefeu de la guerre présente.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -210,7 +340,7 @@
             <reg cert="high">XII.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesdesplain00unse_s59"><orig><lb/>Que ſur les troubles auenus au pays de Flan¬<lb/>dres, eſtant le peuple dudict pays contraint,<lb/>pour la Religion perſecutee, de ſe retirer en<lb/>France, leſdicts Perturbateurs enuoyerẽt Let¬<lb/>tres expreſſes par toutes les bonnes villes de<lb/>ce royaume,</orig><reg cert="low">Que sur les troubles avenus au pays de Flandres, étant le peuple dudit pays contraint, pour la Religion persécutée, de se retirer en France, lesdits Perturbateurs envoyèrent Lettres expresses par toutes les bonnes villes de ce royaume,</reg></seg> <seg xml:id="articlesdesplain00unse_s60"><orig>pour recercher diligemment leſ¬<lb/>dicts Flamens, &amp; iceux contraindre de ſortir<lb/>hors le royaume:</orig><reg resp="#relecture-claude">pour rechercher diligemment lesdits Flamands, et iceux contraindre de sortir hors le royaume:</reg></seg> <seg xml:id="articlesdesplain00unse_s61"><orig>Combien que par les anciẽs<lb/>eſtabliſſemens de ceſte Couronne, &amp; noto¬<lb/>rieté cognue par les hiſtoires, le pays de Flan¬<lb/>dres &amp; Artois ſoyent dependans de la Cou¬<lb/>ronne de France, &amp; meſmemẽt celuy de Flan¬<lb/>dres, qui eſt Pairie ancienne de ceſte Couron¬<lb/>ne:</orig><reg resp="#relecture-claude">Combien que par les anciens établissements de cette Couronne, et notoriété connue par les histoires, le pays de Flandres et Artois soient dépendants de la Couronne de France, et mêmement celui de Flandres, qui est Pairie ancienne de cette Couronne:</reg></seg> <seg xml:id="articlesdesplain00unse_s62"><orig>Faiſans par ce moyen iceux Perturbateurs<fw type="quiremarks"><lb/>B.j.</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$9/canvas"/><lb/>acte contraire, &amp; derogeant au droict du Roy<lb/>qu'il a audict pays de Flandres &amp; Artois: pour<lb/>les habitans duquel pays iamais nos Rois ne<lb/>furent conſeillez d'ottroyer lettres de natura¬<lb/>lité,</orig><reg resp="#relecture-claude">Faisant par ce moyen iceux Perturbateurs acte contraire, et dérogeant au droit du Roi qu'il a audit pays de Flandres et Artois: pour les habitants duquel pays jamais nos Rois ne furent conseillés d'octroyer lettres de naturalité,</reg></seg> <seg xml:id="articlesdesplain00unse_s63"><orig>comme n'en ayans beſoin: par ce qu'ils e¬<lb/>ſtoyent tenus pour François naturels, &amp; de<lb/>droict ſuiets au Roy.</orig><reg cert="high">comme n'en ayant besoin: par ce qu'ils étaient tenus pour Français naturels, et de droit sujets au Roi.</reg></seg></p>
+        <p><seg xml:id="articlesdesplain00unse_s59"><orig><lb/>Que ſur les troubles auenus au pays de Flan¬<lb/>dres, eſtant le peuple dudict pays contraint,<lb/>pour la Religion perſecutee, de ſe retirer en<lb/>France, leſdicts Perturbateurs enuoyerẽt Let¬<lb/>tres expreſſes par toutes les bonnes villes de<lb/>ce royaume,</orig><reg cert="low">Que sur les troubles avenus au pays de Flandres, étant le peuple dudit pays contraint, pour la Religion persécutée, de se retirer en France, lesdits Perturbateurs envoyèrent Lettres expresses par toutes les bonnes villes de ce royaume,</reg></seg> <seg xml:id="articlesdesplain00unse_s60"><orig>pour recercher diligemment leſ¬<lb/>dicts Flamens, &amp; iceux contraindre de ſortir<lb/>hors le royaume:</orig><reg resp="#relecture-claude">pour rechercher diligemment lesdits Flamands, et iceux contraindre de sortir hors le royaume:</reg></seg> <seg xml:id="articlesdesplain00unse_s61"><orig>Combien que par les anciẽs<lb/>eſtabliſſemens de ceſte Couronne, &amp; noto¬<lb/>rieté cognue par les hiſtoires, le pays de Flan¬<lb/>dres &amp; Artois ſoyent dependans de la Cou¬<lb/>ronne de France, &amp; meſmemẽt celuy de Flan¬<lb/>dres, qui eſt Pairie ancienne de ceſte Couron¬<lb/>ne:</orig><reg resp="#relecture-claude">Combien que par les anciens établissements de cette Couronne, et notoriété connue par les histoires, le pays de Flandres et Artois soient dépendants de la Couronne de France, et mêmement celui de Flandres, qui est Pairie ancienne de cette Couronne:</reg></seg> <seg xml:id="articlesdesplain00unse_s62"><orig>Faiſans par ce moyen iceux Perturbateurs<fw type="quiremarks"><lb/>B.j.</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$9/canvas"/><lb/>acte contraire, &amp; derogeant au droict du Roy<lb/>qu'il a audict pays de Flandres &amp; Artois: pour<lb/>les habitans duquel pays iamais nos Rois ne<lb/>furent conſeillez d'ottroyer lettres de natura¬<lb/>lité,</orig><reg resp="#relecture-claude">Faisant par ce moyen iceux Perturbateurs acte contraire, et dérogeant au droit du Roi qu'il a audit pays de Flandres et Artois: pour les habitants duquel pays jamais nos Rois ne furent conseillés d'octroyer lettres de naturalité,</reg></seg> <seg xml:id="articlesdesplain00unse_s63"><orig>comme n'en ayans beſoin: par ce qu'ils e¬<lb/>ſtoyent tenus pour François naturels, &amp; de<lb/>droict ſuiets au Roy.</orig><reg resp="#relecture-claude">comme n'en ayant besoin: parce qu'ils étaient tenus pour Français naturels, et de droit sujets au Roi.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -237,7 +367,7 @@
             <reg cert="high">XV.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesdesplain00unse_s74"><orig><lb/>Qu'encores que le Roy ſoit dés ſon adue¬<lb/>nement à la Couronne, tombé en vn abyſme<lb/>de debtes, plus grandes ſans comparaiſon, que<lb/>ne furẽt onques debtes d'aucun Roy de Fran¬<lb/>ce,</orig><reg resp="#relecture-claude">Qu'encore que le Roi soit dès son avènement à la Couronne, tombé en un abîme de dettes, plus grandes sans comparaison, que ne furent onques dettes d'aucun Roi de France,</reg></seg> <seg xml:id="articlesdesplain00unse_s75"><orig>faites &amp; creées par la mauuaiſe conduite &amp;<lb/>inſatiable auarice de ceux de la maiſon de<lb/>Guyſe, qui ont entierement poſſedé les deux<lb/>Rois precedens, auec leurs coffres &amp; finãces:<lb/>&amp; que tous les iours on forge &amp; inuẽte mille<lb/>artifices nouueaux de daces,</orig><reg cert="low">faites et créées par la mauvaise conduite et insatiable avarice de ceux de la maison de Guise, qui ont entièrement possédé les deux Rois précédents, avec leurs coffres et finances: et que tous les jours on forge et invente mille artifices nouveaux de daces,</reg></seg> <seg xml:id="articlesdesplain00unse_s76"><orig>emprunts, ſubſi¬<lb/>des &amp; gabelles:</orig><reg cert="high">emprunts, subsides et gabelles:</reg></seg> <seg xml:id="articlesdesplain00unse_s77"><orig>Toutefois il n'eſt aucunement<lb/>ſatisfait à ſes creanciers, ains eſt l'argent du<lb/>peuple employé en deſpẽſes exceſſiues, voya¬<lb/>ges inutiles, baſtimens ſuperflus, farceries &amp;<lb/>comedies de grandes deſpenſes, donations<lb/>immẽſes, &amp; autres prodigalitez deſmeſurees.<fw type="quiremarks"><lb/>B.ij.</fw></orig><reg cert="low">Toutefois il n'est aucunement satisfait à ses créanciers, ains est l'argent du peuple employé en dépenses excessives, voyages inutiles, bâtiments superflus, farceries et comédies de grandes dépenses, donations immenses, et autres prodigalités démesurées .</reg></seg></p>
+        <p><seg xml:id="articlesdesplain00unse_s74"><orig><lb/>Qu'encores que le Roy ſoit dés ſon adue¬<lb/>nement à la Couronne, tombé en vn abyſme<lb/>de debtes, plus grandes ſans comparaiſon, que<lb/>ne furẽt onques debtes d'aucun Roy de Fran¬<lb/>ce,</orig><reg resp="#relecture-claude">Qu'encore que le Roi soit dès son avènement à la Couronne, tombé en un abîme de dettes, plus grandes sans comparaison, que ne furent onques dettes d'aucun Roi de France,</reg></seg> <seg xml:id="articlesdesplain00unse_s75"><orig>faites &amp; creées par la mauuaiſe conduite &amp;<lb/>inſatiable auarice de ceux de la maiſon de<lb/>Guyſe, qui ont entierement poſſedé les deux<lb/>Rois precedens, auec leurs coffres &amp; finãces:<lb/>&amp; que tous les iours on forge &amp; inuẽte mille<lb/>artifices nouueaux de daces,</orig><reg cert="low">faites et créées par la mauvaise conduite et insatiable avarice de ceux de la maison de Guise, qui ont entièrement possédé les deux Rois précédents, avec leurs coffres et finances: et que tous les jours on forge et invente mille artifices nouveaux de daces,</reg></seg> <seg xml:id="articlesdesplain00unse_s76"><orig>emprunts, ſubſi¬<lb/>des &amp; gabelles:</orig><reg cert="high">emprunts, subsides et gabelles:</reg></seg> <seg xml:id="articlesdesplain00unse_s77"><orig>Toutefois il n'eſt aucunement<lb/>ſatisfait à ſes creanciers, ains eſt l'argent du<lb/>peuple employé en deſpẽſes exceſſiues, voya¬<lb/>ges inutiles, baſtimens ſuperflus, farceries &amp;<lb/>comedies de grandes deſpenſes, donations<lb/>immẽſes, &amp; autres prodigalitez deſmeſurees.<fw type="quiremarks"><lb/>B.ij.</fw></orig><reg resp="#relecture-claude">Toutefois il n'est aucunement satisfait à ses créanciers, ains est l'argent du peuple employé en dépenses excessives, voyages inutiles, bâtiments superflus, farceries et comédies de grandes dépenses, donations immenses, et autres prodigalités démesurées.</reg></seg></p>
       </div>
       <div>
         <pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$11/canvas"/>
@@ -319,7 +449,7 @@
             <reg cert="high">XXIII.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesdesplain00unse_s104"><orig><lb/>Que c'eſt choſe ignominieuſe à noſtre na¬<pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$14/canvas"/><lb/>tion, repugnante aux mœurs de nos maieurs,<lb/>&amp; dangereuſe pour la conſeruation de l'Eſtat,<lb/>de mettre les gouuernemẽs des villes &amp; Pro¬<lb/>uinces de frontiere entre les mains des Ita¬<lb/>liens,</orig><reg resp="#relecture-claude">Que c'est chose ignominieuse à notre nation, répugnante aux mœurs de nos majeurs, et dangereuse pour la conservation de l'État, de mettre les gouvernements des villes et provinces de frontière entre les mains des Italiens,</reg></seg> <seg xml:id="articlesdesplain00unse_s105"><orig>ou autres eſtrangers: comme s'il ne re¬<lb/>ſtoit de toute la Nobleſſe de France, perſon¬<lb/>nage de fidelité, loyauté &amp; ſuffiſance, pour y<lb/>eſtre employé.</orig><reg cert="high">ou autres étrangers: comme s'il ne restait de toute la Noblesse de France, personnage de fidélité, loyauté et suffisance, pour y être employé.</reg></seg></p>
+        <p><seg xml:id="articlesdesplain00unse_s104"><orig><lb/>Que c'eſt choſe ignominieuſe à noſtre na¬<pb facs="https://iiif.archive.org/image/iiif/3/articlesdesplain00unse%2Farticlesdesplain00unse_jp2.zip%2Farticlesdesplain00unse_jp2%2Farticlesdesplain00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/articlesdesplain00unse$14/canvas"/><lb/>tion, repugnante aux mœurs de nos maieurs,<lb/>&amp; dangereuſe pour la conſeruation de l'Eſtat,<lb/>de mettre les gouuernemẽs des villes &amp; Pro¬<lb/>uinces de frontiere entre les mains des Ita¬<lb/>liens,</orig><reg resp="#relecture-claude">Que c'est chose ignominieuse à notre nation, répugnante aux mœurs de nos majeurs, et dangereuse pour la conservation de l'État, de mettre les gouvernements des villes et Provinces de frontière entre les mains des Italiens,</reg></seg> <seg xml:id="articlesdesplain00unse_s105"><orig>ou autres eſtrangers: comme s'il ne re¬<lb/>ſtoit de toute la Nobleſſe de France, perſon¬<lb/>nage de fidelité, loyauté &amp; ſuffiſance, pour y<lb/>eſtre employé.</orig><reg cert="high">ou autres étrangers: comme s'il ne restait de toute la Noblesse de France, personnage de fidélité, loyauté et suffisance, pour y être employé.</reg></seg></p>
       </div>
       <div>
         <head>

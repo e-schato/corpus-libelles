@@ -1,0 +1,826 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dits magnifiques et gailliards touchant les causes de la mort de l'admiral de Colligny</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-9375</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Dits magnifiques et gailliards touchant les causes de la mort de l'admiral de Colligny</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>Rigaud</publisher>
+          <date when="1572">1572</date>
+          <extent>[4] Bl.</extent>
+          <idno type="USTC">9375</idno>
+          <idno type="OCLC">166006983</idno>
+          <ref target="https://www.ustc.ac.uk/editions/9375">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">Gall.sp. 56 m#Beibd.16</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10178181_p1-28</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10178181-1</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10178181">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-9375</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/1"/>
+        <note type="handwritten"><lb/>17.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="bsb10178181_p1-28_s1">
+              <orig><lb/>DITS MAGNIFI¬<lb/>QVES ET GAILLARDS,</orig>
+              <reg cert="high">DITS MAGNIFIQUES ET GAILLARDS,</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s2">
+              <orig><lb/>Pris &amp; tirez de la ſaincte Eſcriture, &amp; re¬<lb/>touchant les cauſes de la mort</orig>
+              <reg resp="#relecture-claude">Pris et tirés de la sainte Écriture, et touchant les causes de la mort</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s3">
+              <orig><lb/>de l'Admiral de Colli¬<lb/>gny, &amp; ſes com¬<lb/>plices:</orig>
+              <reg resp="#relecture-claude">de l'Amiral de Coligny, et ses complices:</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s4">
+              <orig><lb/>ſpectiuement &amp; fort à propos adaptez au</orig>
+              <reg resp="#relecture-claude">respectivement et fort à propos adaptés au</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s5">
+              <orig><lb/>Roy, à la Royne mere, à la Royne de Fran¬<lb/>ce, &amp; autres ſeigneurs François, &amp; poten¬<lb/>tats estrangers.</orig>
+              <reg resp="#relecture-claude">Roi, à la Reine mère, à la Reine de France, et autres seigneurs Français, et potentats étrangers.</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s6">
+              <orig><lb/>Par Benoiſt Rigaud.</orig>
+              <reg resp="#relecture-claude">Par Benoît Rigaud.</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s7">
+              <orig><lb/>A LYON,</orig>
+              <reg cert="high">À LYON,</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s8">
+              <orig><lb/>1572.</orig>
+              <reg cert="high">1572.</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s9">
+              <orig><lb/>Auec Permißion.</orig>
+              <reg resp="#relecture-claude">Avec Permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>16</note>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/2"/>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/3"/>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s10">
+            <orig><lb/>DITS MAGNIFIQVES<lb/>&amp; gaillards, touchant les cauſes de la<lb/>mort de l'Admiral de Colligny, &amp; ſes<lb/>complices, pris &amp; tirez de la ſaincte<lb/>Eſcriture, &amp; reſpectiuement &amp; fort<lb/>à propos adaptez au Roy, à la Roy¬<lb/>ne mere, à la Royne de France, &amp;<lb/>autres ſeigneurs François, &amp; poten¬<lb/>tats estrangers.</orig>
+            <reg resp="#relecture-claude">DITS MAGNIFIQUES et gaillards, touchant les causes de la mort de l'Amiral de Coligny, et ses complices, pris et tirés de la sainte Écriture, et respectivement et fort à propos adaptés au Roi, à la Reine mère, à la Reine de France, et autres seigneurs Français, et potentats étrangers.</reg>
+          </seg>
+          <seg xml:id="bsb10178181_p1-28_s11">
+            <orig><lb/>Les Huguenots,</orig>
+            <reg cert="high">Les Huguenots,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s12">
+            <orig><lb/>Cur ita agis in ſeruos tuos?</orig>
+            <reg resp="#relecture-claude">Cur ita agis in servos tuos?</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s13">
+            <orig><lb/>Le Roy de France,</orig>
+            <reg cert="high">Le Roi de France,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s14">
+            <orig><lb/>Perdes omnes qui loquentur mendacium.</orig>
+            <reg cert="high">Perdes omnes qui loquentur mendacium.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s15">
+            <orig><lb/>Monſieur,</orig>
+            <reg cert="high">Monsieur,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s16">
+            <orig><lb/>Si percutimus in gladio.</orig>
+            <reg cert="high">Si percutimus in gladio.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s17">
+            <orig><lb/>Monſieur d'Alençon,</orig>
+            <reg cert="high">Monsieur d'Alençon,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s18">
+            <orig><lb/>Sanguis eius ſuper nos.<fw type="quiremarks"><lb/>La</fw><fw type="quiremarks"><lb/>A 2</fw></orig>
+            <reg resp="#relecture-claude">Sanguis ejus super nos.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/4"/>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s19">
+            <orig><lb/>La Royne mere,</orig>
+            <reg resp="#relecture-claude">La Reine mère,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s20">
+            <orig><lb/>Multa paſſa ſum in hac nocte.</orig>
+            <reg cert="high">Multa passa sum in hac nocte.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s21">
+            <orig><lb/>La Royne de France,</orig>
+            <reg resp="#relecture-claude">La Reine de France,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s22">
+            <orig><lb/>Nuptiæ factæ ſunt.</orig>
+            <reg cert="high">Nuptiæ factæ sunt.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s23">
+            <orig><lb/>La Royne de Nauarre,</orig>
+            <reg resp="#relecture-claude">La Reine de Navarre,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s24">
+            <orig><lb/>Sacramentum hoc magnum eſt.</orig>
+            <reg cert="high">Sacramentum hoc magnum est.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s25">
+            <orig><lb/>Le Roy de Nauarre,</orig>
+            <reg cert="high">Le Roi de Navarre,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s26">
+            <orig><lb/>O mulier magna eſt fides tua!</orig>
+            <reg resp="#relecture-claude">O mulier magna est fides tua!</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s27">
+            <orig><lb/>Le Prince de Condé,</orig>
+            <reg cert="high">Le Prince de Condé,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s28">
+            <orig><lb/>Quare de vulua eduxiſti me?</orig>
+            <reg resp="#relecture-claude">Quare de vulva eduxisti me?</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s29">
+            <orig><lb/>Monſieur de Monpenſier,</orig>
+            <reg resp="#relecture-claude">Monsieur de Montpensier,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s30">
+            <orig><lb/>Beatus vir qui non abijt in conſilio impiorum.</orig>
+            <reg resp="#relecture-claude">Beatus vir qui non abiit in consilio impiorum.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s31">
+            <orig><lb/>Monſieur le Duc de Vzez.</orig>
+            <reg resp="#relecture-claude">Monsieur le Duc de Uzès.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s32">
+            <orig><lb/>Turbatus eſt à furore oculus meus.</orig>
+            <reg resp="#relecture-claude">Turbatus est a furore oculus meus.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s33">
+            <orig><lb/>Madame ſa femme,</orig>
+            <reg cert="high">Madame sa femme,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s34">
+            <orig><lb/>Et anima mea turbata eſt valde.<fw type="quiremarks"><lb/>Le</fw></orig>
+            <reg cert="high">Et anima mea turbata est valde.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/5"/>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s35">
+            <orig><lb/>Le Prince Daulphin,</orig>
+            <reg resp="#relecture-claude">Le Prince Dauphin,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s36">
+            <orig><lb/>Vos neſcitis quicquam.</orig>
+            <reg resp="#relecture-claude">Vos nescitis quicquam.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s37">
+            <orig><lb/>Les Damoiſelles huguenottes,</orig>
+            <reg resp="#relecture-claude">Les Damoiselles huguenotes,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s38">
+            <orig><lb/>Sperabamus quòd ipſe eſſet redempturus Iſrael.</orig>
+            <reg cert="low">Sperabamus quod ipse esset redempturus Israel.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s39">
+            <orig><lb/>Monſieur le mareſchal de Tauanes,</orig>
+            <reg resp="#relecture-claude">Monsieur le maréchal de Tavannes,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s40">
+            <orig><lb/>O ſtulti &amp; tardi corde ad credendum!</orig>
+            <reg resp="#relecture-claude">O stulti et tardi corde ad credendum!</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s41">
+            <orig><lb/>Monſieur de Momplard,</orig>
+            <reg cert="high">Monsieur de Momplard,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s42">
+            <orig><lb/>Credidi, propter quod loquutus ſum.</orig>
+            <reg resp="#relecture-claude">Credidi, propter quod locutus sum.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s43">
+            <orig><lb/>Monſieur le Cardinal de Bourbon,</orig>
+            <reg cert="high">Monsieur le Cardinal de Bourbon,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s44">
+            <orig><lb/>Bonum opus operatus eſt in me.</orig>
+            <reg cert="low">Bonum opus operatus est in me.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s45">
+            <orig><lb/>Monſieur le Cardinal de Lorraine,</orig>
+            <reg cert="high">Monsieur le Cardinal de Lorraine,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s46">
+            <orig><lb/>Et oportuit facere, &amp; alia non omittere.</orig>
+            <reg resp="#relecture-claude">Et oportuit facere, et alia non omittere.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s47">
+            <orig><lb/>Monſieur le Cardinal de Guyſe,</orig>
+            <reg cert="low">Monsieur le Cardinal de Guise,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s48">
+            <orig><lb/>Sufficit.</orig>
+            <reg cert="high">Sufficit.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s49">
+            <orig><lb/>Monſieur le Cardinal d'Armaignac,</orig>
+            <reg resp="#relecture-claude">Monsieur le Cardinal d'Armagnac,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s50">
+            <orig><lb/>Sic oportuit pati, &amp; ita intrare in regnum cæ¬<fw type="quiremarks"><lb/>lorum.</fw><fw type="quiremarks"><lb/>A 3</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/6"/><lb/>lorum.</orig>
+            <reg cert="low">Sic oportuit pati, et ita intrare in regnum cælorum.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s51">
+            <orig><lb/>La Court de parlement de Paris,</orig>
+            <reg resp="#relecture-claude">La Cour de parlement de Paris,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s52">
+            <orig><lb/>Quod debuimus facere, fecimus.</orig>
+            <reg resp="#relecture-claude">Quod debuimus facere, fecimus.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s53">
+            <orig><lb/>Paris,</orig>
+            <reg cert="high">Paris,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s54">
+            <orig><lb/>Si relinquam mingentem ad parietem.</orig>
+            <reg cert="low">Si relinquam mingentem ad parietem.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s55">
+            <orig><lb/>Lyon,</orig>
+            <reg cert="high">Lyon,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s56">
+            <orig><lb/>Populus qui ambulabat in tenebris.</orig>
+            <reg resp="#relecture-claude">Populus qui ambulabat in tenebris.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s57">
+            <orig><lb/>Geneue,</orig>
+            <reg resp="#relecture-claude">Genève,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s58">
+            <orig><lb/>AEſtimati ſumus tanquam oues occiſionis.</orig>
+            <reg resp="#relecture-claude">Æstimati sumus tanquam oves occisionis.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s59">
+            <orig><lb/>Le Chancelier de l'Hoſpital,</orig>
+            <reg cert="high">Le Chancelier de l'Hôpital,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s60">
+            <orig><lb/>Innocens ſum.</orig>
+            <reg resp="#relecture-claude">Innocens sum.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s61">
+            <orig><lb/>L'Allemaigne,</orig>
+            <reg cert="low">L'Allemagne,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s62">
+            <orig><lb/>Quid vultis mihi dare?</orig>
+            <reg resp="#relecture-claude">Quid vultis mihi dare?</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s63">
+            <orig><lb/>Flandre,</orig>
+            <reg cert="high">Flandre,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s64">
+            <orig><lb/>Non in multitudine hominum.<fw type="quiremarks"><lb/>Le</fw></orig>
+            <reg resp="#relecture-claude">Non in multitudine hominum.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/7"/>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s65">
+            <orig><lb/>Le duc d'Albe,</orig>
+            <reg cert="high">Le duc d'Albe,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s66">
+            <orig><lb/>Venit princeps, &amp; in me non habet quicquam.</orig>
+            <reg resp="#relecture-claude">Venit princeps, et in me non habet quicquam.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s67">
+            <orig><lb/>La Royne d'Angleterre,</orig>
+            <reg resp="#relecture-claude">La Reine d'Angleterre,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s68">
+            <orig><lb/>Vt quid perditio hæc?</orig>
+            <reg resp="#relecture-claude">Ut quid perditio hæc?</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s69">
+            <orig><lb/>Le Roy Catholicque,</orig>
+            <reg resp="#relecture-claude">Le Roi Catholique,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s70">
+            <orig><lb/>Qui proprio filio non pepercit.</orig>
+            <reg cert="low">Qui proprio filio non pepercit.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s71">
+            <orig><lb/>Monſieur de Sauoye,</orig>
+            <reg cert="high">Monsieur de Savoie,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s72">
+            <orig><lb/>Et factus ſum tanquam ſurdus.</orig>
+            <reg cert="high">Et factus sum tanquam surdus.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s73">
+            <orig><lb/>L'Italie,</orig>
+            <reg cert="high">L'Italie,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s74">
+            <orig><lb/>Mirabilis in ſanctis ſuis.</orig>
+            <reg cert="high">Mirabilis in sanctis suis.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s75">
+            <orig><lb/>Les Venitiens,</orig>
+            <reg resp="#relecture-claude">Les Vénitiens,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s76">
+            <orig><lb/>Nónne cor ardens erat in nobis.</orig>
+            <reg resp="#relecture-claude">Nonne cor ardens erat in nobis.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s77">
+            <orig><lb/>Le duc de Florence,</orig>
+            <reg cert="high">Le duc de Florence,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s78">
+            <orig><lb/>Pretioſa in conſpectu Domini mors.</orig>
+            <reg cert="low">Pretiosa in conspectu Domini mors.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s79">
+            <orig><lb/>Le duc de Ferrare,</orig>
+            <reg cert="high">Le duc de Ferrare,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s80">
+            <orig><lb/>Expedit vnum hominem mori pro populo.<fw type="quiremarks"><lb/>L'Egli</fw></orig>
+            <reg resp="#relecture-claude">Expedit unum hominem mori pro populo.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/8"/>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s81">
+            <orig><lb/>L'Egliſe Catholicque,</orig>
+            <reg resp="#relecture-claude">L'Église Catholique,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s82">
+            <orig><lb/>Non licet nobis interficere quenquam.</orig>
+            <reg resp="#relecture-claude">Non licet nobis interficere quemquam.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s83">
+            <orig><lb/>Monſieur le duc de Guyſe,</orig>
+            <reg cert="low">Monsieur le duc de Guise,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s84">
+            <orig><lb/>Mihi vindictam.</orig>
+            <reg cert="high">Mihi vindictam.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s85">
+            <orig><lb/>Le Pape,</orig>
+            <reg cert="high">Le Pape,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s86">
+            <orig><lb/>Fili, remittuntur tibi peccata.</orig>
+            <reg cert="high">Fili, remittuntur tibi peccata.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s87">
+            <orig><lb/>Celuy qui a frappé,</orig>
+            <reg cert="high">Celui qui a frappé,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s88">
+            <orig><lb/>Beatus eſt, &amp; bene tibi erit.</orig>
+            <reg resp="#relecture-claude">Beatus est, et bene tibi erit.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178181_p1-28_s89">
+            <orig><lb/>La mere de monſieur de Guyſe,</orig>
+            <reg cert="low">La mère de monsieur de Guise,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bsb10178181_p1-28_s90">
+            <orig><lb/>Ecce beatam me dicent omnes generationes.</orig>
+            <reg resp="#relecture-claude">Ecce beatam me dicent omnes generationes.</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="bsb10178181_p1-28_s91">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/9"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/10"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/11"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/12"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/13"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/14"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/15"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/17"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/18"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/19"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/20"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/21"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/22"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/23"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/24"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/25"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/26"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/27"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178181_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178181/canvas/28"/>
+      </div>
+    </body>
+  </text>
+</TEI>

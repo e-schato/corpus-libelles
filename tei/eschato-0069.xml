@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Declaration de la volonté du Roy, faite depvis son departement de Paris</title>
+        <author>
+          <persName>Henri III, roi de France (1551-1589)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0069</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Henri III, roi de France (1551-1589)</persName>
+          </author>
+          <title>Declaration de la volonté du Roy, faite depvis son departement de Paris</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>Pour la vefue Nicolas Roffet, sur le pont Sainct Michel, à la Roze blanche : Iouxte la copie Imprimee à Chartres</publisher>
+          <date when="1588">1588</date>
+          <idno type="OCLC">81238540</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">declarationdelav00henr</idno>
+                <idno type="ARK">ark:/13960/t2b85x224</idno>
+                <ref target="https://archive.org/details/declarationdelav00henr">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/declarationdelav00henr/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>STC of French Books 178</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-08">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0069</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$0/canvas"/>
+        <note type="handwritten"><lb/>1588.</note>
+        <note type="handwritten"><lb/>18699</note>
+        <note type="handwritten"><lb/>19</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="declarationdelav00henr_s1">
+              <orig><lb/>DECLARATION</orig>
+              <reg cert="low">DÉCLARATION</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s2">
+              <orig><lb/>DE LA VOLONTE' DV</orig>
+              <reg resp="#relecture-claude">DE LA VOLONTÉ DU</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s3">
+              <orig><lb/>ROY, FAITE DEPVIS</orig>
+              <reg cert="low">ROI, FAITE DEPUIS</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s4">
+              <orig><lb/>ſon departement</orig>
+              <reg cert="high">son département</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s5">
+              <orig><lb/>de Paris.</orig>
+              <reg cert="high">de Paris.</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s6">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s7">
+              <orig><lb/>Pour la vefue Nicolas Roffet, ſur</orig>
+              <reg cert="low">Pour la veuve Nicolas Roffet, sur</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s8">
+              <orig><lb/>le pont Sainct Michel, à la</orig>
+              <reg cert="high">le pont Saint Michel, à la</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s9">
+              <orig><lb/>Roze blanche.</orig>
+              <reg resp="#relecture-claude">Rose blanche.</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s10">
+              <orig><lb/>Iouxte la copie Imprimee à Chartres.</orig>
+              <reg resp="#relecture-claude">Jouxte la copie Imprimée à Chartres.</reg>
+            </seg>
+            <seg xml:id="declarationdelav00henr_s11">
+              <orig><lb/>M. D. LXXXVIII.</orig>
+              <reg cert="low">M. D. LXXXVIII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>L &amp; N<lb/>1266</note>
+        <note type="handwritten"><lb/>14 pp.<lb/>coll<lb/>MS</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$1/canvas"/>
+        <note type="handwritten"><lb/>ACC 83-101 (19)</note>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$2/canvas"/>
+        <head>
+          <seg xml:id="declarationdelav00henr_s12">
+            <orig><lb/>DE PAR LE ROY.</orig>
+            <reg cert="high">DE PAR LE ROI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="declarationdelav00henr_s13"><orig><lb/><hi rend="drop-capital">N</hi>OSTRE AME' ET FEAL.</orig><reg resp="#relecture-claude">NOTRE AMÉ ET FÉAL.</reg></seg><seg xml:id="declarationdelav00henr_s14"><orig><lb/>Nous eſtions en noſtre<lb/>ville de Paris, où nous ne<lb/>penſions à autre choſe<lb/>qu'à faire ceſſer toutes ſortes de<lb/>ialouſies &amp; empeſchement du coſté<lb/>de Picardie &amp; ailleurs,</orig><reg resp="#relecture-claude">Nous étions en notre ville de Paris, où nous ne pensions à autre chose qu'à faire cesser toutes sortes de jalousies et empêchement du côté de Picardie et ailleurs,</reg></seg> <seg xml:id="declarationdelav00henr_s15"><orig>qui retar¬<lb/>doient noſtre acheminemẽt en no¬<lb/>ſtre Pays de Poictou, pour y pour¬<lb/>ſuiure la guerre encommencée cõ¬<lb/>tre les Huguenots, ſuyuant noſtre<lb/>deliberatiõ.</orig><reg resp="#relecture-claude">qui retardaient notre acheminement en notre Pays de Poitou, pour y poursuivre la guerre encommencée contre les Huguenots, suivant notre délibération.</reg></seg> <seg xml:id="declarationdelav00henr_s16"><orig>Quãd noſtre couſin le<lb/>Duc de Guyſe y arriua à noſtre deſ¬<lb/>ceu, le neufieſme de ce mois.</orig><reg resp="#relecture-claude">Quand notre cousin le Duc de Guise y arriva à notre desceu, le neuvième de ce mois.</reg></seg> <seg xml:id="declarationdelav00henr_s17"><orig>Sa ve¬<lb/>nue en ceſte ſorte augmenta telle¬<lb/>mẽt leſdites deffiãces q̃ nous nous<lb/>en trouuaſmes en bien grãde peine,<lb/>parce que nous auions au parauãt<lb/>eſté aduertis d'infinis endroits qu'il<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$3/canvas"/><milestone unit="page" n="4"/><lb/>y deuoit arriuer de ceſte façon,</orig><reg resp="#relecture-claude">Sa venue en cette sorte augmenta tellement lesdites défiances que nous nous en trouvâmes en bien grande peine, parce que nous avions auparavant été avertis d'infinis endroits qu'il y devait arriver de cette façon,</reg></seg> <seg xml:id="declarationdelav00henr_s18"><orig>&amp;<lb/>qu'il y eſtoit attendu par aucuns<lb/>des habitans de ladite ville, qui<lb/>eſtoient ſoupçonnez d'eſtre cauſe<lb/>deſdites deffiances:</orig><reg resp="#relecture-claude">et qu'il y était attendu par aucuns des habitants de ladite ville, qui étaient soupçonnés d'être cause desdites défiances:</reg></seg> <seg xml:id="declarationdelav00henr_s19"><orig>Et luy auions à<lb/>ceſte occaſion fait dire au parauant<lb/>que nous ne deſirions pas qu'il y<lb/>vint, que nous n'euſſiõs cõpoſé les<lb/>troubles de Picardie &amp; leué les oc¬<lb/>caſions deſdites deffiances.</orig><reg resp="#relecture-claude">Et lui avions à cette occasion fait dire auparavant que nous ne désirions pas qu'il y vînt, que nous n'eussions composé les troubles de Picardie et levé les occasions desdites défiances.</reg></seg> <seg xml:id="declarationdelav00henr_s20"><orig>Toute¬<lb/>fois cõſiderant qu'il eſtoit venu<lb/>ſeullement accompagné de qua¬<lb/>torze ou quinze cheuaux:</orig><reg cert="low">Toutefois considérant qu'il était venu seulement accompagné de quatorze ou quinze chevaux:</reg></seg> <seg xml:id="declarationdelav00henr_s21"><orig>Nous ne<lb/>vouluſmes pas laiſſer de le veoir,<lb/>pour eſſaier à faire auec luy q̃ les cau<lb break="no"/>ſes deſdites deffiances &amp; troubles<lb/>de Picardie fuſſent oſtées.</orig><reg resp="#relecture-claude">Nous ne voulûmes pas laisser de le voir, pour essayer à faire avec lui que les causes desdites défiances et troubles de Picardie fussent ôtées.</reg></seg> <seg xml:id="declarationdelav00henr_s22"><orig>A quoy<lb/>voyans que nous n'aduanciõs gue¬<lb/>res, &amp; que d'ailleurs noſtre dite vil¬<lb/>le ſe rempliſſoit tous les jours de<lb/>Gẽtilshommes &amp; autres perſonnes<lb/>eſtrãgeres qui ſe r'allioyent à la ſuit¬<pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$4/canvas"/><milestone unit="page" n="5"/><lb/>te dudit Duc,</orig><reg resp="#relecture-claude">À quoi voyant que nous n'avancions guère, et que d'ailleurs notredite ville se remplissait tous les jours de Gentilshommes et autres personnes étrangères qui se ralliaient à la suite dudit Duc,</reg></seg> <seg xml:id="declarationdelav00henr_s23"><orig>que les recherches<lb/>que nous auions commandé eſtre<lb/>faites par la ville, par les Magiſtrats<lb/>&amp; Officiers d'icelle, ne ſe faiſoient<lb/>qu'à demy, pour la crainte en laquel<lb break="no"/>le ils eſtoient: &amp; auſſi que les cœurs<lb/>&amp; volontez d'aucuns deſdits habi¬<lb/>tans ſ'aigriſſoient &amp; alteroient tous<lb/>les jours de plus en plus,</orig><reg resp="#relecture-claude">que les recherches que nous avions commandé être faites par la ville, par les Magistrats et Officiers d'icelle, ne se faisaient qu'à demi, pour la crainte en laquelle ils étaient: et aussi que les cœurs et volontés d'aucuns desdits habitants s'aigrissaient et altéraient tous les jours de plus en plus,</reg></seg> <seg xml:id="declarationdelav00henr_s24"><orig>auec les<lb/>aduertiſſemens ordinaires qui nous<lb/>redoubloient journellement qu'il<lb/>deuoit eſclorre quelque grãd trou<lb break="no"/>ble en ladite ville.</orig><reg resp="#relecture-claude">avec les avertissements ordinaires qui nous redoublaient journellement qu'il devait éclore quelque grand trouble en ladite ville.</reg></seg> <seg xml:id="declarationdelav00henr_s25"><orig>NOVS priſmes<lb/>reſolution de faire faire leſdites re¬<lb/>cherches plus exactement par les<lb/>quartiers d'icelle, que les preceden¬<lb/>tes, affin de deſcouurir &amp; recognoi¬<lb/>ſtre au vray l'eſtat de la ville, &amp; faire<lb/>vuider leſdits eſtrangers qui ne ſe¬<lb/>roient aduouez comme ils deuoiẽt<lb/>eſtre.</orig><reg resp="#relecture-claude">NOUS prîmes résolution de faire faire lesdites recherches plus exactement par les quartiers d'icelle, que les précédentes, afin de découvrir et reconnaître au vrai l'état de la ville, et faire vider lesdits étrangers qui ne seraient avoués comme ils devaient être.</reg></seg> <seg xml:id="declarationdelav00henr_s26"><orig>Pour ce faire noꝰ aduiſaſmes de<lb/>renforcer certains corps de garde<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$5/canvas"/><milestone unit="page" n="6"/><lb/>des habitans &amp; Bourgeois de ladite<lb/>ville, que nous auions ordonné<lb/>eſtre dreſſez en quatre ou cinq en¬<lb/>droicts d'icelle,</orig><reg cert="low">Pour ce faire nous avisâmes de renforcer certains corps de garde des habitants et Bourgeois de ladite ville, que nous avions ordonné être dressés en quatre ou cinq endroits d'icelle,</reg></seg> <seg xml:id="declarationdelav00henr_s27"><orig>des compagnies de<lb/>Suyſſes &amp; de celles du regiment de<lb/>noſtre garde, qui eſtoient logees<lb/>aux fauxbours d'icelle, &amp; de com¬<lb/>mander auſſi à aucuns Seigneurs de<lb/>noſtre Cõſeil &amp; Cheualiers de no¬<lb/>ſtre ordre du ſainct Eſprit,</orig><reg resp="#relecture-claude">des compagnies de Suisses et de celles du régiment de notre garde, qui étaient logées aux faubourgs d'icelle, et de commander aussi à aucuns Seigneurs de notre Conseil et Chevaliers de notre ordre du saint Esprit,</reg></seg> <seg xml:id="declarationdelav00henr_s28"><orig>d'aller<lb/>par les quartiers auec les quarte¬<lb/>niers &amp; autres officiers de ladite vil¬<lb/>le par leſquels l'on a accouſtumé<lb/>de faire faire leſdites recherches,</orig><reg resp="#relecture-claude">d'aller par les quartiers avec les quarteniers et autres officiers de ladite ville par lesquels l'on a accoutumé de faire faire lesdites recherches,</reg></seg><seg xml:id="declarationdelav00henr_s29"><orig><lb/>pour les auctoriſer &amp; aſſiſter en icel<lb break="no"/>les, cõme il c'eſt fait pluſieurs fois,<lb/>dont nous fiſmes aduertir ledit Duc<lb/>&amp; tous ceux de ladite ville, affin que<lb/>perſonne n'en prinſt allarme &amp; ne<lb/>fuſt en doute de noſtre intention<lb/>en ceſt endroict.</orig><reg resp="#relecture-claude">pour les autoriser et assister en icelles, comme il s'est fait plusieurs fois, dont nous fîmes avertir ledit Duc et tous ceux de ladite ville, afin que personne n'en prît alarme et ne fût en doute de notre intention en cet endroit.</reg></seg> <seg xml:id="declarationdelav00henr_s30"><orig>Ce que du cõmẽ¬<lb/>cement les habitans &amp; bourgeois<pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$6/canvas"/><milestone unit="page" n="7"/><lb/>de ladite ville feirent contenãce de<lb/>receuoir doucement.</orig><reg resp="#relecture-claude">Ce que du commencement les habitants et bourgeois de ladite ville firent contenance de recevoir doucement.</reg></seg> <seg xml:id="declarationdelav00henr_s31"><orig>Toutesfois<lb/>quelques temps apres les choſes<lb/>ſ'eſchaufferẽt de telle façõ par l'in¬<lb/>duction d'aucuns qui alloyent ſe¬<lb/>mant &amp; imprimant au cœur deſdits<lb/>habitans,</orig><reg resp="#relecture-claude">Toutefois quelque temps après les choses s'échauffèrent de telle façon par l'induction d'aucuns qui allaient semant et imprimant au cœur desdits habitants,</reg></seg> <seg xml:id="declarationdelav00henr_s32"><orig>que nous auiõs fait entrer<lb/>leſdites forces pour eſtablir des<lb/>garniſõs eſtrangeres en ladite ville,<lb/>&amp; leur faire encore pis, qu'ils les eu¬<lb/>rent bien toſt tellement animez &amp;<lb/>irritez contre icelles,</orig><reg cert="high">que nous avions fait entrer lesdites forces pour établir des garnisons étrangères en ladite ville, et leur faire encore pis, qu'ils les eurent bientôt tellement animés et irrités contre icelles,</reg></seg> <seg xml:id="declarationdelav00henr_s33"><orig>que ſi nous<lb/>n'euſſions expreſſément deffendu à<lb/>ceux qui leur commandoyent de<lb/>n'attenter aucunes choſes contre<lb/>leſdits habitãs, &amp; d'endurer &amp; ſouf¬<lb/>frir pluſtoſt toutes les extremitez<lb/>du monde,</orig><reg cert="low">que si nous n'eussions expressément défendu à ceux qui leur commandaient de n'attenter aucunes choses contre lesdits habitants, et d'endurer et souffrir plutôt toutes les extrémités du monde,</reg></seg> <seg xml:id="declarationdelav00henr_s34"><orig>que de ce faire:</orig><reg cert="high">que de ce faire:</reg></seg> <seg xml:id="declarationdelav00henr_s35"><orig>Nous<lb/>croiõs certainemẽt qu'il euſt eſté im<lb break="no"/>poſſible d'euiter vn ſac general de<lb/>ladite ville, auec vne treſgrãde effu¬<lb/>ſion de ſang.<pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$7/canvas"/><milestone unit="page" n="8"/></orig><reg resp="#relecture-claude">Nous croyons certainement qu'il eût été impossible d'éviter un sac général de ladite ville, avec une très grande effusion de sang.</reg></seg></p>
+        <p><seg xml:id="declarationdelav00henr_s36"><orig><lb/>Quoy voyant nous nous reſoluſ¬<lb/>mes de ne faire executer plus auant<lb/>leſdites recherches comẽcees, &amp; de<lb/>faire retirer quand &amp; quand leſdites<lb/>forces, que nous n'auions fait entrer<lb/>que pour ceſte ſeule occaſion.</orig><reg cert="low">Quoi voyant nous nous résolûmes de ne faire exécuter plus avant lesdites recherches commencées, et de faire retirer quand et quand lesdites forces, que nous n'avions fait entrer que pour cette seule occasion.</reg></seg> <seg xml:id="declarationdelav00henr_s37"><orig>Eſtãt<lb/>vray ſemblable que ſi nous euſſions<lb/>eu autre volonté nous l'euſſions tẽ¬<lb/>tee &amp; peut eſtre executée entieremẽt<lb/>ſelon noſtre deſir, deuant l'eſmotion<lb/>deſdits habitãs,</orig><reg resp="#relecture-claude">Étant vraisemblable que si nous eussions eu autre volonté nous l'eussions tentée et peut-être exécutée entièrement selon notre désir, devant l'émotion desdits habitants,</reg></seg> <seg xml:id="declarationdelav00henr_s38"><orig>&amp; qu'ils euſſent ten¬<lb/>du les cheſnes &amp; dreſsé des barrica¬<lb/>des par les rues, cõme ils commen¬<lb/>cerent à faire incontinent apres mi¬<lb/>dy, quaſi en meſme temps par tou¬<lb/>tes leſdites rues de ladite ville,</orig><reg resp="#relecture-claude">et qu'ils eussent tendu les chaînes et dressé des barricades par les rues, comme ils commencèrent à faire incontinent après midi, quasi en même temps par toutes lesdites rues de ladite ville,</reg></seg> <seg xml:id="declarationdelav00henr_s39"><orig>à ce<lb/>inſtruicts &amp; excitez par aucuns Gen¬<lb/>tils hommes, Capitaines ou autres e¬<lb/>ſtrangers enuoyez par ledit Duc de<lb/>Guyſe, qui ſe trouuerent en biẽ peu<lb/>de temps departis &amp; rangez par cha¬<lb/>cune des Dixaines pour ceſt effect.</orig><reg resp="#relecture-claude">à ce instruits et excités par aucuns Gentilshommes, Capitaines ou autres étrangers envoyés par ledit Duc de Guise, qui se trouvèrent en bien peu de temps départis et rangés par chacune des Dizaines pour cet effet.</reg></seg><seg xml:id="declarationdelav00henr_s40"><orig><fw type="quiremarks"><lb/>Faiſant</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$8/canvas"/><milestone unit="page" n="9"/><lb/>Faiſant retirer leſdites compagnies<lb/>Suyſſes &amp; Françoiſes, il y eut à no¬<lb/>ſtre treſ-grand regret quelques har¬<lb/>quebuzades tirees &amp; coups ruez par<lb/>leſdits habitans qui porterent prin¬<lb/>cipallemẽt ſur aucuns deſdits Suyſ¬<lb/>ſes,</orig><reg resp="#relecture-claude">Faisant retirer lesdites compagnies Suisses et Françaises, il y eut à notre très grand regret quelques arquebusades tirées et coups rués par lesdits habitants qui portèrent principalement sur aucuns desdits Suisses,</reg></seg> <seg xml:id="declarationdelav00henr_s41"><orig>que nous feiſmes retirer &amp; loger<lb/>ce ſoir là és enuirons de noſtre Cha¬<lb/>ſteau du Louure, affin de voir ce que<lb/>deuiendroit l'eſmotion en laquelle<lb/>eſtoient leſdits habitans,</orig><reg resp="#relecture-claude">que nous fîmes retirer et loger ce soir-là ès environs de notre Château du Louvre, afin de voir ce que deviendrait l'émotion en laquelle étaient lesdits habitants,</reg></seg> <seg xml:id="declarationdelav00henr_s42"><orig>&amp; feiſmes<lb/>tout ce qu'il nous fut poſſible pour<lb/>l'amortir, iuſques à faire le lẽdemain<lb/>du tout ſortir &amp; retirer de ladite vil¬<lb/>le leſdites cõpagnies,</orig><reg resp="#relecture-claude">et fîmes tout ce qu'il nous fut possible pour l'amortir, jusqu'à faire le lendemain du tout sortir et retirer de ladite ville lesdites compagnies,</reg></seg> <seg xml:id="declarationdelav00henr_s43"><orig>reſerué celles<lb/>q̃ nous auiõs deuãt leur entrée poſés<lb/>en garde deuant noſtredit Chaſteau<lb/>du Louure, nous ayant eſté remon¬<lb/>ſtré que cela contenteroit &amp; pacifie¬<lb/>roit grandement leſdits habitans.</orig><reg resp="#relecture-claude">réservé celles que nous avions devant leur entrée posées en garde devant notredit Château du Louvre, nous ayant été remontré que cela contenterait et pacifierait grandement lesdits habitants.</reg></seg><seg xml:id="declarationdelav00henr_s44"><orig><lb/>Nous feiſmes auſſi arreſter quelque<lb/>reſte de compagnies de gens de pied<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$9/canvas"/><milestone unit="page" n="10"/><lb/>du regimẽt de Picardie, qui eſtoiẽt<lb/>toutesfois encores à ſept ou huict<lb/>lieues de ladite ville,</orig><reg resp="#relecture-claude">Nous fîmes aussi arrêter quelque reste de compagnies de gens de pied du régiment de Picardie, qui étaient toutefois encore à sept ou huit lieues de ladite ville,</reg></seg> <seg xml:id="declarationdelav00henr_s45"><orig>enſemble quel¬<lb/>ques Seigneurs &amp; Gentilshommes<lb/>nos ſeruiteurs, qui nous venoient<lb/>trouuer, voyant que l'on en auoit<lb/>donné vmbrage à ce peuple &amp; que<lb/>l'on ſe ſeruoit de ceſte couleur pour<lb/>eſmouuoir d'auantage leſdits habi¬<lb/>tans.</orig><reg resp="#relecture-claude">ensemble quelques Seigneurs et Gentilshommes nos serviteurs, qui nous venaient trouver, voyant que l'on en avait donné ombrage à ce peuple et que l'on se servait de cette couleur pour émouvoir davantage lesdits habitants.</reg></seg> <seg xml:id="declarationdelav00henr_s46"><orig>Neantmoins au lieu d'en veoir<lb/>l'effect tel que nous attẽdions pour<lb/>leur propre bien &amp; noſtre conten¬<lb/>tement, ils auroiẽt continué depuis<lb/>à hauſſer d'auantage leſdites barri¬<lb/>cades,</orig><reg resp="#relecture-claude">Néanmoins au lieu d'en voir l'effet tel que nous attendions pour leur propre bien et notre contentement, ils auraient continué depuis à hausser davantage lesdites barricades,</reg></seg> <seg xml:id="declarationdelav00henr_s47"><orig>renforcer leurs gardes iour<lb/>&amp; nuict, &amp; les approcher de noſtre¬<lb/>dit chaſteau du Louure, iuſques cõ¬<lb/>tre les ſentinelles de noſtre garde or¬<lb/>dinaire,</orig><reg resp="#relecture-claude">renforcer leurs gardes jour et nuit, et les approcher de notredit château du Louvre, jusques contre les sentinelles de notre garde ordinaire,</reg></seg> <seg xml:id="declarationdelav00henr_s48"><orig>&amp; meſmes ſe ſeroient ſaiſiz<lb/>de l'hoſtel de ladite ville, enſemble<lb/>des clefs de la porte ſainct Anthoi¬<lb/>ne &amp; autres portes d'icelle.</orig><reg resp="#relecture-claude">et mêmes se seraient saisis de l'hôtel de ladite ville, ensemble des clefs de la porte saint Antoine et autres portes d'icelle.</reg></seg> <seg xml:id="declarationdelav00henr_s49"><orig>De ſorte<pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$10/canvas"/><milestone unit="page" n="11"/><lb/>que les choſes ſeroient paſſees ſi a¬<lb/>uant le 13. de ce mois, qu'il sẽbloit<lb/>qu'il n'eſtoit plus au pouuoir de per<lb break="no"/>sõne d'empeſcher l'effect d'vne plus<lb/>grande violence &amp; eſmotiõ iuſques<lb/>deuant noſtre-dit Chaſteau.</orig><reg resp="#relecture-claude">De sorte que les choses seraient passées si avant le 13. de ce mois, qu'il semblait qu'il n'était plus au pouvoir de personne d'empêcher l'effet d'une plus grande violence et émotion jusques devant notredit Château.</reg></seg> <seg xml:id="declarationdelav00henr_s50"><orig>Quoy<lb/>voyant &amp; ne voulant employer noſ¬<lb/>dictes forces contre leſdits habitans,<lb/>pour nous auoir touſiours eſté la<lb/>conſeruation de ladite ville &amp; des<lb/>bons Bourgeois &amp; habitans d'icelle<lb/>auſſi chere &amp; recommãdee que cel¬<lb/>le de noſtre propre vie,</orig><reg cert="low">Quoi voyant et ne voulant employer nosdites forces contre lesdits habitants, pour nous avoir toujours été la conservation de ladite ville et des bons Bourgeois et habitants d'icelle aussi chère et recommandée que celle de notre propre vie,</reg></seg> <seg xml:id="declarationdelav00henr_s51"><orig>ainſi qu'ils<lb/>ont eſprouué en toutes occaſions,<lb/>&amp; eſt treſnotoire à vn chacun.</orig><reg resp="#relecture-claude">ainsi qu'ils ont éprouvé en toutes occasions, et est très notoire à un chacun.</reg></seg> <seg xml:id="declarationdelav00henr_s52"><orig>Nous<lb/>nous reſoluſmes d'en partir ledict<lb/>iour &amp; pluſtoſt nous abſenter &amp; eſ¬<lb/>loigner de la choſe du monde, que<lb/>nous aymons autant comme nous<lb/>deſirõs faire encores, que de la voir<lb/>courre plus grand hazard &amp; en rece¬<lb/>uoir auſſi plus de deſplaiſir.</orig><reg cert="high">Nous nous résolûmes d'en partir ledit jour et plutôt nous absenter et éloigner de la chose du monde, que nous aimons autant comme nous désirons faire encore, que de la voir courre plus grand hasard et en recevoir aussi plus de déplaisir.</reg></seg> <seg xml:id="declarationdelav00henr_s53"><orig>Ayant<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$11/canvas"/><milestone unit="page" n="12"/><lb/>ſupplié la Royne noſtre tres-hono<lb break="no"/>rée Dame &amp; mere d'y demourer,<lb/>pour veoir ſi par ſa prudence &amp; au¬<lb/>ctorité elle pourra faire en noſtre<lb/>abſence, pour aſſoupir ledit tumul¬<lb/>te, ce qu'elle n'a peu faire en noſtre<lb/>preſence, quelque peine qu'elle y<lb/>ayt employée.</orig><reg resp="#relecture-claude">Ayant supplié la Reine notre très honorée Dame et mère d'y demeurer, pour voir si par sa prudence et autorité elle pourra faire en notre absence, pour assoupir ledit tumulte, ce qu'elle n'a pu faire en notre présence, quelque peine qu'elle y ait employée.</reg></seg> <seg xml:id="declarationdelav00henr_s54"><orig>Et nous en ſommes<lb/>venuz en ceſte ville de Chartres,<lb/>d'où nous auons bien voulu incon¬<lb/>tinent vous faire la preſente, pour<lb/>vous prier de mettre en conſidera¬<lb/>tion la conſequence de ce faict,</orig><reg cert="high">Et nous en sommes venus en cette ville de Chartres, d'où nous avons bien voulu incontinent vous faire la présente, pour vous prier de mettre en considération la conséquence de ce fait,</reg></seg> <seg xml:id="declarationdelav00henr_s55"><orig>cõ¬<lb/>bien il apportera de preiudice &amp; de<lb/>deſauantage à la cauſe publique, &amp;<lb/>principallemẽt à noſtre ſaincte Re¬<lb/>ligion Catholique, Apoſtolique &amp;<lb/>Romaine,</orig><reg resp="#relecture-claude">combien il apportera de préjudice et de désavantage à la cause publique, et principalement à notre sainte Religion Catholique, Apostolique et Romaine,</reg></seg> <seg xml:id="declarationdelav00henr_s56"><orig>s'il paſſe plus auant puis<lb/>que ceux qui auoient accouſtumé<lb/>de cõbattre enſemble pour la pro¬<lb/>pagation d'icelle, ſeront par ceſt ac¬<lb/>cident, s'il n'eſt reparé,</orig><reg resp="#relecture-claude">s'il passe plus avant puisque ceux qui avaient accoutumé de combattre ensemble pour la propagation d'icelle, seront par cet accident, s'il n'est réparé,</reg></seg> <seg xml:id="declarationdelav00henr_s57"><orig>deſ-vniz &amp;<pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$12/canvas"/><milestone unit="page" n="13"/><lb/>contraincts de tourner leurs armes<lb/>les vns contre les autres.</orig><reg resp="#relecture-claude">désunis et contraints de tourner leurs armes les uns contre les autres.</reg></seg> <seg xml:id="declarationdelav00henr_s58"><orig>A quoy<lb/>nous vous priõs de croire que nous<lb/>ferons de noſtre coſté tout ce qu'il<lb/>nous ſera poſſible pour n'y tomber,<lb/>tant a de puiſſance ſur nous le zele<lb/>que nous portons à noſtredite Re¬<lb/>ligion, que nous auons aſſez fait pa¬<lb/>roiſtre juſques à preſent.</orig><reg resp="#relecture-claude">À quoi nous vous prions de croire que nous ferons de notre côté tout ce qu'il nous sera possible pour n'y tomber, tant a de puissance sur nous le zèle que nous portons à notredite Religion, que nous avons assez fait paraître jusques à présent.</reg></seg> <seg xml:id="declarationdelav00henr_s59"><orig>Et vous<lb/>prions &amp; exhortons tant qu'il nous<lb/>eſt poſſible, de faire prier Dieu en<lb/>voz Egliſes pour ceſte revnion, &amp;<lb/>que l'obeiſſance qui nous eſt deuë<lb/>nous ſoit cõſeruée comme il appar¬<lb/>tient, &amp; ne permettre que les habi¬<lb/>tans de noſtre ville de<lb/>ſe deſuoient du droit che¬<lb/>min d'icelle.</orig><reg resp="#relecture-claude">Et vous prions et exhortons tant qu'il nous est possible, de faire prier Dieu en vos Églises pour cette réunion, et que l'obéissance qui nous est due nous soit conservée comme il appartient, et ne permettre que les habitants de notre ville de se dévoient du droit chemin d'icelle.</reg></seg> <seg xml:id="declarationdelav00henr_s60"><orig>Mais les admoneſter &amp;<lb/>confirmer à demeurer fermes &amp;<lb/>conſtants en leurs loyautez enuers<lb/>leur Roy en vnion &amp; concorde<lb/>tous enſemble, pour ſe maintenir &amp;<pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$13/canvas"/><milestone unit="page" n="14"/><lb/>conſeruer ſoubz noſtre obeiſſance,<lb/>&amp; ne tomber aux inconueniens qui<lb/>leur ſont preparez s'ils tiennent au¬<lb/>tre chemin:</orig><reg resp="#relecture-claude">Mais les admonester et confirmer à demeurer fermes et constants en leurs loyautés envers leur Roi en union et concorde tous ensemble, pour se maintenir et conserver sous notre obéissance, et ne tomber aux inconvénients qui leur sont préparés s'ils tiennent autre chemin:</reg></seg> <seg xml:id="declarationdelav00henr_s61"><orig>Et outre que vous fe¬<lb/>rez choſe digne de voſtre pruden¬<lb/>ce, fidelité, &amp; deuoir, qui ſeruira de<lb/>grand exemple à tous nos ſujets:</orig><reg cert="high">Et outre que vous ferez chose digne de votre prudence, fidélité, et devoir, qui servira de grand exemple à tous nos sujets:</reg></seg><seg xml:id="declarationdelav00henr_s62"><orig><lb/>Nous vous en ſçaurons gré &amp; le re¬<lb/>cognoiſtrons à iamais enuers vous<lb/>&amp; les voſtres.</orig><reg cert="high">Nous vous en saurons gré et le reconnaîtrons à jamais envers vous et les vôtres.</reg></seg> <seg xml:id="declarationdelav00henr_s63"><orig>DONNE' à Chartres,<lb/>Le<lb/>Iour de May,<lb/>mil cinq cens quatre vingts &amp; huit.</orig><reg resp="#relecture-claude">DONNÉ à Chartres, Le Jour de Mai, mil cinq cent quatre-vingt-et-huit.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$14/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdelav00henr%2Fdeclarationdelav00henr_jp2.zip%2Fdeclarationdelav00henr_jp2%2Fdeclarationdelav00henr_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/declarationdelav00henr$15/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

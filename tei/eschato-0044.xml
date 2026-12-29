@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Copie d'vne lettre missive,</title>
+        <author>
+          <persName>I. D. L</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="24">24 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0044</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>I. D. L</persName>
+          </author>
+          <title>Copie d'vne lettre missive,</title>
+          <date when="1568">1568</date>
+          <extent>[13] p. 14 cm.</extent>
+          <idno type="OCLC">57758847</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1568c</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">copiedvne00unse</idno>
+                <idno type="ARK">ark:/13960/t0zp9dz28</idno>
+                <ref target="https://archive.org/details/copiedvne00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/copiedvne00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Brit. Mus. French books, 1470-1500, p. 248</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-11">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-11">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-11">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0044</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/copiedvne00unse$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/copiedvne00unse$1/canvas"/>
+        <note type="handwritten"><lb/>c cpt</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/copiedvne00unse$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/copiedvne00unse$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/copiedvne00unse$4/canvas"/>
+        <note type="handwritten"><lb/>1987</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="copiedvne00unse_s1">
+              <orig><lb/>COPIE D'VNE</orig>
+              <reg cert="high">COPIE D'UNE</reg>
+            </seg>
+            <seg xml:id="copiedvne00unse_s2">
+              <orig><lb/>LETTRE MISSIVE,</orig>
+              <reg cert="high">LETTRE MISSIVE,</reg>
+            </seg>
+            <seg xml:id="copiedvne00unse_s3">
+              <orig><lb/>ESCRITE PAR VN ADVO¬<lb/>cat de Paris, à vn Conſeiller, eſtãt</orig>
+              <reg resp="#relecture-claude">ÉCRITE PAR UN AVOcat de Paris, à un Conseiller, étant</reg>
+            </seg>
+            <seg xml:id="copiedvne00unse_s4">
+              <orig><lb/>aux grans Iours à Poictiers, ſur¬<lb/>priſe pres ladicte ville de Poi¬<lb/>ctiers.</orig>
+              <reg resp="#relecture-claude">aux grands Jours à Poitiers, surprise près ladite ville de Poitiers.</reg>
+            </seg>
+            <seg xml:id="copiedvne00unse_s5">
+              <orig><lb/>M. D. LXVIII.</orig>
+              <reg cert="low">M. D. LXVIII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>X</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/copiedvne00unse$5/canvas"/>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326</note>
+        <note type="handwritten"><lb/>1568c</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/copiedvne00unse$6/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="copiedvne00unse_s6">
+            <orig><lb/>COPIE D'VNE LET¬<lb/>TRE MISSIVE, ESCRITE<lb/>par vn Aduocat de Paris, à vn<lb/>Conſeiller eſtãt aux grans Iours<lb/>à Poictiers, ſurpriſe pres ladicte<lb/>ville de Poictiers.</orig>
+            <reg resp="#relecture-claude">COPIE D'UNE LETTRE MISSIVE, ÉCRITE par un Avocat de Paris, à un Conseiller étant aux grands Jours à Poitiers, surprise près ladite ville de Poitiers.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="copiedvne00unse_s7"><orig><lb/><hi rend="drop-capital">M</hi>Onſieur, ce que vous craigniez &amp; predi¬<lb/>ſiez ſouuent ſur voſtre partement, n'a<lb/>pas failli de nous auenir.</orig><reg resp="#relecture-claude">MOnsieur, ce que vous craigniez et prédisiez souvent sur votre partement, n'a pas failli de nous advenir.</reg></seg> <seg xml:id="copiedvne00unse_s8"><orig>Les Huguenots ſe<lb/>ſont mis en armes és enuirons de Monceaux,<lb/>la veille de la ſainct Michel, &amp; ayans dreſſé de<lb/>nuict vne embuſcade, ſe ſont efforcez de ſur¬<lb/>prendre le Roy.</orig><reg cert="high">Les Huguenots se sont mis en armes ès environs de Monceaux, la veille de la saint Michel, et ayant dressé de nuit une embuscade, se sont efforcés de surprendre le Roi.</reg></seg> <seg xml:id="copiedvne00unse_s9"><orig>Mais Dieu, qui manie &amp; con¬<lb/>tourne les entrepriſes des hommes comme il<lb/>luy plaiſt, y a pourueu.</orig><reg cert="high">Mais Dieu, qui manie et contourne les entreprises des hommes comme il lui plaît, y a pourvu.</reg></seg> <seg xml:id="copiedvne00unse_s10"><orig>Car le Roy eſtant ad¬<lb/>uerti de leur entrepriſe par vn des leur meſ¬<lb/>mes, ſeut treſbien faire approcher les bandes<lb/>des Suyſſes, &amp; s'en remparer iuſques aux por¬<lb/>tes de ceſte ville, tellement qu'ils n'en ont em¬<lb/>porté que honte &amp; confuſion.</orig><reg resp="#relecture-claude">Car le Roi étant averti de leur entreprise par un des leurs mêmes, sut très bien faire approcher les bandes des Suisses, et s'en remparer jusques aux portes de cette ville, tellement qu'ils n'en ont emporté que honte et confusion.</reg></seg> <seg xml:id="copiedvne00unse_s11"><orig>Cependant ils<lb/>n'ont laiſſé de s'emparer de pluſieurs villes,<lb/>comme ils firent l'autre fois, &amp; nous ont bruſ¬<lb/>lé nos moulins à vent, &amp; fait pluſieurs autres<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/copiedvne00unse$7/canvas"/><lb/>actes d'hoſtilité.</orig><reg cert="high">Cependant ils n'ont laissé de s'emparer de plusieurs villes, comme ils firent l'autre fois, et nous ont brûlé nos moulins à vent, et fait plusieurs autres actes d'hostilité.</reg></seg> <seg xml:id="copiedvne00unse_s12"><orig>Monſeigneur le Chancelier<lb/>&amp; quelques autres y ont eſté enuoyez, pour<lb/>entendre d'eux les raiſons qui les mouuoyent.</orig><reg cert="high">Monseigneur le Chancelier et quelques autres y ont été envoyés, pour entendre d'eux les raisons qui les mouvaient.</reg></seg><seg xml:id="copiedvne00unse_s13"><orig><lb/>Et à ce que i'ay peu entendre de ceux qui par¬<lb/>lerent à quelques Gentilshommes de leurs<lb/>troupes, ils alleguent pluſieurs ſortes de com¬<lb/>plaintes.</orig><reg resp="#relecture-claude">Et à ce que j'ai pu entendre de ceux qui parlèrent à quelques Gentilshommes de leurs troupes, ils allèguent plusieurs sortes de complaintes.</reg></seg> <seg xml:id="copiedvne00unse_s14"><orig>Et en premier lieu, l'entrepriſe faite<lb/>en ce dernier voyage de Picardie auec Meſ¬<lb/>ſeigneurs de Guiſe, de faire mourir les Chefs<lb/>&amp; grans Seigneurs tenans le parti de leur Re¬<lb/>ligion: laquelle deliberation diſent auoir eſté<lb/>conclue,</orig><reg cert="low">Et en premier lieu, l'entreprise faite en ce dernier voyage de Picardie avec Messeigneurs de Guise, de faire mourir les Chefs et grands Seigneurs tenant le parti de leur Religion: laquelle délibération disent avoir été conclue,</reg></seg> <seg xml:id="copiedvne00unse_s15"><orig>arreſtee &amp; ſignee en vn priué con¬<lb/>ſeil du Roy: &amp; par conſequent de rompre<lb/>l'Edict de pacification, ſigner, publier &amp; ob¬<lb/>ſeruer le Concile, abolir par toute la France<lb/>l'exercice de leur Religion: chaſſer &amp; exter¬<lb/>miner tous ceux qui en ont fait profeſſion:<lb/>bref,</orig><reg resp="#relecture-claude">arrêtée et signée en un privé conseil du Roi: et par conséquent de rompre l'Édit de pacification, signer, publier et observer le Concile, abolir par toute la France l'exercice de leur Religion: chasser et exterminer tous ceux qui en ont fait profession: bref,</reg></seg> <seg xml:id="copiedvne00unse_s16"><orig>les traiter de telle ſorte, comme on a fait<lb/>leurs compagnons de Flandres.</orig><reg cert="high">les traiter de telle sorte, comme on a fait leurs compagnons de Flandres.</reg></seg> <seg xml:id="copiedvne00unse_s17"><orig>Et que pour<lb/>ceſt effect on auoit fait approcher Monſeigñr<lb/>le Cardinal de Cruce, Legat lateral de ſa Sain¬<lb/>cteté, qui nous a, de frais, apporté ledict Con¬<lb/>cile, pour le faire ſigner &amp; publier ſolennelle¬<lb/>ment en ceſte Cour de Parlement, &amp; puis par<lb/>tout le royaume.</orig><reg resp="#relecture-claude">Et que pour cet effet on avait fait approcher Monseigneur le Cardinal de Cruce, Légat latéral de sa Sainteté, qui nous a, de frais, apporté ledit Concile, pour le faire signer et publier solennellement en cette Cour de Parlement, et puis par tout le royaume.</reg></seg> <seg xml:id="copiedvne00unse_s18"><orig>D'autrepart, que pour prepa¬<lb/>rer toute ſeureté à ſon deſſein, lon auoit de<lb/>longue main fait entrer les ſix mille Suyſſes,<pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/copiedvne00unse$8/canvas"/><lb/>ſous couleur de faire teſte aux Eſpagnols: mã¬<lb/>dé par toutes les Prouinces &amp; Gouuernemẽs,</orig><reg resp="#relecture-claude">D'autre part, que pour préparer toute sûreté à son dessein, l'on avait de longue main fait entrer les six mille Suisses, sous couleur de faire tête aux Espagnols: mandé par toutes les Provinces et Gouvernements,</reg></seg><seg xml:id="copiedvne00unse_s19"><orig><lb/>que lon ſe tint appareillé à receuoir &amp; execu¬<lb/>ter quelque grand mandement du Roy: que<lb/>par toutes les Citadelles, fortereſſes &amp; villes,<lb/>lõ ſe tint preſt &amp; muni pour le meſme effect.</orig><reg resp="#relecture-claude">que l'on se tînt appareillé à recevoir et exécuter quelque grand mandement du Roi: que par toutes les Citadelles, forteresses et villes, l'on se tînt prêt et muni pour le même effet.</reg></seg><seg xml:id="copiedvne00unse_s20"><orig><lb/>Toutes leſquelles choſes ils diſent auoir eſté<lb/>deſcouuertes ſans difficulté, ayans les noſtres<lb/>eſté ſi indiſcrets &amp; temeraires, principalemẽt<lb/>depuis l'arriuee de Meſſeigneurs de Guiſe à la<lb/>Cour,</orig><reg resp="#relecture-claude">Toutes lesquelles choses ils disent avoir été découvertes sans difficulté, ayant les nôtres été si indiscrets et téméraires, principalement depuis l'arrivée de Messeigneurs de Guise à la Cour,</reg></seg> <seg xml:id="copiedvne00unse_s21"><orig>que de s'en vanter par tout, &amp; ſi publi¬<lb/>quement, que les petis enfans en menaçoyẽt<lb/>les autres, diſans que les Huguenots n'auoyẽt<lb/>plus à viure qu'vn mois.</orig><reg resp="#relecture-claude">que de s'en vanter partout, et si publiquement, que les petits enfants en menaçaient les autres, disant que les Huguenots n'avaient plus à vivre qu'un mois.</reg></seg> <seg xml:id="copiedvne00unse_s22"><orig>Le ſecõd poinct qu'ils<lb/>alleguent, eſt touchant ce grand nombre &amp;<lb/>grande puiſſance d'Italiens qui ſont en Frãce.</orig><reg cert="low">Le second point qu'ils allèguent, est touchant ce grand nombre et grande puissance d'Italiens qui sont en France.</reg></seg><seg xml:id="copiedvne00unse_s23"><orig><lb/>Ils ſe plaignẽt qu'vne telle ville que Lyon, voi¬<lb/>ſine d'vn Prince qui y pretend droict, ſoit miſe<lb/>entre les mains d'vn Italien:</orig><reg cert="high">Ils se plaignent qu'une telle ville que Lyon, voisine d'un Prince qui y prétend droit, soit mise entre les mains d'un Italien:</reg></seg> <seg xml:id="copiedvne00unse_s24"><orig>Que le Marquiſat<lb/>de Saluces qui nous reſte ſeul en Piemont, ſoit<lb/>donné en gouuernement à vn Prince Italien:</orig><reg cert="high">Que le Marquisat de Saluces qui nous reste seul en Piémont, soit donné en gouvernement à un Prince Italien:</reg></seg><seg xml:id="copiedvne00unse_s25"><orig><lb/>Que les François naturels ſont reculez, &amp; les<lb/>Italiens bien-venus, cheris, auancez &amp; fauori¬<lb/>ſez:</orig><reg cert="low">Que les Français naturels sont reculés, et les Italiens bienvenus, chéris, avancés et favorisés:</reg></seg> <seg xml:id="copiedvne00unse_s26"><orig>Que les meſmes Italiens, comme eſtran¬<lb/>gers, &amp; n'ayãs affection telle au poure peuple,<lb/>que peut auoir vn François naturel, inuentent<lb/>tous les iours nouuelles impoſitions, charges,<fw type="quiremarks"><lb/>A.iij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/copiedvne00unse$9/canvas"/><lb/>tributs, tailles &amp; peages, pour ſuccer comme<lb/>ſangſues, le ſang &amp; la ſueur des poures ſuiets<lb/>du Roy.</orig><reg resp="#relecture-claude">Que les mêmes Italiens, comme étrangers, et n'ayant affection telle au pauvre peuple, que peut avoir un Français naturel, inventent tous les jours nouvelles impositions, charges, tributs, tailles et péages, pour sucer comme sangsues, le sang et la sueur des pauvres sujets du Roi.</reg></seg> <seg xml:id="copiedvne00unse_s27"><orig>Et certainement quant à ceſt article,<lb/>il n'y a celuy de nous qui ne lamente l'eſtat du<lb/>poure peuple.</orig><reg resp="#relecture-claude">Et certainement quant à cet article, il n'y a celui de nous qui ne lamente l'état du pauvre peuple.</reg></seg> <seg xml:id="copiedvne00unse_s28"><orig>Ces vendanges me font ſouue¬<lb/>nir d'vne ſimilitude.</orig><reg cert="high">Ces vendanges me font souvenir d'une similitude.</reg></seg> <seg xml:id="copiedvne00unse_s29"><orig>Ie croy que c'eſt bien rai¬<lb/>ſon, qu'vn Prince tire de ſon peuple la mere<lb/>goutte: mais apres la vendange foullee, les<lb/>preſſurer, comme pour en faire de la deſpenſe<lb/>&amp; demi-vin,</orig><reg cert="low">Je crois que c'est bien raison, qu'un Prince tire de son peuple la mère goutte: mais après la vendange foulée, les pressurer, comme pour en faire de la dépense et demi-vin,</reg></seg> <seg xml:id="copiedvne00unse_s30"><orig>c'eſt vne choſe mal ſeante à vn<lb/>Prince, qui doit auoir cõpaſſion de ſes ſuiets,<lb/>&amp; ne peut telle inhumanité eſtre exercee, que<lb/>par la cruauté des eſtrangers.</orig><reg resp="#relecture-claude">c'est une chose malséante à un Prince, qui doit avoir compassion de ses sujets, et ne peut telle inhumanité être exercée, que par la cruauté des étrangers.</reg></seg> <seg xml:id="copiedvne00unse_s31"><orig>L'autre poinct<lb/>qu'ils alleguent, eſt, que quelques grandes &amp;<lb/>inuſitees exactions que lon ait fait ſur le peu¬<lb/>ple ces dernieres annees (tellement qu'vn ſeul<lb/>an monte plus que ſix ſous les autres Rois)<lb/>toutefois que lon ne ſait que deuiẽt tant d'ar¬<lb/>gent,</orig><reg resp="#relecture-claude">L'autre point qu'ils allèguent, est, que quelques grandes et inusitées exactions que l'on ait faites sur le peuple ces dernières années (tellement qu'un seul an monte plus que six sous les autres Rois) toutefois que l'on ne sait que devient tant d'argent,</reg></seg> <seg xml:id="copiedvne00unse_s32"><orig>n'eſtans les debtes du Roy payees que<lb/>de paroles &amp; promeſſes: &amp; neantmoins on<lb/>voit les prodigalitez, deſpenſes &amp; effuſions<lb/>en choſes ſuperflues &amp; inutiles,</orig><reg cert="high">n'étant les dettes du Roi payées que de paroles et promesses: et néanmoins on voit les prodigalités, dépenses et effusions en choses superflues et inutiles,</reg></seg> <seg xml:id="copiedvne00unse_s33"><orig>plus deſmeſu¬<lb/>rees &amp; exceſſiues qu'elles ne furent onques:</orig><reg cert="low">plus démesurées et excessives qu'elles ne furent onques:</reg></seg><seg xml:id="copiedvne00unse_s34"><orig><lb/>Comme en ce peſtifere &amp; malheureux voya¬<lb/>ge de Bayonne, qui eſpuiſa le reſte des finan¬<lb/>ces du Roy: en ces nouueaux baſtimens des<lb/>tuilleries, qui eſt vn vray gouffre &amp; abyſme<pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/copiedvne00unse$10/canvas"/><lb/>de la ſubſtance du poure peuple,</orig><reg resp="#relecture-claude">Comme en ce pestifère et malheureux voyage de Bayonne, qui épuisa le reste des finances du Roi: en ces nouveaux bâtiments des tuileries, qui est un vrai gouffre et abîme de la substance du pauvre peuple,</reg></seg> <seg xml:id="copiedvne00unse_s35"><orig>au lieu que<lb/>tant de belles, riches &amp; ſomptueuſes maiſons<lb/>du Roy ſe ruinent, &amp; võt en decadẽce par fau¬<lb/>te d'eſtre entretenues.</orig><reg cert="high">au lieu que tant de belles, riches et somptueuses maisons du Roi se ruinent, et vont en décadence par faute d'être entretenues.</reg></seg> <seg xml:id="copiedvne00unse_s36"><orig>Il y a vne autre plainte,<lb/>touchant la nourriture du Roy, auquel ils di¬<lb/>ſent qu'en ſon bas aage on ne deuoit ordon¬<lb/>ner que Gouuerneurs de ſaincte, vertueuſe &amp;<lb/>graue conuerſation,</orig><reg cert="low">Il y a une autre plainte, touchant la nourriture du Roi, auquel ils disent qu'en son bas âge on ne devait ordonner que Gouverneurs de sainte, vertueuse et grave conversation,</reg></seg> <seg xml:id="copiedvne00unse_s37"><orig>pour luy ſeruir de bon e¬<lb/>xemple, eſtant l'inſtitution d'vn ieune Prince<lb/>de ſi haute &amp; grande importãce, comme cha¬<lb/>cun ſait:</orig><reg cert="high">pour lui servir de bon exemple, étant l'institution d'un jeune Prince de si haute et grande importance, comme chacun sait:</reg></seg> <seg xml:id="copiedvne00unse_s38"><orig>Et qu'au contraire on n'a mis pres de<lb/>ſa perſonne que gens diſſolus, voluptueux, re¬<lb/>nieurs de Dieu, blaſphemateurs, &amp; abandon¬<lb/>nez à tous vices, dont la ieuneſſe d'vn Prince<lb/>s'abreuue trop aiſément, comme on en voit<lb/>aſſez d'exemples &amp; teſmoignages aux hiſtoi¬<lb/>res anciennes.</orig><reg resp="#relecture-claude">Et qu'au contraire on n'a mis près de sa personne que gens dissolus, voluptueux, renieurs de Dieu, blasphémateurs, et abandonnés à tous vices, dont la jeunesse d'un Prince s'abreuve trop aisément, comme on en voit assez d'exemples et témoignages aux histoires anciennes.</reg></seg> <seg xml:id="copiedvne00unse_s39"><orig>D'autre coſté, ils ſe plaignent<lb/>grandement de ce que depuis la pacification<lb/>des troubles, combien qu'il fuſt porté par l'E¬<lb/>dict, que tous ſeroyent egalement &amp; indiffe¬<lb/>remment tenus pour bons &amp; loyaux ſuiets du<lb/>Roy,</orig><reg resp="#relecture-claude">D'autre côté, ils se plaignent grandement de ce que depuis la pacification des troubles, combien qu'il fût porté par l'Édit, que tous seraient également et indifféremment tenus pour bons et loyaux sujets du Roi,</reg></seg> <seg xml:id="copiedvne00unse_s40"><orig>&amp; par conſequent receus &amp; admis aux<lb/>honneurs, eſtats, magiſtrats &amp; dignitez de ce<lb/>royaume: toutefois ceux de leur Religion, &amp;<lb/>meſmes les plus grãs ſeigneurs,</orig><reg cert="high">et par conséquent reçus et admis aux honneurs, états, magistrats et dignités de ce royaume: toutefois ceux de leur Religion, et mêmes les plus grands seigneurs,</reg></seg> <seg xml:id="copiedvne00unse_s41"><orig>auoyent touſ¬<lb/>iours eſté reculez &amp; desfauoriſez de la Cour,<lb/>ſans aucun maniemẽt d'affaires: &amp; au contrai¬<pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/copiedvne00unse$11/canvas"/><lb/>re, les plus aſpres &amp; coniurez ennemis de leur<lb/>Religion,</orig><reg resp="#relecture-claude">avaient toujours été reculés et défavorisés de la Cour, sans aucun maniement d'affaires: et au contraire, les plus âpres et conjurés ennemis de leur Religion,</reg></seg> <seg xml:id="copiedvne00unse_s42"><orig>auancez &amp; eſleuez aux charges &amp;<lb/>gouuernemens.</orig><reg resp="#relecture-claude">avancés et élevés aux charges et gouvernements.</reg></seg> <seg xml:id="copiedvne00unse_s43"><orig>Choſe qui ne pouuoit long<lb/>temps durer, ſans nourrir au cœur des ſuiets<lb/>vne emulatiõ &amp; ialouſie treſpernicieuſe, quãd<lb/>vne partie eſt ſeule fauoriſee, &amp; l'autre reiet¬<lb/>tee &amp; tenue en meſpris &amp; deſdain.</orig><reg resp="#relecture-claude">Chose qui ne pouvait longtemps durer, sans nourrir au cœur des sujets une émulation et jalousie très pernicieuse, quand une partie est seule favorisée, et l'autre rejetée et tenue en mépris et dédain.</reg></seg> <seg xml:id="copiedvne00unse_s44"><orig>Et à ce pro¬<lb/>pos parlent de certains perſonnages, qui ont<lb/>eſté faits de n'agueres Cheualiers de l'ordre,<lb/>non ſeulement ſans auoir iamais deſgainé l'eſ¬<lb/>pee,</orig><reg resp="#relecture-claude">Et à ce propos parlent de certains personnages, qui ont été faits de naguères Chevaliers de l'ordre, non seulement sans avoir jamais dégainé l'épée,</reg></seg> <seg xml:id="copiedvne00unse_s45"><orig>mais auſſi ſans tenir aucune marque de<lb/>Nobleſſe: &amp; en ce nombre ils notent ſpeciale¬<lb/>ment vn Monſieur Paſquier, du pays de Dau¬<lb/>phiné, lequel tout notoirement a eſté clerc du<lb/>greffe au Parlement de Grenoble,</orig><reg cert="low">mais aussi sans tenir aucune marque de Noblesse: et en ce nombre ils notent spécialement un Monsieur Pasquier, du pays de Dauphiné, lequel tout notoirement a été clerc du greffe au Parlement de Grenoble,</reg></seg> <seg xml:id="copiedvne00unse_s46"><orig>&amp; n'a ia¬<lb/>mais eu autre moyen de ſe recommander, ſi¬<lb/>non le bruit qu'il a d'eſtre ennemi mortel des<lb/>Huguenots.</orig><reg cert="high">et n'a jamais eu autre moyen de se recommander, sinon le bruit qu'il a d'être ennemi mortel des Huguenots.</reg></seg> <seg xml:id="copiedvne00unse_s47"><orig>Ici n'eſt oublié l'auancement ſou¬<lb/>dain &amp; quaſi prodigieux de celuy qui ſe nom¬<lb/>me maintenant Monſieur le Comte de Rets,<lb/>lequel chacun ſait eſtre fils d'vn Antonio Gõ¬<lb/>di,</orig><reg resp="#relecture-claude">Ici n'est oublié l'avancement soudain et quasi prodigieux de celui qui se nomme maintenant Monsieur le Comte de Retz, lequel chacun sait être fils d'un Antonio Gondi,</reg></seg> <seg xml:id="copiedvne00unse_s48"><orig>banquier Italien, qui ſe percha premiere¬<lb/>ment à Lyon, où il fit banqueroutte deux ou<lb/>trois fois, &amp; laiſſa ſondict fils Alberto Gondi,<lb/>qui a eſté ſi grandement fauoriſé depuis les<lb/>ſept ou huict ans derniers,</orig><reg resp="#relecture-claude">banquier Italien, qui se percha premièrement à Lyon, où il fit banqueroute deux ou trois fois, et laissa sondit fils Alberto Gondi, qui a été si grandement favorisé depuis les sept ou huit ans derniers,</reg></seg> <seg xml:id="copiedvne00unse_s49"><orig>que lon l'a fait ſieur<lb/>du Peron, Cheualier de l'ordre, premier Gen¬<pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/copiedvne00unse$12/canvas"/><lb/>tilhomme de la chambre du Roy, Comte de<lb/>Rets, &amp; ſeigneur de plus de ſoixante mil li¬<lb/>ures de rente.</orig><reg resp="#relecture-claude">que l'on l'a fait sieur du Perron, Chevalier de l'ordre, premier Gentilhomme de la chambre du Roi, Comte de Retz, et seigneur de plus de soixante mille livres de rente.</reg></seg> <seg xml:id="copiedvne00unse_s50"><orig>Lon ſe plaint d'autrepart de tant<lb/>de grans &amp; premiers eſtats du royaume bail¬<lb/>lez à Monſieur de Guiſe, aagé ſeulement de<lb/>treize ou quatorze ans, au lieu que lon ne bail¬<lb/>leroit vn petit eſtat de iuge ſous l'orme,</orig><reg resp="#relecture-claude">L'on se plaint d'autre part de tant de grands et premiers états du royaume baillés à Monsieur de Guise, âgé seulement de treize ou quatorze ans, au lieu que l'on ne baillerait un petit état de juge sous l'orme,</reg></seg> <seg xml:id="copiedvne00unse_s51"><orig>à vn<lb/>qui n'euſt paſſé pour le moins vingt &amp; cinq<lb/>ans: &amp; toutefois que cela fut fait incontinent<lb/>apres la mort de feu Monſieur de Guiſe ſon<lb/>pere. qui fut vn argument bien apparent du<lb/>deſſein que lon faiſoit deſlors de venger ſa<lb/>mort,</orig><reg resp="#relecture-claude">à un qui n'eût passé pour le moins vingt-et-cinq ans: et toutefois que cela fut fait incontinent après la mort de feu Monsieur de Guise son père. qui fut un argument bien apparent du dessein que l'on faisait dès lors de venger sa mort,</reg></seg> <seg xml:id="copiedvne00unse_s52"><orig>ſur ceux qui parauenture n'en ſont au¬<lb/>cunement coulpables: comme auſſi ce que<lb/>lon fit ſoudainement apres la pacification, de<lb/>deſmanteler ignominieuſement tant de bel¬<lb/>les &amp; anciẽnes villes,</orig><reg resp="#relecture-claude">sur ceux qui par aventure n'en sont aucunement coupables: comme aussi ce que l'on fit soudainement après la pacification, de démanteler ignominieusement tant de belles et anciennes villes,</reg></seg> <seg xml:id="copiedvne00unse_s53"><orig>pour marque perpetuel¬<lb/>le aux habitans, de rebellion &amp; deſloyauté en¬<lb/>uers leur Prince: comme ſi c'eſtoyent choſes<lb/>qui ſe peuſſent accorder, qu'on declare par e¬<lb/>dict,</orig><reg resp="#relecture-claude">pour marque perpétuelle aux habitants, de rébellion et déloyauté envers leur Prince: comme si c'étaient choses qui se pussent accorder, qu'on déclare par édit,</reg></seg> <seg xml:id="copiedvne00unse_s54"><orig>comme il fut fait, que le Roy auouoit ce<lb/>qui auoit eſté fait par ceux de la Religion,<lb/>cõme fait de bon zele, &amp; pour ſon ſeruice, &amp;<lb/>neantmoins marquer les villes qu'ils auoyent<lb/>tenues,</orig><reg cert="low">comme il fut fait, que le Roi avouait ce qui avait été fait par ceux de la Religion, comme fait de bon zèle, et pour son service, et néanmoins marquer les villes qu'ils avaient tenues,</reg></seg> <seg xml:id="copiedvne00unse_s55"><orig>d'vne tache de trahiſon &amp; deſloyauté.</orig><reg cert="high">d'une tache de trahison et déloyauté.</reg></seg><seg xml:id="copiedvne00unse_s56"><orig><lb/>Il me ſouuient qu'il fut auſſi parlé des hoſtili¬<lb/>tez, oppreſſions &amp; cruautez commiſes par les<fw type="quiremarks"><lb/>B.j.</fw><pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/copiedvne00unse$13/canvas"/><lb/>Eſpagnols contre les ſuiets du Roy enuoyez<lb/>par ſa Maieſté en l'Iſle de la Floride,</orig><reg cert="low">Il me souvient qu'il fut aussi parlé des hostilités, oppressions et cruautés commises par les Espagnols contre les sujets du Roi envoyés par sa Majesté en l'Île de la Floride,</reg></seg> <seg xml:id="copiedvne00unse_s57"><orig>dont il n'a<lb/>eſté fait aucune pourſuite, plainte ne remon¬<lb/>ſtrance, au grand opprobre &amp; deshonneur de<lb/>la nation Françoiſe.</orig><reg resp="#relecture-claude">dont il n'a été fait aucune poursuite, plainte ne remontrance, au grand opprobre et déshonneur de la nation Française.</reg></seg> <seg xml:id="copiedvne00unse_s58"><orig>Ils n'oublient dauantage<lb/>le Mariage de Monſieur de Nemours, fait non<lb/>ſeulemẽt contre tout droict diuin &amp; humain,<lb/>mais auſſi contre l'autorité, arreſt &amp; delibera¬<lb/>tion des plus ſouuerains Parlemens de ce roy¬<lb/>aume.</orig><reg cert="low">Ils n'oublient davantage le Mariage de Monsieur de Nemours, fait non seulement contre tout droit divin et humain, mais aussi contre l'autorité, arrêt et délibération des plus souverains Parlements de ce royaume.</reg></seg> <seg xml:id="copiedvne00unse_s59"><orig>Voila quant à leurs plaintes touchant<lb/>les affaires d'Eſtat.</orig><reg cert="high">Voilà quant à leurs plaintes touchant les affaires d'État.</reg></seg> <seg xml:id="copiedvne00unse_s60"><orig>Pour auſquelles remedier,<lb/>Monſieur le Prince de Condé a preſenté Re¬<lb/>queſte, dont ie vous enuoye copie auec la pre¬<lb/>ſente, tendante aux fins d'aſſembler les trois<lb/>Eſtats, &amp; par l'aduis d'iceux eſtablir vn nou¬<lb/>ueau &amp; plus reformé gouuernement qu'il n'a<lb/>encore eſté de ce regne.</orig><reg cert="low">Pour auxquelles remédier, Monsieur le Prince de Condé a présenté Requête, dont je vous envoie copie avec la présente, tendante aux fins d'assembler les trois États, et par l'avis d'iceux établir un nouveau et plus réformé gouvernement qu'il n'a encore été de ce règne.</reg></seg> <seg xml:id="copiedvne00unse_s61"><orig>Quant au faict de leur<lb/>Religion, i'enten qu'ils ne ſe plaignẽt pas ſeu¬<lb/>lemẽt de la ſuſdicte entrepriſe faite auec Meſ¬<lb/>ſieurs de Guiſe en ce voyage de Picardie,</orig><reg resp="#relecture-claude">Quant au fait de leur Religion, j'entends qu'ils ne se plaignent pas seulement de la susdite entreprise faite avec Messieurs de Guise en ce voyage de Picardie,</reg></seg> <seg xml:id="copiedvne00unse_s62"><orig>pour<lb/>les exterminer tous, mais auſſi de l'Edict de<lb/>pacification, qu'ils diſent auoir eſté tellement<lb/>raccourci par celuy de Rouſſillon, par la de¬<lb/>fenſe de preſcher à deux lieuës de la Cour,</orig><reg cert="high">pour les exterminer tous, mais aussi de l'Édit de pacification, qu'ils disent avoir été tellement raccourci par celui de Roussillon, par la défense de prêcher à deux lieues de la Cour,</reg></seg> <seg xml:id="copiedvne00unse_s63"><orig>par<lb/>l'interdiction de leurs eſcholes, &amp; autres ſem¬<lb/>blables reſtrictions, modifications, &amp; limita¬<lb/>tions dudict Edict, qu'il n'eſt maintenant non<pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/copiedvne00unse$14/canvas"/><lb/>plus de miſe qu'vn teſton roigné.</orig><reg resp="#relecture-claude">par l'interdiction de leurs écoles, et autres semblables restrictions, modifications, et limitations dudit Édit, qu'il n'est maintenant non plus de mise qu'un teston rogné.</reg></seg> <seg xml:id="copiedvne00unse_s64"><orig>Et à la verité<lb/>ces grans Iours de Poictiers, &amp; les recerches<lb/>que lon faiſoit ſi curieuſement des Gentils¬<lb/>hommes qui auoyent ouy le preſche ailleurs<lb/>qu'en leurs bailliages, ne pouuoyent ſeruir<lb/>qu'à les irriter.</orig><reg cert="low">Et à la vérité ces grands Jours de Poitiers, et les recherches que l'on faisait si curieusement des Gentilshommes qui avaient ouï le prêche ailleurs qu'en leurs bailliages, ne pouvaient servir qu'à les irriter.</reg></seg> <seg xml:id="copiedvne00unse_s65"><orig>Mais ſur tout ils ſe plaignent<lb/>des violences &amp; cruautez commiſes notoire¬<lb/>ment cõtre ceux de leur Religion, en pluſieurs<lb/>Gouuernemens de ce royaume,</orig><reg cert="low">Mais surtout ils se plaignent des violences et cruautés commises notoirement contre ceux de leur Religion, en plusieurs Gouvernements de ce royaume,</reg></seg> <seg xml:id="copiedvne00unse_s66"><orig>ſans que ia¬<lb/>mais ils en ayent peu auoir iuſtice, &amp; notam¬<lb/>ment au pays de Guienne par Monſieur de<lb/>Montluc, en celuy de Prouence par Meſſieurs<lb/>de Carces,</orig><reg resp="#relecture-claude">sans que jamais ils en aient pu avoir justice, et notamment au pays de Guyenne par Monsieur de Montluc, en celui de Provence par Messieurs de Carcès,</reg></seg> <seg xml:id="copiedvne00unse_s67"><orig>Sommeriue, &amp; autres: &amp; en celuy<lb/>de Langdoc par Monſieur d'Anuille: en An¬<lb/>iou &amp; Touraine par Monſieur de Chauigni,<lb/>Richelieu, &amp; Rembouillet Eueſque du Mans:<lb/>en la ville de Lyon par Monſieur de Loſſes,</orig><reg resp="#relecture-claude">Sommerive, et autres: et en celui de Languedoc par Monsieur d'Anville: en Anjou et Touraine par Monsieur de Chavigny, Richelieu, et Rambouillet Évêque du Mans: en la ville de Lyon par Monsieur de Losses,</reg></seg> <seg xml:id="copiedvne00unse_s68"><orig>&amp;<lb/>conſecutiuement par Monſieur le Preſident<lb/>de Birague, à preſent encores Gouuerneur en<lb/>ladicte ville: en laquelle certainement il s'eſt<lb/>fait des iniuſtices ſi manifeſtes,</orig><reg resp="#relecture-claude">et consécutivement par Monsieur le Président de Birague, à présent encore Gouverneur en ladite ville: en laquelle certainement il s'est fait des injustices si manifestes,</reg></seg> <seg xml:id="copiedvne00unse_s69"><orig>que Monſieur<lb/>de Longueil (comme aucuns de ſes amis nous<lb/>ont recité) s'eſt eſmerueillé de la patience que<lb/>ceux de la nouuelle Religion ont euë ſi lon¬<lb/>guement,</orig><reg cert="high">que Monsieur de Longueil (comme aucuns de ses amis nous ont récité) s'est émerveillé de la patience que ceux de la nouvelle Religion ont eue si longuement,</reg></seg> <seg xml:id="copiedvne00unse_s70"><orig>&amp; ne faut point que lon excuſe tel¬<lb/>les violences ſous pretexte de vouloir abolir<lb/>leur Religion.</orig><reg cert="high">et ne faut point que l'on excuse telles violences sous prétexte de vouloir abolir leur Religion.</reg></seg> <seg xml:id="copiedvne00unse_s71"><orig>Car les rançonnemens faits ſur<fw type="quiremarks"><lb/>B.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/copiedvne00unse$15/canvas"/><lb/>les particuliers, les violemens de filles &amp; de<lb/>femmes, les meurtres ordinaires perpetrez à<lb/>l'endroit de tant de Gentilshommes, n'eſtoit<lb/>pas le moyen propre à cõuertir les heretiques:</orig><reg resp="#relecture-claude">Car les rançonnements faits sur les particuliers, les violements de filles et de femmes, les meurtres ordinaires perpétrés à l'endroit de tant de Gentilshommes, n'était pas le moyen propre à convertir les hérétiques:</reg></seg><seg xml:id="copiedvne00unse_s72"><orig><lb/>Et n'y auoit celuy d'entre nous, qui ne viſt &amp;<lb/>ne prediſt de longue main, que telles inſolen¬<lb/>ces conuertiroyent à la fin la patience en fu¬<lb/>reur, &amp; ſeroyent cauſe de ces nouuelles tem¬<lb/>peſtes que nous voyons eſtre maintenant ad¬<lb/>uenues,</orig><reg cert="low">Et n'y avait celui d'entre nous, qui ne vît et ne prédît de longue main, que telles insolences convertiraient à la fin la patience en fureur, et seraient cause de ces nouvelles tempêtes que nous voyons être maintenant advenues,</reg></seg> <seg xml:id="copiedvne00unse_s73"><orig>nous menaçans ouuertement de l'en¬<lb/>tiere ruine &amp; ſubuerſion de ceſt Eſtat, ſi Dieu<lb/>par ſa pitié ne nous donne ſoudainemẽt quel¬<lb/>que moyen de les appaiſer.</orig><reg cert="low">nous menaçant ouvertement de l'entière ruine et subversion de cet État, si Dieu par sa pitié ne nous donne soudainement quelque moyen de les apaiser.</reg></seg> <seg xml:id="copiedvne00unse_s74"><orig>Et pour vous en<lb/>declarer l'opinion de pluſieurs de pardeça, puis<lb/>que le Roy auoit pris les Huguenots en ſa ſau¬<lb/>uegarde par l'Edict de pacification, la raiſon,<lb/>le droict &amp; l'equité requeroyent qu'on leur<lb/>fiſt iuſtice de tãt d'outrages &amp; violences qu'ils<lb/>ont endurees depuis quatre ans:</orig><reg resp="#relecture-claude">Et pour vous en déclarer l'opinion de plusieurs de par-deçà, puisque le Roi avait pris les Huguenots en sa sauvegarde par l'Édit de pacification, la raison, le droit et l'équité requéraient qu'on leur fît justice de tant d'outrages et violences qu'ils ont endurées depuis quatre ans:</reg></seg> <seg xml:id="copiedvne00unse_s75"><orig>Et n'eſtoit ia<lb/>beſoin que Meſſieurs de Guiſe ayans fait vn<lb/>tel accord de reconciliation en l'aſſemblee de<lb/>Moulins, vinſſent tant de fois importuner ſa<lb/>Maieſté d'auoir vengeance de la mort de leur<lb/>frere,</orig><reg resp="#relecture-claude">Et n'était jà besoin que Messieurs de Guise ayant fait un tel accord de réconciliation en l'assemblée de Moulins, vinssent tant de fois importuner sa Majesté d'avoir vengeance de la mort de leur frère,</reg></seg> <seg xml:id="copiedvne00unse_s76"><orig>veu que le tourment &amp; deſmembremẽt<lb/>de Poltrot eſtoit ſuffiſant pour les contenter:<lb/>&amp; crains que l'inſtance qu'ils en ont touſiours<lb/>faite, &amp; renouuellee depuis n'agueres,</orig><reg resp="#relecture-claude">vu que le tourment et démembrement de Poltrot était suffisant pour les contenter: et crains que l'instance qu'ils en ont toujours faite, et renouvelée depuis naguères,</reg></seg> <seg xml:id="copiedvne00unse_s77"><orig>ne ſer¬<pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/copiedvne00unse$16/canvas"/><lb/>ue que de remettre ce royaume en plus grand<lb/>trouble &amp; confuſion qu'il ne fut onques: dont<lb/>Dieu par ſa bonté nous vueille preſeruer.</orig><reg cert="low">ne serve que de remettre ce royaume en plus grand trouble et confusion qu'il ne fut onques: dont Dieu par sa bonté nous veuille préserver.</reg></seg> <seg xml:id="copiedvne00unse_s78"><orig>Et à<lb/>tant, Monſieur, ie feray fin, attendant meilleu¬<lb/>res nouuelles pour vous eſcrire, me recom¬<lb/>mandant bien humblement à vos bonnes gra¬<lb/>ces, &amp; priant Dieu vous donner treſlongue &amp;<lb/>heureuſe vie.</orig><reg cert="low">Et à tant, Monsieur, je ferai fin, attendant meilleures nouvelles pour vous écrire, me recommandant bien humblement à vos bonnes grâces, et priant Dieu vous donner très longue et heureuse vie.</reg></seg> <seg xml:id="copiedvne00unse_s79"><orig>De Paris, ce cinquieme d'Octo¬<lb/>bre, mil cinq cens ſoixante ſept.</orig><reg resp="#relecture-claude">De Paris, ce cinquième d'Octobre, mil cinq cent soixante-sept.</reg></seg></p>
+        <signed>
+          <seg xml:id="copiedvne00unse_s80">
+            <orig><lb/>Voſtre plus humble &amp; obeiſſant<lb/>ſeruiteur, I. D. L.</orig>
+            <reg cert="high">Votre plus humble et obéissant serviteur, I. D. L.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/copiedvne00unse$17/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/copiedvne00unse$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/copiedvne00unse$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/copiedvne00unse$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/copiedvne00unse$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/copiedvne00unse$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/copiedvne00unse%2Fcopiedvne00unse_jp2.zip%2Fcopiedvne00unse_jp2%2Fcopiedvne00unse_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/copiedvne00unse$23/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

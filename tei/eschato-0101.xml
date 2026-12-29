@@ -1,0 +1,2121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sonnets contre la Ligue : du mois de feurier 1594.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="46">46 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0101</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Sonnets contre la Ligue : du mois de feurier 1594.</title>
+          <date when="1594">1594</date>
+          <extent>[2], 18 p. ;17 cm.</extent>
+          <idno type="OCLC">4822875</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1594son</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">sonnetscontrelal00unse</idno>
+                <idno type="ARK">ark:/13960/t60630c12</idno>
+                <ref target="https://archive.org/details/sonnetscontrelal00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/sonnetscontrelal00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0101</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$3/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>ABICH</stamp>
+        </note>
+        <note type="handwritten"><lb/>par un Nivernais et adreſsé au duc<lb/>d. Nevers.</note>
+        <note type="handwritten"><lb/>10 Lee.</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$8/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$9/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$10/canvas"/>
+          <ab>
+            <seg xml:id="sonnetscontrelal00unse_s1">
+              <orig><lb/>SONNETS</orig>
+              <reg cert="high">SONNETS</reg>
+            </seg>
+            <seg xml:id="sonnetscontrelal00unse_s2">
+              <orig><lb/>Contre la Ligue,</orig>
+              <reg cert="high">Contre la Ligue,</reg>
+            </seg>
+            <seg xml:id="sonnetscontrelal00unse_s3">
+              <orig><lb/>du</orig>
+              <reg cert="high">du</reg>
+            </seg>
+            <seg xml:id="sonnetscontrelal00unse_s4">
+              <orig><lb/>Mois de Feurier</orig>
+              <reg cert="high">Mois de Février</reg>
+            </seg>
+            <seg xml:id="sonnetscontrelal00unse_s5">
+              <orig><lb/>1594.</orig>
+              <reg cert="high">1594.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>4.</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <note type="handwritten"><lb/>S.</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$11/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1594son</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s6">
+            <orig><lb/>A M. A. A.</orig>
+            <reg cert="high">À M. A. A.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="sonnetscontrelal00unse_s7"><orig><lb/><hi rend="drop-capital">M</hi>ONSIEVR, Ie vous enuoye ce peu de vers, pour<lb/>vous teſmoigner que ie ne ſuis non plus de la li¬<lb/>gue maintenant, que quãd nous la deteſtions enſem¬<lb/>ble à Paris en l'annee quatre vingts neuf.</orig><reg resp="#relecture-claude">MONSIEUR, Je vous envoie ce peu de vers, pour vous témoigner que je ne suis non plus de la ligue maintenant, que quand nous la détestions ensemble à Paris en l'année quatre-vingt-neuf.</reg></seg> <seg xml:id="sonnetscontrelal00unse_s8"><orig>L'indignation<lb/>que i'ay conceüe d'vne nouuelle felonnie que ceſte fa¬<lb/>ction toute mutilee oſoit encor tramer en ce païs de<lb/>Nyuernois ces iours derniers paſſez, me les a fait eſ¬<lb/>clorre promptemẽt.</orig><reg resp="#relecture-claude">L'indignation que j'ai conçue d'une nouvelle félonnie que cette faction toute mutilée osait encor tramer en ce pays de Nivernais ces jours derniers passés, me les a fait éclore promptement.</reg></seg> <seg xml:id="sonnetscontrelal00unse_s9"><orig>S'ils ne ſont des mieux polis, vous<lb/>ſçauez que ce n'eſt pas ma profeſſion: auſſi ne les ay-ie<lb/>faits que pour paſſer autant de temps, &amp; me deſchar¬<lb/>ger le cœur d'autant,</orig><reg cert="low">S'ils ne sont des mieux polis, vous savez que ce n'est pas ma profession: aussi ne les ai-je faits que pour passer autant de temps, et me décharger le cœur d'autant,</reg></seg> <seg xml:id="sonnetscontrelal00unse_s10"><orig>en donnant occaſion à ceux qui<lb/>font eſtat ordinaire de la poëſie de l'emploier en ce ſu¬<lb/>jet comme la plus neceſſaire qui ſoit en ce temps.</orig><reg resp="#relecture-claude">en donnant occasion à ceux qui font état ordinaire de la poésie de l'employer en ce sujet comme la plus nécessaire qui soit en ce temps.</reg></seg> <seg xml:id="sonnetscontrelal00unse_s11"><orig>De<lb/>Neuers ce 20.</orig><reg resp="#relecture-claude">De Nevers ce 20.</reg></seg> <seg xml:id="sonnetscontrelal00unse_s12"><orig>Feurier 1594.</orig><reg cert="high">Février 1594.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$12/canvas"/>
+        <note type="handwritten"><lb/>54-2356</note>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s13">
+            <orig><lb/>1</orig>
+            <reg cert="high">1</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s14">
+              <orig><lb/><hi rend="drop-capital">A</hi>PPREN, peuple, que c'eſt que la Sain¬<lb/>ct'-vnion,</orig>
+              <reg resp="#relecture-claude">APPRENDS, peuple, que c'est que la Saint'-union,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s15">
+              <orig><lb/>C'eſt vn ſchiſme orgueilleux, &amp; nouuelle hereſie</orig>
+              <reg cert="high">C'est un schisme orgueilleux, et nouvelle hérésie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s16">
+              <orig><lb/>De faire teſte aux Rois, c'eſt vne hypocriſie</orig>
+              <reg cert="high">De faire tête aux Rois, c'est une hypocrisie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s17">
+              <orig><lb/>Fraiſch'-eſcloſe d'enfer par la rebellion.</orig>
+              <reg resp="#relecture-claude">Fraîch'-éclose d'enfer par la rébellion.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s18">
+              <orig><lb/>C'eſt vn zele brutal, vne acre opinion,</orig>
+              <reg cert="high">C'est un zèle brutal, une acre opinion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s19">
+              <orig><lb/>Vne lepre en l'eſprit, c'eſt pour la barbarie</orig>
+              <reg resp="#relecture-claude">Une lèpre en l'esprit, c'est pour la barbarie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s20">
+              <orig><lb/>Des tygres eſtrangers ſacmenter ſa patrie,</orig>
+              <reg cert="low">Des tigres étrangers sacmenter sa patrie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s21">
+              <orig><lb/>Et la ſacrifier à leur ambition.</orig>
+              <reg cert="high">Et la sacrifier à leur ambition.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s22">
+              <orig><lb/>Leur immoler ſon Roy, branqueter és priſons</orig>
+              <reg cert="high">Leur immoler son Roi, branqueter ès prisons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s23">
+              <orig><lb/>Les ſouu'rains magiſtrats, voler les grãd's mai¬<lb/>ſons,</orig>
+              <reg resp="#relecture-claude">Les souv'rains magistrats, voler les grand's maisons,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s24">
+              <orig><lb/>Meurtrir Paris de faim, butiner les reliques,</orig>
+              <reg cert="high">Meurtrir Paris de faim, butiner les reliques,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s25">
+              <orig><lb/>Nõmer le diable Dieu, &amp; les complots Eſtats,</orig>
+              <reg cert="high">Nommer le diable Dieu, et les complots États,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s26">
+              <orig><lb/>Les tyrans Protecteurs, pour ſemer des appas,</orig>
+              <reg cert="high">Les tyrans Protecteurs, pour semer des appas,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s27">
+              <orig><lb/>Sont-ce pas des fureurs vrayment diaboliques?</orig>
+              <reg cert="high">Sont-ce pas des fureurs vraiment diaboliques?</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A ij</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$13/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s28">
+            <orig><lb/>2</orig>
+            <reg cert="high">2</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s29">
+              <orig><lb/>On a beau trompeter, &amp; tempeſter, &amp; bruire</orig>
+              <reg cert="low">On a beau trompeter, et tempêter, et bruire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s30">
+              <orig><lb/>Que la guerre ſe faict pour la religion,</orig>
+              <reg cert="high">Que la guerre se fait pour la religion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s31">
+              <orig><lb/>Ce n'eſt qu'vn attentat &amp; coniuration</orig>
+              <reg cert="high">Ce n'est qu'un attentat et conjuration</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s32">
+              <orig><lb/>D'apoſtats infectez de dons, d'orgueil, &amp; d'ire.</orig>
+              <reg cert="low">D'apostats infectés de dons, d'orgueil, et d'ire.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s33">
+              <orig><lb/>Ce n'eſt qu'vne poiſon opportune à ſeduire,</orig>
+              <reg cert="high">Ce n'est qu'une poison opportune à séduire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s34">
+              <orig><lb/>Vn faux catholicon plein de deception,</orig>
+              <reg cert="high">Un faux catholicon plein de déception,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s35">
+              <orig><lb/>Vn atheiſme pur, &amp; pure inuention</orig>
+              <reg cert="high">Un athéisme pur, et pure invention</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s36">
+              <orig><lb/>De Satã, chef de ceux qui nous veulẽt deſtruire.</orig>
+              <reg cert="low">De Satan, chef de ceux qui nous veulent détruire.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s37">
+              <orig><lb/>Sacrileges caffars qui n'auez loy, ne foy,</orig>
+              <reg resp="#relecture-claude">Sacrilèges cafards qui n'avez loi, ne foi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s38">
+              <orig><lb/>Ames traiſtres à Dieu, à la France, &amp; au Roy,</orig>
+              <reg cert="high">Âmes traîtres à Dieu, à la France, et au Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s39">
+              <orig><lb/>Qui vendez &amp; le peuple, &amp; voſtre conſcience,</orig>
+              <reg cert="high">Qui vendez et le peuple, et votre conscience,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s40">
+              <orig><lb/>Scelerez boutefeux, ſuppoſts de l'Antechrit,</orig>
+              <reg resp="#relecture-claude">Scélérés boutefeux, suppôts de l'Antéchrist,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s41">
+              <orig><lb/>Qu'attendez vous en fin que l'horrible vengence</orig>
+              <reg resp="#relecture-claude">Qu'attendez vous enfin que l'horrible vengeance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s42">
+              <orig><lb/>Deüe aux eſprits bandez cõtre le Saint-eſprit?</orig>
+              <reg resp="#relecture-claude">Due aux esprits bandés contre le Saint-esprit?</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$14/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s43">
+            <orig><lb/>3</orig>
+            <reg cert="high">3</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s44">
+              <orig><lb/>Barbare faction, effroyable anarchie,</orig>
+              <reg cert="high">Barbare faction, effroyable anarchie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s45">
+              <orig><lb/>Fille de la Diſcorde, &amp; du Chaos confus,</orig>
+              <reg cert="high">Fille de la Discorde, et du Chaos confus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s46">
+              <orig><lb/>Monſtre infernal, armé de glaiues, &amp; de feus,</orig>
+              <reg resp="#relecture-claude">Monstre infernal, armé de glaives, et de feux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s47">
+              <orig><lb/>Et de ſerpens enflez de rogue felonnie,</orig>
+              <reg cert="high">Et de serpents enflés de rogue félonnie,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s48">
+              <orig><lb/>Par toy les grand's citez ſe perdent en furie,</orig>
+              <reg resp="#relecture-claude">Par toi les grand's cités se perdent en furie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s49">
+              <orig><lb/>Par toy les grands Eſtats ſont à terre abbatus,</orig>
+              <reg cert="high">Par toi les grands États sont à terre abattus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s50">
+              <orig><lb/>Par toy les Roys, les loix, les hõneurs, les vertus,</orig>
+              <reg cert="high">Par toi les Rois, les lois, les honneurs, les vertus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s51">
+              <orig><lb/>Par toy la liberté du peuple eſt aſſeruie:</orig>
+              <reg resp="#relecture-claude">Par toi la liberté du peuple est asservie:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s52">
+              <orig><lb/>Par toy le fol Frãcois abandonnant ſa guide</orig>
+              <reg cert="low">Par toi le fol Français abandonnant sa guide</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s53">
+              <orig><lb/>Se donne en proye aux loups, comme vn cheual<lb/>ſans bride,</orig>
+              <reg cert="high">Se donne en proie aux loups, comme un cheval sans bride,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s54">
+              <orig><lb/>Vne nef ſans patrõ, les troupeaux ſans paſteurs.</orig>
+              <reg cert="low">Une nef sans patron, les troupeaux sans pasteurs.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s55">
+              <orig><lb/>Mais pour mil' maux tu as, ainſi q̃ la vipere,</orig>
+              <reg resp="#relecture-claude">Mais pour mil' maux tu as, ainsi que la vipère,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s56">
+              <orig><lb/>Ce ſeul bien, que la dent de ta fiere colere</orig>
+              <reg cert="high">Ce seul bien, que la dent de ta fière colère</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s57">
+              <orig><lb/>Rõge à touſiours les flãcs de tes traitres aucteurs.</orig>
+              <reg resp="#relecture-claude">Ronge à toujours les flancs de tes traîtres auteurs.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$15/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s58">
+            <orig><lb/>4</orig>
+            <reg cert="high">4</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s59">
+              <orig><lb/>Si les aſtres n'eſtoyẽt entre eux au ciel d'accord,</orig>
+              <reg cert="high">Si les astres n'étaient entre eux au ciel d'accord,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s60">
+              <orig><lb/>S'ils alloient conſpirans du ſoleil la ruine,</orig>
+              <reg cert="high">S'ils allaient conspirant du soleil la ruine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s61">
+              <orig><lb/>Sans doute lon verroit du monde la machine</orig>
+              <reg cert="low">Sans doute l'on verrait du monde la machine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s62">
+              <orig><lb/>Grand'erre s'abyſmer par leur contraire effort.</orig>
+              <reg cert="high">Grand'erre s'abîmer par leur contraire effort.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s63">
+              <orig><lb/>Si les membres humains intentoiẽt vn diſcord</orig>
+              <reg resp="#relecture-claude">Si les membres humains intentaient un discord</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s64">
+              <orig><lb/>Contre leur chef, à qui ſeroit d'eux le plus digne:</orig>
+              <reg cert="high">Contre leur chef, à qui serait d'eux le plus digne:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s65">
+              <orig><lb/>Ou la maſſe du corps contre l'ame diuine,</orig>
+              <reg resp="#relecture-claude">Ou la masse du corps contre l'âme divine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s66">
+              <orig><lb/>Ils ne ſeroient plus rien qu'vn butin de la mort.</orig>
+              <reg cert="high">Ils ne seraient plus rien qu'un butin de la mort.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s67">
+              <orig><lb/>Quãd les ſujets auſſi s'armẽt cõtre leur Roy,</orig>
+              <reg cert="low">Quand les sujets aussi s'arment contre leur Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s68">
+              <orig><lb/>Lâs que deuiẽnent ils qu'vn chaos plein d'effroy,</orig>
+              <reg resp="#relecture-claude">Las que deviennent ils qu'un chaos plein d'effroi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s69">
+              <orig><lb/>Qu'vn tas de frenetics d'eux-meſmes homicides?</orig>
+              <reg resp="#relecture-claude">Qu'un tas de frénétics d'eux-mêmes homicides?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s70">
+              <orig><lb/>Helâs, ma chere Frãce, où ſont donc tes eſpris,</orig>
+              <reg resp="#relecture-claude">Hélas, ma chère France, où sont donc tes esprits,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s71">
+              <orig><lb/>D'auoir ainſi ton Roy naturel à meſpris,</orig>
+              <reg cert="high">D'avoir ainsi ton Roi naturel à mépris,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s72">
+              <orig><lb/>Pour folle idolatrer tes propres parricides?</orig>
+              <reg cert="high">Pour folle idolâtrer tes propres parricides?</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$16/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s73">
+            <orig><lb/>5</orig>
+            <reg cert="high">5</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s74">
+              <orig><lb/>Eſprits enſorcelez, qui allez ourdiſſant</orig>
+              <reg resp="#relecture-claude">Esprits ensorcelés, qui allez ourdissant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s75">
+              <orig><lb/>Vn autre eſtat en Frãce, vne autre republique,</orig>
+              <reg cert="high">Un autre état en France, une autre république,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s76">
+              <orig><lb/>Vn autre Roy pour chef, briſans la loy Salique,</orig>
+              <reg cert="high">Un autre Roi pour chef, brisant la loi Salique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s77">
+              <orig><lb/>Pour expoſer en proye vn ſceptre ſi puiſſant,</orig>
+              <reg cert="high">Pour exposer en proie un sceptre si puissant,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s78">
+              <orig><lb/>Cõme preſumeZ-vous, voſtre corps periſſant</orig>
+              <reg cert="high">Comme présumez-vous, votre corps périssant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s79">
+              <orig><lb/>Et volant en eſclats, ſoit par force, ou practique,</orig>
+              <reg cert="low">Et volant en éclats, soit par force, ou pratique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s80">
+              <orig><lb/>Que le bris general &amp; ruine publique</orig>
+              <reg cert="high">Que le bris général et ruine publique</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s81">
+              <orig><lb/>N'ira point en tombãt vos membres fracaſſant?</orig>
+              <reg resp="#relecture-claude">N'ira point en tombant vos membres fracassant?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s82">
+              <orig><lb/>Cuideriés vous tous ſeuls n'eſtre point cõſumez</orig>
+              <reg resp="#relecture-claude">Cuideriez vous tous seuls n'être point consumés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s83">
+              <orig><lb/>Par les feux tout bruſlãs que fols vous allumez?</orig>
+              <reg cert="low">Par les feux tout brûlants que fous vous allumez?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s84">
+              <orig><lb/>O Dieu quelle fureur de s'embraſer ſoy-meſme?</orig>
+              <reg cert="high">Ô Dieu quelle fureur de s'embraser soi-même?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s85">
+              <orig><lb/>Les tourbillons du ciel tempeſtent en cõmun,</orig>
+              <reg cert="high">Les tourbillons du ciel tempêtent en commun,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s86">
+              <orig><lb/>Le changement d'Eſtat tourne-vire vn chacun</orig>
+              <reg cert="high">Le changement d'État tourne-vire un chacun</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s87">
+              <orig><lb/>Nul ne ſe peut ſauuer de cet eſclandre extréme.</orig>
+              <reg resp="#relecture-claude">Nul ne se peut sauver de cet esclandre extrême.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$17/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s88">
+            <orig><lb/>6</orig>
+            <reg cert="high">6</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s89">
+              <orig><lb/>Si vous eſtiés Frãcois, vous mourriés mille fois</orig>
+              <reg cert="low">Si vous étiez Français, vous mourriez mille fois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s90">
+              <orig><lb/>Pluſtoſt que flechir vne, à l'Heſpagnole audace,</orig>
+              <reg resp="#relecture-claude">Plutôt que fléchir une, à l'Espagnole audace,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s91">
+              <orig><lb/>Vous ſuiuriez pas à pas la genereuſe trace</orig>
+              <reg cert="high">Vous suivriez pas à pas la généreuse trace</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s92">
+              <orig><lb/>De vos peres donteurs de ces Arragonnois.</orig>
+              <reg resp="#relecture-claude">De vos pères dompteurs de ces Aragonais.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s93">
+              <orig><lb/>Si vous ne trahiſſiés &amp; vous meſme, &amp; vos lois,</orig>
+              <reg resp="#relecture-claude">Si vous ne trahissiez et vous-même, et vos lois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s94">
+              <orig><lb/>Leurs plus fiers Rodomonts redouteroiẽt la face</orig>
+              <reg cert="high">Leurs plus fiers Rodomonts redouteraient la face</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s95">
+              <orig><lb/>Des moindres d'entre vous, &amp; vous quitt'roient<lb/>la place,</orig>
+              <reg resp="#relecture-claude">Des moindres d'entre vous, et vous quitt'raient la place,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s96">
+              <orig><lb/>N'emportãs q̃ l'effroy à leur peuple et leurs rois.</orig>
+              <reg cert="low">N'emportant que l'effroi à leur peuple et leurs rois.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s97">
+              <orig><lb/>Qui ne ſçait qu'ils ne ſont q̃ le ramas immonde</orig>
+              <reg cert="low">Qui ne sait qu'ils ne sont que le ramas immonde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s98">
+              <orig><lb/>Des Mores, Turcs &amp; Iuifs, et le chãcre du mõde,</orig>
+              <reg cert="low">Des Mores, Turcs et Juifs, et le chancre du monde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s99">
+              <orig><lb/>Couars, cruels, bouchers, carnaciers des Indois?</orig>
+              <reg resp="#relecture-claude">Couards, cruels, bouchers, carnassiers des Indois?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s100">
+              <orig><lb/>Allez baſtards Francois eſcrouelez d'eſprit,</orig>
+              <reg resp="#relecture-claude">Allez bâtards Français écrouellés d'esprit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s101">
+              <orig><lb/>Vous eſclauer à ceux qui n'auroient le credit</orig>
+              <reg resp="#relecture-claude">Vous esclaver à ceux qui n'auraient le crédit</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s102">
+              <orig><lb/>D'eſtre vos eſtafiers, ſi vous eſtiez François.</orig>
+              <reg cert="low">D'être vos estafiers, si vous étiez Français.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$18/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s103">
+            <orig><lb/>7</orig>
+            <reg cert="high">7</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s104">
+              <orig><lb/>I'aime le franc François ayant eſté ſurpris</orig>
+              <reg cert="high">J'aime le franc Français ayant été surpris</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s105">
+              <orig><lb/>Aux appaſts cauteleux de la Ligue emmielee,</orig>
+              <reg resp="#relecture-claude">Aux appâts cauteleux de la Ligue emmiellée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s106">
+              <orig><lb/>Et qui ores voyant ſa fraude déuoilee,</orig>
+              <reg cert="high">Et qui ores voyant sa fraude dévoilée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s107">
+              <orig><lb/>A repris ſon bon ſens, &amp; s'eſt d'elle depris.</orig>
+              <reg cert="low">A repris son bon sens, et s'est d'elle dépris.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s108">
+              <orig><lb/>Iamais troubles ciuils ne furent entrepris</orig>
+              <reg cert="high">Jamais troubles civils ne furent entrepris</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s109">
+              <orig><lb/>Qu'ils n'euſſent vn pretexte, &amp; raiſon couloree</orig>
+              <reg resp="#relecture-claude">Qu'ils n'eussent un prétexte, et raison colorée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s110">
+              <orig><lb/>De quelque bien public, ou de choſe ſacree,</orig>
+              <reg cert="high">De quelque bien public, ou de chose sacrée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s111">
+              <orig><lb/>Dont les peuples bouillans ſont engluez &amp; pris.</orig>
+              <reg cert="high">Dont les peuples bouillants sont englués et pris.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s112">
+              <orig><lb/>Tout hõme eſt inconſtãt, &amp; volage, &amp; fautier,</orig>
+              <reg resp="#relecture-claude">Tout homme est inconstant, et volage, et fautier,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s113">
+              <orig><lb/>Mais celuy qui pluſtoſt retourne en ſon entier</orig>
+              <reg cert="high">Mais celui qui plutôt retourne en son entier</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s114">
+              <orig><lb/>Fault le moins, &amp; peut eſtre encor reputé ſage.</orig>
+              <reg cert="low">Faut le moins, et peut être encor réputé sage.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s115">
+              <orig><lb/>Celuy ſeul qui s'acharne à cruauté, celuy</orig>
+              <reg cert="high">Celui seul qui s'acharne à cruauté, celui</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s116">
+              <orig><lb/>Qui veut en periſſant faire perir autruy,</orig>
+              <reg cert="high">Qui veut en périssant faire périr autrui,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s117">
+              <orig><lb/>Tient des mauuais Démons ce forcené courage.</orig>
+              <reg cert="high">Tient des mauvais Démons ce forcené courage.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$19/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s118">
+            <orig><lb/>Sur la nouuelle de la reduction de Lyon.</orig>
+            <reg cert="high">Sur la nouvelle de la réduction de Lyon.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s119">
+            <orig><lb/>8</orig>
+            <reg cert="high">8</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s120">
+              <orig><lb/>O iour allegre, ô ioyeuſe nouuelle,</orig>
+              <reg resp="#relecture-claude">Ô jour allègre, ô joyeuse nouvelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s121">
+              <orig><lb/>Donques Lyon a le Roy recogneu,</orig>
+              <reg resp="#relecture-claude">Donques Lyon a le Roi reconnu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s122">
+              <orig><lb/>A ſon deuoir Lyon eſt reuenu,</orig>
+              <reg cert="high">À son devoir Lyon est revenu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s123">
+              <orig><lb/>Pouſſant le ioug de la Ligue rebelle!</orig>
+              <reg cert="high">Poussant le joug de la Ligue rebelle!</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s124">
+              <orig><lb/>O coup diuin, coup de main immortelle!</orig>
+              <reg cert="high">Ô coup divin, coup de main immortelle!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s125">
+              <orig><lb/>L'oyant ie penſe estre ange deuenu,</orig>
+              <reg cert="high">L'oyant je pense être ange devenu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s126">
+              <orig><lb/>Ie penſe Dieux ceux dont il eſt venu,</orig>
+              <reg cert="high">Je pense Dieux ceux dont il est venu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s127">
+              <orig><lb/>D'auoir vne ame &amp; ſi braue &amp; ſi belle.</orig>
+              <reg cert="high">D'avoir une âme et si brave et si belle.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s128">
+              <orig><lb/>O dignes chefs de ceste haute entrepriſe,</orig>
+              <reg cert="high">Ô dignes chefs de cette haute entreprise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s129">
+              <orig><lb/>Restaurateurs de l'antique franchiſe,</orig>
+              <reg cert="high">Restaurateurs de l'antique franchise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s130">
+              <orig><lb/>Et du beau lys des fils de ſaint Loüys,</orig>
+              <reg resp="#relecture-claude">Et du beau lis des fils de saint Louis,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s131">
+              <orig><lb/>Vous meritez que l'on vous eterniſe,</orig>
+              <reg cert="high">Vous méritez que l'on vous éternise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s132">
+              <orig><lb/>De maint' image, &amp; qu'on vous chãte &amp; priſe,</orig>
+              <reg resp="#relecture-claude">De maint' image, et qu'on vous chante et prise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s133">
+              <orig><lb/>Vous ſurnommant les Sauueurs du pais.</orig>
+              <reg resp="#relecture-claude">Vous surnommant les Sauveurs du pays.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$20/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s134">
+            <orig><lb/>9</orig>
+            <reg cert="high">9</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s135">
+              <orig><lb/>Lyon eſtoit deſia le threſor de la France,</orig>
+              <reg cert="low">Lyon était déjà le trésor de la France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s136">
+              <orig><lb/>Et le plus riche apport, or' vn plus haut bonheur</orig>
+              <reg resp="#relecture-claude">Et le plus riche apport, or' un plus haut bonheur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s137">
+              <orig><lb/>Des faits de Mars le va courõnant de l'hõneur</orig>
+              <reg resp="#relecture-claude">Des faits de Mars le va couronnant de l'honneur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s138">
+              <orig><lb/>D'auoir premier forcé des tyrans la puiſſance.</orig>
+              <reg cert="high">D'avoir premier forcé des tyrans la puissance.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s139">
+              <orig><lb/>Sa noble antiquité, ſa beauté, &amp; plaiſance</orig>
+              <reg cert="high">Sa noble antiquité, sa beauté, et plaisance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s140">
+              <orig><lb/>Reluiſoyent à l'enuy, mais ſa nouuelle ardeur</orig>
+              <reg cert="high">Reluisaient à l'envi, mais sa nouvelle ardeur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s141">
+              <orig><lb/>Enuers ſon Roy, ſa foy luy rend vne ſplendeur,</orig>
+              <reg cert="high">Envers son Roi, sa foi lui rend une splendeur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s142">
+              <orig><lb/>Qui ſes eſclats brillans iuſqu'aux aſtres elance.</orig>
+              <reg cert="high">Qui ses éclats brillants jusqu'aux astres élance.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s143">
+              <orig><lb/>C'eſt ores vn miroer, vn fanal, vn exemple</orig>
+              <reg resp="#relecture-claude">C'est ores un miroir, un fanal, un exemple</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s144">
+              <orig><lb/>Tres-digne, que chacũ mire, admire, &amp; contẽple</orig>
+              <reg resp="#relecture-claude">Très digne, que chacun mire, admire, et contemple</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s145">
+              <orig><lb/>Ainſi qu'au poinct du iour la nouuelle clairté.</orig>
+              <reg resp="#relecture-claude">Ainsi qu'au point du jour la nouvelle clarté.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s146">
+              <orig><lb/>France reſueille toy, &amp; ſuy ceſte lumiere,</orig>
+              <reg cert="low">France réveille toi, et suis cette lumière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s147">
+              <orig><lb/>Pour te remetre hardie en ta gloire premiere,</orig>
+              <reg resp="#relecture-claude">Pour te remettre hardie en ta gloire première,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s148">
+              <orig><lb/>Recognoiſſant Lyon chef de ta liberté.</orig>
+              <reg cert="high">Reconnaissant Lyon chef de ta liberté.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B ij</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$21/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s149">
+            <orig><lb/>Sur la Cour de Parlement departie à<lb/>Tours &amp; Chalons.</orig>
+            <reg resp="#relecture-claude">Sur la Cour de Parlement départie à Tours et Châlons.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s150">
+            <orig><lb/>10</orig>
+            <reg cert="high">10</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s151">
+              <orig><lb/>I'honore ce Senat auguſte &amp; venerable,</orig>
+              <reg cert="high">J'honore ce Sénat auguste et vénérable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s152">
+              <orig><lb/>Pour ſa graue iuſtice, &amp; ſainte loyauté,</orig>
+              <reg resp="#relecture-claude">Pour sa grave justice, et sainte loyauté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s153">
+              <orig><lb/>Qu'il a gardee au peuple, &amp; à la Royauté,</orig>
+              <reg resp="#relecture-claude">Qu'il a gardée au peuple, et à la Royauté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s154">
+              <orig><lb/>Contre tous les aſſauts de la Ligue effroyable.</orig>
+              <reg cert="high">Contre tous les assauts de la Ligue effroyable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s155">
+              <orig><lb/>Ny la perte des biens de fortune muable,</orig>
+              <reg cert="high">Ni la perte des biens de fortune muable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s156">
+              <orig><lb/>Ny l'horreur de la mort, ny la captiuité</orig>
+              <reg cert="high">Ni l'horreur de la mort, ni la captivité</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s157">
+              <orig><lb/>N'ont peu mordre ce roc de magnanimité,</orig>
+              <reg cert="low">N'ont pu mordre ce roc de magnanimité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s158">
+              <orig><lb/>De conſtance inuincible, &amp; courage admirable.</orig>
+              <reg cert="high">De constance invincible, et courage admirable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s159">
+              <orig><lb/>Autant de Senateurs ce ſont autant de Rois,</orig>
+              <reg cert="high">Autant de Sénateurs ce sont autant de Rois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s160">
+              <orig><lb/>Rois d'honneur, de vertus, de ſageſſe, &amp; de lois,</orig>
+              <reg resp="#relecture-claude">Rois d'honneur, de vertus, de sagesse, et de lois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s161">
+              <orig><lb/>François ne croyez pas que la pucelle Aſtree</orig>
+              <reg resp="#relecture-claude">Français ne croyez pas que la pucelle Astrée</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s162">
+              <orig><lb/>Ayt pris ſon vol au ciel, auec la Foy ſacree,</orig>
+              <reg cert="high">Ait pris son vol au ciel, avec la Foi sacrée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s163">
+              <orig><lb/>Leur beau luſtre eſtincelle en ce Senat encor,</orig>
+              <reg cert="high">Leur beau lustre étincelle en ce Sénat encor,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s164">
+              <orig><lb/>Pour ramener en France vn nouueau ſiecle d'or.</orig>
+              <reg cert="high">Pour ramener en France un nouveau siècle d'or.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$22/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s165">
+            <orig><lb/>A M. A. A. Aduocat.</orig>
+            <reg cert="high">À M. A. A. Avocat.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s166">
+            <orig><lb/>11</orig>
+            <reg cert="high">11</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s167">
+              <orig><lb/>O Dieu que ie languis, que ie ne te puis eſtre</orig>
+              <reg cert="high">Ô Dieu que je languis, que je ne te puis être</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s168">
+              <orig><lb/>Encores compagnon du ſupréme barreau,</orig>
+              <reg cert="high">Encore compagnon du suprême barreau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s169">
+              <orig><lb/>Où lon voit de Themis briller le grãd flambeau,</orig>
+              <reg cert="low">Où l'on voit de Thémis briller le grand flambeau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s170">
+              <orig><lb/>Qui te fait entre tous ſignalément paroiſtre.</orig>
+              <reg resp="#relecture-claude">Qui te fait entre tous signalément paraître.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s171">
+              <orig><lb/>Là qui veut ſe fait docte, accort, facõd, adextre,</orig>
+              <reg resp="#relecture-claude">Là qui veut se fait docte, accort, facond, adextre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s172">
+              <orig><lb/>Rempliſſant, non d'vn air theoric, ſon cerueau,</orig>
+              <reg resp="#relecture-claude">Remplissant, non d'un air théoric, son cerveau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s173">
+              <orig><lb/>Mais d'eſſais balancez de l'vtil, iuſte, &amp; beau,</orig>
+              <reg cert="low">Mais d'essais balancés de l'util, juste, et beau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s174">
+              <orig><lb/>Et de tout ce qui peut les bons eſprits repaiſtre.</orig>
+              <reg cert="high">Et de tout ce qui peut les bons esprits repaître.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s175">
+              <orig><lb/>Là l'hõneur &amp; la vogue accroiſt le cœur ſans<lb/>ceſſe</orig>
+              <reg cert="low">Là l'honneur et la vogue accroît le cœur sans cesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s176">
+              <orig><lb/>De celuy qui ſe voit careßé de la preſſe,</orig>
+              <reg cert="low">De celui qui se voit caressé de la presse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s177">
+              <orig><lb/>Et coy'ment eſcouté de ces grands Senateurs.</orig>
+              <reg resp="#relecture-claude">Et coy'ment écouté de ces grands Sénateurs.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s178">
+              <orig><lb/>O magnifique eſcole, ô beau champ d'eloquẽce,</orig>
+              <reg cert="high">Ô magnifique école, ô beau champ d'éloquence,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s179">
+              <orig><lb/>Beau theatre à Pithò, ornement de la France,</orig>
+              <reg resp="#relecture-claude">Beau théâtre à Pitho, ornement de la France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s180">
+              <orig><lb/>Quãd verray-ie chez toy refleurir mes labeurs?</orig>
+              <reg resp="#relecture-claude">Quand verrai-je chez toi refleurir mes labeurs?</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$23/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s181">
+            <orig><lb/>12</orig>
+            <reg cert="high">12</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s182">
+              <orig><lb/>Vniſſons nous amis, non pas de l'vnion</orig>
+              <reg cert="high">Unissons nous amis, non pas de l'union</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s183">
+              <orig><lb/>Qui a des-vni tout, ains d'vn loyal courage,</orig>
+              <reg cert="low">Qui a désuni tout, ains d'un loyal courage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s184">
+              <orig><lb/>De cœur, d'ame, &amp; de corps, pour euiter l'orage</orig>
+              <reg cert="high">De cœur, d'âme, et de corps, pour éviter l'orage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s185">
+              <orig><lb/>Qui pend ſur noſtre chef par la ſedition.</orig>
+              <reg cert="high">Qui pend sur notre chef par la sédition.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s186">
+              <orig><lb/>Si nous ſommes vniz, ceſte contagion</orig>
+              <reg cert="low">Si nous sommes unis, cette contagion</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s187">
+              <orig><lb/>Ira vomir ailleurs ſon venin &amp; ſa rage,</orig>
+              <reg resp="#relecture-claude">Ira vomir ailleurs son venin et sa rage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s188">
+              <orig><lb/>Et nous proſpererons en repos à l'ombrage</orig>
+              <reg cert="high">Et nous prospérerons en repos à l'ombrage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s189">
+              <orig><lb/>D'vn grãd Prince, en faiſant chacũ ſa function.</orig>
+              <reg resp="#relecture-claude">D'un grand Prince, en faisant chacun sa fonction.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s190">
+              <orig><lb/>Tout noſtre Niuernois n'eſt qu'vne œconomie.</orig>
+              <reg resp="#relecture-claude">Tout notre Nivernais n'est qu'une économie.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s191">
+              <orig><lb/>Qui ſeroit parricide, helâs, de ſa patrie,</orig>
+              <reg cert="low">Qui serait parricide, hélas, de sa patrie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s192">
+              <orig><lb/>De ſes amis, ſoy-meſme, &amp; ſa prope maiſon?</orig>
+              <reg cert="low">De ses amis, soi-même, et sa propre maison?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s193">
+              <orig><lb/>Qui de ſa Dame, où giſt tout ſon biẽ, et ſa vie?</orig>
+              <reg cert="high">Qui de sa Dame, où gît tout son bien, et sa vie?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s194">
+              <orig><lb/>Eſcarte, ô Dieu, de nous bien loin ceste manie</orig>
+              <reg cert="high">Écarte, ô Dieu, de nous bien loin cette manie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s195">
+              <orig><lb/>De la funeste Ligue, &amp; de la trahiſon.</orig>
+              <reg cert="high">De la funeste Ligue, et de la trahison.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$24/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s196">
+            <orig><lb/>13</orig>
+            <reg cert="high">13</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s197">
+              <orig><lb/>Neuers, garde l'amour, le reſpect, &amp; l'hõneur</orig>
+              <reg cert="high">Nevers, garde l'amour, le respect, et l'honneur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s198">
+              <orig><lb/>De tes Seigneurs abſens, chaſſe feal le crime</orig>
+              <reg cert="low">De tes Seigneurs absents, chasse féal le crime</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s199">
+              <orig><lb/>De la folle reuolte, &amp; les tiens en eſtime</orig>
+              <reg cert="high">De la folle révolte, et les tiens en estime</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s200">
+              <orig><lb/>D'eſtre icy les pourtraits du ſouuerain Seigneur.</orig>
+              <reg cert="low">D'être ici les portraits du souverain Seigneur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s201">
+              <orig><lb/>Dieu eſt benin et doux, ils ne sõt que douceur:</orig>
+              <reg cert="high">Dieu est bénin et doux, ils ne sont que douceur:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s202">
+              <orig><lb/>Il luit, il pleut par tout, il conſerue, il anime</orig>
+              <reg cert="high">Il luit, il pleut partout, il conserve, il anime</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s203">
+              <orig><lb/>Les bons &amp; les mauuais: eux d'vn cœur magna¬</orig>
+              <reg resp="#relecture-claude">Les bons et les mauvais: eux d'un cœur magnanime</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s204">
+              <orig><lb/>Font ſentir à chacun leur benigne faueur. (nime</orig>
+              <reg resp="#relecture-claude">Font sentir à chacun leur bénigne faveur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s205">
+              <orig><lb/>Cõme il eſt tout puißãt, il maintiẽt leur puißãce</orig>
+              <reg cert="high">Comme il est tout puissant, il maintient leur puissance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s206">
+              <orig><lb/>Inuiolable, il fait reſplendir leur prudence,</orig>
+              <reg cert="high">Inviolable, il fait resplendir leur prudence,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s207">
+              <orig><lb/>Preſeruant ce pais plus que nul autre lieu.</orig>
+              <reg resp="#relecture-claude">Préservant ce pays plus que nul autre lieu.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s208">
+              <orig><lb/>Dieu ne ſe mõſtre point à nous, il nous ordonne</orig>
+              <reg cert="low">Dieu ne se montre point à nous, il nous ordonne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s209">
+              <orig><lb/>Le Prince &amp; magiſtrat en lieu de ſa perſonne:</orig>
+              <reg cert="high">Le Prince et magistrat en lieu de sa personne:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s210">
+              <orig><lb/>Qui ne le recognoiſt, il ne cognoiſt point Dieu.</orig>
+              <reg cert="high">Qui ne le reconnaît, il ne connaît point Dieu.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$25/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s211">
+            <orig><lb/>14</orig>
+            <reg cert="high">14</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s212">
+              <orig><lb/>Prince, honneur de Mantoue, &amp; l'honneur<lb/>d'Alençon,</orig>
+              <reg cert="high">Prince, honneur de Mantoue, et l'honneur d'Alençon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s213">
+              <orig><lb/>Le ciel t'a eſtrené d'vne double patrie,</orig>
+              <reg resp="#relecture-claude">Le ciel t'a étrenné d'une double patrie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s214">
+              <orig><lb/>Da la France inuincible, &amp; l'antique Italie,</orig>
+              <reg resp="#relecture-claude">De la France invincible, et l'antique Italie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s215">
+              <orig><lb/>Pour te ſur-ennoblir d'vne rare façon.</orig>
+              <reg cert="low">Pour te sur-ennoblir d'une rare façon.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s216">
+              <orig><lb/>Mais la France de plus t'a fait ſon nourriçon,</orig>
+              <reg resp="#relecture-claude">Mais la France de plus t'a fait son nourrisson,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s217">
+              <orig><lb/>T'eſleuant aux Palais, &amp; en la compagnie</orig>
+              <reg cert="high">T'élevant aux Palais, et en la compagnie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s218">
+              <orig><lb/>De ſes Rois, pour vn iour eſtre au beſoin munie</orig>
+              <reg cert="high">De ses Rois, pour un jour être au besoin munie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s219">
+              <orig><lb/>D'vn fidele arc-boutant, &amp; ſolide eſtançon.</orig>
+              <reg resp="#relecture-claude">D'un fidèle arc-boutant, et solide étançon.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s220">
+              <orig><lb/>Tu luy rends bien auſſi maintenant la pareille,</orig>
+              <reg cert="high">Tu lui rends bien aussi maintenant la pareille,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s221">
+              <orig><lb/>Tu l'eſtaye &amp; ſouſtiens, tu la garde &amp; ſurueille,</orig>
+              <reg resp="#relecture-claude">Tu l'étaye et soutiens, tu la garde et surveille,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s222">
+              <orig><lb/>Remuant terre &amp; ciel par tout à ſon ſecours,</orig>
+              <reg cert="low">Remuant terre et ciel partout à son secours,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s223">
+              <orig><lb/>Preſt à mourir pluſtoſt que la voir ſurmontee.</orig>
+              <reg resp="#relecture-claude">Prêt à mourir plutôt que la voir surmontée.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s224">
+              <orig><lb/>Prince de pieté, c'eſt là la voy' ſacree</orig>
+              <reg resp="#relecture-claude">Prince de piété, c'est là la voi' sacrée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s225">
+              <orig><lb/>Par où lõ mõte au ciel, pour ſuruiure à touſiours.</orig>
+              <reg resp="#relecture-claude">Par où l'on monte au ciel, pour survivre à toujours.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$26/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s226">
+            <orig><lb/>15</orig>
+            <reg cert="high">15</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s227">
+              <orig><lb/>Mon Niuernois que tu es bienheureux,</orig>
+              <reg resp="#relecture-claude">Mon Nivernais que tu es bienheureux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s228">
+              <orig><lb/>Si tu ſçauois ton heur aſſez cognoiſtre,</orig>
+              <reg cert="high">Si tu savais ton heur assez connaître,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s229">
+              <orig><lb/>D'eſtre à l'abry ſous l'ombre d'vn tel maiſtre,</orig>
+              <reg cert="high">D'être à l'abri sous l'ombre d'un tel maître,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s230">
+              <orig><lb/>Couuert des vents, &amp; des flots eſcumeux.</orig>
+              <reg cert="high">Couvert des vents, et des flots écumeux.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s231">
+              <orig><lb/>Le feu, le fer, le degaſt furieux</orig>
+              <reg cert="high">Le feu, le fer, le dégât furieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s232">
+              <orig><lb/>Rauagent tout à deſtre &amp; à ſeneſtre,</orig>
+              <reg resp="#relecture-claude">Ravagent tout à dextre et à senestre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s233">
+              <orig><lb/>Rien on ne voit autour de toy paroiſtre</orig>
+              <reg cert="high">Rien on ne voit autour de toi paraître</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s234">
+              <orig><lb/>Franc de l'eſchec du temps audacieux.</orig>
+              <reg cert="high">Franc de l'échec du temps audacieux.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s235">
+              <orig><lb/>Les autres chefs vaincuz des deſtinees,</orig>
+              <reg cert="high">Les autres chefs vaincus des destinées,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s236">
+              <orig><lb/>Quittent leur nef aux vagues forcenees,</orig>
+              <reg resp="#relecture-claude">Quittent leur nef aux vagues forcenées,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s237">
+              <orig><lb/>Mais ton patron, le plus expert de tous,</orig>
+              <reg cert="high">Mais ton patron, le plus expert de tous,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s238">
+              <orig><lb/>Dompte l'effort de la terre, &amp; de l'onde,</orig>
+              <reg cert="high">Dompte l'effort de la terre, et de l'onde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s239">
+              <orig><lb/>Voire du ciel, ſçachant parer aux coups,</orig>
+              <reg cert="high">Voire du ciel, sachant parer aux coups,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s240">
+              <orig><lb/>Et aux aſſaux qui troublent tout le monde.</orig>
+              <reg resp="#relecture-claude">Et aux assauts qui troublent tout le monde.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>C</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$27/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s241">
+            <orig><lb/>16</orig>
+            <reg cert="high">16</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s242">
+              <orig><lb/>Mon ſoleil d'Orient, de qui les estincelles</orig>
+              <reg cert="high">Mon soleil d'Orient, de qui les étincelles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s243">
+              <orig><lb/>Luiſent ià dans les cœurs de tous les bõs Frãçois,</orig>
+              <reg resp="#relecture-claude">Luisent jà dans les cœurs de tous les bons Français,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s244">
+              <orig><lb/>Qui ont eſpoir en toy, eſpoir qu'vn iour tu dois</orig>
+              <reg cert="high">Qui ont espoir en toi, espoir qu'un jour tu dois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s245">
+              <orig><lb/>Nouueau foudre de Mars atterrer les rebelles,</orig>
+              <reg resp="#relecture-claude">Nouveau foudre de Mars atterrer les rebelles,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s246">
+              <orig><lb/>Abbreuue toy encor des vertuz paternelles,</orig>
+              <reg resp="#relecture-claude">Abreuve toi encor des vertus paternelles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s247">
+              <orig><lb/>Apprẽ de luy les arts, &amp; chef d'œuures des Rois,</orig>
+              <reg resp="#relecture-claude">Apprends de lui les arts, et chefs-d'œuvre des Rois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s248">
+              <orig><lb/>De Minerue, &amp; Bellone, &amp; ſelon que tu crois,</orig>
+              <reg resp="#relecture-claude">De Minerve, et Bellone, et selon que tu croîs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s249">
+              <orig><lb/>Hauſſe ton vol au ciel, guindé deſſus ſes aiſles.</orig>
+              <reg cert="high">Hausse ton vol au ciel, guindé dessus ses ailes.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s250">
+              <orig><lb/>Tu ſeras toſt monté deſſus ton horiſon,</orig>
+              <reg resp="#relecture-claude">Tu seras tôt monté dessus ton horizon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s251">
+              <orig><lb/>Illustrant de tes rays l'honneur de ta maiſon,</orig>
+              <reg cert="low">Illustrant de tes rais l'honneur de ta maison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s252">
+              <orig><lb/>Ardant, haut, &amp; puiſſant pour attaquer en<lb/>guerre</orig>
+              <reg resp="#relecture-claude">Ardent, haut, et puissant pour attaquer en guerre</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s253">
+              <orig><lb/>Les monſtres de la France, &amp; les geans felons</orig>
+              <reg cert="high">Les monstres de la France, et les géants félons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s254">
+              <orig><lb/>Preſumans eſcheler le thrône des Bourbons,</orig>
+              <reg resp="#relecture-claude">Présumant écheler le trône des Bourbons,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s255">
+              <orig><lb/>Et faire teſte aux Dieux que Dieu nous donne en<lb/>terre.</orig>
+              <reg cert="high">Et faire tête aux Dieux que Dieu nous donne en terre.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$28/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s256">
+            <orig><lb/>17</orig>
+            <reg cert="high">17</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s257">
+              <orig><lb/>R'allegre toy, Neuers, à ceſte bien-venue</orig>
+              <reg resp="#relecture-claude">R'allègre toi, Nevers, à cette bienvenue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s258">
+              <orig><lb/>De ta Princeſſe, où giſt ton heur &amp; ton eſpoir,</orig>
+              <reg cert="high">De ta Princesse, où gît ton heur et ton espoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s259">
+              <orig><lb/>N'ayãt onc éprouué qu'en douceur ſon pouuoir,</orig>
+              <reg cert="high">N'ayant onc éprouvé qu'en douceur son pouvoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s260">
+              <orig><lb/>Meſme lors que tu fus des vents mutins eſmeüe.</orig>
+              <reg cert="high">Même lorsque tu fus des vents mutins émue.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s261">
+              <orig><lb/>Dõc qu'à ce coup chacun d'vn accord ſ'euertue,</orig>
+              <reg cert="low">Donc qu'à ce coup chacun d'un accord s'évertue,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s262">
+              <orig><lb/>De luy rẽdre à qui mieux tout hõneur &amp; deuoir,</orig>
+              <reg cert="high">De lui rendre à qui mieux tout honneur et devoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s263">
+              <orig><lb/>Que ce iour ſoit feſté d'aiſe de la reuoir,</orig>
+              <reg resp="#relecture-claude">Que ce jour soit fêté d'aise de la revoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s264">
+              <orig><lb/>Qu'on boiue à ſa ſanté en faiſant chere eleüe.</orig>
+              <reg resp="#relecture-claude">Qu'on boive à sa santé en faisant chère élue.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s265">
+              <orig><lb/>Le ciel ne pleuue plꝰ que bõ-heur ſur nos teſtes,</orig>
+              <reg resp="#relecture-claude">Le ciel ne pleuve plus que bonheur sur nos têtes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s266">
+              <orig><lb/>Banniſſant aux enfers les noiſes &amp; tempeſtes,</orig>
+              <reg cert="high">Bannissant aux enfers les noises et tempêtes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s267">
+              <orig><lb/>Qu'il n'y ait entre noꝰ plus qu'amour et que pais.</orig>
+              <reg resp="#relecture-claude">Qu'il n'y ait entre nous plus qu'amour et que paix.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s268">
+              <orig><lb/>Madame nous reuiẽt bien-heurer deſormais,</orig>
+              <reg resp="#relecture-claude">Madame nous revient bienheurer désormais,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s269">
+              <orig><lb/>Sous l'aſtre du grand Roy que Dieu nous a fait</orig>
+              <reg cert="high">Sous l'astre du grand Roi que Dieu nous a fait</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s270">
+              <orig><lb/>naiſtre,</orig>
+              <reg cert="high">naître,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s271">
+              <orig><lb/>Et que la loy de France aduoue &amp; tient pour<lb/>maiſtre.</orig>
+              <reg cert="high">Et que la loi de France avoue et tient pour maître.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$29/canvas"/>
+        <head>
+          <seg xml:id="sonnetscontrelal00unse_s272">
+            <orig><lb/>18</orig>
+            <reg cert="high">18</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s273">
+              <orig><lb/>Princeſſe aimé' de Dieu, &amp; du peuple &amp; du</orig>
+              <reg resp="#relecture-claude">Princesse aimé' de Dieu, et du peuple et du</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s274">
+              <orig><lb/>Roy,</orig>
+              <reg cert="high">Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s275">
+              <orig><lb/>Ce n'eſt pas ſans raiſon qu'heureuſe l'on te penſe,</orig>
+              <reg cert="high">Ce n'est pas sans raison qu'heureuse l'on te pense,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s276">
+              <orig><lb/>Non pour eſtre du trõc de tant de Rois de Frãce,</orig>
+              <reg cert="low">Non pour être du tronc de tant de Rois de France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s277">
+              <orig><lb/>Car cela touche auſſi d'autres Princes que toy.</orig>
+              <reg cert="high">Car cela touche aussi d'autres Princes que toi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s278">
+              <orig><lb/>Mais pour auoir rendu au beſoin tant de foy,</orig>
+              <reg cert="high">Mais pour avoir rendu au besoin tant de foi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s279">
+              <orig><lb/>De deuoir &amp; d'ardeur, &amp; de braue conſtance,</orig>
+              <reg cert="high">De devoir et d'ardeur, et de brave constance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s280">
+              <orig><lb/>A ce piteux Eſtat, qu'on met à toute outrance</orig>
+              <reg cert="high">À ce piteux État, qu'on met à toute outrance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s281">
+              <orig><lb/>A feu, à ſang, à mort, à ſac, &amp; deſarroy.</orig>
+              <reg resp="#relecture-claude">À feu, à sang, à mort, à sac, et désarroi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s282">
+              <orig><lb/>Plus l'aſſaut ſe renforce, &amp; plus tu fais con¬<lb/>gnoiſtre</orig>
+              <reg cert="low">Plus l'assaut se renforce, et plus tu fais connaître</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s283">
+              <orig><lb/>Ton cœur tout-genereux, &amp; tõ pouuoir adeſtre,</orig>
+              <reg resp="#relecture-claude">Ton cœur tout-généreux, et ton pouvoir adextre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s284">
+              <orig><lb/>Ta bonté, ta valeur, &amp; ton courage hautain,</orig>
+              <reg cert="high">Ta bonté, ta valeur, et ton courage hautain,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s285">
+              <orig><lb/>Par qui non ſeulemẽt tu parois grãd' Princeſſe,</orig>
+              <reg resp="#relecture-claude">Par qui non seulement tu parais grand' Princesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s286">
+              <orig><lb/>Mais telle que ſeroit en terre vne Deeſſe,</orig>
+              <reg cert="high">Mais telle que serait en terre une Déesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="sonnetscontrelal00unse_s287">
+              <orig><lb/>Marquant ie ne ſçay quoy qu'on diroit plus<lb/>qu'humain.</orig>
+              <reg cert="high">Marquant je ne sais quoi qu'on dirait plus qu'humain.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$42/canvas"/>
+        <note type="handwritten"><lb/>a</note>
+        <note type="handwritten"><lb/>Fr. L li<lb/>Lab</note>
+        <note type="handwritten"><lb/>3602</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$44/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/sonnetscontrelal00unse$45/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

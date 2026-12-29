@@ -1,56 +1,193 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Proclamation de la paix faicte entre les Roy de France, treschrestiẽ Charles IX de ce nom, &amp; Elizabet Roine d'Angleterre.</title>
+        <author>
+          <persName>Great Britain. Treaties, etc</persName>
+        </author>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
           <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
           <name>e-schato</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="8">8 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">eschato-0002</idno>
-        <date when="2026-12-28">2026-12-28</date>
+        <date when="2026-12-29">2026-12-29</date>
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
+          <author>
+            <persName>Great Britain. Treaties, etc</persName>
+          </author>
           <title>Proclamation de la paix faicte entre les Roy de France, treschrestiẽ Charles IX de ce nom, &amp; Elizabet Roine d'Angleterre.</title>
+          <publisher>Estienne (imprimerie)</publisher>
           <date when="1564">1564</date>
-          <distributor>Internet Archive</distributor>
-          <idno type="scan">proclamationdela00fran</idno>
-          <ref target="https://archive.org/download/proclamationdela00fran/proclamationdela00fran.pdf">Numérisation utilisée</ref>
+          <extent>[6] p. 16 cm.</extent>
+          <idno type="OCLC">61363842</idno>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1561fr no.15</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">proclamationdela00fran</idno>
+                <idno type="ARK">ark:/13960/t48q1f02b</idno>
+                <ref target="https://archive.org/details/proclamationdela00fran">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/proclamationdela00fran/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue : les corrections proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-10">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-28" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-10">Publication dans le corpus e-schato sous l'identifiant eschato-0002</change>
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant eschato-0002</change>
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant eschato-0002</change>
@@ -58,6 +195,7 @@
       <change when="2026-12-12">Republication dans le corpus e-schato sous l'identifiant eschato-0002</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant eschato-0002</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant eschato-0002</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant eschato-0002</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -116,8 +254,8 @@
             <reg cert="high">DE PAR LE ROI.</reg>
           </seg>
         </head>
-        <p><seg xml:id="proclamationdela00fran_s11"><orig><lb/><hi rend="drop-capital">O</hi>N fait aſſauoir à tous,<lb/>Que bonne, ferme,<lb/>ſincere, ſtable &amp; per¬<lb/>petuelle paix, amitié<lb/>&amp; reconciliation eſt<lb/>faicte &amp; accordee Entre treshault,<lb/>treſexcellent &amp; treſpuiſſant Prince<lb/>Charles par la grace de Dieu Roy de<lb/>France Treſchreſtiẽ, noſtre ſouuerain<lb/>Seigneur:</orig><reg resp="#relecture-norm">ON fait savoir à tous, Que bonne, ferme, sincère, stable et perpétuelle paix, amitié et réconciliation est faite et accordée entre très haut, très excellent et très puissant Prince Charles par la grâce de Dieu Roi de France Très Chrétien, notre souverain Seigneur:</reg></seg> <seg xml:id="proclamationdela00fran_s12"><orig>Et treshaulte, treſexcellente<lb/>&amp; treſpuiſſante Princeſſe Elizabet, par<lb/>la meſme grace de Dieu Roine d'An¬<lb/>gleterre, leurs vaſſaulx, ſubiects &amp; ſer¬<lb/>uiteurs, en tous leurs Royaumes, pays,<lb/>terres &amp; ſeigneuries de leurs obeiſſan¬<lb/>ces.</orig><reg resp="#relecture-norm">Et très haute, très excellente et très puissante Princesse Élisabeth, par la même grâce de Dieu Reine d'Angleterre, leurs vassaux, sujets et serviteurs, en tous leurs Royaumes, pays, terres et seigneuries de leurs obéissances.</reg></seg> <seg xml:id="proclamationdela00fran_s13"><orig>Et eſt ladicte paix generalle &amp;<lb/>communicatiue entre eulx &amp; leurſ¬<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/proclamationdela00fran%2Fproclamationdela00fran_jp2.zip%2Fproclamationdela00fran_jp2%2Fproclamationdela00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/proclamationdela00fran$3/canvas"/><lb/>dicts ſubiects, Pour aller, venir &amp; ſe¬<lb/>iourner, retourner, conuerſer, mar¬<lb/>chander,</orig><reg resp="#relecture-norm">Et est ladite paix générale et communicative entre eux et leursdits sujets, Pour aller, venir et séjourner, retourner, converser, marchander,</reg></seg> <seg xml:id="proclamationdela00fran_s14"><orig>communiquer &amp; negotier<lb/>les vns auec les autres, és pays les vns<lb/>des autres libremẽt &amp; ſeurement, Par<lb/>mer, par terre, &amp; eaues doulces, tant<lb/>deçà que delà la mer:</orig><reg resp="#relecture-norm">communiquer et négocier les uns avec les autres, ès pays les uns des autres librement et sûrement, Par mer, par terre, et eaux douces, tant deçà que delà la mer:</reg></seg> <seg xml:id="proclamationdela00fran_s15"><orig>Et tout ainſi<lb/>qu'il eſt accouſtumé faire en temps de<lb/>bonne, ſincere &amp; amiable paix, telle<lb/>qu'il a pleu à Dieu par ſa bõté enuoyer<lb/>&amp; donner auſdicts Prince &amp; Princeſ¬<lb/>ſe, &amp; à leurs peuples &amp; ſubiects.</orig><reg resp="#relecture-norm">Et tout ainsi qu'il est accoutumé faire en temps de bonne, sincère et amiable paix, telle qu'il a plu à Dieu par sa bonté envoyer et donner auxdits Prince et Princesse, et à leurs peuples et sujets.</reg></seg></p>
-        <p><seg xml:id="proclamationdela00fran_s16"><orig><lb/>Defendant &amp; prohibãt treſexpreſ¬<lb/>feement ledict Seigneur Roy à tous<lb/>ſes ſubiects, de quelque eſtat, qualité<lb/>&amp; condition qu'ils ſoyent, Qu'ils ne<lb/>ayent à entreprendre, attenter, ne in¬<lb/>nouer aucune choſe au contraire:</orig><reg resp="#relecture-norm">Défendant et prohibant très expressément ledit Seigneur Roi à tous ses sujets, de quelque état, qualité et condition qu'ils soient, Qu'ils n'aient à entreprendre, attenter, ni innover aucune chose au contraire:</reg></seg> <seg xml:id="proclamationdela00fran_s17"><orig>Sur<lb/>peine d'eſtre punis cõme infracteurs<lb/>de paix &amp; perturbateurs du bien &amp; re¬<lb/>pos public.</orig><reg cert="high">Sur peine d'être punis comme infracteurs de paix et perturbateurs du bien et repos public.</reg></seg></p>
+        <p><seg xml:id="proclamationdela00fran_s11"><orig><lb/><hi rend="drop-capital">O</hi>N fait aſſauoir à tous,<lb/>Que bonne, ferme,<lb/>ſincere, ſtable &amp; per¬<lb/>petuelle paix, amitié<lb/>&amp; reconciliation eſt<lb/>faicte &amp; accordee Entre treshault,<lb/>treſexcellent &amp; treſpuiſſant Prince<lb/>Charles par la grace de Dieu Roy de<lb/>France Treſchreſtiẽ, noſtre ſouuerain<lb/>Seigneur:</orig><reg resp="#relecture-norm">ON fait savoir à tous, Que bonne, ferme, sincère, stable et perpétuelle paix, amitié et réconciliation est faite et accordée Entre très haut, très excellent et très puissant Prince Charles par la grâce de Dieu Roi de France Très Chrétien, notre souverain Seigneur:</reg></seg> <seg xml:id="proclamationdela00fran_s12"><orig>Et treshaulte, treſexcellente<lb/>&amp; treſpuiſſante Princeſſe Elizabet, par<lb/>la meſme grace de Dieu Roine d'An¬<lb/>gleterre, leurs vaſſaulx, ſubiects &amp; ſer¬<lb/>uiteurs, en tous leurs Royaumes, pays,<lb/>terres &amp; ſeigneuries de leurs obeiſſan¬<lb/>ces.</orig><reg resp="#relecture-norm">Et très haute, très excellente et très puissante Princesse Élisabeth, par la même grâce de Dieu Reine d'Angleterre, leurs vassaux, sujets et serviteurs, en tous leurs Royaumes, pays, terres et seigneuries de leurs obéissances.</reg></seg> <seg xml:id="proclamationdela00fran_s13"><orig>Et eſt ladicte paix generalle &amp;<lb/>communicatiue entre eulx &amp; leurſ¬<fw type="quiremarks"><lb/>A.ij.</fw><pb facs="https://iiif.archive.org/image/iiif/3/proclamationdela00fran%2Fproclamationdela00fran_jp2.zip%2Fproclamationdela00fran_jp2%2Fproclamationdela00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/proclamationdela00fran$3/canvas"/><lb/>dicts ſubiects, Pour aller, venir &amp; ſe¬<lb/>iourner, retourner, conuerſer, mar¬<lb/>chander,</orig><reg resp="#relecture-norm">Et est ladite paix générale et communicative entre eux et leursdits sujets, Pour aller, venir et séjourner, retourner, converser, marchander,</reg></seg> <seg xml:id="proclamationdela00fran_s14"><orig>communiquer &amp; negotier<lb/>les vns auec les autres, és pays les vns<lb/>des autres libremẽt &amp; ſeurement, Par<lb/>mer, par terre, &amp; eaues doulces, tant<lb/>deçà que delà la mer:</orig><reg resp="#relecture-norm">communiquer et négocier les uns avec les autres, ès pays les uns des autres librement et sûrement, Par mer, par terre, et eaux douces, tant deçà que delà la mer:</reg></seg> <seg xml:id="proclamationdela00fran_s15"><orig>Et tout ainſi<lb/>qu'il eſt accouſtumé faire en temps de<lb/>bonne, ſincere &amp; amiable paix, telle<lb/>qu'il a pleu à Dieu par ſa bõté enuoyer<lb/>&amp; donner auſdicts Prince &amp; Princeſ¬<lb/>ſe, &amp; à leurs peuples &amp; ſubiects.</orig><reg resp="#relecture-norm">Et tout ainsi qu'il est accoutumé faire en temps de bonne, sincère et amiable paix, telle qu'il a plu à Dieu par sa bonté envoyer et donner auxdits Prince et Princesse, et à leurs peuples et sujets.</reg></seg></p>
+        <p><seg xml:id="proclamationdela00fran_s16"><orig><lb/>Defendant &amp; prohibãt treſexpreſ¬<lb/>feement ledict Seigneur Roy à tous<lb/>ſes ſubiects, de quelque eſtat, qualité<lb/>&amp; condition qu'ils ſoyent, Qu'ils ne<lb/>ayent à entreprendre, attenter, ne in¬<lb/>nouer aucune choſe au contraire:</orig><reg resp="#relecture-norm">Défendant et prohibant très expressément ledit Seigneur Roi à tous ses sujets, de quelque état, qualité et condition qu'ils soient, Qu'ils n'aient à entreprendre, attenter, ne innover aucune chose au contraire:</reg></seg> <seg xml:id="proclamationdela00fran_s17"><orig>Sur<lb/>peine d'eſtre punis cõme infracteurs<lb/>de paix &amp; perturbateurs du bien &amp; re¬<lb/>pos public.</orig><reg cert="high">Sur peine d'être punis comme infracteurs de paix et perturbateurs du bien et repos public.</reg></seg></p>
         <pb facs="https://iiif.archive.org/image/iiif/3/proclamationdela00fran%2Fproclamationdela00fran_jp2.zip%2Fproclamationdela00fran_jp2%2Fproclamationdela00fran_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/proclamationdela00fran$4/canvas"/>
         <p>
           <seg xml:id="proclamationdela00fran_s18">
@@ -131,7 +269,7 @@
             <reg cert="high">CHARLES.</reg>
           </seg>
         </signed>
-        <p>
+        </div><div><p>
           <seg xml:id="proclamationdela00fran_s20">
             <orig><lb/>Et au deſſoubs,</orig>
             <reg resp="#relecture-norm">Et au-dessous,</reg>
@@ -143,7 +281,7 @@
             <reg cert="high">BOURDIN.</reg>
           </seg>
         </signed>
-        <p rend="styled">
+        </div><div><p rend="styled">
           <seg xml:id="proclamationdela00fran_s22">
             <orig><lb/>LEVE &amp; publiee à ſon de trompe &amp;<lb/>cry public en ceſte ville de Paris par les Rois¬<lb/>d'armes &amp; Heraults de ſa Maieſté en ſes pays<lb/>de Champaigne &amp; Bourgongne, le Diman¬<lb/>che vingttroiſieme iour d'Auril, mil cinq cens<lb/>ſoixante quatre.</orig>
             <reg resp="#relecture-norm">LUE et publiée à son de trompe et cri public en cette ville de Paris par les Rois d'armes et Hérauts de sa Majesté en ses pays de Champagne et Bourgogne, le Dimanche vingt-troisième jour d'Avril, mil cinq cents soixante-quatre.</reg>
@@ -159,7 +297,7 @@
             <reg resp="#relecture-norm">BOURGOGNE.</reg>
           </seg>
         </signed>
-        <p rend="styled">
+        </div><div><p rend="styled">
           <seg xml:id="proclamationdela00fran_s25">
             <orig><lb/>Auquel iour, par le commandement dudict<lb/>Seigneur furent außi faicts grands feux de<lb/>ioye par ladicte ville &amp; faulxbourgs d'icelle,<lb/>&amp; pluſieurs autres ſolennitez en tel cas re¬<lb/>quiſes &amp; accouſtumees.</orig>
             <reg resp="#relecture-norm">Auquel jour, par le commandement dudit Seigneur furent aussi faits grands feux de joie par ladite ville et faubourgs d'icelle, et plusieurs autres solennités en tel cas requises et accoutumées.</reg>
@@ -174,7 +312,7 @@
             <reg resp="#relecture-norm">EXTRAIT DU Privilège.</reg>
           </seg>
         </head>
-        <p rend="styled"><seg xml:id="proclamationdela00fran_s27"><orig><lb/>PAR lettres patentes du Roy, donnees à Paris le XVII<lb/>iour de Ianuier, mil cinq cens ſoixante trois, ſignees Par le<lb/>Roy en ſon Conſeil, BOVRDIN, &amp; ſeellees du grand<lb/>ſeel dudict Seigneur en cire iaulne ſur ſimple queue:</orig><reg resp="#relecture-norm">PAR lettres patentes du Roi, données à Paris le XVII jour de Janvier, mil cinq cents soixante-trois, signées Par le Roi en son Conseil, BOURDIN, et scellées du grand sceau dudit Seigneur en cire jaune sur simple queue:</reg></seg> <seg xml:id="proclamationdela00fran_s28"><orig>Confir¬<lb/>matiues d'autres lettres patentes donnees à Sainct Germain<lb/>en Laye le VIII Octobre, M. D. LXI, ſignees Par le Roy,<lb/>Vous Mõſieur le Chãcelier preſent, DE L'AVBES PI¬<lb/>NE, &amp; ſeellees comme deſſus:</orig><reg resp="#relecture-norm">Confirmatives d'autres lettres patentes données à Saint-Germain-en-Laye le VIII Octobre, M. D. LXI, signées Par le Roi, Vous Monsieur le Chancelier présent, DE L'AUBÉPINE, et scellées comme dessus:</reg></seg> <seg xml:id="proclamationdela00fran_s29"><orig>Verifiees en la Cour de Parle¬<lb/>ment à Paris le XVIII iour de Feburier audict an:</orig><reg resp="#relecture-norm">Vérifiées en la Cour de Parlement à Paris le XVIII jour de Février audit an:</reg></seg> <seg xml:id="proclamationdela00fran_s30"><orig>Il eſt per¬<lb/>mis à Robert Estienne ſon Imprimeur ordinaire, d'imprimer<lb/>ou faire imprimer, vendre &amp; debiter tous Edicts, Ordõnan¬<lb/>ces, Mandements, &amp; Lettres patẽtes,</orig><reg cert="high">Il est permis à Robert Estienne son Imprimeur ordinaire, d'imprimer ou faire imprimer, vendre et débiter tous Édits, Ordonnances, Mandements, et Lettres patentes,</reg></seg> <seg xml:id="proclamationdela00fran_s31"><orig>ſans qu'aultres Librai¬<lb/>res &amp; Imprimeurs les puiſſent imprimer, ne faire imprimer<lb/>durant le temps &amp; terme contenu eſdictes Lettres patentes:<lb/>ſi ce n'eſt du uouloir &amp; conſentemẽt dudict Eſtiẽne.</orig><reg resp="#relecture-norm">sans qu'autres Libraires et Imprimeurs les puissent imprimer, ni faire imprimer durant le temps et terme contenu èsdites Lettres patentes: si ce n'est du vouloir et consentement dudit Estienne.</reg></seg> <seg xml:id="proclamationdela00fran_s32"><orig>Sur peine<lb/>de confiſcation deſdicts liures, d'amende arbitraire, &amp; au¬<lb/>tres amendes, deſpens, dõmages &amp; intereſts dudict Eſtienne.</orig><reg resp="#relecture-norm">Sur peine de confiscation desdits livres, d'amende arbitraire, et autres amendes, dépens, dommages et intérêts dudit Estienne.</reg></seg></p>
+        <p rend="styled"><seg xml:id="proclamationdela00fran_s27"><orig><lb/>PAR lettres patentes du Roy, donnees à Paris le XVII<lb/>iour de Ianuier, mil cinq cens ſoixante trois, ſignees Par le<lb/>Roy en ſon Conſeil, BOVRDIN, &amp; ſeellees du grand<lb/>ſeel dudict Seigneur en cire iaulne ſur ſimple queue:</orig><reg resp="#relecture-norm">PAR lettres patentes du Roi, données à Paris le XVII jour de Janvier, mil cinq cents soixante-trois, signées Par le Roi en son Conseil, BOURDIN, et scellées du grand sceau dudit Seigneur en cire jaune sur simple queue:</reg></seg> <seg xml:id="proclamationdela00fran_s28"><orig>Confir¬<lb/>matiues d'autres lettres patentes donnees à Sainct Germain<lb/>en Laye le VIII Octobre, M. D. LXI, ſignees Par le Roy,<lb/>Vous Mõſieur le Chãcelier preſent, DE L'AVBES PI¬<lb/>NE, &amp; ſeellees comme deſſus:</orig><reg resp="#relecture-norm">Confirmatives d'autres lettres patentes données à Saint-Germain-en-Laye le VIII Octobre, M. D. LXI, signées Par le Roi, Vous Monsieur le Chancelier présent, DE L'AUBÉPINE, et scellées comme dessus:</reg></seg> <seg xml:id="proclamationdela00fran_s29"><orig>Verifiees en la Cour de Parle¬<lb/>ment à Paris le XVIII iour de Feburier audict an:</orig><reg resp="#relecture-norm">Vérifiées en la Cour de Parlement à Paris le XVIII jour de Février audit an:</reg></seg> <seg xml:id="proclamationdela00fran_s30"><orig>Il eſt per¬<lb/>mis à Robert Estienne ſon Imprimeur ordinaire, d'imprimer<lb/>ou faire imprimer, vendre &amp; debiter tous Edicts, Ordõnan¬<lb/>ces, Mandements, &amp; Lettres patẽtes,</orig><reg cert="high">Il est permis à Robert Estienne son Imprimeur ordinaire, d'imprimer ou faire imprimer, vendre et débiter tous Édits, Ordonnances, Mandements, et Lettres patentes,</reg></seg> <seg xml:id="proclamationdela00fran_s31"><orig>ſans qu'aultres Librai¬<lb/>res &amp; Imprimeurs les puiſſent imprimer, ne faire imprimer<lb/>durant le temps &amp; terme contenu eſdictes Lettres patentes:<lb/>ſi ce n'eſt du uouloir &amp; conſentemẽt dudict Eſtiẽne.</orig><reg resp="#relecture-norm">sans qu'autres Libraires et Imprimeurs les puissent imprimer, ne faire imprimer durant le temps et terme contenu èsdites Lettres patentes: si ce n'est du vouloir et consentement dudit Estienne.</reg></seg> <seg xml:id="proclamationdela00fran_s32"><orig>Sur peine<lb/>de confiſcation deſdicts liures, d'amende arbitraire, &amp; au¬<lb/>tres amendes, deſpens, dõmages &amp; intereſts dudict Eſtienne.</orig><reg resp="#relecture-norm">Sur peine de confiscation desdits livres, d'amende arbitraire, et autres amendes, dépens, dommages et intérêts dudit Estienne.</reg></seg></p>
         <pb facs="https://iiif.archive.org/image/iiif/3/proclamationdela00fran%2Fproclamationdela00fran_jp2.zip%2Fproclamationdela00fran_jp2%2Fproclamationdela00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/proclamationdela00fran$6/canvas"/>
         <pb facs="https://iiif.archive.org/image/iiif/3/proclamationdela00fran%2Fproclamationdela00fran_jp2.zip%2Fproclamationdela00fran_jp2%2Fproclamationdela00fran_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/proclamationdela00fran$7/canvas"/>
       </div>

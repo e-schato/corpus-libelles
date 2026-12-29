@@ -1,0 +1,335 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le povvoir et commission de Monseignevr l'illvstrissime &amp; reuerendissime Cardinal de Plaisance, legat deputé par le S. Siege Apostolique au Royaume de France.</title>
+        <author>
+          <orgName>Église catholique. pape (1592-1605 : Clement VIII)</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="24">24 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0097</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>Église catholique. pape (1592-1605 : Clement VIII)</orgName>
+          </author>
+          <title>Le povvoir et commission de Monseignevr l'illvstrissime &amp; reuerendissime Cardinal de Plaisance, legat deputé par le S. Siege Apostolique au Royaume de France.</title>
+          <publisher>Nivelle, Robert</publisher>
+          <date when="1592">1592</date>
+          <extent>16 p. 17 cm.</extent>
+          <idno type="OCLC">71776763</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1592ca</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lepovvoiretcommi00cath_0</idno>
+                <idno type="ARK">ark:/13960/t0tr1bb0t</idno>
+                <ref target="https://archive.org/details/lepovvoiretcommi00cath_0">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0097</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$1/canvas"/>
+        <note type="handwritten"><lb/>c. cpt</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$3/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$4/canvas"/>
+          <ab>
+            <seg xml:id="lepovvoiretcommi00cath_0_s1">
+              <orig><lb/>LE</orig>
+              <reg cert="high">LE</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s2">
+              <orig><lb/>POVVOIR ET</orig>
+              <reg resp="#relecture-claude">POUVOIR ET</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s3">
+              <orig><lb/>COMMISSION</orig>
+              <reg cert="high">COMMISSION</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s4">
+              <orig><lb/>DE MONSEIGNEVR L'ILLVSTRISSI¬<lb/>me &amp; Reuerendiſſime Cardinal de Plai¬<lb/>ſance, Legat deputé par le S. Siege</orig>
+              <reg resp="#relecture-claude">DE MONSEIGNEUR L'ILLUSTRISSIme et Révérendissime Cardinal de Plaisance, Légat député par le S. Siège</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s5">
+              <orig><lb/>Apoſtolique au Royaume</orig>
+              <reg resp="#relecture-claude">Apostolique au Royaume</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s6">
+              <orig><lb/>de France.</orig>
+              <reg cert="high">de France.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s7">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s8">
+              <orig><lb/>Chez Robert NIVELLE, ruë S. Iaques,</orig>
+              <reg resp="#relecture-claude">Chez Robert NIVELLE, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s9">
+              <orig><lb/>aux Cigognes.</orig>
+              <reg cert="high">aux Cigognes.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s10">
+              <orig><lb/>Et Rolin THIERRY, ruë S. Iaques,</orig>
+              <reg resp="#relecture-claude">Et Rolin THIERRY, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s11">
+              <orig><lb/>au Lis blanc.</orig>
+              <reg cert="high">au Lis blanc.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s12">
+              <orig><lb/>Imprimeur de la ſaincte Vnion.</orig>
+              <reg cert="high">Imprimeur de la sainte Union.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s13">
+              <orig><lb/>M. D. XCII.</orig>
+              <reg cert="low">M. D. XCII.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretcommi00cath_0_s14">
+              <orig><lb/>AVEC PRIVILEGE.</orig>
+              <reg cert="low">AVEC PRIVILÈGE.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>X</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$5/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1592 ca</note>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$6/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lepovvoiretcommi00cath_0_s15">
+            <orig><lb/>LE<lb/>POVVOIR ET<lb/>COMMISSION<lb/>DE MONSEIGNEVR<lb/>l'Jlluſtriſſime &amp; Reuerendiſſime Car¬<lb/>dinal de Plaiſance, Legat deputé<lb/>par le S. Siege Apoſtolique au<lb/>Royaume de France.</orig>
+            <reg resp="#relecture-claude">LE POUVOIR ET COMMISSION DE MONSEIGNEUR l'Illustrissime et Révérendissime Cardinal de Plaisance, Légat député par le S. Siège Apostolique au Royaume de France.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lepovvoiretcommi00cath_0_s16"><orig><lb/><hi rend="drop-capital">C</hi>LEMENT Eueſque Serui¬<lb/>teur des ſeruiteurs de Dieu<lb/>à noſtre tres-cher &amp; bien-<lb/>aimé fils Philippes Cardi¬<lb/>nal Preſtre du tiltre de S. Onuphre,<lb/>appellé le Cardinal de Plaiſance, No¬<lb/>ſtre Legat Lateral &amp; du S. Siege Apo¬<lb/>ſtolique au Royaume de Frãce, Salut<lb/>&amp; Apoſtolique benedictiõ.</orig><reg resp="#relecture-claude">CLÉMENT Évêque Serviteur des serviteurs de Dieu à notre très cher et bien-aimé fils Philippe Cardinal Prêtre du titre de S. Onuphre, appelé le Cardinal de Plaisance, Notre Légat Latéral et du S. Siège Apostolique au Royaume de France, Salut et Apostolique bénédiction.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s17"><orig>ENTRE<lb/>les penibles ſoucis que tire apres ſoy<lb/>la ſolicitude de l'Egliſe vniuerſelle,<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$7/canvas"/><milestone unit="page" n="4"/><lb/>nous n'en ſentons point de plus grief<lb/>ny plus importãt, que celuy que nous<lb/>ont apporté les guerres ciuiles &amp; inte¬<lb/>ſtines,</orig><reg resp="#relecture-claude">ENTRE les pénibles soucis que tire après soi la sollicitude de l'Église universelle, nous n'en sentons point de plus grief ni plus important, que celui que nous ont apporté les guerres civiles et intestines,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s18"><orig>dont ce tres-noble Royaume<lb/>de Frãce eſt affligé, au grand detrimẽt<lb/>de la foy Catholique en iceluy.</orig><reg cert="low">dont ce très noble Royaume de France est affligé, au grand détriment de la foi Catholique en icelui.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s19"><orig>Le<lb/>deuoir dõques de la charge à laquelle<lb/>il a pleu à Dieu noꝰ appeller, veut que<lb/>nous employons non ſeulement noz<lb/>pẽſees, mais auſſi tous noz deſſeins &amp;<lb/>efforts pour les eſtaindre &amp; aſſoupir.</orig><reg resp="#relecture-claude">Le devoir donc de la charge à laquelle il a plu à Dieu nous appeler, veut que nous employons non seulement nos pensées, mais aussi tous nos desseins et efforts pour les éteindre et assoupir.</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s20"><orig><lb/>Choſe à laquelle nous inuitent iour¬<lb/>nellement pluſieurs autres bons reſ¬<lb/>pects, &amp; laquelle principalement re¬<lb/>quierẽt de Nous, de leur propre droit<lb/>&amp; authorité,</orig><reg resp="#relecture-claude">Chose à laquelle nous invitent journellement plusieurs autres bons respects, et laquelle principalement requièrent de Nous, de leur propre droit et autorité,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s21"><orig>les merites des Roys tres-<lb/>Chreſtiens dudict Royaume, leſquels<lb/>ont iadis fauorablemẽt aſſiſté les ſou¬<lb/>uerains Põtifes de Rome, en leurs plus<lb/>grands trauaux &amp; difficultez.</orig><reg resp="#relecture-claude">les mérites des Rois très Chrétiens dudit Royaume, lesquels ont jadis favorablement assisté les souverains Pontifes de Rome, en leurs plus grands travaux et difficultés.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s22"><orig>Et certes<lb/>toutes &amp; quantesfois que nous venõs<lb/>à conſiderer l'excellence de tels meri¬<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$8/canvas"/><milestone unit="page" n="5"/><lb/>tes ( ce qui nous arriue tres-ſouuent)<lb/>Nous nous ſentons viuemẽt enflam¬<lb/>mez à dõner toute aide, faueur &amp; ſup¬<lb/>port à iceluy Royaume.</orig><reg resp="#relecture-claude">Et certes toutes et quantes fois que nous venons à considérer l'excellence de tels mérites (ce qui nous arrive très souvent) Nous nous sentons vivement enflammés à donner toute aide, faveur et support à icelui Royaume.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s23"><orig>Car la tran¬<lb/>quillité publique, y ayant eſté par plu¬<lb/>ſieurs fois agitee, ſ'y voit maintenant<lb/>en tel trouble; &amp; le poiſon des hereti¬<lb/>ques plus peſtifere &amp; mortel que tou¬<lb/>te autre ſorte de contagion,</orig><reg resp="#relecture-claude">Car la tranquillité publique, y ayant été par plusieurs fois agitée, s'y voit maintenant en tel trouble; et le poison des hérétiques plus pestifère et mortel que toute autre sorte de contagion,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s24"><orig>qui par<lb/>fois ſembloit y auoir eſté reprimé, taſ¬<lb/>che en telle maniere d'y reprendre au¬<lb/>iourd'huy nouuelles forces, que Nous<lb/>auons iugé eſtre du tout neceſſaire,</orig><reg resp="#relecture-claude">qui parfois semblait y avoir été réprimé, tâche en telle manière d'y reprendre aujourd'hui nouvelles forces, que Nous avons jugé être du tout nécessaire,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s25"><orig>de<lb/>moyẽner le pluſtoſt que faire ſe pour¬<lb/>ra vn bon accord &amp; vnion entre les<lb/>principaux Catholiques, trop hoſtile¬<lb/>ment animez &amp; armez les vns contre<lb/>les autres; &amp; d'arreſter quant &amp; quant<lb/>le cours des plus roides efforts des he¬<lb/>retiques.</orig><reg resp="#relecture-claude">de moyenner le plus tôt que faire se pourra un bon accord et union entre les principaux Catholiques, trop hostilement animés et armés les uns contre les autres; et d'arrêter quant et quant le cours des plus roides efforts des hérétiques.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s26"><orig>Et cõme ainſi ſoit que l'vn<lb/>&amp; l'autre de ces deux points depende<lb/>principalement de l'Election &amp; eſta¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$9/canvas"/><milestone unit="page" n="6"/><lb/>bliſſement d'vn Roy, qui ſoit vray de¬<lb/>fenſeur du repos public, &amp; ſincere ob¬<lb/>ſeruateur de la foy &amp; Religion Catho¬<lb/>lique;</orig><reg resp="#relecture-claude">Et comme ainsi soit que l'un et l'autre de ces deux points dépende principalement de l'Élection et établissement d'un Roi, qui soit vrai défenseur du repos public, et sincère observateur de la foi et Religion Catholique;</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s27"><orig>Et que telle Election ſoit non<lb/>ſeulement pourſuiuie &amp; recherchee<lb/>par tous les gens de bien dudict Roy¬<lb/>aume; mais encore generalement de¬<lb/>ſirée par tous les Princes de l'vniuers;</orig><reg cert="high">Et que telle Élection soit non seulement poursuivie et recherchée par tous les gens de bien dudit Royaume; mais encore généralement désirée par tous les Princes de l'univers;</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s28"><orig><lb/>Nous ſans auoir eſgard à aucune rai¬<lb/>ſon ou conſideration humaine; ains<lb/>nous eſtant propoſez deuant les yeux<lb/>la ſeule cauſe de Dieu, auõs bien vou¬<lb/>lu employer en ceſt affaire la meilleu¬<lb/>re part de noſtre ſolicitude.</orig><reg cert="low">Nous sans avoir égard à aucune raison ou considération humaine; ains nous étant proposés devant les yeux la seule cause de Dieu, avons bien voulu employer en cet affaire la meilleure part de notre sollicitude.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s29"><orig>Et partãt<lb/>apres en auoir meuremeut deliberé<lb/>auec noz venerables freres les Cardi¬<lb/>naux de la S. Egliſe Romaine, &amp; eu<lb/>ſur ce leur aduis;</orig><reg cert="low">Et partant après en avoir mûrement délibéré avec nos vénérables frères les Cardinaux de la S. Église Romaine, et eu sur ce leur avis;</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s30"><orig>Nous auons aduiſé<lb/>de vous creer, faire, eſtablir, cõſtituer<lb/>&amp; deputer, comme de noſtre authori¬<lb/>té Apoſtolique, par la teneur des pre¬<lb/>ſentes, Nous vous creõs,</orig><reg resp="#relecture-claude">Nous avons avisé de vous créer, faire, établir, constituer et députer, comme de notre autorité Apostolique, par la teneur des présentes, Nous vous créons,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s31"><orig>faiſons, eſta¬<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$10/canvas"/><milestone unit="page" n="7"/><lb/>bliſſons, conſtituons &amp; deputons no¬<lb/>ſtre Legat Lateral &amp; du S. Siege Apo¬<lb/>ſtolique audict Royaume de France,<lb/>ſes Prouinces, Seigneuries,</orig><reg resp="#relecture-claude">faisons, établissons, constituons et députons notre Légat Latéral et du S. Siège Apostolique audit Royaume de France, ses Provinces, Seigneuries,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s32"><orig>Duchez,<lb/>Citez, &amp; tous autres lieux par leſquels<lb/>il vous cõuiendra paſſer, à l'occaſiõ de<lb/>la preſente Legatiõ;</orig><reg resp="#relecture-claude">Duchés, Cités, et tous autres lieux par lesquels il vous conviendra passer, à l'occasion de la présente Légation;</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s33"><orig>Cõme celuy qui<lb/>par voſtre excellente prudence, &amp; par<lb/>l'experience que vous auez des affaires<lb/>dudict Royaume, pourrez procurer<lb/>ladicte Election d'vn Roy,</orig><reg cert="low">Comme celui qui par votre excellente prudence, et par l'expérience que vous avez des affaires dudit Royaume, pourrez procurer ladite Élection d'un Roi,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s34"><orig>enuers les<lb/>Prelats, principaux Seigneurs &amp; tou¬<lb/>tes autres perſonnes d'iceluy Royau¬<lb/>me, de quelque eſtat &amp; cõdition quel¬<lb/>les ſoient, auſquelles ladicte Election<lb/>appartient.</orig><reg resp="#relecture-claude">envers les Prélats, principaux Seigneurs et toutes autres personnes d'icelui Royaume, de quelque état et condition qu'elles soient, auxquelles ladite Élection appartient.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s35"><orig>Enquoy poſtpoſant auſſi<lb/>de voſtre part toute penſee &amp; affectiõ<lb/>humaine, vous deuez tendre à ce ſeul<lb/>but, que celuy qui ſera choiſi pour<lb/>Roy audict Royaume ſoit tel,</orig><reg cert="low">En quoi postposant aussi de votre part toute pensée et affection humaine, vous devez tendre à ce seul but, que celui qui sera choisi pour Roi audit Royaume soit tel,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s36"><orig>qu'ayãt<lb/>eſgard à ſa grande pieté, à ſa ſinguliere<lb/>deuotion &amp; ardent zele enuers la Re¬<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$11/canvas"/><milestone unit="page" n="8"/><lb/>ligion Catholique, &amp; à ſes autres ver¬<lb/>tus propres &amp; requiſes à vne charge &amp;<lb/>gouuernement de telle importance,</orig><reg cert="high">qu'ayant égard à sa grande piété, à sa singulière dévotion et ardent zèle envers la Religion Catholique, et à ses autres vertus propres et requises à une charge et gouvernement de telle importance,</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s37"><orig><lb/>l'adminiſtratiõ luy en puiſſe eſtre me¬<lb/>ritoirement deferee par le commun<lb/>conſentement de tous les gens de biẽ.</orig><reg cert="low">l'administration lui en puisse être méritoirement déférée par le commun consentement de tous les gens de bien.</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s38"><orig><lb/>Car il faut neceſſairement que celuy<lb/>qui doit commander à vn peuple per¬<lb/>ſeuerant, auec la benediction de Dieu,<lb/>en la foy Catholique, ait auſſi de ſa<lb/>part ſincerement imprimée en ſon<lb/>cœur la meſme foy Catholique, à la<lb/>defenſe de laquelle il ſe doit obliger<lb/>par ſerment ſolemnel:</orig><reg cert="low">Car il faut nécessairement que celui qui doit commander à un peuple persévérant, avec la bénédiction de Dieu, en la foi Catholique, ait aussi de sa part sincèrement imprimée en son cœur la même foi Catholique, à la défense de laquelle il se doit obliger par serment solennel:</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s39"><orig>A ce que l'au¬<lb/>thorité de tel ſermẽt ſoit accõpagnée<lb/>de Verité, Iugemẽt, &amp; Iuſtice.</orig><reg cert="high">À ce que l'autorité de tel serment soit accompagnée de Vérité, Jugement, et Justice.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s40"><orig>Eſtant<lb/>impoſſible qu'aucun vueille defendre<lb/>à bon eſcient ce à quoy il ne porte au¬<lb/>cun reſpect ny reuerence.</orig><reg resp="#relecture-claude">Étant impossible qu'aucun veuille défendre à bon escient ce à quoi il ne porte aucun respect ni révérence.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s41"><orig>Et nous ap¬<lb/>prend l'experience &amp; raiſon d'Eſtat,<lb/>que ce qui procede du Prince, ſ'eſcou¬<lb/>le fort aiſément parmy les ſubiects.</orig><reg cert="high">Et nous apprend l'expérience et raison d'État, que ce qui procède du Prince, s'écoule fort aisément parmi les sujets.</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s42"><orig><fw type="quiremarks"><lb/>Ce</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$12/canvas"/><milestone unit="page" n="9"/><lb/>Ce qui ſe voit encores confirmé par<lb/>l'ordre &amp; l'exemple des choſes natu¬<lb/>relles:</orig><reg cert="high">Ce qui se voit encore confirmé par l'ordre et l'exemple des choses naturelles:</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s43"><orig>Car ceſte vertu vitale qui eſt en<lb/>nous, ne pourroit penetrer &amp; ſ'eſtẽdre<lb/>par toutes les parties de noſtre corps,<lb/>ſi elle ne reſidoit au cœur.</orig><reg cert="high">Car cette vertu vitale qui est en nous, ne pourrait pénétrer et s'étendre par toutes les parties de notre corps, si elle ne résidait au cœur.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s44"><orig>Et ceſte fa¬<lb/>culté, qui fait que nous nous mouuõs<lb/>&amp; ſentons, ne ſe peut dilater &amp; reſpã¬<lb/>dre par tous les autres membres, ſinõ<lb/>à lors qu'elle ſe trouue ſaine &amp; vigou¬<lb/>reuſe au Chef.</orig><reg resp="#relecture-claude">Et cette faculté, qui fait que nous nous mouvons et sentons, ne se peut dilater et répandre par tous les autres membres, sinon alors qu'elle se trouve saine et vigoureuse au Chef.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s45"><orig>Et partãt ne peut eſtre<lb/>aucunement digne de ce Royaume,<lb/>celuy qui faict la guerre à la S. Egliſe<lb/>Catholique, qui rẽuerſe la foy Ortho¬<lb/>doxe, qui perſecute les gens de bien &amp;<lb/>vrais Catholiques,</orig><reg cert="low">Et partant ne peut être aucunement digne de ce Royaume, celui qui fait la guerre à la S. Église Catholique, qui renverse la foi Orthodoxe, qui persécute les gens de bien et vrais Catholiques,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s46"><orig>qui fomente la per¬<lb/>fidie &amp; deſloyauté des heretiques, qui<lb/>ne tient compte de cõpoſer les partia¬<lb/>litez &amp; diſſentions des Catholiques,<lb/>mais pluſtoſt ſ'eſtudie iournellement<lb/>d'enflammer de plus en plus leurs mu¬<lb/>tuelles animoſitez &amp; diſcordes.</orig><reg resp="#relecture-claude">qui fomente la perfidie et déloyauté des hérétiques, qui ne tient compte de composer les partialités et dissensions des Catholiques, mais plutôt s'étudie journellement d'enflammer de plus en plus leurs mutuelles animosités et discordes.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s47"><orig>Bref il<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$13/canvas"/><milestone unit="page" n="10"/><lb/>n'y a point de Royaume, où l'hereſie<lb/>cõmande, &amp; où la confuſion des Loix<lb/>Diuines met toute choſe en trouble<lb/>&amp; en deſordre.</orig><reg cert="low">Bref il n'y a point de Royaume, où l'hérésie commande, et où la confusion des Lois Divines met toute chose en trouble et en désordre.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s48"><orig>Au demeurant il faut<lb/>bien auec vn grand choix &amp; iugemẽt,<lb/>chercher &amp; trouuer vn perſõnage qui<lb/>puiſſe mettre la main au gouuernail<lb/>de ceſt Eſtat, &amp; le regir en toute pru¬<lb/>dẽce &amp; ſageſſe.</orig><reg resp="#relecture-claude">Au demeurant il faut bien avec un grand choix et jugement, chercher et trouver un personnage qui puisse mettre la main au gouvernail de cet État, et le régir en toute prudence et sagesse.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s49"><orig>Pourautãt que tous les<lb/>affaires en general, qui cõcernent l'ad¬<lb/>miniſtratiõ des Royaumes, eſtãt tres-<lb/>grands &amp; difficiles, ſi ceux qui ſ'en veu¬<lb/>lent meſler ſont foibles &amp; ineptes, ils<lb/>ſe trouuẽt incontinẽt accablez ſoubs<lb/>la peſanteur d'vne telle charge:</orig><reg resp="#relecture-claude">Pour autant que tous les affaires en général, qui concernent l'administration des Royaumes, étant très grands et difficiles, si ceux qui s'en veulent mêler sont faibles et ineptes, ils se trouvent incontinent accablés sous la pesanteur d'une telle charge:</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s50"><orig>Et<lb/>pourautant auſſi que les affaires dont<lb/>il eſt à preſent queſtion, ſont enuelop¬<lb/>pez de tãt de particulieres difficultez,<lb/>que ſans doubte aucun, ils ne doiuent<lb/>eſtre commis ny deferez, ſinõ à celuy<lb/>qui ſe trouuera tres-digne &amp; capable<lb/>de commander.</orig><reg resp="#relecture-claude">Et pour autant aussi que les affaires dont il est à présent question, sont enveloppés de tant de particulières difficultés, que sans doute aucun, ils ne doivent être commis ni déférés, sinon à celui qui se trouvera très digne et capable de commander.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s51"><orig>Et certes Nous meſ¬<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$14/canvas"/><milestone unit="page" n="11"/><lb/>me aurions tres-volontiers embraſſé<lb/>ceſte charge, &amp; à l'exemple de noz an¬<lb/>ciens predeceſſeurs aurions bien deſi¬<lb/>ré nous trãſporter en perſonne audict<lb/>Royaume,</orig><reg resp="#relecture-claude">Et certes Nous-même aurions très volontiers embrassé cette charge, et à l'exemple de nos anciens prédécesseurs aurions bien désiré nous transporter en personne audit Royaume,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s52"><orig>&amp; y reſpandre, où il en ſe¬<lb/>roit de beſoing, noſtre propre ſang &amp;<lb/>vie, pour la gloire de Dieu tout-puiſ¬<lb/>ſant, defenſe de la foy Catholique, &amp;<lb/>commun repos de toutes perſonnes;<lb/>n'euſt eſté l'entiere cõfiance que nous<lb/>auõs,</orig><reg resp="#relecture-claude">et y répandre, où il en serait de besoin, notre propre sang et vie, pour la gloire de Dieu tout-puissant, défense de la foi Catholique, et commun repos de toutes personnes; n'eût été l'entière confiance que nous avons,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s53"><orig>que vous pourrez, par voſtre ſin¬<lb/>guliere vertu &amp; pieté, parfaictemẽt ſa¬<lb/>tisfaire à ce qui eſt de noſtre deuoir, &amp;<lb/>venir heureuſement à bout de ce que<lb/>plus les gens de bien deſirent.</orig><reg cert="high">que vous pourrez, par votre singulière vertu et piété, parfaitement satisfaire à ce qui est de notre devoir, et venir heureusement à bout de ce que plus les gens de bien désirent.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s54"><orig>Au<lb/>moyen dequoy Nous admonneſtons<lb/>voſtre Sageſſe &amp; dexterité de procurer<lb/>à vous trouuer &amp; comparoiſtre pour<lb/>Nous &amp; le S. Siege Apoſtolique, en la¬<lb/>dicte Election,</orig><reg resp="#relecture-claude">Au moyen de quoi Nous admonestons votre Sagesse et dextérité de procurer à vous trouver et comparaître pour Nous et le S. Siège Apostolique, en ladite Élection,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s55"><orig>quand &amp; comme il en<lb/>ſera de beſoing; de vous eſtudier non<lb/>ſeulement de perſuader tout ce que<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$15/canvas"/><milestone unit="page" n="12"/><lb/>deſſus auſdicts Prelats, Principaux Sei¬<lb/>gneurs, &amp; toutes autres perſonnes d'i¬<lb/>celuy Royaume,</orig><reg cert="low">quand et comme il en sera de besoin; de vous étudier non seulement de persuader tout ce que dessus auxdits Prélats, Principaux Seigneurs, et toutes autres personnes d'icelui Royaume,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s56"><orig>de quelque Eſtat &amp;<lb/>condition qu'elles puiſſent eſtre; mais<lb/>auſſi de faire &amp; executer, auec tout le<lb/>ſoing, trauail, fidelité, auctorité, in¬<lb/>duſtrie,</orig><reg cert="low">de quelque État et condition qu'elles puissent être; mais aussi de faire et exécuter, avec tout le soin, travail, fidélité, autorité, industrie,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s57"><orig>&amp; diligence poſſible, tout ce<lb/>que verrez eſtre expedient &amp; ſalutaire<lb/>en Noſtre Seigneur.</orig><reg cert="high">et diligence possible, tout ce que verrez être expédient et salutaire en Notre Seigneur.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s58"><orig>D'vſer auſſi de<lb/>tout deuoir de prendre en voſtre par¬<lb/>ticule protection, &amp; de cõſeruer tous<lb/>les bons Catholiques, &amp; ceux-là notã¬<lb/>ment qui, tenãs les premiers rangs en¬<lb/>tre eux,</orig><reg cert="low">D'user aussi de tout devoir de prendre en votre particule protection, et de conserver tous les bons Catholiques, et ceux-là notamment qui, tenant les premiers rangs entre eux,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s59"><orig>ont pour la defenſe de la meſ¬<lb/>me Religion, ſouſtenu iuſques icy, &amp;<lb/>ſouſtiendront pour l'aduenir en tous<lb/>les endroits de ce Royaume, le faiz nõ<lb/>ſeulemẽt des conſeils &amp; deliberatiõs,</orig><reg resp="#relecture-claude">ont pour la défense de la même Religion, soutenu jusques ici, et soutiendront pour l'avenir en tous les endroits de ce Royaume, le faix non seulement des conseils et délibérations,</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s60"><orig><lb/>mais quaſi de tous les exploicts &amp;<lb/>actions, rendãt en celà vne tres-loüa¬<lb/>ble preuue de leur pieté &amp; conſtance:</orig><reg cert="low">mais quasi de tous les exploits et actions, rendant en cela une très louable preuve de leur piété et constance:</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s61"><orig><lb/>De taſcher à reduire les heretiques au<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$16/canvas"/><milestone unit="page" n="13"/><lb/>giron de l'Egliſe, en extirpant les meſ¬<lb/>mes hereſies:</orig><reg cert="high">De tâcher à réduire les hérétiques au giron de l'Église, en extirpant les mêmes hérésies:</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s62"><orig>Et finalement de confir¬<lb/>mer en la foy Catholique, &amp; ramener<lb/>à vne bonne concorde &amp; vnion les eſ¬<lb/>prits &amp; volontez de tous les Prelats,<lb/>principaux Seigneurs, Gentils-hom¬<lb/>mes &amp; autres perſonnes dudict Roy¬<lb/>aume, de quelque eſtat &amp; condition<lb/>qu'elles puiſſent eſtre.</orig><reg resp="#relecture-claude">Et finalement de confirmer en la foi Catholique, et ramener à une bonne concorde et union les esprits et volontés de tous les Prélats, principaux Seigneurs, Gentilshommes et autres personnes dudit Royaume, de quelque état et condition qu'elles puissent être.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s63"><orig>Exhortons<lb/>au reſte, prions &amp; adiurons par l'inti¬<lb/>me &amp; viſcerale miſericorde de Dieu<lb/>&amp; de Noſtre Seigneur IESVS-CHRIST,<lb/>tous &amp; chacuns noz venerables freres<lb/>les Primats,</orig><reg resp="#relecture-claude">Exhortons au reste, prions et adjurons par l'intime et viscérale miséricorde de Dieu et de Notre Seigneur JÉSUS-CHRIST, tous et chacuns nos vénérables frères les Primats,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s64"><orig>Archeueſques, Eueſques,<lb/>&amp; noz biẽ-aimez fils les Abbez, &amp; au¬<lb/>tres Prelats des Egliſes &amp; Monaſteres,<lb/>auec le reſte du Clergé en general, les<lb/>Princes,</orig><reg resp="#relecture-claude">Archevêques, Évêques, et nos bien-aimés fils les Abbés, et autres Prélats des Églises et Monastères, avec le reste du Clergé en général, les Princes,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s65"><orig>grands Seigneurs, Pairs de<lb/>France, Ducs, Marquis, Comtes, Barõs<lb/>&amp; autres Gentils-hommes, enſemble<lb/>tous les autres Corps, Ordres &amp; per¬<lb/>ſonnes d'iceluy Royaume,</orig><reg cert="high">grands Seigneurs, Pairs de France, Ducs, Marquis, Comtes, Barons et autres Gentilshommes, ensemble tous les autres Corps, Ordres et personnes d'icelui Royaume,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s66"><orig>qu'ils reuo¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$17/canvas"/><milestone unit="page" n="14"/><lb/>quẽt en leur memoire l'anciẽne vertu<lb/>de leurs Anceſtres, &amp; la publique trã¬<lb/>quillité dont ils ont iouy tandis que<lb/>d'vn meſme eſprit &amp; conſentemẽt,</orig><reg resp="#relecture-claude">qu'ils révoquent en leur mémoire l'ancienne vertu de leurs Ancêtres, et la publique tranquillité dont ils ont joui tandis que d'un même esprit et consentement,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s67"><orig>ils<lb/>ont religieuſement obſerué la S. Foy<lb/>Catholique:</orig><reg cert="high">ils ont religieusement observé la S. Foi Catholique:</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s68"><orig>Et ce faiſant que ceux<lb/>qui iuſques à preſẽt ont eſté les Chefs<lb/>des Catholiques, &amp; qui les ont aſſi¬<lb/>ſtez, perſeuerẽt en leur deuoir &amp; loüa¬<lb/>ble maniere de faire.</orig><reg resp="#relecture-claude">Et ce faisant que ceux qui jusques à présent ont été les Chefs des Catholiques, et qui les ont assistés, persévèrent en leur devoir et louable manière de faire.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s69"><orig>Et quant à ceux<lb/>qui ont fauoriſé les heretiques, &amp; ad¬<lb/>heré à leur party, qu'ils veuillẽt rẽtrer<lb/>en leur bon ſens, ſe ſeparans entiere¬<lb/>ment de ceux,</orig><reg resp="#relecture-claude">Et quant à ceux qui ont favorisé les hérétiques, et adhéré à leur parti, qu'ils veuillent rentrer en leur bon sens, se séparant entièrement de ceux,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s70"><orig>auec leſquels ne peut<lb/>ſubſiſter aucun lien de vraye ſocieté<lb/>&amp; conionction, à ce que tous d'vne<lb/>voix &amp; commun accord, en tant que<lb/>faire ſe pourra, ils eliſent vn Roy qui<lb/>par ſa pieté,</orig><reg cert="low">avec lesquels ne peut subsister aucun lien de vraie société et conjonction, à ce que tous d'une voix et commun accord, en tant que faire se pourra, ils élisent un Roi qui par sa piété,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s71"><orig>cõſeruant inuiolablemẽt<lb/>tout ce qui eſt de la foy Catholique,<lb/>&amp; eſtabliſſant le repos public, puiſſe<lb/>reſiſter aux efforts des plus obſtinez<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$18/canvas"/><milestone unit="page" n="15"/><lb/>heretiques,</orig><reg cert="high">conservant inviolablement tout ce qui est de la foi Catholique, et établissant le repos public, puisse résister aux efforts des plus obstinés hérétiques,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s72"><orig>confirmer la volonté des<lb/>Catholiques, qui ſe trouueront aucu¬<lb/>nement eſbranlez, &amp; apporter toute<lb/>ioye &amp; conſolation en l'ame de tous<lb/>les Orthodoxes &amp; fideles.</orig><reg cert="low">confirmer la volonté des Catholiques, qui se trouveront aucunement ébranlés, et apporter toute joie et consolation en l'âme de tous les Orthodoxes et fidèles.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s73"><orig>Et que ſur<lb/>tout ils vous rendent l'honneur &amp; reſ¬<lb/>pect qui uous eſt deu, comme à celuy<lb/>qui exercez noſtre charge &amp; du S. Sie¬<lb/>ge Apoſtolique, acquieſsãt au ſurplus<lb/>de telle maniere à voz ſalutaires con¬<lb/>ſeils &amp; aduertiſſemens,</orig><reg resp="#relecture-claude">Et que surtout ils vous rendent l'honneur et respect qui vous est dû, comme à celui qui exercez notre charge et du S. Siège Apostolique, acquiesçant au surplus de telle manière à vos salutaires conseils et avertissements,</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s74"><orig>qu'ils ſe rendẽt<lb/>dignes d'eſtre deliurez de tous leurs<lb/>maux, &amp; de ſe voir comblez en ceſte<lb/>vie &amp; en l'autre de tout bon-heur &amp;<lb/>proſperité.</orig><reg cert="high">qu'ils se rendent dignes d'être délivrés de tous leurs maux, et de se voir comblés en cette vie et en l'autre de tout bonheur et prospérité.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s75"><orig>Ne ſoit donques en aucu¬<lb/>ne ſorte loiſible à hõme qui viue d'o¬<lb/>ſer enfraindre, n'y temerairement cõ¬<lb/>treuenir à la teneur de ceſte Noſtre<lb/>Conſtitution, creation, deputation,<lb/>admonneſtemens, exhortations, prie¬<lb/>res &amp; adiurations ſuſdites.</orig><reg resp="#relecture-claude">Ne soit donc en aucune sorte loisible à homme qui vive d'oser enfreindre, ni témérairement contrevenir à la teneur de cette Notre Constitution, création, députation, admonestements, exhortations, prières et adjurations susdites.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s76"><orig>Que ſi au¬<lb/>cun ſ'ingere d'attenter quelque choſe<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$19/canvas"/><milestone unit="page" n="16"/><lb/>au contraire, qu'il ſçache qu'il encour¬<lb/>ra le courroux &amp; indignation de Dieu<lb/>tout-puiſſant, &amp; de ſes bien-heureux<lb/>Apoſtres ſainct Pierre &amp; ſainct Paul.</orig><reg cert="high">Que si aucun s'ingère d'attenter quelque chose au contraire, qu'il sache qu'il encourra le courroux et indignation de Dieu tout-puissant, et de ses bienheureux Apôtres saint Pierre et saint Paul.</reg></seg></p>
+        <dateline>
+          <seg xml:id="lepovvoiretcommi00cath_0_s77">
+            <orig><lb/>DONNE' à Rome au Palais de S.<lb/>Pierre, l'an de l'incarnation de Noſtre<lb/>Seigneur, M. D. XCII. le 15. iour<lb/>d'Auril, en l'an premier de noſtre<lb/>Pontificat.</orig>
+            <reg resp="#relecture-claude">DONNÉ à Rome au Palais de S. Pierre, l'an de l'incarnation de Notre Seigneur, M. D. XCII. le 15. jour d'Avril, en l'an premier de notre Pontificat.</reg>
+          </seg>
+          <seg xml:id="lepovvoiretcommi00cath_0_s78">
+            <orig><lb/>Signé,</orig>
+            <reg cert="high">Signé,</reg>
+          </seg>
+        </dateline>
+        <signed>
+          <seg xml:id="lepovvoiretcommi00cath_0_s79">
+            <orig><lb/>G. Baſtonus Prodatarius.</orig>
+            <reg cert="low">G. Bastonus Prodatarius.</reg>
+          </seg>
+          <seg xml:id="lepovvoiretcommi00cath_0_s80">
+            <orig><lb/>M. Veſtrius Barbianus.</orig>
+            <reg resp="#relecture-claude">M. Vestrius Barbianus.</reg>
+          </seg>
+        </signed>
+        <signed>
+          <seg xml:id="lepovvoiretcommi00cath_0_s81">
+            <orig><lb/>Et ſur le reply, S. de Vrſinis.</orig>
+            <reg resp="#relecture-claude">Et sur le repli, S. de Ursinis.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p rend="styled"><seg xml:id="lepovvoiretcommi00cath_0_s82"><orig><lb/>Et au doz, Regiſtrata apud Marcellum Se¬<lb/>cretarium:</orig><reg cert="low">Et au dos, Registrata apud Marcellum Secretarium:</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s83"><orig>Seellé d'vne bulle de plomb pendante<lb/>à vne cordelette de chanure.</orig><reg resp="#relecture-claude">Scellé d'une bulle de plomb pendante à une cordelette de chanvre.</reg></seg></p>
+        <p rend="styled"><seg xml:id="lepovvoiretcommi00cath_0_s84"><orig><lb/>Leu, publié, &amp; enregiſtré, ouy, &amp; ce<lb/>requeranr le Procureur general du Roy.</orig><reg resp="#relecture-claude">Lu, publié, et enregistré, ouï, et ce requérant le Procureur général du Roi.</reg></seg><seg xml:id="lepovvoiretcommi00cath_0_s85"><orig><lb/>Faict en Parlement, le xxvij.</orig><reg resp="#relecture-claude">Fait en Parlement, le xxvii.</reg></seg> <seg xml:id="lepovvoiretcommi00cath_0_s86"><orig>Octobre,<lb/>1592.</orig><reg cert="high">Octobre, 1592.</reg></seg></p>
+        <signed>
+          <seg xml:id="lepovvoiretcommi00cath_0_s87">
+            <orig><lb/>Signé,<lb/>DV-TILLET.</orig>
+            <reg cert="low">Signé, DU-TILLET.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretcommi00cath_0%2Flepovvoiretcommi00cath_0_jp2.zip%2Flepovvoiretcommi00cath_0_jp2%2Flepovvoiretcommi00cath_0_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/lepovvoiretcommi00cath_0$23/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

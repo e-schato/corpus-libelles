@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La deffaicte de trois cornettes de reistres par commandement de monseigneur le duc de Guise</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-11850</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>La deffaicte de trois cornettes de reistres par commandement de monseigneur le duc de Guise</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>I. Pillehotte</publisher>
+          <date when="1587">1587</date>
+          <extent>8 p. 17 cm.</extent>
+          <idno type="USTC">11850</idno>
+          <idno type="OCLC">58649445</idno>
+          <ref target="https://www.ustc.ac.uk/editions/11850">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1587d</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">ladeffaitedetroi00pill</idno>
+                <idno type="ARK">ark:/13960/t4gn3m82x</idno>
+                <ref target="https://archive.org/details/ladeffaitedetroi00pill">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/ladeffaitedetroi00pill/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79520k">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude) ; une personne a tranché ses doutes.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-11850</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$1/canvas"/>
+        <note type="handwritten"><lb/>69</note>
+        <note type="handwritten"><lb/>114</note>
+        <note type="handwritten"><lb/>629 190m</note>
+        <note type="handwritten"><lb/>acc 8660</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$3/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$4/canvas"/>
+          <ab>
+            <seg xml:id="ladeffaitedetroi00pill_s1">
+              <orig><lb/>LA</orig>
+              <reg cert="high">LA</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s2">
+              <orig><lb/>DEFFAITE DE</orig>
+              <reg resp="#relecture-claude">DÉFAITE DE</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s3">
+              <orig><lb/>TROIS CORNETTES</orig>
+              <reg cert="high">TROIS CORNETTES</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s4">
+              <orig><lb/>DE REISTRES PAR</orig>
+              <reg resp="#relecture-claude">DE REÎTRES PAR</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s5">
+              <orig><lb/>commandement de Monſei¬<lb/>gneur le Duc de Guiſe.</orig>
+              <reg cert="high">commandement de Monseigneur le Duc de Guise.</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s6">
+              <orig><lb/>A LYON,</orig>
+              <reg cert="high">À LYON,</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s7">
+              <orig><lb/>PAR IEAN PILLEHOTTE.</orig>
+              <reg cert="high">PAR JEAN PILLEHOTTE.</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s8">
+              <orig><lb/>M. D. LXXXVII.</orig>
+              <reg cert="low">M. D. LXXXVII.</reg>
+            </seg>
+            <seg xml:id="ladeffaitedetroi00pill_s9">
+              <orig><lb/>Auec approbation.</orig>
+              <reg cert="high">Avec approbation.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>23</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$5/canvas"/>
+        <note type="handwritten"><lb/>dx</note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1587d</note>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$6/canvas"/>
+        <milestone unit="page" n="3"/>
+        <note type="handwritten"><lb/>47-2035</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="ladeffaitedetroi00pill_s10">
+            <orig><lb/>LA DEFFAITE<lb/>DE TROIS COR¬<lb/>netes de Reiſtres par Monſeig¬<lb/>neur le Duc de Guyſe.</orig>
+            <reg resp="#relecture-claude">LA DÉFAITE DE TROIS CORnettes de Reîtres par Monseigneur le Duc de Guise.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="ladeffaitedetroi00pill_s11"><orig><lb/><hi rend="drop-capital">I</hi>L a touſiours mal pris aux<lb/>ſubiects, leſquels ſous<lb/>voille &amp; pretexte d'vne<lb/>nouuelle religion ont vou<lb break="no"/>lu remuer menage, ſe re¬<lb/>beller &amp; ſecouer, s'il leur eſtoit poſsi¬<lb/>ble, le ioug de leur Roys &amp; Princes na¬<lb/>turels.</orig><reg resp="#relecture-claude">IL a toujours mal pris aux sujets, lesquels sous voile et prétexte d'une nouvelle religion ont voulu remuer ménage, se rebeller et secouer, s'il leur était possible, le joug de leurs Rois et Princes naturels.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s12"><orig>Car comme les Roys ſont inſti¬<lb/>tuez &amp; eſleuez en ce magnifique de¬<lb/>gré pour commander &amp; maiſtriſer le<lb/>peuple d'vn Royaume par la volonté<lb/>de Dieu, lequel en iceux veut repre¬<lb/>ſenter les craions de ſa maieſté.</orig><reg resp="#relecture-claude">Car comme les Rois sont institués et élevés en ce magnifique degré pour commander et maîtriser le peuple d'un Royaume par la volonté de Dieu, lequel en iceux veut représenter les crayons de sa majesté.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s13"><orig>Auſſi<fw type="quiremarks"><lb/>A 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$7/canvas"/><milestone unit="page" n="4"/><lb/>c'eſt luy qui prẽd leur cauſe en main, les<lb/>tient ſoubs ſes ailles &amp; protection, s'op¬<lb/>poſe à l'effort &amp; violẽce de ceux qui le¬<lb/>uent la teſte contre iceux: les maintient<lb/>heureuſement en leurs ſceptres &amp; cou¬<lb/>ronnes,</orig><reg resp="#relecture-claude">Aussi c'est lui qui prend leur cause en main, les tient sous ses ailes et protection, s'oppose à l'effort et violence de ceux qui lèvent la tête contre iceux: les maintient heureusement en leurs sceptres et couronnes,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s14"><orig>&amp; renuerſe les mauuaiſes entre¬<lb/>priſes que tels ennemis ourdiſſent con¬<lb/>tre la felicité &amp; tranquillité de leurs e¬<lb/>ſtats.</orig><reg resp="#relecture-claude">et renverse les mauvaises entreprises que tels ennemis ourdissent contre la félicité et tranquillité de leurs états.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s15"><orig>Il y en a vne infinité, s'il falloit re¬<lb/>chercher de loin, leſquels en pourroient<lb/>porter teſmoignage: mais ſans ſortir de<lb/>ce Royaume, ſi l'on veut mettre en ligne<lb/>de compte &amp; faire denombrement des<lb/>malheurs auſquels ſe ſõt precipitez tel¬<lb/>le maniere de gens,</orig><reg resp="#relecture-claude">Il y en a une infinité, s'il fallait rechercher de loin, lesquels en pourraient porter témoignage: mais sans sortir de ce Royaume, si l'on veut mettre en ligne de compte et faire dénombrement des malheurs auxquels se sont précipités telle manière de gens,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s16"><orig>on trouuera que tou<lb break="no"/>tes les guerres, menees, &amp; deſſeins que<lb/>ceux de la Pretendue opinion ont ſceu<lb/>dreſſer &amp; entreprendre depuis que le ve<lb break="no"/>nim &amp; peſte de la religion a infecté la<lb/>France,</orig><reg resp="#relecture-claude">on trouvera que toutes les guerres, menées, et desseins que ceux de la Prétendue opinion ont su dresser et entreprendre depuis que le venin et peste de la religion a infecté la France,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s17"><orig>n'ont iamais reüſſy ſinon à leur<lb/>dommage &amp; à la grande perte &amp; deſo¬<lb/>lation de leurs biẽs &amp; de leurs vies: mais<fw type="quiremarks"><lb/>comme</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$8/canvas"/><milestone unit="page" n="5"/><lb/>comme de l'hydre il en reſtoit touſiours<lb/>des teſtes à couper,</orig><reg resp="#relecture-claude">n'ont jamais réussi sinon à leur dommage et à la grande perte et désolation de leurs biens et de leurs vies: mais comme de l'hydre il en restait toujours des têtes à couper,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s18"><orig>&amp; en naiſſoit conti¬<lb/>nuelle beſongne, auſſi quelques playes<lb/>qu'ils ayent receues, quelques victoires<lb/>que l'on ait rapporté d'eux, il a eſté im¬<lb/>poſſible d'exterminer de tout poinct ce<lb/>monſtre enuenimé,</orig><reg resp="#relecture-claude">et en naissait continuelle besogne, aussi quelques plaies qu'ils aient reçues, quelques victoires que l'on ait rapporté d'eux, il a été impossible d'exterminer de tout point ce monstre envenimé,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s19"><orig>tant il a ietté lon¬<lb/>gues racines en ce lamẽtable Royaume.</orig><reg cert="high">tant il a jeté longues racines en ce lamentable Royaume.</reg></seg><seg xml:id="ladeffaitedetroi00pill_s20"><orig><lb/>Voila vn chaſteau dementelé, voila vne<lb/>ville priſe &amp; miſe à ſac, voila vne plaine<lb/>enſanglantee &amp; couuerte de leurs corps:<lb/>&amp; toutefois c'eſt touſiours à recõmen¬<lb/>cer &amp; retixtre de nouueau,</orig><reg resp="#relecture-claude">Voilà un château démantelé, voilà une ville prise et mise à sac, voilà une plaine ensanglantée et couverte de leurs corps: et toutefois c'est toujours à recommencer et retistre de nouveau,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s21"><orig>ſans que le reſ¬<lb/>pect, l'obeiſsãce naturelle, la maieſté de<lb/>leur Roy, voire l'honneur &amp; crainte de<lb/>Dieu les puiſſe amener à la recognoiſsãce<lb/>de leur faute &amp; amẽdement de leur vie.</orig><reg cert="low">sans que le respect, l'obéissance naturelle, la majesté de leur Roi, voire l'honneur et crainte de Dieu les puisse amener à la reconnaissance de leur faute et amendement de leur vie.</reg></seg><seg xml:id="ladeffaitedetroi00pill_s22"><orig><lb/>Qve ſi les pertes &amp; decõfitures qu'ils ont<lb/>experimẽté &amp; ſouffert deux ou trois an¬<lb/>nees &amp; quelques moys, leur ſemblent ja<lb/>vieilles &amp; hors de memoire: la fraiſche &amp;<lb/>recente route,</orig><reg resp="#relecture-claude">Que si les pertes et déconfitures qu'ils ont expérimenté et souffert deux ou trois années et quelques mois, leur semblent jà vieilles et hors de mémoire: la fraîche et récente route,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s23"><orig>&amp; le miſerable carnage<fw type="quiremarks"><lb/>a<lb/>3</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$9/canvas"/><milestone unit="page" n="6"/><lb/>des Suyſſes, les deuroient faire ſages<lb/>&amp; diuertir leurs eſprits &amp; leurs mains de<lb/>leurs cruelles deliberations, veu qu'ils ne<lb/>peuuent attendre de l'yſſue de la guerre<lb/>qui eſt encore indeciſe,</orig><reg resp="#relecture-claude">et le misérable carnage des Suisses, les devraient faire sages et divertir leurs esprits et leurs mains de leurs cruelles délibérations, vu qu'ils ne peuvent attendre de l'issue de la guerre qui est encore indécise,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s24"><orig>que la meſme<lb/>fortune, laquelle a proſterné vne partie<lb/>de leur puiſſance dés le commencemẽt.</orig><reg cert="high">que la même fortune, laquelle a prosterné une partie de leur puissance dès le commencement.</reg></seg><seg xml:id="ladeffaitedetroi00pill_s25"><orig><lb/>Car les Reitres &amp; Allemans ne ſont plus<lb/>valeureux que les Suyſſes, les Suiſſes,<lb/>que leſdits François qui les ont taillé en<lb/>pieces.</orig><reg resp="#relecture-claude">Car les Reîtres et Allemands ne sont plus valeureux que les Suisses, les Suisses, que lesdits Français qui les ont taillés en pièces.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s26"><orig>Qu'eſtce donc qu'eſpere l'Al¬<lb/>leman ſinon que les bras des François,<lb/>leſquels ſe ſont deſgourdis auec leurs<lb/>cõpagnons executent ſur eux ſemblable<lb/>boucherie.</orig><reg resp="#relecture-claude">Qu'est-ce donc qu'espère l'Allemand sinon que les bras des Français, lesquels se sont dégourdis avec leurs compagnons exécutent sur eux semblable boucherie.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s27"><orig>De fait ce iours paſſez mon¬<lb/>ſeigneur le Duc de Guiſe eſtant aduerti<lb/>que trois cornettes de Reitres de l'armee<lb/>de ceux de la religion pour loger en vn<lb/>village nõ eloigné des frõtieres de Lor¬<lb/>raine entre Nãcy &amp; Blamon,</orig><reg resp="#relecture-claude">De fait ces jours passés monseigneur le Duc de Guise étant averti que trois cornettes de Reîtres de l'armée de ceux de la religion pour loger en un village non éloigné des frontières de Lorraine entre Nancy et Blamont,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s28"><orig>depeſcha di<lb break="no"/>ligemment deux cens hommes à cheual<lb/>ſous la conduite des Sieurs Rone &amp; de<fw type="quiremarks"><lb/>la</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$10/canvas"/><milestone unit="page" n="7"/><lb/>la Route, bien armez, &amp; ſur tout biẽ diſ¬<lb/>poſez de combatre vaillamment &amp; bien<lb/>frotter s'il les rencontroit,</orig><reg resp="#relecture-claude">dépêcha diligemment deux cents hommes à cheval sous la conduite des Sieurs Rone et de la Route, bien armés, et surtout bien disposés de combattre vaillamment et bien frotter s'il les rencontrait,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s29"><orig>ou que leſdits<lb/>vouluſſent attendre la charge ce qu'ils<lb/>ne faillirent.</orig><reg cert="high">ou que lesdits voulussent attendre la charge ce qu'ils ne faillirent.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s30"><orig>Car eſtant arriuez pres du<lb/>village &amp; apperceuans iceux Reitres ils<lb/>s'elancerent de telle violence &amp; roideur<lb/>contre eux qu'ils, ſentirent plutoſt les<lb/>coups &amp; la fureur des lances &amp; du cou¬<lb/>telas que le bruit &amp; nouuelle de la venue<lb/>des noſtres.</orig><reg resp="#relecture-claude">Car étant arrivés près du village et apercevant iceux Reîtres ils s'élancèrent de telle violence et raideur contre eux qu'ils, sentirent plus tôt les coups et la fureur des lances et du coutelas que le bruit et nouvelle de la venue des nôtres.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s31"><orig>De maniere que quelque re¬<lb/>ſiſtance &amp; effort qu'ils feiſſent pour ſe<lb/>deffendre, en peu d'heure ils feirẽt telle<lb/>execution, qu'il demeura du coſté des<lb/>Reitres cinq cens hõmes eſtendus ſur la<lb/>place,</orig><reg resp="#relecture-claude">De manière que quelque résistance et effort qu'ils fissent pour se défendre, en peu d'heure ils firent telle exécution, qu'il demeura du côté des Reîtres cinq cents hommes étendus sur la place,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s32"><orig>&amp; ſans grande perte des noſtres, &amp;<lb/>ſix vingts qui furent menez priſonniers,<lb/>&amp; de vingt cinq à trẽte chariots ſans cõ¬<lb/>ter d'autres leſquels pour eſtre malaiſez<lb/>à conduire l'on laiſſa apres auoir tué les<lb/>cheuaux &amp; couppé l'atelage.</orig><reg resp="#relecture-claude">et sans grande perte des nôtres, et six vingts qui furent menés prisonniers, et de vingt-cinq à trente chariots sans compter d'autres lesquels pour être malaisés à conduire l'on laissa après avoir tué les chevaux et coupé l'attelage.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s33"><orig>Mais en re¬<lb/>compence il en fut pris ſix cens autres<fw type="quiremarks"><lb/>A<lb/>4</fw><pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$11/canvas"/><milestone unit="page" n="8"/><lb/>cheuaux des meilleurs &amp; plus choiſis.</orig><reg cert="low">Mais en récompense il en fut pris six cents autres chevaux des meilleurs et plus choisis.</reg></seg><seg xml:id="ladeffaitedetroi00pill_s34"><orig><lb/>Auſſi furẽt laiſſees trois cornettes, dont<lb/>deux s'eſgarerent durant la nuict, auſſi<lb/>qu'il venoit deux mille Reitres de ſe¬<lb/>cours l'autre a eſté enuoyé au Roy pour<lb/>teſmoignage d'vn ſi braue exploit &amp; de<lb/>la valeur &amp; magnanimité de monſei¬<lb/>gneur le Duc de Guyſe,</orig><reg resp="#relecture-claude">Aussi furent laissées trois cornettes, dont deux s'égarèrent durant la nuit, aussi qu'il venait deux mille Reîtres de secours l'autre a été envoyé au Roi pour témoignage d'un si brave exploit et de la valeur et magnanimité de monseigneur le Duc de Guise,</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s35"><orig>auquel Dieu dõ¬<lb/>ne la grace de continuer en ſes victoires<lb/>à l'honneur de Dieu, au grand conten¬<lb/>tement du Roy &amp; au ſolagement de ce<lb/>royaume.</orig><reg resp="#relecture-claude">auquel Dieu donne la grâce de continuer en ses victoires à l'honneur de Dieu, au grand contentement du Roi et au soulagement de ce royaume.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="ladeffaitedetroi00pill_s36">
+            <orig><lb/>APROBATION.</orig>
+            <reg resp="#relecture-claude">APPROBATION.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="ladeffaitedetroi00pill_s37"><orig><lb/>Nous Docteurs ſous-ſignez confeſſons auoir<lb/>leu le traicté de la Deffaite de trois cornettes de<lb/>Reiſtres par le commandement de Monſeigneur<lb/>Duc de Guyſe, auquel n'auons rien trouué qui<lb/>ſoit contraire à la religion Catholique Apo¬<lb/>ſtolicque &amp; Romaine.</orig><reg resp="#relecture-claude">Nous Docteurs soussignés confessons avoir lu le traité de la Défaite de trois cornettes de Reîtres par le commandement de Monseigneur Duc de Guise, auquel n'avons rien trouvé qui soit contraire à la religion Catholique Apostolique et Romaine.</reg></seg> <seg xml:id="ladeffaitedetroi00pill_s38"><orig>En teſmoin de quoy nous<lb/>auons ſigné ces preſentes le quatrieme Septem¬<lb/>bre 1587.</orig><reg cert="low">En témoin de quoi nous avons signé ces présentes le quatrième Septembre 1587.</reg></seg></p>
+        <signed>
+          <seg xml:id="ladeffaitedetroi00pill_s39">
+            <orig><lb/>Signé N. Dandigny &amp; Peſchant.</orig>
+            <reg cert="low">Signé N. Dandigny et Peschant.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$12/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$13/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$14/canvas"/>
+        <note type="handwritten"><lb/>m</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/ladeffaitedetroi00pill%2Fladeffaitedetroi00pill_jp2.zip%2Fladeffaitedetroi00pill_jp2%2Fladeffaitedetroi00pill_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/ladeffaitedetroi00pill$15/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

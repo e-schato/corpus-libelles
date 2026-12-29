@@ -1,18 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Arrest de la Covr de Parlement seante a Tours: svr les bvlles monitoriales de Gregoire</title>
+        <author>
+          <orgName>France. Parlement (Tours)</orgName>
+        </author>
         <respStmt>
-          <resp>Transcription automatique (OCR) et encodage</resp>
-          <name xml:id="resp1">Chaîne automatique D-FINE / kraken / LADAS2TEI</name>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
           <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
           <name>e-schato</name>
         </respStmt>
       </titleStmt>
+      <extent>
+        <measure unit="image" quantity="2">2 images</measure>
+      </extent>
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">ustc-19155</idno>
@@ -20,43 +33,146 @@
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
       </publicationStmt>
       <sourceDesc>
-        <bibl>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Parlement (Tours)</orgName>
+          </author>
           <title>Arrest de la Covr de Parlement seante a Tours: svr les bvlles monitoriales de Gregoire</title>
           <date when="1591">1591</date>
           <idno type="USTC">19155</idno>
-          <distributor>Internet Archive</distributor>
-          <idno type="scan">arrestdelacovrde00fran_32</idno>
-          <ref target="https://archive.org/download/arrestdelacovrde00fran_32/arrestdelacovrde00fran_32.pdf">Numérisation utilisée</ref>
+          <idno type="OCLC">61160832</idno>
+          <ref target="https://www.ustc.ac.uk/editions/19155">Universal Short Title Catalogue</ref>
         </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case Wing folio Z144 .A1 v. 1 no. 18</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">arrestdelacovrde00fran_32</idno>
+                <idno type="ARK">ark:/13960/t97713f3r</idno>
+                <ref target="https://archive.org/details/arrestdelacovrde00fran_32">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/arrestdelacovrde00fran_32/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue : les corrections proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
       <appInfo>
-        <application ident="kraken" version="7.2">
-          <desc>Segmentation en lignes (blla par défaut) et OCR</desc>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-06">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
         </application>
-        <application ident="dfine-kraken" version="0.4.4">
-          <desc>Analyse de mise en page (modèle dfine_ladas)</desc>
+        <application ident="kraken" version="7.2" when="2026-12-06">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
         </application>
-        <application ident="LADAS2TEI" version="git">
-          <desc>Conversion ALTO LADaS vers TEI</desc>
+        <application ident="Qwen" version="3.5" when="2026-12-06">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
-        <application ident="FreEMnorm" version="202503">
-          <desc>Normalisation : M2M100 (reg) contrôlé par Marian</desc>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
-      <p>Modèle OCR : catmus_s_long.mlmodel. Zones nommées selon SegmOnto / LADaS. OCR relu : les lignes dont Qwen3.5-9B proposait de corriger la lecture ont été tranchées à la main ; les autres lignes sont celles de l'OCR.</p>
-      <p>Texte découpé en segments (après . ; : ! ? puis virgules si trop long). &lt;orig&gt; : texte diplomatique de l'OCR avec ses &lt;lb/&gt;/&lt;pb/&gt; ; &lt;reg&gt; : forme normalisée automatique (ſ ramené à s avant normalisation). @cert="low" : Marian et M2M100 divergent.</p>
     </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
     <revisionDesc>
-      <change when="2026-12-29" who="#resp1">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-10">Publication dans le corpus e-schato sous l'identifiant ustc-19155</change>
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
       <change when="2026-12-10">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
       <change when="2026-12-12">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
       <change when="2026-12-28">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
+      <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
       <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
       <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-19155</change>
     </revisionDesc>
@@ -78,7 +194,7 @@
             <reg resp="#relecture-norm">SUR LES BULLES MONITORIALES de Grégoire, se disant Pape, etc.</reg>
           </seg>
         </head>
-        <p><seg xml:id="arrestdelacovrde00fran_32_s3"><orig><lb/><hi rend="drop-capital">L</hi>A cour ordonne, que ſur le reply des lettres ſera mis, Leuës, publi¬<lb/>eès, &amp; enregiſtrèes, ouy &amp; ce requerant le procureur general du Roy:</orig><reg resp="#relecture-norm">LA cour ordonne, que sur le repli des lettres sera mis, Lues, publiées, et enregistrées, ouï et ce requérant le procureur général du Roi:</reg></seg><seg xml:id="arrestdelacovrde00fran_32_s4"><orig><lb/>Et ayant eſgard au ſurplus des concluſions par luy priſes, A<lb/>declarè &amp; declare les bulles monitoriales donneès a Rome le<lb/>premier jour de Mars 1590,</orig><reg resp="#relecture-norm">Et ayant égard au surplus des conclusions par lui prises, A déclaré et déclare les bulles monitoriales données à Rome le premier jour de Mars 1590,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s5"><orig>nulles, abuſiues, ſeditieuſes, damna¬<lb/>bles, pleines d'impietez &amp; impoſtures: contraires aux ſaints de¬<lb/>crets, droits, franchiſes &amp; libertez de l'Egliſe Gallicane:</orig><reg resp="#relecture-norm">nulles, abusives, séditieuses, damnables, pleines d'impiétés et impostures: contraires aux saints décrets, droits, franchises et libertés de l'Église Gallicane:</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s6"><orig>Ordon¬<lb/>ne que les copies ſeellées du ſeau de Marcelline Landriane, ſouſſignéez, Seſteline<lb/>Lanpineto, ſeront laceréez par l'executeur de la haute juſtice: &amp; bruslées a un feu,<lb/>qui pour ceſt effect ſera allumè deuant la grand porte du palais.</orig><reg resp="#relecture-norm">Ordonne que les copies scellées du sceau de Marcelline Landriane, soussignées, Sesteline Lanpineto, seront lacérées par l'exécuteur de la haute justice: et brûlées à un feu, qui pour cet effet sera allumé devant la grand porte du palais.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s7"><orig>A faict inhibitions<lb/>&amp; desfences ſur crime &amp; peine de lese maieſtè, a tous prelats, curez, vicaires, &amp; au¬<lb/>tres Eccleſiaſtiques, d'en publier aucunes copies: &amp; a toutes perſoñes de quelque<lb/>eſtat, qualitè &amp; condition qu'elles ſoient, d'y obeir, d'en auoir &amp; retenir.</orig><reg resp="#relecture-norm">A fait inhibitions et défenses sur crime et peine de lèse-majesté, à tous prélats, curés, vicaires, et autres Ecclésiastiques, d'en publier aucunes copies: et à toutes personnes de quelque état, qualité et condition qu'elles soient, d'y obéir, d'en avoir et retenir.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s8"><orig>A declarè<lb/>&amp; declare Gregoire, ſe diſant Pape, quatorieſme de ce nom, ennemy de la paix, de l'<lb/>vnion de l'Egliſe Catholicque Apoſtolique &amp; Romaine, du Roy &amp; de ſon eſtat: ad¬<lb/>herant a la conjuration d'Eſpagne,</orig><reg resp="#relecture-norm">A déclaré et déclare Grégoire, se disant Pape, quatorzième de ce nom, ennemi de la paix, de l'union de l'Église Catholique Apostolique et Romaine, du Roi et de son état: adhérant à la conjuration d'Espagne,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s9"><orig>&amp; fauteur des rebelles, coulpable du treſcruel,<lb/>treſinhumain &amp; tresdeteſtable parricide, proditoirement commis en la perſonne<lb/>de Henry 3 Roy de tresheureuſe memoire,</orig><reg resp="#relecture-norm">et fauteur des rebelles, coupable du très cruel, très inhumain et très détestable parricide, proditoirement commis en la personne de Henri 3 Roi de très heureuse mémoire,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s10"><orig>treschreſtien &amp; tres catholique.</orig><reg resp="#relecture-norm">très chrétien et très catholique.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s11"><orig>A in¬<lb/>hibè &amp; deffendu, inhibe &amp; desfend, ſur ſemblable peine, a tous banquiers, reſpon¬<lb/>dre ou faire tenir par voye de banque, a Rome, or, ny argẽt, pour auoir bulles, pro¬<lb/>uiſions, diſpences, &amp; autres expeditions quelconques: &amp; ſi aucunes ſont obtenuës,<lb/>aux juges d'y auoir esgard.</orig><reg resp="#relecture-norm">A inhibé et défendu, inhibe et défend, sur semblable peine, à tous banquiers, répondre ou faire tenir par voie de banque, à Rome, or, ni argent, pour avoir bulles, provisions, dispenses, et autres expéditions quelconques: et si aucunes sont obtenues, aux juges d'y avoir égard.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s12"><orig>Ordonne la Cour, que Marcelline Landriane, ſoy di¬<lb/>ſant Nõce du dict Gregoire, porteur des bulles, ſera prins aux corps &amp; amenè priſon<lb/>nier en la cõciergerie du palais pour la proces luy eſtre fait &amp; parfaict.</orig><reg resp="#relecture-norm">Ordonne la Cour, que Marcelline Landriane, soi disant Nonce dudit Grégoire, porteur des bulles, sera pris aux corps et amené prisonnier en la conciergerie du palais pour le procès lui être fait et parfait.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s13"><orig>Et ſi prins &amp;<lb/>&amp; apprehendè ne peult eſtre, adjournè a trois briefs jours au plus prochain lieu<lb/>de ſeur accez de la ville de Soiſſons.</orig><reg resp="#relecture-norm">Et si pris et appréhendé ne peut être, ajourné à trois briefs jours au plus prochain lieu de sûr accès de la ville de Soissons.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s14"><orig>Enjoint a tous Gouuerneurs de villes, &amp; Ca¬<lb/>pitaines des Chateaulx &amp; places fortes de l'obeiſſance du Roy de donner cõfort &amp;<lb/>ayde au ſus dict decret.</orig><reg resp="#relecture-norm">Enjoint à tous Gouverneurs de villes, et Capitaines des Châteaux et places fortes de l'obéissance du Roi de donner confort et aide au susdit décret.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s15"><orig>Et pour rẽdre la ſainte &amp; juſte intẽtion du Roy notoire a ſes<lb/>ſujets, ordonne que copies collationées tant des lettres patentes que du preſent<lb/>arreſt,</orig><reg resp="#relecture-norm">Et pour rendre la sainte et juste intention du Roi notoire à ses sujets, ordonne que copies collationnées tant des lettres patentes que du présent arrêt,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s16"><orig>ſeront miſes &amp; afficheès par les carrefours &amp; principales portes des Egliſes<lb/>de ceſte ville, &amp; enuoyées aux balliages &amp; ſeneſchauſſées de ce reſſort,</orig><reg resp="#relecture-norm">seront mises et affichées par les carrefours et principales portes des Églises de cette ville, et envoyées aux bailliages et sénéchaussées de ce ressort,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s17"><orig>pour eſtre<lb/>leuës, publiées, Regiſtrées &amp; affichées cõme deſſus:</orig><reg cert="low">pour être lues, publiées, Registrées et affichées comme dessus:</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s18"><orig>Et aux Archeueſques &amp; Eueſ¬<lb/>ques, pour eſtre par eux notifiées aux Eccleſiaſtiques de leurs dioceſes.</orig><reg resp="#relecture-norm">Et aux Archevêques et Évêques, pour être par eux notifiées aux Ecclésiastiques de leurs diocèses.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s19"><orig>Enjoinct<lb/>aux ballifs &amp; ſeneſchaux, leurs leutenans generaulx &amp; particuliers, proceder a la<lb/>publication: &amp; aux ſubſtituts du Procureur general, de tenir la main a l'executi¬<lb/>on, informer des contrauentions, &amp; certifier la cour de leurs diligences, au moins<lb/>ſur peine de priuation de leurs eſtats.</orig><reg resp="#relecture-norm">Enjoint aux baillis et sénéchaux, leurs lieutenants généraux et particuliers, procéder à la publication: et aux substituts du Procureur général, de tenir la main à l'exécution, informer des contraventions, et certifier la cour de leurs diligences, au moins sur peine de privation de leurs états.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s20"><orig>A Tours en Parlement le 5 d'Aouſt 1591.</orig><reg cert="high">À Tours en Parlement le 5 d'Août 1591.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s21"><orig>Et<lb/>execute le dict jour, de releuèé, Et plus bas eſt eſcrit.</orig><reg resp="#relecture-norm">Et exécuté ledit jour, de relevée, Et plus bas est écrit.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s22"><orig>Collationnè a l'original par moy<lb/>Conſeiller, notaire &amp; ſecretaire du Roy, commis par la cour a l'exercice du greffe<lb/>d'icelle, Signè Fardieu, auec vn paraphe.<pb facs="https://iiif.archive.org/image/iiif/3/arrestdelacovrde00fran_32%2Farrestdelacovrde00fran_32_jp2.zip%2Farrestdelacovrde00fran_32_jp2%2Farrestdelacovrde00fran_32_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/arrestdelacovrde00fran_32$1/canvas"/><note type="handwritten"><lb/>Case<lb/>Wing<lb/>folio<lb/>oZ<lb/>144<lb/>.A1<lb/>v.1<lb/>no. 18</note><stamp><lb/>THE NEWBERRY LIBRARY.</stamp></orig><reg resp="#relecture-norm">Collationné à l'original par moi Conseiller, notaire et secrétaire du Roi, commis par la cour à l'exercice du greffe d'icelle, Signé Fardieu, avec un paraphe.</reg></seg></p>
+        <p><seg xml:id="arrestdelacovrde00fran_32_s3"><orig><lb/><hi rend="drop-capital">L</hi>A cour ordonne, que ſur le reply des lettres ſera mis, Leuës, publi¬<lb/>eès, &amp; enregiſtrèes, ouy &amp; ce requerant le procureur general du Roy:</orig><reg resp="#relecture-norm">LA cour ordonne, que sur le repli des lettres sera mis, Lues, publiées, et enregistrées, ouï et ce requérant le procureur général du Roi:</reg></seg><seg xml:id="arrestdelacovrde00fran_32_s4"><orig><lb/>Et ayant eſgard au ſurplus des concluſions par luy priſes, A<lb/>declarè &amp; declare les bulles monitoriales donneès a Rome le<lb/>premier jour de Mars 1590,</orig><reg resp="#relecture-norm">Et ayant égard au surplus des conclusions par lui prises, A déclaré et déclare les bulles monitoriales données à Rome le premier jour de Mars 1590,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s5"><orig>nulles, abuſiues, ſeditieuſes, damna¬<lb/>bles, pleines d'impietez &amp; impoſtures: contraires aux ſaints de¬<lb/>crets, droits, franchiſes &amp; libertez de l'Egliſe Gallicane:</orig><reg resp="#relecture-norm">nulles, abusives, séditieuses, damnables, pleines d'impiétés et impostures: contraires aux saints décrets, droits, franchises et libertés de l'Église Gallicane:</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s6"><orig>Ordon¬<lb/>ne que les copies ſeellées du ſeau de Marcelline Landriane, ſouſſignéez, Seſteline<lb/>Lanpineto, ſeront laceréez par l'executeur de la haute juſtice: &amp; bruslées a un feu,<lb/>qui pour ceſt effect ſera allumè deuant la grand porte du palais.</orig><reg resp="#relecture-norm">Ordonne que les copies scellées du sceau de Marcelline Landriane, soussignées, Sesteline Lanpineto, seront lacérées par l'exécuteur de la haute justice: et brûlées à un feu, qui pour cet effet sera allumé devant la grand porte du palais.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s7"><orig>A faict inhibitions<lb/>&amp; desfences ſur crime &amp; peine de lese maieſtè, a tous prelats, curez, vicaires, &amp; au¬<lb/>tres Eccleſiaſtiques, d'en publier aucunes copies: &amp; a toutes perſoñes de quelque<lb/>eſtat, qualitè &amp; condition qu'elles ſoient, d'y obeir, d'en auoir &amp; retenir.</orig><reg resp="#relecture-norm">A fait inhibitions et défenses sur crime et peine de lèse-majesté, à tous prélats, curés, vicaires, et autres Ecclésiastiques, d'en publier aucunes copies: et à toutes personnes de quelque état, qualité et condition qu'elles soient, d'y obéir, d'en avoir et retenir.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s8"><orig>A declarè<lb/>&amp; declare Gregoire, ſe diſant Pape, quatorieſme de ce nom, ennemy de la paix, de l'<lb/>vnion de l'Egliſe Catholicque Apoſtolique &amp; Romaine, du Roy &amp; de ſon eſtat: ad¬<lb/>herant a la conjuration d'Eſpagne,</orig><reg resp="#relecture-norm">A déclaré et déclare Grégoire, se disant Pape, quatorzième de ce nom, ennemi de la paix, de l'union de l'Église Catholique Apostolique et Romaine, du Roi et de son état: adhérant à la conjuration d'Espagne,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s9"><orig>&amp; fauteur des rebelles, coulpable du treſcruel,<lb/>treſinhumain &amp; tresdeteſtable parricide, proditoirement commis en la perſonne<lb/>de Henry 3 Roy de tresheureuſe memoire,</orig><reg resp="#relecture-norm">et fauteur des rebelles, coupable du très cruel, très inhumain et très détestable parricide, proditoirement commis en la personne de Henri 3 Roi de très heureuse mémoire,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s10"><orig>treschreſtien &amp; tres catholique.</orig><reg resp="#relecture-norm">très chrétien et très catholique.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s11"><orig>A in¬<lb/>hibè &amp; deffendu, inhibe &amp; desfend, ſur ſemblable peine, a tous banquiers, reſpon¬<lb/>dre ou faire tenir par voye de banque, a Rome, or, ny argẽt, pour auoir bulles, pro¬<lb/>uiſions, diſpences, &amp; autres expeditions quelconques: &amp; ſi aucunes ſont obtenuës,<lb/>aux juges d'y auoir esgard.</orig><reg resp="#relecture-norm">A inhibé et défendu, inhibe et défend, sur semblable peine, à tous banquiers, répondre ou faire tenir par voie de banque, à Rome, or, ni argent, pour avoir bulles, provisions, dispenses, et autres expéditions quelconques: et si aucunes sont obtenues, aux juges d'y avoir égard.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s12"><orig>Ordonne la Cour, que Marcelline Landriane, ſoy di¬<lb/>ſant Nõce du dict Gregoire, porteur des bulles, ſera prins aux corps &amp; amenè priſon<lb break="no"/>nier en la cõciergerie du palais pour la proces luy eſtre fait &amp; parfaict.</orig><reg resp="#relecture-norm">Ordonne la Cour, que Marcelline Landriane, soi disant Nonce dudit Grégoire, porteur des bulles, sera pris aux corps et amené prisonnier en la conciergerie du palais pour le procès lui être fait et parfait.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s13"><orig>Et ſi prins &amp;<lb/>&amp; apprehendè ne peult eſtre, adjournè a trois briefs jours au plus prochain lieu<lb/>de ſeur accez de la ville de Soiſſons.</orig><reg resp="#relecture-norm">Et si pris et appréhendé ne peut être, ajourné à trois briefs jours au plus prochain lieu de sûr accès de la ville de Soissons.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s14"><orig>Enjoint a tous Gouuerneurs de villes, &amp; Ca¬<lb/>pitaines des Chateaulx &amp; places fortes de l'obeiſſance du Roy de donner cõfort &amp;<lb/>ayde au ſus dict decret.</orig><reg resp="#relecture-norm">Enjoint à tous Gouverneurs de villes, et Capitaines des Châteaux et places fortes de l'obéissance du Roi de donner confort et aide au susdit décret.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s15"><orig>Et pour rẽdre la ſainte &amp; juſte intẽtion du Roy notoire a ſes<lb/>ſujets, ordonne que copies collationées tant des lettres patentes que du preſent<lb/>arreſt,</orig><reg resp="#relecture-norm">Et pour rendre la sainte et juste intention du Roi notoire à ses sujets, ordonne que copies collationnées tant des lettres patentes que du présent arrêt,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s16"><orig>ſeront miſes &amp; afficheès par les carrefours &amp; principales portes des Egliſes<lb/>de ceſte ville, &amp; enuoyées aux balliages &amp; ſeneſchauſſées de ce reſſort,</orig><reg resp="#relecture-norm">seront mises et affichées par les carrefours et principales portes des Églises de cette ville, et envoyées aux bailliages et sénéchaussées de ce ressort,</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s17"><orig>pour eſtre<lb/>leuës, publiées, Regiſtrées &amp; affichées cõme deſſus:</orig><reg cert="low">pour être lues, publiées, Registrées et affichées comme dessus:</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s18"><orig>Et aux Archeueſques &amp; Eueſ¬<lb/>ques, pour eſtre par eux notifiées aux Eccleſiaſtiques de leurs dioceſes.</orig><reg resp="#relecture-norm">Et aux Archevêques et Évêques, pour être par eux notifiées aux Ecclésiastiques de leurs diocèses.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s19"><orig>Enjoinct<lb/>aux ballifs &amp; ſeneſchaux, leurs leutenans generaulx &amp; particuliers, proceder a la<lb/>publication: &amp; aux ſubſtituts du Procureur general, de tenir la main a l'executi¬<lb/>on, informer des contrauentions, &amp; certifier la cour de leurs diligences, au moins<lb/>ſur peine de priuation de leurs eſtats.</orig><reg resp="#relecture-norm">Enjoint aux baillis et sénéchaux, leurs lieutenants généraux et particuliers, procéder à la publication: et aux substituts du Procureur général, de tenir la main à l'exécution, informer des contraventions, et certifier la cour de leurs diligences, au moins sur peine de privation de leurs états.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s20"><orig>A Tours en Parlement le 5 d'Aouſt 1591.</orig><reg cert="high">À Tours en Parlement le 5 d'Août 1591.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s21"><orig>Et<lb/>execute le dict jour, de releuèé, Et plus bas eſt eſcrit.</orig><reg resp="#relecture-norm">Et exécuté ledit jour, de relevée, Et plus bas est écrit.</reg></seg> <seg xml:id="arrestdelacovrde00fran_32_s22"><orig>Collationnè a l'original par moy<lb/>Conſeiller, notaire &amp; ſecretaire du Roy, commis par la cour a l'exercice du greffe<lb/>d'icelle, Signè Fardieu, auec vn paraphe.<pb facs="https://iiif.archive.org/image/iiif/3/arrestdelacovrde00fran_32%2Farrestdelacovrde00fran_32_jp2.zip%2Farrestdelacovrde00fran_32_jp2%2Farrestdelacovrde00fran_32_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/arrestdelacovrde00fran_32$1/canvas"/><note type="handwritten"><lb/>Case<lb/>Wing<lb/>folio<lb/>oZ<lb/>144<lb/>.A1<lb/>v.1<lb/>no. 18</note><stamp><lb/>THE NEWBERRY LIBRARY.</stamp></orig><reg resp="#relecture-norm">Collationné à l'original par moi Conseiller, notaire et secrétaire du Roi, commis par la cour à l'exercice du greffe d'icelle, Signé Fardieu, avec un paraphe.</reg></seg></p>
       </div>
     </body>
   </text>

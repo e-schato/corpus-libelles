@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sur la remonstrance faicte par le procureur general du roy et la matiere mise en deliberation</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-12728</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Sur la remonstrance faicte par le procureur general du roy et la matiere mise en deliberation</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>Gautherin</publisher>
+          <date when="1594">1594</date>
+          <extent>6 S.</extent>
+          <idno type="USTC">12728</idno>
+          <idno type="OCLC">165902165</idno>
+          <ref target="https://www.ustc.ac.uk/editions/12728">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">Gall.g. 750#Beibd.5</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10177573_p1-28</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10177573-2</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10177573">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79884n">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-12728</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/1"/>
+        <note type="handwritten"><lb/>6.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="bsb10177573_p1-28_s1">
+              <orig><lb/>SVR LA</orig>
+              <reg cert="high">SUR LA</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s2">
+              <orig><lb/>REMONSTRANCE</orig>
+              <reg resp="#relecture-claude">REMONTRANCE</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s3">
+              <orig><lb/>FAICTE PAR LE</orig>
+              <reg resp="#relecture-claude">FAITE PAR LE</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s4">
+              <orig><lb/>Procureur general du Roy</orig>
+              <reg cert="high">Procureur général du Roi</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s5">
+              <orig><lb/>&amp; la matiere miſe</orig>
+              <reg cert="high">et la matière mise</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s6">
+              <orig><lb/>en delibera¬<lb/>tion.</orig>
+              <reg cert="high">en délibération.</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s7">
+              <orig><lb/>A LYON,</orig>
+              <reg cert="high">À LYON,</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s8">
+              <orig><lb/>PAR IONAS GAVTHERIN,</orig>
+              <reg resp="#relecture-claude">PAR JONAS GAUTHERIN,</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s9">
+              <orig><lb/>Imprimeur en ladicte ville.</orig>
+              <reg cert="low">Imprimeur en ladite ville.</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s10">
+              <orig><lb/>M. D. XCIIII.</orig>
+              <reg cert="low">M. D. XCIIII.</reg>
+            </seg>
+            <seg xml:id="bsb10177573_p1-28_s11">
+              <orig><lb/>Auec permiſſion.</orig>
+              <reg cert="high">Avec permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>5.</note>
+        <note type="handwritten"><lb/>6</note>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/2"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/3"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10177573_p1-28_s12">
+            <orig><lb/>SVR LA REMON¬<lb/>ſtrance faicte par le Procureur<lb/>general du Roy, en la matiere<lb/>miſe en deliberation.</orig>
+            <reg resp="#relecture-claude">SUR LA REMONtrance faite par le Procureur général du Roi, en la matière mise en délibération.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bsb10177573_p1-28_s13"><orig><lb/><hi rend="drop-capital">L</hi>A Court, toutes<lb/>les chãbres aſ¬<lb/>ſemblées, nayãt<lb/>cõme icelle n'a<lb/>iamais eu inten¬<lb/>tion, que de maintenir la Reli¬<lb/>gion Catholique, Apoſtolique<lb/>Romaine, en l'Eſtat &amp; Coronne<lb/>de France, ſoubs la protection<lb/>du Roy treſ-chreſtien Catholi¬<fw type="quiremarks"><lb/>A 2</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/4"/><milestone unit="page" n="4"/><lb/>que François:</orig><reg resp="#relecture-claude">LA Cour, toutes les chambres assemblées, n'ayant comme icelle n'a jamais eu intention, que de maintenir la Religion Catholique, Apostolique Romaine, en l'État et Couronne de France, sous la protection du Roi très chrétien Catholique Français:</reg></seg> <seg xml:id="bsb10177573_p1-28_s14"><orig>A Ordonné &amp; or¬<lb/>donne, que remõſtrances ſeront<lb/>faictes ceſte apreſdinée par<lb/>Mõſieur le Preſident le Maiſtre<lb/>aſſiſté de bons nõbres de Con¬<lb/>ſeillers de laditte Court,</orig><reg resp="#relecture-claude">A Ordonné et ordonne, que remontrances seront faites cette après-dînée par Monsieur le Président le Maistre assisté de bons nombres de Conseillers de ladite Cour,</reg></seg> <seg xml:id="bsb10177573_p1-28_s15"><orig>à Mõ¬<lb/>ſieur le Duc de Mayenne, Lieu¬<lb/>tenant de l'Eſtat &amp; Coronne<lb/>Frãce, eſtant de preſent en ceſte<lb/>ville, A ce qu'aucun traicté<lb/>ſe face, pour transferer la Co¬<lb/>ronne en la main des Princes<lb/>Princeſſe eſtrangers: que les loix<lb/>fondamẽtales de ce Royaume<lb/>ſoyẽt gardées,</orig><reg resp="#relecture-claude">à Monsieur le Duc de Mayenne, Lieutenant de l'État et Couronne France, étant de présent en cette ville, À ce qu'aucun traité se fasse, pour transférer la Couronne en la main des Princes Princesse étrangers: que les lois fondamentales de ce Royaume soient gardées,</reg></seg> <seg xml:id="bsb10177573_p1-28_s16"><orig>&amp; les Arreſts don¬<lb/>nés par ladite Court, pour la de¬<lb/>claration d'vn Roy Catholique<lb/>François executez:</orig><reg resp="#relecture-claude">et les Arrêts donnés par ladite Cour, pour la déclaration d'un Roi Catholique Français exécutés:</reg></seg> <seg xml:id="bsb10177573_p1-28_s17"><orig>Et qu'il a<fw type="quiremarks"><lb/>à</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/5"/><milestone unit="page" n="5"/><lb/>à employer l'autorité que luy a<lb/>eſté commiſe, pour empeſcher<lb/>que ſoubs pretexte de la Reli¬<lb/>gion, la Coronne ne ſe trãsfere<lb/>en main eſtrãgere cõtre les loix<lb/>du Royaume.</orig><reg resp="#relecture-claude">Et qu'il a à employer l'autorité que lui a été commise, pour empêcher que sous prétexte de la Religion, la Couronne ne se transfère en main étrangère contre les lois du Royaume.</reg></seg> <seg xml:id="bsb10177573_p1-28_s18"><orig>Et pouruoir le<lb/>plus promptement que faire ſe<lb/>pourra, au repos du peuple, pour<lb/>l'extreme neceſſité en laquelle<lb/>il eſt reduit.</orig><reg cert="high">Et pourvoir le plus promptement que faire se pourra, au repos du peuple, pour l'extrême nécessité en laquelle il est réduit.</reg></seg> <seg xml:id="bsb10177573_p1-28_s19"><orig>Et neãtmoins des à<lb/>preſent laditte Court a declairé<lb/>&amp; declaire, tous traités &amp; reque<lb break="no"/>ſtes, faictes où à faire cy apres<lb/>pour l'eſtabliſſement d'vn Prin¬<lb/>ce ou Princeſſe eſtrangers,</orig><reg resp="#relecture-claude">Et néanmoins dès à présent ladite Cour a déclaré et déclare, tous traités et requêtes, faites ou à faire ci-après pour l'établissement d'un Prince ou Princesse étrangers,</reg></seg> <seg xml:id="bsb10177573_p1-28_s20"><orig>nuls<lb/>&amp; de nul effect &amp; valeur, cõ¬<lb/>me faict au preiudice de la loy<lb/>Salique &amp; autres loyx fonda¬<fw type="quiremarks"><lb/>A 3</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/6"/><milestone unit="page" n="6"/><lb/>mentales de ce Royaume.</orig><reg resp="#relecture-claude">nuls et de nul effet et valeur, comme fait au préjudice de la loi Salique et autres lois fondamentales de ce Royaume.</reg></seg> <seg xml:id="bsb10177573_p1-28_s21"><orig>Faict<lb/>en Parlement le vingt-huitieſ¬<lb/>me Iuin, Mil cinq cens, quatre<lb/>vingts &amp; treze.</orig><reg resp="#relecture-claude">Fait en Parlement le vingt-huitième Juin, Mil cinq cent, quatre-vingt-et-treize.</reg></seg> <seg xml:id="bsb10177573_p1-28_s22"><orig>Sous la pro¬<lb/>tection dudit Roy treſ-Catho¬<lb/>lique &amp; François.</orig><reg cert="low">Sous la protection dudit Roi très Catholique et Français.</reg></seg></p>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/7"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/8"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/9"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/10"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/11"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/12"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/13"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/14"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/15"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/17"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/18"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/19"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/20"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/21"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/22"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/23"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/24"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/25"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/26"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/27"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177573_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177573/canvas/28"/>
+      </div>
+    </body>
+  </text>
+</TEI>

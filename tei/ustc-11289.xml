@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Extraict des lettres d'un gentilhomme de la suitte de monsieur de Rambouillet</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="32">32 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-11289</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Extraict des lettres d'un gentilhomme de la suitte de monsieur de Rambouillet</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>Rigaud</publisher>
+          <date when="1574">1574</date>
+          <extent>[7] Bl.</extent>
+          <idno type="USTC">11289</idno>
+          <idno type="OCLC">166015169</idno>
+          <ref target="https://www.ustc.ac.uk/editions/11289">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">Gall.g. 755 a#Beibd.19</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10177883_p1-32</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10177883-2</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10177883">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k100909c">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+          <bibl cert="medium">
+            <ref target="https://books.google.com/books?id=nvM7AAAAcAAJ">Google Books</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-11289</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <div type="titlePage">
+          <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/1"/>
+          <ab>
+            <seg xml:id="bsb10177883_p1-32_s1">
+              <orig><lb/>EXTRAICT</orig>
+              <reg resp="#relecture-claude">EXTRAIT</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s2">
+              <orig><lb/>DES LETTRES</orig>
+              <reg cert="high">DES LETTRES</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s3">
+              <orig><lb/>D'VN GENTILHOMME</orig>
+              <reg cert="low">D'UN GENTILHOMME</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s4">
+              <orig><lb/>de la ſuitte de Monſieur de Ram¬<lb/>bouillet, Ambaſſadeur du Roy au</orig>
+              <reg cert="high">de la suite de Monsieur de Rambouillet, Ambassadeur du Roi au</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s5">
+              <orig><lb/>Royaume de Pologne, à vn Sei¬<lb/>gneur de la Court,</orig>
+              <reg resp="#relecture-claude">Royaume de Pologne, à un Seigneur de la Cour,</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s6">
+              <orig><lb/>Touchant la Legation dudict Seigneur, &amp;</orig>
+              <reg cert="low">Touchant la Légation dudit Seigneur, et</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s7">
+              <orig><lb/>autres choſes memorables obſeruées en</orig>
+              <reg cert="high">autres choses mémorables observées en</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s8">
+              <orig><lb/>ſon voyage. De Cracouie le 12.</orig>
+              <reg resp="#relecture-claude">son voyage. De Cracovie le 12.</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s9">
+              <orig><lb/>iour de Decembre,</orig>
+              <reg cert="high">jour de Décembre,</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s10">
+              <orig><lb/>1573.</orig>
+              <reg cert="high">1573.</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s11">
+              <orig><lb/>A LYON,</orig>
+              <reg cert="high">À LYON,</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s12">
+              <orig><lb/>PAR BENOIST RIGAVD.</orig>
+              <reg resp="#relecture-claude">PAR BENOÎT RIGAUD.</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s13">
+              <orig><lb/>1574.</orig>
+              <reg cert="low">1574.</reg>
+            </seg>
+            <seg xml:id="bsb10177883_p1-32_s14">
+              <orig><lb/>AVEC PERMISSION.</orig>
+              <reg cert="high">AVEC PERMISSION.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>19</note>
+        <note type="stamp">
+          <stamp><lb/>Bayer. Staats¬<lb/>Bibliothek<lb/>München</stamp>
+        </note>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/2"/>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/3"/>
+        <head>
+          <seg xml:id="bsb10177883_p1-32_s15">
+            <orig><lb/>EXTRAICT DES LET¬<lb/>tres d'vn gentilhomme de la ſuyte de<lb/>Monſieur de Rambouillet, Ambaſſa¬<lb/>deur du Roy de Pologne, à vn ſei¬<lb/>gneur de la Court, touchant la Lega¬<lb/>tion dudict Seigneur, &amp; autres choſes<lb/>memorables obſeruees en ſon voyage.</orig>
+            <reg resp="#relecture-claude">EXTRAIT DES LETtres d'un gentilhomme de la suite de Monsieur de Rambouillet, Ambassadeur du Roi de Pologne, à un seigneur de la Cour, touchant la Légation dudit Seigneur, et autres choses mémorables observées en son voyage.</reg>
+          </seg>
+        </head>
+        <dateline>
+          <seg xml:id="bsb10177883_p1-32_s16">
+            <orig><lb/>De Cracouie le douzieme iour<lb/>de Decembre, 1573.</orig>
+            <reg resp="#relecture-claude">De Cracovie le douzième jour de Décembre, 1573.</reg>
+          </seg>
+        </dateline>
+        <p><seg xml:id="bsb10177883_p1-32_s17"><orig><lb/><hi rend="drop-capital">D</hi>Epuis Gneſna ie n'ay<lb/>eu moyen de vous faire<lb/>ſcauoir de noz nouuel¬<lb/>les, d'autant que Mon¬<lb/>ſieur de Rambouillet n'a depeſché<lb/>aucun en Court: &amp; meſmes mainte¬<lb/>nant ie crains qu'auec difficulté la<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/4"/><lb/>preſente vous ſoit rendue: pource<lb/>que ce n'eſt depeſche expreſſe,</orig><reg resp="#relecture-claude">DEpuis Gnesna je n'ai eu moyen de vous faire savoir de nos nouvelles, d'autant que Monsieur de Rambouillet n'a dépêché aucun en Cour: et mêmes maintenant je crains qu'avec difficulté la présente vous soit rendue: pource que ce n'est dépêche expresse,</reg></seg> <seg xml:id="bsb10177883_p1-32_s18"><orig>mais<lb/>ſeulement nous faiſons tenir le pac¬<lb/>quet à Vienne, pour de là l'enuoier<lb/>en Court.</orig><reg resp="#relecture-claude">mais seulement nous faisons tenir le paquet à Vienne, pour de là l'envoyer en Cour.</reg></seg> <seg xml:id="bsb10177883_p1-32_s19"><orig>Toutesfois ie n'ay voulu<lb/>faillir de hazarder ceſte lettre pour<lb/>vous faire ſcauoir, que de Gneſna<lb/>nous allaſmes à Louuicts, qui eſt v¬<lb/>ne petite ville non cloſe,</orig><reg resp="#relecture-claude">Toutefois je n'ai voulu faillir de hasarder cette lettre pour vous faire savoir, que de Gnesna nous allâmes à Lowicts, qui est une petite ville non close,</reg></seg> <seg xml:id="bsb10177883_p1-32_s20"><orig>toute ba¬<lb/>ſtie de bois, tant couuerture que le<lb/>reſte: en laquelle y a vn fort beau<lb/>chaſteau, où ſe tient l'archeueſque<lb/>de Gneſna, Primat de ce Royaume<lb/>&amp; Prince,</orig><reg resp="#relecture-claude">toute bâtie de bois, tant couverture que le reste: en laquelle y a un fort beau château, où se tient l'archevêque de Gnesna, Primat de ce Royaume et Prince,</reg></seg> <seg xml:id="bsb10177883_p1-32_s21"><orig>à qui vn châcun s'adreſſe<lb/>en l'abſence du Roy.</orig><reg resp="#relecture-claude">à qui un chacun s'adresse en l'absence du Roi.</reg></seg> <seg xml:id="bsb10177883_p1-32_s22"><orig>Il nous receut<lb/>autant honorablement qu'il eſtoit<lb/>poſſible: &amp; apres diſner s'eſtans luy<lb/>&amp; monſieur de Rambouillet retirez<lb/>en ſa chambre, monſieur de Ram¬<lb/>bouillet luy expliqua en Latin ſa<lb/>Legation, contenant vn remercie¬<fw type="quiremarks"><lb/>ment</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/5"/><lb/>ment d'auoir eſleu le Roy de Polo¬<lb/>gne, &amp; aduertiſſement du iour de ſa<lb/>venue.</orig><reg resp="#relecture-claude">Il nous reçut autant honorablement qu'il était possible: et après dîner s'étant lui et monsieur de Rambouillet retirés en sa chambre, monsieur de Rambouillet lui expliqua en Latin sa Légation, contenant un remerciement d'avoir élu le Roi de Pologne, et avertissement du jour de sa venue.</reg></seg> <seg xml:id="bsb10177883_p1-32_s23"><orig>L'archeueſque luy feit reſpon<lb/>ce en Latin aſſez longue, &amp; deman¬<lb/>da à monſieur de Rambouillet par<lb/>eſcrit ce qu'il luy auoit dit: qui le luy<lb/>donna, à fin de l'enuoyer par toutes<lb/>les prouinces du Royaume.</orig><reg resp="#relecture-claude">L'archevêque lui fit réponse en Latin assez longue, et demanda à monsieur de Rambouillet par écrit ce qu'il lui avait dit: qui le lui donna, afin de l'envoyer par toutes les provinces du Royaume.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s24"><orig><lb/>Cela faict nous allaſmes à Var¬<lb/>ſouie, qui eſt a vnze lieuës de là, aſ¬<lb/>ſiſe ſur la Viſtule: qui eſt large en<lb/>ceſt endroict vne fois &amp; demie com¬<lb/>me le Loire: &amp; y a vn fort beau pont<lb/>de bois.</orig><reg resp="#relecture-claude">Cela fait nous allâmes à Varsovie, qui est à onze lieues de là, assise sur la Vistule: qui est large en cet endroit une fois et demie comme le Loire: et y a un fort beau pont de bois.</reg></seg> <seg xml:id="bsb10177883_p1-32_s25"><orig>Varſouie eſt enuiron com¬<lb/>me Poſnanie en grandeur &amp; popu¬<lb/>loſité, voire plus.</orig><reg cert="low">Varsovie est environ comme Posnanie en grandeur et populosité, voire plus.</reg></seg> <seg xml:id="bsb10177883_p1-32_s26"><orig>Là monſieur de<lb/>Rambouillet alla faire la reuerence<lb/>à la Princeſſe, qui ſe tient au cha¬<lb/>ſteau de ladicte ville, qui eſt vne<lb/>fort belle maiſon non foſſoyee.</orig><reg cert="low">Là monsieur de Rambouillet alla faire la révérence à la Princesse, qui se tient au château de ladite ville, qui est une fort belle maison non fossoyée.</reg></seg><seg xml:id="bsb10177883_p1-32_s27"><orig><lb/>Ladicte Princeſſe eſtoit accompa¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/6"/><lb/>gnee de vingtquatre Damoiſelles,<lb/>habillees en dueil.</orig><reg resp="#relecture-claude">Ladite Princesse était accompagnée de vingt-quatre Damoiselles, habillées en deuil.</reg></seg> <seg xml:id="bsb10177883_p1-32_s28"><orig>Il y auoit auec<lb/>elle, outre ſes Damoiſelles cinq ou<lb/>ſix Seigneurs, entre leſquelz eſtoyẽt<lb/>deux Senateurs.</orig><reg cert="high">Il y avait avec elle, outre ses Damoiselles cinq ou six Seigneurs, entre lesquels étaient deux Sénateurs.</reg></seg> <seg xml:id="bsb10177883_p1-32_s29"><orig>Monſieur de Ram¬<lb/>bouillet luy ayant baiſé la main,<lb/>luy preſenta les lettres du Roy, &amp;<lb/>luy feit ſa harangue en Italien, par<lb/>laquelle le Roy luy offroit toute tel¬<lb/>le amitié, que le Roy ſon frere luy<lb/>portoit.</orig><reg resp="#relecture-claude">Monsieur de Rambouillet lui ayant baisé la main, lui présenta les lettres du Roi, et lui fit sa harangue en Italien, par laquelle le Roi lui offrait toute telle amitié, que le Roi son frère lui portait.</reg></seg> <seg xml:id="bsb10177883_p1-32_s30"><orig>Elle reſpondit en termes<lb/>aſſez generaux, &amp; fort gracieux.</orig><reg cert="high">Elle répondit en termes assez généraux, et fort gracieux.</reg></seg> <seg xml:id="bsb10177883_p1-32_s31"><orig>Le<lb/>lendemain elle bailla à monſieur de<lb/>Rambouillet vne lettre pour le Roy<lb/>de Pologne.</orig><reg cert="high">Le lendemain elle bailla à monsieur de Rambouillet une lettre pour le Roi de Pologne.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s32"><orig><lb/>De Varſouie, nous vinſmes à<lb/>Ylza en quatre iours, où nous arre¬<lb/>ſtaſmes demy iour auec l'Eueſque<lb/>de Cracouie, qui y eſtoit en ſon<lb/>chaſteau, &amp; nous y receut fort hon¬<lb/>neſtement.</orig><reg resp="#relecture-claude">De Varsovie, nous vînmes à Ylza en quatre jours, où nous arrêtâmes demi jour avec l'Évêque de Cracovie, qui y était en son château, et nous y reçut fort honnêtement.</reg></seg> <seg xml:id="bsb10177883_p1-32_s33"><orig>De là en trois iours nous<fw type="quiremarks"><lb/>arri</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/7"/><lb/>arriuaſmes à Stobinchs, dont nous<lb/>partiſmes ſoudain: pource que<lb/>nous n'y trouuaſmes le Palatin de<lb/>Syndomirie, comme nous eſpe¬<lb/>rions: &amp; allaſmes coucher en vn<lb/>village: &amp; en noſtre chemin paſ¬<lb/>ſaſmes par vn gros bourg baſty<lb/>tout de neuf,</orig><reg resp="#relecture-claude">De là en trois jours nous arrivâmes à Stobinchs, dont nous partîmes soudain: pource que nous n'y trouvâmes le Palatin de Syndomirie, comme nous espérions: et allâmes coucher en un village: et en notre chemin passâmes par un gros bourg bâti tout de neuf,</reg></seg> <seg xml:id="bsb10177883_p1-32_s34"><orig>&amp; qui n'eſt encores<lb/>acheué, nommé Radoua, qui eſt<lb/>la retraicte des Anabaptiſtes, en<lb/>la petite Pologne, &amp; n'y demeu¬<lb/>rent autres qu'eux, &amp; leur a eſté ven¬<lb/>du le lieu par vn Caſtellan de leur<lb/>religion.</orig><reg resp="#relecture-claude">et qui n'est encore achevé, nommé Radova, qui est la retraite des Anabaptistes, en la petite Pologne, et n'y demeurent autres qu'eux, et leur a été vendu le lieu par un Castellan de leur religion.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s35"><orig><lb/>Depuis en deux iours nous arri¬<lb/>uaſmes en Cracouie, &amp; nous vin¬<lb/>drent au deuãt quelques Seigneurs,<lb/>entre autres Chekoſti, grand Sei¬<lb/>gneur, qui eſt de la maiſon de Car¬<lb/>novv,</orig><reg resp="#relecture-claude">Depuis en deux jours nous arrivâmes en Cracovie, et nous vinrent au devant quelques Seigneurs, entre autres Chekosti, grand Seigneur, qui est de la maison de Carnow,</reg></seg> <seg xml:id="bsb10177883_p1-32_s36"><orig>aſſez celebre par Paule Ioue:<lb/>&amp; le Seigneur André Sboroſki, fre¬<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/8"/><lb/>re du Palatin de Sindomirie: &amp;<lb/>pluſieurs autres iuſques à trois cens<lb/>cheuaux.</orig><reg resp="#relecture-claude">assez célèbre par Paul Jove: et le Seigneur André Sboroski, frère du Palatin de Sindomirie: et plusieurs autres jusques à trois cents chevaux.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s37"><orig><lb/>Eſtans arriuez à Cracouie, mon¬<lb/>ſieur de Rambouillet fut le lende¬<lb/>main ouy en plein Senat: &amp; ayant<lb/>fait ſa harangue preſque de meſme<lb/>ſubſtance de celle de Louuicts,</orig><reg resp="#relecture-claude">Étant arrivés à Cracovie, monsieur de Rambouillet fut le lendemain ouï en plein Sénat: et ayant fait sa harangue presque de même substance de celle de Lowicts,</reg></seg> <seg xml:id="bsb10177883_p1-32_s38"><orig>le<lb/>Palatin de Cracouie print la parole<lb/>au nom de tous, &amp; luy diſt la gran¬<lb/>de enuie que chacun auoit de voir<lb/>le Roy, les inconueniens qu'ame¬<lb/>noit ſon abſence.</orig><reg resp="#relecture-claude">le Palatin de Cracovie prit la parole au nom de tous, et lui dit la grande envie que chacun avait de voir le Roi, les inconvénients qu'amenait son absence.</reg></seg> <seg xml:id="bsb10177883_p1-32_s39"><orig>Deux iours epres<lb/>monſieur de Rambouillet fut au<lb/>conſeil, où l'on traicta ce que l'on<lb/>auoit à faire ſur la guerre du Moſ¬<lb/>couite, qu'on dit auoir dreſſé vne<lb/>armee de ſix vingts mille cheuaux,</orig><reg cert="low">Deux jours après monsieur de Rambouillet fut au conseil, où l'on traita ce que l'on avait à faire sur la guerre du Moscovite, qu'on dit avoir dressé une armée de six vingts mille chevaux,</reg></seg><seg xml:id="bsb10177883_p1-32_s40"><orig><lb/>pour enuahir la Lituanie &amp; Liuo¬<lb/>nie: &amp; pour demander ſecours e¬<lb/>ſtoit venu expres le grand capitai¬<fw type="quiremarks"><lb/>ne</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/9"/><lb/>ne de Samogitie.</orig><reg cert="high">pour envahir la Lituanie et Livonie: et pour demander secours était venu exprès le grand capitaine de Samogitie.</reg></seg> <seg xml:id="bsb10177883_p1-32_s41"><orig>La reſolution fut<lb/>remiſe à la venue du Roy, &amp; aduisé<lb/>que cependant les Lituaniens ſe de¬<lb/>fendroyent, qui ſont aſſez forts ſans<lb/>les Polonois pour ſouſtenir vne tel¬<lb/>le armee.</orig><reg cert="high">La résolution fut remise à la venue du Roi, et avisé que cependant les Lituaniens se défendraient, qui sont assez forts sans les Polonais pour soutenir une telle armée.</reg></seg> <seg xml:id="bsb10177883_p1-32_s42"><orig>Le reſte a eſté employé en<lb/>banquets, ayant monſieur de Ram¬<lb/>bouillet eſté feſtoyé par pluſieurs<lb/>Seigneurs les vns apres les autres.</orig><reg resp="#relecture-claude">Le reste a été employé en banquets, ayant monsieur de Rambouillet été festoyé par plusieurs Seigneurs les uns après les autres.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s43"><orig><lb/>Cependant que nous ſommes<lb/>icy oiſifs, ie me fais lire la grammai¬<lb/>re Polonoiſe, qui eſt extremement<lb/>difficile: &amp; deſia ay apprins à de<lb/>mander toutes mes neceſſitez.</orig><reg resp="#relecture-claude">Cependant que nous sommes ici oisifs, je me fais lire la grammaire Polonaise, qui est extrêmement difficile: et déjà ai appris à demander toutes mes nécessités.</reg></seg> <seg xml:id="bsb10177883_p1-32_s44"><orig>Quãt<lb/>aux meurs du pays, ie vous puis<lb/>dire &amp; aſſeurer que c'eſt vne fort<lb/>braue nation, pleine de gens de cer¬<lb/>uelle &amp; de guerre.</orig><reg resp="#relecture-claude">Quant aux mœurs du pays, je vous puis dire et assurer que c'est une fort brave nation, pleine de gens de cervelle et de guerre.</reg></seg> <seg xml:id="bsb10177883_p1-32_s45"><orig>C'eſt choſe eſtran<lb break="no"/>ge comme le Latin, Allemant &amp;<lb/>Italien eſt commun de pardeça: car<lb/>de cent Gentils-hommes il ne s'en<fw type="quiremarks"><lb/>B</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/10"/><lb/>pourroit trouuer deux, qui n'en¬<lb/>tendent le Latin, &amp; la plus part ces<lb/>trois langues, leſquelles ilz ap¬<lb/>prenent à l'eſcolle par vn meſme<lb/>moyen.</orig><reg resp="#relecture-claude">C'est chose étrange comme le Latin, Allemand et Italien est commun de par-deçà: car de cent Gentilshommes il ne s'en pourrait trouver deux, qui n'entendent le Latin, et la plupart ces trois langues, lesquelles ils apprennent à l'école par un même moyen.</reg></seg> <seg xml:id="bsb10177883_p1-32_s46"><orig>La raiſon pourquoy le La¬<lb/>tin y eſt ſi commun entre toutes<lb/>ſortes de gens iuſques aux hoſtel¬<lb/>liers eſt, qu'il n'y a ſi petit village,<lb/>où il n'y ait eſcolle.</orig><reg resp="#relecture-claude">La raison pourquoi le Latin y est si commun entre toutes sortes de gens jusques aux hôteliers est, qu'il n'y a si petit village, où il n'y ait école.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s47"><orig><lb/>Quant à la ſituation du pays<lb/>iuſques à deux iournees de Craco¬<lb/>uie par l'eſpace de quatre vingts<lb/>douze lieuës de France, nous auons<lb/>touſiours trouué pays plat,</orig><reg resp="#relecture-claude">Quant à la situation du pays jusques à deux journées de Cracovie par l'espace de quatre-vingt-douze lieues de France, nous avons toujours trouvé pays plat,</reg></seg> <seg xml:id="bsb10177883_p1-32_s48"><orig>&amp; aucu¬<lb/>nement ſablonneux, &amp; force grands<lb/>foreſts de ſapin: mais pour cela on<lb/>ne laiſſe d'y recueillir de bon bled:<lb/>car les neiges, qui demeurent ſur<lb/>la terre tout l'hyuer,</orig><reg cert="low">et aucunement sablonneux, et force grands forêts de sapin: mais pour cela on ne laisse d'y recueillir de bon blé: car les neiges, qui demeurent sur la terre tout l'hiver,</reg></seg> <seg xml:id="bsb10177883_p1-32_s49"><orig>depuis la my-<lb/>Nouembre iuſques à la my-Auril<lb/>ſeruent à fumer la terre.</orig><reg resp="#relecture-claude">depuis la mi-Novembre jusques à la mi-Avril servent à fumer la terre.</reg></seg> <seg xml:id="bsb10177883_p1-32_s50"><orig>Il y a deſia<fw type="quiremarks"><lb/>quatre</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/11"/><lb/>quatre ſepmaines ou enuiron, que<lb/>nous ne voyons rien que neige &amp;<lb/>glace: tellement que nous allons<lb/>par la ville &amp; par les champs dans<lb/>des ramaſſes, qu'ilz appellent Chelitis<lb/>trainees par cheuaux.</orig><reg resp="#relecture-claude">Il y a déjà quatre semaines ou environ, que nous ne voyons rien que neige et glace: tellement que nous allons par la ville et par les champs dans des ramasses, qu'ils appellent Chelitis traînées par chevaux.</reg></seg> <seg xml:id="bsb10177883_p1-32_s51"><orig>Nous en a¬<lb/>uons fait faire pour aller au deuant<lb/>du Roy iuſques à Miedſzichdz, qui<lb/>eſt l'entree du royaume.</orig><reg resp="#relecture-claude">Nous en avons fait faire pour aller au devant du Roi jusques à Miedszichdz, qui est l'entrée du royaume.</reg></seg> <seg xml:id="bsb10177883_p1-32_s52"><orig>Nous irons<lb/>voir Dimanche les mines de ſel, qui<lb/>ſont à vne lieüe d'icy, &amp; les mines<lb/>d'argent, qui ſont à cinq lieües: &amp;<lb/>ce que nous y verrons de beau, ie<lb/>vous l'eſcriray.</orig><reg cert="high">Nous irons voir Dimanche les mines de sel, qui sont à une lieue d'ici, et les mines d'argent, qui sont à cinq lieues: et ce que nous y verrons de beau, je vous l'écrirai.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s53"><orig><lb/>Reſte que ie vous die de Craco¬<lb/>uie, qui eſt vne ville que ie puis com¬<lb/>parer en grandeur à Orleans, ou<lb/>Troyes en Champagne: vray eſt<lb/>que ceſte cy eſt plus peuplee, &amp;<lb/>neantmoins plus eſpandue.</orig><reg resp="#relecture-claude">Reste que je vous die de Cracovie, qui est une ville que je puis comparer en grandeur à Orléans, ou Troyes en Champagne: vrai est que cette-ci est plus peuplée, et néanmoins plus épandue.</reg></seg> <seg xml:id="bsb10177883_p1-32_s54"><orig>Car il<lb/>y a icy quatre villes, qui ſont com¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/12"/><lb/>me ſeparees à la queüe l'vne de l'au¬<lb/>tre.</orig><reg cert="high">Car il y a ici quatre villes, qui sont comme séparées à la queue l'une de l'autre.</reg></seg> <seg xml:id="bsb10177883_p1-32_s55"><orig>La premiere eſt Cracouie, qui<lb/>contient vne belle grande place, &amp;<lb/>huit ou dix rues moyennement<lb/>grandes: &amp; le chaſteau, qui a trois<lb/>fois autant de logis que le Louure,<lb/>&amp; ſont les chambres au dedans bien<lb/>accommodees.</orig><reg resp="#relecture-claude">La première est Cracovie, qui contient une belle grande place, et huit ou dix rues moyennement grandes: et le château, qui a trois fois autant de logis que le Louvre, et sont les chambres au dedans bien accommodées.</reg></seg> <seg xml:id="bsb10177883_p1-32_s56"><orig>Vray eſt que la face<lb/>n'eſt pas ſi belle combien que l'aſ¬<lb/>ſiette le ſurpaſſe, eſtant au haut d'v¬<lb/>ne petite montagne, dont on voit<lb/>les quatre villes.</orig><reg cert="high">Vrai est que la face n'est pas si belle combien que l'assiette le surpasse, étant au haut d'une petite montagne, dont on voit les quatre villes.</reg></seg> <seg xml:id="bsb10177883_p1-32_s57"><orig>Apres Cracouie &amp;<lb/>les faux bourgs baſtiz de bois qui<lb/>ſont fort grands, on trouue vne pe¬<lb/>tite ville qui ſe nomme Stradomia,<lb/>qui tient l'vn &amp; l'autre port de la ri¬<lb/>uiere, ayant vn pont de bois au mi¬<lb/>lieu.</orig><reg resp="#relecture-claude">Après Cracovie et les faubourgs bâtis de bois qui sont fort grands, on trouve une petite ville qui se nomme Stradomia, qui tient l'un et l'autre port de la rivière, ayant un pont de bois au milieu.</reg></seg> <seg xml:id="bsb10177883_p1-32_s58"><orig>De là on entre en Clazimirie,<lb/>qui n'eſt gueres moindre que Cra¬<lb/>couie: &amp; à coſté eſt la ville aux<lb/>Iuifz, où peuuent eſtre douze mil¬<fw type="quiremarks"><lb/>le</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/13"/><lb/>le Iuifz.</orig><reg resp="#relecture-claude">De là on entre en Clazimirie, qui n'est guère moindre que Cracovie: et à côté est la ville aux Juifs, où peuvent être douze mille Juifs.</reg></seg></p>
+        <p><seg xml:id="bsb10177883_p1-32_s59"><orig><lb/>Les religions de ce pays ſont di¬<lb/>uerſes, la plus grande ſont les Ca¬<lb/>tholiques, qui font les deux tiers<lb/>de toutes les autres enſemble.</orig><reg cert="high">Les religions de ce pays sont diverses, la plus grande sont les Catholiques, qui font les deux tiers de toutes les autres ensemble.</reg></seg> <seg xml:id="bsb10177883_p1-32_s60"><orig>La<lb/>deuxieſme &amp; troiſieſme ſont, les<lb/>Caluiniens, &amp; Lutheriens: &amp; ne ſe<lb/>peut dire laquelle eſt la plus gran¬<lb/>de, La quatrieſme ſont les Trini¬<lb/>taires, qui n'eſt gueres moindre.</orig><reg resp="#relecture-claude">La deuxième et troisième sont, les Calviniens, et Luthériens: et ne se peut dire laquelle est la plus grande, La quatrième sont les Trinitaires, qui n'est guère moindre.</reg></seg><seg xml:id="bsb10177883_p1-32_s61"><orig><lb/>La cinquieſme ſont les Anabapti¬<lb/>ſtes, entre leſquelz y a bien peu<lb/>d'hommes d'auctorité.</orig><reg cert="low">La cinquième sont les Anabaptistes, entre lesquels y a bien peu d'hommes d'autorité.</reg></seg> <seg xml:id="bsb10177883_p1-32_s62"><orig>La ſixieſme<lb/>ſont les Iuifz, qui ſont eſpanduz<lb/>par tout le Royaume en grãd nom¬<lb/>bre.</orig><reg resp="#relecture-claude">La sixième sont les Juifs, qui sont épandus par tout le Royaume en grand nombre.</reg></seg> <seg xml:id="bsb10177883_p1-32_s63"><orig>La ſeptieſme ſont les Armeniẽs<lb/>de la foy Greque, qui ont leurs<lb/>Eueſques en certains lieux de Ruſ¬<lb/>ſie, meſmes en Leopoli, &amp; en ſont<lb/>la plus part des Lituaniens, Samo¬<lb/>gitiens, &amp; Podoliens.</orig><reg resp="#relecture-claude">La septième sont les Arméniens de la foi Grecque, qui ont leurs Évêques en certains lieux de Russie, mêmes en Leopoli, et en sont la plupart des Lituaniens, Samogitiens, et Podoliens.</reg></seg> <seg xml:id="bsb10177883_p1-32_s64"><orig>La huictieſ¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/14"/><lb/>me ſont les Tartares, ſubiectz de<lb/>Pologne, Mahometans.</orig><reg resp="#relecture-claude">La huitième sont les Tartares, sujets de Pologne, Mahométans.</reg></seg></p>
+        <p>
+          <seg xml:id="bsb10177883_p1-32_s65">
+            <orig><lb/>L'air de ce pays eſt excellemment<lb/>bon, &amp; y voyons peu de nuages.</orig>
+            <reg cert="high">L'air de ce pays est excellemment bon, et y voyons peu de nuages.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="bsb10177883_p1-32_s66"><orig><lb/>Voilà tout ce que ie puis eſcrire<lb/>par la preſente.</orig><reg cert="high">Voilà tout ce que je puis écrire par la présente.</reg></seg> <seg xml:id="bsb10177883_p1-32_s67"><orig>De Craco¬<lb/>uie, le douzieſme iour<lb/>du mois de De¬<lb/>cembre,<lb/>1573.</orig><reg resp="#relecture-claude">De Cracovie, le douzième jour du mois de Décembre, 1573.</reg></seg></p>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/15"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/17"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/18"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/19"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/20"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/21"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/22"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/23"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/24"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/25"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/26"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/27"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/28"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00029/full/full/0/default.jpg" n="29" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/29"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00030/full/full/0/default.jpg" n="30" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/30"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00031/full/full/0/default.jpg" n="31" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/31"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177883_00032/full/full/0/default.jpg" n="32" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177883/canvas/32"/>
+      </div>
+    </body>
+  </text>
+</TEI>

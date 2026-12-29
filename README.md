@@ -3,11 +3,13 @@
 Éditions TEI des libelles du projet e-schato (eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle).
 
 - `tei/` : une TEI par texte, nommée d'après son identifiant : `ustc-<n°>` (notice de l'Universal Short Title
-  Catalogue) ou `eschato-<n°>` pour un texte absent de l'USTC. Un identifiant ne change jamais.
+  Catalogue) ou `eschato-<n°>` pour un texte sans numéro USTC connu au moment de sa publication ; si l'on en trouve un ensuite,
+  il est ajouté dans l'en-tête, et l'identifiant ne change pas.
 - `catalogue.csv` : liste des textes, produite à partir des en-têtes TEI.
 
 Le texte est découpé en segments `<seg>`, chacun sous deux formes : diplomatique (`<orig>`, avec fins de ligne et
-sauts de page) et normalisée (`<reg>`). Une normalisation relue à la main porte `@resp="#relecture-norm"` ;
+sauts de page) et normalisée (`<reg>`). Une normalisation relue par une personne porte `@resp="#relecture-norm"`, une normalisation relue par Claude
+`@resp="#relecture-claude"` ;
 `@cert="low"` signale une normalisation automatique incertaine. Les sauts de page (`<pb>`) renvoient aux images
 IIIF de la bibliothèque qui conserve l'exemplaire.
 

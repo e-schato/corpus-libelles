@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Protestation des liguez</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="30">30 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-12222</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Protestation des liguez</title>
+          <date when="1585">1585</date>
+          <idno type="USTC">12222</idno>
+          <idno type="OCLC">642964961</idno>
+          <ref target="https://www.ustc.ac.uk/editions/12222">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">Gall.g. 69#Beibd.3</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10177364_p1-30</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10177364-1</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10177364">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-12222</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/1"/>
+        <note type="handwritten"><lb/>3.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="bsb10177364_p1-30_s1">
+              <orig><lb/>Proteſtation des liguez.</orig>
+              <reg resp="#relecture-claude">Protestation des ligués.</reg>
+            </seg>
+            <seg xml:id="bsb10177364_p1-30_s2">
+              <orig><lb/>faicte en l'aſſemblée de Milde¬<lb/>bourg, au moys de Decembre der¬<lb/>nier paſſé.</orig>
+              <reg cert="high">faite en l'assemblée de Mildebourg, au mois de Décembre dernier passé.</reg>
+            </seg>
+            <seg xml:id="bsb10177364_p1-30_s3">
+              <orig><lb/>M. D. LXXXV.</orig>
+              <reg cert="low">M. D. LXXXV.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/2"/>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/3"/>
+        <head>
+          <seg xml:id="bsb10177364_p1-30_s4">
+            <orig><lb/>LES<lb/>AMBASSADEVRS</orig>
+            <reg resp="#relecture-claude">LES AMBASSADEURS</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bsb10177364_p1-30_s5"><orig><lb/>de Eliſabeth, par la grace de Dieu<lb/>Roine de France, Angleterre &amp; Yr¬<lb/>lande, Henry de Bourbon Roy de<lb/>Nauarre, ſereniſsime du Roy, Prote¬<lb/>cteur d'Eſcoſſe.</orig><reg resp="#relecture-claude">de Élisabeth, par la grâce de Dieu Reine de France, Angleterre et Irlande, Henri de Bourbon Roi de Navarre, sérénissime du Roi, Protecteur d'Écosse.</reg></seg> <seg xml:id="bsb10177364_p1-30_s6"><orig>Et treſ-hault &amp; treſ¬<lb/>illuſtre Prince Pallatin, Duc de Ca¬<lb/>ſemir, Duc Dommerault, Langraue,<lb/>de Heſt, Duc de Vvitemberg, Prince<lb/>d'Orenge.</orig><reg resp="#relecture-claude">Et très haut et très illustre Prince Palatin, Duc de Casimir, Duc Dommerault, Landgrave, de Hesse, Duc de Wurtemberg, Prince d'Orange.</reg></seg> <seg xml:id="bsb10177364_p1-30_s7"><orig>Les Seigneurs des ligues<lb/>des Suiſſes, Prince de Condé, Ville<lb/>de la Rochelle, &amp; aſſociez, tous four¬<lb/>niz de procuration, &amp; tout pouuoir<lb/>à ce requis.</orig><reg resp="#relecture-claude">Les Seigneurs des ligues des Suisses, Prince de Condé, Ville de La Rochelle, et associés, tous fournis de procuration, et tout pouvoir à ce requis.</reg></seg> <seg xml:id="bsb10177364_p1-30_s8"><orig>Ont conuenu enſemble¬<lb/>ment à la ville de Mildebourg, le<lb/>ſeizieſme iour de Decembre dernier<lb/>paſſé.</orig><reg cert="high">Ont convenu ensemblement à la ville de Mildebourg, le seizième jour de Décembre dernier passé.</reg></seg></p>
+        <p><seg xml:id="bsb10177364_p1-30_s9"><orig><lb/>Apres auoir eſté remonſtrè par le<lb/>Docteur l'eſtat calamiteux de la<lb/>Chreſtienté, la ſource de tant de<lb/>maux, la neceſsité d'y preuoir par<fw type="quiremarks"><lb/>A ii</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/4"/><fw type="runningTitle"><lb/>FORME</fw><lb/>tous les deſſuſdictz, comme eſtans<lb/>vniz de meſme volontè, conferé par<lb/>enſemble les moyens propres pour<lb/>y remedier.</orig><reg cert="low">Après avoir été remontré par le Docteur l'état calamiteux de la Chrétienté, la source de tant de maux, la nécessité d'y prévoir par tous les dessusdits, comme étant unis de même volonté, conféré par ensemble les moyens propres pour y remédier.</reg></seg> <seg xml:id="bsb10177364_p1-30_s10"><orig>Partant ſuyuant laquel¬<lb/>le remonſtrance a eſtè accordè pour<lb/>le reſtabliſſement de ladicte Chre¬<lb/>ſtientè ce qui ſenſuyt.</orig><reg resp="#relecture-claude">Partant suivant laquelle remontrance a été accordé pour le rétablissement de ladite Chrétienté ce qui s'ensuit.</reg></seg></p>
+        <p><seg xml:id="bsb10177364_p1-30_s11"><orig><lb/>Scauoir que le Roy de France ſera<lb/>ſommé de tenir l'Edict de Pacifica¬<lb/>tion, par luy n'agueres faict, &amp; pour<lb/>l'aſſeurance, auctoritè &amp; entretene¬<lb/>ment dudit Edict, fera donner la foy<lb/>publique par ſes Eſtatz, auec la ſiẽne<lb/>ſignee &amp; iuree publiquemẽt en plai¬<lb/>ne aſſemblee.</orig><reg resp="#relecture-claude">Savoir que le Roi de France sera sommé de tenir l'Édit de Pacification, par lui naguères fait, et pour l'assurance, autorité et entretènement dudit Édit, fera donner la foi publique par ses États, avec la sienne signée et jurée publiquement en pleine assemblée.</reg></seg> <seg xml:id="bsb10177364_p1-30_s12"><orig>Et à ſon refus luy de¬<lb/>noncer au nom de tous les deſſuſdits<lb/>n'auoir auec luy aucune ſocietè, ny<lb/>amitiè.</orig><reg cert="high">Et à son refus lui dénoncer au nom de tous les dessusdits n'avoir avec lui aucune société, ni amitié.</reg></seg></p>
+        <p><seg xml:id="bsb10177364_p1-30_s13"><orig><lb/>Proteſtant de recouurir les repa¬<lb/>rations que beſoing ſera, au cas que<lb/>par ſon refus aucun trouble aduenu<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/5"/><fw type="runningTitle"><lb/>d'Aduertiſſement.</fw><lb/>en la Chreſtientè.</orig><reg cert="low">Protestant de recouvrir les réparations que besoin sera, au cas que par son refus aucun trouble advenu en la Chrétienté.</reg></seg> <seg xml:id="bsb10177364_p1-30_s14"><orig>Et audit cas les<lb/>deſſuſdictz Ambaſſadeurs au nom<lb/>deſdictz Roys, Princes, Proteſtans &amp;<lb/>aſſociez, ont tous iurè &amp; promis, ad¬<lb/>uenans qu'il conuiẽne vſer de forces<lb/>pour contraindre le Roy de France<lb/>à l'accompliſſement de ſes promeſſes<lb/>que reſpectiuement ilz fourniroient<lb/>gens &amp; argent,</orig><reg resp="#relecture-claude">Et audit cas les dessusdits Ambassadeurs au nom desdits Rois, Princes, Protestants et associés, ont tous juré et promis, advenant qu'il convienne user de forces pour contraindre le Roi de France à l'accomplissement de ses promesses que respectivement ils fourniraient gens et argent,</reg></seg> <seg xml:id="bsb10177364_p1-30_s15"><orig>le quinzieſme iour<lb/>d'Auril prochainement venant.</orig><reg resp="#relecture-claude">le quinzième jour d'Avril prochainement venant.</reg></seg></p>
+        <p>
+          <seg xml:id="bsb10177364_p1-30_s16">
+            <orig><lb/>Scauoir, que la Royne d'Angleter¬<lb/>re fournira cinq mil Reiſtres, quatre<lb/>mille Suiſſes, ſans y comprendre le<lb/>ſecours de douze mille Anglois que<lb/>ſa maieſté entend faire deſcendre à<lb/>lendroict le plus cõmode en France<lb/>ſelon l'aduis du Roy de Nauarre,<lb/>Prince de Condé, &amp; aſſociez.</orig>
+            <reg resp="#relecture-claude">Savoir, que la Reine d'Angleterre fournira cinq mille Reîtres, quatre mille Suisses, sans y comprendre le secours de douze mille Anglais que sa majesté entend faire descendre à l'endroit le plus commode en France selon l'avis du Roi de Navarre, Prince de Condé, et associés.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="bsb10177364_p1-30_s17"><orig><lb/>Le Comte Palatin quatre mille<lb/>Reiſtres, le Prince de Caſemir quatre<lb/>mille Reiſtres.</orig><reg resp="#relecture-claude">Le Comte Palatin quatre mille Reîtres, le Prince de Casimir quatre mille Reîtres.</reg></seg> <seg xml:id="bsb10177364_p1-30_s18"><orig>Le Duc de Domme¬<fw type="quiremarks"><lb/>A iii</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/6"/><lb/>rault, quatre mille Reiſtres.</orig><reg cert="high">Le Duc de Dommerault, quatre mille Reîtres.</reg></seg> <seg xml:id="bsb10177364_p1-30_s19"><orig>Le Rein¬<lb/>graue deux mille cinq cens Reiſtres.</orig><reg resp="#relecture-claude">Le Rhingrave deux mille cinq cents Reîtres.</reg></seg><seg xml:id="bsb10177364_p1-30_s20"><orig><lb/>Vvitemberg deux mille Reiſtres, leſ¬<lb/>dictz Seigneurs des Ligues, ſans la<lb/>leuee d'Angleterre fourniront cinq<lb/>mille Suiſſes.</orig><reg resp="#relecture-claude">Wurtemberg deux mille Reîtres, lesdits Seigneurs des Ligues, sans la levée d'Angleterre fourniront cinq mille Suisses.</reg></seg> <seg xml:id="bsb10177364_p1-30_s21"><orig>Le Roy protecteur &amp;<lb/>Conſeil d'Eſcoſſe, deux mille Eſcoſ¬<lb/>ſois.</orig><reg cert="low">Le Roi protecteur et Conseil d'Écosse, deux mille Écossois.</reg></seg> <seg xml:id="bsb10177364_p1-30_s22"><orig>Le Roy de Nauarre, Prince de<lb/>Condé aſſociez, ont promis de met¬<lb/>tre en campaigne vingt cinq mille<lb/>hommes harquebuziers, quatorze<lb/>mille cheuaux.</orig><reg resp="#relecture-claude">Le Roi de Navarre, Prince de Condé associés, ont promis de mettre en campagne vingt-cinq mille hommes arquebusiers, quatorze mille chevaux.</reg></seg></p>
+        <p><seg xml:id="bsb10177364_p1-30_s23"><orig><lb/>Ont auſsi promis le Roy de Na¬<lb/>uarre &amp; Prince de Condé, tous en<lb/>leurs noms, qu'eux faiſans &amp; portãs<lb/>fortz pour leurs aſſociez, quant fai¬<lb/>ſant la paix,</orig><reg resp="#relecture-claude">Ont aussi promis le Roi de Navarre et Prince de Condé, tous en leurs noms, qu'eux faisant et portant forts pour leurs associés, quand faisant la paix,</reg></seg> <seg xml:id="bsb10177364_p1-30_s24"><orig>ilz fourniront, ſatisfe¬<lb/>ront ſelon &amp; ainſi qu'il eſt capitulé<lb/>plus particulierement par ladicte<lb/>maieſté des Roys, Potentatz &amp; prin¬<lb/>ces deſſuſdictz,</orig><reg cert="low">ils fourniront, satisferont selon et ainsi qu'il est capitulé plus particulièrement par ladite majesté des Rois, Potentats et princes dessusdits,</reg></seg> <seg xml:id="bsb10177364_p1-30_s25"><orig>a eſté promis &amp; iuré<lb/>que l'vn ny l'autre ne pourra faire<pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/7"/><lb/>aucune trefue ne paix auec le Roy<lb/>de France, que du conſentement de<lb/>tous les deſſuſdictz.</orig><reg cert="low">a été promis et juré que l'un ni l'autre ne pourra faire aucune trêve ne paix avec le Roi de France, que du consentement de tous les dessusdits.</reg></seg></p>
+        <p>
+          <seg xml:id="bsb10177364_p1-30_s26">
+            <orig><lb/>Pour l'eſtat d'Eſcoſſe les Ambaſ¬<lb/>ſadeurs, protecteur &amp; cõſeil du roy¬<lb/>aume ont promis &amp; iuré ne rien pro¬<lb/>duire contre le Roy.</orig>
+            <reg cert="high">Pour l'état d'Écosse les Ambassadeurs, protecteur et conseil du royaume ont promis et juré ne rien produire contre le Roi.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="bsb10177364_p1-30_s27"><orig><lb/>Et ce pendant la Roine d'Angle¬<lb/>terre a promis &amp; delegué iuges en<lb/>Angleterre, Allemagne &amp; Suiſſes au<lb/>bois de la Roine d'Eſcoſſe, à la ſolici¬<lb/>tatiõ &amp; priere de meſsieurs les prin¬<lb/>ces d'Allemagne à la confeſsion de<lb/>Ausbourg,</orig><reg resp="#relecture-claude">Et cependant la Reine d'Angleterre a promis et délégué juges en Angleterre, Allemagne et Suisses au bois de la Reine d'Écosse, à la sollicitation et prière de messieurs les princes d'Allemagne à la confession de Augsbourg,</reg></seg> <seg xml:id="bsb10177364_p1-30_s28"><orig>ont promis faire dans le<lb/>mois de May tenit leur Docteur dãs<lb/>la ville de Baſle en Suiſſe pour deter¬<lb/>miner les poincts de la ſaincte Cene,<lb/>&amp; des autres articles,</orig><reg resp="#relecture-claude">ont promis faire dans le mois de Mai tenir leur Docteur dans la ville de Bâle en Suisse pour déterminer les points de la sainte Cène, et des autres articles,</reg></seg> <seg xml:id="bsb10177364_p1-30_s29"><orig>deſquelz pour<lb/>accorder auec les autres reigles, qui<lb/>ſera par lettres de tous congnue.</orig><reg resp="#relecture-claude">desquels pour accorder avec les autres règles, qui sera par lettres de tous connue.</reg></seg></p>
+        <p>
+          <seg xml:id="bsb10177364_p1-30_s30">
+            <orig><lb/>LE Duc Auguſte y enuoyera ſes<lb/>Deputez, afin que tous differens e¬</orig>
+            <reg resp="#relecture-claude">LE Duc Auguste y enverra ses Députés, afin que tous différends étant</reg>
+          </seg>
+        </p>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/8"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/9"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/10"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/11"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/12"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/13"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/14"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/15"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/17"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/18"/>
+        <ab rend="continued"><seg xml:id="bsb10177364_p1-30_s31"><orig><lb/>ſtans aſſouppis le chemin ſoit ouuert<lb/>à la reſtitution du repos publicq.</orig><reg resp="#relecture-claude">assoupis le chemin soit ouvert à la restitution du repos public.</reg></seg> <seg xml:id="bsb10177364_p1-30_s32"><orig>Le<lb/>Prince d'Orenge ſera maintenu en<lb/>tout &amp; par tout, ſauf à ouyr les Cõ¬<lb/>cluſions des Eſtatz au pays bas pour<lb/>y pourueoir.</orig><reg resp="#relecture-claude">Le Prince d'Orange sera maintenu en tout et partout, sauf à ouïr les Conclusions des États au Pays-Bas pour y pourvoir.</reg></seg></ab>
+        <p>
+          <seg xml:id="bsb10177364_p1-30_s33">
+            <orig><lb/>A eſté auſsi accordé par tous &amp;<lb/>vnanimemẽt promis de ſi trouuer en<lb/>perſonne, ou par leurs deputez, à la<lb/>premiere iournee Imperialle, pour<lb/>d'vne meſme voix, auec les Princes<lb/>&amp; Comtes de l'Empire requerir la<lb/>revnion du domaine dudit Empire,<lb/>detenu à faux de l'Eueſque de Rome<lb/>&amp; autres.</orig>
+            <reg resp="#relecture-claude">A été aussi accordé par tous et unanimement promis de s'y trouver en personne, ou par leurs députés, à la première journée Impériale, pour d'une même voix, avec les Princes et Comtes de l'Empire requérir la réunion du domaine dudit Empire, détenu à faux de l'Évêque de Rome et autres.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bsb10177364_p1-30_s34">
+            <orig><lb/>Scachent tous que la ſource de tel¬<lb/>les calamitez qui ſe preſentent à noz<lb/>yeux, procede de l'hereſie qui court<lb/>par la Chreſtienté, dont Dieu nous<lb/>vueille toſt preſeruer.</orig>
+            <reg cert="low">Sachent tous que la source de telles calamités qui se présentent à nos yeux, procède de l'hérésie qui court par la Chrétienté, dont Dieu nous veuille tôt préserver.</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="bsb10177364_p1-30_s35">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/19"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/20"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/21"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/22"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/23"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/24"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/25"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/26"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/27"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/28"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00029/full/full/0/default.jpg" n="29" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/29"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10177364_00030/full/full/0/default.jpg" n="30" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10177364/canvas/30"/>
+      </div>
+    </body>
+  </text>
+</TEI>

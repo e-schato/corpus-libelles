@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Declaration dv clerge de France, contre les confidentiers, pensionnaires illicites, &amp; simoniaques.</title>
+        <author>
+          <orgName>France. États généraux</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="18">18 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0065</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France. États généraux</orgName>
+          </author>
+          <title>Declaration dv clerge de France, contre les confidentiers, pensionnaires illicites, &amp; simoniaques.</title>
+          <date when="1579">1579</date>
+          <extent>10, [1] p. 17 cm.</extent>
+          <idno type="OCLC">58556288</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1579de</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">declarationdvcle00fran_0</idno>
+                <idno type="ARK">ark:/13960/t83j8vw1z</idno>
+                <ref target="https://archive.org/details/declarationdvcle00fran_0">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/declarationdvcle00fran_0/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. nat. Cat. de l'histoire de France, v. 5, p. 407, no. 84</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-08">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-28">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-28">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0065</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$1/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$2/canvas"/>
+          <ab>
+            <seg xml:id="declarationdvcle00fran_0_s1">
+              <orig><lb/>DECLARATION DV CLER¬<lb/>GE DE FRANCE, CONTRE LES</orig>
+              <reg resp="#relecture-claude">DÉCLARATION DU CLERGÉ DE FRANCE, CONTRE LES</reg>
+            </seg>
+            <seg xml:id="declarationdvcle00fran_0_s2">
+              <orig><lb/>confidentiers, penſionnaires illicites, &amp;</orig>
+              <reg resp="#relecture-claude">confidenciers, pensionnaires illicites, et</reg>
+            </seg>
+            <seg xml:id="declarationdvcle00fran_0_s3">
+              <orig><lb/>Simoniaques.</orig>
+              <reg cert="high">Simoniaques.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div><pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$3/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1579<lb/>de</note>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$4/canvas"/>
+        <note type="handwritten"><lb/>51-327</note>
+        <milestone unit="page" n="3"/>
+        <p><seg xml:id="declarationdvcle00fran_0_s4"><orig><lb/><hi rend="drop-capital">A</hi>V IOVRD'HVY vingt &amp; deuxieſ¬<lb/>me iour de Decembre, l'an mil cinq<lb/>cens ſoixante &amp; dixneuf, Nous Archeueſ¬<lb/>ques, Eueſques, Abbez &amp; Doyens, Cha¬<lb/>noines,</orig><reg resp="#relecture-claude">AUJOURD'HUI vingt-et-deuxième jour de Décembre, l'an mil cinq cent soixante-et-dix-neuf, Nous Archevêques, Évêques, Abbés et Doyens, Chanoines,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s5"><orig>Prieurs, Curez, &amp; autres benefi¬<lb/>ciers ſeculiers &amp; reguliers, deputez des<lb/>prouinces metropolitaines, aſſemblez à<lb/>Paris par permiſſion du Roy, &amp; repreſen¬<lb/>tans le Clergé de France:</orig><reg resp="#relecture-claude">Prieurs, Curés, et autres bénéficiers séculiers et réguliers, députés des provinces métropolitaines, assemblés à Paris par permission du Roi, et représentant le Clergé de France:</reg></seg> <seg xml:id="declarationdvcle00fran_0_s6"><orig>Recognoiſſans<lb/>que l'ordre &amp; miniſtere Eccleſiaſtique a<lb/>eſté inſtitué de Dieu pour la reconcilia¬<lb/>tion des hommes auecques ſa diuine bon¬<lb/>té, vn vray moyen de coniunction entre<lb/>eux,</orig><reg cert="low">Reconnaissant que l'ordre et ministère Ecclésiastique a été institué de Dieu pour la réconciliation des hommes avec sa divine bonté, un vrai moyen de conjonction entre eux,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s7"><orig>&amp; pour vn miroir &amp; exemplaire de<lb/>vie: brief, laiſſé en ſon Egliſe pour mar¬<lb/>que &amp; ſignalé teſmoignage de l'aſſiſtance<lb/>continuelle &amp; perpetuelle du ſainct Eſ¬<lb/>prit.</orig><reg cert="high">et pour un miroir et exemplaire de vie: brief, laissé en son Église pour marque et signalé témoignage de l'assistance continuelle et perpétuelle du saint Esprit.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s8"><orig>Et conſiderans d'autre part à noſtre<lb/>treſgrand regret &amp; deſplaiſir le deſreigle¬<lb/>ment &amp; deſordre qui ſe voit pour le iour¬<lb/>d'huy, au grand ſcandale de l'Egliſe, entre<lb/>les perſonnes Eccleſiaſtiques, &amp; principa¬<lb/>lement pour le default de ceux qui tien¬<lb/>nent les premiers rangs &amp; charges.</orig><reg resp="#relecture-claude">Et considérant d'autre part à notre très grand regret et déplaisir le dérèglement et désordre qui se voit pour le jourd'hui, au grand scandale de l'Église, entre les personnes Ecclésiastiques, et principalement pour le défaut de ceux qui tiennent les premiers rangs et charges.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s9"><orig>Ce qui<lb/>prouient pour la plus part de ce que les<lb/>elections Canoniques ſainctement ordon<lb break="no"/>nees en l'Egliſe, &amp; qui ſont ſpecialement<lb/>des libertez de l'Egliſe Gallicane, ceſſent,<fw type="quiremarks"><lb/>2</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$5/canvas"/><milestone unit="page" n="4"/><lb/>&amp; ſont empeſchees depuis quelques an¬<lb/>nees:</orig><reg resp="#relecture-claude">Ce qui provient pour la plupart de ce que les élections Canoniques saintement ordonnées en l'Église, et qui sont spécialement des libertés de l'Église Gallicane, cessent, et sont empêchées depuis quelques années:</reg></seg> <seg xml:id="declarationdvcle00fran_0_s10"><orig>Par leſquelles les gens de pieté, ver¬<lb/>tu &amp; valeur eſtoient appellez aux digni¬<lb/>tez &amp; premieres functions Eccleſiaſtiques,<lb/>&amp; par leur moyen les inferieurs non ſeule¬<lb/>ment bien &amp; deuëment pourueuz, mais<lb/>auſſi contenus en leur deuoir ſoubs la diſ¬<lb/>cipline Eccleſiaſtique:</orig><reg resp="#relecture-claude">Par lesquelles les gens de piété, vertu et valeur étaient appelés aux dignités et premières fonctions Ecclésiastiques, et par leur moyen les inférieurs non seulement bien et dûment pourvus, mais aussi contenus en leur devoir sous la discipline Ecclésiastique:</reg></seg> <seg xml:id="declarationdvcle00fran_0_s11"><orig>Oultre que c'eſtoit<lb/>occaſion à infinis autres de ſuyure l'Eſtat<lb/>Eccleſiaſtique, &amp; s'en rendre capables.</orig><reg resp="#relecture-claude">Outre que c'était occasion à infinis autres de suivre l'État Ecclésiastique, et s'en rendre capables.</reg></seg><seg xml:id="declarationdvcle00fran_0_s12"><orig><lb/>Pour ces raiſons, &amp; pluſieurs autres, nous<lb/>eſtans aſſemblez pour pourueoir à ce qui<lb/>ſeroit du bien de l'Egliſe Gallicane, tant<lb/>pour le ſpirituel, que pour le temporel:</orig><reg resp="#relecture-claude">Pour ces raisons, et plusieurs autres, nous étant assemblés pour pourvoir à ce qui serait du bien de l'Église Gallicane, tant pour le spirituel, que pour le temporel:</reg></seg><seg xml:id="declarationdvcle00fran_0_s13"><orig><lb/>Et apres auoir eſté informez, que en l'E¬<lb/>dict, que ſa Maieſté auoit fait pour reſpon¬<lb/>ſe des cayers des Eſtats generaux de Blois,<lb/>il n'eſtoit ſatisfait à l'article deſdict cayers:<lb/>par lequel ſa Maieſté eſtoit ſuppliee vou¬<lb/>loir remettre &amp; reſtituer à l'Egliſe l'vſa¬<lb/>ge deſdictes elections aux Prelatures &amp;<lb/>autres benefices qui ſont portez par les<lb/>ſaincts Decrets: auons faict par pluſieurs<lb/>fois,</orig><reg resp="#relecture-claude">Et après avoir été informés, que en l'Édit, que sa Majesté avait fait pour réponse des cahiers des États généraux de Blois, il n'était satisfait à l'article desdits cahiers: par lequel sa Majesté était suppliée vouloir remettre et restituer à l'Église l'usage desdites élections aux Prélatures et autres bénéfices qui sont portés par les saints Décrets: avons fait par plusieurs fois,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s14"><orig>&amp; auec treſgrande inſtance, treshum¬<lb/>ble remonſtrance &amp; ſupplication à ſa Ma¬<lb/>ieſté, à fin qu'il luy pleuſt accorder leſdi¬<lb/>tes elections, &amp; renoncer au droict pre¬<lb/>tendu de nomination,</orig><reg resp="#relecture-claude">et avec très grande instance, très humble remontrance et supplication à sa Majesté, afin qu'il lui plût accorder lesdites élections, et renoncer au droit prétendu de nomination,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s15"><orig>duquel ſortent<pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$6/canvas"/><milestone unit="page" n="5"/><lb/>tous les iours infinis inconuenients, tant<lb/>par la promotion de perſonnes indignes,<lb/>que par ce que c'eſt moyen que l'on com¬<lb/>met chaque iour en prouiſions des bene¬<lb/>fices treſgrandes Simonies,</orig><reg resp="#relecture-claude">duquel sortent tous les jours infinis inconvénients, tant par la promotion de personnes indignes, que parce que c'est moyen que l'on commet chaque jour en provisions des bénéfices très grandes Simonies,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s16"><orig>confidences,<lb/>&amp; autres tels abus &amp; meſchancetez, au<lb/>grand preiudice de la conſcience du Roy,<lb/>&amp; meſpris de l'honneur de Dieu.</orig><reg resp="#relecture-claude">confidences, et autres tels abus et méchancetés, au grand préjudice de la conscience du Roi, et mépris de l'honneur de Dieu.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s17"><orig>Toute¬<lb/>fois n'ayans en ce rien peu obtenir de ſa<lb/>Maieſté, laquelle s'eſt voulu charger, com¬<lb/>me elle a ſolennellement promis, de nom¬<lb/>mer ſi bien aux Prelatures,</orig><reg resp="#relecture-claude">Toutefois n'ayant en ce rien pu obtenir de sa Majesté, laquelle s'est voulu charger, comme elle a solennellement promis, de nommer si bien aux Prélatures,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s18"><orig>que lon au¬<lb/>ra toute occaſion de contentement, &amp;<lb/>que l'on cognoiſtra par effect, qu'il n'y<lb/>a rien qu'elle deteſte &amp; abhorre plus en<lb/>ſon ame, que les Simonies &amp; confiden¬<lb/>ces,</orig><reg resp="#relecture-claude">que l'on aura toute occasion de contentement, et que l'on connaîtra par effet, qu'il n'y a rien qu'elle déteste et abhorre plus en son âme, que les Simonies et confidences,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s19"><orig>&amp; autres telles trafiques: comme el¬<lb/>le ne deſire rien tant, que voir le ſeruice<lb/>de Dieu remis en ſon ancienne ſplen¬<lb/>deur, &amp; l'ordre Eccleſiaſtique orné de per¬<lb/>ſonnages capables bien meritees,</orig><reg resp="#relecture-claude">et autres telles trafiques: comme elle ne désire rien tant, que voir le service de Dieu remis en son ancienne splendeur, et l'ordre Ecclésiastique orné de personnages capables bien mérités,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s20"><orig>&amp; de<lb/>bon exemple:</orig><reg cert="high">et de bon exemple:</reg></seg> <seg xml:id="declarationdvcle00fran_0_s21"><orig>Nous auons en deſchar¬<lb/>geant nos conſciences, &amp; de ceux du Cler¬<lb/>gé, ſupplié ſa Maieſté ne trouuer mau¬<lb/>uais, ains permettre, que attendant que<lb/>Dieu l'euſt inſpiré de reſtituer les ſuſdites<lb/>elections,</orig><reg cert="high">Nous avons en déchargeant nos consciences, et de ceux du Clergé, supplié sa Majesté ne trouver mauvais, ains permettre, que attendant que Dieu l'eût inspiré de restituer les susdites élections,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s22"><orig>comme nous luy auons prote¬<lb/>ſté que nous luy en ferions inſtance à ia¬<fw type="quiremarks"><lb/>A 3</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$7/canvas"/><milestone unit="page" n="6"/><lb/>mais, &amp; à toutes occaſions, il nous fuſt<lb/>permis ne receuoir en nos Egliſes,</orig><reg cert="high">comme nous lui avons protesté que nous lui en ferions instance à jamais, et à toutes occasions, il nous fût permis ne recevoir en nos Églises,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s23"><orig>aſſem¬<lb/>blees, &amp; Communautez aucun Eueſque,<lb/>ou autre Beneficier, diffamé ou taché de<lb/>Simonie, confidence, ou faiſant penſion<lb/>des fruicts de ſon benefice à perſonnes<lb/>Laicques.</orig><reg resp="#relecture-claude">assemblées, et Communautés aucun Évêque, ou autre Bénéficier, diffamé ou taché de Simonie, confidence, ou faisant pension des fruits de son bénéfice à personnes Laïques.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s24"><orig>Ce que ſa Maieſté par ſa pie¬<lb/>tê a accordé tres-volontiers, &amp; eu agrea¬<lb/>ble, nous exhortant de ce faire, auec de¬<lb/>claration qu'il prendra à beaucoup de plai¬<lb/>ſir les remonſtrances qui luy en ſeront fai¬<lb/>tes,</orig><reg resp="#relecture-claude">Ce que sa Majesté par sa piété a accordé très volontiers, et eu agréable, nous exhortant de ce faire, avec déclaration qu'il prendra à beaucoup de plaisir les remontrances qui lui en seront faites,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s25"><orig>aduenant que par importunité, ſur¬<lb/>prinſe, ou autrement, il feiſt contre ſon<lb/>intention aucune telle nomination.</orig><reg resp="#relecture-claude">advenant que par importunité, surprise, ou autrement, il fît contre son intention aucune telle nomination.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s26"><orig>Pour¬<lb/>ce eſt-il, que nous ce conſideré, &amp; deſi¬<lb/>rans entant qu'eſt en nous, pour le lieu<lb/>que nout tenons, &amp; ſuyuant nos pouuoir,<lb/>purger l'Egliſe de tels abus ſi execrables,</orig><reg resp="#relecture-claude">Pour ce est-il, que nous ce considéré, et désirant en tant qu'est en nous, pour le lieu que nous tenons, et suivant nos pouvoirs, purger l'Église de tels abus si exécrables,</reg></seg><seg xml:id="declarationdvcle00fran_0_s27"><orig><lb/>&amp; leſquels prouoquent ſi fort l'ire de<lb/>Dieu contre ce Royaume, &amp; ne ten¬<lb/>dent que à l'extinction &amp; ſubuerſion de<lb/>l'Eſtat Eccleſiaſtique, &amp; ſeruice diuin,</orig><reg cert="low">et lesquels provoquent si fort l'ire de Dieu contre ce Royaume, et ne tendent que à l'extinction et subversion de l'État Ecclésiastique, et service divin,</reg></seg><seg xml:id="declarationdvcle00fran_0_s28"><orig><lb/>&amp; par conſequent au renuerſement de<lb/>tout l'Eſtat:</orig><reg cert="high">et par conséquent au renversement de tout l'État:</reg></seg> <seg xml:id="declarationdvcle00fran_0_s29"><orig>Auons fait ceſte preſente de¬<lb/>claration, par laquelle nous ne deteſtons<lb/>pas ſeulement ceux, qui entrent en l'E¬<lb/>gliſe par telles voyes &amp; moyens, mais<lb/>les declarons mercenaires &amp; larrons,</orig><reg resp="#relecture-claude">Avons fait cette présente déclaration, par laquelle nous ne détestons pas seulement ceux, qui entrent en l'Église par telles voies et moyens, mais les déclarons mercenaires et larrons,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s30"><orig>&amp;<pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$8/canvas"/><milestone unit="page" n="7"/><lb/>partant indignes d'eſtre recognus &amp; re¬<lb/>çeus entre les Eccleſiaſtiques, pour legiti¬<lb/>mes miniſtres de Dieu, eſtans d'ailleurs ex¬<lb/>communiez de droict,</orig><reg resp="#relecture-claude">et partant indignes d'être reconnus et reçus entre les Ecclésiastiques, pour légitimes ministres de Dieu, étant d'ailleurs excommuniés de droit,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s31"><orig>&amp; ſpecialement<lb/>les Confidenciers, vulgairement dits Cu¬<lb/>ſtodinos, enſemble ceux qui en tirent les<lb/>profits, &amp; à qui ils preſtent leur nom, par<lb/>les Bulles &amp; ſainctes conſtitutions des Pa¬<lb/>pes de ſaincte memoire Pie quatrieſme,</orig><reg resp="#relecture-claude">et spécialement les Confidenciers, vulgairement dits Custodinos, ensemble ceux qui en tirent les profits, et à qui ils prêtent leur nom, par les Bulles et saintes constitutions des Papes de sainte mémoire Pie quatrième,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s32"><orig>&amp;<lb/>Pie cinquieſme ſur ce faictes, en dacte du<lb/>ſeizieſme Octobre, mil cinq cens ſoixan¬<lb/>te &amp; quatre, &amp; du premier Iuin, mil cinq<lb/>cens ſoixante neuf.</orig><reg resp="#relecture-claude">et Pie cinquième sur ce faites, en date du seizième Octobre, mil cinq cent soixante-et-quatre, et du premier Juin, mil cinq cent soixante-neuf.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s33"><orig>Et à fin que à l'adue¬<lb/>nir nul ne ſoit ſi temeraire d'y penſer par¬<lb/>uenir par tels moyens, auons tous d'vn<lb/>commnn accord, &amp; ſaincte affection ad¬<lb/>uiſé,</orig><reg cert="low">Et afin que à l'avenir nul ne soit si téméraire d'y penser parvenir par tels moyens, avons tous d'un commun accord, et sainte affection avisé,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s34"><orig>que doreſnauant tous ceux, qui ſeront<lb/>pourueuz de benefices à la nomination du<lb/>Roy, preſentation des patrons Laicqz,<lb/>ou autrement, ſoient Archeueſques,</orig><reg resp="#relecture-claude">que dorénavant tous ceux, qui seront pourvus de bénéfices à la nomination du Roi, présentation des patrons Laïcs, ou autrement, soient Archevêques,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s35"><orig>Eueſ¬<lb/>ques, Abbez, Doyens, Prieurs, &amp; gene¬<lb/>ralement tous beneficiers, qui de droict<lb/>ou de couſtume ſont aſtraints à faire ſer¬<lb/>ment à l'aduenement &amp; reception en leurs<lb/>charges,</orig><reg resp="#relecture-claude">Évêques, Abbés, Doyens, Prieurs, et généralement tous bénéficiers, qui de droit ou de coutume sont astreints à faire serment à l'avènement et réception en leurs charges,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s36"><orig>Seront tenus lors de leur rece¬<lb/>ption declarer &amp; iurer entre les mains de<lb/>ceux des Eccleſiaſtiques, à qui ils font le<lb/>ſerment ordinaire &amp; accouſtumé,</orig><reg cert="low">Seront tenus lors de leur réception déclarer et jurer entre les mains de ceux des Ecclésiastiques, à qui ils font le serment ordinaire et accoutumé,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s37"><orig>qu'ils<pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$9/canvas"/><milestone unit="page" n="8"/><lb/>n'y ſont paruenus par Simonie, &amp; qu'ils<lb/>ne tiennent leſdits Benefices en garde ou<lb/>confidence de perſonne, ny auſſi à con¬<lb/>ſtitution de penſion,</orig><reg cert="high">qu'ils n'y sont parvenus par Simonie, et qu'ils ne tiennent lesdits Bénéfices en garde ou confidence de personne, ni aussi à constitution de pension,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s38"><orig>ſi ce n'eſt qu'elle ſoit<lb/>approuuee &amp; authoriſee par noſtre S. Pe¬<lb/>re le Pape:</orig><reg cert="low">si ce n'est qu'elle soit approuvée et autorisée par notre S. Père le Pape:</reg></seg> <seg xml:id="declarationdvcle00fran_0_s39"><orig>Et ne ſeront les refuſans à ce<lb/>faire autrement receuz.</orig><reg cert="high">Et ne seront les refusants à ce faire autrement reçus.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s40"><orig>Et pour plus gran¬<lb/>de ſeureté, tous Archeueſques, Eueſques,<lb/>leurs grands Vicaires &amp; Officiaux en tou¬<lb/>tes inquiſitions &amp; informations qu'ils fe¬<lb/>ront de la religion,</orig><reg resp="#relecture-claude">Et pour plus grande sûreté, tous Archevêques, Évêques, leurs grands Vicaires et Officiaux en toutes inquisitions et informations qu'ils feront de la religion,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s41"><orig>vie, mœurs, &amp; ſuf¬<lb/>fiſance de ceux qui ſeront à pourueoir, de<lb/>quelque nature de benefice que ce ſoit,<lb/>s'informeront diligemment, s'il y eſt in¬<lb/>teruenu aucune des ſuſdites illicites con¬<lb/>uentions,</orig><reg resp="#relecture-claude">vie, mœurs, et suffisance de ceux qui seront à pourvoir, de quelque nature de bénéfice que ce soit, s'informeront diligemment, s'il y est intervenu aucune des susdites illicites conventions,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s42"><orig>&amp; en chargeront leur procés ver¬<lb/>bal &amp; atteſtations.</orig><reg cert="high">et en chargeront leur procès verbal et attestations.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s43"><orig>Et s'il aduenoit, que<lb/>Dieu ne vueille, que nonobſtant les ſuſ¬<lb/>dites atteſtations &amp; ſerments il s'en trou¬<lb/>uaſt de ſi mal'heureux, qui euſſent menty<lb/>au ſainct Eſprit,</orig><reg resp="#relecture-claude">Et s'il advenait, que Dieu ne veuille, que nonobstant les susdites attestations et serments il s'en trouvât de si malheureux, qui eussent menti au saint Esprit,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s44"><orig>&amp; leſquels neantmoins<lb/>par fame publique, preſomptions, &amp; con¬<lb/>iectures legitimes (comme les preuues ſont<lb/>en tel cas difficiles) fuſſent entachez de<lb/>telles notes d'impieté: il ſera loiſible aux<lb/>Promoteurs des Archeueſques &amp; Eueſ¬<lb/>ques &amp; des Chapitres,</orig><reg resp="#relecture-claude">et lesquels néanmoins par fame publique, présomptions, et conjectures légitimes (comme les preuves sont en tel cas difficiles) fussent entachés de telles notes d'impiété: il sera loisible aux Promoteurs des Archevêques et Évêques et des Chapitres,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s45"><orig>en faire informer:<lb/>&amp; permis à vn chacun du Clergé les defe¬<fw type="quiremarks"><lb/>rer</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$10/canvas"/><milestone unit="page" n="9"/><lb/>rer aux Synodes, &amp; au prochain Concile<lb/>prouincial: qui y pouruoiront ſuyuant l'e¬<lb/>xigence du cas.</orig><reg resp="#relecture-claude">en faire informer: et permis à un chacun du Clergé les déférer aux Synodes, et au prochain Concile provincial: qui y pourvoiront suivant l'exigence du cas.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s46"><orig>Le ſemblable ſera faict en<lb/>toutes les aſſemblees du Clergé, à fin que ſi<lb/>aucuns s'y treuuent, il en ſoient exclus &amp;<lb/>chaſſez ſelon leur demerite.</orig><reg resp="#relecture-claude">Le semblable sera fait en toutes les assemblées du Clergé, afin que si aucuns s'y trouvent, ils en soient exclus et chassés selon leur démérite.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s47"><orig>Si exhortons,<lb/>&amp; prions au nom de Dieu, tous Primats,<lb/>Archeueſques, Eueſques, Chapitres, Ab¬<lb/>bez, Monaſteres, &amp; generalement tous<lb/>Eccleſiaſtiques &amp; Catholiques,</orig><reg resp="#relecture-claude">Si exhortons, et prions au nom de Dieu, tous Primats, Archevêques, Évêques, Chapitres, Abbés, Monastères, et généralement tous Ecclésiastiques et Catholiques,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s48"><orig>que pour<lb/>l'affection qu'ils portent à l'honneur de<lb/>Dieu, decence &amp; ornement de ſon Egliſe,<lb/>&amp; extirpation de tels ſcandales, ils ayent<lb/>à obſeruer, entretenir,</orig><reg cert="high">que pour l'affection qu'ils portent à l'honneur de Dieu, décence et ornement de son Église, et extirpation de tels scandales, ils aient à observer, entretenir,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s49"><orig>&amp; garder la pre¬<lb/>ſente declaration, &amp; preſter tout ayde &amp;<lb/>ſupport pour l'effect &amp; execution d'icelle.</orig><reg cert="high">et garder la présente déclaration, et prêter tout aide et support pour l'effet et exécution d'icelle.</reg></seg><seg xml:id="declarationdvcle00fran_0_s50"><orig><lb/>Et ſi aucuns ſe trouuoient à ce refractaires<lb/>ou meſpriſans ( ce que ne pouuons penſer)<lb/>Nous les declarons deſapreſent comme<lb/>deſlors, &amp; deſlors comme deſapreſent,</orig><reg resp="#relecture-claude">Et si aucuns se trouvaient à ce réfractaires ou méprisants (ce que ne pouvons penser) Nous les déclarons dès à présent comme dès lors, et dès lors comme dès à présent,</reg></seg><seg xml:id="declarationdvcle00fran_0_s51"><orig><lb/>preſomptueux &amp; dignes de l'ire &amp; indi¬<lb/>gnation de Dieu, qui a promis ſon aſſiſtan¬<lb/>ce en toutes ſemblables aſſemblees faictes<lb/>en ſon nom, &amp; pour ſa gloire.</orig><reg cert="high">présomptueux et dignes de l'ire et indignation de Dieu, qui a promis son assistance en toutes semblables assemblées faites en son nom, et pour sa gloire.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s52"><orig>En Foy<lb/>dequoy, &amp; pour plus grande valeur de la<lb/>preſente declaration, elle ſera ſignee des<lb/>ſeings des Archeueſques de Lyon, &amp; de<lb/>Bourdeaux, preſidants en ceſte aſſemblee,</orig><reg resp="#relecture-claude">En Foi de quoi, et pour plus grande valeur de la présente déclaration, elle sera signée des seings des Archevêques de Lyon, et de Bordeaux, présidents en cette assemblée,</reg></seg><seg xml:id="declarationdvcle00fran_0_s53"><orig><lb/>&amp; ſelee de leurs ſeels, ſignee &amp; retenue<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$11/canvas"/><milestone unit="page" n="10"/><lb/>par les deux ſecretaires d'icelle, pour y a¬<lb/>uoir recours, &amp; par eux en eſtre deliuré<lb/>copies à qui il appartiendra,</orig><reg resp="#relecture-claude">et scellée de leurs sceaux, signée et retenue par les deux secrétaires d'icelle, pour y avoir recours, et par eux en être délivré copies à qui il appartiendra,</reg></seg> <seg xml:id="declarationdvcle00fran_0_s54"><orig>&amp; beſoin ſe¬<lb/>ra.</orig><reg cert="high">et besoin sera.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s55"><orig>Faict à Paris, les iour &amp; an ſuſdicte.</orig><reg resp="#relecture-claude">Fait à Paris, les jour et an susdits.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$12/canvas"/>
+        <signed>
+          <seg xml:id="declarationdvcle00fran_0_s56">
+            <orig><lb/>P. Deſpinac Archeueſque de Lyon.</orig>
+            <reg resp="#relecture-claude">P. Despinac Archevêque de Lyon.</reg>
+          </seg>
+          <seg xml:id="declarationdvcle00fran_0_s57">
+            <orig><lb/>A. Preuoſt Archeueſque de Bordeaux.</orig>
+            <reg resp="#relecture-claude">A. Prévost Archevêque de Bordeaux.</reg>
+          </seg>
+          <seg xml:id="declarationdvcle00fran_0_s58">
+            <orig><lb/>G. le Geneuois Promoteur.</orig>
+            <reg resp="#relecture-claude">G. le Genevois Promoteur.</reg>
+          </seg>
+          <seg xml:id="declarationdvcle00fran_0_s59">
+            <orig><lb/>T. du Laur Promoteur.</orig>
+            <reg cert="high">T. du Laur Promoteur.</reg>
+          </seg>
+        </signed>
+        </div><div><p>
+          <seg xml:id="declarationdvcle00fran_0_s60">
+            <orig><lb/>Par ordonnance de ladicte aſſemblee,</orig>
+            <reg cert="low">Par ordonnance de ladite assemblée,</reg>
+          </seg>
+        </p>
+        <signed><seg xml:id="declarationdvcle00fran_0_s61"><orig><lb/>Arnault Secret.</orig><reg cert="low">Arnault Secret.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s62"><orig>Paulet.</orig><reg cert="high">Paulet.</reg></seg> <seg xml:id="declarationdvcle00fran_0_s63"><orig>Secret.</orig><reg resp="#relecture-claude">Secret.</reg></seg></signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$13/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$14/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$15/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$16/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationdvcle00fran_0%2Fdeclarationdvcle00fran_0_jp2.zip%2Fdeclarationdvcle00fran_0_jp2%2Fdeclarationdvcle00fran_0_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/declarationdvcle00fran_0$17/canvas"/>
+      </div></div>
+    </body>
+  </text>
+</TEI>

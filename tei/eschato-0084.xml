@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Extraict de deux lettres, l'uns du neufiesme, l'autre du dixiesme jour du mois de janvier, envoyees de Rome par de dernier ordinaire.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="46">46 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0084</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Extraict de deux lettres, l'uns du neufiesme, l'autre du dixiesme jour du mois de janvier, envoyees de Rome par de dernier ordinaire.</title>
+          <publisher>Roger, Charles</publisher>
+          <date when="1589">1589</date>
+          <extent>7, [1] p. 16 cm.</extent>
+          <idno type="OCLC">17752760</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589e</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">extraictdedeuxle00roge</idno>
+                <idno type="ARK">ark:/13960/t5dc3fd4h</idno>
+                <ref target="https://archive.org/details/extraictdedeuxle00roge">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/extraictdedeuxle00roge/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0084</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$8/canvas"/>
+        <note type="handwritten"><lb/>177</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="extraictdedeuxle00roge_s1">
+              <orig><lb/>EXTRAICT</orig>
+              <reg resp="#relecture-claude">EXTRAIT</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s2">
+              <orig><lb/>DE DEVX</orig>
+              <reg resp="#relecture-claude">DE DEUX</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s3">
+              <orig><lb/>LETTRES, L'VNE DV</orig>
+              <reg cert="high">LETTRES, L'UNE DU</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s4">
+              <orig><lb/>NEVFIESME, L'AVTRE</orig>
+              <reg resp="#relecture-claude">NEUVIÈME, L'AUTRE</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s5">
+              <orig><lb/>du dixieſme iour du mois de</orig>
+              <reg cert="high">du dixième jour du mois de</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s6">
+              <orig><lb/>Ianuier, enuoyees de Rome</orig>
+              <reg resp="#relecture-claude">Janvier, envoyées de Rome</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s7">
+              <orig><lb/>par ce dernier or¬<lb/>dinaire.</orig>
+              <reg cert="high">par ce dernier ordinaire.</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s8">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s9">
+              <orig><lb/>Par Charles Roger Inprimeur.</orig>
+              <reg resp="#relecture-claude">Par Charles Roger Imprimeur.</reg>
+            </seg>
+            <seg xml:id="extraictdedeuxle00roge_s10">
+              <orig><lb/>1589.</orig>
+              <reg cert="high">1589.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>Henry. III.</note>
+        <note type="handwritten"><lb/>24</note>
+        <note type="handwritten"><lb/>NN. 4.</note>
+        <note type="handwritten"><lb/>g^is</note>
+        <note type="handwritten"><lb/>9</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$9/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589e</note>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$10/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+        <note type="handwritten"><lb/>178</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="extraictdedeuxle00roge_s11">
+            <orig><lb/>EXTRAICT DE QVEL¬<lb/>QVES LETTRES EN¬<lb/>uoyees de Rome par ce<lb/>dernier ordinaire.</orig>
+            <reg resp="#relecture-claude">EXTRAIT DE QUELQUES LETTRES ENvoyées de Rome par ce dernier ordinaire.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="extraictdedeuxle00roge_s12">
+            <orig><lb/>D'vne lettre mißiue eſcrite de Rome<lb/>le 9. du mois de Januier par vn E¬<lb/>ueſque à vn Prelat de pardeca.</orig>
+            <reg resp="#relecture-claude">D'une lettre missive écrite de Rome le 9. du mois de Janvier par un Évêque à un Prélat de par-deçà.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="extraictdedeuxle00roge_s13"><orig><lb/><hi rend="drop-capital">N</hi>Oſtre ſainct Pere le Pape<lb/>ayant receu certain ad¬<lb/>uertiſſemẽt de l'aſſaſinat<lb/>fait à Blois, &amp; de tout ce<lb/>qui ſ'y eſt paſſé le 23. &amp; 24. de De¬<lb/>cẽbre dernier,</orig><reg resp="#relecture-claude">NOtre saint Père le Pape ayant reçu certain avertissement de l'assassinat fait à Blois, et de tout ce qui s'y est passé le 23. et 24. de Décembre dernier,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s14"><orig>en la face des Eſtats<lb/>ſacrés, a prins la choſe fort a cœur,<lb/>&amp; s'en eſt tellement indigné, que<lb/>ſa ſaincteté entendant ces triſtes<lb/>&amp; douloureuſes nouuelles,</orig><reg resp="#relecture-claude">en la face des États sacrés, a pris la chose fort à cœur, et s'en est tellement indigné, que sa sainteté entendant ces tristes et douloureuses nouvelles,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s15"><orig>eſtoit<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$11/canvas"/><milestone unit="page" n="4"/><lb/>en deliberatiõ de faire mettre pri¬<lb/>ſonnier l'Ambaſſadeur de France<lb/>dedãs le Chaſteau de ſainct Ange.</orig><reg resp="#relecture-claude">était en délibération de faire mettre prisonnier l'Ambassadeur de France dedans le Château de Saint-Ange.</reg></seg><seg xml:id="extraictdedeuxle00roge_s16"><orig><lb/>Ce que toutesfois il a differé pour<lb/>quelque tẽps, pour certaines con¬<lb/>ſiderations qu'on luy a repreſenté.</orig><reg cert="high">Ce que toutefois il a différé pour quelque temps, pour certaines considérations qu'on lui a représenté.</reg></seg><seg xml:id="extraictdedeuxle00roge_s17"><orig><lb/>Tous les gens de bien auſſi ſe reſ¬<lb/>ſentent merueilleuſemẽt d'vn fait<lb/>ſi deteſtable: ne ſe pouuants aſſez<lb/>eſtonner d'vn ſi ſoudain &amp; tragi¬<lb/>que changemẽt,</orig><reg cert="low">Tous les gens de bien aussi se ressentent merveilleusement d'un fait si détestable: ne se pouvant assez étonner d'un si soudain et tragique changement,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s18"><orig>veu la grande eſ¬<lb/>perãce que chacun auoit de l'heu¬<lb/>reuſe iſſue des Eſtats, ſelon la belle<lb/>ouuerture faicte en iceux, pour la<lb/>reformation des mœurs, l'extirpa¬<lb/>tion de l'hereſie,</orig><reg resp="#relecture-claude">vu la grande espérance que chacun avait de l'heureuse issue des États, selon la belle ouverture faite en iceux, pour la réformation des mœurs, l'extirpation de l'hérésie,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s19"><orig>&amp; l'entier reſtabliſ<lb break="no"/>ſement de la religion Catholique,<lb/>&amp; de tout le Royaume de France,<lb/>en ſon ancienne ſplẽdeur, qui par<lb/>ce fait ſanglant eſt plus eſbranlé<lb/>que iamais.<pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$12/canvas"/><note type="handwritten"><lb/>179</note><milestone unit="page" n="5"/></orig><reg resp="#relecture-claude">et l'entier rétablissement de la religion Catholique, et de tout le Royaume de France, en son ancienne splendeur, qui par ce fait sanglant est plus ébranlé que jamais.</reg></seg></p>
+      </div>
+      <div>
+        <head><seg xml:id="extraictdedeuxle00roge_s20"><orig><lb/>D'vne aultre lettre eſcrite auſſi de<lb/>Rome le 10.</orig><reg resp="#relecture-claude">D'une autre lettre écrite aussi de Rome le 10.</reg></seg> <seg xml:id="extraictdedeuxle00roge_s21"><orig>Ianuier à vn Gen¬<lb/>til-homme qui eſt à Paris.</orig><reg cert="high">Janvier à un Gentilhomme qui est à Paris.</reg></seg></head>
+        <p><seg xml:id="extraictdedeuxle00roge_s22"><orig><lb/><hi rend="drop-capital">H</hi>Ier au matin ſa Saincteté<lb/>apres auoyr traité de di¬<lb/>uers affaires auec Meſ¬<lb/>ſieurs les Cardinaux, par<lb/>la de ce qui eſt ſuruenu en France,<lb/>touchant le cruel meurtre de Mõ¬<lb/>ſieur le Cardinal de Guyſe &amp; Mõ¬<lb/>ſieur le Duc ſon frere.</orig><reg resp="#relecture-claude">HIer au matin sa Sainteté après avoir traité de divers affaires avec Messieurs les Cardinaux, parla de ce qui est survenu en France, touchant le cruel meurtre de Monsieur le Cardinal de Guise et Monsieur le Duc son frère.</reg></seg> <seg xml:id="extraictdedeuxle00roge_s23"><orig>Et tient on<lb/>qu'il doibt faire vne aſſemblee ex¬<lb/>preſſe deſdits ſieurs Cardinaux<lb/>pour conſulter &amp; aduiſer enſem¬<lb/>ble de ce qu'il faut faire en ceſt ac¬<lb/>cident ſi horrible &amp; pernicieux.</orig><reg cert="low">Et tient on qu'il doit faire une assemblée expresse desdits sieurs Cardinaux pour consulter et aviser ensemble de ce qu'il faut faire en cet accident si horrible et pernicieux.</reg></seg></p>
+        <p><seg xml:id="extraictdedeuxle00roge_s24"><orig><lb/>De la appert combien eſt faux le<lb/>bruit qu'aucuns heretiques ou Po¬<lb/>litiques peu affectionez au bien de<lb/>l'Egliſe Romaine ont fait courir,<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$13/canvas"/><milestone unit="page" n="6"/><lb/>que noſtre Sainct Pere aye deſia<lb/>donné labſolution d'vn tel forfaict<lb/>&amp; de l'excommunication encou¬<lb/>rue: choſe a laquelle il n'a iamais<lb/>penſé,</orig><reg resp="#relecture-claude">De là appert combien est faux le bruit qu'aucuns hérétiques ou Politiques peu affectionnés au bien de l'Église Romaine ont fait courir, que notre Saint Père ait déjà donné l'absolution d'un tel forfait et de l'excommunication encourue: chose à laquelle il n'a jamais pensé,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s25"><orig>&amp; qui ne ſe peut ny doit fai¬<lb/>re aucunement, iuſques a ce que<lb/>l'autheur en aye fait penitence<lb/>publique, &amp; tandis que Monſeig¬<lb/>gneur le Cardinal de Bourbon &amp;<lb/>Monſieur l'Archeueſque de Lyon<lb/>ſont detenus en captiuité,</orig><reg resp="#relecture-claude">et qui ne se peut ni doit faire aucunement, jusques à ce que l'auteur en ait fait pénitence publique, et tandis que Monseigneur le Cardinal de Bourbon et Monsieur l'Archevêque de Lyon sont détenus en captivité,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s26"><orig>comme<lb/>il eſt tout notoire par larticle vnzi¬<lb/>eſme de la Bulle qu'on a couſtume<lb/>de lire a Rome le iour du Ieudy<lb/>ſainct, qui pour ceſt eſgard eſt ap¬<lb/>pelee vulgairement in cœna domini:<lb/>auquel article ſont excommuniez<lb/>tous ceux qui font aucun tort &amp;<lb/>nuiſance aux Cardinaux,</orig><reg resp="#relecture-claude">comme il est tout notoire par l'article onzième de la Bulle qu'on a coutume de lire à Rome le jour du Jeudi saint, qui pour cet égard est appelée vulgairement in cœna domini: auquel article sont excommuniés tous ceux qui font aucun tort et nuisance aux Cardinaux,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s27"><orig>&amp; autres<lb/>Prelatz de la ſaincte Egliſe Romai¬<lb/>ne: la teneur duquel eſt telle.</orig><reg resp="#relecture-claude">et autres Prélats de la sainte Église Romaine: la teneur duquel est telle.</reg></seg> <seg xml:id="extraictdedeuxle00roge_s28"><orig>Jtem<pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$14/canvas"/><note type="handwritten"><lb/>180</note><milestone unit="page" n="7"/><lb/>excommunicamus, &amp; anathematiſa¬<lb/>mus omnes interficientes, mutilantes,<lb/>vulnerantes, percutiẽtes, capientes, car¬<lb/>cerentes, detinentes, vel hoſtiliter inſe¬<lb/>quentes ſanctæ Romanæ Eccleſiæ Car¬<lb/>dinales,</orig><reg resp="#relecture-claude">Item excommunicamus, et anathematizamus omnes interficientes, mutilantes, vulnerantes, percutientes, capientes, carcerentes, detinentes, vel hostiliter insequentes sanctæ Romanæ Ecclesiæ Cardinales,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s29"><orig>ac Patriarchas, Archiepiſco¬<lb/>pos, Epiſcopos, ſediſque Apoſtolicæ<lb/>legatos vel nuncios aut eos à ſuis dio¬<lb/>ceſibus, territoriis, terris ſeu dominis<lb/>eiicientes.</orig><reg resp="#relecture-claude">ac Patriarchas, Archiepiscopos, Episcopos, sedisque Apostolicæ legatos vel nuntios aut eos a suis diœcesibus, territoriis, terris seu dominis ejicientes.</reg></seg> <seg xml:id="extraictdedeuxle00roge_s30"><orig>Nec non ea mandan¬<lb/>tes, vel rata habentes, ſeu præſtantes<lb/>eis auxilium, conſilium, vel fauorem.</orig><reg resp="#relecture-claude">Nec non ea mandantes, vel rata habentes, seu præstantes eis auxilium, consilium, vel favorem.</reg></seg><seg xml:id="extraictdedeuxle00roge_s31"><orig><lb/>C'eſt a dire.</orig><reg resp="#relecture-claude">C'est à dire.</reg></seg> <seg xml:id="extraictdedeuxle00roge_s32"><orig>Item nous excom¬<lb/>munions, &amp; anathematiſons tous<lb/>ceux qui tuent, mutilent, bleſ¬<lb/>ſent, frappent, prennent, empriſon¬<lb/>nent, detiennent, ou pourſuiuent<lb/>hoſtilement les Cardinaux de la<lb/>ſaincte Egliſe Romaine,</orig><reg resp="#relecture-claude">Item nous excommunions, et anathématisons tous ceux qui tuent, mutilent, blessent, frappent, prennent, emprisonnent, détiennent, ou poursuivent hostilement les Cardinaux de la sainte Église Romaine,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s33"><orig>&amp; les Pa¬<lb/>triarches, Archeueſques, Eueſques,<lb/>&amp; auſſi les legats ou Nonces du<fw type="quiremarks"><lb/>A iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$15/canvas"/><lb/>ſainct Siege Apoſtolique, ou bien<lb/>qui les chaſſent hors de leurs dio¬<lb/>ceſes,</orig><reg resp="#relecture-claude">et les Patriarches, Archevêques, Évêques, et aussi les légats ou Nonces du saint Siège Apostolique, ou bien qui les chassent hors de leurs diocèses,</reg></seg> <seg xml:id="extraictdedeuxle00roge_s34"><orig>territoires, terres, &amp; ſeigneu¬<lb/>ries.</orig><reg cert="high">territoires, terres, et seigneuries.</reg></seg> <seg xml:id="extraictdedeuxle00roge_s35"><orig>Semblablement ceux qui cõ¬<lb/>mandent telles choſes, ou les ap¬<lb/>prouuent, ou leur preſtent ayde,<lb/>conſeil, &amp; faueur.<note type="handwritten"><lb/>- hss -</note></orig><reg cert="high">Semblablement ceux qui commandent telles choses, ou les approuvent, ou leur prêtent aide, conseil, et faveur.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$16/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$17/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$44/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/extraictdedeuxle00roge%2Fextraictdedeuxle00roge_jp2.zip%2Fextraictdedeuxle00roge_jp2%2Fextraictdedeuxle00roge_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/extraictdedeuxle00roge$45/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

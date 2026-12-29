@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Coppie d'vne lettre escripte par le Roy de Nauarre surprinse au corrier à Pontallier à Montaigne, aux illustrissimes seigneurs de la republicque de Berne.</title>
+        <author>
+          <persName>Henri IV, roi de France (1553-1610)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0079</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Henri IV, roi de France (1553-1610)</persName>
+          </author>
+          <title>Coppie d'vne lettre escripte par le Roy de Nauarre surprinse au corrier à Pontallier à Montaigne, aux illustrissimes seigneurs de la republicque de Berne.</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <date when="1589">1589</date>
+          <extent>[8] p. 16 cm.</extent>
+          <idno type="OCLC">62231364</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589he</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">coppiedvne00henr</idno>
+                <idno type="ARK">ark:/13960/t3616fb6v</idno>
+                <ref target="https://archive.org/details/coppiedvne00henr">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/coppiedvne00henr/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. Nat. Cat. gen., v. 70, col. 657-658</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0079</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$4/canvas"/>
+        <note type="stamp"><stamp><lb/>P. PLANE</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$5/canvas"/>
+        <note type="handwritten"><lb/>7915</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$8/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$9/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$10/canvas"/>
+          <ab>
+            <seg xml:id="coppiedvne00henr_s1">
+              <orig><lb/>COPPIE D'V¬<lb/>NE LETTRE ESCRI¬<lb/>PTE PAR LE ROY DE</orig>
+              <reg resp="#relecture-claude">COPIE D'UNE LETTRE ÉCRITE PAR LE ROI DE</reg>
+            </seg>
+            <seg xml:id="coppiedvne00henr_s2">
+              <orig><lb/>Nauarre ſurprinſe au Corrier</orig>
+              <reg resp="#relecture-claude">Navarre surprise au Courrier</reg>
+            </seg>
+            <seg xml:id="coppiedvne00henr_s3">
+              <orig><lb/>à Pontallier à Montaigne,</orig>
+              <reg cert="high">à Pontallier à Montaigne,</reg>
+            </seg>
+            <seg xml:id="coppiedvne00henr_s4">
+              <orig><lb/>aux illuſtriſsimes Seigneurs de</orig>
+              <reg cert="high">aux illustrissimes Seigneurs de</reg>
+            </seg>
+            <seg xml:id="coppiedvne00henr_s5">
+              <orig><lb/>la republicque de Berne.</orig>
+              <reg cert="low">la république de Berne.</reg>
+            </seg>
+            <seg xml:id="coppiedvne00henr_s6">
+              <orig><lb/>A LYON.</orig>
+              <reg cert="high">À LYON.</reg>
+            </seg>
+            <seg xml:id="coppiedvne00henr_s7">
+              <orig><lb/>1589.</orig>
+              <reg cert="high">1589.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$11/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589he</note>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$12/canvas"/>
+        <note type="handwritten"><lb/>48-1127</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedvne00henr_s8">
+            <orig><lb/>COPPIE D'VNE LET¬<lb/>tre eſcripte par le Roy de Na¬<lb/>uarre ſurprinſe au Corrier à<lb/>Pontallier à Montaigne, aux<lb/>Illuſtriſſimes Seigneurs de la<lb/>republicque de Berne.</orig>
+            <reg resp="#relecture-claude">COPIE D'UNE LETtre écrite par le Roi de Navarre surprise au Courrier à Pontallier à Montaigne, aux Illustrissimes Seigneurs de la république de Berne.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedvne00henr_s9"><orig><lb/><hi rend="drop-capital">I</hi>Lluſtriſsimes Seigneurs<lb/>ſur noz lettres du ſizié¬<lb/>me d'Aouſt.</orig><reg resp="#relecture-claude">ILlustrissimes Seigneurs sur nos lettres du sixième d'Août.</reg></seg> <seg xml:id="coppiedvne00henr_s10"><orig>Nous cro¬<lb/>yons que cõgratulerez<lb/>l'eſtat des affaires de Frãce, com¬<lb/>me nous louons Dieu de ce qu'il<lb/>nous a vẽgé de noſtre vieil enne¬<lb/>my par les mains de noz ennemis<lb/>meſmes.</orig><reg resp="#relecture-claude">Nous croyons que congratulerez l'état des affaires de France, comme nous louons Dieu de ce qu'il nous a vengé de notre vieil ennemi par les mains de nos ennemis mêmes.</reg></seg> <seg xml:id="coppiedvne00henr_s11"><orig>Il ſembloit que la neceſ¬<lb/>ſité des troubles de ce Royaume<lb/>l'euſſent reduict au bõ chemin &amp;<lb/>à noſtre party ſuiuant ce qu'il iu¬<fw type="quiremarks"><lb/>A 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$13/canvas"/><lb/>roit auant ſa mort, mais vous ſça¬<lb/>uez comme les nouuelles recon¬<lb/>ciliations ſont ſuſpectes &amp; peril¬<lb/>leuſes.</orig><reg cert="low">Il semblait que la nécessité des troubles de ce Royaume l'eussent réduit au bon chemin et à notre parti suivant ce qu'il jurait avant sa mort, mais vous savez comme les nouvelles réconciliations sont suspectes et périlleuses.</reg></seg> <seg xml:id="coppiedvne00henr_s12"><orig>Tãt eſt que pour nous ren¬<lb/>dre ſucceſſeur à la Courõne &amp; he¬<lb/>ritier de ſes forces &amp; monitiõs de<lb/>guerre, le Seigneur ſemble auoir<lb/>choiſy l'opportunité du temps &amp;<lb/>du lieu au coup que miraculeuſe¬<lb/>ment il frappe à noſtre aduanta¬<lb/>ge, ceux qui nous ſont contraires<lb/>ſe reſiouiſsẽt &amp; nous encores plus.</orig><reg resp="#relecture-claude">Tant est que pour nous rendre successeur à la Couronne et héritier de ses forces et munitions de guerre, le Seigneur semble avoir choisi l'opportunité du temps et du lieu au coup que miraculeusement il frappe à notre avantage, ceux qui nous sont contraires se réjouissent et nous encore plus.</reg></seg><seg xml:id="coppiedvne00henr_s13"><orig><lb/>Vous iugerez ſi nous n'en auons<lb/>pas meilleur raiſon que les autres,<lb/>toutesfois la diſcretion nous cõ¬<lb/>mande de diſſimuler vn peu de<lb/>temps pour feindre vn eſprit de<lb/>vengeance &amp; indignation: autre¬<lb/>ment nous eſtions en dangier de<lb/>perdre vne bonne partie de l'ar¬<lb/>mee.</orig><reg resp="#relecture-claude">Vous jugerez si nous n'en avons pas meilleur raison que les autres, toutefois la discrétion nous commande de dissimuler un peu de temps pour feindre un esprit de vengeance et indignation: autrement nous étions en danger de perdre une bonne partie de l'armée.</reg></seg> <seg xml:id="coppiedvne00henr_s14"><orig>Et d'ailleurs le cœur du peu¬<lb/>ple lequel vous cognoiſtrez aſſez<fw type="quiremarks"><lb/>endur</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$14/canvas"/><lb/>endurcy aux erreurs de ſa vieille<lb/>religion.</orig><reg cert="high">Et d'ailleurs le cœur du peuple lequel vous connaîtrez assez endurci aux erreurs de sa vieille religion.</reg></seg> <seg xml:id="coppiedvne00henr_s15"><orig>Parquoy les mieux adui¬<lb/>ſez &amp; affectionnez de noſtre con¬<lb/>ſeil ont trouué bon de publier cer<lb break="no"/>taine declaration, par laquelle<lb/>nous iurons &amp; promettõs la con¬<lb/>ſeruation de la foy Romaine,</orig><reg resp="#relecture-claude">Par quoi les mieux avisés et affectionnés de notre conseil ont trouvé bon de publier certaine déclaration, par laquelle nous jurons et promettons la conservation de la foi Romaine,</reg></seg> <seg xml:id="coppiedvne00henr_s16"><orig>de¬<lb/>quoy voz illuſtriſſimes ſeigneu¬<lb/>ries ſeront aduerties, ainſi qu'ont<lb/>eſtez celles d'Angleterre, d'Alle¬<lb/>magne, Illande, Geneue, Cedan,<lb/>&amp; autres villes de la France,</orig><reg resp="#relecture-claude">de quoi vos illustrissimes seigneuries seront averties, ainsi qu'ont été celles d'Angleterre, d'Allemagne, Illande, Genève, Sedan, et autres villes de la France,</reg></seg> <seg xml:id="coppiedvne00henr_s17"><orig>affin<lb/>que les fidelles &amp; eſleuz du Chriſt<lb/>n'en prennẽt aucun ombrage, iu¬<lb/>geant à quelle fin facillement ten<lb break="no"/>dent les deſſeins de noz intẽtiõs.</orig><reg resp="#relecture-claude">afin que les fidèles et élus du Christ n'en prennent aucun ombrage, jugeant à quelle fin facilement tendent les desseins de nos intentions.</reg></seg><seg xml:id="coppiedvne00henr_s18"><orig><lb/>Nous nous promettons de noſtre<lb/>part, que non ſeulemt vous loue¬<lb/>rez tels ſtratagemes, mais auſſi<lb/>que les ferez approuuer par voz<lb/>cõfreres &amp; voiſins,</orig><reg resp="#relecture-claude">Nous nous promettons de notre part, que non seulement vous louerez tels stratagèmes, mais aussi que les ferez approuver par vos confrères et voisins,</reg></seg> <seg xml:id="coppiedvne00henr_s19"><orig>leſquels vous<lb/>aſſeurerez de noſtre deuotion im¬<fw type="quiremarks"><lb/>A 3</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$15/canvas"/><lb/>muable à l'Euãgile &amp; à la gloire de<lb/>l'Eternel, en eſperant d'oreſnauãt<lb/>que en rendions bon teſmoigna¬<lb/>ge en ayant les moyens plus que<lb/>iamais.</orig><reg resp="#relecture-claude">lesquels vous assurerez de notre dévotion immuable à l'Évangile et à la gloire de l'Éternel, en espérant dorénavant que en rendions bon témoignage en ayant les moyens plus que jamais.</reg></seg> <seg xml:id="coppiedvne00henr_s20"><orig>Et pour n'en eſtre ingrat,<lb/>croyez que nous ne perdrons tẽps<lb/>a cultiuer l'heritage du Seigneur<lb/>pour en tirer le fruict par tout no¬<lb/>ſtre Royaume, mais ſe ne ſera ſans<lb/>quelque peyne au cõmencement<lb/>&amp; attendant l'eſtabliſſement de<lb/>noſtre puiſſãce abſolue.</orig><reg resp="#relecture-claude">Et pour n'en être ingrat, croyez que nous ne perdrons temps à cultiver l'héritage du Seigneur pour en tirer le fruit par tout notre Royaume, mais ce ne sera sans quelque peine au commencement et attendant l'établissement de notre puissance absolue.</reg></seg> <seg xml:id="coppiedvne00henr_s21"><orig>L'on s'aſ¬<lb/>ſeure biẽ que à ſi bon œuure vous<lb/>n'eſpargnerez choſes quelcõques<lb/>de moyens, veu meſmes que noz<lb/>plus grands ennemys de Rome &amp;<lb/>d'Eſpagne ſe declairent ouuerte¬<lb/>ment &amp; ont promis ſecours d'ar¬<lb/>mes &amp; d'argent pour s'oppoſer à<lb/>nous.</orig><reg resp="#relecture-claude">L'on s'assure bien que à si bon œuvre vous n'épargnerez choses quelconques de moyens, vu mêmes que nos plus grands ennemis de Rome et d'Espagne se déclarent ouvertement et ont promis secours d'armes et d'argent pour s'opposer à nous.</reg></seg> <seg xml:id="coppiedvne00henr_s22"><orig>Duharlet ſaiſy s'en va en voz<lb/>quartiers pour faire leuee telle<lb/>que accorderez.</orig><reg resp="#relecture-claude">Duharlet saisi s'en va en vos quartiers pour faire levée telle que accorderez.</reg></seg> <seg xml:id="coppiedvne00henr_s23"><orig>A c'eſt effect il a<fw type="quiremarks"><lb/>toute</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$16/canvas"/><lb/>toute charge, il a procuration mi¬<lb/>nutes &amp; autres memoires, voz ſei¬<lb/>gneuries verront s'il vous plaiſt le<lb/>nouueau ſeremẽt que nous auons<lb/>paſſé a l'euenement de noſtre Ro¬<lb/>yaume pour y maintenir &amp; aug¬<lb/>mẽter la foy en laquelle nous en¬<lb/>tendons viure &amp; mourir ſuyuant<lb/>l'inſtruction receue au berceau,</orig><reg resp="#relecture-claude">À cet effet il a toute charge, il a procuration minutes et autres mémoires, vos seigneuries verront s'il vous plaît le nouveau serment que nous avons passé à l'événement de notre Royaume pour y maintenir et augmenter la foi en laquelle nous entendons vivre et mourir suivant l'instruction reçue au berceau,</reg></seg><seg xml:id="coppiedvne00henr_s24"><orig><lb/>ce que ſeruira d'aſſeurance aux<lb/>ſcrupuleux contre le ſoupçon de<lb/>la declaration publiee par ce roy¬<lb/>aume en noſtre nom, nous vous<lb/>priõs à ce coup nous aſsiſter com¬<lb/>me cy deuant vous auez faicts aux<lb/>occaſions que ſe ſont preſentees,</orig><reg resp="#relecture-claude">ce que servira d'assurance aux scrupuleux contre le soupçon de la déclaration publiée par ce royaume en notre nom, nous vous prions à ce coup nous assister comme ci-devant vous avez faits aux occasions que se sont présentées,</reg></seg><seg xml:id="coppiedvne00henr_s25"><orig><lb/>pour le ſeruice du Seigneur, &amp; lors<lb/>qu'il y auoit plus de peine que<lb/>maintenãt.</orig><reg cert="high">pour le service du Seigneur, et lorsqu'il y avait plus de peine que maintenant.</reg></seg> <seg xml:id="coppiedvne00henr_s26"><orig>Venez dõc non point<lb/>tant pour combattre que pour re¬<lb/>ceuoir la recompenſe des trauaux<fw type="quiremarks"><lb/>du</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$17/canvas"/><lb/>du paſſé, car il y a moyen de vous<lb/>employer &amp; recognoiſtre ample¬<lb/>ment.</orig><reg cert="high">Venez donc non point tant pour combattre que pour recevoir la récompense des travaux du passé, car il y a moyen de vous employer et reconnaître amplement.</reg></seg> <seg xml:id="coppiedvne00henr_s27"><orig>Du camp de Beauuays ce<lb/>dixhuictieſme d'Aouſt 1589.</orig><reg resp="#relecture-claude">Du camp de Beauvais ce dix-huitième d'Août 1589.</reg></seg></p>
+        <signed>
+          <seg xml:id="coppiedvne00henr_s28">
+            <orig><lb/>Si¬<lb/>gné Henry Roy de France &amp; de<lb/>Nauarre &amp; plus bas<lb/>Ruſez.</orig>
+            <reg resp="#relecture-claude">Signé Henri Roi de France et de Navarre et plus bas Ruzé.</reg>
+          </seg>
+        </signed>
+        </div><div><p rend="styled">
+          <seg xml:id="coppiedvne00henr_s29">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedvne00henr%2Fcoppiedvne00henr_jp2.zip%2Fcoppiedvne00henr_jp2%2Fcoppiedvne00henr_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/coppiedvne00henr$27/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

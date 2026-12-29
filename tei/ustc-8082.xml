@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours de la fuyte des impositeurs italiens</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="34">34 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-8082</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discours de la fuyte des impositeurs italiens</title>
+          <publisher>Grégoire, Jacques</publisher>
+          <date when="1589">1589</date>
+          <extent>15, [1] p. 16 cm.</extent>
+          <idno type="USTC">8082</idno>
+          <idno type="OCLC">59669802</idno>
+          <ref target="https://www.ustc.ac.uk/editions/8082">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589did</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discovrsdelafuyt00greg</idno>
+                <idno type="ARK">ark:/13960/t20d0c33t</idno>
+                <ref target="https://archive.org/details/discovrsdelafuyt00greg">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discovrsdelafuyt00greg/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-16">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-16">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-16">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-8082</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$8/canvas"/>
+        <note type="handwritten"><lb/>8108</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="discovrsdelafuyt00greg_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg resp="#relecture-claude">DISCOURS</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s2">
+              <orig><lb/>DE LA FVYTE</orig>
+              <reg resp="#relecture-claude">DE LA FUITE</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s3">
+              <orig><lb/>DES IMPOSITEVRS</orig>
+              <reg resp="#relecture-claude">DES IMPOSITEURS</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s4">
+              <orig><lb/>ITALIENS.</orig>
+              <reg cert="high">ITALIENS.</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s5">
+              <orig><lb/>Et des regretz qu'ilz font de quicter</orig>
+              <reg resp="#relecture-claude">Et des regrets qu'ils font de quitter</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s6">
+              <orig><lb/>la France.</orig>
+              <reg cert="high">la France.</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s7">
+              <orig><lb/>Et de leur route vers les pays de</orig>
+              <reg cert="high">Et de leur route vers les pays de</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s8">
+              <orig><lb/>Barbarie.</orig>
+              <reg cert="high">Barbarie.</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s9">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s10">
+              <orig><lb/>Pour Iacques Gregoire, Imprimeur.</orig>
+              <reg cert="high">Pour Jacques Grégoire, Imprimeur.</reg>
+            </seg>
+            <seg xml:id="discovrsdelafuyt00greg_s11">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg cert="low">M. D. LXXXIX.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$9/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589did</note>
+        <note type="stamp"><stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp></note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$10/canvas"/>
+        <note type="handwritten"><lb/>3-657</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsdelafuyt00greg_s12">
+            <orig><lb/>Diſcours de la fuyte des Jmpo¬<lb/>ſiteurs Italiens.</orig>
+            <reg resp="#relecture-claude">Discours de la fuite des Impositeurs Italiens.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discovrsdelafuyt00greg_s13"><orig><lb/><hi rend="drop-capital">L</hi>Es ſectaires Mahometãs<lb/>ne ſe monſtrerent iamais<lb/>en ſi grand' contumelie<lb/> ny outrage contre la na¬<lb/>tions des Chreſtiens, ny ſi temerai¬<lb/>res, que ſe ſont monſtrez parmy la<lb/>France en pluſieurs malignes actes<lb/>ces barbares Italiens,</orig><reg resp="#relecture-claude">LEs sectaires Mahométans ne se montrèrent jamais en si grand' contumélie ni outrage contre la nations des Chrétiens, ni si téméraires, que se sont montrés parmi la France en plusieurs malignes actes ces barbares Italiens,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s14"><orig>car combien<lb/>qu'en pluſieurs raiſons ayent eſſayé<lb/>par quelques alleguations fardees<lb/>taſcher à ſe pouuoir eſgaler aux Ro¬<lb/>mains, qui de tout temps ſe ſont mõ¬<lb/>ſtrez preux,</orig><reg resp="#relecture-claude">car combien qu'en plusieurs raisons aient essayé par quelques allégations fardées tâcher à se pouvoir égaler aux Romains, qui de tout temps se sont montrés preux,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s15"><orig>vaillans &amp; magnanimes,<lb/>ainſi que meſmement par les hiſtoi¬<lb/>res du temps iadis nous cognoiſſons<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$11/canvas"/><milestone unit="page" n="4"/><lb/>par le luſtre des antiques Romains,<lb/>leſquelz eſtoient ſi adextres en leurs<lb/>faictz,</orig><reg resp="#relecture-claude">vaillants et magnanimes, ainsi que mêmement par les histoires du temps jadis nous connaissons par le lustre des antiques Romains, lesquels étaient si adextres en leurs faits,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s16"><orig>que leurs geſtes demonſtroit<lb/>&amp; ſignifioit pouuoir commãder ſur<lb/>toutes les nations du mõde, que ſeu¬<lb/>lement par leur ombre &amp; prudence<lb/>demonſtroient eſtre inuincibles,</orig><reg resp="#relecture-claude">que leurs gestes démontrait et signifiait pouvoir commander sur toutes les nations du monde, que seulement par leur ombre et prudence démontraient être invincibles,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s17"><orig>par<lb/>ce qu'en leurs entreprinſes ſçauoient<lb/>iuger iuſques à la fin d'vne cauſe à<lb/>qui le droict pouuoit appartenir de<lb/>la cauſe qui leur eſtoit propoſee,</orig><reg resp="#relecture-claude">par ce qu'en leurs entreprises savaient juger jusques à la fin d'une cause à qui le droit pouvait appartenir de la cause qui leur était proposée,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s18"><orig>&amp;<lb/>ſe gouuernoient en toute qualité &amp;<lb/>preeminence de iuſtice, qui eſt la<lb/>vraye force de pouuoir dompter &amp;<lb/>vaincre en tout &amp; par tout à qui en<lb/>faict l'exercice tant aux grandz que<lb/>aux petitz,</orig><reg resp="#relecture-claude">et se gouvernaient en toute qualité et prééminence de justice, qui est la vraie force de pouvoir dompter et vaincre en tout et par tout à qui en fait l'exercice tant aux grands que aux petits,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s19"><orig>que celuy qui meſme ſ'y<lb/>attend &amp; s'y appuye, ne luy reſte en<lb/>ſemblable qualité plus que la force,<lb/>qui eſt de Dieu, pour pouuoir vain¬<lb/>cre &amp; dompter,</orig><reg cert="high">que celui qui même s'y attend et s'y appuie, ne lui reste en semblable qualité plus que la force, qui est de Dieu, pour pouvoir vaincre et dompter,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s20"><orig>ſeul en ſon particu¬<lb/>lier celuy à qui elle defaut, ſans at¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$12/canvas"/><milestone unit="page" n="5"/><lb/>tenter contre l'autruy, que contre<lb/>celuy qui luy faict temeraire pour¬<lb/>ſuyte, ou qui ne luy rend ce qu'il luy<lb/>a vſurpé à tort &amp; ſans cauſe,</orig><reg cert="high">seul en son particulier celui à qui elle défaut, sans attenter contre l'autrui, que contre celui qui lui fait téméraire poursuite, ou qui ne lui rend ce qu'il lui a usurpé à tort et sans cause,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s21"><orig>&amp; ſe ſçait<lb/>maintenir en telle action de grace<lb/>que pour la deffẽſe de ſa maiſon meſ¬<lb/>me, de tout temps agitee, n'attẽd au¬<lb/>tre force que celle de Dieu meſme,</orig><reg resp="#relecture-claude">et se sait maintenir en telle action de grâce que pour la défense de sa maison même, de tout temps agitée, n'attend autre force que celle de Dieu même,</reg></seg><seg xml:id="discovrsdelafuyt00greg_s22"><orig><lb/>qui eſt la cauſe que le delinquant eſt<lb/>pour le iourd'huy en route, &amp; en la<lb/>plus grande confuſion, ou iamais ilz<lb/>ſe virent, ſ'eſtans eux-meſmes mis la<lb/>hart au col,</orig><reg resp="#relecture-claude">qui est la cause que le délinquant est pour le jourd'hui en route, et en la plus grande confusion, où jamais ils se virent, s'étant eux-mêmes mis la hart au col,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s23"><orig>ne pouuans trainer apres<lb/>eux vn ſi peſant fardeau de rapines,<lb/>larrecins, &amp; volleries, dont pour le<lb/>iourd'huy ſe trouuans prins au pie¬<lb/>ge, fuyent de nuict,</orig><reg resp="#relecture-claude">ne pouvant traîner après eux un si pesant fardeau de rapines, larcins, et voleries, dont pour le jourd'hui se trouvant pris au piège, fuient de nuit,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s24"><orig>des lieux ou ils<lb/>ſ'eſtoiẽt habituez, mais comme ayãz<lb/>encore la corde au col, ne pouuant<lb/>trainer les maiſons où ilz s'eſtoient<lb/>liez, d'où ilz ont rauy les treſors &amp; ri<lb break="no"/>cheſſes qui eſtoient en icelles,</orig><reg resp="#relecture-claude">des lieux où ils s'étaient habitués, mais comme ayant encore la corde au col, ne pouvant traîner les maisons où ils s'étaient liés, d'où ils ont ravi les trésors et richesses qui étaient en icelles,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s25"><orig>&amp; en<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$13/canvas"/><milestone unit="page" n="6"/><lb/>celles de leurs voiſins, il s'en pourroit<lb/>parauenture bien recourre quelque<lb/>choſe, le malefice des deſſuſdictz Ita¬<lb/>liens vient mal à propos pour le teſ¬<lb/>me allegué des ſomptueux Romains<lb/>&amp; de leur Iuſtice,</orig><reg resp="#relecture-claude">et en celles de leurs voisins, il s'en pourrait par aventure bien recourre quelque chose, le maléfice des dessusdits Italiens vient mal à propos pour le thème allégué des somptueux Romains et de leur Justice,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s26"><orig>à l'iniuſtice de telle<lb/>canaille, car les Romains publient la<lb/>Iuſtice aux humains, les Italiens vi¬<lb/>lains, les Romains vſent de droicture,<lb/>Italiens de forfaicture,</orig><reg resp="#relecture-claude">à l'injustice de telle canaille, car les Romains publient la Justice aux humains, les Italiens vilains, les Romains usent de droiture, Italiens de forfaiture,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s27"><orig>Romains ſont<lb/>de grand renom, &amp; les Italiens non,<lb/>les Romains ſont pleins de bombã¬<lb/>ce, Italiens priſent leur pance, les Ro¬<lb/>mains ſont vertueux, les Italiẽs mor<lb break="no"/>ueux,</orig><reg resp="#relecture-claude">Romains sont de grand renom, et les Italiens non, les Romains sont pleins de bombance, Italiens prisent leur pance, les Romains sont vertueux, les Italiens morveux,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s28"><orig>les Romains ſont preux à l'eſ¬<lb/>pee, Italiens à la pipee, les Romains<lb/>font à chacun raiſon, Italiens de tra¬<lb/>hiſon, les Romains ſont magnani¬<lb/>mes, Italiens font la mine,</orig><reg resp="#relecture-claude">les Romains sont preux à l'épée, Italiens à la pipée, les Romains font à chacun raison, Italiens de trahison, les Romains sont magnanimes, Italiens font la mine,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s29"><orig>les Ro¬<lb/>mains ſont preux &amp; vaillans, Italiens<lb/>mal-veillans, Romains ont conquis<lb/>la toiſon d'or, Italiens ont deſrobé la<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$14/canvas"/><milestone unit="page" n="7"/><lb/>mine d'or, les Romains conſtans en<lb/>toute ſaiſon,</orig><reg resp="#relecture-claude">les Romains sont preux et vaillants, Italiens malveillants, Romains ont conquis la toison d'or, Italiens ont dérobé la mine d'or, les Romains constants en toute saison,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s30"><orig>Italiẽs en toute poiſon,<lb/>les Romains ont acquis victoire, Ita¬<lb/>liens perdent memoire, les Romains<lb/>ſont gens illuſtres, Italiẽs de faux lu¬<lb/>ſtre, les Romains gardent equité,</orig><reg cert="high">Italiens en toute poison, les Romains ont acquis victoire, Italiens perdent mémoire, les Romains sont gens illustres, Italiens de faux lustre, les Romains gardent équité,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s31"><orig>Ita<lb break="no"/>liens l'iniquité, Romains amateurs<lb/>de ſcience, Italiens faux en conſcien¬<lb/>ce, les Romains ont acquis loz im¬<lb/>mortel, &amp; louange de duree, l'Italie<lb/>n'a plus de duree.</orig><reg resp="#relecture-claude">Italiens l'iniquité, Romains amateurs de science, Italiens faux en conscience, les Romains ont acquis los immortel, et louange de durée, l'Italie n'a plus de durée.</reg></seg></p>
+        <lg>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s32">
+              <orig><lb/>Adieu France, adieu,</orig>
+              <reg cert="high">Adieu France, adieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s33">
+              <orig><lb/>Qui eſtes le lieu</orig>
+              <reg cert="high">Qui êtes le lieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s34">
+              <orig><lb/>D'ou iniquement</orig>
+              <reg cert="low">D'où iniquement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s35">
+              <orig><lb/>Auons prins la fuyte</orig>
+              <reg resp="#relecture-claude">Avons pris la fuite</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s36">
+              <orig><lb/>L'heure ſoit maudicte</orig>
+              <reg cert="low">L'heure soit maudite</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s37">
+              <orig><lb/>De noſtre partement.</orig>
+              <reg cert="high">De notre partement.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p><seg xml:id="discovrsdelafuyt00greg_s38"><orig><lb/>Les regretz que font ceſte maudi¬<lb/>cte gent de quicter vn ſi noble pays<lb/>en ſont à la deſeſperade, car combiẽ<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$15/canvas"/><milestone unit="page" n="8"/><lb/>qu'ilz en ayent emporté les treſors,<lb/>il leur faſche d'y laiſſer les maiſons,<lb/>&amp; tout ainſi qu'ilz ont traicté les Frã¬<lb/>çois par leur iniuſtice, Dieu les trai¬<lb/>cte par ſa iuſtice.</orig><reg resp="#relecture-claude">Les regrets que font cette maudite gent de quitter un si noble pays en sont à la désespérade, car combien qu'ils en aient emporté les trésors, il leur fâche d'y laisser les maisons, et tout ainsi qu'ils ont traité les Français par leur injustice, Dieu les traite par sa justice.</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s39"><orig>Car de pleine arri¬<lb/>uee qu'ilz entrerent en Frãce, le moiẽ<lb/>qu'ilz conceurẽt en celuy pays pour<lb/>ſe preualoir, ce fut de deſcouurir les<lb/>plus riches cuiſines,</orig><reg resp="#relecture-claude">Car de pleine arrivée qu'ils entrèrent en France, le moyen qu'ils conçurent en celui pays pour se prévaloir, ce fut de découvrir les plus riches cuisines,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s40"><orig>&amp; ou giſoient les<lb/>plus grandz treſors, &amp; faire tant par<lb/>fas &amp; par nefas que de s'y habituer,<lb/>&amp; quelque choſe qu'il y euſt s'y fai¬<lb/>re touſiours les plus grands,</orig><reg resp="#relecture-claude">et où gisaient les plus grands trésors, et faire tant par fas et par nefas que de s'y habituer, et quelque chose qu'il y eût s'y faire toujours les plus grands,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s41"><orig>non o¬<lb/>beyr, mais touſiours commander, à<lb/>l'appetit ſe renommer du Prince, &amp;<lb/>par le teſmoignage de trois ou qua¬<lb/>tre pallefreniers atiltrez pour ce fai¬<lb/>re,</orig><reg resp="#relecture-claude">non obéir, mais toujours commander, à l'appétit se renommer du Prince, et par le témoignage de trois ou quatre palefreniers attitrés pour ce faire,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s42"><orig>aſſeuroient qu'vn gueux de leur<lb/>pays eſtoit vn grand gentilhomme,<lb/>lequel auoit eſté deſtruict par fortu¬<lb/>ne de gueule, di-ie de guerre, &amp; met¬<lb/>toient en admiration ſi grande les<fw type="quiremarks"><lb/>faictz</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$16/canvas"/><milestone unit="page" n="9"/><lb/>faictz &amp; geſtes de telz couards,</orig><reg cert="low">assuraient qu'un gueux de leur pays était un grand gentilhomme, lequel avait été détruit par fortune de gueule, dis-je de guerre, et mettaient en admiration si grande les faits et gestes de tels couards,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s43"><orig>que<lb/>pluſieurs croyans la verité eſtre telle<lb/>qu'on leur rapportoit, eſtoient par<lb/>aucuns ſubitement nommez Mon¬<lb/>ſieur, lors ſe ſentãs honorez ſi à coup<lb/>de telz honneurs,</orig><reg cert="low">que plusieurs croyants la vérité être telle qu'on leur rapportait, étaient par aucuns subitement nommés Monsieur, lors se sentant honorés si à coup de tels honneurs,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s44"><orig>eſtoit par ſubite<lb/>pourſuyte enioinct à leurs ſaux teſ¬<lb/>moings de venir de fois à autre prõ¬<lb/>ptement leur dïre qu'ilz vinſſent in¬<lb/>continent parler à la Royne,</orig><reg resp="#relecture-claude">était par subite poursuite enjoint à leurs faux témoins de venir de fois à autre promptement leur dire qu'ils vinssent incontinent parler à la Reine,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s45"><orig>qui e¬<lb/>ſtoit vn ſuiet enuers le peuple de les<lb/>faire entrer en credit, car dés ceſte<lb/>heure là commencerent à falre de<lb/>cent ſolz quatre liures, &amp; de quatre<lb/>liures rien,</orig><reg resp="#relecture-claude">qui était un sujet envers le peuple de les faire entrer en crédit, car dès cette heure là commencèrent à faire de cent sols quatre livres, et de quatre livres rien,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s46"><orig>enuers ceux qui leur pre¬<lb/>ſtoient de leur bien.</orig><reg cert="high">envers ceux qui leur prêtaient de leur bien.</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s47"><orig>Et eux ne ſe ſou<lb break="no"/>cians point des plainctifs &amp; remon¬<lb/>ſtrances qu'on leur faiſoit, s'ingere¬<lb/>rent, contre faiſans les habiles à pin¬<lb/>dariſer ſur tous les Eſtatz &amp; meſtiers<lb/>de la France,</orig><reg resp="#relecture-claude">Et eux ne se souciant point des plaintifs et remontrances qu'on leur faisait, s'ingérèrent, contrefaisant les habiles à pindariser sur tous les États et métiers de la France,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s48"><orig>comme par maniere de<lb/>ſoubreſault, iuteutionner le Roy &amp;<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$17/canvas"/><milestone unit="page" n="10"/><lb/>&amp; les Princes à la manutentiõ &amp; cor¬<lb/>rection des abus qui ſe pouuoient<lb/>commettre en iceux,</orig><reg resp="#relecture-claude">comme par manière de soubresaut, intentionner le Roi et et les Princes à la manutention et correction des abus qui se pouvaient commettre en iceux,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s49"><orig>comme ſ'eſti¬<lb/>mans gens plus capables &amp; cognoiſ¬<lb/>ſans à telles faciendes &amp; ſubtilitez y<lb/>preuenir le, plus habiles, plus capa¬<lb/>bles &amp; de meilleur eſprit que les plꝰ<lb/>vaillans qui s'y peuſſent rencontrer,</orig><reg resp="#relecture-claude">comme s'estimant gens plus capables et connaissant à telles faciendes et subtilités y prévenir le, plus habiles, plus capables et de meilleur esprit que les plus vaillants qui s'y pussent rencontrer,</reg></seg><seg xml:id="discovrsdelafuyt00greg_s50"><orig><lb/>s'eſtimant ſupportez du prince, de¬<lb/>uant lequel on n'euſt oſé dire du cõ¬<lb/>traire, combien qu'à chaque fois ilz<lb/>s'y trouuoient vaincuz.</orig><reg cert="low">s'estimant supportés du prince, devant lequel on n'eût osé dire du contraire, combien qu'à chaque fois ils s'y trouvaient vaincus.</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s51"><orig>Et pour-au¬<lb/>tant que telles entreprinſes ne ſe fai¬<lb/>ſoient par eux que pour deſcouurir<lb/>la ſource du traffic, procedant du de¬<lb/>bit, ſe tailloient vn reuenu prins ſur<lb/>iceux,</orig><reg resp="#relecture-claude">Et pour autant que telles entreprises ne se faisaient par eux que pour découvrir la source du trafic, procédant du débit, se taillaient un revenu pris sur iceux,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s52"><orig>pour autant qu'eſtans ſortis<lb/>&amp; chaſſez de leur pays comme gens<lb/>bandoliers &amp; abandonnez à tous vi¬<lb/>ces, &amp; venuz en la France comme be¬<lb/>liſtres, pour ſe monſtrer capables de<lb/>reſpect plus qu'autres nations,</orig><reg resp="#relecture-claude">pour autant qu'étant sortis et chassés de leur pays comme gens bandouliers et abandonnés à tous vices, et venus en la France comme belîtres, pour se montrer capables de respect plus qu'autres nations,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s53"><orig>pour<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$18/canvas"/><milestone unit="page" n="11"/><lb/>cauſe du grand ſupport dont ilz e¬<lb/>ſtoient appuyez par la beneuolence<lb/>&amp; bien-vueillance que la Royne me¬<lb/>re leur portoit, donnoient à entẽdre<lb/>que ſur le traffic de toutes ſortes de<lb/>marchandiſes il ſe pouuoit leuer cer¬<lb/>tains deniers ſans intereſſer les oppo<lb break="no"/>ſans qui ſe pourroient complaindre,</orig><reg resp="#relecture-claude">pour cause du grand support dont ils étaient appuyés par la bénévolence et bienveillance que la Reine mère leur portait, donnaient à entendre que sur le trafic de toutes sortes de marchandises il se pouvait lever certains deniers sans intéresser les opposants qui se pourraient complaindre,</reg></seg><seg xml:id="discovrsdelafuyt00greg_s54"><orig><lb/>&amp; pour mettre leur larrecin en eui¬<lb/>dence ſans pouuoir deſcouurir leur<lb/>felonnie &amp; cautelle, accoſtoient vn<lb/>bãquiet de Veniſe, lequel faiſoit of¬<lb/>fre de grand ſomme de deniers au<lb/>Roy,</orig><reg resp="#relecture-claude">et pour mettre leur larcin en évidence sans pouvoir découvrir leur félonnie et cautèle, accostaient un banquier de Venise, lequel faisait offre de grand somme de deniers au Roi,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s55"><orig>à ce qu'il luy pleut luy octroier<lb/>certain denier ſur cent de quelle mar<lb break="no"/>chandiſe que ce fuſt au poix peſant,<lb/>ou tant ſur liure, lequel poix ſemblãt<lb/>de petite valeur,</orig><reg resp="#relecture-claude">à ce qu'il lui plût lui octroyer certain denier sur cent de quelle marchandise que ce fût au poids pesant, ou tant sur livre, lequel poids semblant de petite valeur,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s56"><orig>leur eſtoit ſoudai¬<lb/>nement octroyé, &amp; remonſtrãt auſsi<lb/>ledict ſuppliant lequel auoit ſa part<lb/>du butin, que c'eſtoit pour l'entrete¬<lb/>ment d'iceux beliſtres deſtruictz par<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$19/canvas"/><milestone unit="page" n="12"/><lb/>fortune de gueule,</orig><reg resp="#relecture-claude">leur était soudainement octroyé, et remontrant aussi ledit suppliant lequel avait sa part du butin, que c'était pour l'entretènement d'iceux belîtres détruits par fortune de gueule,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s57"><orig>di-ie de guerre,<lb/>pour la vie &amp; le veſtement, leſquelz<lb/>par re moyen du petit venãt au plus<lb/>grand, de ſeruiteurs ſont deuenuz<lb/>grands maiſtres, &amp; ont tellement<lb/>pourſuiuy telz impoſts &amp; encheres<lb/>ſur leſdictes marchandiſes,</orig><reg resp="#relecture-claude">dis-je de guerre, pour la vie et le vêtement, lesquels par ce moyen du petit venant au plus grand, de serviteurs sont devenus grands maîtres, et ont tellement poursuivi tels impôts et enchères sur lesdites marchandises,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s58"><orig>que pour<lb/>maintenant il s'en leue vn denier in¬<lb/>eſtimable, au detriment de pluſieurs<lb/>perſonnes.</orig><reg cert="low">que pour maintenant il s'en lève un denier inestimable, au détriment de plusieurs personnes.</reg></seg></p>
+        <p><seg xml:id="discovrsdelafuyt00greg_s59"><orig><lb/>De premiere arriuee qu'ilz entre¬<lb/>rent en France, s'eſtant faict receuoir<lb/>en grace enuers la Royne mere qui<lb/>ne leur manquoit de rien, ſe ruerent<lb/>ſur les plus grands treſors qui fuſſent<lb/>en la France,</orig><reg resp="#relecture-claude">De première arrivée qu'ils entrèrent en France, s'étant fait recevoir en grâce envers la Reine mère qui ne leur manquait de rien, se ruèrent sur les plus grands trésors qui fussent en la France,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s60"><orig>ou les deniers eſtoient<lb/>tous comptez, ſçachant qu'ayãt ceux<lb/>là incontinent auroient les autres,<lb/>ſans diſsimulation, &amp; qu'ayant les<lb/>chemins ouuerts à leur volonté,</orig><reg resp="#relecture-claude">où les deniers étaient tous comptés, sachant qu'ayant ceux là incontinent auraient les autres, sans dissimulation, et qu'ayant les chemins ouverts à leur volonté,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s61"><orig>fuſt<lb/>pour entrer ou pour ſortir de la Frã¬<lb/>ce, ilz ne pouuoient mãquer de met¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$20/canvas"/><milestone unit="page" n="13"/><lb/>tre en execution tous leurs deſſeins,<lb/>&amp; emporter d'iceluy Royaume tout<lb/>ce qu'ilz auoient à ſouhait d'enleuer<lb/>&amp; d'auoir.</orig><reg resp="#relecture-claude">fût pour entrer ou pour sortir de la France, ils ne pouvaient manquer de mettre en exécution tous leurs desseins, et emporter d'icelui Royaume tout ce qu'ils avaient à souhait d'enlever et d'avoir.</reg></seg></p>
+        <p><seg xml:id="discovrsdelafuyt00greg_s62"><orig><lb/>Dont à leur arriuee ayant deſcou<lb break="no"/>uert la plus belle prinſe qui fuſt en la<lb/>Ville de Paris, eſtans conduicts par<lb/>celuy banquier de Veniſe, qui faiſoit<lb/>les premieres aduances au Roy,</orig><reg resp="#relecture-claude">Dont à leur arrivée ayant découvert la plus belle prise qui fût en la Ville de Paris, étant conduits par celui banquier de Venise, qui faisait les premières avances au Roi,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s63"><orig>ap¬<lb/>puyez de la Royne mere, s'aduance¬<lb/>rent d'vſurper &amp; rauir les trois parts<lb/>du reuenu de l'hoſtel Dieu de Paris,<lb/>fans exceptiõ de ce que le reſte pour<lb break="no"/>roit deuenir,</orig><reg resp="#relecture-claude">appuyés de la Reine mère, s'avancèrent d'usurper et ravir les trois parts du revenu de l'Hôtel-Dieu de Paris, sans exception de ce que le reste pourrait devenir,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s64"><orig>comme diſant ſi pour<lb/>ce coup nous n'en auons aſſez nous<lb/>prendrons le reſte, &amp; auec les regi¬<lb/>ſtres changez &amp; le numero auſsi, re¬<lb/>changerent les dattes pour au temps<lb/>aduenir ne s'apperceuoir de leurs lar<lb break="no"/>recins,</orig><reg resp="#relecture-claude">comme disant si pour ce coup nous n'en avons assez nous prendrons le reste, et avec les registres changés et le numéro aussi, rechangèrent les dates pour au temps à venir ne s'apercevoir de leurs larcins,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s65"><orig>ſans auoir aucun ſoucy de la<lb/>vie ou de la mort des pauures mala¬<lb/>des qui y ſuruiennent tous les iours<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$21/canvas"/><milestone unit="page" n="14"/><lb/>qui à faute d'eſtre traictez humaine¬<lb/>ment,</orig><reg resp="#relecture-claude">sans avoir aucun souci de la vie ou de la mort des pauvres malades qui y surviennent tous les jours qui à faute d'être traités humainement,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s66"><orig>ceux qui poutroient eſchaper<lb/>y demeurent &amp; meurent, mais non<lb/>pas des Italiens, car il ne s'en trouue<lb/>point de pauures, ſinon que de Fran<lb break="no"/>çois qui ont eſté appauuris par le pil<lb break="no"/>lage fait par telz goulfarins,</orig><reg resp="#relecture-claude">ceux qui pourraient échapper y demeurent et meurent, mais non pas des Italiens, car il ne s'en trouve point de pauvres, sinon que de Français qui ont été appauvris par le pillage fait par tels goulfarins,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s67"><orig>leſquels<lb/>pauures François errans çà &amp; là par<lb/>le pays, deshabituez de leurs maiſõs<lb/>par l'execrable outrage commis par<lb/>iceux, que ſouz vn ſemblant ſe preua<lb break="no"/>loir de selles calamitez,</orig><reg resp="#relecture-claude">lesquels pauvres Français errants çà et là par le pays, déshabitués de leurs maisons par l'exécrable outrage commis par iceux, que sous un semblant se prévaloir de telles calamités,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s68"><orig>ont eſté ſi<lb/>rudement traictez par ceux qui les<lb/>ſouſtenoient, qu'il a fallu que plu¬<lb/>ſieurs ayent quicté la terre pour le<lb/>ſens.</orig><reg resp="#relecture-claude">ont été si rudement traités par ceux qui les soutenaient, qu'il a fallu que plusieurs aient quitté la terre pour le cens.</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s69"><orig>Or Dieu ayant maintenãt ſceu<lb/>l'inſolente pourſuyte que telle mali¬<lb/>gne gent exerçoient contre ſes ſerui<lb break="no"/>teurs les a rendus eſuanouys de ſa lu<lb break="no"/>miere,</orig><reg resp="#relecture-claude">Or Dieu ayant maintenant su l'insolente poursuite que telle maligne gent exerçaient contre ses serviteurs les a rendus évanouis de sa lumière,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s70"><orig>ſ'enfuyans pluſtoſt de nuict<lb/>que de iour, ſont tellement eshon¬<lb/>tez de leurs larcins ſi manifeſtes que<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$22/canvas"/><milestone unit="page" n="15"/><lb/>rien plus, qui eſt la cauſe de leur fuy¬<lb/>te &amp; route,</orig><reg cert="low">s'enfuyant plutôt de nuit que de jour, sont tellement éhontés de leurs larcins si manifestes que rien plus, qui est la cause de leur fuite et route,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s71"><orig>ſans auoir nulle diſcretiõ<lb/>dn lieu ou ilz ſe doiuent arreſter, &amp;<lb/>ſont pour le iourd'huy en telie con¬<lb/>fuſion, que ne ſe ſentans ſeurement<lb/>en leur pays,</orig><reg resp="#relecture-claude">sans avoir nulle discrétion du lieu où ils se doivent arrêter, et sont pour le jourd'hui en telle confusion, que ne se sentant sûrement en leur pays,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s72"><orig>ſe deliberent ſe retirer<lb/>en Turquie, qui eſt le lieu ou leur de<lb break="no"/>uotion eſt du tout adonnee, pour leſ<lb break="no"/>quelz ilz ont tant deceuz de Chre¬<lb/>ſtiens, parce que le ſchiſme qui y eſt<lb/>appoſé,</orig><reg resp="#relecture-claude">se délibèrent se retirer en Turquie, qui est le lieu où leur dévotion est du tout adonnée, pour lesquels ils ont tant déçus de Chrétiens, parce que le schisme qui y est apposé,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s73"><orig>&amp; le ſcandale par eux y adue<lb break="no"/>nu, dont le Roy, le peuple &amp; les prin<lb break="no"/>ces ſont en telle diſſention, n'eſt du<lb/>commencement iuſques à la fin pro<lb break="no"/>uenu de leur malefice,</orig><reg resp="#relecture-claude">et le scandale par eux y advenu, dont le Roi, le peuple et les princes sont en telle dissension, n'est du commencement jusques à la fin provenu de leur maléfice,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s74"><orig>dont pour ſe<lb/>ſauuer paſſent les mers pour anuenir<lb/>és ſuſdictz lieux de Barbarie, pource<lb/>que c'eſt vn pays propre à deſniaiſer<lb/>&amp; là ou il y a bien à prendre,</orig><reg resp="#relecture-claude">dont pour se sauver passent les mers pour advenir ès susdits lieux de Barbarie, pource que c'est un pays propre à déniaiser et là où il y a bien à prendre,</reg></seg> <seg xml:id="discovrsdelafuyt00greg_s75"><orig>&amp; ſans<lb/>rendre compte ſourdemẽt deſrober<lb/>tromper &amp; deceuoir les plus fins &amp;<lb/>habiles, &amp; à faire ſauts &amp; gambades.</orig><reg cert="high">et sans rendre compte sourdement dérober tromper et décevoir les plus fins et habiles, et à faire sauts et gambades.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$23/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s76">
+              <orig><lb/>Ilz ont par leur rũſe &amp; cautelle</orig>
+              <reg cert="low">Ils ont par leur ruse et cautèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s77">
+              <orig><lb/>Deceu l'ame de maint fidelle,</orig>
+              <reg resp="#relecture-claude">Déçu l'âme de maint fidèle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s78">
+              <orig><lb/>Pippé le Roy, trompé les Princes,</orig>
+              <reg resp="#relecture-claude">Pipé le Roi, trompé les Princes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsdelafuyt00greg_s79">
+              <orig><lb/>Et pillé toutes les Prouinces.</orig>
+              <reg resp="#relecture-claude">Et pillé toutes les Provinces.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdelafuyt00greg%2Fdiscovrsdelafuyt00greg_jp2.zip%2Fdiscovrsdelafuyt00greg_jp2%2Fdiscovrsdelafuyt00greg_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/discovrsdelafuyt00greg$33/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
