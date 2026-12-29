@@ -1,0 +1,1898 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ad amplissimos Polonorum legatos, Parisiorum urbem ingredientes</title>
+        <author>
+          <persName ref="https://d-nb.info/gnd/119398060">Dorat, Jean (1508-1588)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="48">48 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-138472</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <notesStmt>
+        <note type="missing">Pages absentes de la numérisation : nombre inconnu, après la vue 8 ; nombre inconnu, après la vue 26.</note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName ref="https://d-nb.info/gnd/119398060">Dorat, Jean (1508-1588)</persName>
+          </author>
+          <title>Ad amplissimos Polonorum legatos, Parisiorum urbem ingredientes</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>Morellus</publisher>
+          <date when="1573">1573</date>
+          <extent>14 Bl. m. Taf.</extent>
+          <idno type="USTC">138472</idno>
+          <idno type="OCLC">166140065</idno>
+          <ref target="https://www.ustc.ac.uk/editions/138472">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">P.o.lat. 1661 x#Beibd.1</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10190429_p1-48</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10190429-0</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10190429">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-138472</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <div type="titlePage">
+          <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/1"/>
+          <ab>
+            <seg xml:id="bsb10190429_p1-48_s1">
+              <orig><lb/>AD</orig>
+              <reg>AD</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s2">
+              <orig><lb/>Ampliſsimos Polonorum</orig>
+              <reg>Amplissimos Polonorum</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s3">
+              <orig><lb/>Legatos, Pariſiorum vr¬<lb/>bem ingredientes,</orig>
+              <reg>Legatos, Parisiorum urbem ingredientes,</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s4">
+              <orig><lb/>IO. AVRATI POETÆ REGII</orig>
+              <reg resp="#relecture-claude">JO. AURATI POETÆ REGII</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s5">
+              <orig><lb/>PROSPHONETICI VERSVS.</orig>
+              <reg>PROSPHONETICI VERSUS.</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s6">
+              <orig><lb/>PARISIIS.</orig>
+              <reg>PARISIIS.</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s7">
+              <orig><lb/>Ex Officina Federici Morelli Typographi Regij.</orig>
+              <reg>Ex Officina Federici Morelli Typographi Regii.</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s8">
+              <orig><lb/>M. D. LXXIII.</orig>
+              <reg>M. D. LXXIII.</reg>
+            </seg>
+            <seg xml:id="bsb10190429_p1-48_s9">
+              <orig><lb/>CVM PRIVILEGIO REGIS.</orig>
+              <reg resp="#relecture-claude">CUM PRIVILEGIO REGIS.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/2"/>
+          <lg>
+            <l>
+              <seg xml:id="bsb10190429_p1-48_s10">
+                <orig><lb/>Miramur cultus, miramur corpora, Galli,</orig>
+                <reg>Miramur cultus, miramur corpora, Galli,</reg>
+              </seg>
+            </l>
+            <l>
+              <seg xml:id="bsb10190429_p1-48_s11">
+                <orig><lb/>Veſtra Polonorum, qualia Semideûm.</orig>
+                <reg resp="#relecture-claude">Vestra Polonorum, qualia Semideum.</reg>
+              </seg>
+            </l>
+            <l>
+              <seg xml:id="bsb10190429_p1-48_s12">
+                <orig><lb/>Miramur magis ingenium, moréſque modeſtos:</orig>
+                <reg resp="#relecture-claude">Miramur magis ingenium, moresque modestos:</reg>
+              </seg>
+            </l>
+            <l>
+              <seg xml:id="bsb10190429_p1-48_s13">
+                <orig><lb/>Et quòd gens Muſas non magis vlla colit.</orig>
+                <reg>Et quod gens Musas non magis ulla colit.</reg>
+              </seg>
+            </l>
+            <l>
+              <seg xml:id="bsb10190429_p1-48_s14">
+                <orig><lb/>Quas igitur colitis, ſua vos per carmina Muſæ,</orig>
+                <reg>Quas igitur colitis, sua vos per carmina Musæ,</reg>
+              </seg>
+            </l>
+            <l>
+              <seg xml:id="bsb10190429_p1-48_s15">
+                <orig><lb/>(Carmina ſi ſua ſunt Virgiliana) colunt.</orig>
+                <reg>(Carmina si sua sunt Virgiliana) colunt.</reg>
+              </seg>
+            </l>
+          </lg>
+          <signed><seg xml:id="bsb10190429_p1-48_s16"><orig><lb/>IO.</orig><reg resp="#relecture-claude">JO.</reg></seg> <seg xml:id="bsb10190429_p1-48_s17"><orig>AVRATVS POETA REGIVS.</orig><reg resp="#relecture-claude">AURATUS POETA REGIUS.</reg></seg></signed>
+        </div>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/3"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s18">
+            <orig><lb/>PARODIA VIRGILIANA<lb/>IN NOVEM MVSAS<lb/>DISTRIBVTA.</orig>
+            <reg>PARODIA VIRGILIANA IN NOVEM MUSAS DISTRIBUTA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s19">
+            <orig><lb/>CLIO.</orig>
+            <reg>CLIO.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s20">
+              <orig><lb/><hi rend="drop-capital">V</hi>ENISTIS tandem, &amp; veſtra ex¬<lb/>pectata, Poloni,</orig>
+              <reg resp="#relecture-claude">VENISTIS tandem, et vestra exspectata, Poloni,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s21">
+              <orig><lb/>Vicit iter durum pietas: datur ora<lb/>tueri</orig>
+              <reg>Vicit iter durum pietas: datur ora tueri</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s22">
+              <orig><lb/>Jgnota, &amp; notas audire &amp; reddere<lb/>voces.</orig>
+              <reg resp="#relecture-claude">Ignota, et notas audire et reddere voces.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s23">
+            <orig><lb/>MELPOMENE.</orig>
+            <reg>MELPOMENE.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s24">
+              <orig><lb/>Haud equidem ſine mente, haud vos ſine numine</orig>
+              <reg>Haud equidem sine mente, haud vos sine numine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s25">
+              <orig><lb/>Diuûm</orig>
+              <reg resp="#relecture-claude">Divum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s26">
+              <orig><lb/>Tenditis huc curſum, portáſque intratis amicas:</orig>
+              <reg>Tenditis huc cursum, portasque intratis amicas:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s27">
+              <orig><lb/>Quam petitis, iuncta eſt iam vobis fœdere dextra.</orig>
+              <reg>Quam petitis, juncta est jam vobis fœdere dextra.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s28">
+            <orig><lb/>THALIA.</orig>
+            <reg>THALIA.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s29">
+              <orig><lb/>Non erimus regno indecores: nec veſtra feretur</orig>
+              <reg>Non erimus regno indecores: nec vestra feretur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s30">
+              <orig><lb/>Fama leuis, tantíque aboleſcet gratia facti:</orig>
+              <reg resp="#relecture-claude">Fama levis, tantique abolescet gratia facti:</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A ij</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/4"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s31">
+              <orig><lb/>Nec vos Henricum gremio excepiſſe pigebit.</orig>
+              <reg>Nec vos Henricum gremio excepisse pigebit.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s32">
+            <orig><lb/>EVTERPE.</orig>
+            <reg>EUTERPE.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s33">
+              <orig><lb/>Huius in aduentum iam nunc &amp; Caſpia regna</orig>
+              <reg>Hujus in adventum jam nunc et Caspia regna</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s34">
+              <orig><lb/>Reſponſis horrent Diuûm: &amp; Mæotica tellus</orig>
+              <reg>Responsis horrent Divum: et Mæotica tellus</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s35">
+              <orig><lb/>Et ſeptem-gemini turbant trepida oſtia Nili.</orig>
+              <reg resp="#relecture-claude">Et septemgemini turbant trepida ostia Nili.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s36">
+            <orig><lb/>TERPSICHORE.</orig>
+            <reg>TERPSICHORE.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s37">
+              <orig><lb/>Nec metus officio ne vos certaſſe priores</orig>
+              <reg>Nec metus officio ne vos certasse priores</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s38">
+              <orig><lb/>Pœniteat: ſunt &amp; nobis fortißima bello</orig>
+              <reg>Pœniteat: sunt et nobis fortissima bello</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s39">
+              <orig><lb/>Pectora, ſunt animi, &amp; rebus ſpectata iuuentus.</orig>
+              <reg>Pectora, sunt animi, et rebus spectata juventus.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s40">
+            <orig><lb/>ERATO.</orig>
+            <reg>ERATO.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s41">
+              <orig><lb/>Accipite atque fidem pariter date: numine dextro</orig>
+              <reg>Accipite atque fidem pariter date: numine dextro</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s42">
+              <orig><lb/>Iungamus dextras: paribus ſe legibus ambæ</orig>
+              <reg>Jungamus dextras: paribus se legibus ambæ</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s43">
+              <orig><lb/>Inuictæ gentes æterna in fœdera mittant.</orig>
+              <reg>Invictæ gentes æterna in fœdera mittant.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s44">
+            <orig><lb/>CALLIOPE.</orig>
+            <reg>CALLIOPE.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s45">
+              <orig><lb/>Nulla dies pacem hãc nobis, neque fœdera rumpet</orig>
+              <reg>Nulla dies pacem hanc nobis, neque fœdera rumpet</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s46">
+              <orig><lb/>Hoſpitibus quondam veſtris ſoceríſque vocatis:</orig>
+              <reg resp="#relecture-claude">Hospitibus quondam vestris socerisque vocatis:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s47">
+              <orig><lb/>Nam genus amborũ ſcindit ſe ſanguine ab vno.</orig>
+              <reg>Nam genus amborum scindit se sanguine ab uno.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s48">
+            <orig><lb/>VRANIA.</orig>
+            <reg>URANIA.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s49">
+              <orig><lb/>Ambobus regnis fuit idem Carolus author:</orig>
+              <reg resp="#relecture-claude">Ambobus regnis fuit idem Carolus auctor:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s50">
+              <orig><lb/>Atque ijdem amborum tenuerunt ſceptra nepotes:</orig>
+              <reg>Atque iidem amborum tenuerunt sceptra nepotes:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s51">
+              <orig><lb/>Nũc etiam vnã animis gẽtem faciamus vtramq;.</orig>
+              <reg>Nunc etiam unam animis gentem faciamus utramque.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>POLY¬</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/5"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s52">
+            <orig><lb/>POLYHYMNIA.</orig>
+            <reg>POLYHYMNIA.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s53">
+              <orig><lb/>Ergò agite, hoſpitibus læti ſuccedite muris</orig>
+              <reg resp="#relecture-claude">Ergo agite, hospitibus læti succedite muris</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s54">
+              <orig><lb/>Nobiſcum: &amp; ſociis iam nunc aſſueſcite menſis:</orig>
+              <reg>Nobiscum: et sociis jam nunc assuescite mensis:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s55">
+              <orig><lb/>Donec (quem differre nefas) celebremus honorem.</orig>
+              <reg>Donec (quem differre nefas) celebremus honorem.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s56">
+            <orig><lb/>EIVSDEM EPIGRAMMATA.</orig>
+            <reg resp="#relecture-claude">EJUSDEM EPIGRAMMATA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s57">
+            <orig><lb/>I.</orig>
+            <reg>I.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s58">
+              <orig><lb/><hi rend="drop-capital">G</hi>ENS NE Polo deducta Polonia, géns ne<lb/>ſub Arcto</orig>
+              <reg resp="#relecture-claude">GENSNE Polo deducta Polonia, gensne sub Arcto</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s59">
+              <orig><lb/>Mente Dei ſortita genus, ſortitáque<lb/>ſedes,</orig>
+              <reg>Mente Dei sortita genus, sortitaque sedes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s60">
+              <orig><lb/>Omen &amp; inde tenet, pendens &amp; ab omine nomen?</orig>
+              <reg>Omen et inde tenet, pendens et ab omine nomen?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s61">
+              <orig><lb/>Nam Polus vt terris ſupereminet: hanc quoque<lb/>gentem</orig>
+              <reg>Nam Polus ut terris supereminet: hanc quoque gentem</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s62">
+              <orig><lb/>Terris imperitare decet. velut emicat Arctos</orig>
+              <reg>Terris imperitare decet. velut emicat Arctos</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s63">
+              <orig><lb/>Vſque ſuperna manens, &amp; fluctibus inſcia mergi:</orig>
+              <reg>Usque superna manens, et fluctibus inscia mergi:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s64">
+              <orig><lb/>Sic quoq; gens Arctoa (quod ipſa vocabula mon¬<lb/>ſtrant)</orig>
+              <reg resp="#relecture-claude">Sic quoque gens Arctoa (quod ipsa vocabula monstrant)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s65">
+              <orig><lb/>Imperium ſummo, famamq́; æquabit olympo.</orig>
+              <reg resp="#relecture-claude">Imperium summo, famamque æquabit olympo.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s66">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s67">
+              <orig><lb/>Quo vos quo dignæ venientes laudis honore</orig>
+              <reg>Quo vos quo dignæ venientes laudis honore</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s68">
+              <orig><lb/>Gallia compellem, ô gentis decora alta Polonæ,</orig>
+              <reg resp="#relecture-claude">Gallia compellem, o gentis decora alta Polonæ,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A iij</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/6"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s69">
+              <orig><lb/>Omnes flósque Ducum, flos nobilitatis &amp; omnes?</orig>
+              <reg>Omnes flosque Ducum, flos nobilitatis et omnes?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s70">
+              <orig><lb/>Quis veſtræ enumeret gentis vel priſca trophæa,</orig>
+              <reg resp="#relecture-claude">Quis vestræ enumeret gentis vel prisca tropæa,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s71">
+              <orig><lb/>Vel noua vicinas inter celeberrima gentes,</orig>
+              <reg>Vel nova vicinas inter celeberrima gentes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s72">
+              <orig><lb/>Libertas quoties, finéſve fuere tuendi?</orig>
+              <reg resp="#relecture-claude">Libertas quoties, finesve fuere tuendi?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s73">
+              <orig><lb/>Nam veſtrum eſt nec iura pati veſtra eſſe rapinæ,</orig>
+              <reg>Nam vestrum est nec jura pati vestra esse rapinæ,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s74">
+              <orig><lb/>Nec rapere vltrò aliena, ſed vti legibus æquis,</orig>
+              <reg>Nec rapere ultro aliena, sed uti legibus æquis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s75">
+              <orig><lb/>Vt bello inuicti, ſic gens in pace bonarum</orig>
+              <reg resp="#relecture-claude">Ut bello invicti, sic gens in pace bonarum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s76">
+              <orig><lb/>Artium, &amp; omnigenæ virtutis maxima cultrix.</orig>
+              <reg>Artium, et omnigenæ virtutis maxima cultrix.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s77">
+              <orig><lb/>Multarum vos linguarum vel alumna vel altrix</orig>
+              <reg>Multarum vos linguarum vel alumna vel altrix</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s78">
+              <orig><lb/>Natio: &amp; his teneros imbutus quiſque per annos</orig>
+              <reg>Natio: et his teneros imbutus quisque per annos</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s79">
+              <orig><lb/>Totum exercetis commercia grata per orbem.</orig>
+              <reg>Totum exercetis commercia grata per orbem.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s80">
+              <orig><lb/>Vobis integritas morum, reuerentia legum</orig>
+              <reg>Vobis integritas morum, reverentia legum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s81">
+              <orig><lb/>Maxima, iurandi vobis ſanctißima iuris</orig>
+              <reg resp="#relecture-claude">Maxima, jurandi vobis sanctissima juris</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s82">
+              <orig><lb/>Pactorúmque fides. Vos deniq; cùm aſpera cingat</orig>
+              <reg resp="#relecture-claude">Pactorumque fides. Vos denique cum aspera cingat</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s83">
+              <orig><lb/>Vndique barbaries, gens hoſpita ſola manetis.</orig>
+              <reg>Undique barbaries, gens hospita sola manetis.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s84">
+              <orig><lb/>Denique vos (multa vt facto diſcantur ab vno)</orig>
+              <reg>Denique vos (multa ut facto discantur ab uno)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s85">
+              <orig><lb/>Quàm gens plena omni ſitis virtute probaſtis</orig>
+              <reg>Quam gens plena omni sitis virtute probastis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s86">
+              <orig><lb/>Regis in electu, tam partibus omnibus atque</orig>
+              <reg>Regis in electu, tam partibus omnibus atque</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s87">
+              <orig><lb/>Virtutum numeris pleni: nam gens ſibi nulla</orig>
+              <reg>Virtutum numeris pleni: nam gens sibi nulla</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s88">
+              <orig><lb/>Perfectum eligeret niſi perfectißima Regem.</orig>
+              <reg resp="#relecture-claude">Perfectum eligeret nisi perfectissima Regem.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s89">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s90">
+              <orig><lb/>Saluete Heroum veterum ſtirps vera Poloni,</orig>
+              <reg resp="#relecture-claude">Salvete Heroum veterum stirps vera Poloni,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s91">
+              <orig><lb/>Jngens corporibus, ſed longè ingentior armis</orig>
+              <reg>Ingens corporibus, sed longe ingentior armis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s92">
+              <orig><lb/>Atque animis: gẽs flaua comas, &amp; cãdida vultus,</orig>
+              <reg>Atque animis: gens flava comas, et candida vultus,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Pectora</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/7"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s93">
+              <orig><lb/>Pectora candidior tamen, &amp; magis inſcia labis.</orig>
+              <reg>Pectora candidior tamen, et magis inscia labis.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s94">
+              <orig><lb/>Jmmenſas induta togas, ſuccincta ſed artus,</orig>
+              <reg>Immensas induta togas, succincta sed artus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s95">
+              <orig><lb/>Quamlibet ad celeres inter certamina curſus.</orig>
+              <reg>Quamlibet ad celeres inter certamina cursus.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s96">
+              <orig><lb/>Non operoſa thoris, non menſis arte parandis,</orig>
+              <reg resp="#relecture-claude">Non operosa toris, non mensis arte parandis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s97">
+              <orig><lb/>Simplice ſed cultu contenta, &amp; neſcia luxus.</orig>
+              <reg>Simplice sed cultu contenta, et nescia luxus.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s98">
+              <orig><lb/>Robora ſortiti totum domitura vel orbem,</orig>
+              <reg>Robora sortiti totum domitura vel orbem,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s99">
+              <orig><lb/>Intra ni proprios vos veſtra modeſtia fines</orig>
+              <reg>Intra ni proprios vos vestra modestia fines</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s100">
+              <orig><lb/>Contineat. Lapitharum equites, peditéſque Gi¬<lb/>gantum</orig>
+              <reg resp="#relecture-claude">Contineat. Lapitharum equites, peditesque Gigantum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s101">
+              <orig><lb/>Cùm natura pares vos finxerit: impia bella</orig>
+              <reg>Cum natura pares vos finxerit: impia bella</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s102">
+              <orig><lb/>Non Superis, non humanis inferre rapinas</orig>
+              <reg>Non Superis, non humanis inferre rapinas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s103">
+              <orig><lb/>Vobis dulce: Deûm ſed iura, hominúmque tueri.</orig>
+              <reg>Vobis dulce: Deum sed jura, hominumque tueri.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s104">
+              <orig><lb/>Sic Elephas cùm mole, Leo cùm viribus inter</orig>
+              <reg>Sic Elephas cum mole, Leo cum viribus inter</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s105">
+              <orig><lb/>Omnia præcellant animalia: non Elephante</orig>
+              <reg>Omnia præcellant animalia: non Elephante</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s106">
+              <orig><lb/>Relligioſa magis fera, nec generoſa Leone.</orig>
+              <reg>Relligiosa magis fera, nec generosa Leone.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s107">
+            <orig><lb/>DE ROMA ET POLONIA.</orig>
+            <reg>DE ROMA ET POLONIA.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s108">
+              <orig><lb/>Roma ſub Auguſto fuit vrbs cultiſſima quondam,</orig>
+              <reg>Roma sub Augusto fuit urbs cultissima quondam,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s109">
+              <orig><lb/>Et qua Naſoni pœna carere forét.</orig>
+              <reg resp="#relecture-claude">Et qua Nasoni pœna carere foret.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s110">
+              <orig><lb/>At tunc Sauromatæ fuerant gens barbara contrà,</orig>
+              <reg resp="#relecture-claude">At tunc Sauromatæ fuerant gens barbara contra,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s111">
+              <orig><lb/>Et quam Naſoni pœna videre fuit.</orig>
+              <reg>Et quam Nasoni pœna videre fuit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s112">
+              <orig><lb/>Nunc ſi tam cultos is cerneret arte Polonos,</orig>
+              <reg>Nunc si tam cultos is cerneret arte Polonos,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s113">
+              <orig><lb/>Et Romam contrà barbariæ ſimilem:</orig>
+              <reg resp="#relecture-claude">Et Romam contra barbariæ similem:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s114">
+              <orig><lb/>Diceret Auguſto, ne ſe reuocaret in vrbem:</orig>
+              <reg>Diceret Augusto, ne se revocaret in urbem:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s115">
+              <orig><lb/>Sauromatæ Latium, Roma ſit exilium.</orig>
+              <reg resp="#relecture-claude">Sauromatæ Latium, Roma sit exsilium.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed><seg xml:id="bsb10190429_p1-48_s116"><orig><lb/>IO.</orig><reg resp="#relecture-claude">JO.</reg></seg> <seg xml:id="bsb10190429_p1-48_s117"><orig>AVRATVS POETA REGIVS.</orig><reg resp="#relecture-claude">AURATUS POETA REGIUS.</reg></seg></signed>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/8"/>
+        <figure/>
+      </div>
+      <div>
+        <gap reason="missing" unit="page"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/9"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s118">
+            <orig><lb/>CHOREA NYMPHARVM.</orig>
+            <reg resp="#relecture-claude">CHOREA NYMPHARUM.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s119">
+              <orig><lb/><hi rend="drop-capital">T</hi>ALE fuit, cecinit quod Siren Gallica,<lb/>carmen:</orig>
+              <reg>TALE fuit, cecinit quod Siren Gallica, carmen:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s120">
+              <orig><lb/>Altera nam Siren Gallica Nym¬<lb/>pha fuit.</orig>
+              <reg>Altera nam Siren Gallica Nympha fuit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s121">
+              <orig><lb/>Carmine finito nunc incipit ecce Cho<lb/>reas</orig>
+              <reg resp="#relecture-claude">Carmine finito nunc incipit ecce Choreas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s122">
+              <orig><lb/>Nympharum ad certos grex agitare modos.</orig>
+              <reg>Nympharum ad certos grex agitare modos.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s123">
+              <orig><lb/>Et ſua teſtatur numeroſo gaudia geſtu,</orig>
+              <reg>Et sua testatur numeroso gaudia gestu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s124">
+              <orig><lb/>Henrico lecto quæ modò Rege, capit.</orig>
+              <reg resp="#relecture-claude">Henrico lecto quæ modo Rege, capit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s125">
+              <orig><lb/>Nunc veluti totidem Reginas ire putares,</orig>
+              <reg>Nunc veluti totidem Reginas ire putares,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s126">
+              <orig><lb/>Quot Nymphas: lenta ſic grauitate decent.</orig>
+              <reg>Quot Nymphas: lenta sic gravitate decent.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s127">
+              <orig><lb/>Nunc veluti totidem Delphinas in orbe natantes</orig>
+              <reg>Nunc veluti totidem Delphinas in orbe natantes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s128">
+              <orig><lb/>Ludere: tam facili mobilitate micant.</orig>
+              <reg>Ludere: tam facili mobilitate micant.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s129">
+              <orig><lb/>Mille breues curſus iterant &amp; mille recurſus:</orig>
+              <reg>Mille breves cursus iterant et mille recursus:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s130">
+              <orig><lb/>Mille fugas miſcent, mille pedúmque moras.</orig>
+              <reg resp="#relecture-claude">Mille fugas miscent, mille pedumque moras.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s131">
+              <orig><lb/>Nunc hærent vt apes manibus per mutua nexis,</orig>
+              <reg>Nunc hærent ut apes manibus per mutua nexis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s132">
+              <orig><lb/>Nunc in acumen eunt vt ſine voce grues.</orig>
+              <reg>Nunc in acumen eunt ut sine voce grues.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s133">
+              <orig><lb/>Nunc aliis aliæ tranſuerſis nexibus hærent</orig>
+              <reg>Nunc aliis aliæ transversis nexibus hærent</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s134">
+              <orig><lb/>Implicitis ſepes qualis ab arte rubis.</orig>
+              <reg resp="#relecture-claude">Implicitis sæpes qualis ab arte rubis.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>C</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/10"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s135">
+              <orig><lb/>Nunc hãc, nunc illam, variant per plana figuram:</orig>
+              <reg>Nunc hanc, nunc illam, variant per plana figuram:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s136">
+              <orig><lb/>Deſcripſit plures nulla tabella notas.</orig>
+              <reg>Descripsit plures nulla tabella notas.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s137">
+              <orig><lb/>Non Euclideas quæ pingit puluere metas,</orig>
+              <reg>Non Euclideas quæ pingit pulvere metas,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s138">
+              <orig><lb/>Quáue fugax celeri calculus hoſte perit.</orig>
+              <reg resp="#relecture-claude">Quave fugax celeri calculus hoste perit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s139">
+              <orig><lb/>Non Labyrinthæi tot erant curuamina tecti:</orig>
+              <reg resp="#relecture-claude">Non Labyrinthei tot erant curvamina tecti:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s140">
+              <orig><lb/>Non Mæandreæ ſic ſinuantur aquæ.</orig>
+              <reg>Non Mæandreæ sic sinuantur aquæ.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s141">
+              <orig><lb/>Eſſe putes ludum, quo Phryx gaudebat Iülus,</orig>
+              <reg resp="#relecture-claude">Esse putes ludum, quo Phryx gaudebat Iulus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s142">
+              <orig><lb/>Dum ſimulat fictis prælia vera modis.</orig>
+              <reg resp="#relecture-claude">Dum simulat fictis prœlia vera modis.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s143">
+              <orig><lb/>Sic nunc in frontem, nunc in latus agmina ducunt:</orig>
+              <reg>Sic nunc in frontem, nunc in latus agmina ducunt:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s144">
+              <orig><lb/>Sic nunc incurrunt, nunc fugiúntque leues.</orig>
+              <reg resp="#relecture-claude">Sic nunc incurrunt, nunc fugiuntque leves.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s145">
+              <orig><lb/>Sed iam compoſita veluti poſt prælia turma</orig>
+              <reg resp="#relecture-claude">Sed jam composita veluti post prœlia turma</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s146">
+              <orig><lb/>Incedunt, Regum præter &amp; ora meant.</orig>
+              <reg>Incedunt, Regum præter et ora meant.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s147">
+              <orig><lb/>Dúmque meant ſua quæq; ferunt Regalia dona</orig>
+              <reg resp="#relecture-claude">Dumque meant sua quæque ferunt Regalia dona</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s148">
+              <orig><lb/>Aurea, quæ ſpectans ſcutula parua putes.</orig>
+              <reg resp="#relecture-claude">Aurea, quæ spectans scutula parva putes.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s149">
+              <orig><lb/>Et ſua cuique ſuper ſcuto cælata figura</orig>
+              <reg>Et sua cuique super scuto cælata figura</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s150">
+              <orig><lb/>Neſcio quod lætum Regibus omen habet.</orig>
+              <reg>Nescio quod lætum Regibus omen habet.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>CATALOG.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/11"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s151">
+            <orig><lb/>CATALOGVS NYMPHARVM<lb/>Et Dona Prouinciarum.</orig>
+            <reg resp="#relecture-claude">CATALOGUS NYMPHARUM Et Dona Provinciarum.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s152">
+            <orig><lb/>NYMPHA PROVINCIAE.</orig>
+            <reg>NYMPHA PROVINCIAE.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s153">
+            <orig><lb/>I.</orig>
+            <reg>I.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s154">
+              <orig><lb/>Prima ſed ecce venit, cui Nympha Prouincia no¬<lb/>men,</orig>
+              <reg>Prima sed ecce venit, cui Nympha Provincia nomen,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s155">
+              <orig><lb/>Jnq́; manu, regio quam creat, arbor ineſt.</orig>
+              <reg resp="#relecture-claude">Inque manu, regio quam creat, arbor inest.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s156">
+              <orig><lb/>Arbor ineſt duplex, myrtúſque &amp; punica malus:</orig>
+              <reg resp="#relecture-claude">Arbor inest duplex, myrtusque et punica malus:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s157">
+              <orig><lb/>Altior inter &amp; has citria virga viret.</orig>
+              <reg>Altior inter et has citria virga viret.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s158">
+              <orig><lb/>Jnter ſe geminæ nexus per mutua frondis</orig>
+              <reg>Inter se geminæ nexus per mutua frondis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s159">
+              <orig><lb/>Concordem Regum ſignat amicitiam.</orig>
+              <reg>Concordem Regum signat amicitiam.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s160">
+              <orig><lb/>Tertia quæ geminis ſupereminet, innuit illos</orig>
+              <reg>Tertia quæ geminis supereminet, innuit illos</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s161">
+              <orig><lb/>Quòd ſua victores ducet ad aſtra fides.</orig>
+              <reg>Quod sua victores ducet ad astra fides.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>C ij</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/12"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s162">
+            <orig><lb/>NYMPHA ALLO¬<lb/>BROGIS.</orig>
+            <reg>NYMPHA ALLOBROGIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s163">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s164">
+              <orig><lb/>Ecce ſubit, placidam dextra quæ geſtat, oliuam</orig>
+              <reg>Ecce subit, placidam dextra quæ gestat, olivam</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s165">
+              <orig><lb/>Allobrogis terræ ſplendor oliuiferæ.</orig>
+              <reg>Allobrogis terræ splendor oliviferæ.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s166">
+              <orig><lb/>Hæc, Henrice, tibi, per quem ſunt otia Gallis</orig>
+              <reg>Hæc, Henrice, tibi, per quem sunt otia Gallis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s167">
+              <orig><lb/>Præter ſpem populis reddita, dona facit.</orig>
+              <reg>Præter spem populis reddita, dona facit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s168">
+              <orig><lb/>Conuenit auctori pacis pacalis oliua:</orig>
+              <reg resp="#relecture-claude">Convenit auctori pacis pacalis oliva:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s169">
+              <orig><lb/>Munera quæ fecit, muneris auctor habet.</orig>
+              <reg>Munera quæ fecit, muneris auctor habet.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. CANTABR.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/13"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s170">
+            <orig><lb/>NYMPHA CAN¬<lb/>TABRIS.</orig>
+            <reg>NYMPHA CANTABRIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s171">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s172">
+              <orig><lb/>Cantabris hanc ſequitur Balenæ ſuccina portans</orig>
+              <reg resp="#relecture-claude">Cantabris hanc sequitur Balænæ sucina portans</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s173">
+              <orig><lb/>Monſtra, mari regio proxima monſtrifero.</orig>
+              <reg resp="#relecture-claude">Monstra, mari regio proxima monstrifero.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s174">
+              <orig><lb/>Suauis odor gemmæ ſuaues quòd fundet odores</orig>
+              <reg>Suavis odor gemmæ suaves quod fundet odores</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s175">
+              <orig><lb/>Henrico pontus prætereunte docet.</orig>
+              <reg resp="#relecture-claude">Henrico pontus prætereunte docet.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>C iij</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/14"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s176">
+            <orig><lb/>NYMPHA AQVI¬<lb/>TANICA.</orig>
+            <reg resp="#relecture-claude">NYMPHA AQUITANICA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s177">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s178">
+              <orig><lb/>Huic ab Aquitanis comes it pulcherrima terris,</orig>
+              <reg>Huic ab Aquitanis comes it pulcherrima terris,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s179">
+              <orig><lb/>Armatas acies per ſua dona ferens.</orig>
+              <reg>Armatas acies per sua dona ferens.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s180">
+              <orig><lb/>Scilicet hoc quia ſint duce Rege futura per orbem</orig>
+              <reg>Scilicet hoc quia sint duce Rege futura per orbem</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s181">
+              <orig><lb/>Cuncta ſecuturis peruia militibus.</orig>
+              <reg resp="#relecture-claude">Cuncta secuturis pervia militibus.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. ARMORIC.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/15"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s182">
+            <orig><lb/>NYMPHA AR¬<lb/>MORICA.</orig>
+            <reg>NYMPHA ARMORICA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s183">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s184">
+              <orig><lb/>Armoris inde venit, quæ conuenientia Marti</orig>
+              <reg>Armoris inde venit, quæ convenientia Marti</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s185">
+              <orig><lb/>Armigero armigerum munera portat equum.</orig>
+              <reg>Armigero armigerum munera portat equum.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s186">
+              <orig><lb/>Placat equo Perſis radiis Hyperiona cinctum:</orig>
+              <reg>Placat equo Persis radiis Hyperiona cinctum:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s187">
+              <orig><lb/>Donat equo Martem Martia terra nouum.</orig>
+              <reg>Donat equo Martem Martia terra novum.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. PICT.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/16"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s188">
+            <orig><lb/>NYMPHA PI¬<lb/>CTONIS.</orig>
+            <reg>NYMPHA PICTONIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s189">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s190">
+              <orig><lb/>Hinc examen apum fert Pictonis ecce, vetuſto</orig>
+              <reg>Hinc examen apum fert Pictonis ecce, vetusto</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s191">
+              <orig><lb/>Alueo vt emigrans alueum aduſque nouum.</orig>
+              <reg resp="#relecture-claude">Alveo ut emigrans alveum adusque novum.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s192">
+              <orig><lb/>Nempe nouas hoc gens quæret duce bellica terras:</orig>
+              <reg resp="#relecture-claude">Nempe novas hoc gens quæret duce bellica terras:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s193">
+              <orig><lb/>Et dignas ſedes huic ſua fata dabunt.</orig>
+              <reg>Et dignas sedes huic sua fata dabunt.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. TVRON.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/17"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s194">
+            <orig><lb/>NYMPHA TV¬<lb/>RONIS.</orig>
+            <reg resp="#relecture-claude">NYMPHA TURONIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s195">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s196">
+              <orig><lb/>Hãc Turonis ſequitur Morum pro munere geſtãs</orig>
+              <reg>Hanc Turonis sequitur Morum pro munere gestans</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s197">
+              <orig><lb/>Vermiculis Morum pabula lanificis.</orig>
+              <reg>Vermiculis Morum pabula lanificis.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s198">
+              <orig><lb/>Serica fert viridis ſicut ſubtegmina Morus.</orig>
+              <reg>Serica fert viridis sicut subtegmina Morus.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s199">
+              <orig><lb/>Sic ætas viridis ſceptra decúſque Duci.</orig>
+              <reg resp="#relecture-claude">Sic ætas viridis sceptra decusque Duci.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>D</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/18"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s200">
+            <orig><lb/>NYMPHA LI¬<lb/>GERIS.</orig>
+            <reg>NYMPHA LIGERIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s201">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s202">
+              <orig><lb/>Diues Amaltheæ non cornu Nympha capellæ,</orig>
+              <reg>Dives Amaltheæ non cornu Nympha capellæ,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s203">
+              <orig><lb/>Nympha gerit Ligeris, ſed nucis omne genus.</orig>
+              <reg>Nympha gerit Ligeris, sed nucis omne genus.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s204">
+              <orig><lb/>Viſtulæ &amp; hoc donum Ligeris dat amicus amico:</orig>
+              <reg>Vistulæ et hoc donum Ligeris dat amicus amico:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s205">
+              <orig><lb/>Dux cuius gratam Rex bibiturus aquam eſt.</orig>
+              <reg>Dux cujus gratam Rex bibiturus aquam est.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. NEVSTR.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/19"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s206">
+            <orig><lb/>NYMPHA NEV¬<lb/>STRIA.</orig>
+            <reg resp="#relecture-claude">NYMPHA NEUSTRIA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s207">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s208">
+              <orig><lb/>Quæ ſequitur validis fert vela tumentia ventis,</orig>
+              <reg>Quæ sequitur validis fert vela tumentia ventis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s209">
+              <orig><lb/>Et faciles optat Nympha per alta vias.</orig>
+              <reg>Et faciles optat Nympha per alta vias.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s210">
+              <orig><lb/>Neptunumq́; rogat terris vt grande Polonis</orig>
+              <reg>Neptunumque rogat terris ut grande Polonis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s211">
+              <orig><lb/>Depoſitum reddat cum Duce tot comites.</orig>
+              <reg>Depositum reddat cum Duce tot comites.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>D ij</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/20"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s212">
+            <orig><lb/>NYMPHA BEL¬<lb/>GICA.</orig>
+            <reg>NYMPHA BELGICA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s213">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s214">
+              <orig><lb/>Belgica fert denſas, aptum ſibi munus, ariſtas,</orig>
+              <reg>Belgica fert densas, aptum sibi munus, aristas,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s215">
+              <orig><lb/>Quáque tenet ſpicas fert &amp; aratra manu.</orig>
+              <reg resp="#relecture-claude">Quaque tenet spicas fert et aratra manu.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s216">
+              <orig><lb/>Hæc per ſigna monens, quò fructus vſque laborem</orig>
+              <reg>Hæc per signa monens, quo fructus usque laborem</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s217">
+              <orig><lb/>Excipiant, fructus vt labor excipiat.</orig>
+              <reg>Excipiant, fructus ut labor excipiat.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. SEQVAN.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/21"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s218">
+            <orig><lb/>NYMPHA SE¬<lb/>QVANIS.</orig>
+            <reg resp="#relecture-claude">NYMPHA SEQUANIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s219">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s220">
+              <orig><lb/>Turrita comes his it Sequanis ecce corona,</orig>
+              <reg>Turrita comes his it Sequanis ecce corona,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s221">
+              <orig><lb/>Nympha tot egregiis vrbibus vna parens.</orig>
+              <reg resp="#relecture-claude">Nympha tot egregiis urbibus una parens.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s222">
+              <orig><lb/>Fraternas dicens ſeruaſti ſæpius vrbes:</orig>
+              <reg resp="#relecture-claude">Fraternas dicens servasti sæpius urbes:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s223">
+              <orig><lb/>Nunc vrbes ſerua Marte Poloniacas.</orig>
+              <reg resp="#relecture-claude">Nunc urbes serva Marte Poloniacas.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>D iij</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/22"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s224">
+            <orig><lb/>NYMPHA CAM¬<lb/>PANIAE.</orig>
+            <reg>NYMPHA CAMPANIAE.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s225">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s226">
+              <orig><lb/>Proxima ſubſequitur latis Campania campis:</orig>
+              <reg>Proxima subsequitur latis Campania campis:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s227">
+              <orig><lb/>Jnq́; manu vigilem fert ſua dona canem.</orig>
+              <reg resp="#relecture-claude">Inque manu vigilem fert sua dona canem.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s228">
+              <orig><lb/>Signum quod commiſſa vigil tutabitur arua</orig>
+              <reg resp="#relecture-claude">Signum quod commissa vigil tutabitur arva</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s229">
+              <orig><lb/>Hoſtiles contra quaſlibet inſidias.</orig>
+              <reg>Hostiles contra quaslibet insidias.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. SENON.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/23"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s230">
+            <orig><lb/>NYMPHA SE¬<lb/>NONIS.</orig>
+            <reg>NYMPHA SENONIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s231">
+            <orig><lb/>XIII.</orig>
+            <reg>XIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s232">
+              <orig><lb/>Vuifer immanis Tigris eſt quòd vincula palmes</orig>
+              <reg>Uvifer immanis Tigris est quod vincula palmes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s233">
+              <orig><lb/>Quem donum præfert Senonis ipſa manu,</orig>
+              <reg>Quem donum præfert Senonis ipsa manu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s234">
+              <orig><lb/>Admonet vt ſua ſint virtuti præmia digna:</orig>
+              <reg>Admonet ut sua sint virtuti præmia digna:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s235">
+              <orig><lb/>Dignáque ſit vitiis pœna parata ſuis.</orig>
+              <reg>Dignaque sit vitiis pœna parata suis.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. METIC.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/24"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s236">
+            <orig><lb/>NYMPHA ME¬<lb/>TICA.</orig>
+            <reg>NYMPHA METICA.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s237">
+            <orig><lb/>XIIII.</orig>
+            <reg>XIIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s238">
+              <orig><lb/>Viſtula cum charo ſociatur amica Moſella:</orig>
+              <reg resp="#relecture-claude">Vistula cum caro sociatur amica Mosella:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s239">
+              <orig><lb/>Nympha nouũ munus quod ſibi Metis habet.</orig>
+              <reg resp="#relecture-claude">Nympha novum munus quod sibi Metis habet.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s240">
+              <orig><lb/>Cui ſuper incumbens ſolido riget ære corona:</orig>
+              <reg>Cui super incumbens solido riget ære corona:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s241">
+              <orig><lb/>Sic ſimul inuictos monſtret vt eſſe duos.</orig>
+              <reg>Sic simul invictos monstret ut esse duos.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>N. LVGD.</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/25"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s242">
+            <orig><lb/>NYMPHA LV¬<lb/>GDVNIS.</orig>
+            <reg resp="#relecture-claude">NYMPHA LUGDUNIS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s243">
+            <orig><lb/>XV.</orig>
+            <reg>XV.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s244">
+              <orig><lb/>Lugdunis Rhodanum fert Nympha comíſque<lb/>ferocem</orig>
+              <reg resp="#relecture-claude">Lugdunis Rhodanum fert Nympha comisque ferocem</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s245">
+              <orig><lb/>Et barba: innitens pulchra ſupérque Araris,</orig>
+              <reg resp="#relecture-claude">Et barba: innitens pulchra superque Araris,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s246">
+              <orig><lb/>Jndicat à leni non lenia corda domari,</orig>
+              <reg resp="#relecture-claude">Indicat a leni non lenia corda domari,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s247">
+              <orig><lb/>Et plus poſſe feris viribus obſequium.</orig>
+              <reg>Et plus posse feris viribus obsequium.</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>E</fw>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/26"/>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s248">
+            <orig><lb/>NYMPHA DEL¬<lb/>PHINAS.</orig>
+            <reg>NYMPHA DELPHINAS.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10190429_p1-48_s249">
+            <orig><lb/>XVI.</orig>
+            <reg>XVI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s250">
+              <orig><lb/>Nomine quo dicam quæ argenti auríque fodinas</orig>
+              <reg>Nomine quo dicam quæ argenti aurique fodinas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s251">
+              <orig><lb/>Fert manu, &amp; Allobrogum eſt proxima limi¬<lb/>tibus?</orig>
+              <reg>Fert manu, et Allobrogum est proxima limitibus?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s252">
+              <orig><lb/>An quia ſedula mens mala mentis operta recludit,</orig>
+              <reg>An quia sedula mens mala mentis operta recludit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10190429_p1-48_s253">
+              <orig><lb/>Et ſuus obſcuris redditur arte nitor?</orig>
+              <reg>Et suus obscuris redditur arte nitor?</reg>
+            </seg>
+          </l>
+        </lg>
+        <figure/>
+        <fw type="quiremarks"><lb/>Singula</fw>
+        <gap reason="missing" unit="page"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/27"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/28"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00029/full/full/0/default.jpg" n="29" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/29"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00030/full/full/0/default.jpg" n="30" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/30"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00031/full/full/0/default.jpg" n="31" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/31"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00032/full/full/0/default.jpg" n="32" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/32"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00033/full/full/0/default.jpg" n="33" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/33"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00034/full/full/0/default.jpg" n="34" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/34"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00035/full/full/0/default.jpg" n="35" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/35"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00036/full/full/0/default.jpg" n="36" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/36"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00037/full/full/0/default.jpg" n="37" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/37"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00038/full/full/0/default.jpg" n="38" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/38"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00039/full/full/0/default.jpg" n="39" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/39"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00040/full/full/0/default.jpg" n="40" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/40"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00041/full/full/0/default.jpg" n="41" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/41"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00042/full/full/0/default.jpg" n="42" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/42"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00043/full/full/0/default.jpg" n="43" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/43"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00044/full/full/0/default.jpg" n="44" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/44"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00045/full/full/0/default.jpg" n="45" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/45"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00046/full/full/0/default.jpg" n="46" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/46"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00047/full/full/0/default.jpg" n="47" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/47"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10190429_00048/full/full/0/default.jpg" n="48" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10190429/canvas/48"/>
+      </div>
+    </body>
+  </text>
+</TEI>
