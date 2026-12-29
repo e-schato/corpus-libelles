@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Memoires semez par quelques politics aux estats qui se tiennent en la ville de Bloys</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="26">26 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-9347</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Memoires semez par quelques politics aux estats qui se tiennent en la ville de Bloys</title>
+          <date when="1588">1588</date>
+          <idno type="USTC">9347</idno>
+          <idno type="OCLC">367001669</idno>
+          <ref target="https://www.ustc.ac.uk/editions/9347">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">memoiressemezpar00pari</idno>
+                <idno type="ARK">ark:/13960/t3gx4zd6n</idno>
+                <ref target="https://archive.org/details/memoiressemezpar00pari">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/memoiressemezpar00pari/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79565j">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-9347</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$2/canvas"/>
+        <note type="handwritten"><lb/>Eſt. Gisnle</note>
+        <note type="handwritten"><lb/>1588</note>
+        <note type="handwritten"><lb/>25</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="memoiressemezpar00pari_s1">
+              <orig><lb/>MEMOIRES</orig>
+              <reg cert="high">MÉMOIRES</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s2">
+              <orig><lb/>SEMEZ PAR QVEL¬<lb/>QVES POLITICS AVX</orig>
+              <reg resp="#relecture-claude">SEMÉS PAR QUELQUES POLITICS AUX</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s3">
+              <orig><lb/>Eſtats, qui ſe tiennent, en</orig>
+              <reg cert="high">États, qui se tiennent, en</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s4">
+              <orig><lb/>la ville de Bloys,</orig>
+              <reg resp="#relecture-claude">la ville de Blois,</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s5">
+              <orig><lb/>AVEC LA RESPONSE</orig>
+              <reg resp="#relecture-claude">AVEC LA RÉPONSE</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s6">
+              <orig><lb/>Catholique à iceux.</orig>
+              <reg resp="#relecture-claude">Catholique à iceux.</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s7">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="memoiressemezpar00pari_s8">
+              <orig><lb/>M. D. LXXXVIII.</orig>
+              <reg cert="low">M. D. LXXXVIII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>L+N<lb/>1333</note>
+        <note type="handwritten"><lb/>Nou^bre</note>
+        <note type="handwritten"><lb/>22 pp.<lb/>coll<lb/>m d</note>
+        <note type="handwritten"><lb/>RB</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$4/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="memoiressemezpar00pari_s9">
+            <orig><lb/>AVX LECTEVRS CA¬<lb/>THOLIQVES,<lb/>Salut &amp; bon zele en la ſaincte<lb/>Religion Catholique.</orig>
+            <reg resp="#relecture-claude">AUX LECTEURS CATHOLIQUES, Salut et bon zèle en la sainte Religion Catholique.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="memoiressemezpar00pari_s10"><orig><lb/><hi rend="drop-capital">M</hi>ESSIEVRS, les hiſtoires<lb/>teſmoignent que les Empe¬<lb/>reurs, &amp; Rois Chreſtiens,<lb/>cõme Conſtantin le grand,<lb/>Theodoſe, Marciã, Char¬<lb/>lemaigne, Philippes Auguſte: &amp; ſaint<lb/>Loys &amp; autres,</orig><reg resp="#relecture-claude">MESSIEURS, les histoires témoignent que les Empereurs, et Rois Chrétiens, comme Constantin le grand, Théodose, Marcien, Charlemagne, Philippe Auguste: et saint Louis et autres,</reg></seg> <seg xml:id="memoiressemezpar00pari_s11"><orig>deſquels les noms viuent<lb/>en l'immortalité voulãs eſtablir ou main¬<lb/>tenir leurs Empires &amp; Royaumes, ſe<lb/>ſont principalement employez à l'vnion<lb/>d'vne ſeule &amp; Catholique Religion,</orig><reg cert="low">desquels les noms vivent en l'immortalité voulant établir ou maintenir leurs Empires et Royaumes, se sont principalement employés à l'union d'une seule et Catholique Religion,</reg></seg> <seg xml:id="memoiressemezpar00pari_s12"><orig>en¬<lb/>tre leurs ſubiects, &amp; extirpation des ſciſ¬<lb/>mes &amp; Hereſies.</orig><reg resp="#relecture-claude">entre leurs sujets, et extirpation des schismes et Hérésies.</reg></seg> <seg xml:id="memoiressemezpar00pari_s13"><orig>Car outre l'authorité de<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$5/canvas"/><milestone unit="page" n="4"/><lb/>l'Eſcriture ſaincte, laquelle toutesfois eſt<lb/>la ſeure touche de verité, les Philoſophes ſe<lb/>rencontrent en ceſte maxime, que le tres-<lb/>ferme lien de la ſocieté publique eſt la Re¬<lb/>ligion,</orig><reg resp="#relecture-claude">Car outre l'autorité de l'Écriture sainte, laquelle toutefois est la sûre touche de vérité, les Philosophes se rencontrent en cette maxime, que le très ferme lien de la société publique est la Religion,</reg></seg> <seg xml:id="memoiressemezpar00pari_s14"><orig>laquelle nous vnit à Dieu, &amp; nous<lb/>conioinct d'vne eſtroitte alliance: tellemẽt<lb/>que pluſtoſt nous viurions ſans Roys, ſans<lb/>loix, &amp; ſans villes, que ſans religion: de<lb/>laquelle la cognoiſſance nous eſt infuſe du<lb/>ciel,</orig><reg cert="high">laquelle nous unit à Dieu, et nous conjoint d'une étroite alliance: tellement que plutôt nous vivrions sans Rois, sans lois, et sans villes, que sans religion: de laquelle la connaissance nous est infuse du ciel,</reg></seg> <seg xml:id="memoiressemezpar00pari_s15"><orig>dés que le pouuons regarder.</orig><reg cert="low">dès que le pouvons regarder.</reg></seg> <seg xml:id="memoiressemezpar00pari_s16"><orig>Et (cõ¬<lb/>me dit Sidonius Apollinaris) la fin &amp; ter¬<lb/>me de la Religion ſera la fin de l'homme.</orig><reg cert="high">Et (comme dit Sidonius Apollinaris) la fin et terme de la Religion sera la fin de l'homme.</reg></seg><seg xml:id="memoiressemezpar00pari_s17"><orig><lb/>Mais comment ſe peut maintenir ceſte al¬<lb/>liance, procedant de la Religion entre les<lb/>hommes, s'ils ſont diuiſez en contraires<lb/>&amp; repugnantes opinions d'icelle?</orig><reg cert="high">Mais comment se peut maintenir cette alliance, procédant de la Religion entre les hommes, s'ils sont divisés en contraires et répugnantes opinions d'icelle?</reg></seg> <seg xml:id="memoiressemezpar00pari_s18"><orig>Aux<lb/>choſes Politiques, &amp; meſmes aux pri¬<lb/>uees, la diuerſité des volõtez &amp; opinions,<lb/>n'apporte que deſordre &amp; confuſion: elle<lb/>eſt d'autant plus à craindre en la Reli¬<lb/>gion, qu'elle cõcerne l'eſtat, qui eſt appuyé<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$6/canvas"/><milestone unit="page" n="5"/><lb/>ſur icelle, &amp; ſans elle ne peut ſubſiſter.</orig><reg resp="#relecture-claude">Aux choses Politiques, et mêmes aux privées, la diversité des volontés et opinions, n'apporte que désordre et confusion: elle est d'autant plus à craindre en la Religion, qu'elle concerne l'état, qui est appuyé sur icelle, et sans elle ne peut subsister.</reg></seg> <seg xml:id="memoiressemezpar00pari_s19"><orig>Il<lb/>eſt donc tres-neceſſaire que tous les Chre¬<lb/>ſtiens, ſelon le commandement de Ieſus-<lb/>Chriſt, &amp; admonition des Apoſtres s'ac¬<lb/>cordent vnaniment en vne ſeule Reli¬<lb/>gion,</orig><reg resp="#relecture-claude">Il est donc très nécessaire que tous les Chrétiens, selon le commandement de Jésus-Christ, et admonition des Apôtres s'accordent unanimement en une seule Religion,</reg></seg> <seg xml:id="memoiressemezpar00pari_s20"><orig>afin qu'ils viuent en concorde, &amp;<lb/>recognoiſſans vn ſeul Dieu, embraſſans<lb/>vne ſeule Foy &amp; verité, ils ayent vne<lb/>ſeule &amp; meſme eſperance de la beatitude<lb/>eternelle.</orig><reg cert="high">afin qu'ils vivent en concorde, et reconnaissant un seul Dieu, embrassant une seule Foi et vérité, ils aient une seule et même espérance de la béatitude éternelle.</reg></seg> <seg xml:id="memoiressemezpar00pari_s21"><orig>Les Sciſmes &amp; Hereſies trou¬<lb/>blans ceſte vnion, ameinent vn meſpris<lb/>du vray culte &amp; ſeruice de Dieu, diui¬<lb/>ſion en l'eſtat public &amp; deſobeyſſance en¬<lb/>uers les Rois &amp; Magiſtrats: la France<lb/>en a trop d'exemples.</orig><reg resp="#relecture-claude">Les Schismes et Hérésies troublant cette union, amènent un mépris du vrai culte et service de Dieu, division en l'état public et désobéissance envers les Rois et Magistrats: la France en a trop d'exemples.</reg></seg> <seg xml:id="memoiressemezpar00pari_s22"><orig>C'eſt pourquoy no¬<lb/>ſtre Roy qui eſt vn Prince autant Reli¬<lb/>gieux, ſage &amp; vertueux, que les plus<lb/>grands &amp; excellens qui ayent iamais re¬<lb/>gné en France,</orig><reg cert="high">C'est pourquoi notre Roi qui est un Prince autant Religieux, sage et vertueux, que les plus grands et excellents qui aient jamais régné en France,</reg></seg> <seg xml:id="memoiressemezpar00pari_s23"><orig>à l'imitation de ſes prede¬<lb/>ceſſeurs, conſiderant le meilleur &amp; plus<lb/>ſeur remede pour deliurer ſon Royaume<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$7/canvas"/><milestone unit="page" n="6"/><lb/>des troubles &amp; calamitez où-il eſt plon¬<lb/>gé,</orig><reg cert="high">à l'imitation de ses prédécesseurs, considérant le meilleur et plus sûr remède pour délivrer son Royaume des troubles et calamités où-il est plongé,</reg></seg> <seg xml:id="memoiressemezpar00pari_s24"><orig>eſtre ceſte vnion, a voulu par vn tres-<lb/>ſaint &amp; ſalutaire Edict la restablir, &amp;<lb/>confirmer par ſon ſerment, &amp; de ſes ſub¬<lb/>iects.</orig><reg resp="#relecture-claude">être cette union, a voulu par un très saint et salutaire Édit la rétablir, et confirmer par son serment, et de ses sujets.</reg></seg> <seg xml:id="memoiressemezpar00pari_s25"><orig>Mais comme n'y a choſe ſi ſaincte<lb/>&amp; ſacrée, que les calumniateurs ſubtils ar¬<lb/>tiſans de menſonges, n'y donnent ſouuent<lb/>des atteintes, ſe ſont trouuez aucuns faux<lb/>Politics en ceſte aſſemblee des eſtats,</orig><reg resp="#relecture-claude">Mais comme n'y a chose si sainte et sacrée, que les calomniateurs subtils artisans de mensonges, n'y donnent souvent des atteintes, se sont trouvés aucuns faux Politics en cette assemblée des états,</reg></seg> <seg xml:id="memoiressemezpar00pari_s26"><orig>leſ¬<lb/>quels par diſcours fardez &amp; diuers arti¬<lb/>fices ont voulu perſuader l'abolition d'vn<lb/>tel Edict, qui eſt la loy fundamentalle de<lb/>ce Royaume, &amp; empeſcher que les Eſtats<lb/>n'en demandaſſent la confirmation au<lb/>Roy: auſquels a eſté beſoing de reſpondre<lb/>tant pour aſſeurer les eſprits inconſtans<lb/>&amp; variables,</orig><reg cert="low">lesquels par discours fardés et divers artifices ont voulu persuader l'abolition d'un tel Édit, qui est la loi fondamentale de ce Royaume, et empêcher que les États n'en demandassent la confirmation au Roi: auxquels a été besoin de répondre tant pour assurer les esprits inconstants et variables,</reg></seg> <seg xml:id="memoiressemezpar00pari_s27"><orig>&amp; arrester les chatouil¬<lb/>leux, que pour découurir le maſque de ces<lb/>pippeurs, qui ſouz le tiltre de Politics<lb/>veulent renuerſer toute police.</orig><reg resp="#relecture-claude">et arrêter les chatouilleux, que pour découvrir le masque de ces pipeurs, qui sous le titre de Politics veulent renverser toute police.</reg></seg> <seg xml:id="memoiressemezpar00pari_s28"><orig>Ie vous<lb/>preſente donc ce diſcours, duquel ie ne<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$8/canvas"/><milestone unit="page" n="7"/><lb/>cognois l'autheur, mais il m'a ſemblé digne<lb/>d'estre leu, &amp; veu de tous bons Catholi¬<lb/>ques, &amp; i'adiouſteray de vrays Politics,</orig><reg cert="low">Je vous présente donc ce discours, duquel je ne connais l'auteur, mais il m'a semblé digne d'être lu, et vu de tous bons Catholiques, et j'ajouterai de vrais Politics,</reg></seg><seg xml:id="memoiressemezpar00pari_s29"><orig><lb/>qui ne ſeparent la Religion de l'Estat,<lb/>ains eſtiment icelle eſtre en la Republique,<lb/>&amp; la Republique en elle, comme diſoit vn<lb/>ancien Docteur.</orig><reg cert="low">qui ne séparent la Religion de l'État, ains estiment icelle être en la République, et la République en elle, comme disait un ancien Docteur.</reg></seg> <seg xml:id="memoiressemezpar00pari_s30"><orig>Ceſte vnion apporte v¬<lb/>ne tranquillité à l'Egliſe, &amp; aſſeuré repos<lb/>au Royaume, autrement que n'ont fait les<lb/>ignominieuſes pacifications faictes auec<lb/>les Heretiques,</orig><reg cert="low">Cette union apporte une tranquillité à l'Église, et assuré repos au Royaume, autrement que n'ont fait les ignominieuses pacifications faites avec les Hérétiques,</reg></seg> <seg xml:id="memoiressemezpar00pari_s31"><orig>qui ont esté cauſe d'aug¬<lb/>menter l'impieté, &amp; conſequemment les<lb/>troubles, diuiſions &amp; guerres Ciuiles, qui<lb/>ſont les effects des Hereſies.<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$9/canvas"/><milestone unit="page" n="8"/></orig><reg cert="high">qui ont été cause d'augmenter l'impiété, et conséquemment les troubles, divisions et guerres Civiles, qui sont les effets des Hérésies.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="memoiressemezpar00pari_s32">
+            <orig><lb/>MEMOIRES SEMEZ<lb/>PAR QVELQVES POLITICS<lb/>aux Eſtats, qui ſe tiennent en la ville<lb/>de Blois,<lb/>AVEC LA RESPONCE<lb/>Catholique à iceux.</orig>
+            <reg resp="#relecture-claude">MÉMOIRES SEMÉS PAR QUELQUES POLITICS aux États, qui se tiennent en la ville de Blois, AVEC LA RÉPONSE Catholique à iceux.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="memoiressemezpar00pari_s33"><orig><lb/><hi rend="drop-capital">L</hi>A ſocieté humaine n'a<lb/>point de liaiſon plus aſ¬<lb/>ſeuree, qu'en la verité<lb/>des promeſſes: &amp; tou¬<lb/>tesfois puis que les promeſſes ne ſe<lb/>font, que pour aſſocier les hommes<lb/>en vn ſeul conſentement de volonté,<lb/>ſoit en l'affaire particuliere, ou en la<lb/>choſe publique.</orig><reg cert="high">LA société humaine n'a point de liaison plus assurée, qu'en la vérité des promesses: et toutefois puisque les promesses ne se font, que pour associer les hommes en un seul consentement de volonté, soit en l'affaire particulière, ou en la chose publique.</reg></seg> <seg xml:id="memoiressemezpar00pari_s34"><orig>Il faut rapporter<lb/>toutes choſes à leur but, &amp; orner l'ef¬<fw type="quiremarks"><lb/>fect</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$10/canvas"/><milestone unit="page" n="9"/><lb/>fect des promeſſes au dedans du bien<lb/>&amp; de l'auantage du public.</orig><reg cert="high">Il faut rapporter toutes choses à leur but, et orner l'effet des promesses au dedans du bien et de l'avantage du public.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s35"><orig><lb/>Il eſtoit vtil és annees paſſees, pour<lb/>euiter la diuiſion des Catholiques, de<lb/>faire la guerre aux Heretiques: main¬<lb/>tenant pour euiter la diminution de<lb/>ceſt Eſtat,</orig><reg cert="low">Il était utile ès années passées, pour éviter la division des Catholiques, de faire la guerre aux Hérétiques: maintenant pour éviter la diminution de cet État,</reg></seg> <seg xml:id="memoiressemezpar00pari_s36"><orig>&amp; par conſequent des Ca¬<lb/>tholiques, il eſt vtil de s'vnir auec les<lb/>Heretiques, puis qu'autrement, &amp; à<lb/>faute de ce faire, l'on prend occaſion<lb/>de nos diuiſions pour enuahyr ceſt<lb/>Eſtat,</orig><reg resp="#relecture-claude">et par conséquent des Catholiques, il est utile de s'unir avec les Hérétiques, puisqu'autrement, et à faute de ce faire, l'on prend occasion de nos divisions pour envahir cet État,</reg></seg> <seg xml:id="memoiressemezpar00pari_s37"><orig>&amp; noſtre Patrie, comme a fait<lb/>ces iours derniers le Duc de Sauoye.</orig><reg cert="high">et notre Patrie, comme a fait ces jours derniers le Duc de Savoie.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s38"><orig><lb/>Auſſi bien voyons nous par expe¬<lb/>rience, que nous n'auons rien profi¬<lb/>té par les termes contre l'Hereſie, &amp;<lb/>que ceſt vne maladie d'eſprit, qu'il<lb/>faut pluſtoſt guerir par bon regime,<lb/>qu'irriter par forte medecine.</orig><reg resp="#relecture-claude">Aussi bien voyons nous par expérience, que nous n'avons rien profité par les termes contre l'Hérésie, et que c'est une maladie d'esprit, qu'il faut plutôt guérir par bon régime, qu'irriter par forte médecine.</reg></seg> <seg xml:id="memoiressemezpar00pari_s39"><orig>Et puis<lb/>c'eſt vn grãd ennuy, nous veoir ſeuls<lb/>de nos voiſins perpetuellement à la<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$11/canvas"/><milestone unit="page" n="10"/><lb/>guerre, pendant que non ſeulement<lb/>ils ſe rient de nous: mais encores ils<lb/>triomphent de nos deſpouilles.</orig><reg cert="low">Et puis c'est un grand ennui, nous voir seuls de nos voisins perpétuellement à la guerre, pendant que non seulement ils se rient de nous: mais encore ils triomphent de nos dépouilles.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s40"><orig><lb/>Il ſeroit temps à noſtre tour de<lb/>iouyr tous enſemble d'vne bonne<lb/>paix, &amp; renuerſer ſur les bras de nos<lb/>vrays ennemis, qui ſont des Eſpa¬<lb/>gnols, tant de gardes, de rondes, de<lb/>patrouilles, de veilles, de bruits, de<lb/>tambours, &amp; de harquebuzades, qui<lb/>nous fatiguent en France, depuis<lb/>vingt-cinq ans.</orig><reg resp="#relecture-claude">Il serait temps à notre tour de jouir tous ensemble d'une bonne paix, et renverser sur les bras de nos vrais ennemis, qui sont des Espagnols, tant de gardes, de rondes, de patrouilles, de veilles, de bruits, de tambours, et d'arquebusades, qui nous fatiguent en France, depuis vingt-cinq ans.</reg></seg> <seg xml:id="memoiressemezpar00pari_s41"><orig>Ou pour le moins<lb/>bannir tout cela du cœur du Roy¬<lb/>aume, qui ne s'en oye plus parler<lb/>qu'à la frontiere, où les ieunes gens<lb/>de bonne volonté yrõt chercher de<lb/>l'honneur, pendant que le cœur du<lb/>Royaume ſera en plein repos.</orig><reg resp="#relecture-claude">Ou pour le moins bannir tout cela du cœur du Royaume, qui ne s'en oie plus parler qu'à la frontière, où les jeunes gens de bonne volonté iront chercher de l'honneur, pendant que le cœur du Royaume sera en plein repos.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s42"><orig><lb/>Il n'eſt pas vray François, qui n'eſt<lb/>plus ennemy de l'eſtranger, que de<lb/>ſon Compatriot, &amp; qui n'a plus à<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$12/canvas"/><milestone unit="page" n="11"/><lb/>cœur de deffendre le Piémont con¬<lb/>tre l'Eſpagnol, que d'aſſaillir vn pau¬<lb/>ure François.</orig><reg resp="#relecture-claude">Il n'est pas vrai Français, qui n'est plus ennemi de l'étranger, que de son Compatriote, et qui n'a plus à cœur de défendre le Piémont contre l'Espagnol, que d'assaillir un pauvre Français.</reg></seg> <seg xml:id="memoiressemezpar00pari_s43"><orig>Ioint que le Roy doit<lb/>deſirer plus la guerre contre l'eſtran¬<lb/>ger, qu'en ſon pays.</orig><reg cert="high">Joint que le Roi doit désirer plus la guerre contre l'étranger, qu'en son pays.</reg></seg> <seg xml:id="memoiressemezpar00pari_s44"><orig>Et ſa volonté ſeu¬<lb/>le ſans autre raiſon, nous deuroit<lb/>perſuader à luy complaire.</orig><reg cert="high">Et sa volonté seule sans autre raison, nous devrait persuader à lui complaire.</reg></seg></p>
+        <p>
+          <seg xml:id="memoiressemezpar00pari_s45">
+            <orig><lb/>Ce ſont les raiſons que propoſent<lb/>ceux, qui ne veulẽt pas beaucoup de<lb/>mal aux Heretiques.</orig>
+            <reg cert="low">Ce sont les raisons que proposent ceux, qui ne veulent pas beaucoup de mal aux Hérétiques.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="memoiressemezpar00pari_s46"><orig><lb/>Mais toy quiconque ſoit, qui por¬<lb/>tes ce tiltre de Gẽtil-homme, qui fais<lb/>profeſſion de foy, d'honneur &amp; de<lb/>vertu, qui te dis heritier du cœur ge¬<lb/>nereux de tes anceſtres,</orig><reg cert="high">Mais toi quiconque soit, qui portes ce titre de Gentilhomme, qui fais profession de foi, d'honneur et de vertu, qui te dis héritier du cœur généreux de tes ancêtres,</reg></seg> <seg xml:id="memoiressemezpar00pari_s47"><orig>qui vas re¬<lb/>cherchãt dedans les voultes des vieux<lb/>Temples, &amp; ſur le portail de tes mai¬<lb/>ſons les quartiers, de tes alliances &amp;<lb/>de tes vieux eſcus, ſignalez &amp; blaſon¬<lb/>nez de diuerſes marques d'honneur,</orig><reg resp="#relecture-claude">qui vas recherchant dedans les voûtes des vieux Temples, et sur le portail de tes maisons les quartiers, de tes alliances et de tes vieux écus, signalés et blasonnés de diverses marques d'honneur,</reg></seg><seg xml:id="memoiressemezpar00pari_s48"><orig><lb/>pour les ſeruices, proüeſſes, &amp; fait<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$13/canvas"/><milestone unit="page" n="12"/><lb/>d'armes, en l'aduancement de la foy<lb/>Chreſtienne:</orig><reg cert="high">pour les services, prouesses, et fait d'armes, en l'avancement de la foi Chrétienne:</reg></seg> <seg xml:id="memoiressemezpar00pari_s49"><orig>Toy qui portes les ſuf¬<lb/>frages de tant de gens de biẽ qui t'õt<lb/>deputé:</orig><reg cert="low">Toi qui portes les suffrages de tant de gens de bien qui t'ont député:</reg></seg> <seg xml:id="memoiressemezpar00pari_s50"><orig>Toy qui te coupperois cent<lb/>fois la gorge pluſtoſt, que d'eſtre ad¬<lb/>uoué vn menteur, &amp; vn pariure:</orig><reg cert="low">Toi qui te couperais cent fois la gorge plutôt, que d'être avoué un menteur, et un parjure:</reg></seg><seg xml:id="memoiressemezpar00pari_s51"><orig><lb/>Toy qui tiẽdrois à iniure &amp; outrage<lb/>que lon t'appellaſt Atheiſte:</orig><reg resp="#relecture-claude">Toi qui tiendrais à injure et outrage que l'on t'appelât Athéiste:</reg></seg> <seg xml:id="memoiressemezpar00pari_s52"><orig>Toy qui<lb/>te vantes de ne ceder à perſonne en<lb/>parole de religion, voudrois tu voir,<lb/>cõbiẽ d'infamie, de honte, &amp; de blaſ¬<lb/>me tu te pourchaſſes, ſi tu dis ſi tu<lb/>crois, ſi tu conſens à toutes les perſua<lb break="no"/>ſions couchees cy deſſus.</orig><reg resp="#relecture-claude">Toi qui te vantes de ne céder à personne en parole de religion, voudrais tu voir, combien d'infamie, de honte, et de blâme tu te pourchasses, si tu dis si tu crois, si tu consens à toutes les persuasions couchées ci-dessus.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s53"><orig><lb/>Songe premierement ſi tu veux<lb/>demeurer en la ſocieté des Chreſtiẽs:<lb/>tu n'as autre liaiſon, que ton premier<lb/>ſermẽt &amp; qui t'oblige le plus: lequel<lb/>ſi tu violes vne fois, tu fais ce que di¬<lb/>ſoient les Peres auec horreur: car tu<lb/>renonces au creſme &amp; au bapteſme.</orig><reg resp="#relecture-claude">Songe premièrement si tu veux demeurer en la société des Chrétiens: tu n'as autre liaison, que ton premier serment et qui t'oblige le plus: lequel si tu violes une fois, tu fais ce que disaient les Pères avec horreur: car tu renonces au chrême et au baptême.</reg></seg><seg xml:id="memoiressemezpar00pari_s54"><orig><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$14/canvas"/><milestone unit="page" n="13"/><lb/>Tu as promis de ſeruir à Dieu de<lb/>tout ton cœur, de toute ton Ame,<lb/>plus qu'a ton Pere, plus qu'à tous les<lb/>Anges &amp; qu'a toutes les puiſſances<lb/>du Ciel,</orig><reg cert="low">Tu as promis de servir à Dieu de tout ton cœur, de toute ton Âme, plus qu'à ton Père, plus qu'à tous les Anges et qu'à toutes les puissances du Ciel,</reg></seg> <seg xml:id="memoiressemezpar00pari_s55"><orig>nõ, que de la terre: tu l'as pro<lb break="no"/>mis par vn ſerment ſolennel ſerment<lb/>perpetuel, ſerment ſacré, ſainct ſer¬<lb/>ment, auquel tu dois rapporter tous<lb/>les autres,</orig><reg resp="#relecture-claude">non, que de la terre: tu l'as promis par un serment solennel serment perpétuel, serment sacré, saint serment, auquel tu dois rapporter tous les autres,</reg></seg> <seg xml:id="memoiressemezpar00pari_s56"><orig>que tu feras iamais en<lb/>ta vie.</orig><reg cert="high">que tu feras jamais en ta vie.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s57"><orig><lb/>Cela eſtãt, as tu biẽ le cœur d'ouyr<lb/>dire, qu'il te ſoit loiſible qu'il te ſoit<lb/>vtil, qu'il te ſoit ſupportable de t'ac¬<lb/>corder auec les heretiques, toy qui te<lb/>dis ſi bon François, que tu en es en¬<lb/>nemy des Eſpagnols, te diras tu ſi<lb/>mauuais Chreſtiẽ que tu n'es pas en¬<lb/>nemy d'vn heretique?</orig><reg resp="#relecture-claude">Cela étant, as tu bien le cœur d'ouïr dire, qu'il te soit loisible qu'il te soit utile, qu'il te soit supportable de t'accorder avec les hérétiques, toi qui te dis si bon Français, que tu en es ennemi des Espagnols, te diras tu si mauvais Chrétien que tu n'es pas ennemi d'un hérétique?</reg></seg> <seg xml:id="memoiressemezpar00pari_s58"><orig>Tu penſes que<lb/>l'vn eſt ennemy de tõ Roy, &amp; tu ſçais<lb/>que l'autre eſt ennemy de ton Dieu,<lb/>l'on te louë d'eſtre bõ François, mais<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$15/canvas"/><milestone unit="page" n="14"/><lb/>que tu ſupporteras d'eſtre mauuais<lb/>Chreſtien.</orig><reg cert="high">Tu penses que l'un est ennemi de ton Roi, et tu sais que l'autre est ennemi de ton Dieu, l'on te loue d'être bon Français, mais que tu supporteras d'être mauvais Chrétien.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s59"><orig><lb/>Penſes tu que ſoiẽt choſes incom¬<lb/>patibles d'eſtre François &amp; Chreſtien<lb/>enſemble, d'aymer ton Roy &amp; ton<lb/>Dieu, de deffendre ton pays &amp; ta re¬<lb/>ligion, faire la guerre au Duc de Sa¬<lb/>uoye, &amp; faire la guerre aux hereti¬<lb/>ques.</orig><reg resp="#relecture-claude">Penses tu que soient choses incompatibles d'être Français et Chrétien ensemble, d'aimer ton Roi et ton Dieu, de défendre ton pays et ta religion, faire la guerre au Duc de Savoie, et faire la guerre aux hérétiques.</reg></seg> <seg xml:id="memoiressemezpar00pari_s60"><orig>Ton Pere &amp; ton Oncle ſe ſont<lb/>trouuez contre l'Eſpagnol, l'Italien,<lb/>les Suiſſes en Piedmont, cõtre le Fla¬<lb/>mend l'Angloys, l'Allemẽd en Flan¬<lb/>dres.</orig><reg cert="low">Ton Père et ton Oncle se sont trouvés contre l'Espagnol, l'Italien, les Suisses en Piémont, contre le Flamand l'Anglais, l'Allemand en Flandres.</reg></seg> <seg xml:id="memoiressemezpar00pari_s61"><orig>As tu moins de cœur pour ſer¬<lb/>uir ton Roy que n'auoient tes peres<lb/>en ſeruant le feu Roy François con¬<lb/>tre l'Empereur des Allemagnes, Roy<lb/>d'Eſpagne d'Angleterre &amp; de Hon¬<lb/>grie qui d'accord l'ont aſſailly à leur<lb/>confuſion?</orig><reg resp="#relecture-claude">As tu moins de cœur pour servir ton Roi que n'avaient tes pères en servant le feu Roi François contre l'Empereur des Allemagnes, Roi d'Espagne d'Angleterre et de Hongrie qui d'accord l'ont assailli à leur confusion?</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s62"><orig><lb/>Te mocques tu, quãd tu dis qu'il<lb/>faut faire la paix auec les heretiques,<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$16/canvas"/><milestone unit="page" n="15"/><lb/>parce que tu as affaire à vn petit Duc<lb/>de Sauoye.</orig><reg resp="#relecture-claude">Te moques tu, quand tu dis qu'il faut faire la paix avec les hérétiques, parce que tu as affaire à un petit Duc de Savoie.</reg></seg> <seg xml:id="memoiressemezpar00pari_s63"><orig>Mauuais Chirurgien ſi<lb/>tu le fais, qui laiſſes mõter la gangre¬<lb/>ne à vn bras pour penſer vn cyrõ, qui<lb/>eſt venu à l'autre, oſte le cyron tu fais<lb/>bien, mais ne laiſſe pas monter la<lb/>gangrene ny la peſte, qui porte ſa<lb/>contagion aupres de tes enfans.</orig><reg resp="#relecture-claude">Mauvais Chirurgien si tu le fais, qui laisses monter la gangrène à un bras pour panser un ciron, qui est venu à l'autre, ôte le ciron tu fais bien, mais ne laisse pas monter la gangrène ni la peste, qui porte sa contagion auprès de tes enfants.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s64"><orig><lb/>Si auſſi bien que les Romains tu<lb/>te vantes eſtre deſcẽdu des Troyens,<lb/>cederas tu à leur vertu, toy diſie, qui<lb/>à borné tes conqueſtes à leur Capi¬<lb/>tole,</orig><reg resp="#relecture-claude">Si aussi bien que les Romains tu te vantes être descendu des Troyens, céderas tu à leur vertu, toi dis-je, qui as borné tes conquêtes à leur Capitole,</reg></seg> <seg xml:id="memoiressemezpar00pari_s65"><orig>ils perdirent contre Hannibal<lb/>tout leur Empire pluſtoſt, que la<lb/>moindre flammeche de leur coura¬<lb/>ge vendans &amp; achetans plus que ia¬<lb/>mais leurs heritages,</orig><reg resp="#relecture-claude">ils perdirent contre Hannibal tout leur Empire plutôt, que la moindre flammèche de leur courage vendant et achetant plus que jamais leurs héritages,</reg></seg> <seg xml:id="memoiressemezpar00pari_s66"><orig>encores qu'ils<lb/>fuſſent en la poſſeſſiõ de leurs enne¬<lb/>mys, ils refuſerent la paix à ce Roy<lb/>d'Albanie, qui la leur demandoit a¬<lb/>pres qu'il leur euſt gaigné trois ba¬<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$17/canvas"/><milestone unit="page" n="16"/><lb/>tailles: &amp; toy qui n'as perdu qu'vne<lb/>ville ſerois tu ſi failly de cœur,</orig><reg cert="high">encore qu'ils fussent en la possession de leurs ennemis, ils refusèrent la paix à ce Roi d'Albanie, qui la leur demandait après qu'il leur eût gagné trois batailles: et toi qui n'as perdu qu'une ville serais tu si failli de cœur,</reg></seg> <seg xml:id="memoiressemezpar00pari_s67"><orig>que de<lb/>perdre courage, ſi ce n'eſt aneãtiſſant<lb/>ta foy &amp; ta religion &amp; ſouffrant la<lb/>poiſon de l'hereſie, ſi l'Eſpagnol ne<lb/>ſ'en meſle tu auras bien toſt faict,</orig><reg cert="high">que de perdre courage, si ce n'est anéantissant ta foi et ta religion et souffrant la poison de l'hérésie, si l'Espagnol ne s'en mêle tu auras bientôt fait,</reg></seg> <seg xml:id="memoiressemezpar00pari_s68"><orig>ſ'il<lb/>ſ'en meſle, la iuſtice &amp; le bõ heur par<lb/>conſequẽt ſera de ton coſté, puiſqu'il<lb/>te veut troubler iniuſtemẽt, lors que<lb/>tu fais iuſtement la guerre aux here¬<lb/>tiques.</orig><reg resp="#relecture-claude">s'il s'en mêle, la justice et le bonheur par conséquent sera de ton côté, puisqu'il te veut troubler injustement, lorsque tu fais justement la guerre aux hérétiques.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s69"><orig><lb/>Mais commẽt feras tu ſi tu t'em¬<lb/>bourbes auec les heretiques? les laiſ¬<lb/>ſeras tu au logis, ou ſi tu les meneras<lb/>auec toy? ſi tu les laiſſes au logis, tien¬<lb/>dras tu tes villes aſſeurees, quãd apres<lb/>leur profeſſion de foy tu n'oys parler<lb/>maintenãt que de leurs nouuelles en¬<lb/>treprinſes?</orig><reg resp="#relecture-claude">Mais comment feras tu si tu t'embourbes avec les hérétiques? les laisseras tu au logis, ou si tu les mèneras avec toi? si tu les laisses au logis, tiendras tu tes villes assurées, quand après leur profession de foi tu n'ois parler maintenant que de leurs nouvelles entreprises?</reg></seg> <seg xml:id="memoiressemezpar00pari_s70"><orig>Si tu les meines auec toy<lb/>quand ils ne te coupperont point la<lb/>gorge, au moins te porteront ils mal-<fw type="quiremarks"><lb/>heur</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$18/canvas"/><milestone unit="page" n="17"/><lb/>heur comme en Flãdre &amp; Portugal.</orig><reg resp="#relecture-claude">Si tu les mènes avec toi quand ils ne te couperont point la gorge, au moins te porteront ils malheur comme en Flandre et Portugal.</reg></seg></p>
+        <p>
+          <seg xml:id="memoiressemezpar00pari_s71">
+            <orig><lb/>Mais tu n'as pas ouy dire quelles<lb/>Alarmes ont donné reciproquemẽt<lb/>entre les Catholiques ces derniers<lb/>faux bruits qui ont couru, bien que<lb/>meſchans &amp; deteſtables, &amp; penſe tu<lb/>viure en plus de repos, ſoit qu'eux de<lb/>toy &amp; toy deux receuez pareils rap¬<lb/>ports de deffiances?</orig>
+            <reg resp="#relecture-claude">Mais tu n'as pas ouï dire quelles Alarmes ont donné réciproquement entre les Catholiques ces derniers faux bruits qui ont couru, bien que méchants et détestables, et pense tu vivre en plus de repos, soit qu'eux de toi et toi d'eux recevez pareils rapports de défiances?</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="memoiressemezpar00pari_s72"><orig><lb/>Tu te laiſſe dire que par la guerre<lb/>on ne gaigne rien contre les hereti¬<lb/>ques: pauure homme &amp; qu'y as tu<lb/>gaigné par la paix? pour ce que tu<lb/>n'as iamais faict la guerre qu'à demy,</orig><reg cert="high">Tu te laisse dire que par la guerre on ne gagne rien contre les hérétiques: pauvre homme et qu'y as tu gagné par la paix? pour ce que tu n'as jamais fait la guerre qu'à demi,</reg></seg><seg xml:id="memoiressemezpar00pari_s73"><orig><lb/>tu n'as pas eu la victoire entiere: &amp;<lb/>pour ce que as faict paix entiere &amp;<lb/>aduentureuſe pour eux, tu as eu touſ¬<lb/>iours la guerre à bon eſcient.</orig><reg cert="high">tu n'as pas eu la victoire entière: et pour ce que as fait paix entière et aventureuse pour eux, tu as eu toujours la guerre à bon escient.</reg></seg> <seg xml:id="memoiressemezpar00pari_s74"><orig>Six fois<lb/>as tu baſty ce que tu appelles paix, &amp;<lb/>autant de fois fruſtré de ton attente<lb/>tu t'es trouué en la guerre que tu veux<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$19/canvas"/><milestone unit="page" n="18"/><lb/>euiter.</orig><reg resp="#relecture-claude">Six fois as tu bâti ce que tu appelles paix, et autant de fois frustré de ton attente tu t'es trouvé en la guerre que tu veux éviter.</reg></seg> <seg xml:id="memoiressemezpar00pari_s75"><orig>De ſorte que l'experience en¬<lb/>ſeigne quelque choſe, c'eſt, que la<lb/>paix n'a peu eſtre en ce royaume en y<lb/>ſouffrant les heretiques.</orig><reg cert="low">De sorte que l'expérience enseigne quelque chose, c'est, que la paix n'a pu être en ce royaume en y souffrant les hérétiques.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s76"><orig><lb/>Ceſte paix dont tu parle mon ami<lb/>eſt vne ombre que tu veux embraſſer<lb/>au lieu du corps: &amp; cõme diſoit De¬<lb/>moſthenes, c'eſt vouloir iouyr de la<lb/>paix, comme vn prodigue qui veut<lb/>faire bonne chere de ce qu'il emprũ¬<lb/>te à intereſt &amp; ce pendant le fond ſ'en<lb/>va,</orig><reg resp="#relecture-claude">Cette paix dont tu parle mon ami est une ombre que tu veux embrasser au lieu du corps: et comme disait Démosthène, c'est vouloir jouir de la paix, comme un prodigue qui veut faire bonne chère de ce qu'il emprunte à intérêt et cependant le fond s'en va,</reg></seg> <seg xml:id="memoiressemezpar00pari_s77"><orig>de ſorte qu'il meurt de faim le re¬<lb/>ſte de ſa vie.</orig><reg cert="high">de sorte qu'il meurt de faim le reste de sa vie.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s78"><orig><lb/>Toy qui te battrois à la teſte de<lb/>la trouppe pluſtoſt que ceder l'hon¬<lb/>neur à vn autre de donner le premier<lb/>à vne breche, te laiſſerois tu gaigner la<lb/>main droite au tiers eſtat à la teſte de<lb/>la nobleſſe qui t'a eſleu?</orig><reg resp="#relecture-claude">Toi qui te battrais à la tête de la troupe plutôt que céder l'honneur à un autre de donner le premier à une brèche, te laisserais tu gagner la main droite au tiers état à la tête de la noblesse qui t'a élu?</reg></seg> <seg xml:id="memoiressemezpar00pari_s79"><orig>Permetrois<lb/>tu qu'il t'emportaſt la gloire &amp; le<lb/>merite d'auoir ſouſtenu la foy &amp; la<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$20/canvas"/><milestone unit="page" n="19"/><lb/>religion que tes peres ont conſerué?</orig><reg resp="#relecture-claude">Permettrais tu qu'il t'emportât la gloire et le mérite d'avoir soutenu la foi et la religion que tes pères ont conservé?</reg></seg><seg xml:id="memoiressemezpar00pari_s80"><orig><lb/>Que diſ-ie le tiers eſtat le ſouffrirois<lb/>tu de ton compagnon, ny de tõ ſupe¬<lb/>rieur Eccleſiaſtique?</orig><reg resp="#relecture-claude">Que dis-je le tiers état le souffrirais tu de ton compagnon, ni de ton supérieur Ecclésiastique?</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s81"><orig><lb/>Que tu es heureux en tes iours:<lb/>car ie puis appeller cela heur en no¬<lb/>ſtre mal-heur de pouuoir faire preu¬<lb/>ue de ta foy ſans paſſer outre mer, en<lb/>Egypte &amp; en Syrie.</orig><reg cert="high">Que tu es heureux en tes jours: car je puis appeler cela heur en notre malheur de pouvoir faire preuve de ta foi sans passer outre mer, en Égypte et en Syrie.</reg></seg> <seg xml:id="memoiressemezpar00pari_s82"><orig>Ce que tes peres<lb/>faiſoiẽt en deſpendant leur bien, tu le<lb/>peux faire en deffendant le tien, qui<lb/>eſt de ſeruir Dieu de ton eſpee cõtre<lb/>les heretiques infidelles.</orig><reg resp="#relecture-claude">Ce que tes pères faisaient en dépendant leur bien, tu le peux faire en défendant le tien, qui est de servir Dieu de ton épée contre les hérétiques infidèles.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s83"><orig><lb/>Soit que tu fuſſe deputé aux eſtats<lb/>derniers, &amp; ceux d'Orleãs, ou que tu<lb/>euſſes faict porter ta volonté par vn<lb/>autre deputé, tu es homme d'hõneur<lb/>tu n'es pas vne putain pour deſdire ce<lb/>que tu as conſenti publiquement,</orig><reg resp="#relecture-claude">Soit que tu fusses député aux états derniers, et ceux d'Orléans, ou que tu eusses fait porter ta volonté par un autre député, tu es homme d'honneur tu n'es pas une putain pour dédire ce que tu as consenti publiquement,</reg></seg> <seg xml:id="memoiressemezpar00pari_s84"><orig>&amp;<lb/>ce que tu as iuré nouuellement, &amp; ce<lb/>que tu dois, ſi tu n'es renegat du iour<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$21/canvas"/><milestone unit="page" n="20"/><lb/>de ton bapteſme.</orig><reg cert="high">et ce que tu as juré nouvellement, et ce que tu dois, si tu n'es renégat du jour de ton baptême.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s85"><orig><lb/>Si tu t'en deſdiſois tu ne ſerois plus<lb/>Frãçois: car tu ne ſerois plus Chreſtiẽ,<lb/>&amp; de ton mal-heur tu ne ſçaurois ac¬<lb/>querre que honte.</orig><reg cert="low">Si tu t'en dédisais tu ne serais plus Français: car tu ne serais plus Chrétien, et de ton malheur tu ne saurais acquérir que honte.</reg></seg> <seg xml:id="memoiressemezpar00pari_s86"><orig>Car le reſte des E¬<lb/>ſtats te contredira, ta compagnie te<lb/>remarquera, &amp; tu laiſſeras à ta poſte¬<lb/>rité vne vilaine note &amp; marque d'in¬<lb/>famie.</orig><reg cert="high">Car le reste des États te contredira, ta compagnie te remarquera, et tu laisseras à ta postérité une vilaine note et marque d'infamie.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s87"><orig><lb/>Et ne t'abuſe point ſur ceſte im¬<lb/>poſture que tu ferois plaiſir au Roy:<lb/>c'eſt vn menſonge meſchant &amp; de¬<lb/>teſtable: il veut tout le contre, il te le<lb/>monſtre bien: &amp; toutesfois ie ne me<lb/>ſers pas de ſa volonté pour argumẽt<lb/>en choſe qui cõcerne la conſcience.</orig><reg resp="#relecture-claude">Et ne t'abuse point sur cette imposture que tu ferais plaisir au Roi: c'est un mensonge méchant et détestable: il veut tout le contre, il te le montre bien: et toutefois je ne me sers pas de sa volonté pour argument en chose qui concerne la conscience.</reg></seg><seg xml:id="memoiressemezpar00pari_s88"><orig><lb/>Tu doibs faire pour l'honneur de<lb/>Dieu, &amp; fuſt ce ſans la faueur du Prin<lb break="no"/>ce.</orig><reg resp="#relecture-claude">Tu dois faire pour l'honneur de Dieu, et fût ce sans la faveur du Prince.</reg></seg> <seg xml:id="memoiressemezpar00pari_s89"><orig>Tu fais profeſſion de meſpriſer ta<lb/>vie pour ton honneur, meſpriſeras tu<lb/>bien maintenant ta conſcience &amp; tõ<pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$22/canvas"/><milestone unit="page" n="21"/><lb/>honneur pour la commodité de ta<lb/>vie?</orig><reg resp="#relecture-claude">Tu fais profession de mépriser ta vie pour ton honneur, mépriseras tu bien maintenant ta conscience et ton honneur pour la commodité de ta vie?</reg></seg> <seg xml:id="memoiressemezpar00pari_s90"><orig>Vendrois tu bien pour l'incerti¬<lb/>tude de ton eſperance la certitude de<lb/>ton ſalut, la reputation de ta patrie, la<lb/>religion, tes amis, ta loy &amp; ta foy en¬<lb/>ſemble?</orig><reg resp="#relecture-claude">Vendrais tu bien pour l'incertitude de ton espérance la certitude de ton salut, la réputation de ta patrie, la religion, tes amis, ta loi et ta foi ensemble?</reg></seg> <seg xml:id="memoiressemezpar00pari_s91"><orig>Ton Roy ne te demãde que<lb/>du ſecours &amp; tu luy doibs &amp; contre<lb/>l'heretique &amp; contre l'eſtranger &amp; tu<lb/>peux faire &amp; l'vn &amp; l'autre.</orig><reg cert="low">Ton Roi ne te demande que du secours et tu lui dois et contre l'hérétique et contre l'étranger et tu peux faire et l'un et l'autre.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s92"><orig><lb/>Souuienne toy combien de fois<lb/>ſous ſa conduite tu as battu tes enne¬<lb/>mys, &amp; que tu ne fais que reuenir du<lb/>combat, ou tu as deffaict ſous luy la<lb/>plus grande armee eſtrãgere qui en¬<lb/>tra iamais en Frãce.</orig><reg resp="#relecture-claude">Souvienne toi combien de fois sous sa conduite tu as battu tes ennemis, et que tu ne fais que revenir du combat, où tu as défait sous lui la plus grande armée étrangère qui entra jamais en France.</reg></seg> <seg xml:id="memoiressemezpar00pari_s93"><orig>As tu peur qu'vn<lb/>Duc de Sauoye t'en preſente d'auan¬<lb/>tage que tu en as deffaict?</orig><reg resp="#relecture-claude">As tu peur qu'un Duc de Savoie t'en présente davantage que tu en as défait?</reg></seg> <seg xml:id="memoiressemezpar00pari_s94"><orig>Ou ſi pour<lb/>deffaire ceux là as tu eſté contrainct<lb/>de faire la paix auec les heretiques.</orig><reg resp="#relecture-claude">Ou si pour défaire ceux là as tu été contraint de faire la paix avec les hérétiques.</reg></seg></p>
+        <p><seg xml:id="memoiressemezpar00pari_s95"><orig><lb/>Tiens bon doncques, tiens bon<lb/>cœur genereux, ſatisfais à ceux de<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$23/canvas"/><milestone unit="page" n="22"/><lb/>qui tu es deſcendu, à ceux qui t'ont<lb/>eſleu, à ceux qui t'ont icy receu: mõ¬<lb/>ſtre toy François, monſtre toy Chre¬<lb/>ſtiẽ, mõſtre toy noble: ne cede point<lb/>à la peur, ny au trauail de deux quarts<lb/>de guerre.</orig><reg resp="#relecture-claude">Tiens bon donc, tiens bon cœur généreux, satisfais à ceux de qui tu es descendu, à ceux qui t'ont élu, à ceux qui t'ont ici reçu: montre toi Français, montre toi Chrétien, montre toi noble: ne cède point à la peur, ni au travail de deux quarts de guerre.</reg></seg> <seg xml:id="memoiressemezpar00pari_s96"><orig>Ne te vẽd pas proditoire¬<lb/>ment à ta ſotte eſperance de volupté<lb/>ou de faueur.</orig><reg cert="high">Ne te vend pas proditoirement à ta sotte espérance de volupté ou de faveur.</reg></seg> <seg xml:id="memoiressemezpar00pari_s97"><orig>Tu te trompes ſi tu pẽ¬<lb/>ſes que lon vueille la paix à l'hereti¬<lb/>que: il eſt Prince de courage, Prince<lb/>de parole, Prince de pieté &amp; de deuo<lb break="no"/>tion, il eſt treſ-prudent &amp; ſçait que<lb/>l'hereſie eſt indõptable aux loix,</orig><reg resp="#relecture-claude">Tu te trompes si tu penses que l'on veuille la paix à l'hérétique: il est Prince de courage, Prince de parole, Prince de piété et de dévotion, il est très prudent et sait que l'hérésie est indomptable aux lois,</reg></seg> <seg xml:id="memoiressemezpar00pari_s98"><orig>in¬<lb/>ſupportable aux bons François, reſ¬<lb/>ponds hardiment à qui te demãdera,<lb/>que tu as aſſez de cœur pour comba¬<lb/>tre vn heretique &amp; vn Piedmontois,<lb/>&amp; pour rompre la teſte qui voudroit<lb/>ſecourir l'vn &amp; l'autre.</orig><reg cert="low">insupportable aux bons Français, réponds hardiment à qui te demandera, que tu as assez de cœur pour combattre un hérétique et un Piémontais, et pour rompre la tête qui voudrait secourir l'un et l'autre.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="memoiressemezpar00pari_s99">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/memoiressemezpar00pari%2Fmemoiressemezpar00pari_jp2.zip%2Fmemoiressemezpar00pari_jp2%2Fmemoiressemezpar00pari_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/memoiressemezpar00pari$25/canvas"/>
+        <note type="handwritten"><lb/>Acc. 83-101(25</note>
+      </div>
+    </body>
+  </text>
+</TEI>

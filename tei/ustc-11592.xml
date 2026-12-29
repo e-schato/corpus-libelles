@@ -1,0 +1,1037 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La harangue à l'ouverture de l'assemblee des trois estats generaux de son royaume en sa ville de Bloys</title>
+        <author>
+          <persName>Henri III, roi de France (1551-1589)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="50">50 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-11592</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Henri III, roi de France (1551-1589)</persName>
+          </author>
+          <title>La harangue à l'ouverture de l'assemblee des trois estats generaux de son royaume en sa ville de Bloys</title>
+          <publisher>Morel, Fédéric</publisher>
+          <date when="1588">1588</date>
+          <extent>13, [3] leaves16 cm.</extent>
+          <idno type="USTC">11592</idno>
+          <idno type="OCLC">15932661</idno>
+          <ref target="https://www.ustc.ac.uk/editions/11592">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1588he</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">laharanguefaicte00henr</idno>
+                <idno type="ARK">ark:/13960/t47q4d15n</idno>
+                <ref target="https://archive.org/details/laharanguefaicte00henr">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/laharanguefaicte00henr/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79575v">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-20">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-20">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-20">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-11592</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$5/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$6/canvas"/>
+          <ab>
+            <seg xml:id="laharanguefaicte00henr_s1">
+              <orig><lb/>LA</orig>
+              <reg cert="high">LA</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s2">
+              <orig><lb/>HARANGVE</orig>
+              <reg resp="#relecture-claude">HARANGUE</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s3">
+              <orig><lb/>FAICTE PAR LE ROY</orig>
+              <reg resp="#relecture-claude">FAITE PAR LE ROI</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s4">
+              <orig><lb/>HENRY TROISIESME DE FRANCE</orig>
+              <reg resp="#relecture-claude">HENRI TROISIÈME DE FRANCE</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s5">
+              <orig><lb/>&amp; de Pologne, à l'ouuerture de l'aſſem¬<lb/>blee des Trois Eſtats generaux de ſon</orig>
+              <reg cert="low">et de Pologne, à l'ouverture de l'assemblée des Trois États généraux de son</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s6">
+              <orig><lb/>Royaume, en ſa ville de Bloys le ſeizié¬<lb/>me iour d'Octobre, 1588.</orig>
+              <reg resp="#relecture-claude">Royaume, en sa ville de Blois le seizième jour d'Octobre, 1588.</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s7">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s8">
+              <orig><lb/>Par Federic Morel, Imprimeur ordinaire</orig>
+              <reg resp="#relecture-claude">Par Frédéric Morel, Imprimeur ordinaire</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s9">
+              <orig><lb/>du Roy, Iamet Mettayer, auſſi Impri¬<lb/>meur dudit Sieur.</orig>
+              <reg cert="low">du Roi, Jamet Mettayer, aussi Imprimeur dudit Sieur.</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s10">
+              <orig><lb/>1588.</orig>
+              <reg cert="low">1588.</reg>
+            </seg>
+            <seg xml:id="laharanguefaicte00henr_s11">
+              <orig><lb/>Auec Priuilege de ſa Majeſté.</orig>
+              <reg cert="high">Avec Privilège de sa Majesté.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$7/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1588he</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$8/canvas"/>
+        <note type="handwritten"><lb/>47-2035</note>
+        <milestone unit="page" n="2"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s12">
+            <orig><lb/>LA HARANGVE FAITE PAR<lb/>le Roy Henry III. de France &amp; de Pologne, à<lb/>l'ouuerture de l'aſſemblee des trois Eſtats gene¬<lb/>raux de ſon Royaume en ſa ville de Blois, le ſei¬<lb/>ziéme iour d'Octobre, 1588.</orig>
+            <reg resp="#relecture-claude">LA HARANGUE FAITE PAR le Roi Henri III. de France et de Pologne, à l'ouverture de l'assemblée des trois États généraux de son Royaume en sa ville de Blois, le seizième jour d'Octobre, 1588.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="laharanguefaicte00henr_s13"><orig><lb/><hi rend="drop-capital">M</hi>ESSIEVRS, ie commenceray<lb/>par vne ſupplication à noſtre<lb/>bon Dieu, duquel partent tou¬<lb/>tes les bõnes &amp; ſainctes opera¬<lb/>tions, qu'il luy plaiſe m'aſſiſter<lb/>de ſon ſainct Eſprit,</orig><reg cert="low">MESSIEURS, je commencerai par une supplication à notre bon Dieu, duquel partent toutes les bonnes et saintes opérations, qu'il lui plaise m'assister de son saint Esprit,</reg></seg> <seg xml:id="laharanguefaicte00henr_s14"><orig>me conduiſant comme<lb/>par la main en ceſt acte ſi celebre, pour m'a¬<lb/>quiter de ce que i'entreprends auſſi digne¬<lb/>ment, que l'œuure eſt ſaincte, deſiree,</orig><reg resp="#relecture-claude">me conduisant comme par la main en cet acte si célèbre, pour m'acquitter de ce que j'entreprends aussi dignement, que l'œuvre est sainte, désirée,</reg></seg> <seg xml:id="laharanguefaicte00henr_s15"><orig>atten¬<lb/>due, &amp; neceſſaire pour le bien vniuerſel de<lb/>mes ſubiects.</orig><reg cert="low">attendue, et nécessaire pour le bien universel de mes sujets.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s16"><orig><lb/>C'eſt la reſtauration de mon Eſtat par la<lb/>reformation generale de toutes les parties<lb/>d'iceluy, que i'ay autant recerchee, &amp; plus,<lb/>que la conſeruation de ma propre vie.</orig><reg cert="low">C'est la restauration de mon État par la réformation générale de toutes les parties d'icelui, que j'ai autant recherchée, et plus, que la conservation de ma propre vie.</reg></seg> <seg xml:id="laharanguefaicte00henr_s17"><orig>Ioi¬<lb/>gnez vous donc à ceſte treſ-inſtãte requeſte<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$9/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>que ie luy en fais, luy demandant qu'il ren¬<lb/>force de plus en plus la conſtante volonté<lb/>qu'il a deſia enracinee pour ce regard en<lb/>mon cœur:</orig><reg resp="#relecture-claude">Joignez vous donc à cette très instante requête que je lui en fais, lui demandant qu'il renforce de plus en plus la constante volonté qu'il a déjà enracinée pour ce regard en mon cœur:</reg></seg> <seg xml:id="laharanguefaicte00henr_s18"><orig>Et qu'auſſi tellement il vous ar¬<lb/>rache toutes paſſions particulieres, ſi quel¬<lb/>ques vns en auoient, que reiettãt toute au¬<lb/>tre party que celuy de voſtre Roy,</orig><reg cert="high">Et qu'aussi tellement il vous arrache toutes passions particulières, si quelques uns en avaient, que rejetant toute autre parti que celui de votre Roi,</reg></seg> <seg xml:id="laharanguefaicte00henr_s19"><orig>vous<lb/>n'ayez miré qu'à embraſſer l'honneur de<lb/>Dieu, la dignité &amp; auctorité de voſtre Prin¬<lb/>ce ſouuerain, &amp; à reſtaurer voſtre patrie, de<lb/>maniere qu'il ſ'en enſuiue vne ſi loüable &amp;<lb/>fructueuſe reſolution,</orig><reg cert="low">vous n'ayez miré qu'à embrasser l'honneur de Dieu, la dignité et autorité de votre Prince souverain, et à restaurer votre patrie, de manière qu'il s'en ensuive une si louable et fructueuse résolution,</reg></seg> <seg xml:id="laharanguefaicte00henr_s20"><orig>accompagnee de ſi<lb/>bõs effects, que mon Eſtat en recouure ſon<lb/>ancienne ſplendeur.</orig><reg cert="high">accompagnée de si bons effets, que mon État en recouvre son ancienne splendeur.</reg></seg> <seg xml:id="laharanguefaicte00henr_s21"><orig>Ce ſera vn ouurage di¬<lb/>gne du rang où ie ſuis colloqué, &amp; qui teſ¬<lb/>moignera voſtre capacité &amp; loyauté.</orig><reg cert="high">Ce sera un ouvrage digne du rang où je suis colloqué, et qui témoignera votre capacité et loyauté.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s22"><orig><lb/>Celuy que i'ay à preſent inuoqué pour ſe¬<lb/>courir &amp; moy &amp; mon Eſtat, lequel eſt ſcru¬<lb/>tateur de noz cœurs, peut rendre s'il luy<lb/>plaiſt teſmoignage, qu'auſſi toſt qu'il me<lb/>conſtitua pour vous commãder,</orig><reg cert="low">Celui que j'ai à présent invoqué pour secourir et moi et mon État, lequel est scrutateur de nos cœurs, peut rendre s'il lui plaît témoignage, qu'aussitôt qu'il me constitua pour vous commander,</reg></seg> <seg xml:id="laharanguefaicte00henr_s23"><orig>il me vint<lb/>vn regret incroyable de vos miſeres publi¬<lb/>ques &amp; particulieres, &amp; vn ſoing qui m'a<lb/>touſiours augmẽté d'y apporter les ſalutai¬<lb/>res remedes,</orig><reg resp="#relecture-claude">il me vint un regret incroyable de vos misères publiques et particulières, et un soin qui m'a toujours augmenté d'y apporter les salutaires remèdes,</reg></seg> <seg xml:id="laharanguefaicte00henr_s24"><orig>auec vne fin auſſi heureuſe<lb/>qu'elle y eſt plus que neceſſaire.</orig><reg cert="low">avec une fin aussi heureuse qu'elle y est plus que nécessaire.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s25"><orig><lb/>Quelle douleur pouuez vous penſer qui<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$10/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="3"/><lb/>m'a iuſques icy rongé depuis ces dernieres<lb/>annees, où l'aage &amp; l'experience m'ont ren¬<lb/>du plus capable d'aprehender la deſolation,</orig><reg cert="high">Quelle douleur pouvez vous penser qui m'a jusques ici rongé depuis ces dernières années, où l'âge et l'expérience m'ont rendu plus capable d'appréhender la désolation,</reg></seg><seg xml:id="laharanguefaicte00henr_s26"><orig><lb/>foule, &amp; oppreſſion de mon pauure peuple,<lb/>auec ce qu'il ſembloit que mon regne eſtoit<lb/>reſerué à allumer le iuſte courroux de ſa di¬<lb/>uine Majeſté, que ie recognois eſtre iuſte¬<lb/>ment ſur noz teſtes,</orig><reg cert="high">foule, et oppression de mon pauvre peuple, avec ce qu'il semblait que mon règne était réservé à allumer le juste courroux de sa divine Majesté, que je reconnais être justement sur nos têtes,</reg></seg> <seg xml:id="laharanguefaicte00henr_s27"><orig>&amp; pour mes offenſes<lb/>&amp; pour celles de mes ſubiects en general.</orig><reg cert="high">et pour mes offenses et pour celles de mes sujets en général.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s28"><orig><lb/>Ie m'efforçois pour ceſte cauſe le plus<lb/>que ie pouuois d'eſtouffer la corruption, &amp;<lb/>le deſordre qui y auoient prins vne ſi vio¬<lb/>lente habitude, &amp; de reſiſter aux maux que<lb/>ie n'auois pas tous faits, &amp; à quoy de mon<lb/>ſeul mouuement, s'il y auoit du relaſche, ie<lb/>l'y appoſois.</orig><reg cert="high">Je m'efforçais pour cette cause le plus que je pouvais d'étouffer la corruption, et le désordre qui y avaient pris une si violente habitude, et de résister aux maux que je n'avais pas tous faits, et à quoi de mon seul mouvement, s'il y avait du relâche, je l'y apposais.</reg></seg> <seg xml:id="laharanguefaicte00henr_s29"><orig>Car ie diray ſans me vanter<lb/>qu'il n'y a eu quaſi voye pour reformer la<lb/>deprauation de mon Eſtat, dont ie ne me<lb/>ſois ſouuenu pour eſſaier de l'eſtablir, ſi<lb/>i'euſſe eſté auſſi bien ſecondé, comme ie l'e¬<lb/>ſtois tresbien de vous MADAME, &amp; que la<lb/>neceſſité &amp; ma bonne volonté le meritoiẽt.</orig><reg resp="#relecture-claude">Car je dirai sans me vanter qu'il n'y a eu quasi voie pour réformer la dépravation de mon État, dont je ne me sois souvenu pour essayer de l'établir, si j'eusse été aussi bien secondé, comme je l'étais très bien de vous MADAME, et que la nécessité et ma bonne volonté le méritaient.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s30"><orig><lb/>Mais ie ne puis trop declarer combien ie<lb/>l'ay touſiours eſté de la Royne ma bonne<lb/>mere: ce qui ne ſe peut aſſez dignement re¬<lb/>preſenter, &amp; diray qu'entre tant d'autres &amp;<lb/>ſi eſtroictes obligations dont elle tient tous<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$11/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>mes ſubiects attachez,</orig><reg resp="#relecture-claude">Mais je ne puis trop déclarer combien je l'ai toujours été de la Reine ma bonne mère: ce qui ne se peut assez dignement représenter, et dirai qu'entre tant d'autres et si étroites obligations dont elle tient tous mes sujets attachés,</reg></seg> <seg xml:id="laharanguefaicte00henr_s31"><orig>ils luy en ont vne<lb/>ſinguliere, &amp; moy particulierement, qui<lb/>auecques vous, en ceſte ſi notable aſſem¬<lb/>blee, luy en rends graces treſ-humbles.</orig><reg cert="high">ils lui en ont une singulière, et moi particulièrement, qui avec vous, en cette si notable assemblée, lui en rends grâces très humbles.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s32"><orig><lb/>C'eſt qu'elle n'eſt pas cauſe ſeulemẽt, par<lb/>la grace de Dieu, que ie ſuis au monde pour<lb/>voſtre Roy: mais par ſes cõtinuels &amp; ſaincts<lb/>records, loüables actiõs,</orig><reg cert="low">C'est qu'elle n'est pas cause seulement, par la grâce de Dieu, que je suis au monde pour votre Roi: mais par ses continuels et saints records, louables actions,</reg></seg> <seg xml:id="laharanguefaicte00henr_s33"><orig>&amp; vertueux exem¬<lb/>ples, m'a tellemẽt graué en l'ame vne droit¬<lb/>te intention à l'auancement de l'hõneur de<lb/>Dieu, propagation de ſa ſaincte Egliſe Ca¬<lb/>tholique &amp; Romaine,</orig><reg resp="#relecture-claude">et vertueux exemples, m'a tellement gravé en l'âme une droite intention à l'avancement de l'honneur de Dieu, propagation de sa sainte Église Catholique et Romaine,</reg></seg> <seg xml:id="laharanguefaicte00henr_s34"><orig>&amp; reformation de<lb/>mon eſtat, que ce que i'ay teſmoigné par cy<lb/>deuant de tendre à toutes choſes bonnes, à<lb/>quoy plus que iamais ie ſuis reſolu, vient<lb/>d'elle,</orig><reg resp="#relecture-claude">et réformation de mon état, que ce que j'ai témoigné par ci-devant de tendre à toutes choses bonnes, à quoi plus que jamais je suis résolu, vient d'elle,</reg></seg> <seg xml:id="laharanguefaicte00henr_s35"><orig>n'ayant pas plaint ſes labeurs, indiſ¬<lb/>poſitions &amp; incommoditez meſmes de ſon<lb/>aage, où elle a recogneu de pouuoir ſeruir à<lb/>ceſt eſtat, l'ayant tant de fois cõſerué qu'elle<lb/>ne doit pas ſeulemẽt auoir le nom de mere<lb/>de voſtre Roy,</orig><reg resp="#relecture-claude">n'ayant pas plaint ses labeurs, indispositions et incommodités mêmes de son âge, où elle a reconnu de pouvoir servir à cet état, l'ayant tant de fois conservé qu'elle ne doit pas seulement avoir le nom de mère de votre Roi,</reg></seg> <seg xml:id="laharanguefaicte00henr_s36"><orig>mais auſſi de mere de l'Eſtat<lb/>&amp; du Royaume.</orig><reg cert="high">mais aussi de mère de l'État et du Royaume.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s37"><orig><lb/>Or eſtant mon principal ſoing &amp; plaiſir<lb/>que de pouuoir reſtaurer ceſte belle Mo¬<lb/>narchie, &amp; ne iugeant pas les remedes par¬<lb/>ticuliers eſtre pour ce temps ſi conuena¬<lb/>bles,</orig><reg cert="high">Or étant mon principal soin et plaisir que de pouvoir restaurer cette belle Monarchie, et ne jugeant pas les remèdes particuliers être pour ce temps si convenables,</reg></seg> <seg xml:id="laharanguefaicte00henr_s38"><orig>ie me reſolus à la conuocation de mes<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$12/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="4"/><lb/>Eſtats Generaux, auſquels comme en tou¬<lb/>tes choſes pour le bien du Royaume, il luy<lb/>pleuſt grandement m'y fortifier.</orig><reg resp="#relecture-claude">je me résolus à la convocation de mes États Généraux, auxquels comme en toutes choses pour le bien du Royaume, il lui plut grandement m'y fortifier.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s39">
+            <orig><lb/>Incontinent que ie recogneus de les pou¬<lb/>uoir aſſembler ie n'y perdis vne ſeule heure<lb/>de temps quelques diuerſitez de mouue¬<lb/>meus qui euſſent ſemblé ſ'y oppoſer, &amp; auec<lb/>leſquels parauentute beaucoup eſtimoient<lb/>que ie ſerois tant trauerſé, qu'il me les fau¬<lb/>droit ou differer ou remettre du tout.</orig>
+            <reg resp="#relecture-claude">Incontinent que je reconnus de les pouvoir assembler je n'y perdis une seule heure de temps quelques diversités de mouvements qui eussent semblé s'y opposer, et avec lesquels par aventure beaucoup estimaient que je serais tant traversé, qu'il me les faudrait ou différer ou remettre du tout.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s40">
+            <orig><lb/>Vous voyez toutesfois ſi i'ay eu la reſo¬<lb/>lutiõ auſſi ferme qu'vn bon Roy doit pour<lb/>le bien general de tous ſes ſubjects, ce qui<lb/>eſt tant ancré dans mon ame, que ie ne re¬<lb/>ſpire rien plus que la conſeruatiõ de l'hon¬<lb/>neur de mon Dieu &amp; la voſtre.</orig>
+            <reg cert="low">Vous voyez toutefois si j'ai eu la résolution aussi ferme qu'un bon Roi doit pour le bien général de tous ses sujets, ce qui est tant ancré dans mon âme, que je ne respire rien plus que la conservation de l'honneur de mon Dieu et la vôtre.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s41"><orig><lb/>Ceſte tenuë d'Eſtats eſt vn remede pour<lb/>guarir, auec les bons conſeils des ſubjects, &amp;<lb/>la ſaincte reſolution du Prince, les maladies<lb/>que le long eſpace de temps,</orig><reg cert="low">Cette tenue d'États est un remède pour guérir, avec les bons conseils des sujets, et la sainte résolution du Prince, les maladies que le long espace de temps,</reg></seg> <seg xml:id="laharanguefaicte00henr_s42"><orig>&amp; la negligẽte<lb/>obſeruation des ordonnãces du Royaume,<lb/>y ont laiſſé prendre pied, &amp; pour r'afermir<lb/>la legitime authorité du ſouuerain, pluſtoſt<lb/>que de l'esbranler ou de la diminuer,</orig><reg resp="#relecture-claude">et la négligente observation des ordonnances du Royaume, y ont laissé prendre pied, et pour raffermir la légitime autorité du souverain, plutôt que de l'ébranler ou de la diminuer,</reg></seg> <seg xml:id="laharanguefaicte00henr_s43"><orig>ainſi<lb/>qu'aucuns mal-auiſez, ou pleins de mau¬<lb/>uaiſe volonté, deguiſans la verité le vou¬<lb/>droyent faire accroire.<fw type="quiremarks"><lb/>A iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$13/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw></orig><reg resp="#relecture-claude">ainsi qu'aucuns malavisés, ou pleins de mauvaise volonté, déguisant la vérité le voudraient faire accroire.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s44">
+            <orig><lb/>Car la bonne loy reſtablie, &amp; bien obſer¬<lb/>uee fortifie entieremẽt le ſceptre en la main<lb/>du bon Roy, &amp; luy aſſeure du tout la cou¬<lb/>ronne ſur ſa teſte, cõtre toute ſorte de mau¬<lb/>uais deſſeings.</orig>
+            <reg cert="low">Car la bonne loi rétablie, et bien observée fortifie entièrement le sceptre en la main du bon Roi, et lui assure du tout la couronne sur sa tête, contre toute sorte de mauvais desseins.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s45"><orig><lb/>Vous pouuez donques cognoiſtre par ma<lb/>conſtãce qui ſeule a reſiſté à infinis empeſ¬<lb/>chemens qu'aucuns n'ont manqué d'oppo¬<lb/>ſer à ce bon œuure, la ſincerité de mon in¬<lb/>tention,</orig><reg cert="high">Vous pouvez donc connaître par ma constance qui seule a résisté à infinis empêchements qu'aucuns n'ont manqué d'opposer à ce bon œuvre, la sincérité de mon intention,</reg></seg> <seg xml:id="laharanguefaicte00henr_s46"><orig>meſmes puiſque la tenue des Eſtats<lb/>eſt ce qui rõpt autant les mauuais deſſeings<lb/>des Princes qui ont l'ame auſſi trauerſee, &amp;<lb/>peu deſireuſe du bien, que la mienne ſera<lb/>touſiours treſprompte,</orig><reg resp="#relecture-claude">mêmes puisque la tenue des États est ce qui rompt autant les mauvais desseins des Princes qui ont l'âme aussi traversée, et peu désireuse du bien, que la mienne sera toujours très prompte,</reg></seg> <seg xml:id="laharanguefaicte00henr_s47"><orig>&amp; du tout diſpoſee à<lb/>ne vouloir ny rechercher autre choſe, ou ie<lb/>ſois confondu miſerablement.</orig><reg cert="high">et du tout disposée à ne vouloir ni rechercher autre chose, ou je sois confondu misérablement.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s48"><orig><lb/>Ie n'ay point de remors de conſcience,<lb/>des brigues ou menees que i'aye faictes, &amp;<lb/>ie vous en appelle tous à teſmoings pour<lb/>m'en faire rougir, comme le meriteroit qui¬<lb/>conque auroit vſé d'vne ſi indigne façon<lb/>que d'auoir voulu violer l'entiere liberté,</orig><reg resp="#relecture-claude">Je n'ai point de remords de conscience, des brigues ou menées que j'aie faites, et je vous en appelle tous à témoins pour m'en faire rougir, comme le mériterait quiconque aurait usé d'une si indigne façon que d'avoir voulu violer l'entière liberté,</reg></seg><seg xml:id="laharanguefaicte00henr_s49"><orig><lb/>tant de me remonſtrer par les Cayers tout<lb/>ce qui ſera à propos pour confirmer le ſalut<lb/>des particulieres Prouinces, &amp; du general<lb/>de mon Royaume, qu'auſſi d'y faire couler<lb/>des Articles plus propres à troubler ceſt<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$14/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="5"/><lb/>Eſtat,</orig><reg resp="#relecture-claude">tant de me remontrer par les Cahiers tout ce qui sera à propos pour confirmer le salut des particulières Provinces, et du général de mon Royaume, qu'aussi d'y faire couler des Articles plus propres à troubler cet État,</reg></seg> <seg xml:id="laharanguefaicte00henr_s50"><orig>qu'à luy procurer ce qui luy eſt vtile.</orig><reg cert="low">qu'à lui procurer ce qui lui est utile.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s51"><orig><lb/>Puis que i'ay ceſte ſatisfaction en moy-<lb/>meſmes, &amp; qu'il ne me peut eſtre imputé<lb/>autrement, grauez-le en vos eſprits, &amp; diſ¬<lb/>cernez ce que ie merite d'auec ceux,</orig><reg resp="#relecture-claude">Puisque j'ai cette satisfaction en moi-même, et qu'il ne me peut être imputé autrement, gravez-le en vos esprits, et discernez ce que je mérite d'avec ceux,</reg></seg> <seg xml:id="laharanguefaicte00henr_s52"><orig>ſi tant<lb/>y en a, qui euſſent procedé d'autre ſorte, &amp;<lb/>notez que ce qui part de mes intẽtions, ne<lb/>peut eſtre recogneu, ny attribué par qui<lb/>que ce ſoit,</orig><reg resp="#relecture-claude">si tant y en a, qui eussent procédé d'autre sorte, et notez que ce qui part de mes intentions, ne peut être reconnu, ni attribué par qui que ce soit,</reg></seg> <seg xml:id="laharanguefaicte00henr_s53"><orig>pour me vouloir autoriſer con¬<lb/>tre la raiſon.</orig><reg cert="high">pour me vouloir autoriser contre la raison.</reg></seg> <seg xml:id="laharanguefaicte00henr_s54"><orig>Car ie ſuis voſtre Roy donné<lb/>de Dieu, &amp; ſuis ſeul qui le puis veritable¬<lb/>ment &amp; legitimemẽt dire.</orig><reg cert="low">Car je suis votre Roi donné de Dieu, et suis seul qui le puis véritablement et légitimement dire.</reg></seg> <seg xml:id="laharanguefaicte00henr_s55"><orig>C'eſt pourquoy<lb/>ie ne veux eſtre en ceſte Monarchie, que ce<lb/>que i'y ſuis, n'y pouuãt ſouhaitter auſſi plus<lb/>d'honneur ou plus d'authorité.</orig><reg cert="high">C'est pourquoi je ne veux être en cette Monarchie, que ce que j'y suis, n'y pouvant souhaiter aussi plus d'honneur ou plus d'autorité.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s56"><orig><lb/>Fauoriſez dõcques &amp; ie vous en prie (mes<lb/>bons ſubiets) ma droitte intention, qui ne<lb/>tẽd qu'à faire reluire de plus en plus la gloi¬<lb/>re de Dieu, noſtre ſaincte Religion Catho¬<lb/>lique,</orig><reg resp="#relecture-claude">Favorisez donc et je vous en prie (mes bons sujets) ma droite intention, qui ne tend qu'à faire reluire de plus en plus la gloire de Dieu, notre sainte Religion Catholique,</reg></seg> <seg xml:id="laharanguefaicte00henr_s57"><orig>Apoſtolique &amp; Romaine, à extirper<lb/>l'hereſie en toutes les Prouinces de ce Roy¬<lb/>aume, y reſtablir tout bõ ordre &amp; reigle, ſou¬<lb/>lager mon pauure peuple tant oppreſſé,</orig><reg resp="#relecture-claude">Apostolique et Romaine, à extirper l'hérésie en toutes les Provinces de ce Royaume, y rétablir tout bon ordre et règle, soulager mon pauvre peuple tant oppressé,</reg></seg> <seg xml:id="laharanguefaicte00henr_s58"><orig>&amp;<lb/>releuer mon auctorité, abaiſſee iniuſtemẽt,<lb/>&amp; ie le deſire, non pas tant pour mon inte¬<lb/>reſt particulier, pour le bien qui vous en re¬<lb/>dondera à tous.<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$15/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw></orig><reg cert="low">et relever mon autorité, abaissée injustement, et je le désire, non pas tant pour mon intérêt particulier, pour le bien qui vous en redondera à tous.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s59"><orig><lb/>Entre toutes les ſortes de gouuerner, &amp;<lb/>commander aux hommes, la Monarchie<lb/>excelle les autres: le profit, que vous &amp; les<lb/>voſtres en auez tiré, ſouz la legitime &amp; dou¬<lb/>ce domination de mes predeceſſeurs,</orig><reg cert="high">Entre toutes les sortes de gouverner, et commander aux hommes, la Monarchie excelle les autres: le profit, que vous et les vôtres en avez tiré, sous la légitime et douce domination de mes prédécesseurs,</reg></seg> <seg xml:id="laharanguefaicte00henr_s60"><orig>vous<lb/>conuie aſſez à louer ſa diuine Majeſté de<lb/>vous y auoir faict naiſtre, &amp; ſouz vn, lequel<lb/>eſtant de la meſme race, n'a pas ſeulement<lb/>herité de la Royauté,</orig><reg cert="high">vous convie assez à louer sa divine Majesté de vous y avoir fait naître, et sous un, lequel étant de la même race, n'a pas seulement hérité de la Royauté,</reg></seg> <seg xml:id="laharanguefaicte00henr_s61"><orig>mais du meſme &amp;<lb/>plus grand zele, s'il ſe peut, à augmenter la<lb/>gloire de noſtre bon Dieu, &amp; à vous conſer¬<lb/>uer tous: comme ie vous promets, que mes<lb/>actions le vous confirmeront.</orig><reg cert="high">mais du même et plus grand zèle, s'il se peut, à augmenter la gloire de notre bon Dieu, et à vous conserver tous: comme je vous promets, que mes actions le vous confirmeront.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s62"><orig><lb/>Ce que la malice du temps a enraciné de<lb/>mal en mes Prouinces, ne me doit eſtre tant<lb/>attribué, non que ie m'en vueille du tout<lb/>excuſer, comme à la negligence,</orig><reg cert="low">Ce que la malice du temps a enraciné de mal en mes Provinces, ne me doit être tant attribué, non que je m'en veuille du tout excuser, comme à la négligence,</reg></seg> <seg xml:id="laharanguefaicte00henr_s63"><orig>&amp; parauã¬<lb/>ture à aucuns autres defaux, de ceux qui par<lb/>cy deuant m'ont aſſiſté, à quoy i'ay deſia<lb/>commencé de mettre ordre, ainſi que vous<lb/>l'auez veu.</orig><reg resp="#relecture-claude">et par aventure à aucuns autres défauts, de ceux qui par ci-devant m'ont assisté, à quoi j'ai déjà commencé de mettre ordre, ainsi que vous l'avez vu.</reg></seg> <seg xml:id="laharanguefaicte00henr_s64"><orig>Mais ie vous aſſeureray biẽ, que<lb/>i'auray tellement l'œil ſur ceux qui me ſer¬<lb/>uiront à l'aduenir, que ma conſcience en ſe¬<lb/>ra deſchargee, mon hõneur accreu,</orig><reg resp="#relecture-claude">Mais je vous assurerai bien, que j'aurai tellement l'œil sur ceux qui me serviront à l'avenir, que ma conscience en sera déchargée, mon honneur accru,</reg></seg> <seg xml:id="laharanguefaicte00henr_s65"><orig>&amp; mon<lb/>Eſtat reſtauré au contentement de tous les<lb/>gens de bien, &amp; forcera ceux, leſquels tou¬<lb/>tesfois contre la raiſon, ont mis leur affe¬<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$16/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="6"/><lb/>ction en autre endroit qu'au mien,</orig><reg cert="high">et mon État restauré au contentement de tous les gens de bien, et forcera ceux, lesquels toutefois contre la raison, ont mis leur affection en autre endroit qu'au mien,</reg></seg> <seg xml:id="laharanguefaicte00henr_s66"><orig>de reco¬<lb/>gnoiſtre leur erreur.</orig><reg cert="high">de reconnaître leur erreur.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s67"><orig><lb/>Les teſmoignages ſont aſſez notoires, &amp;<lb/>meſmes par aucũs de vous autres qui vous<lb/>y eſtes honnorez en m'y aſſiſtant, auant &amp;<lb/>depuis que d'eſtre voſtre Roy, de quel zele<lb/>&amp; bon pied i'ay touſiours marché à l'extir¬<lb/>patiõ de l'hereſie, &amp; des heretiques.</orig><reg resp="#relecture-claude">Les témoignages sont assez notoires, et mêmes par aucuns de vous autres qui vous y êtes honorés en m'y assistant, avant et depuis que d'être votre Roi, de quel zèle et bon pied j'ai toujours marché à l'extirpation de l'hérésie, et des hérétiques.</reg></seg> <seg xml:id="laharanguefaicte00henr_s68"><orig>A quoy<lb/>i'expoſeray plus que iamais ma vie, iuſqu'à<lb/>vne mort certaine, s'il en eſt beſoin, pour la<lb/>defenſe &amp; protection de noſtre ſaincte foy<lb/>Catholique, Apoſtolique &amp; Romaine, cõ¬<lb/>me le plꝰ ſuperbe tõbeau où ie me pourrois<lb/>enſeuelir, que dans les ruines de l'hereſie.</orig><reg resp="#relecture-claude">À quoi j'exposerai plus que jamais ma vie, jusqu'à une mort certaine, s'il en est besoin, pour la défense et protection de notre sainte foi Catholique, Apostolique et Romaine, comme le plus superbe tombeau où je me pourrais ensevelir, que dans les ruines de l'hérésie.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s69"><orig><lb/>Non ſeulement les batailles que i'ay gai¬<lb/>gnees, mais ceſte grãde armee de Reiſtres,<lb/>de laquelle ſa diuine bõté m'a choiſi à l'hõ¬<lb/>neur de ſon ſainct Nom,</orig><reg resp="#relecture-claude">Non seulement les batailles que j'ai gagnées, mais cette grande armée de Reîtres, de laquelle sa divine bonté m'a choisi à l'honneur de son saint Nom,</reg></seg> <seg xml:id="laharanguefaicte00henr_s70"><orig>&amp; de ſon Egliſe,<lb/>pour en rabattre la gloire, en eſt vne ſuffi¬<lb/>ſante preuue, dequoy les trophees &amp; deſ¬<lb/>pouilles en demeurẽt à la veuë d'vn chacũ.</orig><reg resp="#relecture-claude">et de son Église, pour en rabattre la gloire, en est une suffisante preuve, de quoi les trophées et dépouilles en demeurent à la vue d'un chacun.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s71">
+            <orig><lb/>Se trouuera-il doncques des eſprits ſi peu<lb/>capables de la verité, qui puiſſent croire que<lb/>nul ſoit plus enflammé à vouloir leur tota¬<lb/>le extirpation, ne s'en eſtant rendu de plus<lb/>certains effects que les miens?</orig>
+            <reg cert="low">Se trouvera-t-il donc des esprits si peu capables de la vérité, qui puissent croire que nul soit plus enflammé à vouloir leur totale extirpation, ne s'en étant rendu de plus certains effets que les miens?</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s72"><orig><lb/>Et quand l'honneur de Dieu, qui m'eſt<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$17/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>plus cher que ma propre vie, ne me ſeroit<lb/>en telle recommandation, de qui eſt ce que<lb/>les heretiques occupent &amp; diſſipent le pa¬<lb/>trimoine,</orig><reg cert="high">Et quand l'honneur de Dieu, qui m'est plus cher que ma propre vie, ne me serait en telle recommandation, de qui est ce que les hérétiques occupent et dissipent le patrimoine,</reg></seg> <seg xml:id="laharanguefaicte00henr_s73"><orig>de qui eſt-ce qu'ils eſpuiſent les<lb/>receptes, de qui alienent-ils les ſubiects, de<lb/>qui meſpriſent-ils l'obeiſſance, de qui eſt-ce<lb/>qu'ils violent le reſpect,</orig><reg resp="#relecture-claude">de qui est-ce qu'ils épuisent les recettes, de qui aliènent-ils les sujets, de qui méprisent-ils l'obéissance, de qui est-ce qu'ils violent le respect,</reg></seg> <seg xml:id="laharanguefaicte00henr_s74"><orig>l'auctorité &amp; la di¬<lb/>gnité?</orig><reg cert="low">l'autorité et la dignité?</reg></seg> <seg xml:id="laharanguefaicte00henr_s75"><orig>Et ie ne voudray pour le moins au¬<lb/>tant que nul autre leur ruine? deſſilez vos<lb/>yeux, &amp; iugez chacun de vous quelle appa¬<lb/>rence il y a.</orig><reg resp="#relecture-claude">Et je ne voudrai pour le moins autant que nul autre leur ruine? dessillez vos yeux, et jugez chacun de vous quelle apparence il y a.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s76">
+            <orig><lb/>La re-vnion de tous mes ſubiects Catho¬<lb/>liques, par le ſainct Edict que i'ay depuis<lb/>peu de mois faict, l'a aſſez teſmoigné, &amp; que<lb/>rien n'a eu plus de force en mon ame, que<lb/>de veoir Dieu ſeul honoré, reueré &amp; ſeruy<lb/>dans mon Royaume.</orig>
+            <reg resp="#relecture-claude">La réunion de tous mes sujets Catholiques, par le saint Édit que j'ai depuis peu de mois fait, l'a assez témoigné, et que rien n'a eu plus de force en mon âme, que de voir Dieu seul honoré, révéré et servi dans mon Royaume.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s77"><orig><lb/>Ce que i'euſſe continué de monſtrer, cõ¬<lb/>me ie le feray touſiours au peril de ma vie,<lb/>ſans ceſte diuiſion, qui arriua de Catholi¬<lb/>ques, incroyable aduãtage au party des he¬<lb/>retiques,</orig><reg cert="high">Ce que j'eusse continué de montrer, comme je le ferai toujours au péril de ma vie, sans cette division, qui arriva de Catholiques, incroyable avantage au parti des hérétiques,</reg></seg> <seg xml:id="laharanguefaicte00henr_s78"><orig>m'ayant empeſché d'aller en Poi¬<lb/>ctou, où ie croy que la bonne fortune ne<lb/>m'euſt non plus abandonné, qu'aux autres<lb/>endroits, dont, graces à Dieu,</orig><reg resp="#relecture-claude">m'ayant empêché d'aller en Poitou, où je crois que la bonne fortune ne m'eût non plus abandonné, qu'aux autres endroits, dont, grâces à Dieu,</reg></seg> <seg xml:id="laharanguefaicte00henr_s79"><orig>mon Eſtat en<lb/>a tiré le fruict deſiré &amp; neceſſaire.</orig><reg cert="high">mon État en a tiré le fruit désiré et nécessaire.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s80"><orig><lb/>Encores que vous n'obmettiez, comme<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$18/canvas"/><milestone unit="page" n="7"/><lb/>i'eſtime, aucun point, qui regarde la reſtau¬<lb/>ration &amp; la reformation de ce Royaume, ſi<lb/>vous teſmoigneray-ie par quelques vns de<lb/>ceux que ie recognois des principaux,</orig><reg resp="#relecture-claude">Encore que vous n'omettiez, comme j'estime, aucun point, qui regarde la restauration et la réformation de ce Royaume, si vous témoignerai-je par quelques uns de ceux que je reconnais des principaux,</reg></seg> <seg xml:id="laharanguefaicte00henr_s81"><orig>com¬<lb/>bien ie ſuis tres-diſpoſé, non ſeulement par<lb/>ce que i'en diray maintenant, mais par les<lb/>effects qui s'en enſuiuront à les embraſſer<lb/>tous, comme ie dois,</orig><reg resp="#relecture-claude">combien je suis très disposé, non seulement par ce que j'en dirai maintenant, mais par les effets qui s'en ensuivront à les embrasser tous, comme je dois,</reg></seg> <seg xml:id="laharanguefaicte00henr_s82"><orig>le iugeant tres requis<lb/>pour la neceſſité que noz ames, noz hon¬<lb/>neurs, &amp; ceſt Eſtat, en ont.</orig><reg resp="#relecture-claude">le jugeant très requis pour la nécessité que nos âmes, nos honneurs, et cet État, en ont.</reg></seg></p>
+        <fw type="runningTitle"><lb/>DV ROY.</fw>
+        <p><seg xml:id="laharanguefaicte00henr_s83"><orig><lb/>L'extreme offenſe que noſtre Dieu reçoit<lb/>iournellemẽt des iuremens &amp; des blaſphe¬<lb/>mes, qui luy ſont ſi deſplaiſans, &amp; à moy tãt<lb/>à contre-cœur, me faict vous conuier tous<lb/>de n'oublier en vos Cayers la punition du<lb/>iuſte chaſtiment qu'ils meritent: ce que ie<lb/>deſire ſans exception,</orig><reg resp="#relecture-claude">L'extrême offense que notre Dieu reçoit journellement des jurements et des blasphèmes, qui lui sont si déplaisants, et à moi tant à contrecœur, me fait vous convier tous de n'oublier en vos Cahiers la punition du juste châtiment qu'ils méritent: ce que je désire sans exception,</reg></seg> <seg xml:id="laharanguefaicte00henr_s84"><orig>ny de qualitez ny de<lb/>perſonnes.</orig><reg cert="high">ni de qualités ni de personnes.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s85"><orig><lb/>La recerche &amp; punition de la ſimonie, ne<lb/>ſera, ainſi que doiuent tous bons Chreſtiẽs,<lb/>auſſi oubliee, ny l'ordre requis en la venali¬<lb/>té des offices de iudicature &amp; multiplicité<lb/>deſdits officiers, eſtant indigne &amp; trop grie¬<lb/>ue à mon pauure peuple.</orig><reg resp="#relecture-claude">La recherche et punition de la simonie, ne sera, ainsi que doivent tous bons Chrétiens, aussi oubliée, ni l'ordre requis en la vénalité des offices de judicature et multiplicité desdits officiers, étant indigne et trop griève à mon pauvre peuple.</reg></seg> <seg xml:id="laharanguefaicte00henr_s86"><orig>A quoy ſans le<lb/>trouble qui commença en l'annee quatre<lb/>vingts &amp; cinq, i'y auois de mõ propre mou¬<lb/>uement mis ordre.</orig><reg resp="#relecture-claude">À quoi sans le trouble qui commença en l'année quatre-vingt-et-cinq, j'y avais de mon propre mouvement mis ordre.</reg></seg> <seg xml:id="laharanguefaicte00henr_s87"><orig>I'en attendray de vous<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$19/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>les ſainctes &amp; bonnes ouuertures pour les<lb/>bien embraſſer.</orig><reg cert="high">J'en attendrai de vous les saintes et bonnes ouvertures pour les bien embrasser.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s88"><orig><lb/>Comme à la diſtribution &amp; prouiſion des<lb/>benefices de iudicature, &amp; des autres hon¬<lb/>neurs, charges, Eſtats, dignitez, &amp; autres of¬<lb/>fices de mon Royaume: il va auſſi de ce que<lb/>i'ay le plus cher,</orig><reg resp="#relecture-claude">Comme à la distribution et provision des bénéfices de judicature, et des autres honneurs, charges, États, dignités, et autres offices de mon Royaume: il va aussi de ce que j'ai le plus cher,</reg></seg> <seg xml:id="laharanguefaicte00henr_s89"><orig>qui eſt de mon ame, de mõ<lb/>honneur, de la cõſeruation &amp; ſplendeur de<lb/>l'Eſtat, &amp; de la bien-vueillance de tous mes<lb/>ſubiects enuers moy.</orig><reg resp="#relecture-claude">qui est de mon âme, de mon honneur, de la conservation et splendeur de l'État, et de la bienveillance de tous mes sujets envers moi.</reg></seg> <seg xml:id="laharanguefaicte00henr_s90"><orig>Afin d'y ſatisfaire di¬<lb/>gnement ie prendray vn temps deſormais,<lb/>dont l'on ſera aduerty pour plus meuremẽt<lb/>y penſer &amp; les departir, auec autant de con¬<lb/>ſideratiõ des merites d'vn chacun que Dieu<lb/>m'y oblige, la raiſon le veut, ma reputation<lb/>m'y adſtraint, &amp; le bien que ie veux à mon<lb/>Eſtat.</orig><reg resp="#relecture-claude">Afin d'y satisfaire dignement je prendrai un temps désormais, dont l'on sera averti pour plus mûrement y penser et les départir, avec autant de considération des mérites d'un chacun que Dieu m'y oblige, la raison le veut, ma réputation m'y astreint, et le bien que je veux à mon État.</reg></seg> <seg xml:id="laharanguefaicte00henr_s91"><orig>Voulant que cy apres chacun tienne<lb/>de moy ſeul les biens &amp; honneurs qu'ils en<lb/>receuront, &amp; s'y addreſſent, puis qu'ils en<lb/>viennent, leur donnãt plus que iamais, tout<lb/>facile acces vers moy, ſelon que ie regleray<lb/>mes heures pour ceſt effect.</orig><reg resp="#relecture-claude">Voulant que ci-après chacun tienne de moi seul les biens et honneurs qu'ils en recevront, et s'y adressent, puisqu'ils en viennent, leur donnant plus que jamais, tout facile accès vers moi, selon que je réglerai mes heures pour cet effet.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s92"><orig><lb/>Auſſi ie ſemons tous mes ſubiects de ſe<lb/>reſoudre à apporter autant de droicture,<lb/>d'affection, &amp; fidelité, aux functions dont ie<lb/>les ay pourueus, ou pouruoiray,</orig><reg resp="#relecture-claude">Aussi je semonds tous mes sujets de se résoudre à apporter autant de droiture, d'affection, et fidélité, aux fonctions dont je les ai pourvus, ou pourvoirai,</reg></seg> <seg xml:id="laharanguefaicte00henr_s93"><orig>qu'il ſera<lb/>requis pour la deſcharge de ma conſcience,<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$20/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="8"/><lb/>&amp; de la leur: à quoy ie ne ſuis pas reſolu<lb/>d'endurer d'oreſenauant aucun manque¬<lb/>ment.</orig><reg resp="#relecture-claude">qu'il sera requis pour la décharge de ma conscience, et de la leur: à quoi je ne suis pas résolu d'endurer dorénavant aucun manquement.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s94"><orig><lb/>M'adſtraignant par ſerment d'icy &amp; deſia<lb/>de ne dõner iamais de reſerues, dequoy que<lb/>ce ſoit, reuoquant celles qui ont eſté cy de¬<lb/>uant obtenues: les declarãt deſormais tou¬<lb/>tes de nulle valeur,</orig><reg resp="#relecture-claude">M'astreignant par serment d'ici et déjà de ne donner jamais de réserves, de quoi que ce soit, révoquant celles qui ont été ci-devant obtenues: les déclarant désormais toutes de nulle valeur,</reg></seg> <seg xml:id="laharanguefaicte00henr_s95"><orig>n'entendant plus y eſtre<lb/>obligé, comme choſe qui pouuant conuier<lb/>à vouloir ou pourchaſſer la mort d'autruy,<lb/>eſt trop dãnable, &amp; pour moy &amp; pour ceux<lb/>qui les impetrent.</orig><reg resp="#relecture-claude">n'entendant plus y être obligé, comme chose qui pouvant convier à vouloir ou pourchasser la mort d'autrui, est trop damnable, et pour moi et pour ceux qui les impètrent.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s96">
+            <orig><lb/>Ie declare auſſi que ie ne donneray plus<lb/>de ſuruiuances, me remettant pour celles<lb/>qui ſont accordees à en faire comme vous<lb/>m'en conſeillerez.</orig>
+            <reg resp="#relecture-claude">Je déclare aussi que je ne donnerai plus de survivances, me remettant pour celles qui sont accordées à en faire comme vous m'en conseillerez.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s97">
+            <orig><lb/>Il eſt tres-neceſſaire de reigler les euoca¬<lb/>tions, les graces, remiſſions, &amp; abolitions, &amp;<lb/>que la iuſtice ſoit plus prompte &amp; moins à<lb/>la charge du peuple, &amp; les crimes ſoiẽt exa¬<lb/>ctement punis.</orig>
+            <reg resp="#relecture-claude">Il est très nécessaire de régler les évocations, les grâces, rémissions, et abolitions, et que la justice soit plus prompte et moins à la charge du peuple, et les crimes soient exactement punis.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s98">
+            <orig><lb/>Vous n'oublierez auſſi l'enrichiſſement<lb/>des Arts &amp; des Sciences, l'embelliſſement<lb/>des villes de mon Royaume, reiglement du<lb/>commerce &amp; de la marchandiſe, tant de la<lb/>mer que de la terre, retranchant du luxe, &amp;<lb/>des ſuperfluitez, &amp; taxation des choſes, qui<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$21/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>ſont montees à vn prix exceſſif.</orig>
+            <reg resp="#relecture-claude">Vous n'oublierez aussi l'enrichissement des Arts et des Sciences, l'embellissement des villes de mon Royaume, règlement du commerce et de la marchandise, tant de la mer que de la terre, retranchant du luxe, et des superfluités, et taxation des choses, qui sont montées à un prix excessif.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s99">
+            <orig><lb/>Le rafreſchiſſement des anciennes ordõ¬<lb/>nances, concernans l'auctorité &amp; la dignité<lb/>du Prince ſouuerain, &amp; la reuerence qui luy<lb/>eſt deuë &amp; à ſes Magiſtrats, ſera embraſſé<lb/>par vous, ainſi que la raiſon le veut.</orig>
+            <reg resp="#relecture-claude">Le rafraîchissement des anciennes ordonnances, concernant l'autorité et la dignité du Prince souverain, et la révérence qui lui est due et à ses Magistrats, sera embrassé par vous, ainsi que la raison le veut.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s100">
+            <orig><lb/>La iuſte crainte que vous auriez de tom¬<lb/>ber apres ma mort, ſoubs la dominatiõ d'vn<lb/>Roy heretique, s'il aduenoit que Dieu nous<lb/>fortunaſt tant que de ne me donner lignee,<lb/>n'eſt pas plus enracinee dans vos cœurs que<lb/>dans le mien.</orig>
+            <reg resp="#relecture-claude">La juste crainte que vous auriez de tomber après ma mort, sous la domination d'un Roi hérétique, s'il advenait que Dieu nous fortunât tant que de ne me donner lignée, n'est pas plus enracinée dans vos cœurs que dans le mien.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s101"><orig><lb/>Et i'atteſte deuant Dieu, que ie n'ay pas<lb/>mon ſalut plus affecté, que i'ay de vous en<lb/>oſter &amp; la crainte &amp; l'effect.</orig><reg cert="high">Et j'atteste devant Dieu, que je n'ai pas mon salut plus affecté, que j'ai de vous en ôter et la crainte et l'effet.</reg></seg> <seg xml:id="laharanguefaicte00henr_s102"><orig>C'eſt pourquoy<lb/>i'ay faict quaſi principalement mon ſainct<lb/>Edict d'vnion, &amp; pour abolir ceſte damna¬<lb/>ble hereſie, lequel encores que ie l'aye iuré<lb/>treſſainctement &amp; ſolennellement, en lieu<lb/>&amp; deuant celuy qui apporte toute conſtan¬<lb/>ce à tenir irreuocables les bõs &amp; ſaincts ſer¬<lb/>mens:</orig><reg resp="#relecture-claude">C'est pourquoi j'ai fait quasi principalement mon saint Édit d'union, et pour abolir cette damnable hérésie, lequel encore que je l'aie juré très saintement et solennellement, en lieu et devant celui qui apporte toute constance à tenir irrévocables les bons et saints serments:</reg></seg> <seg xml:id="laharanguefaicte00henr_s103"><orig>Ie ſuis d'aduis pour le rẽdre plus ſta¬<lb/>ble, que nous en facions vne des Loix fon¬<lb/>damentales du Royaume, &amp; qu'à ce pro¬<lb/>chain iour de Mardy, en ce meſme lieu &amp;<lb/>en ceſte meſme &amp; notable aſſemblee de<lb/>tous mes Eſtats, nous la iurions tous, à ce<fw type="quiremarks"><lb/>que</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$22/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="9"/><lb/>que iamais nul n'en pretende cauſe d'igno¬<lb/>rance.</orig><reg resp="#relecture-claude">Je suis d'avis pour le rendre plus stable, que nous en fassions une des Lois fondamentales du Royaume, et qu'à ce prochain jour de Mardi, en ce même lieu et en cette même et notable assemblée de tous mes États, nous la jurions tous, à ce que jamais nul n'en prétende cause d'ignorance.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s104"><orig><lb/>Et à fin que nos ſaincts deſirs ne ſoient<lb/>vains, par la faute de moyens, pouruoyez y<lb/>par les conſeils que vous me dõnerez, d'vn<lb/>tel ordre, que comme le manquement ne<lb/>viendra point de moy,</orig><reg resp="#relecture-claude">Et afin que nos saints désirs ne soient vains, par la faute de moyens, pourvoyez y par les conseils que vous me donnerez, d'un tel ordre, que comme le manquement ne viendra point de moi,</reg></seg> <seg xml:id="laharanguefaicte00henr_s105"><orig>il ne vienne auſſi du<lb/>peu de prouiſion que vous y aurez apporté,<lb/>à ce que les effects de noſtre bonne volonté<lb/>reüſſiſſent.</orig><reg cert="high">il ne vienne aussi du peu de provision que vous y aurez apporté, à ce que les effets de notre bonne volonté réussissent.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s106"><orig><lb/>Par mon ſainct Edict d'vnion, toutes au¬<lb/>tres ligues, que ſoubs mon auctorité, ne ſe<lb/>doiuent ſouffrir, &amp; quand il n'y ſeroit aſſez<lb/>clairement porté,</orig><reg cert="low">Par mon saint Édit d'union, toutes autres ligues, que sous mon autorité, ne se doivent souffrir, et quand il n'y serait assez clairement porté,</reg></seg> <seg xml:id="laharanguefaicte00henr_s107"><orig>ny Dieu, ny le deuoir ne<lb/>le permettent, &amp; ſont formellement con¬<lb/>traires: car toutes ligues, aſſociations, pra¬<lb/>tiques, menees, intelligences, leuees d'hom¬<lb/>mes &amp; d'argent,</orig><reg resp="#relecture-claude">ni Dieu, ni le devoir ne le permettent, et sont formellement contraires: car toutes ligues, associations, pratiques, menées, intelligences, levées d'hommes et d'argent,</reg></seg> <seg xml:id="laharanguefaicte00henr_s108"><orig>&amp; reception d'iceluy, tant<lb/>dedans que dehors le Royaume, ſont actes<lb/>de Roy, &amp; en toute Monarchie bien ordon¬<lb/>nee, crimes de leze Majeſté, ſans la permiſ¬<lb/>ſion du ſouuerain.</orig><reg resp="#relecture-claude">et réception d'icelui, tant dedans que dehors le Royaume, sont actes de Roi, et en toute Monarchie bien ordonnée, crimes de lèse-Majesté, sans la permission du souverain.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s109"><orig><lb/>Voulant bien de ma propre bouche, teſ¬<lb/>moignant ma bonté accouſtumee mettre<lb/>ſoubs le pied, pour ce regard, tout le paſſé:<lb/>mais comme ie ſuis obligé,</orig><reg cert="high">Voulant bien de ma propre bouche, témoignant ma bonté accoutumée mettre sous le pied, pour ce regard, tout le passé: mais comme je suis obligé,</reg></seg> <seg xml:id="laharanguefaicte00henr_s110"><orig>&amp; vous tous, de<lb/>conſeruer la dignité Royale, declarer que ie<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$23/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>cõfirme dés à preſent pour l'aduenir (apres<lb/>que la concluſion ſera faicte des Loix que<lb/>i'auray arreſtees en mes Eſtats ) attaints &amp;<lb/>conuaincus du meſme crime de leze Maje¬<lb/>ſté,</orig><reg resp="#relecture-claude">et vous tous, de conserver la dignité Royale, déclarer que je confirme dès à présent pour l'avenir (après que la conclusion sera faite des Lois que j'aurai arrêtées en mes États) atteints et convaincus du même crime de lèse-Majesté,</reg></seg> <seg xml:id="laharanguefaicte00henr_s111"><orig>ceux de mes ſubiects qui ne s'en depar¬<lb/>tiront, ou y tremperont ſans mon adueu, en<lb/>la forme deuë, ſeellee de mon grand ſeau.</orig><reg resp="#relecture-claude">ceux de mes sujets qui ne s'en départiront, ou y tremperont sans mon aveu, en la forme due, scellée de mon grand sceau.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s112"><orig><lb/>C'eſt en quoy ie m'aſſeure, que vous ferez<lb/>autant reluire voſtre felicité, me conſeillant<lb/>&amp; requerant de rafraichir &amp; fortifier ceſte<lb/>belle &amp; ancienne Loy, enracinee dans le<lb/>cœur des vrays François qui les defend.</orig><reg resp="#relecture-claude">C'est en quoi je m'assure, que vous ferez autant reluire votre félicité, me conseillant et requérant de rafraîchir et fortifier cette belle et ancienne Loi, enracinée dans le cœur des vrais Français qui les défend.</reg></seg> <seg xml:id="laharanguefaicte00henr_s113"><orig>Ce<lb/>qui ſera mis par paroles claires &amp; expreſſes:</orig><reg cert="low">Ce qui sera mis par paroles claires et expresses:</reg></seg><seg xml:id="laharanguefaicte00henr_s114"><orig><lb/>Ie me le dois &amp; à mon Royaume, &amp; vous<lb/>me le deuez, &amp; à l'Eſtat que vous repreſen¬<lb/>tez, &amp; ie vous en ſemonds deuant le Dieu<lb/>viuant.</orig><reg cert="high">Je me le dois et à mon Royaume, et vous me le devez, et à l'État que vous représentez, et je vous en semonds devant le Dieu vivant.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s115">
+            <orig><lb/>Par le paſſé, le bel ordre &amp; police exacte¬<lb/>ment obſerué entre les gens de guerre, ap¬<lb/>portoit vne admiration &amp; terreur de noſtre<lb/>nation, &amp; meſmes vne particuliere, &amp; ho¬<lb/>norable gloire à la nobleſſe Françoiſe.</orig>
+            <reg cert="high">Par le passé, le bel ordre et police exactement observé entre les gens de guerre, apportait une admiration et terreur de notre nation, et mêmes une particulière, et honorable gloire à la noblesse Française.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s116"><orig><lb/>Maintenant raquerons ceſt honneur, dõt<lb/>nous auons eſté remarquez ſur tous autres<lb/>Royaumes.</orig><reg resp="#relecture-claude">Maintenant racquérons cet honneur, dont nous avons été remarqués sur tous autres Royaumes.</reg></seg> <seg xml:id="laharanguefaicte00henr_s117"><orig>C'eſt à quoy ie me veux autant<lb/>pener, faictes en de meſme, à ce que l'ire<lb/>de Dieu s'appaiſe, &amp; que nos forces ſoient<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$24/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="10"/><lb/>pour conſeruer l'Eſtat, &amp; non pour le de¬<lb/>ſtruire,</orig><reg resp="#relecture-claude">C'est à quoi je me veux autant peiner, faites en de même, à ce que l'ire de Dieu s'apaise, et que nos forces soient pour conserver l'État, et non pour le détruire,</reg></seg> <seg xml:id="laharanguefaicte00henr_s118"><orig>donnant tant de contentemẽt &amp; de<lb/>ſoulagement à mes ſubiects, qu'ils deſirent<lb/>autant le gendarme ou l'hõme de pied, pour<lb/>leur hoſte, comme ils les craignent,</orig><reg cert="high">donnant tant de contentement et de soulagement à mes sujets, qu'ils désirent autant le gendarme ou l'homme de pied, pour leur hôte, comme ils les craignent,</reg></seg> <seg xml:id="laharanguefaicte00henr_s119"><orig>&amp; les<lb/>ont en horreur auec treſgrande raiſon.</orig><reg cert="low">et les ont en horreur avec très grande raison.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s120"><orig><lb/>Il me faſche infiniment que ie ne puis<lb/>maintenir ma dignité Royale, &amp; les char¬<lb/>ges neceſſaires du Royaume ſans argent:<lb/>car c'eſt ce qui me paſſionne le moins en<lb/>mon particulier que d'en auoir, mais c'eſt<lb/>vn mal neceſſaire.</orig><reg cert="high">Il me fâche infiniment que je ne puis maintenir ma dignité Royale, et les charges nécessaires du Royaume sans argent: car c'est ce qui me passionne le moins en mon particulier que d'en avoir, mais c'est un mal nécessaire.</reg></seg> <seg xml:id="laharanguefaicte00henr_s121"><orig>La guerre auſſi ne ſe peut<lb/>dignement faire ſans finances, &amp; puis que<lb/>noꝰ ſommes en quelque beau chemin d'ex¬<lb/>tirper ceſte maudite hereſie, il eſt beſoin de<lb/>grandes ſommes de deniers pour y parue¬<lb/>nir,</orig><reg resp="#relecture-claude">La guerre aussi ne se peut dignement faire sans finances, et puisque nous sommes en quelque beau chemin d'extirper cette maudite hérésie, il est besoin de grandes sommes de deniers pour y parvenir,</reg></seg> <seg xml:id="laharanguefaicte00henr_s122"><orig>ſans leſquels il ne faut point deguiſer la<lb/>verité, les forces ſeront plus à noſtre dõma¬<lb/>ge qu'à noſtre profit, &amp; toutesfois il ne ſe<lb/>peut faire aucun bõ exploict ſans en auoir.</orig><reg cert="low">sans lesquels il ne faut point déguiser la vérité, les forces seront plus à notre dommage qu'à notre profit, et toutefois il ne se peut faire aucun bon exploit sans en avoir.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s123">
+            <orig><lb/>Ie me promets doncques que de ma part,<lb/>n'y voulant rien eſpargner, vous y apporte¬<lb/>rez auſſi par effect le zele que vous m'auez<lb/>touſiours aſſeuré porter au ſeruice de Dieu,<lb/>&amp; au bien de l'Eſtat.</orig>
+            <reg cert="low">Je me promets donc que de ma part, n'y voulant rien épargner, vous y apporterez aussi par effet le zèle que vous m'avez toujours assuré porter au service de Dieu, et au bien de l'État.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s124"><orig><lb/>C'eſt pourquoy il faut, vous faiſant voir<lb/>par le menu le fonds de mes finances, que<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$25/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>vous ayez la conſideration que remonſtra<lb/>le Senat Romain à vn Empereur,</orig><reg resp="#relecture-claude">C'est pourquoi il faut, vous faisant voir par le menu le fonds de mes finances, que vous ayez la considération que remontra le Sénat Romain à un Empereur,</reg></seg> <seg xml:id="laharanguefaicte00henr_s125"><orig>lequel cõ¬<lb/>me ie voudrois, deſiroit de ſupprimer tous<lb/>les ſubſides, luy diſant que c'eſtoiẽt les nerfs<lb/>&amp; les muſcles qui contenoient le corps de<lb/>l'Eſtat,</orig><reg cert="high">lequel comme je voudrais, désirait de supprimer tous les subsides, lui disant que c'étaient les nerfs et les muscles qui contenaient le corps de l'État,</reg></seg> <seg xml:id="laharanguefaicte00henr_s126"><orig>&amp; leſquels eſtans oſtez, il venoit à ſe<lb/>diſſoudre &amp; deſaſſembler.</orig><reg cert="high">et lesquels étant ôtés, il venait à se dissoudre et désassembler.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s127">
+            <orig><lb/>Et toutesfois ie diray, que pleuſt à Dieu<lb/>que la neceſſité de mon Eſtat ne me cõtrai¬<lb/>gniſt à en auoir, &amp; que ie peuſſe faire tout<lb/>d'vn coup ce beau preſent à mon peuple, &amp;<lb/>que ma vie s'en abregeaſt, ne deſirant viure<lb/>qu'autant que ie ſeray vtile au ſeruice de<lb/>Dieu, &amp; à voſtre conſeruation.</orig>
+            <reg resp="#relecture-claude">Et toutefois je dirai, que plût à Dieu que la nécessité de mon État ne me contraignît à en avoir, et que je pusse faire tout d'un coup ce beau présent à mon peuple, et que ma vie s'en abrégeât, ne désirant vivre qu'autant que je serai utile au service de Dieu, et à votre conservation.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s128"><orig><lb/>Quant au reſte, de l'ordre requis en mes<lb/>finances, tant pour le ſoulagement de mon<lb/>peuple, ſoit ſur le nombre effrené des offi¬<lb/>ciers qui y ſont, ou pour les autres particu¬<lb/>laritez,</orig><reg cert="low">Quant au reste, de l'ordre requis en mes finances, tant pour le soulagement de mon peuple, soit sur le nombre effréné des officiers qui y sont, ou pour les autres particularités,</reg></seg> <seg xml:id="laharanguefaicte00henr_s129"><orig>ie m'aſſeure que vous y aurez l'eſ¬<lb/>gard neceſſaire par les propoſitiõs que vous<lb/>m'en ferez, comme eſtant l'vn des princi¬<lb/>paux piuots, ſur lequel &amp; nous &amp; tout le ge¬<lb/>neral de l'Eſtat,</orig><reg resp="#relecture-claude">je m'assure que vous y aurez l'égard nécessaire par les propositions que vous m'en ferez, comme étant l'un des principaux pivots, sur lequel et nous et tout le général de l'État,</reg></seg> <seg xml:id="laharanguefaicte00henr_s130"><orig>ſommes en bõne partie ap¬<lb/>puyez.</orig><reg cert="high">sommes en bonne partie appuyés.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s131">
+            <orig><lb/>Auſſi va-il de nos ames de pourueoir aux<lb/>debtes q̃ ie n'ay pas toutes faictes, &amp; leſquel¬<lb/>les eſtant celles du Royaume, vous en deuez<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$26/canvas"/><fw type="runningTitle"><lb/>AV ROY.</fw><milestone unit="page" n="11"/><lb/>auoir le ſoin: à quoy la foy publique &amp; la<lb/>preud'hommie oblige les hõmes: vous ver¬<lb/>rez quelles elles ſont.</orig>
+            <reg resp="#relecture-claude">Aussi va-t-il de nos âmes de pourvoir aux dettes que je n'ai pas toutes faites, et lesquelles étant celles du Royaume, vous en devez avoir le soin: à quoi la foi publique et la prud'homie oblige les hommes: vous verrez quelles elles sont.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s132">
+            <orig><lb/>Le Roy eſtant le tableau ſur lequel les<lb/>ſubiects apprennent à ſe former, c'eſt pour¬<lb/>quoy auec mon inclination naturelle, ie<lb/>mettray peine d'eſtablir vn tel reiglement<lb/>en ma perſonne &amp; en ma maiſon, qu'ils ſer¬<lb/>uiront de patrõ &amp; d'exemple à tout le reſte<lb/>de mon Royaume.</orig>
+            <reg cert="low">Le Roi étant le tableau sur lequel les sujets apprennent à se former, c'est pourquoi avec mon inclination naturelle, je mettrai peine d'établir un tel règlement en ma personne et en ma maison, qu'ils serviront de patron et d'exemple à tout le reste de mon Royaume.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s133"><orig><lb/>Or à fin de vous teſmoigner par effect, ce<lb/>que vous pouuez deſirer de moy, &amp; que i'ay<lb/>treſgraué dãs l'ame, pour le regard de ceſte<lb/>celebre aſſemblee (ayant pris l'entiere reſo¬<lb/>lution ſur vos Cayers,</orig><reg resp="#relecture-claude">Or afin de vous témoigner par effet, ce que vous pouvez désirer de moi, et que j'ai très gravé dans l'âme, pour le regard de cette célèbre assemblée (ayant pris l'entière résolution sur vos Cahiers,</reg></seg> <seg xml:id="laharanguefaicte00henr_s134"><orig>que ie vous prie que<lb/>ce ſoit au pluſtoſt, &amp; auec vos bons aduis &amp;<lb/>conſeils, ſelon que ie le vous declareray) Le<lb/>lendemain en l'Egliſe à ce que moy &amp; tous<lb/>mes ſubjects le ſcachent,</orig><reg resp="#relecture-claude">que je vous prie que ce soit au plus tôt, et avec vos bons avis et conseils, selon que je le vous déclarerai) Le lendemain en l'Église à ce que moi et tous mes sujets le sachent,</reg></seg> <seg xml:id="laharanguefaicte00henr_s135"><orig>&amp; tiennent pour<lb/>Loy inuiolable &amp; fondamentale, &amp; que nul<lb/>n'y puiſſe contreuenir qu'à ſa honte &amp; infa¬<lb/>mie, &amp; qu'il ne ſoit declaré pour iamais cri¬<lb/>minel de leze Majeſté,</orig><reg resp="#relecture-claude">et tiennent pour Loi inviolable et fondamentale, et que nul n'y puisse contrevenir qu'à sa honte et infamie, et qu'il ne soit déclaré pour jamais criminel de lèse-Majesté,</reg></seg> <seg xml:id="laharanguefaicte00henr_s136"><orig>&amp; deſerteur de ſa pa¬<lb/>trie, ains l'embraſſe de tout ſon pouuoir.</orig><reg cert="high">et déserteur de sa patrie, ains l'embrasse de tout son pouvoir.</reg></seg> <seg xml:id="laharanguefaicte00henr_s137"><orig>Ie<lb/>me veux lier par ſerment ſolemnel ſur les<lb/>ſainctes Euangiles, &amp; tous les Princes, Sei¬<lb/>gneurs &amp; Gentil-hommes, qui m'aſſiſtent<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$27/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>en ceſt office, auec vous les deputez de mes<lb/>Eſtats,</orig><reg cert="low">Je me veux lier par serment solennel sur les saintes Évangiles, et tous les Princes, Seigneurs et Gentilshommes, qui m'assistent en cet office, avec vous les députés de mes États,</reg></seg> <seg xml:id="laharanguefaicte00henr_s138"><orig>participans enſemble au bien heu¬<lb/>reux myſtere de noſtre redemptiõ, d'obſer¬<lb/>uer toutes les choſes que i'y auray arreſtees,<lb/>cõme Loix ſacrees, ſans me reſeruer à moy-<lb/>meſmes la licence de m'en departir à l'ad¬<lb/>uenir,</orig><reg resp="#relecture-claude">participants ensemble au bienheureux mystère de notre rédemption, d'observer toutes les choses que j'y aurai arrêtées, comme Lois sacrées, sans me réserver à moi-même la licence de m'en départir à l'avenir,</reg></seg> <seg xml:id="laharanguefaicte00henr_s139"><orig>pour quelque cauſe pretexte ou occa¬<lb/>ſion que ce ſoit, ſelon que ie l'auray arreſté<lb/>pour chaque poinct:</orig><reg cert="high">pour quelque cause prétexte ou occasion que ce soit, selon que je l'aurai arrêté pour chaque point:</reg></seg> <seg xml:id="laharanguefaicte00henr_s140"><orig>Et l'enuoyer auſſi toſt<lb/>apres par tous les Parlemens &amp; Bailliages<lb/>de mõ Royaume, pour eſtre faict le ſembla¬<lb/>ble, tant par les Eccleſiaſtiques, la Nobleſſe,<lb/>que le tiers Eſtat, auec declaration que qui<lb/>s'y oppoſera, ſera attaint &amp; conuaincu du<lb/>meſme crime de leze Majeſté.</orig><reg resp="#relecture-claude">Et l'envoyer aussitôt après par tous les Parlements et Bailliages de mon Royaume, pour être fait le semblable, tant par les Ecclésiastiques, la Noblesse, que le tiers État, avec déclaration que qui s'y opposera, sera atteint et convaincu du même crime de lèse-Majesté.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s141"><orig><lb/>Que s'il ſemble qu'en ce faiſant, ie me<lb/>ſoubs-mette trop volõtairement aux Loix<lb/>dont ie ſuis l'autheur, &amp; qui me diſpenſent<lb/>elles meſmes de leur Empire, &amp; que par ce<lb/>moyen ie rende la dignité Royale aucune¬<lb/>ment plus bornee &amp; limitee que mes pre¬<lb/>deceſſeurs:</orig><reg resp="#relecture-claude">Que s'il semble qu'en ce faisant, je me soumette trop volontairement aux Lois dont je suis l'auteur, et qui me dispensent elles-mêmes de leur Empire, et que par ce moyen je rende la dignité Royale aucunement plus bornée et limitée que mes prédécesseurs:</reg></seg> <seg xml:id="laharanguefaicte00henr_s142"><orig>C'eſt en quoy la vraye generoſi¬<lb/>té du bon Prince ſe cognoiſt, que de dreſſer<lb/>ſes penſees &amp; ſes actions ſelon la bõne Loy,<lb/>&amp; ſe bander du tout à ne la laiſſer corrom¬<lb/>pre.</orig><reg cert="low">C'est en quoi la vraie générosité du bon Prince se connaît, que de dresser ses pensées et ses actions selon la bonne Loi, et se bander du tout à ne la laisser corrompre.</reg></seg> <seg xml:id="laharanguefaicte00henr_s143"><orig>Et me ſuffira de reſpondre ce que dict<lb/>ce Roy à qui on remonſtroit, qu'il laiſſeroit<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$28/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="12"/><lb/>la Royauté moindre à ſes ſucceſſeurs, qu'il<lb/>ne l'auoit receuë de ſes peres, qui eſt qu'il la<lb/>leur lairroit beaucoup plus durable &amp; plus<lb/>aſſeuree.</orig><reg resp="#relecture-claude">Et me suffira de répondre ce que dit ce Roi à qui on remontrait, qu'il laisserait la Royauté moindre à ses successeurs, qu'il ne l'avait reçue de ses pères, qui est qu'il la leur lairrait beaucoup plus durable et plus assurée.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s144"><orig><lb/>Pour finir mon diſcours, apres auoir vſé<lb/>de l'auctorité, &amp; du commandement, ie viẽ¬<lb/>dray aux exhortations &amp; aux prieres, &amp;<lb/>vous coniureray tous par la reuerence que<lb/>vous deuez à Dieu,</orig><reg cert="low">Pour finir mon discours, après avoir usé de l'autorité, et du commandement, je viendrai aux exhortations et aux prières, et vous conjurerai tous par la révérence que vous devez à Dieu,</reg></seg> <seg xml:id="laharanguefaicte00henr_s145"><orig>qui m'a conſtitué ſur<lb/>vous, pour repreſenter ſon image, par le nõ<lb/>de vrays François, c'eſt à dire de paſſiõnez<lb/>amateurs de leur Prince naturel &amp; legiti¬<lb/>me,</orig><reg resp="#relecture-claude">qui m'a constitué sur vous, pour représenter son image, par le nom de vrais Français, c'est-à-dire de passionnés amateurs de leur Prince naturel et légitime,</reg></seg> <seg xml:id="laharanguefaicte00henr_s146"><orig>par les cendres &amp; la memoire de tãt de<lb/>Rois mes predeceſſeurs, qui vous ont ſi<lb/>doucement &amp; heureuſemẽt gouuernez, par<lb/>la charité que vous portez à voſtre Patrie,</orig><reg cert="low">par les cendres et la mémoire de tant de Rois mes prédécesseurs, qui vous ont si doucement et heureusement gouvernés, par la charité que vous portez à votre Patrie,</reg></seg><seg xml:id="laharanguefaicte00henr_s147"><orig><lb/>par les gaiges &amp; hoſtages qu'elle a de voſtre<lb/>fidelité, voz femmes, voz enfans, &amp; voz for¬<lb/>tunes domeſtiques, que vous embraſſiez à<lb/>bon eſcient ceſte occaſiõ: que vous vaquiez<lb/>du tout au ſoing du public,</orig><reg resp="#relecture-claude">par les gages et otages qu'elle a de votre fidélité, vos femmes, vos enfants, et vos fortunes domestiques, que vous embrassiez à bon escient cette occasion: que vous vaquiez du tout au soin du public,</reg></seg> <seg xml:id="laharanguefaicte00henr_s148"><orig>que vous vous<lb/>vniſſiez &amp; r'aliez auec moy pour combattre<lb/>les deſordres &amp; la corruption de ceſt Eſtat,<lb/>par voſtre ſuffiſance, par voſtre integrité,<lb/>par voſtre diligence,</orig><reg resp="#relecture-claude">que vous vous unissiez et ralliiez avec moi pour combattre les désordres et la corruption de cet État, par votre suffisance, par votre intégrité, par votre diligence,</reg></seg> <seg xml:id="laharanguefaicte00henr_s149"><orig>banniſſant toutes pen¬<lb/>ſees cõtraires, &amp; n'y apportãt à mon exem¬<lb/>ple que le ſeul deſir du ſalut vniuerſel, &amp;<fw type="quiremarks"><lb/>B iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$29/canvas"/><fw type="runningTitle"><lb/>HARANGVE</fw><lb/>auſſi alienez que moy, de toute autre ambi¬<lb/>tion,</orig><reg resp="#relecture-claude">bannissant toutes pensées contraires, et n'y apportant à mon exemple que le seul désir du salut universel, et aussi aliénés que moi, de toute autre ambition,</reg></seg> <seg xml:id="laharanguefaicte00henr_s150"><orig>que celle de bons ſubiects, comme ie<lb/>n'ay que celle de bon Roy.</orig><reg cert="high">que celle de bons sujets, comme je n'ai que celle de bon Roi.</reg></seg></p>
+        <p>
+          <seg xml:id="laharanguefaicte00henr_s151">
+            <orig><lb/>Si vous en vſez autrement, vous ſerez cõ¬<lb/>blez de maledictions, vous imprimerez vne<lb/>tache d'infamie perpetuelle à voſtre me¬<lb/>moire, vous oſterez à voſtre poſterité ce<lb/>beau tiltre de fidelité hereditaire enuers<lb/>voſtre Roy, qui vous a eſté ſi ſoingneuſe¬<lb/>ment acquis &amp; laiſſé par voz deuanciers.</orig>
+            <reg resp="#relecture-claude">Si vous en usez autrement, vous serez comblés de malédictions, vous imprimerez une tache d'infamie perpétuelle à votre mémoire, vous ôterez à votre postérité ce beau titre de fidélité héréditaire envers votre Roi, qui vous a été si soigneusement acquis et laissé par vos devanciers.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="laharanguefaicte00henr_s152"><orig><lb/>Et moy ie prendray à teſmoin le ciel &amp; la<lb/>terre, i'atteſteray la foy de Dieu &amp; des hõ¬<lb/>mes, qu'il n'aura point tenu à mon ſoin ny<lb/>à ma diligẽce,</orig><reg cert="high">Et moi je prendrai à témoin le ciel et la terre, j'attesterai la foi de Dieu et des hommes, qu'il n'aura point tenu à mon soin ni à ma diligence,</reg></seg> <seg xml:id="laharanguefaicte00henr_s153"><orig>que les deſordres de ce Roy¬<lb/>aume, n'ayent eſté reformez: mais que vous<lb/>auez abandonné voſtre Prince legitime, en<lb/>vne ſi digne, ſi ſaincte &amp; ſi louable action.</orig><reg resp="#relecture-claude">que les désordres de ce Royaume, n'aient été réformés: mais que vous avez abandonné votre Prince légitime, en une si digne, si sainte et si louable action.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s154"><orig><lb/>Et finalement, vous adiourneray à cõpa¬<lb/>roiſtre au dernier iour deuãt le Iuge des Iu¬<lb/>ges, là où les intentions &amp; les paſsiõs ſe ver¬<lb/>ront à deſcouuert,</orig><reg resp="#relecture-claude">Et finalement, vous ajournerai à comparaître au dernier jour devant le Juge des Juges, là où les intentions et les passions se verront à découvert,</reg></seg> <seg xml:id="laharanguefaicte00henr_s155"><orig>là où les maſques des ar¬<lb/>tifices &amp; des diſsimulations, ſeront leuez,<lb/>pour receuoir la punitiõ, que vous encour¬<lb/>riez de voſtre deſobeyſſance enuers voſtre<lb/>Roy,</orig><reg resp="#relecture-claude">là où les masques des artifices et des dissimulations, seront levés, pour recevoir la punition, que vous encourriez de votre désobéissance envers votre Roi,</reg></seg> <seg xml:id="laharanguefaicte00henr_s156"><orig>&amp; de voſtre peu de generoſité &amp;<lb/>loyauté enuers ſon Eſtat.<pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$30/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><milestone unit="page" n="13"/></orig><reg cert="high">et de votre peu de générosité et loyauté envers son État.</reg></seg></p>
+        <p><seg xml:id="laharanguefaicte00henr_s157"><orig><lb/>Ia Dieu ne plaiſe que ie le croye, mais<lb/>pluſtoſt que vous vous y gouuernerez, cõ¬<lb/>me ie me le promects de voz preud'hõmies,<lb/>affection &amp; fidelité: &amp; vous ferez œuure<lb/>agreable à Dieu,</orig><reg resp="#relecture-claude">Jà Dieu ne plaise que je le croie, mais plutôt que vous vous y gouvernerez, comme je me le promets de vos prud'homies, affection et fidélité: et vous ferez œuvre agréable à Dieu,</reg></seg> <seg xml:id="laharanguefaicte00henr_s158"><orig>&amp; à voſtre Roy, vous ſerez<lb/>benis de tout le monde, &amp; acquerrez la re¬<lb/>putation de cõſeruateurs de voſtre Patrie.</orig><reg resp="#relecture-claude">et à votre Roi, vous serez bénis de tout le monde, et acquerrez la réputation de conservateurs de votre Patrie.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="laharanguefaicte00henr_s159">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$31/canvas"/>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s160">
+            <orig><lb/>Au Roy.</orig>
+            <reg cert="high">Au Roi.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s161">
+            <orig><lb/>I.</orig>
+            <reg cert="high">I.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s162">
+              <orig><lb/><hi rend="drop-capital">M</hi>ON Dieu quel fleuue d'or ſ'eſcoule de vous, SIRE!</orig>
+              <reg cert="high">MON Dieu quel fleuve d'or s'écoule de vous, SIRE!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s163">
+              <orig><lb/>Quel breuuage charmeur des hommes &amp; des</orig>
+              <reg cert="high">Quel breuvage charmeur des hommes et des</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s164">
+              <orig><lb/>Dieux!</orig>
+              <reg cert="high">Dieux!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s165">
+              <orig><lb/>Ie croy que vous tireZ ce doux Nectar des Cieux,</orig>
+              <reg cert="high">Je crois que vous tirez ce doux Nectar des Cieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s166">
+              <orig><lb/>La langue d'vn mortel ne ſçauroit ſi bien dire:</orig>
+              <reg cert="high">La langue d'un mortel ne saurait si bien dire:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s167">
+              <orig><lb/>Mais quel graue diſcours qui les rochers attire</orig>
+              <reg cert="high">Mais quel grave discours qui les rochers attire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s168">
+              <orig><lb/>Pour quitter la durté d'vn ſiecle vicieux,</orig>
+              <reg resp="#relecture-claude">Pour quitter la durté d'un siècle vicieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s169">
+              <orig><lb/>Lors qu'en vous ſurmontant, grand Roy victorieux,</orig>
+              <reg cert="low">Lorsqu'en vous surmontant, grand Roi victorieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s170">
+              <orig><lb/>Vous r'emporteZ le prix où Pithon meſme aſpire!</orig>
+              <reg resp="#relecture-claude">Vous remportez le prix où Pithon même aspire!</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s171">
+              <orig><lb/>FRANCE, puis que ton Roy d'vn oracle diuin</orig>
+              <reg cert="high">FRANCE, puisque ton Roi d'un oracle divin</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s172">
+              <orig><lb/>Recognoiſſant ton mal ſ'en rend le medecin,</orig>
+              <reg cert="high">Reconnaissant ton mal s'en rend le médecin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s173">
+              <orig><lb/>Reſpire maintenant, ô ma France, reſpire:</orig>
+              <reg cert="high">Respire maintenant, ô ma France, respire:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s174">
+              <orig><lb/>Tu peux bien reſpirer, quand ſa diuine ardeur</orig>
+              <reg cert="high">Tu peux bien respirer, quand sa divine ardeur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s175">
+              <orig><lb/>T'inſpire ſon haleine, &amp; ſa voix, &amp; ſon cœur,</orig>
+              <reg cert="high">T'inspire son haleine, et sa voix, et son cœur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s176">
+              <orig><lb/>" Vn grand cœur pour guerdon rien qu'vn cœur ne de¬<lb/>ſire.</orig>
+              <reg resp="#relecture-claude">" Un grand cœur pour guerdon rien qu'un cœur ne désire.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$32/canvas"/>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s177">
+            <orig><lb/>II.</orig>
+            <reg cert="high">II.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s178">
+              <orig><lb/><hi rend="drop-capital">V</hi>OVS eſtes mon grand ROY, le pourtrait animé</orig>
+              <reg cert="low">VOUS êtes mon grand ROI, le portrait animé</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s179">
+              <orig><lb/> De ce grand Roy du Ciel, Roy qui par tout com¬<lb/>mande,</orig>
+              <reg cert="high">De ce grand Roi du Ciel, Roi qui partout commande,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s180">
+              <orig><lb/>Et voſtre peuple en vous qui l'exemple demande,</orig>
+              <reg cert="high">Et votre peuple en vous qui l'exemple demande,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s181">
+              <orig><lb/>A vos plus ſainctes meurs veut eſtre refermé:</orig>
+              <reg resp="#relecture-claude">À vos plus saintes mœurs veut être refermé:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s182">
+              <orig><lb/>Preſque l'honneur de Dieu dans le ciel r'enfermé</orig>
+              <reg resp="#relecture-claude">Presque l'honneur de Dieu dans le ciel renfermé</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s183">
+              <orig><lb/>Se negligeoit çà bas, par l'impieté grande</orig>
+              <reg cert="high">Se négligeait çà bas, par l'impiété grande</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s184">
+              <orig><lb/>De nos ſiecles derniers, ſi voſtre pure offrande</orig>
+              <reg cert="high">De nos siècles derniers, si votre pure offrande</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s185">
+              <orig><lb/>Le r'appellant du ciel, n'euſt noZ cœurs r'enflammé.</orig>
+              <reg resp="#relecture-claude">Le rappelant du ciel, n'eût nos cœurs renflammé.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s186">
+              <orig><lb/>L'ignorance par vous à ce coup eſt domtée,</orig>
+              <reg cert="high">L'ignorance par vous à ce coup est domptée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s187">
+              <orig><lb/>A vous la Pieté, preſque au ciel remontée,</orig>
+              <reg cert="high">À vous la Piété, presque au ciel remontée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s188">
+              <orig><lb/>Pour troiſieſme couronne à ſa palme quitté:</orig>
+              <reg resp="#relecture-claude">Pour troisième couronne a sa palme quitté:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s189">
+              <orig><lb/>Quel eſpoir de bon-heur voſtre bonté nous donne,</orig>
+              <reg cert="high">Quel espoir de bonheur votre bonté nous donne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s190">
+              <orig><lb/>Puis que ſans offenſer ſa ſaincte Majeſté</orig>
+              <reg cert="high">Puisque sans offenser sa sainte Majesté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s191">
+              <orig><lb/>Voſtre ſubjet aſpire à ſemblable couronne?</orig>
+              <reg cert="high">Votre sujet aspire à semblable couronne?</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="laharanguefaicte00henr_s192">
+            <orig><lb/>Voſtre treſ-humble &amp; treſ-fidelle ſeruiteur &amp; ſubiect,</orig>
+            <reg cert="high">Votre très humble et très fidèle serviteur et sujet,</reg>
+          </seg>
+        </p>
+        <signed><seg xml:id="laharanguefaicte00henr_s193"><orig><lb/>CL.</orig><reg cert="high">CL.</reg></seg> <seg xml:id="laharanguefaicte00henr_s194"><orig>BINET, Lieutenant general en la Seneſchauſſee<lb/>&amp; ſiege Preſidial d'Auuergne, eſtably à Riom.</orig><reg resp="#relecture-claude">BINET, Lieutenant général en la Sénéchaussée et siège Présidial d'Auvergne, établi à Riom.</reg></seg></signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$33/canvas"/>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s195">
+            <orig><lb/>Au Roy.</orig>
+            <reg cert="high">Au Roi.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s196">
+              <orig><lb/><hi rend="drop-capital">S</hi>IRE, vos ſubiects font plus que iamais parai¬<lb/>ſtre</orig>
+              <reg cert="high">SIRE, vos sujets font plus que jamais paraître</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s197">
+              <orig><lb/>Leur bonne affection enuers leur Prince &amp;</orig>
+              <reg cert="high">Leur bonne affection envers leur Prince et</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s198">
+              <orig><lb/>Maiſtre,</orig>
+              <reg cert="high">Maître,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s199">
+              <orig><lb/>Se monſtrants deſireux, non ſeulement de voir</orig>
+              <reg cert="low">Se montrant désireux, non seulement de voir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s200">
+              <orig><lb/>Voſtre face Royale, ains comme en vn miroir</orig>
+              <reg cert="high">Votre face Royale, ains comme en un miroir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s201">
+              <orig><lb/>Regardans voſtre eſprit en la tresbelle Harangue,</orig>
+              <reg cert="low">Regardant votre esprit en la très belle Harangue,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s202">
+              <orig><lb/>Que voſtre Majeſté d'vne diſerte langue</orig>
+              <reg resp="#relecture-claude">Que votre Majesté d'une diserte langue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s203">
+              <orig><lb/>A faicte &amp; proferée aux Eſtats Generaux,</orig>
+              <reg resp="#relecture-claude">A faite et proférée aux États Généraux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s204">
+              <orig><lb/>Où la iuſte Themis deſcendant des cieux hauts,</orig>
+              <reg cert="high">Où la juste Thémis descendant des cieux hauts,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s205">
+              <orig><lb/>Eunomie, Dicé, &amp; de Dieu l'Ordonnance,</orig>
+              <reg cert="high">Eunomie, Dicé, et de Dieu l'Ordonnance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s206">
+              <orig><lb/>Et la bonne Police ont leur rang &amp; ſeance.</orig>
+              <reg cert="high">Et la bonne Police ont leur rang et séance.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s207">
+              <orig><lb/>O quel bien, diſent-ils, &amp; quel contentement</orig>
+              <reg cert="high">Ô quel bien, disent-ils, et quel contentement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s208">
+              <orig><lb/>Ce beau diſcours Royal met en l'entendement!</orig>
+              <reg cert="high">Ce beau discours Royal met en l'entendement!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s209">
+              <orig><lb/>O la grand'eſperance &amp; attente certaine</orig>
+              <reg resp="#relecture-claude">Ô la grand'espérance et attente certaine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s210">
+              <orig><lb/>Que nous auons de veoir, non en parolle vaine,</orig>
+              <reg cert="high">Que nous avons de voir, non en parole vaine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s211">
+              <orig><lb/>Mais en vn vray effect, vne ſaincte vnion,</orig>
+              <reg cert="high">Mais en un vrai effet, une sainte union,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s212">
+              <orig><lb/>Et en toute la France vne Religion:</orig>
+              <reg cert="high">Et en toute la France une Religion:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s213">
+              <orig><lb/>Sans craindre que iamais tant de mal nous aduienne,</orig>
+              <reg resp="#relecture-claude">Sans craindre que jamais tant de mal nous advienne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s214">
+              <orig><lb/>Qu'vne teſte heretique au Royaume paruienne.</orig>
+              <reg resp="#relecture-claude">Qu'une tête hérétique au Royaume parvienne.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s215">
+              <orig><lb/>HENRY y a pourueu par ſa diuine Loy,</orig>
+              <reg cert="high">HENRI y a pourvu par sa divine Loi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s216">
+              <orig><lb/>Et Loy fondamentale aſſeurant noſtre Foy.</orig>
+              <reg cert="high">Et Loi fondamentale assurant notre Foi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$34/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s217">
+              <orig><lb/>Prions donc touſiours Dieu qu'il luy face la grace</orig>
+              <reg resp="#relecture-claude">Prions donc toujours Dieu qu'il lui fasse la grâce</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s218">
+              <orig><lb/>Que nous voyons ſur nous commander de ſa race:</orig>
+              <reg resp="#relecture-claude">Que nous voyions sur nous commander de sa race:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s219">
+              <orig><lb/>Et que la Royne ſoit mere d'vn bel enfant</orig>
+              <reg resp="#relecture-claude">Et que la Reine soit mère d'un bel enfant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s220">
+              <orig><lb/>Qui ſuccede à ſon Pere, &amp; en vertu croiſſant,</orig>
+              <reg cert="high">Qui succède à son Père, et en vertu croissant,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s221">
+              <orig><lb/>Monſtre de quel eſtoc &amp; de quelle lignee</orig>
+              <reg cert="low">Montre de quel estoc et de quelle lignée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s222">
+              <orig><lb/>Il ſera deſcendu, par priere exaulcee.</orig>
+              <reg cert="low">Il sera descendu, par prière exaucée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s223">
+              <orig><lb/>DonneZ nous Tout puiſſant en France ce bon heur,</orig>
+              <reg resp="#relecture-claude">Donnez nous Tout puissant en France ce bonheur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s224">
+              <orig><lb/>Et chaſſeZ loing de nous l'Hereſie &amp; l'Erreur.</orig>
+              <reg cert="high">Et chassez loin de nous l'Hérésie et l'Erreur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed><seg xml:id="laharanguefaicte00henr_s225"><orig><lb/>Voſtre treshumble &amp; treſobeyſſant ſeruiteur &amp;<lb/>ſubiect Fed.</orig><reg resp="#relecture-claude">Votre très humble et très obéissant serviteur et sujet Fed.</reg></seg> <seg xml:id="laharanguefaicte00henr_s226"><orig>Morel, Lecteur &amp; Imprimeur<lb/>ordinaire de voſtre Majeſté.</orig><reg cert="high">Morel, Lecteur et Imprimeur ordinaire de votre Majesté.</reg></seg></signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$35/canvas"/>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s227">
+            <orig><lb/>Au Roy.</orig>
+            <reg cert="high">Au Roi.</reg>
+          </seg>
+          <seg xml:id="laharanguefaicte00henr_s228">
+            <orig><lb/>Sur la harangue prononcée aux Eſtats.</orig>
+            <reg cert="high">Sur la harangue prononcée aux États.</reg>
+          </seg>
+          <seg xml:id="laharanguefaicte00henr_s229">
+            <orig><lb/>SONNET.</orig>
+            <reg cert="high">SONNET.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s230">
+              <orig><lb/><hi rend="drop-capital">E</hi>N quel ruiſſeau des ſœurs, SIRE, en quel</orig>
+              <reg cert="high">EN quel ruisseau des sœurs, SIRE, en quel</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s231">
+              <orig><lb/>Hippocrene</orig>
+              <reg cert="high">Hippocrène</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s232">
+              <orig><lb/>A puiſé voſtre eſprit tant de douces liqueurs?</orig>
+              <reg cert="low">A puisé votre esprit tant de douces liqueurs?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s233">
+              <orig><lb/>Quelle rare Python verſe tant de douceurs</orig>
+              <reg cert="high">Quelle rare Python verse tant de douceurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s234">
+              <orig><lb/>En voZ mots plus ſuccrins qu'Hyble Cecropiéne?</orig>
+              <reg resp="#relecture-claude">En vos mots plus sucrins qu'Hyble Cécropienne?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s235">
+              <orig><lb/>Vrayment c'eſt bien gaigner ſur Rome, &amp; ſur Athene,</orig>
+              <reg cert="high">Vraiment c'est bien gagner sur Rome, et sur Athène,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s236">
+              <orig><lb/>Tous les lauriers d'honneur deuZ aux grands Orateurs,</orig>
+              <reg resp="#relecture-claude">Tous les lauriers d'honneur dus aux grands Orateurs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s237">
+              <orig><lb/>De voir que pour flechir la durté de noZ cœurs</orig>
+              <reg cert="high">De voir que pour fléchir la durté de nos cœurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s238">
+              <orig><lb/>Vn Roy né aux combats ſe change en Demoſthene.</orig>
+              <reg resp="#relecture-claude">Un Roi né aux combats se change en Démosthène.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s239">
+              <orig><lb/>Pleut à Dieu que tous ceux qui enfans d'Enyon</orig>
+              <reg cert="low">Plût à Dieu que tous ceux qui enfants d'Enyon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s240">
+              <orig><lb/>Empeſchent, ô grand Roy, des voſtres l'vnion</orig>
+              <reg cert="low">Empêchent, ô grand Roi, des vôtres l'union</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s241">
+              <orig><lb/>Preſens euſſent ſenty voZ beaux traicts d'eloquence:</orig>
+              <reg cert="low">Présents eussent senti vos beaux traits d'éloquence:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s242">
+              <orig><lb/>Vous eußieZ arraché voire aux plus inhumains</orig>
+              <reg cert="high">Vous eussiez arraché voire aux plus inhumains</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s243">
+              <orig><lb/>De l'ame les rancueurs, &amp; le glaiue des mains,</orig>
+              <reg resp="#relecture-claude">De l'âme les rancœurs, et le glaive des mains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s244">
+              <orig><lb/>Appaiſant ſans fureur les fureurs de la France.</orig>
+              <reg resp="#relecture-claude">Apaisant sans fureur les fureurs de la France.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s245">
+            <orig><lb/>QVATRAIN.</orig>
+            <reg resp="#relecture-claude">QUATRAIN.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s246">
+              <orig><lb/><hi rend="drop-capital">B</hi>Ien dire c'eſt beaucoup, bien faire eſt d'auantage,</orig>
+              <reg cert="low">BIen dire c'est beaucoup, bien faire est davantage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s247">
+              <orig><lb/>En vn reformateur du peuple vitieux:</orig>
+              <reg resp="#relecture-claude">En un réformateur du peuple vicieux:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s248">
+              <orig><lb/>Außi le grand HENRY merueille de noſtre âge,</orig>
+              <reg cert="low">Aussi le grand HENRI merveille de notre âge,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="laharanguefaicte00henr_s249">
+              <orig><lb/>Dit bien, &amp; bien faiſant nous monſtre à faire mieux.</orig>
+              <reg cert="low">Dit bien, et bien faisant nous montre à faire mieux.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="laharanguefaicte00henr_s250">
+            <orig><lb/>Voſtre treſ-humble ſeruiteur &amp; ſubiect</orig>
+            <reg cert="high">Votre très humble serviteur et sujet</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="laharanguefaicte00henr_s251">
+            <orig><lb/>I. ROBELIN.</orig>
+            <reg cert="high">I. ROBELIN.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$36/canvas"/>
+        <head>
+          <seg xml:id="laharanguefaicte00henr_s252">
+            <orig><lb/>Sommaire du Priuilege.</orig>
+            <reg cert="high">Sommaire du Privilège.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="laharanguefaicte00henr_s253"><orig><lb/><hi rend="drop-capital">P</hi>Ar Priuilege ſpecial du Roy donné à Bloys<lb/>le xxj. iour d'Octobre, ſigné, par le Roy eſtãt<lb/>en ſon Conſeil, Habert: &amp; ſeellé du grand ſeel<lb/>dudit Seigneur en cire iaulne ſur ſimple queuë,</orig><reg resp="#relecture-claude">PAr Privilège spécial du Roi donné à Blois le xxi. jour d'Octobre, signé, par le Roi étant en son Conseil, Habert: et scellé du grand sceau dudit Seigneur en cire jaune sur simple queue,</reg></seg><seg xml:id="laharanguefaicte00henr_s254"><orig><lb/>il eſt permis à Federic Morel ſon Imprimeur or¬<lb/>dinaire, &amp; à Iamet Mettayer, d'imprimer, ou<lb/>faire imprimer, vendre &amp; debiter les ordonnan¬<lb/>ces qui ſeront par ſa Majeſté faictes,</orig><reg resp="#relecture-claude">il est permis à Frédéric Morel son Imprimeur ordinaire, et à Jamet Mettayer, d'imprimer, ou faire imprimer, vendre et débiter les ordonnances qui seront par sa Majesté faites,</reg></seg> <seg xml:id="laharanguefaicte00henr_s255"><orig>reſolues &amp;<lb/>arreſtées en l'aſſemblée des Eſtats generaux te¬<lb/>nus à Blois, auecques les harãgues, oraiſons, re¬<lb/>mõſtrances &amp; Caiers, qui aurõt eſté ſur ce faicts,</orig><reg resp="#relecture-claude">résolues et arrêtées en l'assemblée des États généraux tenus à Blois, avec les harangues, oraisons, remontrances et Cahiers, qui auront été sur ce faits,</reg></seg><seg xml:id="laharanguefaicte00henr_s256"><orig><lb/>ſans qu'autres Libraires, &amp; Imprimeurs les puiſ¬<lb/>ſent imprimer, ne faire imprimer, ſur les peines<lb/>y contenues.</orig><reg cert="high">sans qu'autres Libraires, et Imprimeurs les puissent imprimer, ne faire imprimer, sur les peines y contenues.</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$44/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$45/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0047.jp2/full/max/0/default.jpg" n="47" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$46/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0048.jp2/full/max/0/default.jpg" n="48" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$47/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0049.jp2/full/max/0/default.jpg" n="49" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$48/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/laharanguefaicte00henr%2Flaharanguefaicte00henr_jp2.zip%2Flaharanguefaicte00henr_jp2%2Flaharanguefaicte00henr_0050.jp2/full/max/0/default.jpg" n="50" corresp="https://iiif.archive.org/iiif/laharanguefaicte00henr$49/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

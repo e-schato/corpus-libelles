@@ -1,0 +1,359 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bref de N.S. pere le pape Gregoire XIIII. a la ville de Paris</title>
+        <author>
+          <orgName>Église catholique. pape (1590-1591 : Grégoire XIV)</orgName>
+        </author>
+        <author>
+          <persName>Grégoire XIV, pape (1535-1591)</persName>
+        </author>
+        <author>
+          <persName>Landriani, Marsilio</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0107</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>Église catholique. pape (1590-1591 : Grégoire XIV)</orgName>
+          </author>
+          <author>
+            <persName>Grégoire XIV, pape (1535-1591)</persName>
+          </author>
+          <author>
+            <persName>Landriani, Marsilio</persName>
+          </author>
+          <title>Bref de N.S. pere le pape Gregoire XIIII. a la ville de Paris</title>
+          <publisher>Morel, Fédéric</publisher>
+          <date when="1591">1591</date>
+          <extent>8, 6 pages ;17 cm</extent>
+          <idno type="OCLC">983817176</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1591c no.2</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">brefdensper00cath</idno>
+                <idno type="ARK">ark:/13960/t47q4dn3r</idno>
+                <ref target="https://archive.org/details/brefdensper00cath">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/brefdensper00cath/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-29">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0107</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/brefdensper00cath$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/brefdensper00cath$1/canvas"/>
+        <note type="handwritten"><lb/>sggx<lb/>9 opusc</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/brefdensper00cath$2/canvas"/>
+        <note type="handwritten"><lb/>2</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/brefdensper00cath$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/brefdensper00cath$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/brefdensper00cath$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/brefdensper00cath$6/canvas"/>
+        <note type="handwritten"><lb/>73</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="brefdensper00cath_s1">
+              <orig><lb/>BREF DE N. S.</orig>
+              <reg resp="#relecture-claude">BREF DE N. S.</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s2">
+              <orig><lb/>PERE LE PAPE GRE¬<lb/>GOIRE XIIII. A LA VILLE</orig>
+              <reg resp="#relecture-claude">PÈRE LE PAPE GRÉGOIRE XIIII. À LA VILLE</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s3">
+              <orig><lb/>de Paris. Auec la Miſſiue de Mon¬<lb/>ſeigneur Landriano Nunce de ſa</orig>
+              <reg resp="#relecture-claude">de Paris. Avec la Missive de Monseigneur Landriano Nonce de sa</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s4">
+              <orig><lb/>S^té en ce Royaume, enuoyee à</orig>
+              <reg resp="#relecture-claude">Sainteté en ce Royaume, envoyée à</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s5">
+              <orig><lb/>Meſſieurs les Preuoſt des Marchãs</orig>
+              <reg cert="low">Messieurs les Prévôt des Marchands</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s6">
+              <orig><lb/>&amp; Eſcheuins de ladicte ville.</orig>
+              <reg cert="low">et Échevins de ladite ville.</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s7">
+              <orig><lb/>A PARIS.</orig>
+              <reg cert="high">À PARIS.</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s8">
+              <orig><lb/>Par Fed. Morel Imprimeur ordi¬<lb/>naire du Roy, rue S. Iacques,</orig>
+              <reg cert="high">Par Fed. Morel Imprimeur ordinaire du Roi, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s9">
+              <orig><lb/>à la Fontaine.</orig>
+              <reg cert="high">à la Fontaine.</reg>
+            </seg>
+            <seg xml:id="brefdensper00cath_s10">
+              <orig><lb/>M. D. XCI.<pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/brefdensper00cath$7/canvas"/><milestone unit="page" n="2"/></orig>
+              <reg cert="low">M. D. XCI.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>x</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1591c</note>
+      </div>
+      <div>
+        <head><seg xml:id="brefdensper00cath_s11"><orig><lb/>GREGORIVS PP.</orig><reg resp="#relecture-claude">GREGORIUS PP.</reg></seg> <seg xml:id="brefdensper00cath_s12"><orig>XIIII.</orig><reg cert="high">XIIII.</reg></seg></head>
+        <p><seg xml:id="brefdensper00cath_s13"><orig><lb/><hi rend="drop-capital">D</hi>Jlecti Filij Salutem &amp;<lb/>Apoſtolicam benedictio¬<lb/>nem.</orig><reg resp="#relecture-claude">DIlecti Filii Salutem et Apostolicam benedictionem.</reg></seg> <seg xml:id="brefdensper00cath_s14"><orig>Ad Pontificatus ſu¬<lb/>blimitatem aſſumpti, ve¬<lb/>ſtræ recordatione virtutis,<lb/>quam antea omnium piorum commen¬<lb/>datione conclamatam acceperamus, pecu¬<lb/>liare nobis onus iniunctum ſentimus pro<lb/>veſtra incolumitate &amp; ſalute,</orig><reg resp="#relecture-claude">Ad Pontificatus sublimitatem assumpti, vestræ recordatione virtutis, quam antea omnium piorum commendatione conclamatam acceperamus, peculiare nobis onus injunctum sentimus pro vestra incolumitate et salute,</reg></seg> <seg xml:id="brefdensper00cath_s15"><orig>tot vestra<lb/>præclara facinora in tuenda primùm Ca¬<lb/>tholica Religione non verbis ſolùm, ſed fa¬<lb/>ctis: in propellendis fidei eiuſdem hoſtibus,<lb/>&amp; in ſuſtinendis,</orig><reg resp="#relecture-claude">tot vestra præclara facinora in tuenda primum Catholica Religione non verbis solum, sed factis: in propellendis fidei ejusdem hostibus, et in sustinendis,</reg></seg> <seg xml:id="brefdensper00cath_s16"><orig>Dej ſolius cauſa, tam dif¬<lb/>ficili obſidione, iniuriis, rapinis &amp; direpti¬<lb/>onibus, vndique veſtra circũ vaſtantibus,<lb/>debitis laudibus proſequi.</orig><reg resp="#relecture-claude">Dei solius causa, tam difficili obsidione, injuriis, rapinis et direptionibus, undique vestra circum vastantibus, debitis laudibus prosequi.</reg></seg> <seg xml:id="brefdensper00cath_s17"><orig>Verùm hæc om¬<lb/>nia clara &amp; æterni honoris mercede mu¬<lb/>tabuntur, &amp; magni apud nos &amp; Apo¬<lb/>ſtolicam ſedem, omnéſque fideles, ſemper<lb/>æſtimabuntur.</orig><reg resp="#relecture-claude">Verum hæc omnia clara et æterni honoris mercede mutabuntur, et magni apud nos et Apostolicam sedem, omnesque fideles, semper æstimabuntur.</reg></seg> <seg xml:id="brefdensper00cath_s18"><orig>Nec prætereundum eſt quod<pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/brefdensper00cath$8/canvas"/><note type="handwritten"><lb/>48-1127</note><note type="handwritten"><lb/>74</note><milestone unit="page" n="3"/><lb/>exẽplum veſtrũ ſecutus multiplex populus<lb/>confeſſus eſt vobiſcum pariter, &amp; ob cõne¬<lb/>xionem vinculi fortiſſimæ Charitatis pari¬<lb/>ter digna retributionis corona dignus re¬<lb/>putatus.</orig><reg resp="#relecture-claude">Nec prætereundum est quod exemplum vestrum secutus multiplex populus confessus est vobiscum pariter, et ob connexionem vinculi fortissimæ Caritatis pariter digna retributionis corona dignus reputatus.</reg></seg> <seg xml:id="brefdensper00cath_s19"><orig>Vnde hic vobis quaſi triumphus,<lb/>niſi pro merito religionis veſtræ, qua ſem¬<lb/>per in Eccleſia eius viguiſtis, conſeruantes<lb/>firmiter Dominica mãdata, &amp; Fidei Ca¬<lb/>tholicæ depoſitum cuſtodientes?</orig><reg resp="#relecture-claude">Unde hic vobis quasi triumphus, nisi pro merito religionis vestræ, qua semper in Ecclesia ejus viguistis, conservantes firmiter Dominica mandata, et Fidei Catholicæ depositum custodientes?</reg></seg> <seg xml:id="brefdensper00cath_s20"><orig>Beatus<lb/>populus cuius Dominus Deus eius.</orig><reg resp="#relecture-claude">Beatus populus cujus Dominus Deus ejus.</reg></seg><seg xml:id="brefdensper00cath_s21"><orig><lb/>Et quoniam ſuſtinuiſtis, ecce ad ianuas<lb/>Dominus ſtat pro vobis, nobíſque præcipit<lb/>occurrere neceßitatibus veſtris.</orig><reg resp="#relecture-claude">Et quoniam sustinuistis, ecce ad januas Dominus stat pro vobis, nobisque præcipit occurrere necessitatibus vestris.</reg></seg> <seg xml:id="brefdensper00cath_s22"><orig>Quocirca<lb/>cùm primum licuit dilectum filium Comi¬<lb/>tem Herculem noſtrum ex fratre nepotem<lb/>cum valido robore tam equitum quàm mi¬<lb/>litum Jtalorum &amp; Heluetiorum ad ve¬<lb/>ſtrum auxilium deſtinauimus.</orig><reg resp="#relecture-claude">Quocirca cum primum licuit dilectum filium Comitem Herculem nostrum ex fratre nepotem cum valido robore tam equitum quam militum Italorum et Helvetiorum ad vestrum auxilium destinavimus.</reg></seg> <seg xml:id="brefdensper00cath_s23"><orig>Scribimus<lb/>etiam de ſententia noſtra ad Proceres &amp;<lb/>Clerũ Regni.</orig><reg resp="#relecture-claude">Scribimus etiam de sententia nostra ad Proceres et Clerum Regni.</reg></seg> <seg xml:id="brefdensper00cath_s24"><orig>Vtq́ue monita &amp; iuſſa no¬<lb/>ſtra ſuum ſortiri poßint effectum, mittimus<lb/>etiam dilectum filium, Magiſtrum Marſi¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/brefdensper00cath$9/canvas"/><milestone unit="page" n="4"/><lb/>lium Landrianum vtriuſque ſignaturæ<lb/>Referendarium noſtrum,</orig><reg resp="#relecture-claude">Utque monita et jussa nostra suum sortiri possint effectum, mittimus etiam dilectum filium, Magistrum Marsilium Landrianum utriusque signaturæ Referendarium nostrum,</reg></seg> <seg xml:id="brefdensper00cath_s25"><orig>&amp; Sedis Apoſto¬<lb/>licæ in isto Regno Nuntium, virum in re¬<lb/>bus agẽdis ſingulari fide &amp; præſtanti pru¬<lb/>dentia præditum, de cuius virtute &amp; ex¬<lb/>perientia plurimum in Domino cõfidimus,</orig><reg cert="low">et Sedis Apostolicæ in isto Regno Nuntium, virum in rebus agendis singulari fide et præstanti prudentia præditum, de cujus virtute et experientia plurimum in Domino confidimus,</reg></seg><seg xml:id="brefdensper00cath_s26"><orig><lb/>cui dedimus in mandatis vt vos conueniat,<lb/>déque noſtri animi ſententia cõmonefaciat.</orig><reg resp="#relecture-claude">cui dedimus in mandatis ut vos conveniat, deque nostri animi sententia commonefaciat.</reg></seg><seg xml:id="brefdensper00cath_s27"><orig><lb/>Vt autem eidẽ fidem adhibere velitis, quã<lb/>nobis ſi pręſentes eſſemus adhiberetis, à<lb/>veſtra pietate requirimꝰ.</orig><reg resp="#relecture-claude">Ut autem eidem fidem adhibere velitis, quam nobis si præsentes essemus adhiberetis, a vestra pietate requirimus.</reg></seg> <seg xml:id="brefdensper00cath_s28"><orig>Nos veſtra cauſa<lb/>facimus quod noſtrum eſt, &amp; orationibus<lb/>apud Deum inſtamus, vt ipſe ſuppleat<lb/>quod ſuum eſt.</orig><reg resp="#relecture-claude">Nos vestra causa facimus quod nostrum est, et orationibus apud Deum instamus, ut ipse suppleat quod suum est.</reg></seg> <seg xml:id="brefdensper00cath_s29"><orig>Interim per Apoſtolicam<lb/>benedictionẽ quam vobis paternè imper¬<lb/>timur, diuinum adiutorium in Domino<lb/>deprecamur.</orig><reg resp="#relecture-claude">Interim per Apostolicam benedictionem quam vobis paterne impertimur, divinum adjutorium in Domino deprecamur.</reg></seg> <seg xml:id="brefdensper00cath_s30"><orig>Datum Romæ apud Sanctũ<lb/>Petrum, ſub annulo Piſcatoris, die xxviij<lb/>Martij.</orig><reg resp="#relecture-claude">Datum Romæ apud Sanctum Petrum, sub annulo Piscatoris, die xxviii Martii.</reg></seg> <seg xml:id="brefdensper00cath_s31"><orig>M. D. XCI.</orig><reg cert="low">M. D. XCI.</reg></seg> <seg xml:id="brefdensper00cath_s32"><orig>Pont. noſtri anno<lb/>primo.</orig><reg resp="#relecture-claude">Pont. nostri anno primo.</reg></seg></p>
+        <signed>
+          <seg xml:id="brefdensper00cath_s33">
+            <orig><lb/>M. Veſtrius Barbianus.</orig>
+            <reg resp="#relecture-claude">M. Vestrius Barbianus.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/brefdensper00cath$10/canvas"/>
+        <note type="handwritten"><lb/>75</note>
+        <milestone unit="page" n="5"/>
+      </div>
+      <div>
+        <head><seg xml:id="brefdensper00cath_s34"><orig><lb/>GREGOIRE PP.</orig><reg resp="#relecture-claude">GRÉGOIRE PP.</reg></seg> <seg xml:id="brefdensper00cath_s35"><orig>XIIII.</orig><reg cert="high">XIIII.</reg></seg></head>
+        <p><seg xml:id="brefdensper00cath_s36"><orig><lb/><hi rend="drop-capital">N</hi>os fils bien aymez Salut &amp;<lb/>Apoſtolique benediction.</orig><reg resp="#relecture-claude">Nos fils bien aimés Salut et Apostolique bénédiction.</reg></seg><seg xml:id="brefdensper00cath_s37"><orig><lb/>Ayants eſté eſleuéz en la<lb/>ſouueraine dignité du Põ¬<lb/>tificat, &amp; nous reſouuenans de voſtre<lb/>vertu, de laquelle nous auons eſté cy<lb/>deuãt deuëmẽt informez par les auis<lb/>&amp; rapports de tous les gens de bien:<lb/>nous auõs eſtimé q̃ c'eſtoit vne charge<lb/>qui nous touchoit particulierement,</orig><reg resp="#relecture-claude">Ayant été élevés en la souveraine dignité du Pontificat, et nous ressouvenant de votre vertu, de laquelle nous avons été ci-devant dûment informés par les avis et rapports de tous les gens de bien: nous avons estimé que c'était une charge qui nous touchait particulièrement,</reg></seg><seg xml:id="brefdensper00cath_s38"><orig><lb/>pour voſtre ſalut &amp; conſeruation, de<lb/>celebrer vos louables deportemens,<lb/>par les louanges qui leur ſont deues:<lb/>premierement en ce que vous auez<lb/>defendu la religion Catholique,</orig><reg resp="#relecture-claude">pour votre salut et conservation, de célébrer vos louables déportements, par les louanges qui leur sont dues: premièrement en ce que vous avez défendu la religion Catholique,</reg></seg> <seg xml:id="brefdensper00cath_s39"><orig>non<lb/>de parolles ſeulement, mais auſſi par<lb/>les effects: en repouſſant les ennemis<lb/>de la Foy, &amp; ſuportant, pour la ſeule<lb/>cauſe de Dieu, durant vn ſi long &amp;<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/brefdensper00cath$11/canvas"/><milestone unit="page" n="6"/><lb/>dangereux ſiege,</orig><reg cert="high">non de paroles seulement, mais aussi par les effets: en repoussant les ennemis de la Foi, et supportant, pour la seule cause de Dieu, durant un si long et dangereux siège,</reg></seg> <seg xml:id="brefdensper00cath_s40"><orig>toutes ſortes d'iniu¬<lb/>res, ruines &amp; voleries, par leſquelles<lb/>vos biens &amp; moyens ont eſté de tous<lb/>coſtez ſaccagez &amp; pillez.</orig><reg resp="#relecture-claude">toutes sortes d'injures, ruines et voleries, par lesquelles vos biens et moyens ont été de tous côtés saccagés et pillés.</reg></seg> <seg xml:id="brefdensper00cath_s41"><orig>Mais cõme<lb/>toutes ces belles actions ſerõt recom¬<lb/>penſees du loyer d'vn hõneur eternel:<lb/>auſſi ſeront elles touſiours en ſingu¬<lb/>liere recommandation enuers nous,<lb/>le S. Siege Apoſtolique, &amp; enuers tous<lb/>les fideles catholiques.</orig><reg cert="low">Mais comme toutes ces belles actions seront récompensées du loyer d'un honneur éternel: aussi seront elles toujours en singulière recommandation envers nous, le S. Siège Apostolique, et envers tous les fidèles catholiques.</reg></seg> <seg xml:id="brefdensper00cath_s42"><orig>En quoy n'eſt<lb/>à oublier qu'à voſtre exemple &amp; imi¬<lb/>tation vn grand nombre de peuple a<lb/>pareillement ſouffert &amp; enduré auec<lb/>vous, &amp; merité par l'eſtroit lien d'vne<lb/>treſardente charité, vne couronne<lb/>digne de retribution.</orig><reg resp="#relecture-claude">En quoi n'est à oublier qu'à votre exemple et imitation un grand nombre de peuple a pareillement souffert et enduré avec vous, et mérité par l'étroit lien d'une très ardente charité, une couronne digne de rétribution.</reg></seg> <seg xml:id="brefdensper00cath_s43"><orig>Et d'où ceſte eſ¬<lb/>pece de triõphe, ſinon pour le grand<lb/>zele qu'auez à voſtre religiõ qui vous<lb/>a rẽdus touſiours floriſſans en l'Egli¬<lb/>ſe de Dieu, gardant auec cõſtance &amp;<lb/>fermeté les cõmandemens de noſtre<lb/>Seigneur &amp; cõſeruant ſoigneuſemẽt<pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/brefdensper00cath$12/canvas"/><note type="handwritten"><lb/>76</note><milestone unit="page" n="7"/><lb/>le depoſt de la Foy &amp; Religion Ca¬<lb/>tholicque?</orig><reg resp="#relecture-claude">Et d'où cette espèce de triomphe, sinon pour le grand zèle qu'avez à votre religion qui vous a rendus toujours florissants en l'Église de Dieu, gardant avec constance et fermeté les commandements de notre Seigneur et conservant soigneusement le dépôt de la Foi et Religion Catholique?</reg></seg> <seg xml:id="brefdensper00cath_s44"><orig>Bienheureux eſt le peuple<lb/>duquel le Seigneur eſt ſon Dieu.</orig><reg cert="high">Bienheureux est le peuple duquel le Seigneur est son Dieu.</reg></seg> <seg xml:id="brefdensper00cath_s45"><orig>Et pour<lb/>ce que vous auez ſouffert pour luy,<lb/>voyci le Seigneur à vos portes pour<lb/>voſtre ſoulagement, qui nous cõman¬<lb/>de d'accourir à vos neceſſitez.</orig><reg cert="high">Et pour ce que vous avez souffert pour lui, voici le Seigneur à vos portes pour votre soulagement, qui nous commande d'accourir à vos nécessités.</reg></seg> <seg xml:id="brefdensper00cath_s46"><orig>C'eſt<lb/>pourquoy auſſi toſt qu'il a eſté poſſi¬<lb/>ble nous auons deſtiné pour voſtre ſe¬<lb/>cours noſtre cher &amp; bien aymé neueu<lb/>le Cõte Hercules, auec belles &amp; gran¬<lb/>des forces, tant de gens de cheual que<lb/>de pied, Italiens &amp; Suiſſes.</orig><reg resp="#relecture-claude">C'est pourquoi aussitôt qu'il a été possible nous avons destiné pour votre secours notre cher et bien aimé neveu le Comte Hercule, avec belles et grandes forces, tant de gens de cheval que de pied, Italiens et Suisses.</reg></seg> <seg xml:id="brefdensper00cath_s47"><orig>Nous mã¬<lb/>dons auſſi noſtre intention à la No¬<lb/>bleſſe &amp; au Clergé du Royaume.</orig><reg resp="#relecture-claude">Nous mandons aussi notre intention à la Noblesse et au Clergé du Royaume.</reg></seg> <seg xml:id="brefdensper00cath_s48"><orig>Et à<lb/>fin que nos admonitions &amp; mande¬<lb/>mens puiſſẽt ſortir leur plein &amp; entier<lb/>effect, nous enuoyons noſtre bien<lb/>aymé fils M. Marſeil Landriano,<lb/>Referẽdaire en l'vne &amp; l'autre de nos<lb/>ſignatures,</orig><reg resp="#relecture-claude">Et afin que nos admonitions et mandements puissent sortir leur plein et entier effet, nous envoyons notre bien aimé fils M. Marseil Landriano, Référendaire en l'une et l'autre de nos signatures,</reg></seg> <seg xml:id="brefdensper00cath_s49"><orig>Nunce du Siege Apo¬<lb/>ſtolicque audict Royaume, perſon¬<pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/brefdensper00cath$13/canvas"/><milestone unit="page" n="8"/><lb/>nage de grande fidelité au maniement<lb/>des affaires, &amp; doué d'vne ſinguliere<lb/>prudẽce, en la vertu &amp; experiẽce du¬<lb/>quel nous auons entiere confiance en<lb/>noſtre Seigneur,</orig><reg resp="#relecture-claude">Nonce du Siège Apostolique audit Royaume, personnage de grande fidélité au maniement des affaires, et doué d'une singulière prudence, en la vertu et expérience duquel nous avons entière confiance en notre Seigneur,</reg></seg> <seg xml:id="brefdensper00cath_s50"><orig>&amp; luy auons donné<lb/>charge d'aller vers vous, &amp; vous ad¬<lb/>uertir de noſtre intention, deſirant de<lb/>voſtre pieté que luy vueillez adiouter<lb/>meſme foy &amp; creãce que vous feriez<lb/>à nous meſmes ſi nous y eſtiõs.</orig><reg resp="#relecture-claude">et lui avons donné charge d'aller vers vous, et vous avertir de notre intention, désirant de votre piété que lui veuillez ajouter même foi et créance que vous feriez à nous-mêmes si nous y étions.</reg></seg> <seg xml:id="brefdensper00cath_s51"><orig>Nous<lb/>faiſõs au reſte en voſtre faueur ce qui<lb/>eſt de nous, &amp; par prieres cõtinuelles<lb/>inſiſtons enuers Dieu qu'il luy plaiſe<lb/>ſuppleer ce qui eſt du ſien.</orig><reg resp="#relecture-claude">Nous faisons au reste en votre faveur ce qui est de nous, et par prières continuelles insistons envers Dieu qu'il lui plaise suppléer ce qui est du sien.</reg></seg> <seg xml:id="brefdensper00cath_s52"><orig>Ce pen¬<lb/>dant par la benediction Apoſtolique<lb/>laquelle nous vous departons pater¬<lb/>nellement, nous inuoquons l'ayde &amp;<lb/>ſecours diuin en noſtre Seigneur.</orig><reg resp="#relecture-claude">Cependant par la bénédiction Apostolique laquelle nous vous départons paternellement, nous invoquons l'aide et secours divin en notre Seigneur.</reg></seg></p>
+        <p>
+          <seg xml:id="brefdensper00cath_s53">
+            <orig><lb/>Donné à Rome au Palais Sainct<lb/>Pierre, ſoubs l'anneau du peſcheur,<lb/>le vingthuictieſme Mars, mil cinq cẽs<lb/>quatre vingts &amp; vnze: l'an premier de<lb/>noſtre Pontificat.</orig>
+            <reg resp="#relecture-claude">Donné à Rome au Palais Saint-Pierre, sous l'anneau du pêcheur, le vingt-huitième Mars, mil cinq cent quatre-vingt-et-onze: l'an premier de notre Pontificat.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="brefdensper00cath_s54">
+            <orig><lb/>Signé, M. Veſtrius Barbianus.</orig>
+            <reg resp="#relecture-claude">Signé, M. Vestrius Barbianus.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/brefdensper00cath$14/canvas"/>
+        <note type="handwritten"><lb/>77</note>
+        <note type="handwritten"><lb/>Mars 1591</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/brefdensper00cath$15/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/brefdensper00cath$16/canvas"/>
+        <note type="handwritten"><lb/>78</note>
+        <milestone unit="page" n="1"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="brefdensper00cath_s55">
+            <orig><lb/>A MOLTO JLL^ri SS^ri IL<lb/>Preuoſto de Mercanti, &amp; Eſche¬<lb/>uini della Città di Parigi.</orig>
+            <reg resp="#relecture-claude">A MOLTO JLL^ri SS^ri IL Preuosto de Mercanti, et Escheuini della Città di Parigi.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="brefdensper00cath_s56">
+            <orig><lb/>Molto Jll^ri SS^ri</orig>
+            <reg cert="low">Molto Jll^ri SS^ri</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="brefdensper00cath_s57"><orig><lb/>Eßend'io ſtato deſtinato Nuntio<lb/>dalla S^tà di noſtro S^re in questo<lb/>Regno, me ne ſono venuto fin quà<lb/>per la ſtrada di SuiZZeri, &amp; di Lo¬<lb/>rena, come piu ſpedita, &amp; piu ſecu¬<lb/>ra, cõ ferma intẽtione di fare il mio<lb/>primo volo in cotesta Città, per pre¬<lb/>ſentare io ſteßo à VV.</orig><reg resp="#relecture-claude">Essend'io stato destinato Nuntio dalla S^tà di nostro S^re in questo Regno, me ne sono venuto fin quà per la strada di SuiZZeri, et di Lorena, come piu spedita, et piu secura, con ferma intentione di fare il mio primo volo in cotesta Città, per presentare io stesso à VV.</reg></seg> <seg xml:id="brefdensper00cath_s58"><orig>SS. il Breue,<lb/>che ſcriue loro la S^tà S. &amp; cõſolan¬<lb/>domi ſeco della pia coſtanZa, con la<lb/>quale hanno fin qui ſopportato tan¬<lb/>ti diſagi per la cauſa Cattolica,</orig><reg resp="#relecture-claude">SS. il Breue, che scriue loro la S^tà S. et consolandomi seco della pia costanZa, con la quale hanno fin qui sopportato tanti disagi per la causa Cattolica,</reg></seg> <seg xml:id="brefdensper00cath_s59"><orig>ſen¬<fw type="quiremarks"><lb/>B i</fw><pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/brefdensper00cath$17/canvas"/><milestone unit="page" n="2"/><lb/>za ſparagno delle proprie vite, rap¬<lb/>preſentarle con viua voce l'ardente<lb/>zelo, che tiene S. B^ne che ſia cõſer¬<lb/>uata la Religione Catt^ca in questo<lb/>Chriſtianiß^mo Regno,</orig><reg resp="#relecture-claude">senza sparagno delle proprie vite, rappresentarle con viua voce l'ardente zelo, che tiene S. B^ne che sia conseruata la Religione Catt^ca in questo Christianiss^mo Regno,</reg></seg> <seg xml:id="brefdensper00cath_s60"><orig>&amp; l'intenzo<lb/>deſiderio che ha di reſtituirlo cõ l'au<lb break="no"/>torita &amp; cõ la forZa nell'antico, &amp;<lb/>ſolito ſuo ſplendore.</orig><reg resp="#relecture-claude">et l'intenzo desiderio che ha di restituirlo con l'autorita et con la forZa nell'antico, et solito suo splendore.</reg></seg> <seg xml:id="brefdensper00cath_s61"><orig>Ma eſſendomi<lb/>preſupoſto per molto pericoloſo il<lb/>vener hora coſti per quelle difficul¬<lb/>tà, che V.V.</orig><reg resp="#relecture-claude">Ma essendomi presuposto per molto pericoloso il vener hora costi per quelle difficultà, che V.V.</reg></seg> <seg xml:id="brefdensper00cath_s62"><orig>S.S. poſſono ſapere, mi<lb/>viene inſieme tolta l'occaſione d'ef¬<lb/>fettuare il deſiderio mio.</orig><reg resp="#relecture-claude">S.S. possono sapere, mi viene insieme tolta l'occasione d'effettuare il desiderio mio.</reg></seg> <seg xml:id="brefdensper00cath_s63"><orig>Però nõ hò<lb/>voluto reſtare di mandar à VV.</orig><reg resp="#relecture-claude">Però non hò voluto restare di mandar à VV.</reg></seg> <seg xml:id="brefdensper00cath_s64"><orig>SS.<lb/>il ditto Breue per il preſente mio gẽ¬<lb/>tilhuomo, il quale à bocca ſupplirà<lb/>a quanto ſara neceſſario, &amp; le pre¬<lb/>gara per mio nome, che ſi contenti¬<lb/>no di ragguagliarmi alla gionarta<lb/>di quelle coſe,</orig><reg resp="#relecture-claude">SS. il ditto Breue per il presente mio gentilhuomo, il quale à bocca supplirà a quanto sara necessario, et le pregara per mio nome, che si contentino di ragguagliarmi alla gionarta di quelle cose,</reg></seg> <seg xml:id="brefdensper00cath_s65"><orig>che poteſſero giouare<pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/brefdensper00cath$18/canvas"/><note type="handwritten"><lb/>79</note><milestone unit="page" n="3"/><lb/>à ditta mia negociatione, fin tanto<lb/>che il S^re mi cõceda gratia, ch'io poſ¬<lb/>ſa viderle, &amp; raggionar cõ eſſo loro,<lb/>come ſommamẽte deſidero,</orig><reg resp="#relecture-claude">che potessero giouare à ditta mia negociatione, fin tanto che il S^re mi conceda gratia, ch'io possa viderle, et raggionar con esso loro, come sommamente desidero,</reg></seg> <seg xml:id="brefdensper00cath_s66"><orig>offeren¬<lb/>domi in tãto alle SS.</orig><reg resp="#relecture-claude">offerendomi in tanto alle SS.</reg></seg> <seg xml:id="brefdensper00cath_s67"><orig>VV. d'impiegar<lb/>ogni mea opera per il ſeruitio loro,<lb/>tanto per quel che tocca il publico,<lb/>come per il ſeruitio particolare di<lb/>ciaſcuno.</orig><reg resp="#relecture-claude">VV. d'impiegar ogni mea opera per il seruitio loro, tanto per quel che tocca il publico, come per il seruitio particolare di ciascuno.</reg></seg> <seg xml:id="brefdensper00cath_s68"><orig>Nel reſto mi rimetto a<lb/>quanto ſara loro eſpoſto dal ſud^o<lb/>mio, à cui le prego di dar piena cre¬<lb/>denza, con che prego il S^re Jddio<lb/>che le conſerui lungam^te &amp; le aſ¬<lb/>ſiſta con la ſua ſanta gratia.</orig><reg resp="#relecture-claude">Nel resto mi rimetto a quanto sara loro esposto dal sud^o mio, à cui le prego di dar piena credenza, con che prego il S^re Jddio che le conserui lungam^te et le assista con la sua santa gratia.</reg></seg> <seg xml:id="brefdensper00cath_s69"><orig>Di<lb/>Reins, alli xxiij. di Maggio.</orig><reg resp="#relecture-claude">Di Reins, alli xxiii. di Maggio.</reg></seg> <seg xml:id="brefdensper00cath_s70"><orig>1591.</orig><reg cert="high">1591.</reg></seg></p>
+        <signed><seg xml:id="brefdensper00cath_s71"><orig><lb/>Di VV.</orig><reg cert="high">Di VV.</reg></seg> <seg xml:id="brefdensper00cath_s72"><orig>SS. molto Jll^ri<lb/>Ser^re aff^mo<lb/>Marſilio Landriano.</orig><reg cert="low">SS. molto Jll^ri Ser^re aff^mo Marsilio Landriano.</reg></seg></signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/brefdensper00cath$19/canvas"/>
+        <milestone unit="page" n="4"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="brefdensper00cath_s73">
+            <orig><lb/>AVX FORT ILL^es S^rs LES<lb/>PREVOST DES MARCHANS,<lb/>&amp; Eſcheuins de la ville de Paris.</orig>
+            <reg resp="#relecture-claude">AUX FORT ILLUSTRES Sieurs LES PRÉVÔT DES MARCHANDS, et Échevins de la ville de Paris.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="brefdensper00cath_s74">
+            <orig><lb/>FORT ILLVSTRES S^rs.</orig>
+            <reg resp="#relecture-claude">FORT ILLUSTRES Sieurs.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="brefdensper00cath_s75"><orig><lb/>Ayant eſté deputé par la S^té. de no¬<lb/>ſtre S. Pere Nunce en ce Royaume,<lb/>ie me ſuis acheminé iuſques en ce<lb/>lieu par la voye de Suiſſe, &amp; Lorene,<lb/>cõme plus courte &amp; plus ſeure,</orig><reg resp="#relecture-claude">Ayant été député par la Sainteté de notre S. Père Nonce en ce Royaume, je me suis acheminé jusques en ce lieu par la voie de Suisse, et Lorraine, comme plus courte et plus sûre,</reg></seg> <seg xml:id="brefdensper00cath_s76"><orig>auec<lb/>ferme intẽtion de faire ma premiere<lb/>deſcente en voſtre ville: pour vous<lb/>preſẽter le Bref que ſa S^té vous eſcrit,<lb/>&amp; me cõſolant auec vous de la con¬<lb/>ſtance pleine de pieté,</orig><reg resp="#relecture-claude">avec ferme intention de faire ma première descente en votre ville: pour vous présenter le Bref que sa Sainteté vous écrit, et me consolant avec vous de la constance pleine de piété,</reg></seg> <seg xml:id="brefdensper00cath_s77"><orig>auec laquelle<lb/>vous auez iuſques à ceſte heure en¬<lb/>duré tãt de malaiſes &amp; trauaux, pour<lb/>la Religion Catholique, ſans auoir<fw type="quiremarks"><lb/>eſpargné</fw><pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/brefdensper00cath$20/canvas"/><note type="handwritten"><lb/>80</note><milestone unit="page" n="5"/><lb/>eſpargné vos propres vies: vous re¬<lb/>preſẽter de viue voix le zele ardãt de<lb/>N. S. Pere pour cõſeruer la Religion<lb/>Catholique ẽ ce Royaume,</orig><reg cert="low">avec laquelle vous avez jusqu'à cette heure enduré tant de malaises et travaux, pour la Religion Catholique, sans avoir épargné vos propres vies: vous représenter de vive voix le zèle ardent de N. S. Père pour conserver la Religion Catholique en ce Royaume,</reg></seg> <seg xml:id="brefdensper00cath_s78"><orig>&amp; le deſir<lb/>qu'il a de la reſtablir auec l'authorité<lb/>&amp; la force, en ſon antienne &amp; accou¬<lb/>ſtumee ſplendeur.</orig><reg resp="#relecture-claude">et le désir qu'il a de la rétablir avec l'autorité et la force, en son ancienne et accoutumée splendeur.</reg></seg> <seg xml:id="brefdensper00cath_s79"><orig>Mais ſ'eſtant pre¬<lb/>ſenté beaucoup de dãgers, pour m'a¬<lb/>cheminer preſentement à vous pour<lb/>les difficultés des chemins que vous<lb/>ſçauez, l'occaſion m'a eſté oſtee d'e¬<lb/>xecuter ma volonté.</orig><reg resp="#relecture-claude">Mais s'étant présenté beaucoup de dangers, pour m'acheminer présentement à vous pour les difficultés des chemins que vous savez, l'occasion m'a été ôtée d'exécuter ma volonté.</reg></seg> <seg xml:id="brefdensper00cath_s80"><orig>Pourtant n'ay ie<lb/>voulu laiſſer de vous enuoyer ledict<lb/>Bref par ce mien Gentilhomme, le¬<lb/>quel de bouche ſatisfera à ce qui ſera<lb/>neceſſaire: &amp; vous priera en mon<lb/>nom d'auoir aggreable de me dõner<lb/>aduis chacun iour des choſes qui<lb/>pourroient ſeruir à ceſte mienne ne¬<lb/>gotiation,</orig><reg cert="low">Pourtant n'ai je voulu laisser de vous envoyer ledit Bref par ce mien Gentilhomme, lequel de bouche satisfera à ce qui sera nécessaire: et vous priera en mon nom d'avoir agréable de me donner avis chacun jour des choses qui pourraient servir à cette mienne négociation,</reg></seg> <seg xml:id="brefdensper00cath_s81"><orig>attendant que noſtre Sei¬<lb/>gneur me face la grace de vous veoir<lb/>&amp; conferer auec vous cõme ie deſire<pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/brefdensper00cath$21/canvas"/><milestone unit="page" n="6"/><lb/>ſur tout: m'offrant ce pendant d'em¬<lb/>ployer tout mon pouuoir pour vo¬<lb/>ſtre ſeruice,</orig><reg resp="#relecture-claude">attendant que notre Seigneur me fasse la grâce de vous voir et conférer avec vous comme je désire surtout: m'offrant cependant d'employer tout mon pouvoir pour votre service,</reg></seg> <seg xml:id="brefdensper00cath_s82"><orig>tant pour ce qui touche<lb/>le general que pour chacun de vous<lb/>en particulier.</orig><reg cert="high">tant pour ce qui touche le général que pour chacun de vous en particulier.</reg></seg> <seg xml:id="brefdensper00cath_s83"><orig>Me remettant du ſur¬<lb/>plus ſur ce qui vous ſera repreſenté<lb/>par ce mien Gentilhomme auquel ie<lb/>vous ſupplieray donner entiere cre¬<lb/>ance.</orig><reg cert="high">Me remettant du surplus sur ce qui vous sera représenté par ce mien Gentilhomme auquel je vous supplierai donner entière créance.</reg></seg> <seg xml:id="brefdensper00cath_s84"><orig>Priant noſtre Seigneur vous<lb/>conſeruer long temps &amp; vous aſſiſter<lb/>de ſa ſaincte grace.</orig><reg cert="high">Priant notre Seigneur vous conserver longtemps et vous assister de sa sainte grâce.</reg></seg> <seg xml:id="brefdensper00cath_s85"><orig>De Reims, ce<lb/>xxiii.</orig><reg cert="low">De Reims, ce xxiii.</reg></seg> <seg xml:id="brefdensper00cath_s86"><orig>May, 1591.</orig><reg resp="#relecture-claude">Mai, 1591.</reg></seg></p>
+        <signed>
+          <seg xml:id="brefdensper00cath_s87">
+            <orig><lb/>De vos ill^es Seig^es<lb/>Seruiteur treſaffectionné,<lb/>Marſilio Landriano.</orig>
+            <reg resp="#relecture-claude">De vos illustres Seigneuries Serviteur très affectionné, Marsilio Landriano.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/brefdensper00cath$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/brefdensper00cath$23/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/brefdensper00cath$24/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/brefdensper00cath$25/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/brefdensper00cath$26/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/brefdensper00cath%2Fbrefdensper00cath_jp2.zip%2Fbrefdensper00cath_jp2%2Fbrefdensper00cath_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/brefdensper00cath$27/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
