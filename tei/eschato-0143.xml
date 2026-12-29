@@ -1,0 +1,642 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le vray discours des derniers propos memorables, et tres pas du feu roy de tresbonne memoire Charles neusiesme.</title>
+        <author>
+          <persName>Sorbin, Arnaud (1532-1606)</persName>
+        </author>
+        <author>
+          <persName>Mallard, Thomas</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="38">38 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0143</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Sorbin, Arnaud (1532-1606)</persName>
+          </author>
+          <author>
+            <persName>Mallard, Thomas</persName>
+          </author>
+          <title>Le vray discours des derniers propos memorables, et tres pas du feu roy de tresbonne memoire Charles neusiesme.</title>
+          <pubPlace ref="https://www.geonames.org/2982652">Rouen</pubPlace>
+          <publisher>M. le Mesgissier &amp; T. Mallard</publisher>
+          <date when="1574">1574</date>
+          <extent>[30] p. 16 cm.</extent>
+          <idno type="OCLC">70326803</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1574sc</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">levraydiscoursde00sorb</idno>
+                <idno type="ARK">ark:/13960/t69367h9h</idno>
+                <ref target="https://archive.org/details/levraydiscoursde00sorb">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/levraydiscoursde00sorb/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-17">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-17">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-17">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0143</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$2/canvas"/>
+        <note type="handwritten"><lb/>wceyR<lb/>6509<lb/>[Sorbin de Sainte-Foy]</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$3/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$4/canvas"/>
+          <ab>
+            <seg xml:id="levraydiscoursde00sorb_s1">
+              <orig><lb/>LE VRAY</orig>
+              <reg>LE VRAI</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s2">
+              <orig><lb/>DISCOVRS DES</orig>
+              <reg>DISCOURS DES</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s3">
+              <orig><lb/>DERNIERS PROPOS</orig>
+              <reg>DERNIERS PROPOS</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s4">
+              <orig><lb/>MEMORABLES, ET TRES¬<lb/>pas du feu Roy de treſbonne</orig>
+              <reg>MÉMORABLES, ET TRÉpas du feu Roi de très bonne</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s5">
+              <orig><lb/>memoire CHARLES</orig>
+              <reg>mémoire CHARLES</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s6">
+              <orig><lb/>neufieſme.</orig>
+              <reg>neuvième.</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s7">
+              <orig><lb/>A ROVEN,</orig>
+              <reg>À ROUEN,</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s8">
+              <orig><lb/>Pour Martin le Meſgiſſier, &amp; Thomas</orig>
+              <reg>Pour Martin le Mesgissier, et Thomas</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s9">
+              <orig><lb/>Mallard, Libraires.</orig>
+              <reg>Mallard, Libraires.</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s10">
+              <orig><lb/>1574.</orig>
+              <reg>1574.</reg>
+            </seg>
+            <seg xml:id="levraydiscoursde00sorb_s11">
+              <orig><lb/>AVEC PRIVILEGE.</orig>
+              <reg>AVEC PRIVILÈGE.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$5/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1574 sc</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$6/canvas"/>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s12">
+            <orig><lb/>A LA ROYNE MERE<lb/>DV ROY, REGENTE<lb/>EN FRANCE.</orig>
+            <reg resp="#relecture-claude">À LA REINE MÈRE DU ROI, RÉGENTE EN FRANCE.</reg>
+          </seg>
+        </head>
+        <note type="handwritten"><lb/>53-657</note>
+        <p><seg xml:id="levraydiscoursde00sorb_s13"><orig><lb/><hi rend="drop-capital">M</hi>ADAME, le legiſlateur Solon ayãt<lb/>muny de bõnes loix les Atheniens,<lb/>eut volonté de voyager par les<lb/>terres estrangeres: tant feit par ſes iournees,<lb/>qu'il arriua à Sardes,</orig><reg resp="#relecture-claude">MADAME, le législateur Solon ayant muni de bonnes lois les Athéniens, eut volonté de voyager par les terres étrangères: tant fit par ses journées, qu'il arriva à Sardes,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s14"><orig>qui eſtoit l'vne des prin<lb break="no"/>cipales villes de Lydie, dont Crœſus pour lors<lb/>eſtoit Roy, faiſant ſa demeurance en ladite<lb/>ville, où il auoit ſon Palais, &amp; maisõ Royal¬<lb/>le.</orig><reg>qui était l'une des principales villes de Lydie, dont Crésus pour lors était Roi, faisant sa demeurance en ladite ville, où il avait son Palais, et maison Royale.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s15"><orig>Duquel Crœſus, ledit Solon ayant eſté bien<lb/>&amp; humainemẽt receu (comme ce Roy fut lors<lb/>le plus riche de toute l'Aſie, voulant gratifier<lb/>ſon nouuel hoſte) trois ou quatre iours apres<lb/>qu'il fut arriué,</orig><reg>Duquel Crésus, ledit Solon ayant été bien et humainement reçu (comme ce Roi fut lors le plus riche de toute l'Asie, voulant gratifier son nouvel hôte) trois ou quatre jours après qu'il fut arrivé,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s16"><orig>luy feit monſtrer ſes grands<lb/>threſors, &amp; ineſtimables richeſſes, auec ſes pre¬<lb/>cieux meubles, &amp; excellens baſtimẽs diaprez<lb/>&amp; dorez de toutes parts, &amp; infinies autres<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$7/canvas"/><lb/>choſes admirables: ſuiettes toutesfois au dan¬<lb/>ger de l'inconſtance &amp; hazard de fortune.</orig><reg resp="#relecture-claude">lui fit montrer ses grands trésors, et inestimables richesses, avec ses précieux meubles, et excellents bâtiments diaprés et dorés de toutes parts, et infinies autres choses admirables: sujettes toutefois au danger de l'inconstance et hasard de fortune.</reg></seg><seg xml:id="levraydiscoursde00sorb_s17"><orig><lb/>Quelque temps apres, ledit Crœſus demãda à<lb/>Solon, qui eſtoit celuy d'entre les hõmes qu'il<lb/>eſtimoit le plus heureux (pẽſant ledit Crœſus<lb/>ſouz pretexte de ſeſdites richeſſes deſia oyr ce¬<lb/>ſte reſponce que ce fut luy) reſpõdit Solõ.</orig><reg resp="#relecture-claude">Quelque temps après, ledit Crésus demanda à Solon, qui était celui d'entre les hommes qu'il estimait le plus heureux (pensant ledit Crésus sous prétexte de sesdites richesses déjà ouïr cette réponse que ce fût lui) répondit Solon.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s18"><orig>Que<lb/>Crœſus eſtoit fort riche, dominateur de beau¬<lb/>coup de peuples, &amp; Roy d'vn infini nombre<lb/>d'hommes: mais qu'il ne luy ſembloit aucune¬<lb/>ment heureux auant ſon decez.</orig><reg>Que Crésus était fort riche, dominateur de beaucoup de peuples, et Roi d'un infini nombre d'hommes: mais qu'il ne lui semblait aucunement heureux avant son décès.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s19"><orig>Qui ſont pa¬<lb/>rolles (à la verité) dignes, non d'vn Ethnique,<lb/>comme eſtoit ledit Solon, mais pluſtoſt d'vn<lb/>Chreſtiẽ, duquel le but eſt de meſpriſer les cho¬<lb/>ſes terriẽnes &amp; caducques, pour paruenir aux<lb/>celeſtes &amp; perdurables.</orig><reg resp="#relecture-claude">Qui sont paroles (à la vérité) dignes, non d'un Ethnique, comme était ledit Solon, mais plutôt d'un Chrétien, duquel le but est de mépriser les choses terriennes et caduques, pour parvenir aux célestes et perdurables.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s20"><orig>Ce que non ſeulement<lb/>le feu Roy de bonne memoire dernier decedé<lb/>(que Dieu abſolue) auroit eu deuant les yeux<lb/>iuſques à ſon dernier ſouspir, pour le cõſeruer<lb/>en ſoy-meſme: mais cõme exemplaire &amp; mi¬<lb/>rouër de vertu,</orig><reg resp="#relecture-claude">Ce que non seulement le feu Roi de bonne mémoire dernier décédé (que Dieu absolve) aurait eu devant les yeux jusques à son dernier soupir, pour le conserver en soi-même: mais comme exemplaire et miroir de vertu,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s21"><orig>auroit voulu pour l'inſtructiõ<lb/>de ſon peuple, à ſes derniers iours apertement<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$8/canvas"/><lb/>proferer ces propos, &amp; infinis autres tresbõs,<lb/>treſſaincts, &amp; treſcatholiques,</orig><reg resp="#relecture-claude">aurait voulu pour l'instruction de son peuple, à ses derniers jours apertement proférer ces propos, et infinis autres très bons, très saints, et très catholiques,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s22"><orig>reſentãs beau¬<lb/>coup plus de diuinité que d'humanité.</orig><reg resp="#relecture-claude">ressentant beaucoup plus de divinité que d'humanité.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s23"><orig>Leſ¬<lb/>quels de tant plus ont eſté diligẽment recueil¬<lb/>liz, qu'ils prouenoyent d'vn ſi grand Roy, ſi<lb/>excellent perſonnage, ſi vertueux Prince, &amp;<lb/>ſi heroïque Monarque,</orig><reg resp="#relecture-claude">Lesquels de tant plus ont été diligemment recueillis, qu'ils provenaient d'un si grand Roi, si excellent personnage, si vertueux Prince, et si héroïque Monarque,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s24"><orig>qui nous eſtoit vn So¬<lb/>leil d'excellence, dont les rayons reluirõt ſans<lb/>fin, par tout l'Vniuers, &amp; ſpecialemẽt en Frã¬<lb/>ce, encores que à noſtre treſgrand regret ſoyons<lb/>priuez de la preſence &amp; veuë d'iceluy,</orig><reg resp="#relecture-claude">qui nous était un Soleil d'excellence, dont les rayons reluiront sans fin, par tout l'Univers, et spécialement en France, encore que à notre très grand regret soyons privés de la présence et vue d'icelui,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s25"><orig>eſtant<lb/>comme abſconſé hors noſtre horizon.</orig><reg>étant comme absconsé hors notre horizon.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s26"><orig>Et d'au¬<lb/>tant außi, que les effects &amp; actes de ſadite<lb/>Maieſté, ont eſté correſpondans à la parolle,<lb/>on peut certainement dire qu'il eſt fait iouyſ¬<lb/>ſant de la beatitude,</orig><reg>Et d'autant aussi, que les effets et actes de sadite Majesté, ont été correspondants à la parole, on peut certainement dire qu'il est fait jouissant de la béatitude,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s27"><orig>non telle que Solon ima¬<lb/>ginoit à Crœſus, mais telle qu'elle eſt promiſe<lb/>&amp; aſſeuree par la loy Euangelique, eternelle<lb/>&amp; ſans fin.</orig><reg>non telle que Solon imaginait à Crésus, mais telle qu'elle est promise et assurée par la loi Évangélique, éternelle et sans fin.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s28"><orig>C'eſt pourquoy (Madame) que ces<lb/>derniers memorables propos ont eſté redigez<lb/>par eſcrit, en perpetuelle memoire, tant de la<lb/>bonne &amp; ſalutaire edification qui peut pro¬<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$9/canvas"/><lb/>uenir d'iceux,</orig><reg resp="#relecture-claude">C'est pourquoi (Madame) que ces derniers mémorables propos ont été rédigés par écrit, en perpétuelle mémoire, tant de la bonne et salutaire édification qui peut provenir d'iceux,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s29"><orig>que des treſgrandes &amp; treſ-ex¬<lb/>cellentes vertuz de celuy dont ils ſont proce¬<lb/>dez: afin de les imiter &amp; enſuyure chacun à<lb/>ſon pouuoir, ſi ce ne peut eſtre en leur grãdeur<lb/>&amp; perfection.</orig><reg>que des très grandes et très excellentes vertus de celui dont ils sont procédés: afin de les imiter et ensuivre chacun à son pouvoir, si ce ne peut être en leur grandeur et perfection.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s30"><orig>Ce qu'ayant prins origine en<lb/>voſtre generatiõ, accroiſſance par voſtre edu¬<lb/>cation, excellence de voſtre inſtruction, per¬<lb/>ſeuerance par voſtre manutẽtion,</orig><reg>Ce qu'ayant pris origine en votre génération, accroissance par votre éducation, excellence de votre instruction, persévérance par votre manutention,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s31"><orig>fondez ſur<lb/>voz grands ſoing &amp; ſollicitude, bon regime<lb/>&amp; aſſeuré gouuernement, que de tout temps<lb/>y auez employez: à bonne &amp; iuſte cauſe ce<lb/>petit diſcours vous en eſt dedié,</orig><reg>fondés sur vos grands soin et sollicitude, bon régime et assuré gouvernement, que de tout temps y avez employés: à bonne et juste cause ce petit discours vous en est dédié,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s32"><orig>pour eſtre<lb/>emancipé ſouz voſtre protection &amp; ſauue¬<lb/>garde.</orig><reg resp="#relecture-claude">pour être émancipé sous votre protection et sauvegarde.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s33"><orig>En laquelle, s'il vous plaiſt, il ſera re¬<lb/>ceu, ſinon pour le merite d'iceluy, aumoins<lb/>pour le ſuiect, concernant la felicité &amp; bon<lb/>heur de voſtre Royalle poſterité: de laquelle<lb/>Dieu vueille à iamais bien proſperer les bons<lb/>deſſeins, &amp; louables effects.</orig><reg>En laquelle, s'il vous plaît, il sera reçu, sinon pour le mérite d'icelui, au moins pour le sujet, concernant la félicité et bonheur de votre Royale postérité: de laquelle Dieu veuille à jamais bien prospérer les bons desseins, et louables effets.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$10/canvas"/>
+        <note type="handwritten"><lb/>1.</note>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s34">
+            <orig><lb/>LE<lb/>VRAY DISCOVRS<lb/>DES DERNIERS PROPOS ME¬<lb/>MORABLES, ET TRESPAS DV<lb/>feu Roy de treſbonne memoire<lb/>Charles neufieſme.</orig>
+            <reg>LE VRAI DISCOURS DES DERNIERS PROPOS MÉMORABLES, ET TRÉPAS DU feu Roi de très bonne mémoire Charles neuvième.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s35">
+            <orig><lb/>A LA ROYNE MERE DV ROY,<lb/>REGENTE EN FRANCE.</orig>
+            <reg resp="#relecture-claude">À LA REINE MÈRE DU ROI, RÉGENTE EN FRANCE.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="levraydiscoursde00sorb_s36"><orig><lb/><hi rend="drop-capital">S</hi>I lon veult rechercher les diligentes ob¬<lb/>ſeruations &amp; curieux eſcrits, tant des<lb/>anciens que modernes hiſtoriographes,<lb/>ſera trouué entre tous cela eſtre tenu<lb/>pour ferme &amp; conſtante opinion,</orig><reg>SI l'on veut rechercher les diligentes observations et curieux écrits, tant des anciens que modernes historiographes, sera trouvé entre tous cela être tenu pour ferme et constante opinion,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s37"><orig>qu'il n'y euſt ia¬<lb/>mais nation au monde tant ignorante, cruelle, ou<lb/>barbare qu'elle fut, qui n'ait eu, &amp; n'ait quelque<lb/>forme de religion: que lon a touſiours veu,</orig><reg resp="#relecture-claude">qu'il n'y eut jamais nation au monde tant ignorante, cruelle, ou barbare qu'elle fût, qui n'ait eu, et n'ait quelque forme de religion: que l'on a toujours vu,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s38"><orig>&amp; l'ex¬<lb/>perïence le demonſtre eſtre de tel effect, qu'elle ſur¬<lb/>monte toute affection humaine.</orig><reg resp="#relecture-claude">et l'expérience le démontre être de tel effet, qu'elle surmonte toute affection humaine.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s39"><orig>Mais comme il ne<lb/>ſoit rien perdurable, ſinon ce qui eſt de Dieu, ſera<lb/>ſemblablement trouué, que toutes les vaines &amp;<lb/>faulſes ſuperſtitions des Ethniques &amp; Payens,</orig><reg>Mais comme il ne soit rien perdurable, sinon ce qui est de Dieu, sera semblablement trouvé, que toutes les vaines et fausses superstitions des Ethniques et Païens,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s40"><orig>de<lb/>quelque grande eſtendue &amp; puiſſance qu'elles<lb/>ayent peu eſtre, ont eſté reduites à neant, &amp; du<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$11/canvas"/><note type="handwritten"><lb/>2.</note><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><lb/>tout renuerſees &amp; abolies, auec leurs autheurs &amp;<lb/>ſectateurs.</orig><reg>de quelque grande étendue et puissance qu'elles aient pu être, ont été réduites à néant, et du tout renversées et abolies, avec leurs auteurs et sectateurs.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s41"><orig>Seulement ont eſté maintenus &amp; con¬<lb/>ſeruez en leur eſtre, ceux qui ont eu ce don de gra¬<lb/>ce, d'auoir receu, ſuiuy, &amp; maintenu la religion<lb/>Chreſtienne, &amp; foy Catholique.</orig><reg>Seulement ont été maintenus et conservés en leur être, ceux qui ont eu ce don de grâce, d'avoir reçu, suivi, et maintenu la religion Chrétienne, et foi Catholique.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s42"><orig>Et de tant plus<lb/>longue duree a eſté &amp; ſera l'eſtat de ceux qui au¬<lb/>ront pris ce chemin, qu'ils ſeront veus continuer<lb/>d'vn cœur &amp; vouloir bien affectionné,</orig><reg>Et de tant plus longue durée a été et sera l'état de ceux qui auront pris ce chemin, qu'ils seront vus continuer d'un cœur et vouloir bien affectionné,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s43"><orig>&amp; zele ar¬<lb/>dent en ſincerité de mœurs, entretien de bonnes<lb/>loix, exercice d'equitable &amp; inuiolable iuſtice, &amp;<lb/>perſeuerance en ſainctes œuures.</orig><reg>et zèle ardent en sincérité de mœurs, entretien de bonnes lois, exercice d'équitable et inviolable justice, et persévérance en saintes œuvres.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s44"><orig>Ce que par ſpe¬<lb/>ciale grace &amp; diuine prouidence, lon veoit entre<lb/>toutes autres nations eſtre aduenu à noſtre France:</orig><reg>Ce que par spéciale grâce et divine providence, l'on voit entre toutes autres nations être advenu à notre France:</reg></seg><seg xml:id="levraydiscoursde00sorb_s45"><orig><lb/>Laquelle Dieu d'vne exuberante bonté, charitable<lb/>clemence, &amp; incomprehenſible puiſſance, a voulu<lb/>tant fauoriſer, qu'il l'a touſiours maintenue &amp;<lb/>gardee,</orig><reg resp="#relecture-claude">Laquelle Dieu d'une exubérante bonté, charitable clémence, et incompréhensible puissance, a voulu tant favoriser, qu'il l'a toujours maintenue et gardée,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s46"><orig>conſeruant la couronne d'icelle en ſon en¬<lb/>tier, quelques grands &amp; quaſi inſupportables aſ¬<lb/>ſaux &amp; naufrages qui ayent peu aduenir, depuis<lb/>que la religion Chreſtienne &amp; Catholique y a eſté<lb/>plantee,</orig><reg>conservant la couronne d'icelle en son entier, quelques grands et quasi insupportables assauts et naufrages qui aient pu advenir, depuis que la religion Chrétienne et Catholique y a été plantée,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s47"><orig>&amp; baſtie comme ſur la ferme pierre de vi¬<lb/>ue foy.</orig><reg>et bâtie comme sur la ferme pierre de vive foi.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s48"><orig>Pour la manutention de laquelle il nous a<lb/>(d'vn certain ſecret &amp; ſacré priuilege) donné des<lb/>Roys, leſquels ſur tous autres qui ont iamais em¬<lb/>braſſé &amp; deffendu la foy &amp; religion Chreſtienne<lb/>&amp; Catholique,</orig><reg>Pour la manutention de laquelle il nous a (d'un certain secret et sacré privilège) donné des Rois, lesquels sur tous autres qui ont jamais embrassé et défendu la foi et religion Chrétienne et Catholique,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s49"><orig>ont eſté ceux qui plus viuement<lb/>l'ont conceuë en leurs eſprits, qui plus profonde¬<lb/>ment l'ont engrauee en leurs cœurs, qui plus ver¬<lb/>tueuſement l'ont ſouſtenuë contre les heretiques<lb/>ennemis d'icelle,</orig><reg>ont été ceux qui plus vivement l'ont conçue en leurs esprits, qui plus profondément l'ont engravée en leurs cœurs, qui plus vertueusement l'ont soutenue contre les hérétiques ennemis d'icelle,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s50"><orig>&amp; qui plus ſainctement l'ont fait<lb/>garder &amp; obſeruer à leurs peuples.</orig><reg>et qui plus saintement l'ont fait garder et observer à leurs peuples.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s51"><orig>Voila pour¬<fw type="quiremarks"><lb/>quoy</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$12/canvas"/><lb/>quoy entre tous les Roys Chreſtiens ils ont ſeuls<lb/>de tout temps acquis le nom de Treſchreſtien, que<lb/>ils ont laiſſé hereditaire &amp; patrimonial à leurs ſuc¬<lb/>ceſſeurs.<note type="handwritten"><lb/>3</note></orig><reg>Voilà pourquoi entre tous les Rois Chrétiens ils ont seuls de tout temps acquis le nom de Très chrétien, que ils ont laissé héréditaire et patrimonial à leurs successeurs.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s52"><orig><lb/>Que ſi onc la ſplendeur de ce nom tant celebre<lb/>eſt cy deuant apparue en noz Roys, ç'a eſté le Di¬<lb/>manche trentieſme iour de May dernier, que le feu<lb/>Roy de bonne memoire CHARLES neufieſme<lb/>(que Dieu abſolue) entre les autres infinis actes de<lb/>pieté &amp; iuſtice,</orig><reg>Que si onc la splendeur de ce nom tant célèbre est ci-devant apparue en nos Rois, ç'a été le Dimanche trentième jour de Mai dernier, que le feu Roi de bonne mémoire CHARLES neuvième (que Dieu absolve) entre les autres infinis actes de piété et justice,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s53"><orig>dont on l'a veu doüé de ſon vi¬<lb/>uant, voulut faire treſ-certaine preuue, &amp; delaiſ¬<lb/>ſer manifeſte &amp; fidele teſmoignage, de combien il<lb/>auoit eſté &amp; eſtoit digne de ce tant honorable<lb/>tiltre.</orig><reg>dont on l'a vu doué de son vivant, voulut faire très certaine preuve, et délaisser manifeste et fidèle témoignage, de combien il avait été et était digne de ce tant honorable titre.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s54"><orig>Ce iour, auec ce que par la reuolution de<lb/>la ſepmaine eſtoit celuy entre les autres ſpeciale¬<lb/>ment dedié au ſeruice de Dieu, parce que c'eſtoit<lb/>le ſainct Dimanche,</orig><reg>Ce jour, avec ce que par la révolution de la semaine était celui entre les autres spécialement dédié au service de Dieu, parce que c'était le saint Dimanche,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s55"><orig>de tant plus eſtoit celebre,<lb/>qu'à ce iour eſtoit ſolenniſé entre les Chreſtiens<lb/>la feſte de Pentecoſte, qu'eſtant la porte du ciel ou¬<lb/>uerte, par l'Aſcenſion de Ieſus Chriſt,</orig><reg resp="#relecture-claude">de tant plus était célèbre, qu'à ce jour était solennisé entre les Chrétiens la fête de Pentecôte, qu'étant la porte du ciel ouverte, par l'Ascension de Jésus Christ,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s56"><orig>dont la ſo¬<lb/>lennité auoit eſté faicte dix iours auparauant, de¬<lb/>moura ladicte porte du ciel ouuerte, tant pour en<lb/>general nous faire participans des biens &amp; graces<lb/>de Dieu,</orig><reg>dont la solennité avait été faite dix jours auparavant, demeura ladite porte du ciel ouverte, tant pour en général nous faire participants des biens et grâces de Dieu,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s57"><orig>par recordation de la miſſion du ſainct<lb/>Eſprit, qu'en particulier pour introduire, &amp; rece¬<lb/>uoir en paradis, &amp; lieu de repos, en iour ſi ſolen¬<lb/>nel &amp; ſignalé,</orig><reg>par recordation de la mission du saint Esprit, qu'en particulier pour introduire, et recevoir en paradis, et lieu de repos, en jour si solennel et signalé,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s58"><orig>l'ame d'vn Roy tant debonnaire,<lb/>doüé de tant de vertus, accomply de tant bonnes<lb/>parties, &amp; conſommé en tant de bons actes.</orig><reg>l'âme d'un Roi tant débonnaire, doué de tant de vertus, accompli de tant bonnes parties, et consommé en tant de bons actes.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s59"><orig>Et<lb/>tout ainſi qu'à ce iour les Apoſtres viſiblement re¬<lb/>ceurent la grace du S. Eſprit, ſoubs l'eſpece de<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$13/canvas"/><lb/>langues de feu, ayans par ce moyen l'vſage de di¬<lb/>uerſité de langages.</orig><reg>Et tout ainsi qu'à ce jour les Apôtres visiblement reçurent la grâce du S. Esprit, sous l'espèce de langues de feu, ayant par ce moyen l'usage de diversité de langages.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s60"><orig>A pareil iour noſtre bon Roy,<lb/>d'homme mortel qu'il eſtoit, eſtant fait immortel:<lb/>de paſſible &amp; ſuiect aux infirmitez humaines, eſ¬<lb/>tant rendu impaſſible,</orig><reg>À pareil jour notre bon Roi, d'homme mortel qu'il était, étant fait immortel: de passible et sujet aux infirmités humaines, étant rendu impassible,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s61"><orig>exempt de toute infirmité<lb/>&amp; aduerſité: de la conuerſation des hommes qu'il<lb/>auoit pour vn temps, eſtant entré &amp; receu au nom¬<lb/>bre des ames bien-heureuſes,</orig><reg>exempt de toute infirmité et adversité: de la conversation des hommes qu'il avait pour un temps, étant entré et reçu au nombre des âmes bienheureuses,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s62"><orig>iouïſſans de la vie<lb/>eternelle par la viſion actuelle de Dieu, nous eſt<lb/>ſeulement reſté en ces baſſes terres, le corps pour<lb/>gage de la beneuolence &amp; ſinguliere amitié qu'il<lb/>auoit enuers nous ſes ſuiects,</orig><reg resp="#relecture-claude">jouissant de la vie éternelle par la vision actuelle de Dieu, nous est seulement resté en ces basses terres, le corps pour gage de la bénévolence et singulière amitié qu'il avait envers nous ses sujets,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s63"><orig>&amp; de l'obeyſſance de<lb/>nous enuers luy noſtre ſouuerain Seigneur: &amp; l'v¬<lb/>ſage de noz langues, pour employer à immortali¬<lb/>zer ſon nom, perpetuer ſa memoire,</orig><reg resp="#relecture-claude">et de l'obéissance de nous envers lui notre souverain Seigneur: et l'usage de nos langues, pour employer à immortaliser son nom, perpétuer sa mémoire,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s64"><orig>eternizer ſes<lb/>actes vertueux &amp; bonnes œuures, pour eſtre eſtẽ¬<lb/>dues en toutes les parties de ce monde, &amp; enten¬<lb/>dues de toutes nations.<note type="handwritten"><lb/>4.</note></orig><reg>éterniser ses actes vertueux et bonnes œuvres, pour être étendues en toutes les parties de ce monde, et entendues de toutes nations.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s65"><orig><lb/>Ce iour auſſi eſtoit de tant plus ſolennel, qu'en<lb/>iceluy eſtoit aduenue l'accompliſſement de la ſep¬<lb/>maine des ſepmaines, contenant en ſoy (ſoubs<lb/>vn ſecret myſtere) la perfection du nombre ſepte¬<lb/>naire: y ayant depuis la ſaincte Reſurrection de Ie¬<lb/>ſus Chriſt,</orig><reg resp="#relecture-claude">Ce jour aussi était de tant plus solennel, qu'en icelui était advenue l'accomplissement de la semaine des semaines, contenant en soi (sous un secret mystère) la perfection du nombre septénaire: y ayant depuis la sainte Résurrection de Jésus Christ,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s66"><orig>tel nombre de ſepmaines qu'il y a de<lb/>iours en l'vne d'icelles.</orig><reg>tel nombre de semaines qu'il y a de jours en l'une d'icelles.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s67"><orig>Auſſi la perfection des œu¬<lb/>ures de noſtre bon Roy, a eſté cedit iour preor¬<lb/>donnée de Dieu, en la parfaicte &amp; manifeſte con¬<lb/>feſsion, &amp; profeſsion qu'il a faict de ſa foy,</orig><reg resp="#relecture-claude">Aussi la perfection des œuvres de notre bon Roi, a été cedit jour préordonnée de Dieu, en la parfaite et manifeste confession, et profession qu'il a fait de sa foi,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s68"><orig>&amp; en¬<lb/>tiere recognoiſſance des choſes diuines &amp; cele¬<lb/>ſtes, ſans s'arreſter aux humaines &amp; tranſitoires<lb/>ayant toutesfois ſuffiſamment diſpoſé d'icelles<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$14/canvas"/><note type="handwritten"><lb/>5</note><fw type="runningTitle"><lb/>DV ROY.</fw><lb/>Ce iour auſsi eſtoit le Iubilé des iours,</orig><reg>et entière reconnaissance des choses divines et célestes, sans s'arrêter aux humaines et transitoires ayant toutefois suffisamment disposé d'icelles Ce jour aussi était le Jubilé des jours,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s69"><orig>qui ſont<lb/>en nombre cinquante, depuis ladicte ſaincte Re¬<lb/>ſurrection de noſtredit Sauueur, iuſques audit<lb/>iour de Pentecoſte, iceluy compris, obſerué par<lb/>les Chreſtiens,</orig><reg resp="#relecture-claude">qui sont en nombre cinquante, depuis ladite sainte Résurrection de notredit Sauveur, jusques audit jour de Pentecôte, icelui compris, observé par les Chrétiens,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s70"><orig>ainſi que les Hebrieux, qui au bout<lb/>de ſept fois ſept ans, qui ſont quarante-neuf (au¬<lb/>quel nombre eſchet &amp; eſt accomplie la ſepmaine<lb/>des ſepmaines, d'annees,</orig><reg>ainsi que les Hébreux, qui au bout de sept fois sept ans, qui sont quarante-neuf (auquel nombre échet et est accomplie la semaine des semaines, d'années,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s71"><orig>prenant chaſque ſept ans,<lb/>pour vne ſepmaine d'annees) auec vne vnité re¬<lb/>ceuë &amp; accumulee par les anciens, ſignificatiue du<lb/>futur ſiecle, &amp; vie eternelle,</orig><reg resp="#relecture-claude">prenant chaque sept ans, pour une semaine d'années) avec une unité reçue et accumulée par les anciens, significative du futur siècle, et vie éternelle,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s72"><orig>faiſans enſemble le<lb/>nombre de cinquante ans, ſolenniſoyent le Iu¬<lb/>bilé vniuerſel: auquel il eſtoit loiſible à vn chacun<lb/>rentrer en ſon propre heritage &amp; premiere poſſeſ¬<lb/>ſion.</orig><reg resp="#relecture-claude">faisant ensemble le nombre de cinquante ans, solennisaient le Jubilé universel: auquel il était loisible à un chacun rentrer en son propre héritage et première possession.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s73"><orig>Auſsi fut par grace ſpeciale de noſtre ſainct<lb/>pere le Pape, &amp; du ſainct ſiege Apoſtolique (ouurãs<lb/>les threſors de l'Egliſe vniuerſelle, Catholique,<lb/>Romaine) donné vn Iubilé, qui fut ſolenniſé ce¬<lb/>dict iour, en grand deuotion, ſpecialement en la<lb/>ville &amp; dioceſe de Paris.</orig><reg resp="#relecture-claude">Aussi fut par grâce spéciale de notre saint père le Pape, et du saint siège Apostolique (ouvrant les trésors de l'Église universelle, Catholique, Romaine) donné un Jubilé, qui fut solennisé cedit jour, en grand dévotion, spécialement en la ville et diocèse de Paris.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s74"><orig><lb/>Le Roy eſtant lors au dedans dudit dioceſe, re¬<lb/>tiré en ſon chaſteau du bois de Vinciennes, pour<lb/>ſon infirmité de maladie, dont de long temps il<lb/>eſtoit detenu,</orig><reg resp="#relecture-claude">Le Roi étant lors au dedans dudit diocèse, retiré en son château du bois de Vincennes, pour son infirmité de maladie, dont de longtemps il était détenu,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s75"><orig>voulut comme Treſchreſtien eſtre<lb/>exemple de toutes bonnes œuures à ſon peuple,<lb/>feit plein deuoir de paracheuer, &amp; accomplit à fon<lb/>pouuoir les actes charitables,</orig><reg>voulut comme Très chrétien être exemple de toutes bonnes œuvres à son peuple, fit plein devoir de parachever, et accomplit à son pouvoir les actes charitables,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s76"><orig>&amp; obſeruations ſo¬<lb/>lennelles, &amp; deuotes ceremonies, introduictes &amp;<lb/>accouſtumees en telles choſes, pour ſe rendre<lb/>(moyennant la grace de Dieu) capable de partici¬<lb/>per aux bien-faicts,</orig><reg resp="#relecture-claude">et observations solennelles, et dévotes cérémonies, introduites et accoutumées en telles choses, pour se rendre (moyennant la grâce de Dieu) capable de participer aux bienfaits,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s77"><orig>pardõs, &amp; indulgẽces octroyez<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$15/canvas"/><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><note type="handwritten"><lb/>6.</note><lb/>par ledit Iubilé.</orig><reg>pardons, et indulgences octroyés par ledit Jubilé.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s78"><orig>Et parce que l'imbecillité de ſes<lb/>forces naturelles, dont il eſtoit fort attenué par<lb/>ſa longue maladie, ne peut porter qu'il ſortit ſeu¬<lb/>lement hors de ſon lict,</orig><reg resp="#relecture-claude">Et parce que l'imbécillité de ses forces naturelles, dont il était fort atténué par sa longue maladie, ne put porter qu'il sortît seulement hors de son lit,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s79"><orig>pour aſsiſter en perſonne<lb/>au diuin ſeruice, comme il en auoit bon vouloir<lb/>&amp; deſir, ce bon Prince auoit fort grand regret de<lb/>ne pouuoir accomplir ce qu'il auoit en bonne affe¬<lb/>ction.</orig><reg>pour assister en personne au divin service, comme il en avait bon vouloir et désir, ce bon Prince avait fort grand regret de ne pouvoir accomplir ce qu'il avait en bonne affection.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s80"><orig><lb/>Et comme par pluſieurs iours precedens, ſa Ma¬<lb/>ieſté euſt fait infinis actes de deuotion, tenant<lb/>quaſi touſiours propos de choſes ſpirituelles, con¬<lb/>tinuant ces arres,</orig><reg resp="#relecture-claude">Et comme par plusieurs jours précédents, sa Majesté eût fait infinis actes de dévotion, tenant quasi toujours propos de choses spirituelles, continuant ces erres,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s81"><orig>ledit iour dés le matin enuiron<lb/>ſur les ſix heures, voulut commencer ſa iournee<lb/>par le ſacrement de Confeſsion, en laquelle il fut<lb/>ouy par le Docteur de Saincte-Foy ſon predica¬<lb/>teur ordinaire.</orig><reg>ledit jour dès le matin environ sur les six heures, voulut commencer sa journée par le sacrement de Confession, en laquelle il fut ouï par le Docteur de Sainte-Foy son prédicateur ordinaire.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s82"><orig>En quoy ledit Seigneur Roy ſe<lb/>comporta de telle ſorte, que quaſi ladicte confeſ¬<lb/>ſion fut publique, tant il y procedoit de bon zele,<lb/>&amp; grande vehemence de deuotion &amp; recognoiſ¬<lb/>ſance de Dieu.</orig><reg>En quoi ledit Seigneur Roi se comporta de telle sorte, que quasi ladite confession fut publique, tant il y procédait de bon zèle, et grande véhémence de dévotion et reconnaissance de Dieu.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s83"><orig>Ce pendant l'Eueſque d'Auxerre<lb/>maiſtre Iaques Amyot grand Aumoſnier de Fran¬<lb/>ce, ſe tenoit preſt pour celebrer la ſaincte Meſſe, à<lb/>laquelle fin l'autel eſtoit preparé en la chambre<lb/>de ladicte Maieſté.</orig><reg>Cependant l'Évêque d'Auxerre maître Jacques Amyot grand Aumônier de France, se tenait prêt pour célébrer la sainte Messe, à laquelle fin l'autel était préparé en la chambre de ladite Majesté.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s84"><orig>A raiſon dequoy la Royne<lb/>Mere, qui l'eſtoit dés le grand matin venuë viſiter,<lb/>s'en alla en l'Egliſe ou chapelle dudit chaſteau:</orig><reg>À raison de quoi la Reine Mère, qui l'était dès le grand matin venue visiter, s'en alla en l'Église ou chapelle dudit château:</reg></seg><seg xml:id="levraydiscoursde00sorb_s85"><orig><lb/>Et pareillement s'y trouua la ieune Royne, leſ¬<lb/>quelles aſsiſterent au diuin ſeruice, &amp; feirent le de¬<lb/>uoir de vrayes Chreſtiennes &amp; Catholiques, par<lb/>la communion du treſſainct ſacrement de l'Autel<lb/>qui leur fut faite, auec les ſolennitez &amp; deuotes<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$16/canvas"/><note type="handwritten"><lb/>7.</note><fw type="runningTitle"><lb/>DV ROY.</fw><lb/>obſeruations accouſtumees.</orig><reg resp="#relecture-claude">Et pareillement s'y trouva la jeune Reine, lesquelles assistèrent au divin service, et firent le devoir de vraies Chrétiennes et Catholiques, par la communion du très saint sacrement de l'Autel qui leur fut faite, avec les solennités et dévotes observations accoutumées.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s86"><orig>Apres ladicte confeſ¬<lb/>ſion ledit Seigneur Roy aſſiſté touſiours dudit de<lb/>Saincte Foy, qui faiſoit plein deuoir de le conſoler<lb/>&amp; reconcilier par viues &amp; ſalutaires exhortations,<lb/>en grand deuotion ouyt la Meſſe:</orig><reg resp="#relecture-claude">Après ladite confession ledit Seigneur Roi assisté toujours dudit de Sainte-Foy, qui faisait plein devoir de le consoler et réconcilier par vives et salutaires exhortations, en grand dévotion ouït la Messe:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s87"><orig>Et apres la cele¬<lb/>bration d'icelle, luy fut par ſon dit grand Aumoſ¬<lb/>nier adminiſtré le treſſainct ſacrement de l'autel, &amp;<lb/>treſſaincte Euchariſtie, que ledit Seigneur Roy re¬<lb/>ceut de cœur contrit en treſgrande reuerence,</orig><reg resp="#relecture-claude">Et après la célébration d'icelle, lui fut par sondit grand Aumônier administré le très saint sacrement de l'autel, et très sainte Eucharistie, que ledit Seigneur Roi reçut de cœur contrit en très grande révérence,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s88"><orig>ſim¬<lb/>plicité &amp; humilité, faiſant paroiſtre par actes eui¬<lb/>dens &amp; exterieurs, quel eſtoit l'interieur.</orig><reg resp="#relecture-claude">simplicité et humilité, faisant paraître par actes évidents et extérieurs, quel était l'intérieur.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s89"><orig><lb/>Cela fait, ayant ledit Seigneur Roy ſus les huict<lb/>heures pris quelque petite ſubſtance de ce qui luy<lb/>eſtoit preſenté pour le repas du diſner, encores que<lb/>ce fut bien à peine,</orig><reg resp="#relecture-claude">Cela fait, ayant ledit Seigneur Roi sus les huit heures pris quelque petite substance de ce qui lui était présenté pour le repas du dîner, encore que ce fût bien à peine,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s90"><orig>pour le defaut de nature qui cõ¬<lb/>mençoit bien fort à decliner en luy, demie apres ou<lb/>enuiron, aſſiſté de pluſieurs grands ſeigneurs, &amp; no¬<lb/>tables perſonnages,</orig><reg>pour le défaut de nature qui commençait bien fort à décliner en lui, demie après ou environ, assisté de plusieurs grands seigneurs, et notables personnages,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s91"><orig>entre autres de ſondit grãd Au¬<lb/>moſnier, de la bonne vie &amp; grande doctrine duquel,<lb/>ledit Seigneur Roy ſuffiſamment informé, comme<lb/>il prenoit plaiſir de l'ouïr diſcourir des choſes ce¬<lb/>leſtes,</orig><reg>entre autres de sondit grand Aumônier, de la bonne vie et grande doctrine duquel, ledit Seigneur Roi suffisamment informé, comme il prenait plaisir de l'ouïr discourir des choses célestes,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s92"><orig>meſmes des occaſions, moyens, &amp; effects du¬<lb/>dit Iubilé:</orig><reg>mêmes des occasions, moyens, et effets dudit Jubilé:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s93"><orig>Dict, qu'il euſt volontiers eſté en perſon¬<lb/>ne à la celebration dudit Iubilé, &amp; gaigné les par¬<lb/>dons, en viſitant les lieux ordonnez à cela, ſi ſa ma¬<lb/>ladie le pouuoit permettre: toutesfois qu'il vou¬<lb/>loit faire ſon deuoir, tant que l'indiſpoſition en la¬<lb/>quelle il eſtoit le pourroit porter.</orig><reg>Dit, qu'il eût volontiers été en personne à la célébration dudit Jubilé, et gagné les pardons, en visitant les lieux ordonnés à cela, si sa maladie le pouvait permettre: toutefois qu'il voulait faire son devoir, tant que l'indisposition en laquelle il était le pourrait porter.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s94"><orig>Au reſte, qu'il<lb/>ſentoit bien fort defaillir leſdites forces naturelles,<lb/>&amp; s'apperceuoit biẽ que Dieu le vouloit appeller,<lb/>&amp; que l'heure s'approchoit: &amp; pource qu'il ne vou<fw type="quiremarks"><lb/>B iii</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$17/canvas"/><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><note type="handwritten"><lb/>8</note><lb/>loit plus qu'on luy parlaſt des choſes de ce monde,<lb/>ains de celles qui concernoyent le repos &amp; ſalut de<lb/>l'ame.</orig><reg resp="#relecture-claude">Au reste, qu'il sentait bien fort défaillir lesdites forces naturelles, et s'apercevait bien que Dieu le voulait appeler, et que l'heure s'approchait: et pource qu'il ne voulait plus qu'on lui parlât des choses de ce monde, ains de celles qui concernaient le repos et salut de l'âme.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s95"><orig>A quoy leſdits Sieurs feirent reſponce:</orig><reg>À quoi lesdits Sieurs firent réponse:</reg></seg><seg xml:id="levraydiscoursde00sorb_s96"><orig><lb/>Qu'entre les ſignes de la grace de Dieu, celuy eſt des<lb/>plus apparens, quand telles choſes que ſadite Ma¬<lb/>ieſté ſe propoſoit, viennent en la penſee de l'hom¬<lb/>me,</orig><reg>Qu'entre les signes de la grâce de Dieu, celui est des plus apparents, quand telles choses que sadite Majesté se proposait, viennent en la pensée de l'homme,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s97"><orig>en quelque eſtat qu'il ſoit, ſein ou malade: &amp;<lb/>que cela demonſtroit aſſez que Dieu eſtoit auec luy<lb/>&amp; luy deuoit eſtre grãd contentement &amp; repos en<lb/>ſon eſprit pour l'aſſeuree eſperance qu'il pouuoit<lb/>auoir d'eſtre du nombre des bienheureux.</orig><reg resp="#relecture-claude">en quelque état qu'il soit, sain ou malade: et que cela démontrait assez que Dieu était avec lui et lui devait être grand contentement et repos en son esprit pour l'assurée espérance qu'il pouvait avoir d'être du nombre des bienheureux.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s98"><orig>Ce qui<lb/>luy auroit eſté confirmé par pluſieurs auctoritez,<lb/>lieux &amp; paſſages de ſainte Eſcriture, que ledit grãd<lb/>Aumoſnier auroit ſceu bien proprement &amp; à pro¬<lb/>pos alleguer, eſtant fort bien verſé en telles choſes.</orig><reg>Ce qui lui aurait été confirmé par plusieurs autorités, lieux et passages de sainte Écriture, que ledit grand Aumônier aurait su bien proprement et à propos alléguer, étant fort bien versé en telles choses.</reg></seg><seg xml:id="levraydiscoursde00sorb_s99"><orig><lb/>A l'occaſion de quoy, de tant plus que lon voyoit à<lb/>l'œil croiſtre la force de la maladie, d'autant s'aug¬<lb/>mentoit le zele &amp; l'affection du Roy, d'entendre, &amp;<lb/>qu'on luy parlaſt ſeulement de choſes ſpirituelles:<lb/>de quoy il employoit tout ſon eſprit, y prenant<lb/>grand plaiſir &amp; conſolation.</orig><reg resp="#relecture-claude">À l'occasion de quoi, de tant plus que l'on voyait à l'œil croître la force de la maladie, d'autant s'augmentait le zèle et l'affection du Roi, d'entendre, et qu'on lui parlât seulement de choses spirituelles: de quoi il employait tout son esprit, y prenant grand plaisir et consolation.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s100"><orig>Et pour ceſt effect ſa¬<lb/>dite Maieſté feiſt approcher ledit de Saincte Foy:</orig><reg resp="#relecture-claude">Et pour cet effet sadite Majesté fit approcher ledit de Sainte-Foy:</reg></seg><seg xml:id="levraydiscoursde00sorb_s101"><orig><lb/>Auquel (tant eſtoit grande l'humanité &amp; douceur<lb/>du Roy) il pria de luy parler, &amp; tenir propos de la<lb/>vie eternelle, &amp; de la miſericorde de Dieu, En quoy<lb/>n'y a celuy,</orig><reg>Auquel (tant était grande l'humanité et douceur du Roi) il pria de lui parler, et tenir propos de la vie éternelle, et de la miséricorde de Dieu, En quoi n'y a celui,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s102"><orig>tant ſoit il de petit iugemẽt, qui ne puiſ¬<lb/>ſe conſiderer le deuoir fait par ledit de Saincte Foy,<lb/>tant pour la ſuffiſance &amp; capacité d'iceluy, ayant<lb/>certaine congnoiſſance de toutes ſortes de bonnes<lb/>ſciences,</orig><reg resp="#relecture-claude">tant soit il de petit jugement, qui ne puisse considérer le devoir fait par ledit de Sainte-Foy, tant pour la suffisance et capacité d'icelui, ayant certaine connaissance de toutes sortes de bonnes sciences,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s103"><orig>&amp; ſpecialement eſtant fort exercité en<lb/>predications &amp; exhortations Catholiques, que eu<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$18/canvas"/><lb/>eigard à la qualité de la perſonne du Roy, &amp; l'oc¬<lb/>caſion &amp; matiere qui ſe preſentoit,</orig><reg resp="#relecture-claude">et spécialement étant fort exercité en prédications et exhortations Catholiques, que eu égard à la qualité de la personne du Roi, et l'occasion et matière qui se présentait,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s104"><orig>voyant ſon Roy<lb/>&amp; le noſtre en extremité de maladie, proche de ſon<lb/>decés.<note type="handwritten"><lb/>9.</note></orig><reg>voyant son Roi et le nôtre en extrémité de maladie, proche de son décès.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s105"><orig><lb/>Sur ces entrefaictes, &amp; comme le mal s'augmen¬<lb/>toit de plus en plus en la perſonne dudit ſeigneur<lb/>Roy, luy print appetit de boyre.</orig><reg>Sur ces entrefaites, et comme le mal s'augmentait de plus en plus en la personne dudit seigneur Roi, lui prit appétit de boire.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s106"><orig>Ce qu'ayant fait,<lb/>luy ſuruint vn grand vomiſſemẽt de matiere gluã¬<lb/>te, iaunaſtre, &amp; fort noire, puis entra en vn grand<lb/>friſſon, qui luy donna tel trauail &amp; peine, qu'il n'y<lb/>auoit celuy qui n'euſt grande compaſſion de tant<lb/>veoir endurer ſon Prince.</orig><reg resp="#relecture-claude">Ce qu'ayant fait, lui survint un grand vomissement de matière gluante, jaunâtre, et fort noire, puis entra en un grand frisson, qui lui donna tel travail et peine, qu'il n'y avait celui qui n'eût grande compassion de tant voir endurer son Prince.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s107"><orig>Cela paſſé, ſa Maieſté<lb/>manda la Royne ſa mere, &amp; la Royne ſa femme, &amp;<lb/>qu'il voyoit bien que c'eſtoit fait de luy.</orig><reg>Cela passé, sa Majesté manda la Reine sa mère, et la Reine sa femme, et qu'il voyait bien que c'était fait de lui.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s108"><orig>Dont ad¬<lb/>uertie la Royne mere, alla vers la ieune Royne, la<lb/>priant &amp; exhortant de prendre patience, &amp; de ſe<lb/>conformer à la volonté de Dieu en toutes choſes,</orig><reg>Dont avertie la Reine mère, alla vers la jeune Reine, la priant et exhortant de prendre patience, et de se conformer à la volonté de Dieu en toutes choses,</reg></seg><seg xml:id="levraydiscoursde00sorb_s109"><orig><lb/>&amp; qu'eſtant en la preſence du Roy qui les auoit<lb/>mandees, qu'elle ſe monſtra ferme &amp; conſtante de¬<lb/>uant ſa face, &amp; contenir tant de larmes qu'elle eſ¬<lb/>pandoit,</orig><reg resp="#relecture-claude">et qu'étant en la présence du Roi qui les avait mandées, qu'elle se montra ferme et constante devant sa face, et contenir tant de larmes qu'elle épandait,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s110"><orig>&amp; dont elle ſe conſommoit: parce que<lb/>cela ne feroit qu'augmenter la triſteſſe &amp; douleur<lb/>du Roy.</orig><reg>et dont elle se consommait: parce que cela ne ferait qu'augmenter la tristesse et douleur du Roi.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s111"><orig><lb/>Et eſtans les deux Roynes arriuees au lieu ou e¬<lb/>ſtoit ſadite Maieſté, dés qu'il les veit addreſſa ſa pa¬<lb/>role à la Royne ſa mere, &amp; d'vne parole fort ab¬<lb/>baiſſee,</orig><reg resp="#relecture-claude">Et étant les deux Reines arrivées au lieu où était sadite Majesté, dès qu'il les vit adressa sa parole à la Reine sa mère, et d'une parole fort abaissée,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s112"><orig>mais toutesfois eloquente &amp; diſerte, luy<lb/>recõmanda le Royaume, &amp; que pour l'aſſeurance<lb/>qu'il auoit de ſon bon gouuernement, ſageſſe, &amp;<lb/>prudence, aſſez ſuffiſamment par luy experimen¬<lb/>tee depuis qu'il eſtoit paruenu à la Couronne,</orig><reg resp="#relecture-claude">mais toutefois éloquente et diserte, lui recommanda le Royaume, et que pour l'assurance qu'il avait de son bon gouvernement, sagesse, et prudence, assez suffisamment par lui expérimentée depuis qu'il était parvenu à la Couronne,</reg></seg><seg xml:id="levraydiscoursde00sorb_s113"><orig><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$19/canvas"/><lb/>qu'il vouloit qu'elle fut Regente, &amp; euſt l'entier<lb/>gouuernement iuſques à la venue du Roy de Po¬<lb/>loigne ſon frere, auquel le Royaume &amp; la Couron¬<lb/>ne appartenoit.</orig><reg resp="#relecture-claude">qu'il voulait qu'elle fût Régente, et eût l'entier gouvernement jusques à la venue du Roi de Pologne son frère, auquel le Royaume et la Couronne appartenait.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s114"><orig>Et ſur tout luy auroit recõmandé<lb/>ſon pauure peuple, qu'il cognoiſſoit auoir eſté &amp;<lb/>eſtre grandement affligé, par les continuels &amp; vr¬<lb/>gens affaires eſquels il ſe ſeroit trouué,</orig><reg resp="#relecture-claude">Et surtout lui aurait recommandé son pauvre peuple, qu'il connaissait avoir été et être grandement affligé, par les continuels et urgents affaires esquels il se serait trouvé,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s115"><orig>au moyen<lb/>des troubles, guerres ciuiles, &amp; diuiſions aduenues<lb/>en ſon Royaume, dont il reiectoit du tout la coul¬<lb/>pe &amp; faulte ſur les perturbateurs de paix &amp; tran¬<lb/>quillité publicque,</orig><reg resp="#relecture-claude">au moyen des troubles, guerres civiles, et divisions advenues en son Royaume, dont il rejetait du tout la coulpe et faute sur les perturbateurs de paix et tranquillité publique,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s116"><orig>qui auroyent eſté cauſe des ca¬<lb/>lamitez &amp; infortunes aduenues depuis ſon adue¬<lb/>nement à la Couronne.</orig><reg>qui auraient été cause des calamités et infortunes advenues depuis son avènement à la Couronne.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s117"><orig>Priant treſaffectueuſemẽt<lb/>ladite Royne ſa mere de tenir la main, que par ſon<lb/>bon ayde &amp; prudence ce pauure peuple fuſt ſoula¬<lb/>gé, &amp; tiré hors des miſeres &amp; calamitez, eſquelles<lb/>il eſtoit plõgé.</orig><reg>Priant très affectueusement ladite Reine sa mère de tenir la main, que par son bon aide et prudence ce pauvre peuple fût soulagé, et tiré hors des misères et calamités, esquelles il était plongé.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s118"><orig>Apres ce, luy recommanda par plu¬<lb/>ſieurs fois la ieune Royne, ſa bonne &amp; chere com¬<lb/>pagne, &amp; eſpouſe, laquelle il auoit grand regret de<lb/>laiſſer, pour les grandes &amp; indicibles vertus qu'il<lb/>congnoiſſoit en elle.</orig><reg>Après ce, lui recommanda par plusieurs fois la jeune Reine, sa bonne et chère compagne, et épouse, laquelle il avait grand regret de laisser, pour les grandes et indicibles vertus qu'il connaissait en elle.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s119"><orig>Et addreſſant ſa parole à elle,<lb/>luy feiſt pluſieurs remonſtrances, meſmes qu'il ſe<lb/>falloit conformer au vouloir &amp; plaiſir de Dieu,<lb/>&amp; qu'eſtans naiz pour quelque fois mourir,</orig><reg resp="#relecture-claude">Et adressant sa parole à elle, lui fit plusieurs remontrances, mêmes qu'il se fallait conformer au vouloir et plaisir de Dieu, et qu'étant nés pour quelque fois mourir,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s120"><orig>afin<lb/>de viure perpetuellement (ainſi meſmes que le fils<lb/>de Dieu leur en auoit mõſtré le chemin) ne ſe pou¬<lb/>uoit faire autrement, que quelque fois ceſte ſepa¬<lb/>ration d'entre eux ne fuſt aduenuë.</orig><reg resp="#relecture-claude">afin de vivre perpétuellement (ainsi mêmes que le fils de Dieu leur en avait montré le chemin) ne se pouvait faire autrement, que quelque fois cette séparation d'entre eux ne fût advenue.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s121"><orig>Ce qu'il auroit<lb/>dit &amp; proferé de telle conſtance &amp; magnanimité,<lb/>qu'il ſembloit pluſtoſt vouloir conſoler les aſsi¬<lb/>ſtans, qui fondoyent du tout en larmes que ce fuſ¬<note type="handwritten"><lb/>10.</note><fw type="quiremarks"><lb/>ſent</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$20/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><note type="handwritten"><lb/>11.</note><lb/>ſent paroles d'vne perſonne proche, comme il eſ¬<lb/>toit de la mort.</orig><reg resp="#relecture-claude">Ce qu'il aurait dit et proféré de telle constance et magnanimité, qu'il semblait plutôt vouloir consoler les assistants, qui fondaient du tout en larmes que ce fussent paroles d'une personne proche, comme il était de la mort.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s122"><orig>Et en ces termes ſe ſeroit ſa Maie¬<lb/>ſté diſpoſee à receuoir les extremes Sacremens,<lb/>comme vn bon &amp; fidelle catholique, &amp; Prince<lb/>treſ-chreſtien.</orig><reg>Et en ces termes se serait sa Majesté disposée à recevoir les extrêmes Sacrements, comme un bon et fidèle catholique, et Prince très chrétien.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s123"><orig>Lors il rentra derechef en ces ac¬<lb/>cez de vomiſſemens &amp; friſſons, &amp; de plus en plus<lb/>ſe ſentant abbaiſſer &amp; diminuer ſes forces, pria que<lb/>on ne luy parlaſt plus que de prieres &amp; oraiſons.</orig><reg resp="#relecture-claude">Lors il rentra derechef en ces accès de vomissements et frissons, et de plus en plus se sentant abaisser et diminuer ses forces, pria que on ne lui parlât plus que de prières et oraisons.</reg></seg><seg xml:id="levraydiscoursde00sorb_s124"><orig><lb/>Et luy ayant eſté remonſtré qu'il y auoit au Royau¬<lb/>me pluſieurs affaires, dont l'effect &amp; expedition<lb/>deſpendoit de ſon bon vouloir &amp; plaiſir, fut ſup¬<lb/>plié declarer amplement ſondit vouloir: diſt en<lb/>paroles ouuertes &amp; intelligibles,</orig><reg resp="#relecture-claude">Et lui ayant été remontré qu'il y avait au Royaume plusieurs affaires, dont l'effet et expédition dépendait de son bon vouloir et plaisir, fut supplié déclarer amplement sondit vouloir: dit en paroles ouvertes et intelligibles,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s125"><orig>que ce n'eſtoit<lb/>plus à luy à commander: &amp; n'entendoit plus pren¬<lb/>dre n'y auoir ceſte auctorité, &amp; que dés la nuict<lb/>paſſee il auoit renoncé à ce Royaume terrien,</orig><reg resp="#relecture-claude">que ce n'était plus à lui à commander: et n'entendait plus prendre ni avoir cette autorité, et que dès la nuit passée il avait renoncé à ce Royaume terrien,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s126"><orig>&amp; au<lb/>tiltre &amp; nom de Roy, pour l'eſperance qu'il auoit<lb/>en brief d'entrer en vn autre Royaume, là où il s'e¬<lb/>ſtimera plus heureux ſans comparaiſon, eſtant du<lb/>nombre des ſimples ſeruiteurs,</orig><reg resp="#relecture-claude">et au titre et nom de Roi, pour l'espérance qu'il avait en bref d'entrer en un autre Royaume, là où il s'estimera plus heureux sans comparaison, étant du nombre des simples serviteurs,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s127"><orig>que le plus grand<lb/>Empereur, Monarque, ou Roy de ce monde.</orig><reg>que le plus grand Empereur, Monarque, ou Roi de ce monde.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s128"><orig>Mais<lb/>que maintenant c'eſtoit au Roy de Poloigne<lb/>ſon frere, &amp; ſucceſſeur à commander: &amp; en ſon<lb/>abſence à la Royne ſa mere, comme Regente &amp;<lb/>gouuernante du Royaume.</orig><reg>Mais que maintenant c'était au Roi de Pologne son frère, et successeur à commander: et en son absence à la Reine sa mère, comme Régente et gouvernante du Royaume.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s129"><orig>Et ſur cela, feiſt appel¬<lb/>ler Monſeigneur le Duc d'Alençon, le Roy de Na¬<lb/>uarre, les Capitaines de ſes gardes, &amp; autres des<lb/>principaux Seigneurs qui eſtoyent à la ſuitte de<lb/>la Cour: à tous leſquels il pria &amp; feiſt faire ſerment<lb/>de porter entiere obeïſſance à ladite Royne ſa me¬<lb/>re,</orig><reg>Et sur cela, fit appeler Monseigneur le Duc d'Alençon, le Roi de Navarre, les Capitaines de ses gardes, et autres des principaux Seigneurs qui étaient à la suite de la Cour: à tous lesquels il pria et fit faire serment de porter entière obéissance à ladite Reine sa mère,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s130"><orig>qu'il auoit inſtituee, &amp; laiſſoit Regente iuſques<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$21/canvas"/><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><note type="handwritten"><lb/>12.</note><lb/>à la venuë du Roy de Poloigne, leur vray &amp; natu¬<lb/>rel Roy &amp; Seigneur: apres le retour duquel luy fe¬<lb/>royent pareil &amp; ſemblable ſerment.</orig><reg resp="#relecture-claude">qu'il avait instituée, et laissait Régente jusques à la venue du Roi de Pologne, leur vrai et naturel Roi et Seigneur: après le retour duquel lui feraient pareil et semblable serment.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s131"><orig>Ce que tous<lb/>leſdits Seigneurs de bonne volonté luy promi¬<lb/>rent.</orig><reg>Ce que tous lesdits Seigneurs de bonne volonté lui promirent.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s132"><orig>Et voulut ſa Maieſté que ſadite volonté (quãt<lb/>à la regence &amp; gouuernement du Royaume) fuſt<lb/>redigee par eſcrit, &amp; ſignee par les Secretaires d'E¬<lb/>ſtat: ce qui fut faict.</orig><reg resp="#relecture-claude">Et voulut sa Majesté que sadite volonté (quant à la régence et gouvernement du Royaume) fût rédigée par écrit, et signée par les Secrétaires d'État: ce qui fut fait.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s133"><orig><lb/>Adiouſta derechef ledit Seigneur à ſes propos<lb/>precedens, qu'il n'auoit aucun regret de laiſſer ce<lb/>monde, auquel il n'auoit iamais eu que peine &amp;<lb/>trauail: &amp; que meſmement ſur la fin de ſa vie s'e¬<lb/>ſtoyent eſleuez des conſpirateurs,</orig><reg>Ajouta derechef ledit Seigneur à ses propos précédents, qu'il n'avait aucun regret de laisser ce monde, auquel il n'avait jamais eu que peine et travail: et que mêmement sur la fin de sa vie s'étaient élevés des conspirateurs,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s134"><orig>qui auroyent<lb/>voulu attenter à ſa perſonne &amp; à ſon eſtat: dont il<lb/>auroit tenu quelques propos, meſmes pria la Roy¬<lb/>ne ſa mere, par ſa bonne conduite &amp; regence,</orig><reg resp="#relecture-claude">qui auraient voulu attenter à sa personne et à son état: dont il aurait tenu quelques propos, mêmes pria la Reine sa mère, par sa bonne conduite et régence,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s135"><orig>tenir<lb/>la main pour le bien &amp; repos public, &amp; neãtmoins,<lb/>entant qu'à luy eſtoit, il pardonnoit de bon cœur<lb/>auſdits conſpirateurs.</orig><reg>tenir la main pour le bien et repos public, et néanmoins, en tant qu'à lui était, il pardonnait de bon cœur auxdits conspirateurs.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s136"><orig><lb/>Et apres quelque interualle de temps, addreſſa ſa<lb/>parole à mondit ſeigneur le Duc, auquel en ſomme<lb/>il pria de vouloir perſeuerer en la bonne volon<lb break="no"/>te &amp; affection,</orig><reg>Et après quelque intervalle de temps, adressa sa parole à mondit seigneur le Duc, auquel en somme il pria de vouloir persévérer en la bonne volonté et affection,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s137"><orig>en quoy il l'auoit touſiours trouué<lb/>tant de parole, que d'effect: luy recommandant la<lb/>reuerence maternelle, &amp; la Royne ſa femme, &amp;<lb/>qu'il luy voulut aſſiſter comme bon frere.</orig><reg resp="#relecture-claude">en quoi il l'avait toujours trouvé tant de parole, que d'effet: lui recommandant la révérence maternelle, et la Reine sa femme, et qu'il lui voulût assister comme bon frère.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s138"><orig>Dont<lb/>mondit ſeigneur le Duc d'vn fraternel inſtinct, en¬<lb/>clin à pitié (ainſi qu'il eſt humain, &amp; de nature be¬<lb/>neuole) fut tellement eſpris, &amp; auoit le cœur ſi<lb/>ſerré, qu'ainſi qu'il vouloit faire reſponce, la paro¬<lb/>le luy demeura court, ſans pouuoir parler.</orig><reg resp="#relecture-claude">Dont mondit seigneur le Duc d'un fraternel instinct, enclin à pitié (ainsi qu'il est humain, et de nature bénévole) fut tellement épris, et avait le cœur si serré, qu'ainsi qu'il voulait faire réponse, la parole lui demeura court, sans pouvoir parler.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s139"><orig>Touteſ¬<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$22/canvas"/><note type="handwritten"><lb/>13</note><fw type="runningTitle"><lb/>DV ROY.</fw><lb/>fois accomply qu'il eſt de grand' diſcretion &amp; ma¬<lb/>gnanimité, ſe commandant à ſoy-meſme, reprenãt<lb/>courage, encores que ce fut à peine, pour la vehe¬<lb/>mente triſteſſe dont il eſtoit atteint,</orig><reg>Toutefois accompli qu'il est de grand' discrétion et magnanimité, se commandant à soi-même, reprenant courage, encore que ce fût à peine, pour la véhémente tristesse dont il était atteint,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s140"><orig>dit audit ſei¬<lb/>gneur Roy ſon frere, que le plus grand deſir qu'il<lb/>auoit iamais eu en ce monde, eſtoit de luy agreer,<lb/>&amp; obtemperer en toutes choſes, en quoy il ſe fut<lb/>voulu,</orig><reg resp="#relecture-claude">dit audit seigneur Roi son frère, que le plus grand désir qu'il avait jamais eu en ce monde, était de lui agréer, et obtempérer en toutes choses, en quoi il se fût voulu,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s141"><orig>&amp; vouloit employer, iuſques à la derniere<lb/>goutte de ſon ſang, ſuppliant ſa Maieſté croire,<lb/>qu'il auoit bonne volonté, &amp; de fait luy promit<lb/>perſeuerer en ceſte bonne affection,</orig><reg>et voulait employer, jusques à la dernière goutte de son sang, suppliant sa Majesté croire, qu'il avait bonne volonté, et de fait lui promit persévérer en cette bonne affection,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s142"><orig>tant que Dieu<lb/>luy preſteroit la vie.</orig><reg resp="#relecture-claude">tant que Dieu lui prêterait la vie.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s143"><orig>Et en ces termes le Roy ten¬<lb/>dant les bras audit ſeigneur Duc, l'embraſſa de ſin¬<lb/>guliere amitié, &amp; nompareille affection.</orig><reg>Et en ces termes le Roi tendant les bras audit seigneur Duc, l'embrassa de singulière amitié, et nonpareille affection.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s144"><orig>Sembla¬<lb/>blement le Roy de Nauarre s'approchant du lict,<lb/>ſe proſterna deuant la Maieſté du Roy, luy ſup¬<lb/>pliant tres-humblement (les larmes aux yeux) que<lb/>ſon bon plaiſir fut luy commander quelque choſe,</orig><reg resp="#relecture-claude">Semblablement le Roi de Navarre s'approchant du lit, se prosterna devant la Majesté du Roi, lui suppliant très humblement (les larmes aux yeux) que son bon plaisir fût lui commander quelque chose,</reg></seg><seg xml:id="levraydiscoursde00sorb_s145"><orig><lb/>comme à celuy qui deſiroit luy eſtre treſ-obeïſſant,<lb/>non ſeulement en ſa vie, mais apres ſon decez, &amp;<lb/>qu'il demeuraſt en ſa bonne grace.</orig><reg>comme à celui qui désirait lui être très obéissant, non seulement en sa vie, mais après son décès, et qu'il demeurât en sa bonne grâce.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s146"><orig>Le Roy s'incli¬<lb/>nant vn peu ſur ſon lict, l'embraſſa de grande affe¬<lb/>ction &amp; amitié, &amp; le baiſa deux ou trois fois, luy<lb/>recommandant la Royne ſa ſœur.</orig><reg>Le Roi s'inclinant un peu sur son lit, l'embrassa de grande affection et amitié, et le baisa deux ou trois fois, lui recommandant la Reine sa sœur.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s147"><orig><lb/>Ce fait, pria derechef qu'on ne luy parlaſt plus<lb/>des affaires de ce monde, &amp; qu'il auoit renoncé à<lb/>iceluy, &amp; à tous honneurs, auctoritez, puiſſances<lb/>&amp; richeſſes,</orig><reg resp="#relecture-claude">Ce fait, pria derechef qu'on ne lui parlât plus des affaires de ce monde, et qu'il avait renoncé à icelui, et à tous honneurs, autorités, puissances et richesses,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s148"><orig>dont il auoit du tout oſté ſon cœur &amp;<lb/>affection, pour les employer à la contemplation<lb/>des choſes diuines, à quoy il s'eſtoit du tout reduit.</orig><reg>dont il avait du tout ôté son cœur et affection, pour les employer à la contemplation des choses divines, à quoi il s'était du tout réduit.</reg></seg><seg xml:id="levraydiscoursde00sorb_s149"><orig><lb/>Et qu'à ceſte fin on le laiſſaſt prier Dieu, &amp; qu'il<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$23/canvas"/><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><note type="handwritten"><lb/>14.</note><lb/>vouloit que celle qui luy eſtoit ſa plus proche &amp;<lb/>plus chere en ce monde (qui eſtoit la ieune Royne<lb/>ſa compagne &amp; eſpouſe) ſe miſt en prieres &amp; orai¬<lb/>ſons auec luy, iuſques à ſon dernier ſouſpir.</orig><reg resp="#relecture-claude">Et qu'à cette fin on le laissât prier Dieu, et qu'il voulait que celle qui lui était sa plus proche et plus chère en ce monde (qui était la jeune Reine sa compagne et épouse) se mît en prières et oraisons avec lui, jusques à son dernier soupir.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s150"><orig>Et ſuy¬<lb/>uant ce au meſme inſtant, tous deux ſe mirent en<lb/>prieres, &amp; ne voulut plus ouyr parler d'autre cho¬<lb/>ſe quelconque:</orig><reg>Et suivant ce au même instant, tous deux se mirent en prières, et ne voulut plus ouïr parler d'autre chose quelconque:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s151"><orig>Mais perſeuererent vnanimement<lb/>en oraiſon vn bien long temps.</orig><reg resp="#relecture-claude">Mais persévérèrent unanimement en oraison un bien long temps.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s152"><orig>Et parce que lon<lb/>voyoit manifeſtement que ledit Seigneur Roy de¬<lb/>clinoit peu à peu, auſsi que ladite ieune Royne, en¬<lb/>core qu'elle fut grandement mattee de trauail ſe<lb/>lamentoit ſi aſprement,</orig><reg resp="#relecture-claude">Et parce que l'on voyait manifestement que ledit Seigneur Roi déclinait peu à peu, aussi que ladite jeune Reine, encore qu'elle fût grandement matée de travail se lamentait si âprement,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s153"><orig>que de grand douleur, &amp;<lb/>triſteſſe tous les ſens quaſi luy defailloyent, telle¬<lb/>ment qu'il n'y auoit celuy (de quelque hault cou¬<lb/>rage qu'il peuſt eſtre) qui peuſt contenir les lar¬<lb/>mes,</orig><reg resp="#relecture-claude">que de grand douleur, et tristesse tous les sens quasi lui défaillaient, tellement qu'il n'y avait celui (de quelque haut courage qu'il pût être) qui pût contenir les larmes,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s154"><orig>pour la grande &amp; extreme pitié &amp; commiſe¬<lb/>ration qu'il y auoit, de veoir les doleances, ſouſpirs<lb/>&amp; regrets de ceſte tant bonne &amp; vertueuſe Prin¬<lb/>ceſſe,</orig><reg>pour la grande et extrême pitié et commisération qu'il y avait, de voir les doléances, soupirs et regrets de cette tant bonne et vertueuse Princesse,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s155"><orig>ſe combler d'ennuis, &amp; accabler de melanco¬<lb/>lies:</orig><reg resp="#relecture-claude">se combler d'ennuis, et accabler de mélancolies:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s156"><orig>Auſsi que ſa preſence en ce lieu, pour lors ne<lb/>pouuoit valoir que d'accroiſtre les douleurs &amp;<lb/>triſteſſes, tant du Roy eſtant aux angoiſſes &amp; ago¬<lb/>nyes de la mort,</orig><reg>Aussi que sa présence en ce lieu, pour lors ne pouvait valoir que d'accroître les douleurs et tristesses, tant du Roi étant aux angoisses et agonies de la mort,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s157"><orig>&amp; derniers ſouſpirs de la vie, que<lb/>d'elle meſme proche, de ſe veoir deſtituee de ma¬<lb/>ry, priuee de la preſence &amp; amitié de celuy qu'el¬<lb/>le aimoit plus cher que ſoy-meſme:</orig><reg>et derniers soupirs de la vie, que d'elle-même proche, de se voir destituée de mari, privée de la présence et amitié de celui qu'elle aimait plus cher que soi-même:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s158"><orig>Auroit eſté<lb/>menee &amp; conduite en ſa chambre: où ſeroyent<lb/>demeurez pluſieurs grands Seigneurs &amp; Dames<lb/>deſquels ladicte ieune Royne fut conſolee tant que<lb/>il leur fuſt poſsible.</orig><reg resp="#relecture-claude">Aurait été menée et conduite en sa chambre: où seraient demeurés plusieurs grands Seigneurs et Dames desquels ladite jeune Reine fut consolée tant que il leur fut possible.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s159"><orig><lb/>D'autre part le Roy grandement oppreſſé de<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$24/canvas"/><note type="handwritten"><lb/>15</note><fw type="runningTitle"><lb/>DV ROY.</fw><lb/>la vehemence de la maladie, pria la Royne ſa mere,<lb/>qui eſtoit demeuree en la chãbre, qu'il luy pleuſt<lb/>s'approcher de luy.</orig><reg>D'autre part le Roi grandement oppressé de la véhémence de la maladie, pria la Reine sa mère, qui était demeurée en la chambre, qu'il lui plût s'approcher de lui.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s160"><orig>Ce qu'ayant fait, derechef luy<lb/>auroit recommandé la Royne ſa femme, le Royau¬<lb/>me, &amp; ſon pauure peuple.</orig><reg>Ce qu'ayant fait, derechef lui aurait recommandé la Reine sa femme, le Royaume, et son pauvre peuple.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s161"><orig>Et apres quelques au¬<lb/>tres paroles, de fort grande amitié &amp; obſeruation<lb/>filiale dont il vſoit enuers ladicte Dame ſa mere,<lb/>luy auroit dit qu'elle n'auoit plus de fils en luy,</orig><reg>Et après quelques autres paroles, de fort grande amitié et observation filiale dont il usait envers ladite Dame sa mère, lui aurait dit qu'elle n'avait plus de fils en lui,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s162"><orig>&amp;<lb/>qu'il eſperoit (moyennant la grace de Dieu) que ſon<lb/>eſprit retourneroit au ciel, &amp; ſon corps en la diſ¬<lb/>poſition de ſes amis: mais qu'elle auoit d'autres en¬<lb/>fans,</orig><reg>et qu'il espérait (moyennant la grâce de Dieu) que son esprit retournerait au ciel, et son corps en la disposition de ses amis: mais qu'elle avait d'autres enfants,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s163"><orig>deſquelles elle auoit eſté &amp; ſeroit honoree &amp;<lb/>reueree.</orig><reg>desquelles elle avait été et serait honorée et révérée.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s164"><orig>Et ſurce, que ladite Dame, à ſon pouuoir<lb/>s'efforçoit de le conſoler, ledit ſeigneur Roy, d'vn<lb/>regard &amp; voix fort pitoyable, &amp; à bien grand peine<lb/>luy dit:</orig><reg resp="#relecture-claude">Et sur ce, que ladite Dame, à son pouvoir s'efforçait de le consoler, ledit seigneur Roi, d'un regard et voix fort pitoyable, et à bien grand peine lui dit:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s165"><orig>Maintenant, Madame, ie ſens bien qu'il faut<lb/>que ie vous die à Dieu, &amp; que ie prenne congé de<lb/>vous.</orig><reg>Maintenant, Madame, je sens bien qu'il faut que je vous die à Dieu, et que je prenne congé de vous.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s166"><orig>A Dieu Madame:</orig><reg>À Dieu Madame:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s167"><orig>A Dieu ma mere, &amp; ayãt<lb/>encores la bouche ouuerte pour penſer parler, la<lb/>parole luy faillit, qui fut fur le midy ou enuiron.</orig><reg resp="#relecture-claude">À Dieu ma mère, et ayant encore la bouche ouverte pour penser parler, la parole lui faillit, qui fut sur le midi ou environ.</reg></seg><seg xml:id="levraydiscoursde00sorb_s168"><orig><lb/>Et deſlors commença entrer aux attraits &amp; ſou¬<lb/>ſpirs de la mort, &amp; peu à peu ſa vie print fin entre<lb/>les trois &amp; quatre heures apres midy, que ſatisfai¬<lb/>ſant au tribut de nature, il rendiſt l'eſprit à Dieu,<lb/>delaiſſant ce Royaume terreſtre, pour entrer au<lb/>Royaume celeſte.</orig><reg resp="#relecture-claude">Et dès lors commença entrer aux attraits et soupirs de la mort, et peu à peu sa vie prit fin entre les trois et quatre heures après midi, que satisfaisant au tribut de nature, il rendit l'esprit à Dieu, délaissant ce Royaume terrestre, pour entrer au Royaume céleste.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s169"><orig>Et ayant de ſon viuant en ce mõ¬<lb/>de gaigné Iubilé par l'obſeruation &amp; accompliſſe¬<lb/>men des actes &amp; ceremonies accouſtumees entre<lb/>les Chreſtiẽs Catholiques,</orig><reg resp="#relecture-claude">Et ayant de son vivant en ce monde gagné Jubilé par l'observation et accomplissement des actes et cérémonies accoutumées entre les Chrétiens Catholiques,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s170"><orig>ſon ame au meſme iour<lb/>deliuree des infirmitez &amp; calamitez du monde, au¬<lb/>roit accomply &amp; obtenu le Iubilé celeſte, rentrant<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$25/canvas"/><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><note type="handwritten"><lb/>16.</note><lb/>en la priſtine poſſeſſion de Paradis,</orig><reg>son âme au même jour délivrée des infirmités et calamités du monde, aurait accompli et obtenu le Jubilé céleste, rentrant en la pristine possession de Paradis,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s171"><orig>dont elle eſtoit<lb/>ſortie, &amp; auoit reprins le lieu de ſon origine, rece¬<lb/>uant en la compagnie des ames bien-heureuſes la<lb/>remuneration &amp; loyer qui luy auoit eſté,</orig><reg>dont elle était sortie, et avait repris le lieu de son origine, recevant en la compagnie des âmes bienheureuses la rémunération et loyer qui lui avait été,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s172"><orig>&amp; nous<lb/>eſt promiſe par la bonté de Dieu.</orig><reg>et nous est promise par la bonté de Dieu.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s173"><orig><lb/>Cependant, &amp; à l'heure meſme dudit decés l'on<lb/>diſoit veſpres, ainſi que la ſolennité du iour le re¬<lb/>queroit: auſquelles veſpres la ieune Royne voulut<lb/>aſſiſter &amp; ſe ſeroit miſe à prier Dieu:</orig><reg resp="#relecture-claude">Cependant, et à l'heure même dudit décès l'on disait vêpres, ainsi que la solennité du jour le requérait: auxquelles vêpres la jeune Reine voulut assister et se serait mise à prier Dieu:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s174"><orig>Et par la bõne<lb/>accouſtumance &amp; aſſiduité dont ladite Dame vſe<lb/>en telles choſes, l'on peut eſtimer de quel zele &amp;<lb/>deuotion c'à eſté.</orig><reg resp="#relecture-claude">Et par la bonne accoutumance et assiduité dont ladite Dame use en telles choses, l'on peut estimer de quel zèle et dévotion ç'a été.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s175"><orig>Au retour de veſpres elle voulut<lb/>paſſer par la chambre du Roy, eſtimant qu'il fut<lb/>encor en vie, mais luy ayant eſté dit qu'il repoſoit,<lb/>ſe retira en ſa chambre.</orig><reg resp="#relecture-claude">Au retour de vêpres elle voulut passer par la chambre du Roi, estimant qu'il fût encor en vie, mais lui ayant été dit qu'il reposait, se retira en sa chambre.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s176"><orig>En laquelle eſtant arriuee,<lb/>apperceut quelques Dames &amp; damoiſelles toutes<lb/>eſplorees, leſquelles toutesfois contenoyent le plus<lb/>qu'elles pouuoyent, pour ne cõtriſter ladite Dame:<lb/>toutesfois on ne peut ſi bien faire, qu'elle ne ſe<lb/>doubta dudit decés aduenu.</orig><reg resp="#relecture-claude">En laquelle étant arrivée, aperçut quelques Dames et demoiselles toutes éplorées, lesquelles toutefois contenaient le plus qu'elles pouvaient, pour ne contrister ladite Dame: toutefois on ne put si bien faire, qu'elle ne se douta dudit décès advenu.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s177"><orig>A rayſon dequoy, &amp;<lb/>que ſur ces entrefaictes meſſienrs les reuerendiſſi¬<lb/>mes Cardinaux de Bourbon, &amp; d'Aix ſeroyent ar¬<lb/>riuez, leſquelles auec ſinguliere prudence,</orig><reg resp="#relecture-claude">À raison de quoi, et que sur ces entrefaites messieurs les révérendissimes Cardinaux de Bourbon, et d'Aix seraient arrivés, lesquelles avec singulière prudence,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s178"><orig>&amp; gran¬<lb/>diſſimes remonſtrances la conſoloyent pour ledit<lb/>decés dudit ſeu ſeigneur Roy dont ils l'auroyent<lb/>aduertie, ſe ſeroyent de plus fort recommencez &amp;<lb/>redoublez les grands &amp; pitoyables douleurs &amp; la¬<lb/>mentations.</orig><reg resp="#relecture-claude">et grandissimes remontrances la consolaient pour ledit décès dudit feu seigneur Roi dont ils l'auraient avertie, se seraient de plus fort recommencés et redoublés les grands et pitoyables douleurs et lamentations.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s179"><orig>Deſquelles ladite Dame auroit eſté<lb/>tant opprimee, quelle ſe ſeroit paſmee, &amp; eſtant re¬<lb/>uenuë, ſe ſeroit miſe à prier Dieu, le ſuppliant treſ¬<lb/>affectueuſement luy donner la vertu de force,</orig><reg resp="#relecture-claude">Desquelles ladite Dame aurait été tant opprimée, qu'elle se serait pâmée, et étant revenue, se serait mise à prier Dieu, le suppliant très affectueusement lui donner la vertu de force,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s180"><orig>pour<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$26/canvas"/><note type="handwritten"><lb/>17.</note><fw type="runningTitle"><lb/>DV ROY.</fw><lb/>conſtamment, &amp; auec bonne patience, porter ſon<lb/>affliction: vſant au ſurplus enuers Dieu de ſi gran¬<lb/>des prieres &amp; humbles ſupplications, accompa¬<lb/>gnez de tant de regrets,</orig><reg>pour constamment, et avec bonne patience, porter son affliction: usant au surplus envers Dieu de si grandes prières et humbles supplications, accompagnés de tant de regrets,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s181"><orig>ſouſpirs, &amp; doleãces, qu'el¬<lb/>le rendoit quaſi tous les aſſiſtans confus, &amp; ſtupi¬<lb/>des de compaſſion &amp; condoleance.</orig><reg resp="#relecture-claude">soupirs, et doléances, qu'elle rendait quasi tous les assistants confus, et stupides de compassion et condoléance.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s182"><orig>Et delaiſſant<lb/>ladite Dame ſa maniere d'aller en toute modeſtie<lb/>le viſage deſcouuert, ſe couurit toute la face d'vn<lb/>linge, ſans qu'elle voulut plus eſtre veuë.</orig><reg resp="#relecture-claude">Et délaissant ladite Dame sa manière d'aller en toute modestie le visage découvert, se couvrit toute la face d'un linge, sans qu'elle voulût plus être vue.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s183"><orig><lb/>Ne fault paſſer ſoubs ſilence que les propos ſuſ¬<lb/>dicts furent par ledit Seigneur Roy viuant pro¬<lb/>noncez de telle viuacité d'eſprit, telle confidence<lb/>en Dieu,</orig><reg>Ne faut passer sous silence que les propos susdits furent par ledit Seigneur Roi vivant prononcés de telle vivacité d'esprit, telle confidence en Dieu,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s184"><orig>d'vne aſſeurance ſi ferme, d'vne eloquen¬<lb/>ce ſi diſerte, de grauité ſi modeſte, que lon n'euſt<lb/>iugé à le veoir qu'il fut ſi pres de ſon dernier iour,</orig><reg resp="#relecture-claude">d'une assurance si ferme, d'une éloquence si diserte, de gravité si modeste, que l'on n'eût jugé à le voir qu'il fût si près de son dernier jour,</reg></seg><seg xml:id="levraydiscoursde00sorb_s185"><orig><lb/>tant il eſtoit conſtant, &amp; patient en ſon mal, ſans<lb/>que l'on ſe ſoit apperceu qu'il euſt vne ſeule ſcin¬<lb/>tille de crainte ou apprehenſion de la mort.</orig><reg>tant il était constant, et patient en son mal, sans que l'on se soit aperçu qu'il eût une seule scintille de crainte ou appréhension de la mort.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s186"><orig>Meſ¬<lb/>mement que pendant ces accés, &amp; angoiſſes de la<lb/>ſeparation de l'ame &amp; du corps, fut ledit ſeigneur<lb/>Roy touſiours aſsiſté &amp; conſolé de diuines exhor¬<lb/>tations par ledit de Saincte Foy, qui pour le plein<lb/>&amp; continuel deuoir qu'il a faict, a acquis grand hõ¬<lb/>neur.</orig><reg resp="#relecture-claude">Mêmement que pendant ces accès, et angoisses de la séparation de l'âme et du corps, fut ledit seigneur Roi toujours assisté et consolé de divines exhortations par ledit de Sainte-Foy, qui pour le plein et continuel devoir qu'il a fait, a acquis grand honneur.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s187"><orig>Eſtoyent auſsi à ce preſens pluſieurs autres<lb/>grands perſonnages, meſmes des Eccleſiaſtiques,<lb/>qui ſe ſeroyent employez, comme le cas &amp; l'occa¬<lb/>ſion le requeroyent.</orig><reg>Étaient aussi à ce présents plusieurs autres grands personnages, mêmes des Ecclésiastiques, qui se seraient employés, comme le cas et l'occasion le requéraient.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s188"><orig>Et meſmes ledit feu ſeigneur<lb/>rendit l'eſprit en telle douceur &amp; trãquillité, qu'a¬<lb/>pres que l'ame fuſt partie du corps, à le voir l'on<lb/>euſt pluſtoſt eſtimé qu'il euſt eſté en repos d'vn dor<lb break="no"/>mir naturel, que de mort.</orig><reg resp="#relecture-claude">Et mêmes ledit feu seigneur rendit l'esprit en telle douceur et tranquillité, qu'après que l'âme fut partie du corps, à le voir l'on eût plutôt estimé qu'il eût été en repos d'un dormir naturel, que de mort.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s189"><orig>Et d'autant que pour les<pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$27/canvas"/><fw type="runningTitle"><lb/>DERNIERS PROPOS</fw><note type="handwritten"><lb/>18.</note><lb/>bonnes parties &amp; vertus qui eſtoyent en ſa Maie¬<lb/>ſté, il eſtoit de ſon viuant digne de grand louange:<lb/>de tant plus il merite eſtre exalté,</orig><reg>Et d'autant que pour les bonnes parties et vertus qui étaient en sa Majesté, il était de son vivant digne de grand louange: de tant plus il mérite être exalté,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s190"><orig>que la fin a cou¬<lb/>ronné l'œuure: ayant ſa vie prins fin par vne mort<lb/>ſi vertueuſe, Catholique &amp; Chreſtienne, faiſant<lb/>en mourant de plus en plus viure &amp; fleurir ce tant<lb/>renommé tiltre &amp; incommutable nom de Treſ¬<lb/>chreſtien.</orig><reg>que la fin a couronné l'œuvre: ayant sa vie pris fin par une mort si vertueuse, Catholique et Chrétienne, faisant en mourant de plus en plus vivre et fleurir ce tant renommé titre et incommutable nom de Très chrétien.</reg></seg></p>
+        <p><seg xml:id="levraydiscoursde00sorb_s191"><orig><lb/>Et bien qu'attendu meſmement l'eſtat, calamité<lb/>&amp; affliction où nous voyõs noſtre France: ce nous<lb/>ſoit fort grande occaſion, &amp; argument d'ennuy &amp;<lb/>triſteſſe,</orig><reg>Et bien qu'attendu mêmement l'état, calamité et affliction où nous voyons notre France: ce nous soit fort grande occasion, et argument d'ennui et tristesse,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s192"><orig>d'eſtre priuez de la preſence d'vn ſi bon, ſi<lb/>vertueux, ſi genereux Roy, tant aymé, &amp; tenu cher<lb/>de ſes amis, reueré &amp; obey de ſes ſuiets, craint &amp;<lb/>redouté des eſtrangers:</orig><reg>d'être privés de la présence d'un si bon, si vertueux, si généreux Roi, tant aimé, et tenu cher de ses amis, révéré et obéi de ses sujets, craint et redouté des étrangers:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s193"><orig>Toutesfois la bonté de<lb/>Dieu, qui eſt le vray conſolateur, qui ne delaiſſe ia¬<lb/>mais ſes pauures humains ſans conſolation en leurs<lb/>afflictions, nous fait reprendre noz eſprits,</orig><reg>Toutefois la bonté de Dieu, qui est le vrai consolateur, qui ne délaisse jamais ses pauvres humains sans consolation en leurs afflictions, nous fait reprendre nos esprits,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s194"><orig>&amp; nous<lb/>aſſeurer en la promeſſe qu'il a faicte de ne laiſſer les<lb/>ſiens orphelins, comme l'on peut veoir, que par<lb/>vne indicible prouidẽce, au meſme inſtant il nous<lb/>a pourueuz d'vn ſucceſſeur Roy.</orig><reg>et nous assurer en la promesse qu'il a faite de ne laisser les siens orphelins, comme l'on peut voir, que par une indicible providence, au même instant il nous a pourvus d'un successeur Roi.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s195"><orig>Lequel par ſes<lb/>grandes proüeſſes, &amp; admirables faits d'armes, de<lb/>long temps a faict preuue de ſes vertuz, qui luy<lb/>ſont ſi naturelles &amp; communes, que ſa renommée<lb/>fleuriſt en toutes les parties de ce monde ſi ample¬<lb/>ment &amp; en ſi grande abondance,</orig><reg>Lequel par ses grandes prouesses, et admirables faits d'armes, de longtemps a fait preuve de ses vertus, qui lui sont si naturelles et communes, que sa renommée fleurit en toutes les parties de ce monde si amplement et en si grande abondance,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s196"><orig>que d'vn commũ<lb/>accord &amp; general conſentement de tous les Prin¬<lb/>ces, Seigneurs &amp; Potentats de Polongne, ils l'ont<lb/>eſleu leur Roy.</orig><reg>que d'un commun accord et général consentement de tous les Princes, Seigneurs et Potentats de Pologne, ils l'ont élu leur Roi.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s197"><orig>Que ſi le ſuccez des choſes eſt quel¬<lb/>que fois notable par l'euenement, ce iour de Pen¬<fw type="quiremarks"><lb/>tecoſte</fw><pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$28/canvas"/><fw type="runningTitle"><lb/>DV ROY.</fw><note type="handwritten"><lb/>19.</note><lb/>tecoſte doit eſtre marqué de la pierre blanche: cõ¬<lb/>me eſtat l'vn des iours biẽ-heureux de noſtre nou¬<lb/>ueau Roy: ayant au iour de Pentecoſte,</orig><reg resp="#relecture-claude">Que si le succès des choses est quelquefois notable par l'événement, ce jour de Pentecôte doit être marqué de la pierre blanche: comme étant l'un des jours bienheureux de notre nouveau Roi: ayant au jour de Pentecôte,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s198"><orig>&amp; ſur les<lb/>trois heures apres diſner ou enuiron eſté eſleu &amp;<lb/>publié Roy de Pologne audit pays, ſa perſonne eſ¬<lb/>tant en France:</orig><reg>et sur les trois heures après dîner ou environ été élu et publié Roi de Pologne audit pays, sa personne étant en France:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s199"><orig>Et par la reuolution d'vn an apres<lb/>enſuyuant à pareil iour de Pentecoſte, &amp; pareille<lb/>heure ayant ſuccedé au Royaume &amp; Couronne de<lb/>France, eſtant ſa maieſté en Pologne,</orig><reg resp="#relecture-claude">Et par la révolution d'un an après ensuivant à pareil jour de Pentecôte, et pareille heure ayant succédé au Royaume et Couronne de France, étant sa majesté en Pologne,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s200"><orig>ſigne euident<lb/>outre les autres bien-aduenuës cy-deuant de ſon<lb/>bon-heur &amp; felicité en tous ſes actes, duquel par¬<lb/>tant deuons &amp; pouuons autant ou plus eſperer de<lb/>pieté,</orig><reg resp="#relecture-claude">signe évident outre les autres bien-advenues ci-devant de son bonheur et félicité en tous ses actes, duquel partant devons et pouvons autant ou plus espérer de piété,</reg></seg> <seg xml:id="levraydiscoursde00sorb_s201"><orig>magnanimité, ſageſſe, equité, Iuſtice, huma¬<lb/>nité, &amp; tranquillité, que ſes ayeulx &amp; predeceſſeurs<lb/>en ont vſé enuers leurs ſuiects.</orig><reg>magnanimité, sagesse, équité, Justice, humanité, et tranquillité, que ses aïeux et prédécesseurs en ont usé envers leurs sujets.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s202"><orig>Notamment qu'à<lb/>preſent ils ſont appuyez ſur la grande prudence de<lb/>la Royne mere dudict Seigneur Roy (par la proui¬<lb/>dence diuine) Regente pour la cõſeruation &amp; pro¬<lb/>tection de ce Royaume:</orig><reg>Notamment qu'à présent ils sont appuyés sur la grande prudence de la Reine mère dudit Seigneur Roi (par la providence divine) Régente pour la conservation et protection de ce Royaume:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s203"><orig>Deffendus par les vaillan¬<lb/>tiſes &amp; courages inuincibles des Princes &amp; Sei¬<lb/>gneurs de cedict Royaume:</orig><reg>Défendus par les vaillantises et courages invincibles des Princes et Seigneurs de cedit Royaume:</reg></seg> <seg xml:id="levraydiscoursde00sorb_s204"><orig>Conduits par le bon<lb/>&amp; ſincere conſeil de ceux qui y ſont appellez.</orig><reg>Conduits par le bon et sincère conseil de ceux qui y sont appelés.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s205"><orig>Dieu<lb/>par ſa ſaincte grace vueille tellement proſperer<lb/>toutes choſes, que ce ſoit à la louange &amp; exaltation<lb/>de ſon ſainct nom: augmentation du bon-heur,<lb/>felicité &amp; contentement de noſtre Roy, repos de<lb/>ſon Royaume, tranquillité, &amp; ſoulagemẽt du pau¬<lb/>ure peuple.<fw type="quiremarks"><lb/>D</fw></orig><reg>Dieu par sa sainte grâce veuille tellement prospérer toutes choses, que ce soit à la louange et exaltation de son saint nom: augmentation du bonheur, félicité et contentement de notre Roi, repos de son Royaume, tranquillité, et soulagement du pauvre peuple.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$29/canvas"/>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s206">
+            <orig><lb/>LE TOMBEAV DV ROY<lb/>CHARLES NEVFIESME.</orig>
+            <reg>LE TOMBEAU DU ROI CHARLES NEUVIÈME.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s207">
+              <orig><lb/><hi rend="drop-capital">S</hi>Ouz ce Tombeau giſt vne Royauté,</orig>
+              <reg resp="#relecture-claude">SOus ce Tombeau gît une Royauté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s208">
+              <orig><lb/>Vn demy-dieu, que la mort larrõneſſe</orig>
+              <reg>Un demi-dieu, que la mort larronnesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s209">
+              <orig><lb/>Vient de meurtrir priué de ſa ieuneſſe</orig>
+              <reg>Vient de meurtrir privé de sa jeunesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s210">
+              <orig><lb/>Dont il gouſtoit la prime nouueauté.</orig>
+              <reg>Dont il goûtait la prime nouveauté.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s211">
+              <orig><lb/>Las! de ſes ans la robuſte beauté,</orig>
+              <reg>Las! de ses ans la robuste beauté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s212">
+              <orig><lb/>De ſon eſprit la prudente ſageſſe,</orig>
+              <reg>De son esprit la prudente sagesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s213">
+              <orig><lb/>Et de ſon corps la gaillarde allegreſſe</orig>
+              <reg>Et de son corps la gaillarde allégresse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s214">
+              <orig><lb/>N'ont de ſon dard flechy la cruauté.</orig>
+              <reg>N'ont de son dard fléchi la cruauté.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s215">
+              <orig><lb/>Vn ſi grand Roy, dont la vertu guerriere</orig>
+              <reg>Un si grand Roi, dont la vertu guerrière</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s216">
+              <orig><lb/>Ia menaſſoit l'onde &amp; la terre entiere,</orig>
+              <reg>Jà menaçait l'onde et la terre entière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s217">
+              <orig><lb/>Comme vn espy de greſle renuerſé</orig>
+              <reg resp="#relecture-claude">Comme un épi de grêle renversé</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s218">
+              <orig><lb/>Giſt inutille: &amp; la France abatue</orig>
+              <reg>Gît inutile: et la France abattue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s219">
+              <orig><lb/>Du meſme coup dont il eſt trauerſé,</orig>
+              <reg>Du même coup dont il est traversé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s220">
+              <orig><lb/>Pleure &amp; gemiſt ſa richeſſe perdue.</orig>
+              <reg>Pleure et gémit sa richesse perdue.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed>
+          <seg xml:id="levraydiscoursde00sorb_s221">
+            <orig><lb/>R. G.</orig>
+            <reg>R. G.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$30/canvas"/>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s222">
+            <orig><lb/>EPITAPHE<lb/>SVR LA DEVISE DV<lb/>feu Roy Charles neufieſme.</orig>
+            <reg>ÉPITAPHE SUR LA DEVISE DU feu Roi Charles neuvième.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s223">
+              <orig><lb/><hi rend="drop-capital">D</hi>E deux fort beaux pilliers CHARLES feiſt ſa deuiſe,</orig>
+              <reg>DE deux fort beaux piliers CHARLES fit sa devise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s224">
+              <orig><lb/>L'vn eſtoit Pieté, &amp; Iuſtice eſtoit miſe</orig>
+              <reg>L'un était Piété, et Justice était mise</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s225">
+              <orig><lb/>Pour l'autre: Et tous les deux d'vn lien maintenus.</orig>
+              <reg>Pour l'autre: Et tous les deux d'un lien maintenus.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s226">
+              <orig><lb/>L'Ame &amp; le corps du Roy vniZ, estoyent proueus</orig>
+              <reg resp="#relecture-claude">L'Âme et le corps du Roi unis, étaient pourvus</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s227">
+              <orig><lb/>D'excellente bonté, &amp; vertueux effectZ.</orig>
+              <reg>D'excellente bonté, et vertueux effets.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s228">
+              <orig><lb/>La fatale Atropos inhumaine en ſes faictZ,</orig>
+              <reg>La fatale Atropos inhumaine en ses faits,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s229">
+              <orig><lb/>De Charles en ſa fleur rompant le fil de vie,</orig>
+              <reg>De Charles en sa fleur rompant le fil de vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s230">
+              <orig><lb/>L'ame d'auec le corps par dure mort deſlie.</orig>
+              <reg>L'âme d'avec le corps par dure mort délie.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s231">
+              <orig><lb/>L'Ame en ſa pieté delaiſſant ces bas lieux,</orig>
+              <reg>L'Âme en sa piété délaissant ces bas lieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s232">
+              <orig><lb/>A repris ſon estat premier, venu des cieux.</orig>
+              <reg>A repris son état premier, venu des cieux.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s233">
+              <orig><lb/>Et le corps amorty, qui eſt du tout terrestre,</orig>
+              <reg>Et le corps amorti, qui est du tout terrestre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s234">
+              <orig><lb/>Iuſtement auec nous demeure en ce bas eſtre.</orig>
+              <reg>Justement avec nous demeure en ce bas être.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed>
+          <seg xml:id="levraydiscoursde00sorb_s235">
+            <orig><lb/>A. I.</orig>
+            <reg resp="#relecture-claude">A. I.</reg>
+          </seg>
+        </signed>
+        <fw type="quiremarks"><lb/>D ij</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$31/canvas"/>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s236">
+            <orig><lb/>SONNET A L'AVTEVR.</orig>
+            <reg>SONNET À L'AUTEUR.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s237">
+              <orig><lb/><hi rend="drop-capital">C</hi>Omme le Cygne blanc ſur le bord de Meandre:</orig>
+              <reg resp="#relecture-claude">COmme le Cygne blanc sur le bord de Méandre:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s238">
+              <orig><lb/>Anime d'vn doux chant ſa languiſſante voix</orig>
+              <reg>Anime d'un doux chant sa languissante voix</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s239">
+              <orig><lb/>Quand la mort qui ſouZmet toute choſe à ſes loix,</orig>
+              <reg resp="#relecture-claude">Quand la mort qui soumet toute chose à ses lois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s240">
+              <orig><lb/>Entre les roſeaux vers cruelle vient prendre.</orig>
+              <reg>Entre les roseaux vers cruelle vient prendre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s241">
+              <orig><lb/>Ainſi noſtre bon Roy, voyant la Mort deſcendre</orig>
+              <reg>Ainsi notre bon Roi, voyant la Mort descendre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s242">
+              <orig><lb/>Sur ſon corps affoibly ſon inutile poix.</orig>
+              <reg>Sur son corps affaibli son inutile poids.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s243">
+              <orig><lb/>Prochain d'abandonner le ſceptre des François,</orig>
+              <reg>Prochain d'abandonner le sceptre des Français,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s244">
+              <orig><lb/>Le miel de ces propos fiſt de ſa bouche eſpandre.</orig>
+              <reg>Le miel de ces propos fit de sa bouche épandre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s245">
+              <orig><lb/>Ores ta douce plume accompaignant le dueil</orig>
+              <reg resp="#relecture-claude">Ores ta douce plume accompagnant le deuil</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s246">
+              <orig><lb/>Et les pleurs que l'on verſe au pied de ſon cercueil,</orig>
+              <reg>Et les pleurs que l'on verse au pied de son cercueil,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s247">
+              <orig><lb/>En fait (docte eſcripuain) eſmerueiller la France.</orig>
+              <reg resp="#relecture-claude">En fait (docte écrivain) émerveiller la France.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s248">
+              <orig><lb/>O bons Dieux! que le ciel trop enuié du bien,</orig>
+              <reg>Ô bons Dieux! que le ciel trop envié du bien,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s249">
+              <orig><lb/>Qu'il nous donnoit iadis ſouZ vn accord Chrestien,</orig>
+              <reg>Qu'il nous donnait jadis sous un accord Chrétien,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="levraydiscoursde00sorb_s250">
+              <orig><lb/>Verſe auiourd'huy ſur nous de mauuaiſe influence.</orig>
+              <reg>Verse aujourd'hui sur nous de mauvaise influence.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed>
+          <seg xml:id="levraydiscoursde00sorb_s251">
+            <orig><lb/>R. G.</orig>
+            <reg>R. G.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$32/canvas"/>
+        <head>
+          <seg xml:id="levraydiscoursde00sorb_s252">
+            <orig><lb/>Extraict du Priuilege.</orig>
+            <reg>Extrait du Privilège.</reg>
+          </seg>
+        </head>
+        <p rend="styled"><seg xml:id="levraydiscoursde00sorb_s253"><orig><lb/><hi rend="drop-capital">I</hi>L eſt permis à Martin le Meſgißier, &amp; à<lb/>Thomas Mallard, libraires en ceſte ville de<lb/>Rouen, d'imprimer ou faire imprimer &amp; ex¬<lb/>poſer en vente ce preſent Diſcours des derniers<lb/>propos memorables, &amp; trespas du feu Roy de<lb/>tresbonne memoire CHARLES neufieſme.</orig><reg resp="#relecture-claude">IL est permis à Martin le Mesgissier, et à Thomas Mallard, libraires en cette ville de Rouen, d'imprimer ou faire imprimer et exposer en vente ce présent Discours des derniers propos mémorables, et trépas du feu Roi de très bonne mémoire CHARLES neuvième.</reg></seg><seg xml:id="levraydiscoursde00sorb_s254"><orig><lb/>Et deffenſes ſont faites à tous autres, d'en im¬<lb/>primer ou faire imprimer vendre ny diſtri¬<lb/>buer, ſur peine de confiſcation &amp; d'amende<lb/>arbitraire.</orig><reg>Et défenses sont faites à tous autres, d'en imprimer ou faire imprimer vendre ni distribuer, sur peine de confiscation et d'amende arbitraire.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s255"><orig>Donné à Rouen, le 25. iour de<lb/>Iuin.</orig><reg>Donné à Rouen, le 25. jour de Juin.</reg></seg> <seg xml:id="levraydiscoursde00sorb_s256"><orig>1574.</orig><reg>1574.</reg></seg></p>
+        <signed>
+          <seg xml:id="levraydiscoursde00sorb_s257">
+            <orig><lb/>Signé DE BREVEDENT.</orig>
+            <reg>Signé DE BREVEDENT.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/levraydiscoursde00sorb%2Flevraydiscoursde00sorb_jp2.zip%2Flevraydiscoursde00sorb_jp2%2Flevraydiscoursde00sorb_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/levraydiscoursde00sorb$37/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

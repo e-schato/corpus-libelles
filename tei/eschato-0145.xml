@@ -1,0 +1,553 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Avtre arrest donné en la Covrt des Grandz Iovrs seant en la ville de Poictiers. Contre les deffaillans &amp; contumax condemnez à mort.</title>
+        <author>
+          <orgName>Poitiers (France). Grands Jours</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="60">60 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0145</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>Poitiers (France). Grands Jours</orgName>
+          </author>
+          <title>Avtre arrest donné en la Covrt des Grandz Iovrs seant en la ville de Poictiers. Contre les deffaillans &amp; contumax condemnez à mort.</title>
+          <publisher>A. Mesnier</publisher>
+          <date when="1579">1579</date>
+          <extent>[21] p. 16 cm.</extent>
+          <idno type="OCLC">66910215</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1579fr no.12</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">avtrearrestdonne00poit</idno>
+                <idno type="ARK">ark:/13960/t80k7sc4w</idno>
+                <ref target="https://archive.org/details/avtrearrestdonne00poit">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/avtrearrestdonne00poit/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-21">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-21">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-21">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0145</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$0/canvas"/>
+        <note type="handwritten"><lb/>115.</note>
+        <note type="handwritten"><lb/>no.12</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="avtrearrestdonne00poit_s1">
+              <orig><lb/>AVTRE</orig>
+              <reg>AUTRE</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s2">
+              <orig><lb/>Arreſt donné</orig>
+              <reg>Arrêt donné</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s3">
+              <orig><lb/>EN LA COVRT DES</orig>
+              <reg>EN LA COUR DES</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s4">
+              <orig><lb/>GRANDZ IOVRS SEANT</orig>
+              <reg>GRANDS JOURS SÉANT</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s5">
+              <orig><lb/>en la Ville de Poictiers.</orig>
+              <reg>en la Ville de Poitiers.</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s6">
+              <orig><lb/>Contre les deffaillans &amp; Contumax</orig>
+              <reg>Contre les défaillants et Contumax</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s7">
+              <orig><lb/>condemnez à mort.</orig>
+              <reg>condamnés à mort.</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s8">
+              <orig><lb/>A POICTIERS</orig>
+              <reg>À POITIERS</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s9">
+              <orig><lb/>De l'Imprimerie d'Aymé Meſnier.</orig>
+              <reg>De l'Imprimerie d'Aimé Mesnier.</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s10">
+              <orig><lb/>M. D. L. XXIX.</orig>
+              <reg>M. D. L. XXIX.</reg>
+            </seg>
+            <seg xml:id="avtrearrestdonne00poit_s11">
+              <orig><lb/>PAR PERMISION.</orig>
+              <reg>PAR PERMISSION.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$2/canvas"/>
+        <note type="handwritten"><lb/>116.</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="avtrearrestdonne00poit_s12">
+            <orig><lb/>EXTRAICT D'ES<lb/>REGISTRES D'ES<lb/>Grandz Iours.</orig>
+            <reg>EXTRAIT DES REGISTRES DES Grands Jours.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s13">
+            <orig><lb/><hi rend="drop-capital">V</hi>EV par la court<lb/>des grãds Iours<lb/>ſeãt à Poictiers,<lb/>Les defaulx ob¬<lb/>tenuz en icelle<lb/>par le Procureur General du<lb/>Roy, par vertu de l'Arreſt de la¬<lb/>dicte Court du dix-neufieſme<lb/>iour de Septembre dernier de¬<lb/>mandeur &amp; requerant le pro¬<lb/>fict &amp; adiudication deſditz de¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$3/canvas"/><lb/>faulx à l'encontre des defaillans<lb/>appellez par vertu dudit Arreſt<lb/>condemnez à mort par ſenten¬<lb/>ces de contumaces contre eulx<lb/>données.</orig>
+            <reg>VU par la cour des grands Jours séant à Poitiers, Les défauts obtenus en icelle par le Procureur Général du Roi, par vertu de l'Arrêt de ladite Cour du dix-neuvième jour de Septembre dernier demandeur et requérant le profit et adjudication desdits défauts à l'encontre des défaillants appelés par vertu dudit Arrêt condamnés à mort par sentences de contumaces contre eux données.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="avtrearrestdonne00poit_s14">
+            <orig><lb/>C'EST ASCAVOIR,</orig>
+            <reg>C'EST À SAVOIR,</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s15">
+            <orig><lb/>Le ſieur de la Brethonniere<lb/>de la côpagnie du ſieur de Ba¬<lb/>ptereſſe, par ſentence du Pre¬<lb/>uoſt des Mareſchaulx de Poic¬<lb/>tou, du quatrieſme iour d'Octo<lb break="no"/>bre, mil cinq cens ſoixãte vnze.</orig>
+            <reg resp="#relecture-claude">Le sieur de la Brethonniere de la compagnie du sieur de Bapteresse, par sentence du Prévôt des Maréchaux de Poitou, du quatrième jour d'Octobre, mil cinq cent soixante-onze.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="avtrearrestdonne00poit_s16"><orig><lb/>Iehan de Vaugirault eſcuyer<lb/>ſieur de la Grange, Charles de<lb/>Vaugirault ſon frere, &amp; le ſieur<lb/>d'Auiere, Mathurin Grollet dict<lb/>nemo harquebuzier, Colas Gui<lb/>thon dict Regnere,</orig><reg>Jean de Vaugirault écuyer sieur de la Grange, Charles de Vaugirault son frère, et le sieur d'Aviere, Mathurin Grollet dit nemo arquebusier, Colas Guithon dit Regnere,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s17"><orig>Le nommé<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$4/canvas"/><note type="handwritten"><lb/>117.</note><lb/>Gauchier autremẽt le cuyſinier<lb/>dudict ſieur de la Grange, par<lb/>ſentẽce dudict Preuoſt des Ma¬<lb/>reſchaulx de Poictou du vingt-<lb/>troiſieſme Nouembre mil cinq<lb/>cens ſoixante dixneuf.</orig><reg resp="#relecture-claude">Le nommé Gauchier autrement le cuisinier dudit sieur de la Grange, par sentence dudit Prévôt des Maréchaux de Poitou du vingt-troisième Novembre mil cinq cent soixante-dix-neuf.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s18"><orig><lb/>Adam de Vaudel eſcuyer ſieur<lb/>des Gruzelliers par ſentence<lb/>dudit Preuoſt des Mareſchaulx<lb/>de Poictou du neufieſme De¬<lb/>cembre cinq cens ſoixante dix¬<lb/>neuf.</orig><reg resp="#relecture-claude">Adam de Vaudel écuyer sieur des Gruzelliers par sentence dudit Prévôt des Maréchaux de Poitou du neuvième Décembre cinq cent soixante-dix-neuf.</reg></seg><seg xml:id="avtrearrestdonne00poit_s19"><orig><lb/>Anthoine de Baigneux eſcuyer<lb/>ſieur du Riuau.</orig><reg>Antoine de Baigneux écuyer sieur du Rivau.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s20"><orig>Iean Chaſſepor<lb/>&amp; Gilles Foreſtier par ſentence<lb/>du Lieutenant du Preuoſt des<lb/>Mareſchaulx de Lodun &amp; mon¬<lb/>treuilbellay du ſeptieſme Decẽ<lb break="no"/>bre cinq cens ſoixante dixneuf.</orig><reg resp="#relecture-claude">Jean Chassepor et Gilles Forestier par sentence du Lieutenant du Prévôt des Maréchaux de Loudun et Montreuil-Bellay du septième Décembre cinq cent soixante-dix-neuf.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s21"><orig><lb/>Albert de Thelis dict le cadet<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$5/canvas"/><lb/>de l'Eſpinace ſieur de Charuã,<lb/>Pierre Duuernel dict le Cheua¬<lb/>lier Duuernel eſcuyer ſieur de<lb/>Verſeilles, La Grange ſeruiteur<lb/>Iean Funiouſe dict Lepin,</orig><reg>Albert de Thelis dit le cadet de l'Espinace sieur de Charuan, Pierre Duvernel dit le Chevalier Duvernel écuyer sieur de Verseilles, La Grange serviteur Jean Funiouse dit Lepin,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s22"><orig>Loys<lb/>Hillaire dict aguarin ſoldat, &amp;.<lb/>Claude Berthellat par ſentence<lb/>du Lieutenãt Criminel de Bour<lb break="no"/>ges du penultieſme Decembre<lb/>cinq cens ſoixante quatorze.</orig><reg>Louis Hillaire dit aguarin soldat, et. Claude Berthellat par sentence du Lieutenant Criminel de Bourges du pénultième Décembre cinq cent soixante-quatorze.</reg></seg></p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s23">
+            <orig><lb/>Pierre Theillay filz d'André<lb/>Theillay par ſentence dudict<lb/>Lieutenant Criminel de Bour¬<lb/>ges du douzieſme d'Aouſt cinq<lb/>cens ſoixante treize.</orig>
+            <reg resp="#relecture-claude">Pierre Theillay fils d'André Theillay par sentence dudit Lieutenant Criminel de Bourges du douzième d'Août cinq cent soixante-treize.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s24">
+            <orig><lb/>Pierre Rogier dict le ſieur de<lb/>Vaumartin par ſentence du Pre<lb break="no"/>uoſt general en l'armée de Poi¬<lb/>tou à la ſuitte de Monſieur le<lb/>Duc de Montpencier du vingt-<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$6/canvas"/><note type="handwritten"><lb/>118.</note><lb/>ſixieſme iour de Feburier cinq<lb/>cens ſoixante quinze.</orig>
+            <reg resp="#relecture-claude">Pierre Rogier dit le sieur de Vaumartin par sentence du Prévôt général en l'armée de Poitou à la suite de Monsieur le Duc de Montpensier du vingt-sixième jour de Février cinq cent soixante-quinze.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s25">
+            <orig><lb/>Iehan Michellon dict le Moy¬<lb/>ne delacontal, &amp; Iehanne Iac¬<lb/>quet dicte la Calabre, autremẽt<lb/>ſurnommée la ieuneuſe par ſen¬<lb/>tence dudict lieutenant Crimi¬<lb/>nel de Bourges du huictieſme<lb/>iour de Ianuier cinq cens ſoixã¬<lb/>te quinze.</orig>
+            <reg resp="#relecture-claude">Jean Michellon dit le Moine delacontal, et Jeanne Jacquet dite la Calabre, autrement surnommée la jeûneuse par sentence dudit lieutenant Criminel de Bourges du huitième jour de Janvier cinq cent soixante-quinze.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s26">
+            <orig><lb/>Hugues Sanglier executeur<lb/>des haultes œuures de Bourges<lb/>par ſentence dudict Lieutenant<lb/>Criminel de Bourges du dix-<lb/>neufieſme iour d'Aouſt mil cinq<lb/>cens ſoixante dixhuict.</orig>
+            <reg resp="#relecture-claude">Hugues Sanglier exécuteur des hautes œuvres de Bourges par sentence dudit Lieutenant Criminel de Bourges du dix-neuvième jour d'Août mil cinq cent soixante-dix-huit.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s27">
+            <orig><lb/>Iehan Buſſeau, Iehan Pero¬<lb/>cheau, Sanſon Speau &amp; Iehan<lb/>Hillaire dict Nazon par ſenten¬<lb/>ce du Seneſchal d'Angoulmois<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$7/canvas"/><lb/>ou ſon lieutenãt à Congnac du<lb/>vingt-cinquieſme Septëbre mil<lb/>cinq cens ſoixante dixneuf.</orig>
+            <reg resp="#relecture-claude">Jean Busseau, Jean Perocheau, Sanson Speau et Jean Hillaire dit Nazon par sentence du Sénéchal d'Angoumois ou son lieutenant à Cognac du vingt-cinquième Septembre mil cinq cent soixante-dix-neuf.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s28">
+            <orig><lb/>Courat le grand par ſentence<lb/>dõnée par ledit Seneſchal d'An<lb break="no"/>goulmois le vingt-cinquieſme<lb/>iour de Iuing mil cinq cens ſoi¬<lb/>xante ſeize.</orig>
+            <reg>Courat le grand par sentence donnée par ledit Sénéchal d'Angoumois le vingt-cinquième jour de Juin mil cinq cent soixante-seize.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s29">
+            <orig><lb/>Pierre Robin du village de<lb/>Lherault par ſentence du Pre¬<lb/>uoſt des Mareſchaulx de Poic¬<lb/>tou du vingt-ſixieſme Nouem¬<lb/>bre mil cinq cens ſoixante dix¬<lb/>neuf.</orig>
+            <reg resp="#relecture-claude">Pierre Robin du village de Lherault par sentence du Prévôt des Maréchaux de Poitou du vingt-sixième Novembre mil cinq cent soixante-dix-neuf.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="avtrearrestdonne00poit_s30"><orig><lb/>Baſtian &amp; Hillaire neſdeaulx<lb/>de la Vauſſeau, les nommez la<lb/>Fraze la Vachiere, Mathurin ſer<lb break="no"/>uiteur du ſieur de la Grolliere,<lb/>Le caporal de la põmeraye d'ã¬<lb/>iou,</orig><reg>Bastian et Hilaire nesdeaulx de La Vausseau, les nommés la Fraze la Vachiere, Mathurin serviteur du sieur de la Grolliere, Le caporal de la pommeraye d'Anjou,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s31"><orig>&amp; ſon frere la plante, le lac¬<fw type="quiremarks"><lb/>quais</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$8/canvas"/><note type="handwritten"><lb/>119.</note><lb/>quais du feu ſieur de champde¬<lb/>nier, le nommé Ribelet de Luzi¬<lb/>gnen, L'hoſte de ſaincte Cathe¬<lb/>rine de Poictiers qui eſt allemẽt<lb/>le nommé le Marchay le Breil<lb/>de Viuonne par ſentence dudict<lb/>Preuoſt des Mareſchaulx de<lb/>poictiers du huictieſme d'Octo<lb break="no"/>bre mil cinq cens ſoixante ſeize.</orig><reg>et son frère la plante, le laquais du feu sieur de champdenier, le nommé Ribelet de Lusignan, L'hôte de sainte Catherine de Poitiers qui est allemand le nommé le Marchay le Breil de Vivonne par sentence dudit Prévôt des Maréchaux de Poitiers du huitième d'Octobre mil cinq cent soixante-seize.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s32"><orig><lb/>Vn nommé Meſny du pays de<lb/>Bretaigne à preſent mary de<lb/>Loyſe Caillon, vefue de feu M.<lb/>René de Mauſſiõ.</orig><reg>Un nommé Mesny du pays de Bretagne à présent mari de Louise Caillon, veuve de feu M. René de Maussion.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s33"><orig>Iacques caillõ<lb/>&amp; le ſeruiteur dudict caillon nõ¬<lb/>mé Florent par ſentence du pre<lb break="no"/>uoſt des Mareſchaux de poitou<lb/>du neufieſme Aouſt mil cinq cẽs<lb/>ſoixante vnze.</orig><reg resp="#relecture-claude">Jacques caillon et le serviteur dudit caillon nommé Florent par sentence du prévôt des Maréchaux de Poitou du neuvième Août mil cinq cent soixante-onze.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s34"><orig><lb/>Iehan Boulzailleau dict creſ¬<lb/>ſõniere.</orig><reg>Jean Boulzailleau dit cressonnière.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s35"><orig>Loys Richelot dict mo¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$9/canvas"/><lb/>quart.</orig><reg>Louis Richelot dit moquart.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s36"><orig>Alias Girauldiere, &amp; le<lb/>nommé ſainct Vincent par ſen¬<lb/>tence du lieutenant dudict pre¬<lb/>voſt des Mareſchaux de poitou<lb/>du vnzieſme Decẽbre mil cinq<lb/>cens ſoixante dixneuf.</orig><reg resp="#relecture-claude">Alias Girauldiere, et le nommé saint Vincent par sentence du lieutenant dudit prévôt des Maréchaux de Poitou du onzième Décembre mil cinq cent soixante-dix-neuf.</reg></seg></p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s37">
+            <orig><lb/>Gilles de Guyonne eſcuyer<lb/>ſieur de ſaincte Coulombe, le<lb/>nommé Haron ſon ſeruiteur.</orig>
+            <reg>Gilles de Guyonne écuyer sieur de sainte Coulombe, le nommé Haron son serviteur.</reg>
+          </seg>
+          <seg xml:id="avtrearrestdonne00poit_s38">
+            <orig><lb/>Francois de Guyonne eſcuyer<lb/>ſieur d'ardilleux couſin germain<lb/>dudict ſaincte Coulombe par<lb/>ſentence dudict preuoſt des Ma<lb break="no"/>reſchaulx de poictou dudict vn¬<lb/>zieſme iour de Decembre mil<lb/>cinq cens ſoixante dixneuf.</orig>
+            <reg resp="#relecture-claude">François de Guyonne écuyer sieur d'ardilleux cousin germain dudit sainte Coulombe par sentence dudit prévôt des Maréchaux de Poitou dudit onzième jour de Décembre mil cinq cent soixante-dix-neuf.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s39">
+            <orig><lb/>Iehan Amenil par ſentence du<lb/>Iuge de l'Iſle Bouchard du ſept<lb/>ieſme dudict moys de Decem¬<lb/>bre cinq cens ſoixante dixneuf.</orig>
+            <reg resp="#relecture-claude">Jean Amenil par sentence du Juge de L'Île-Bouchard du septième dudit mois de Décembre cinq cent soixante-dix-neuf.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$10/canvas"/>
+        <note type="handwritten"><lb/>120.</note>
+        <p><seg xml:id="avtrearrestdonne00poit_s40"><orig><lb/>LA demande &amp; proffict deſ¬<lb/>dictz defaulx ledict Arreſt du<lb/>dixneufieſme Septembre, pro¬<lb/>ces verbaulx de la publication<lb/>d'iceluy faicte à ſon de trompe<lb/>&amp; cry publicq es Villes du reſ¬<lb/>ſort deſdictz grands iours, leſ¬<lb/>dictes ſentences données cõtre<lb/>leſdictz defaillans:</orig><reg>LA demande et profit desdits défauts ledit Arrêt du dix-neuvième Septembre, procès verbaux de la publication d'icelui faite à son de trompe et cri public ès Villes du ressort desdits grands jours, lesdites sentences données contre lesdits défaillants:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s41"><orig>Et apres que<lb/>iceulx defaillans ont eſté appel¬<lb/>lez à l'audience de ladicte court<lb/>&amp; à la barre d'icelle, &amp; rappor¬<lb/>tez en la maniere accouſtumée.</orig><reg>Et après que iceux défaillants ont été appelés à l'audience de ladite cour et à la barre d'icelle, et rapportés en la manière accoutumée.</reg></seg></p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s42">
+            <orig><lb/>Aultre demande &amp; conclu¬<lb/>ſions dudict Procureur Gene¬<lb/>ral contre vn nommé le cappi¬<lb/>taine Montallant lieutenant du<lb/>chaſteau de Loches condamnè<lb/>à mort, par Arreſt du vingthuict<lb/>ieſme Nouembre dernier.<fw type="quiremarks"><lb/>B ij</fw></orig>
+            <reg>Autre demande et conclusions dudit Procureur Général contre un nommé le capitaine Montallant lieutenant du château de Loches condamné à mort, par Arrêt du vingt-huitième Novembre dernier.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$11/canvas"/>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s43">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>ioũr donné contre Nicolas pa¬<lb/>pillon ſieur de Vaulberault.</orig>
+            <reg>Autre arrêt de mort dudit jour donné contre Nicolas papillon sieur de Vaulberault.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="avtrearrestdonne00poit_s44"><orig><lb/>Autre arreſt de mort dudict<lb/>iour donné contre Anthoine Y¬<lb/>ſoré dict le Cappitaine Dame¬<lb/>nõ.</orig><reg>Autre arrêt de mort dudit jour donné contre Antoine Ysoré dit le Capitaine Damenon.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s45"><orig>Pierre Bernier eſcuyer ſieur<lb/>Sainct Germain.</orig><reg>Pierre Bernier écuyer sieur Saint-Germain.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s46"><orig>Bertrand de<lb/>Beuoiſy eſcuyer demourant à<lb/>Fontenay Beuoiſy.</orig><reg>Bertrand de Bevoisy écuyer demeurant à Fontenay Bevoisy.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s47"><orig>Vn appellé<lb/>le Cappitaine la Barre filz du<lb/>ſieur de la Pierre. &amp; vn nommé<lb/>Deſaumonnieres frere puiſné<lb/>du ſieur de la Breteſche.</orig><reg>Un appelé le Capitaine la Barre fils du sieur de la Pierre. et un nommé Desaumonnieres frère puîné du sieur de la Bretesche.</reg></seg></p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s48">
+            <orig><lb/>Autre arreſt de mort du cinq<lb/>ieſme Decembre dernier cõtre<lb/>Claude d'Aubigné ſieur de la<lb/>Iouſſeliniere.</orig>
+            <reg>Autre arrêt de mort du cinquième Décembre dernier contre Claude d'Aubigné sieur de la Jousseliniere.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s49">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre Iehan de Crouillon<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$12/canvas"/><note type="handwritten"><lb/>121.</note><lb/>ſieur de la Mothe<lb/>de la couraut<lb/>ſieur de la Rouſſiere de cham¬<lb/>biers, Pierre Brouard colpor¬<lb/>teur, le grand Sebaſtian dict le<lb/>tailleur, &amp; vng nommé le Dru<lb/>ſeruiteur dudict de Crouillon.</orig>
+            <reg>Autre arrêt de mort dudit jour contre Jean de Crouillon sieur de la Mothe de la couraut sieur de la Roussiere de chambiers, Pierre Brouard colporteur, le grand Sebastian dit le tailleur, et un nommé le Dru serviteur dudit de Crouillon.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s50">
+            <orig><lb/>Autre arreſt de mort du ſept¬<lb/>ieſme Decembre dernier con¬<lb/>tre Gilles Gueunaulx ſieur de<lb/>Leſglais.</orig>
+            <reg>Autre arrêt de mort du septième Décembre dernier contre Gilles Gueunaulx sieur de Lesglais.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s51">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour cõtre Loys &amp; Georges de<lb/>Mareulx eſcuyers ſieurs de la<lb/>Guyniere freres, &amp; Iacques de<lb/>la Solaye eſcuyer ſieur dudict<lb/>lieu leur beau frere.</orig>
+            <reg>Autre arrêt de mort dudit jour contre Louis et Georges de Mareulx écuyers sieurs de la Guyniere frères, et Jacques de la Solaye écuyer sieur dudit lieu leur beau-frère.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s52">
+            <orig><lb/>Autre arreſt du douzieſme de<lb/>Decembre dernier de mort cõ¬<lb/>tre Frãcois Pothonnier eſcuyer<lb/>ſieur Duuaine audebert.</orig>
+            <reg>Autre arrêt du douzième de Décembre dernier de mort contre François Pothonnier écuyer sieur Duvaine audebert.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$13/canvas"/>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s53">
+            <orig><lb/>Autre arreſt dudict iour de<lb/>mort contre Gabriel de la Rye<lb/>eſcuyer ſieur de la Coſte.</orig>
+            <reg>Autre arrêt dudit jour de mort contre Gabriel de la Rye écuyer sieur de la Côte.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s54">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre Yſaye Gaultier dict<lb/>la Prée autrement leſtrelin.</orig>
+            <reg>Autre arrêt de mort dudit jour contre Isaïe Gaultier dit la Prée autrement lestrelin.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s55">
+            <orig><lb/>Autre arreſt de mort de ce<lb/>iourd'huy cõtre le cadet la broſ<lb/>ſe, &amp; vng nommé la Roche ſol¬<lb/>dat.</orig>
+            <reg resp="#relecture-claude">Autre arrêt de mort de ce jourd'hui contre le cadet la brosse, et un nommé la Roche soldat.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s56">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre René de Brye eſ¬<lb/>cuyer dict le cappitaine Chabri<lb/>gnac.</orig>
+            <reg>Autre arrêt de mort dudit jour contre René de Brye écuyer dit le capitaine Chabrignac.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s57">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre vng nommé Cou¬<lb/>rault du bourg Dedaye.</orig>
+            <reg>Autre arrêt de mort dudit jour contre un nommé Courault du bourg Dedaye.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s58">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre artault &amp; Margue¬<lb/>rite de Belon.</orig>
+            <reg>Autre arrêt de mort dudit jour contre artault et Marguerite de Belon.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$14/canvas"/>
+        <note type="handwritten"><lb/>122.</note>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s59">
+            <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre Nycolas Raymond<lb/>ſieur de Riberolles.</orig>
+            <reg>Autre arrêt de mort dudit jour contre Nicolas Raymond sieur de Riberolles.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="avtrearrestdonne00poit_s60"><orig><lb/>Autre arreſt de mort dudict<lb/>iour donné contre les nommez<lb/>Iehan Blanchard dict le Cappi¬<lb/>taine Blanchard, Charles Re¬<lb/>gnault dict le cappitaine moul¬<lb/>mond,</orig><reg>Autre arrêt de mort dudit jour donné contre les nommés Jean Blanchard dit le Capitaine Blanchard, Charles Regnault dit le capitaine moulmond,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s61"><orig>Arthus Regnault dict le<lb/>ſieur de Fonteron, le nommé<lb/>Grenouille filz de Belac, Pierre<lb/>Regnault dict le ſieur de Breuil<lb/>&amp; les nommez Folladoz &amp; Ma<lb/>nadoulx,</orig><reg>Arthus Regnault dit le sieur de Fonteron, le nommé Grenouille fils de Belac, Pierre Regnault dit le sieur de Breuil et les nommés Folladoz et Manadoulx,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s62"><orig>&amp; tout conſideré.</orig><reg>et tout considéré.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s63"><orig><lb/>DICT à eſté que leſdictz<lb/>defaulx ont eſté bien &amp; deue¬<lb/>ment obtenuz au moyẽ &amp; pour<lb/>le proffict d'iceux.</orig><reg>DIT a été que lesdits défauts ont été bien et dûment obtenus au moyen et pour le profit d'iceux.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s64"><orig>Ladicte court<lb/>en adiugeant audict Procureur<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$15/canvas"/><lb/>General ſes concluſions, a de¬<lb/>claré &amp; declare leſdictz defail¬<lb/>lans &amp; condemnez vrais contu¬<lb/>max, &amp; auoir encouru les pey¬<lb/>nes indictes &amp; portées par le¬<lb/>dict Arreſt du dixneufieſme Se¬<lb/>ptembre dernier:</orig><reg>Ladite cour en adjugeant audit Procureur Général ses conclusions, a déclaré et déclare lesdits défaillants et condamnés vrais contumax, et avoir encouru les peines indictes et portées par ledit Arrêt du dix-neuvième Septembre dernier:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s65"><orig>A ordonné &amp;<lb/>ordonne que les Arreſtz des<lb/>ſeptieſme &amp; quatorzieſme No<lb break="no"/>uembre derniers donnez con¬<lb/>tre autres defaillans condem¬<lb/>nez ſeront executez contre les<lb/>defaillans &amp; condemnez cy deſ<lb/>ſus nommez:</orig><reg resp="#relecture-claude">A ordonné et ordonne que les Arrêts des septième et quatorzième Novembre derniers donnés contre autres défaillants condamnés seront exécutés contre les défaillants et condamnés ci-dessus nommés:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s66"><orig>Et pour ce faire<lb/>leſdictz arreſtz enuoyez auſditz<lb/>Gouuerneurs des Prouinces,<lb/>Baillifz, Seneſchaulx, Viſeeneſ¬<lb/>chaulx, Preuoſtz des Mareſ¬<lb/>chaulx leurs lieutenans pour le<lb/>mettre à execution.</orig><reg>Et pour ce faire lesdits arrêts envoyés auxdits Gouverneurs des Provinces, Baillis, Sénéchaux, Visénéchaux, Prévôts des Maréchaux leurs lieutenants pour le mettre à exécution.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s67"><orig>Enioinct<fw type="quiremarks"><lb/>aux</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$16/canvas"/><note type="handwritten"><lb/>123.</note><lb/>aux ſubſtitutz dudict Procureur<lb/>General du Roy d'en faire les<lb/>diligences prõptement, &amp; d'en<lb/>aduertir la Court de Parlemẽt<lb/>du deuoir qui en aura eſté faict<lb/>dedans vn mois.</orig><reg>Enjoint aux substituts dudit Procureur Général du Roi d'en faire les diligences promptement, et d'en avertir la Cour de Parlement du devoir qui en aura été fait dedans un mois.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s68"><orig>Et ſera ce pre¬<lb/>ſent Arreſt leu à la barre de la¬<lb/>dicte Court, &amp; publié par tous<lb/>les ſieges de ce reſſort.</orig><reg>Et sera ce présent Arrêt lu à la barre de ladite Cour, et publié par tous les sièges de ce ressort.</reg></seg></p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s69">
+            <orig><lb/>Prononcé à la barre de la¬<lb/>dicte Court le dix-neufieſme<lb/>iour de Decembre, l'an mil cinq<lb/>cens ſoixante dixneuf.</orig>
+            <reg resp="#relecture-claude">Prononcé à la barre de ladite Cour le dix-neuvième jour de Décembre, l'an mil cinq cent soixante-dix-neuf.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s70">
+            <orig><lb/>Collation eſt faicte,</orig>
+            <reg>Collation est faite,</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="avtrearrestdonne00poit_s71">
+            <orig><lb/>Ainſi ſigné LAVRENS.</orig>
+            <reg>Ainsi signé LAURENS.</reg>
+          </seg>
+        </signed>
+        <fw type="quiremarks"><lb/>C</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$17/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$18/canvas"/>
+        <note type="handwritten"><lb/>124.</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="avtrearrestdonne00poit_s72">
+            <orig><lb/>EXTRAICT DES<lb/>REGISTRES DES<lb/> grands Iours.</orig>
+            <reg>EXTRAIT DES REGISTRES DES grands Jours.</reg>
+          </seg>
+        </head>
+        <note type="handwritten"><lb/>s.^a fo. 81.</note>
+        <p><seg xml:id="avtrearrestdonne00poit_s73"><orig><lb/><hi rend="drop-capital">C</hi>E iourd'huy la<lb/>Court des grands<lb/>Iours ſeãt à Poic<lb break="no"/>tiers, oy ſur-ce le<lb/>Procureur Gene¬<lb/>ral du Roy ce requerant:</orig><reg>CE jourd'hui la Cour des grands Jours séant à Poitiers, ouï sur ce le Procureur Général du Roi ce requérant:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s74"><orig>A or¬<lb/>donné &amp; ordonné que l'Arreſt<lb/>ce iourd'huy donnë contre les de¬<lb/>faillans &amp; condamnez ſera Im¬<lb/>primé &amp; deliuré à diuers Sergens<lb/>chacun deſquels ſe tranſportera<lb/>en la Prouince du reſſort deſdictz<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$19/canvas"/><lb/>Grandz Iours qui luy ſera ordon¬<lb/>né portera leſdict Arreſt &amp; or¬<lb/>donnance au ſubſtitut du Procu¬<lb/>reur General du Roy de ladite Pro<lb break="no"/>uince Seneſchaulcée &amp; Bailliage<lb/>Lequel ſubſtitut accompagné du¬<lb/>dict ſergent ſe tranſportera par<lb/>deuers le Gouuerneur du pays &amp;<lb/>Prouince,</orig><reg>A ordonné et ordonné que l'Arrêt ce jourd'hui donné contre les défaillants et condamnés sera Imprimé et délivré à divers Sergents chacun desquels se transportera en la Province du ressort desdits Grands Jours qui lui sera ordonné portera ledit Arrêt et ordonnance au substitut du Procureur Général du Roi de ladite Province Sénéchaussée et Bailliage Lequel substitut accompagné dudit sergent se transportera par devers le Gouverneur du pays et Province,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s75"><orig>Baillifs, Seneſchaulx,<lb/>&amp; autres auſquels la commiſsion<lb/>ſera addreſſee, &amp; de la ſignificatiõ<lb/>de ce preſent Arreſt, &amp; ſommatiõ<lb/>qui ſera par luy faicte de proceder<lb/>à l'execution d'iceluy ſelon ſa for¬<lb/>me &amp; teneur ſera faict proces ver¬<lb/>bal qui ſera mis par deuers le gref<lb break="no"/>fe criminel de la Court de Parle¬<lb/>ment.</orig><reg>Baillis, Sénéchaux, et autres auxquels la commission sera adressée, et de la signification de ce présent Arrêt, et sommation qui sera par lui faite de procéder à l'exécution d'icelui selon sa forme et teneur sera fait procès verbal qui sera mis par devers le greffe criminel de la Cour de Parlement.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s76"><orig>Lequel ſubſtitut ſera tenu<lb/>certiffier ladicte Court dedãs quin<lb break="no"/>zaine de la deception du debuoir<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$20/canvas"/><note type="handwritten"><lb/>125.</note><lb/>qui aura eſté faict à l'execution<lb/>dudict Arreſt.</orig><reg>Lequel substitut sera tenu certifier ladite Cour dedans quinzaine de la déception du devoir qui aura été fait à l'exécution dudit Arrêt.</reg></seg></p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s77">
+            <orig><lb/>Faict à Poictiers eſdictz Grandz<lb/>Iours le dixneufieſme iour de De¬<lb/>cembre l'an mil cinq cens ſoixan¬<lb/>te dix-neuf.</orig>
+            <reg resp="#relecture-claude">Fait à Poitiers èsdits Grands Jours le dix-neuvième jour de Décembre l'an mil cinq cent soixante-dix-neuf.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="avtrearrestdonne00poit_s78">
+            <orig><lb/>Collation eſt faicte.</orig>
+            <reg>Collation est faite.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="avtrearrestdonne00poit_s79">
+            <orig><lb/>Signé,<lb/>LAVRENS.</orig>
+            <reg>Signé, LAURENS.</reg>
+          </seg>
+        </signed>
+        <note type="handwritten"><lb/>Arreſt ſur le renuoy des<lb/>cõtumaces a la fin des grandz Jo^rs<lb/>s.^a fo. 112<lb/>La Court des grandz Jours ſeant a Poictiers<lb/>Pour Lexecuõn des arreſtz ꝑ elle donnez<lb/>Tant cõtre Les condannez ꝑ defaultz &amp;<lb/>cõtumaces q̃ decretz de prinſe de corps &amp; adio^rnem^s<lb/>ꝑſonnelz ordonnez ꝑ Icelle. A ordonne et<lb/>ordonne Le Procureur general du Roy ce<lb/>requerant, Que ceulx q̃ ont eſte ꝯdannez</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$21/canvas"/>
+        <note type="handwritten"><lb/>par cõtumaces par les Baillifz Seneſchaulx<lb/>Leurs Lieutenans Criminelz p̃uoſtz des<lb/>mareſchaulx, viſeneſchaulx &amp; aũes Juges<lb/>du Reſſort deſd. Grandz Jours, et q̃ ſont<lb/>ꝯprins es arreſtz gñaulx donnez cõtre<lb/>Leſd. cõtumaces, en ſe Rendans p̃ſonniers<lb/>es p̃ſons des Sieges dont leſd. ſentences<lb/>ſont eſmanees ſeront Receuz a eſter a<lb/>droict Nonobſtant leſd. arreſtz gñaulx Et<lb/>en ce faiſant, leur ſerõt leurs ꝓces<lb/>faictz &amp; parfaictz ꝑ leſd. Juges ordinaires<lb/>des Lieux Juſques a ſentenc̃ diffinictiue<lb/>excluſiuem^t, Et Jceulx proces faictz<lb/>&amp; Jnſtruictz ſeront Renuoyez en la Co^rt<lb/>de ꝑlem^t po^r eſtre Jugez par elle<lb/>ainſi quil appartiendra Et ceulx q̃<lb/>ont eſte ꝯdannez ꝑ les arreſtz de Lad.<lb/>Court ꝑticulierem^t donnez cõtre<lb/>eulx ſe Repreſentant en la ꝯciergerie<lb/>du palais a Paris leur ſera<lb/>faict droict par Lad. Court ainſi<lb/>quil appartiendra ꝑ Raiſon En<lb/>laquelle auſſy a faulte de ſe</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$22/canvas"/>
+        <note type="handwritten"><lb/>126.</note>
+        <note type="handwritten"><lb/>Repñter ſeront cõtinuez les adio^rnem^ts<lb/>a trois Briefz Jours cõmancez alencontre<lb/>deulx &amp; procede au Jugement des defaultz<lb/>&amp; contumaces Ainſy q̃ de Raiſon Et quant<lb/>a ceulx q̃ ont eſte adJournez a ꝯparoir en<lb/>ꝑſonne en vertu des decretz donnez par Lad.<lb/>Court des grandz Jours ſur Jnformaõns<lb/>faictes par ordonnance des Juges ordinaires<lb/>dud. Reſſort Ladicte Court a Renuoye et<lb/>Renuoye Leſdictes partyes charges et<lb/>Jnformaõns pardeuant Leſd. Juges ordinaires<lb/>Pour en ſe Repñtant pardeuers eulx leur<lb/>fe^r &amp; ꝑfe^r leur proces Juſques a ſentẽ<lb/>diffinitiue Jncluſiuem^t Sauf Lexecuõn<lb/>ſil en eſt appelle Et quant a ceulx cõtre<lb/>Leſquelz y a eu adJournem^t ꝑſonnel<lb/>decerne ſur Jnformaõns faictes ꝑ ordoñn<lb/>de Lad. Court &amp; Jcelle Court a ordonne<lb/>&amp; ordonne q̃ auſſy en ſe Rendant ꝑ eulx<lb/>pardeuant leurs Juges ordinaires &amp; Royaulx<lb/>quil ſera procedde ꝑ leſd. Juges a</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$23/canvas"/>
+        <note type="handwritten"><lb/>Linſtruction de leurs proces Juſques a<lb/>ſentẽn diffinictiue excluſiuem^t Et le<lb/>proces faict &amp; Jnſtruict ſerõt Renuoiez<lb/>en lad. Court &amp; leur proces porte<lb/>po^r auſſi leur eſtre faict droict ainſy<lb/>q̃^l aꝑtiend. EnJoinct Lad. Court<lb/>aux ſub.^tutz du Procureur General du<lb/>Roy chũn deulx po^r leur Regard<lb/>de tenir La main a lexecuõn du<lb/>pñt arreſt &amp; en certiffier la Co^rt<lb/>Lequel arreſt ſera Renuoye a toꝰ<lb/>Les ſieges du Reſſort deſd. Grandz<lb/>Jours Pour eſtre enregr̃e es gr̃ffes<lb/>des ſieges dud. Reſſort, faict en<lb/>lad. Court des grandz Jours le<lb/>dixneuf^me Jour de decembre Lan<lb/>m v^c lxxix Collaõn eſt f^te Signe<lb/>Laurens</note>
+        <note type="handwritten"><lb/>N.^a q̃ le pareil arreſt donne aux grandz<lb/>Jours de Troyes en lan m v^c. iiij^xx. iij<lb/>Sur Le Renuoy gñal des ꝯtumax Eſt<lb/>plus ample &amp; Jntelligible en ce q̃ ꝯcerne<lb/>La po^rſuicte des defaultz cõtre leſd.<lb/>defaillans ordõz eſtre prins au corps</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$24/canvas"/>
+        <note type="handwritten"><lb/>Continuation de grandz Jo^rs.</note>
+        <note type="handwritten"><lb/>Henry Par la Grace de dieu</note>
+        <note type="handwritten"><lb/>127</note>
+        <note type="handwritten"><lb/>Roy de franc̃ &amp; de Poloigne A Noz<lb/>amez et feaulx conſeillers les gens<lb/>tenans nr̃e Co^t de ꝑlem^t a Paris Et<lb/>nr̃e Co^t des grandz Jo^rs a Troyes<lb/>ſalut Scauoir vous faiſons que po^r<lb/>certaines bonnes &amp; grandes conſiderations<lb/>a ce nous mouuans Meſmem^t po^r la<lb/>ſincere adminiſtraõn de la Juſtice a<lb/>laquelle nr̃ed. Co^t des grandz Jo^rs<lb/>deſJa vacque a nr̃e contentem^t<lb/>Auons proroge et cõtinue, Et par ces<lb/>pñtes ſignees de nr̃e main prorogeons<lb/>&amp; ꝯtinuons de nr̃e plaine puiſſan^ce et<lb/>auct^e Royalle. Jcelle Co^t et Juriſd^on<lb/>des grandz Jo^rs, laquelle ſelon ^noz<lb/>ord^ces et commiſſions ſur ce faictes<lb/>&amp; expediees, debuoit finir le xx^e<lb/>Jo^r de ce pñt mois de no^bre</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$25/canvas"/>
+        <note type="handwritten"><lb/>Et ce Juſques au Jo^r de la veille<lb/>natiuite nr̃e ſeigneur prochain venant<lb/>auec telle &amp; ſemblable Juriſd^on<lb/>congnoiſſan^ce, pouuoir &amp; auct^e<lb/>que ſont attribuez a lad. Co^t des<lb/>grandz Jo^rs, Sans quil ſoit beſoin<lb/>les ſpeciffier &amp; declaire^r plus<lb/>particulierem^t Et leſquelz noꝰ<lb/>tenons Jcy comme po^r ſpeciffiez<lb/>et declairez Voulans auſſi po^r<lb/>euiter aux ſurprinſes, et<lb/>autres bonnes conſiderations<lb/>que to^s les proces pendens en<lb/>nor̃ed. Co^t de parlem^t de Paris<lb/>eſtans des pais de Reſſort de<lb/>lad. Co^t des grandz Jo^rs Soient<lb/>tenuz en ſurſean^ce par nor̃ed.<lb/>Co^t de ꝑlem^t Juſques<lb/>aud. Jo^r de Noel q̃ expirerõt<lb/>leſd. grandz Jo^rs Sans</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$26/canvas"/>
+        <note type="handwritten"><lb/>128</note>
+        <note type="handwritten"><lb/>que aulcuns diceulx y ſoient enuoyez<lb/>par noſtred. Co^t de ꝑlem^t verra<lb/>eſtre a faire po^r y eſtre Jugez<lb/>&amp; terminez Voulans auſſi q̃ les<lb/>gages ou taxations de lad. Co^t<lb/>des gra^d. Jo^rs ſoient daultant<lb/>augmentez et quilz en ſoient payez<lb/>&amp; ſatisfaictz ſelon lordre &amp; fondz<lb/>q̃ noꝰ y auons faict mettre A<lb/>ceſte cauſe noꝰ Mandons et<lb/>treſexpreſſem^t ordonnons et<lb/>enJoignons q̃ aduenant lexpiraõn<lb/>dud. Jo^r xx^e no^bre, nor̃ed. Co^t des<lb/>gra^d. Jo^rs nait a deſemparer<lb/>leurd. ſeance Ains en vertu<lb/>de nr̃ed. pñte ordon^ce et prorogaõn<lb/>te Et Juſques aud. Jo^r veille<lb/>natiuite nr̃e ſeigne^r Auec la meſme<lb/>forme ſommaire &amp; ſincere</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$27/canvas"/>
+        <note type="handwritten"><lb/>adminiſtraõn de Juſtice quil<lb/>eſte faict, Laquelle en tant<lb/>q̃ beſoing eſt ou ſeroit auons<lb/>auctoriſe &amp; auctoriſons<lb/>par ceſd. pñtes, Sy vo^s<lb/>faictes Reſpectiuem^t lire<lb/>publier &amp; enregiſtrer ceſſans<lb/>&amp; faiſans ceſſer to^s troubles<lb/>&amp; empeſchem^s au ꝯtraire<lb/>Car tel eſt nr̃e plaiſir<lb/>Donne a S^t Germain en laye<lb/>le iij^e Jo^r de No^bre lan de<lb/>grace mil v^c iiij^xx iij et<lb/>&amp; de nr̃e Regne le x^e<lb/>Signe Henry et plus bas<lb/>par le Roy Pinart et ſeelle<lb/>de cire Jaulne ſur ſimple<lb/>queue, Leues publiees<lb/>&amp; Regiſtrees ouy et</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$28/canvas"/>
+        <note type="handwritten"><lb/>129</note>
+        <note type="handwritten"><lb/>requerant le pro^r gñal du Roy A<lb/>Paris en ꝑlem^t le xxv^e Jo^r<lb/>de No^bre lan mil v^c iiij^xx iij<lb/>Signe Buel<lb/>Collationne par moy con^er<lb/>Secret^re du Roy<lb/>Coubay</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$30/canvas"/>
+        <note type="handwritten"><lb/>130</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$32/canvas"/>
+        <note type="handwritten"><lb/>131</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$34/canvas"/>
+        <note type="handwritten"><lb/>132</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$36/canvas"/>
+        <note type="handwritten"><lb/>133</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$38/canvas"/>
+        <note type="handwritten"><lb/>134</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$40/canvas"/>
+        <note type="handwritten"><lb/>144</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$42/canvas"/>
+        <note type="handwritten"><lb/>145</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$43/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$44/canvas"/>
+        <note type="handwritten"><lb/>146.</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$45/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0047.jp2/full/max/0/default.jpg" n="47" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$46/canvas"/>
+        <note type="handwritten"><lb/>147</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0048.jp2/full/max/0/default.jpg" n="48" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$47/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0049.jp2/full/max/0/default.jpg" n="49" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$48/canvas"/>
+        <note type="handwritten"><lb/>148</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0050.jp2/full/max/0/default.jpg" n="50" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$49/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0051.jp2/full/max/0/default.jpg" n="51" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$50/canvas"/>
+        <note type="handwritten"><lb/>149</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0052.jp2/full/max/0/default.jpg" n="52" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$51/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0053.jp2/full/max/0/default.jpg" n="53" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$52/canvas"/>
+        <note type="handwritten"><lb/>150</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0054.jp2/full/max/0/default.jpg" n="54" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$53/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0055.jp2/full/max/0/default.jpg" n="55" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$54/canvas"/>
+        <note type="handwritten"><lb/>151</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0056.jp2/full/max/0/default.jpg" n="56" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$55/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0057.jp2/full/max/0/default.jpg" n="57" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$56/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0058.jp2/full/max/0/default.jpg" n="58" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$57/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0059.jp2/full/max/0/default.jpg" n="59" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$58/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0060.jp2/full/max/0/default.jpg" n="60" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$59/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

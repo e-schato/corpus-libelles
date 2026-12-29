@@ -1,0 +1,3016 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours sur les occurences des guerres intestines de ce royaume</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="46">46 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-27958</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <notesStmt>
+        <note type="duplicate">Images en double dans la numérisation, non transcrites : 17-32, 34, 36, 38, 40, 42-46 (répètent la vue 16).</note>
+      </notesStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discours sur les occurences des guerres intestines de ce royaume</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>Iove</publisher>
+          <date when="1572">1572</date>
+          <extent>[8] Bl.</extent>
+          <idno type="USTC">27958</idno>
+          <idno type="OCLC">166007207</idno>
+          <ref target="https://www.ustc.ac.uk/editions/27958">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">Gall.sp. 56 m#Beibd.44</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10178209_p1-46</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10178209-1</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10178209">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-27958</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/1"/>
+        <note type="handwritten"><lb/>45.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="bsb10178209_p1-46_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg>DISCOURS</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s2">
+              <orig><lb/>SVR LES OCCVR¬<lb/>RENCES DES GVERRES</orig>
+              <reg>SUR LES OCCURRENCES DES GUERRES</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s3">
+              <orig><lb/>inteſtines de ce Royaume, &amp; de la iuſtice</orig>
+              <reg>intestines de ce Royaume, et de la justice</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s4">
+              <orig><lb/>de Dieu contre les rebelles au Roy, &amp;</orig>
+              <reg>de Dieu contre les rebelles au Roi, et</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s5">
+              <orig><lb/>comme de droict diuin, eſt licite</orig>
+              <reg>comme de droit divin, est licite</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s6">
+              <orig><lb/>à ſa Maieſté punir ſes ſub¬<lb/>iets, pour la Reli¬<lb/>gion violee.</orig>
+              <reg>à sa Majesté punir ses sujets, pour la Religion violée.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s7">
+              <orig><lb/>Enſemble le tombeau de Gaspar de Colligny,</orig>
+              <reg resp="#relecture-claude">Ensemble le tombeau de Gaspard de Coligny,</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s8">
+              <orig><lb/>iadis Admiral de France.</orig>
+              <reg>jadis Amiral de France.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s9">
+              <orig><lb/>AV ROY.</orig>
+              <reg>AU ROI.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s10">
+              <orig><lb/>Lætabitur Iuſtus cùm viderit vindictam: lauabit manus</orig>
+              <reg>Lætabitur Justus cum viderit vindictam: lavabit manus</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s11">
+              <orig><lb/>ſuas in ſanguine peccatoris. Pſal. 57.</orig>
+              <reg>suas in sanguine peccatoris. Psal. 57.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s12">
+              <orig><lb/>PAR I. T.</orig>
+              <reg>PAR I. T.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s13">
+              <orig><lb/>A LYON,</orig>
+              <reg>À LYON,</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s14">
+              <orig><lb/>PAR MICHEL IOVE.</orig>
+              <reg>PAR MICHEL JOVE.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s15">
+              <orig><lb/> 1572.</orig>
+              <reg>1572.</reg>
+            </seg>
+            <seg xml:id="bsb10178209_p1-46_s16">
+              <orig><lb/>Auec permiſsion.</orig>
+              <reg>Avec permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>44</note>
+        <note type="handwritten"><lb/>J</note>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/2"/>
+        <head>
+          <seg xml:id="bsb10178209_p1-46_s17">
+            <orig><lb/>Charles de Valois, Eliſabet d'Austriche<lb/>ANAGRAMMES.</orig>
+            <reg resp="#relecture-claude">Charles de Valois, Élisabeth d'Autriche ANAGRAMMES.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s18">
+              <orig><lb/>As, du lis riche d'or, beauté chaſte alliee.</orig>
+              <reg>As, du lis riche d'or, beauté chaste alliée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s19">
+              <orig><lb/>L'abus les te'a deceu, Roy hardy, chaſtie les.</orig>
+              <reg resp="#relecture-claude">L'abus les t'a déçu, Roi hardi, châtie les.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178209_p1-46_s20">
+            <orig><lb/>AV ROY.</orig>
+            <reg>AU ROI.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bsb10178209_p1-46_s21">
+            <orig><lb/>SONET.</orig>
+            <reg>SONNET.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s22">
+              <orig><lb/>Sous la puiſſante main d'vn Ceſar belliqueux,</orig>
+              <reg>Sous la puissante main d'un César belliqueux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s23">
+              <orig><lb/>Romme ſeule auoit fait trẽbler la terre, &amp; l'onde,</orig>
+              <reg>Rome seule avait fait trembler la terre, et l'onde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s24">
+              <orig><lb/>Et ſuperbe, regnant ſur la gloire du monde,</orig>
+              <reg>Et superbe, régnant sur la gloire du monde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s25">
+              <orig><lb/>Elle meſme s'eſt fait ſon tombeau malheureux.</orig>
+              <reg resp="#relecture-claude">Elle-même s'est fait son tombeau malheureux.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s26">
+              <orig><lb/>Vn ſemblable destin ſuyuroit de pres nos yeux,</orig>
+              <reg resp="#relecture-claude">Un semblable destin suivrait de près nos yeux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s27">
+              <orig><lb/>Si touſiours ce Prothé, O SIRE, icy ſe fonde</orig>
+              <reg resp="#relecture-claude">Si toujours ce Protée, Ô SIRE, ici se fonde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s28">
+              <orig><lb/>Au ris Sardonien, ou plus de mal abonde</orig>
+              <reg resp="#relecture-claude">Au ris Sardonien, où plus de mal abonde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s29">
+              <orig><lb/>Qu'au poiſon de Circé, dõt il nous charme mieux.</orig>
+              <reg>Qu'au poison de Circé, dont il nous charme mieux.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s30">
+              <orig><lb/>Mais, ô augure d'heur! l'Aigle roy des oiſeaux</orig>
+              <reg>Mais, ô augure d'heur! l'Aigle roi des oiseaux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s31">
+              <orig><lb/>Eſt venu pour chaſſer de France les corbeaux:</orig>
+              <reg>Est venu pour chasser de France les corbeaux:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s32">
+              <orig><lb/>Dont France s'eſiouyt, &amp; chante en tes palais.</orig>
+              <reg>Dont France s'éjouit, et chante en tes palais.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s33">
+              <orig><lb/>As, du lis riche d'or, beauté chaſte alliee.</orig>
+              <reg>As, du lis riche d'or, beauté chaste alliée.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s34">
+              <orig><lb/>Mais pour me voir bien toſt de mes maux deſliee,</orig>
+              <reg resp="#relecture-claude">Mais pour me voir bientôt de mes maux déliée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s35">
+              <orig><lb/>L'abus les te'a deceu, Roy hardi, chaſtie les.</orig>
+              <reg resp="#relecture-claude">L'abus les t'a déçu, Roi hardi, châtie les.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="bsb10178209_p1-46_s36">
+            <orig><lb/>Ce que Dieu touche ard.</orig>
+            <reg>Ce que Dieu touche ard.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/3"/>
+        <head>
+          <seg xml:id="bsb10178209_p1-46_s37">
+            <orig><lb/>DISCOVRS SVR LES<lb/>OCCVRRENCES DES GVER¬<lb/>res intestines de ce Royaume, &amp; de la iuſti¬<lb/>ce de Dieu contre les rebelles au Roy,<lb/>&amp; comme de droit Diuin eſt<lb/>licite à ſa Maieſté punir<lb/>ſes ſuiets, pour la re¬<lb/>ligion violee.</orig>
+            <reg resp="#relecture-claude">DISCOURS SUR LES OCCURRENCES DES GUERres intestines de ce Royaume, et de la justice de Dieu contre les rebelles au Roi, et comme de droit Divin est licite à sa Majesté punir ses sujets, pour la religion violée.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s38">
+              <orig><lb/><hi rend="drop-capital">L</hi>E grand Dieu d'Iſraël ne ſommeille<lb/>ne dort,</orig>
+              <reg>LE grand Dieu d'Israël ne sommeille ne dort,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s39">
+              <orig><lb/>Sur ſon peuple a les yeux, pour con¬<lb/>duire à bon port</orig>
+              <reg>Sur son peuple a les yeux, pour conduire à bon port</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s40">
+              <orig><lb/>Ceſte Arche de Noel, ſon Egliſe<lb/>flottante</orig>
+              <reg resp="#relecture-claude">Cette Arche de Noé, son Église flottante</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s41">
+              <orig><lb/>Du vent de nos pechez: deſia la grand' tourmente</orig>
+              <reg>Du vent de nos péchés: déjà la grand' tourmente</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s42">
+              <orig><lb/>Sous vn aſtre benin ſa violence pert:</orig>
+              <reg>Sous un astre bénin sa violence perd:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s43">
+              <orig><lb/>Et d'heureuſe influence a le ciel deſcouuert,</orig>
+              <reg>Et d'heureuse influence a le ciel découvert,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s44">
+              <orig><lb/>Que Dieu garde les ſiens en l'ombre de ſes ailes,</orig>
+              <reg>Que Dieu garde les siens en l'ombre de ses ailes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s45">
+              <orig><lb/>Renuerſant les deſſeins de ces Geans rebelles,</orig>
+              <reg>Renversant les desseins de ces Géants rebelles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s46">
+              <orig><lb/>Qui taſchoyent rebaſtir en France, leur Babel.</orig>
+              <reg resp="#relecture-claude">Qui tâchaient rebâtir en France, leur Babel.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s47">
+              <orig><lb/>Semence d'Abraham, ô enfans d'Iſraël,</orig>
+              <reg>Semence d'Abraham, ô enfants d'Israël,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s48">
+              <orig><lb/>Pouuez vous retenir ſous vn muet ſilence</orig>
+              <reg>Pouvez vous retenir sous un muet silence</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s49">
+              <orig><lb/>Du grand Dieu la vertu, &amp; ſa beneficence?</orig>
+              <reg resp="#relecture-claude">Du grand Dieu la vertu, et sa bénéficence?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s50">
+              <orig><lb/>O eſprits bien heurez des celeſtes faueurs,</orig>
+              <reg resp="#relecture-claude">Ô esprits bien heurés des célestes faveurs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s51">
+              <orig><lb/>Nourriſſons d'Apollon, fauoris des neuf ſœurs,</orig>
+              <reg>Nourrissons d'Apollon, favoris des neuf sœurs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s52">
+              <orig><lb/>Inutile vous eſt voſtre grace feconde,</orig>
+              <reg>Inutile vous est votre grâce féconde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s53">
+              <orig><lb/>Si ne faites ſonner par la machine ronde</orig>
+              <reg>Si ne faites sonner par la machine ronde</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A 2</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/4"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s54">
+              <orig><lb/>Les merueilles de Dieu, qui tant eſleue l'heur</orig>
+              <reg>Les merveilles de Dieu, qui tant élève l'heur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s55">
+              <orig><lb/>Du ſceptre des Gaulois, que le rendre vainqueur</orig>
+              <reg>Du sceptre des Gaulois, que le rendre vainqueur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s56">
+              <orig><lb/>De l'Hydre, monſtre infect, par grace ineſperee,</orig>
+              <reg resp="#relecture-claude">De l'Hydre, monstre infect, par grâce inespérée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s57">
+              <orig><lb/>Quand plus on eſtimoit l'Egliſe deſploree,</orig>
+              <reg resp="#relecture-claude">Quand plus on estimait l'Église déplorée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s58">
+              <orig><lb/>Et desfauoriſé le Catholiq troupeau.</orig>
+              <reg resp="#relecture-claude">Et défavorisé le Catholiq troupeau.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s59">
+              <orig><lb/>L'ardeur de nos pechez a eſté le flambeau</orig>
+              <reg>L'ardeur de nos péchés a été le flambeau</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s60">
+              <orig><lb/>Pour guider Nemeſis au palus Plutonique,</orig>
+              <reg resp="#relecture-claude">Pour guider Némésis au palus Plutonique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s61">
+              <orig><lb/>Et en faire ſortir la Megere heretique,</orig>
+              <reg resp="#relecture-claude">Et en faire sortir la Mégère hérétique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s62">
+              <orig><lb/>Megere icy ſoufflant l'eſprit d'ambition,</orig>
+              <reg resp="#relecture-claude">Mégère ici soufflant l'esprit d'ambition,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s63">
+              <orig><lb/>Sous le maſque fardé d'vne Religion,</orig>
+              <reg>Sous le masque fardé d'une Religion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s64">
+              <orig><lb/>Laquelle en France ouurit la boette de Pandore.</orig>
+              <reg resp="#relecture-claude">Laquelle en France ouvrit la boîte de Pandore.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s65">
+              <orig><lb/>De ceſte boette, helas, que l'ignorant adore,</orig>
+              <reg resp="#relecture-claude">De cette boîte, hélas, que l'ignorant adore,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s66">
+              <orig><lb/>Sont ſortis les malheurs, eſtranges cruautez,</orig>
+              <reg>Sont sortis les malheurs, étranges cruautés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s67">
+              <orig><lb/>Guerres, &amp; trahiſons, qui nous ont tourmentez,</orig>
+              <reg resp="#relecture-claude">Guerres, et trahisons, qui nous ont tourmentés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s68">
+              <orig><lb/>Depuis qu'on a ceſſé de purger par la flamme</orig>
+              <reg>Depuis qu'on a cessé de purger par la flamme</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s69">
+              <orig><lb/>Ce peſtifere erreur, qui l'vniuers enflamme.</orig>
+              <reg>Ce pestifère erreur, qui l'univers enflamme.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s70">
+              <orig><lb/>Car quand ce fugitif, cruel, Mongomery,</orig>
+              <reg resp="#relecture-claude">Car quand ce fugitif, cruel, Montgommery,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s71">
+              <orig><lb/>De ſa lance fatale occit le Roy Henry, </orig>
+              <reg>De sa lance fatale occit le Roi Henri,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s72">
+              <orig><lb/>En ioye triſte occit ce grand foudre de guerre,</orig>
+              <reg>En joie triste occit ce grand foudre de guerre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s73">
+              <orig><lb/>Lors l'eſprit remuant, ſedicieux, bizerre,</orig>
+              <reg resp="#relecture-claude">Lors l'esprit remuant, séditieux, bizarre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s74">
+              <orig><lb/>De ceux auſquels la France auoit de ſes honneurs</orig>
+              <reg>De ceux auxquels la France avait de ses honneurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s75">
+              <orig><lb/>Reſpandu le treſor, &amp; comble de faueurs,</orig>
+              <reg>Répandu le trésor, et comble de faveurs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s76">
+              <orig><lb/>(Cõme Anthoine au meſpris de la tendre ieuneſſe</orig>
+              <reg>(Comme Antoine au mépris de la tendre jeunesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s77">
+              <orig><lb/>De Ceſar) ont trouué l'inſidieuſe adreſſe,</orig>
+              <reg>De César) ont trouvé l'insidieuse adresse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s78">
+              <orig><lb/>Pour rendre la grandeur, la maieſté d'vn Roy</orig>
+              <reg>Pour rendre la grandeur, la majesté d'un Roi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s79">
+              <orig><lb/>Captiue à leur plaiſir, &amp; luy donner la loy:</orig>
+              <reg>Captive à leur plaisir, et lui donner la loi:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s80">
+              <orig><lb/>Comme la faction d'Amboiſe teſtifie.</orig>
+              <reg>Comme la faction d'Amboise testifie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s81">
+              <orig><lb/>Et or que mille faicts ſemblables on oublie:</orig>
+              <reg>Et or que mille faits semblables on oublie:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s82">
+              <orig><lb/>Sur le chemin de Meaux, ceſte ſaincte vnion</orig>
+              <reg>Sur le chemin de Meaux, cette sainte union</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s83">
+              <orig><lb/>A fait à deſcouuert voir ſon intention.</orig>
+              <reg>A fait à découvert voir son intention.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s84">
+              <orig><lb/>A fait à deſcouuert cognoiſtre d'vn ſainct zele</orig>
+              <reg>A fait à découvert connaître d'un saint zèle</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>L'o</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/5"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s85">
+              <orig><lb/>L'obeiſſant ſuiet, &amp; ſeruiteur fidele</orig>
+              <reg>L'obéissant sujet, et serviteur fidèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s86">
+              <orig><lb/>De ſon Roy, quand il vient la piſtole en la main</orig>
+              <reg>De son Roi, quand il vient la pistole en la main</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s87">
+              <orig><lb/>Baiſer les mains, ainſi que Ioab inhumain</orig>
+              <reg>Baiser les mains, ainsi que Joab inhumain</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s88">
+              <orig><lb/>En fit à Amaza, luy rauiſſant la vie.</orig>
+              <reg resp="#relecture-claude">En fit à Amasa, lui ravissant la vie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s89">
+              <orig><lb/>O ſuperbe ſeruice, ô rude courtoiſie,</orig>
+              <reg>Ô superbe service, ô rude courtoisie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s90">
+              <orig><lb/>D'vn Herode ſentant le vulpien eſprit,</orig>
+              <reg resp="#relecture-claude">D'un Hérode sentant le vulpien esprit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s91">
+              <orig><lb/>Quand il diſoit vouloir ſaluer Ieſuchriſt:</orig>
+              <reg resp="#relecture-claude">Quand il disait vouloir saluer Jésus-Christ:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s92">
+              <orig><lb/>Mais en ſon bras puiſſant, &amp; en ſa garde ſeure</orig>
+              <reg>Mais en son bras puissant, et en sa garde sûre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s93">
+              <orig><lb/>Dieu a pris noſtre Roy: ce qui plus nous aſſeure.</orig>
+              <reg>Dieu a pris notre Roi: ce qui plus nous assure.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s94">
+              <orig><lb/>Contraint il a eſté en ſes plus ieunes ans</orig>
+              <reg>Contraint il a été en ses plus jeunes ans</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s95">
+              <orig><lb/>De iouër à vn ieu qui n'eſtoit point d'enfans,</orig>
+              <reg>De jouer à un jeu qui n'était point d'enfants,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s96">
+              <orig><lb/>Ainſi que ſainct Loys, qui eut de la regente</orig>
+              <reg resp="#relecture-claude">Ainsi que saint Louis, qui eut de la régente</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s97">
+              <orig><lb/>Conſeil, comme le Roy de ſa mere prudente.</orig>
+              <reg>Conseil, comme le Roi de sa mère prudente.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s98">
+              <orig><lb/>Mere prudente, aſſez ne la puis admirer,</orig>
+              <reg>Mère prudente, assez ne la puis admirer,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s99">
+              <orig><lb/>Ny à autre qu'à ſoy ne ſe peut comparer:</orig>
+              <reg>Ni à autre qu'à soi ne se peut comparer:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s100">
+              <orig><lb/>Car la diſant autant qu'vne Abigail ſage,</orig>
+              <reg resp="#relecture-claude">Car la disant autant qu'une Abigaïl sage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s101">
+              <orig><lb/>Luy donnant de Iudith le zele &amp; ſainct courage,</orig>
+              <reg>Lui donnant de Judith le zèle et saint courage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s102">
+              <orig><lb/>De ſes perfections reſte plus à penſer,</orig>
+              <reg>De ses perfections reste plus à penser,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s103">
+              <orig><lb/>Que l'eſprit, tant bon ſoit, ne pourroit compaſſer,</orig>
+              <reg>Que l'esprit, tant bon soit, ne pourrait compasser,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s104">
+              <orig><lb/>Vne telle Pallas nous eſtoit neceſſaire,</orig>
+              <reg>Une telle Pallas nous était nécessaire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s105">
+              <orig><lb/>Pour bien parer les coups de l'effort militaire,</orig>
+              <reg>Pour bien parer les coups de l'effort militaire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s106">
+              <orig><lb/>Auec le bouclier de ſon ſage conſeil:</orig>
+              <reg>Avec le bouclier de son sage conseil:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s107">
+              <orig><lb/>Car France n'auoit veu iamais rien de pareil.</orig>
+              <reg>Car France n'avait vu jamais rien de pareil.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s108">
+              <orig><lb/>Nerõ, Domitiã, Maximin, infideles, (cruelles,</orig>
+              <reg resp="#relecture-claude">Néron, Domitien, Maximin, infidèles, (cruelles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s109">
+              <orig><lb/>N'ont fait ſentir leurs mains aux Chreſtiens plus</orig>
+              <reg>N'ont fait sentir leurs mains aux Chrétiens plus</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s110">
+              <orig><lb/>Que la balle enſouffree au bourbier Geneuois,</orig>
+              <reg resp="#relecture-claude">Que la balle ensoufrée au bourbier Genevois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s111">
+              <orig><lb/>A eſlancé de maux aux fideles François,</orig>
+              <reg resp="#relecture-claude">A élancé de maux aux fidèles Français,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s112">
+              <orig><lb/>Pour ambitier plus la Royale couronne,</orig>
+              <reg>Pour ambitier plus la Royale couronne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s113">
+              <orig><lb/>Que porter ſur le chef celle qu'au preſtre on dõne,</orig>
+              <reg>Que porter sur le chef celle qu'au prêtre on donne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s114">
+              <orig><lb/>Meſeſtimans du tout l'antique pieté,</orig>
+              <reg resp="#relecture-claude">Mésestimant du tout l'antique piété,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s115">
+              <orig><lb/>Des brigans de Iudee ont le los merité,</orig>
+              <reg>Des brigands de Judée ont le los mérité,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A 3</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/6"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s116">
+              <orig><lb/>Qui ſous la cruauté de leur main tyrannique,</orig>
+              <reg>Qui sous la cruauté de leur main tyrannique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s117">
+              <orig><lb/>Se diſoyent zelateurs de Dieu, &amp; bien publique,</orig>
+              <reg>Se disaient zélateurs de Dieu, et bien publique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s118">
+              <orig><lb/>En tirant le ſecours d'eſtrange nation,</orig>
+              <reg>En tirant le secours d'étrange nation,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s119">
+              <orig><lb/>Pour combler le meſchef de leur rebellion,</orig>
+              <reg>Pour combler le méchef de leur rébellion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s120">
+              <orig><lb/>Mettoyent tout leur eſpoir aux forces de Bellone,</orig>
+              <reg>Mettaient tout leur espoir aux forces de Bellone,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s121">
+              <orig><lb/>Que l'Eternel vainqueur par vn ſil d'œil eſtonne.</orig>
+              <reg resp="#relecture-claude">Que l'Éternel vainqueur par un cil d'œil étonne.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s122">
+              <orig><lb/>Et comme l'Arrien, plus furieux que l'ours,</orig>
+              <reg>Et comme l'Arien, plus furieux que l'ours,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s123">
+              <orig><lb/>Du barbare Payen attira le ſecours,</orig>
+              <reg>Du barbare Païen attira le secours,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s124">
+              <orig><lb/>Contre le Catholique Omouſien, fidele,</orig>
+              <reg>Contre le Catholique Omousien, fidèle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s125">
+              <orig><lb/>Ces bons religieux, en leur ſaincte querelle,</orig>
+              <reg>Ces bons religieux, en leur sainte querelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s126">
+              <orig><lb/>(Comme ils ſauent fort bien mieller leur venin,</orig>
+              <reg>(Comme ils savent fort bien mieller leur venin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s127">
+              <orig><lb/>Accortement puiſé au palus de Caluin)</orig>
+              <reg>Accortement puisé au palus de Calvin)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s128">
+              <orig><lb/>Ont par dela le Rhein pratiqué des Harpies,</orig>
+              <reg>Ont par delà le Rhin pratiqué des Harpies,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s129">
+              <orig><lb/>Peuple pire que Gots, dont furent demolies</orig>
+              <reg resp="#relecture-claude">Peuple pire que Goths, dont furent démolies</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s130">
+              <orig><lb/>Les Itales iadis, ſous vn cruel deſtin, </orig>
+              <reg>Les Itales jadis, sous un cruel destin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s131">
+              <orig><lb/>Reiſtres moins alterez du combat, que du vin,</orig>
+              <reg>Reîtres moins altérés du combat, que du vin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s132">
+              <orig><lb/>Inciuils, &amp; gourmans, ruineux au pillage,</orig>
+              <reg resp="#relecture-claude">Incivils, et gourmands, ruineux au pillage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s133">
+              <orig><lb/>Plus que la greſle n'eſt d'vn foudroyant orage,</orig>
+              <reg>Plus que la grêle n'est d'un foudroyant orage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s134">
+              <orig><lb/>Deſquels Dieu malheura les conflicts &amp; aſſaux,</orig>
+              <reg>Desquels Dieu malheura les conflits et assauts,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s135">
+              <orig><lb/>A fin que noſtre foy fuſt ferme en tant de maux,</orig>
+              <reg>Afin que notre foi fût ferme en tant de maux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s136">
+              <orig><lb/>Et en heur maintenu ce ſceptre, mis en proye,</orig>
+              <reg>Et en heur maintenu ce sceptre, mis en proie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s137">
+              <orig><lb/>Comme ils auoyent ſuyui de Balaam la voye,</orig>
+              <reg>Comme ils avaient suivi de Balaam la voie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s138">
+              <orig><lb/>Loué à prix d'argent pour maudire Iſraël:</orig>
+              <reg>Loué à prix d'argent pour maudire Israël:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s139">
+              <orig><lb/>De leurs peruers deſſeins le ſucces deuint tel.</orig>
+              <reg>De leurs pervers desseins le succès devint tel.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s140">
+              <orig><lb/>Et noſtre Dieu viuant, le Dieu des exercites,</orig>
+              <reg>Et notre Dieu vivant, le Dieu des exercites,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s141">
+              <orig><lb/>Luy meſme combatit pour ſes Iſraëlites,</orig>
+              <reg resp="#relecture-claude">Lui-même combattit pour ses Israëlites,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s142">
+              <orig><lb/>Par l'Hercule Frãçois, des monſtres le dompteur,</orig>
+              <reg>Par l'Hercule Français, des monstres le dompteur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s143">
+              <orig><lb/>Fils, &amp; frere de Roy, noſtre Achille vainqueur,</orig>
+              <reg>Fils, et frère de Roi, notre Achille vainqueur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s144">
+              <orig><lb/>Qui, comme Daniel, au printemps de ſon aage,</orig>
+              <reg>Qui, comme Daniel, au printemps de son âge,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s145">
+              <orig><lb/>Surmonta le Dragon, &amp; tira de la rage</orig>
+              <reg>Surmonta le Dragon, et tira de la rage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s146">
+              <orig><lb/>Des Lyons inhumains, les Chreſtiens opprimez</orig>
+              <reg>Des Lions inhumains, les Chrétiens opprimés</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Des</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/7"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s147">
+              <orig><lb/>Des Lyons bien vaincus, mais non deſanimez,</orig>
+              <reg resp="#relecture-claude">Des Lions bien vaincus, mais non désanimés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s148">
+              <orig><lb/>Qui couuerts de la peau d'vne douceur benigne,</orig>
+              <reg>Qui couverts de la peau d'une douceur bénigne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s149">
+              <orig><lb/>Ont touſiours proietté des agneaux la ruine.</orig>
+              <reg>Ont toujours projeté des agneaux la ruine.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s150">
+              <orig><lb/>Et d'autant s'eſt enflé contre nous leur orgueil,</orig>
+              <reg>Et d'autant s'est enflé contre nous leur orgueil,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s151">
+              <orig><lb/>Qu'ils ont trouué en Court de fauorable accueil.</orig>
+              <reg>Qu'ils ont trouvé en Cour de favorable accueil.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s152">
+              <orig><lb/>Pourroit on deſirer plus de graces &amp; dons?</orig>
+              <reg>Pourrait on désirer plus de grâces et dons?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s153">
+              <orig><lb/>Peut on imaginer plus d'inſignes pardons,</orig>
+              <reg>Peut on imaginer plus d'insignes pardons,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s154">
+              <orig><lb/>Qu'ils ont receu du Roy? Roy clemẽt, debõnaire,</orig>
+              <reg>Qu'ils ont reçu du Roi? Roi clément, débonnaire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s155">
+              <orig><lb/>Plus prõpt à pardonner qu'on n'eſt à luy mesfaire.</orig>
+              <reg>Plus prompt à pardonner qu'on n'est à lui méfaire.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s156">
+              <orig><lb/>O bien eſleu de Dieu, ô Roy qui n'as iamais</orig>
+              <reg>Ô bien élu de Dieu, ô Roi qui n'as jamais</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s157">
+              <orig><lb/>Rien plus aimé, que voir tes ſuiets viure en paix,</orig>
+              <reg>Rien plus aimé, que voir tes sujets vivre en paix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s158">
+              <orig><lb/>Embraſſant l'ennemy de ta miſericorde,</orig>
+              <reg>Embrassant l'ennemi de ta miséricorde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s159">
+              <orig><lb/>Ennemy meritant la faueur d'vne corde.</orig>
+              <reg>Ennemi méritant la faveur d'une corde.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s160">
+              <orig><lb/>O Huguenot ingrat, cœur plein d'impieté,</orig>
+              <reg>Ô Huguenot ingrat, cœur plein d'impiété,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s161">
+              <orig><lb/>Iſſu du mont Caucaſe, &amp; d'vn tigre alaicté,</orig>
+              <reg resp="#relecture-claude">Issu du mont Caucase, et d'un tigre allaité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s162">
+              <orig><lb/>Pour tant de biens receus quelle recognoiſſance?</orig>
+              <reg>Pour tant de biens reçus quelle reconnaissance?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s163">
+              <orig><lb/>S'armer de trahiſon contre le lis de France.</orig>
+              <reg>S'armer de trahison contre le lis de France.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s164">
+              <orig><lb/>Ce n'eſt pas choſe eſtrange, en l'Euangile ſainct,</orig>
+              <reg>Ce n'est pas chose étrange, en l'Évangile saint,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s165">
+              <orig><lb/>On ne peut receuoir vn miracle plus ſainct.</orig>
+              <reg>On ne peut recevoir un miracle plus saint.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s166">
+              <orig><lb/>Occultes factions, ſiniſtres entrepriſes,</orig>
+              <reg>Occultes factions, sinistres entreprises,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s167">
+              <orig><lb/>Villes, ports, &amp; chaſteaux par des Sinõs ſurpriſes,</orig>
+              <reg>Villes, ports, et châteaux par des Sinons surprises,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s168">
+              <orig><lb/>N'ont pas touſiours eſté les faueurs de Caluin</orig>
+              <reg>N'ont pas toujours été les faveurs de Calvin</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s169">
+              <orig><lb/>Que nous auons ſouffert ſous vn aſtre malin?</orig>
+              <reg>Que nous avons souffert sous un astre malin?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s170">
+              <orig><lb/>Mais Dieu qui lentemẽt prent du peché iuſtice,</orig>
+              <reg>Mais Dieu qui lentement prend du péché justice,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s171">
+              <orig><lb/>Et pour l'attente rend au double le ſupplice,</orig>
+              <reg>Et pour l'attente rend au double le supplice,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s172">
+              <orig><lb/>Des cieux a entendu &amp; exaucé la voix,</orig>
+              <reg>Des cieux a entendu et exaucé la voix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s173">
+              <orig><lb/>Les prieres &amp; pleurs des ſiens à ceſte fois.</orig>
+              <reg>Les prières et pleurs des siens à cette fois.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s174">
+              <orig><lb/>Toy donc, ô tout puiſſant, toy ſeul en ta main</orig>
+              <reg>Toi donc, ô tout puissant, toi seul en ta main</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s175">
+              <orig><lb/>En vn coup as deffait l'Erynnis huguenote. (forte,</orig>
+              <reg resp="#relecture-claude">En un coup as défait l'Érynnis huguenote. (forte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s176">
+              <orig><lb/>Toy ſeul as animé le cœur de noſtre Roy,</orig>
+              <reg>Toi seul as animé le cœur de notre Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s177">
+              <orig><lb/>Pour maintenir la France en ſon antique foy.</orig>
+              <reg>Pour maintenir la France en son antique foi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/8"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s178">
+              <orig><lb/>Princes Chreſtiẽs, Seigneurs bien heurez d'vn</orig>
+              <reg resp="#relecture-claude">Princes Chrétiens, Seigneurs bien heurés d'un</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s179">
+              <orig><lb/>bon zele</orig>
+              <reg>bon zèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s180">
+              <orig><lb/>Pour defendre de Dieu &amp; du Roy la querelle,</orig>
+              <reg>Pour défendre de Dieu et du Roi la querelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s181">
+              <orig><lb/>Qui d'vn cœur magnanime auez donné la main</orig>
+              <reg>Qui d'un cœur magnanime avez donné la main</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s182">
+              <orig><lb/>A noſtre Ioſias, Roy vaillant &amp; humain,</orig>
+              <reg>À notre Josias, Roi vaillant et humain,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s183">
+              <orig><lb/>Pour extirper du tout Baal, ce grand idole,</orig>
+              <reg>Pour extirper du tout Baal, ce grand idole,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s184">
+              <orig><lb/>Par l'vniuers le nom de voſtre gloire vole.</orig>
+              <reg>Par l'univers le nom de votre gloire vole.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s185">
+              <orig><lb/>O heureuſe victoire! à toy ſeul eſt Seigneur,</orig>
+              <reg>Ô heureuse victoire! à toi seul est Seigneur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s186">
+              <orig><lb/>Non à nous, le trophee inſigne de l'honneur.</orig>
+              <reg>Non à nous, le trophée insigne de l'honneur.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s187">
+              <orig><lb/>D'vn coup as arraché le tronc, &amp; la racine,</orig>
+              <reg>D'un coup as arraché le tronc, et la racine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s188">
+              <orig><lb/>Et la terre ionché d'heretique vermine,</orig>
+              <reg>Et la terre jonché d'hérétique vermine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s189">
+              <orig><lb/>Vermine qui ſe priſt la nuict dans les filets,</orig>
+              <reg>Vermine qui se prit la nuit dans les filets,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s190">
+              <orig><lb/>Qu'elle auoit oſé tendre aux fideles ſuiets.</orig>
+              <reg resp="#relecture-claude">Qu'elle avait osé tendre aux fidèles sujets.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s191">
+              <orig><lb/>O fauorable nuict! heure plus deſiree</orig>
+              <reg>Ô favorable nuit! heure plus désirée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s192">
+              <orig><lb/>Qu'elle n'auoit eſté des noſtres eſperee.</orig>
+              <reg resp="#relecture-claude">Qu'elle n'avait été des nôtres espérée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s193">
+              <orig><lb/>Ainſi par l'Ange fut en vne ſeule nuict,</orig>
+              <reg>Ainsi par l'Ange fut en une seule nuit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s194">
+              <orig><lb/>L'exercite du Roy Sennacherib deſtruit:</orig>
+              <reg>L'exercite du Roi Sennachérib détruit:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s195">
+              <orig><lb/>Cent quatre vingts cinq mille y perdirent la vie.</orig>
+              <reg resp="#relecture-claude">Cent quatre-vingt-cinq mille y perdirent la vie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s196">
+              <orig><lb/>O iugemens de Dieu! ô heureux qui ſe fie</orig>
+              <reg>Ô jugements de Dieu! ô heureux qui se fie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s197">
+              <orig><lb/>En toy ſeul, ô Seigneur, noſtre appuy &amp; rampart:</orig>
+              <reg>En toi seul, ô Seigneur, notre appui et rempart:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s198">
+              <orig><lb/>Bien gardé eſt celuy que tu tiens de ta part.</orig>
+              <reg>Bien gardé est celui que tu tiens de ta part.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s199">
+              <orig><lb/>Tu nous as conſerué noſtre bon Ezechie,</orig>
+              <reg resp="#relecture-claude">Tu nous as conservé notre bon Ézéchie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s200">
+              <orig><lb/>De Colligny deſtruit l'ambitieuſe enuie:</orig>
+              <reg>De Coligny détruit l'ambitieuse envie:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s201">
+              <orig><lb/>Et comme d'vn Seba, tu nous as par ſa mort</orig>
+              <reg resp="#relecture-claude">Et comme d'un Séba, tu nous as par sa mort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s202">
+              <orig><lb/>Vengez, &amp; mis en paix, hors de trouble &amp; diſcord,</orig>
+              <reg resp="#relecture-claude">Vengés, et mis en paix, hors de trouble et discord,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s203">
+              <orig><lb/>Traiſtre, qui ſous l'apaſt d'vne langue meurtriere,</orig>
+              <reg resp="#relecture-claude">Traître, qui sous l'appât d'une langue meurtrière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s204">
+              <orig><lb/>Deceus les cœurs legers, pour courir la carriere</orig>
+              <reg>Déçus les cœurs légers, pour courir la carrière</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s205">
+              <orig><lb/>De ton ambition, ſource de noſtre mal.</orig>
+              <reg>De ton ambition, source de notre mal.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s206">
+              <orig><lb/>Penſois tu point qu'il faut deuant ce tribunal,</orig>
+              <reg>Pensais tu point qu'il faut devant ce tribunal,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s207">
+              <orig><lb/>Troſne de maieſté, vn iour tous comparoiſtre</orig>
+              <reg>Trône de majesté, un jour tous comparaître</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s208">
+              <orig><lb/>Au Iuge ſouuerain, qui trompé ne peut eſtre?</orig>
+              <reg>Au Juge souverain, qui trompé ne peut être?</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Conſi</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/9"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s209">
+              <orig><lb/>Conſiderans ton cœur endurci &amp; felon,</orig>
+              <reg>Considérant ton cœur endurci et félon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s210">
+              <orig><lb/>Nous deplorons ta mort, ainſi que d'Abſalon</orig>
+              <reg>Nous déplorons ta mort, ainsi que d'Absalon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s211">
+              <orig><lb/>A fait le Roy Dauid: car d'vn meſme courage</orig>
+              <reg>A fait le Roi David: car d'un même courage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s212">
+              <orig><lb/>En France as excité vn ruineux orage.</orig>
+              <reg>En France as excité un ruineux orage.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s213">
+              <orig><lb/>Nous deplorons ta mort, portans mille regrets,</orig>
+              <reg>Nous déplorons ta mort, portant mille regrets,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s214">
+              <orig><lb/>Qu'à ton occaſion tant de gens ſoyent desfaits.</orig>
+              <reg resp="#relecture-claude">Qu'à ton occasion tant de gens soient défaits.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s215">
+              <orig><lb/>Tu eſtois Atila, le voulant nos offenſes:</orig>
+              <reg resp="#relecture-claude">Tu étais Attila, le voulant nos offenses:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s216">
+              <orig><lb/>Mais pour cela n'eſtoyẽt plus grãdes tes puiſſances.</orig>
+              <reg>Mais pour cela n'étaient plus grandes tes puissances.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s217">
+              <orig><lb/>Par ſon oracle ſainct noſtre Dieu dit, Malheur,</orig>
+              <reg>Par son oracle saint notre Dieu dit, Malheur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s218">
+              <orig><lb/>Malheur ſoit ſur Aſſur, le bras de ma fureur.</orig>
+              <reg>Malheur soit sur Assur, le bras de ma fureur.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s219">
+              <orig><lb/>Ainſi il a permis les fleaux de l'Egypte,</orig>
+              <reg>Ainsi il a permis les fléaux de l'Égypte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s220">
+              <orig><lb/>Trauailler, opprimer l'Egliſe Iſraelite.</orig>
+              <reg resp="#relecture-claude">Travailler, opprimer l'Église Israélite.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s221">
+              <orig><lb/>Le contract de nos iours eſt à condition</orig>
+              <reg>Le contrat de nos jours est à condition</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s222">
+              <orig><lb/>Que buuions au hanap de tribulation,</orig>
+              <reg>Que buvions au hanap de tribulation,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s223">
+              <orig><lb/>A fin que noſtre foy, plus que l'or precieuſe,</orig>
+              <reg>Afin que notre foi, plus que l'or précieuse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s224">
+              <orig><lb/>Se preuue par le feu de Babylon heureuſe.</orig>
+              <reg resp="#relecture-claude">Se prouve par le feu de Babylone heureuse.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s225">
+              <orig><lb/>Comme des trois enfans beniſſans le Seigneur</orig>
+              <reg resp="#relecture-claude">Comme des trois enfants bénissant le Seigneur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s226">
+              <orig><lb/>En l'ardante fournaiſe: il eſt le protecteur</orig>
+              <reg>En l'ardente fournaise: il est le protecteur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s227">
+              <orig><lb/>De ceux qui ont en luy encré leur eſperance.</orig>
+              <reg resp="#relecture-claude">De ceux qui ont en lui ancré leur espérance.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s228">
+              <orig><lb/>Et quand plus a ſouffert d'oppreſſe &amp; violence,</orig>
+              <reg resp="#relecture-claude">Et quand plus a souffert d'oppresse et violence,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s229">
+              <orig><lb/>A eſté deliuré ſon peuple fauorit,</orig>
+              <reg resp="#relecture-claude">A été délivré son peuple favori,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s230">
+              <orig><lb/>Par la main de Moyſe, heureuſement conduit,</orig>
+              <reg>Par la main de Moïse, heureusement conduit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s231">
+              <orig><lb/>Trouuant par le milieu de la mer ſeure voye,</orig>
+              <reg>Trouvant par le milieu de la mer sûre voie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s232">
+              <orig><lb/>Qui rendit l'oppreſſeur de ſes poiſſons la proye:</orig>
+              <reg>Qui rendit l'oppresseur de ses poissons la proie:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s233">
+              <orig><lb/>Dont chanterent cantique, &amp; louanges à Dieu.</orig>
+              <reg resp="#relecture-claude">Dont chantèrent cantique, et louanges à Dieu.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s234">
+              <orig><lb/>Comme pour n'eſtre ingrats, nous deuons en tout</orig>
+              <reg>Comme pour n'être ingrats, nous devons en tout</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s235">
+              <orig><lb/>Magnifier ſon nom, &amp; la nuict fortunee, (lieu</orig>
+              <reg resp="#relecture-claude">Magnifier son nom, et la nuit fortunée, (lieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s236">
+              <orig><lb/>Où noſtre liberté fut du ciel ordonnee,</orig>
+              <reg>Où notre liberté fut du ciel ordonnée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s237">
+              <orig><lb/>Pour nous faire reuoir ce vieux temps ſouhaitté,</orig>
+              <reg>Pour nous faire revoir ce vieux temps souhaité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s238">
+              <orig><lb/>Auquel ſeruirons Dieu en toute ſeureté.</orig>
+              <reg>Auquel servirons Dieu en toute sûreté.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s239">
+              <orig><lb/>Reſpire donc à l'aiſe, ô liberté Chreſtienne,</orig>
+              <reg>Respire donc à l'aise, ô liberté Chrétienne,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/10"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s240">
+              <orig><lb/>Reſpire librement, &amp; touſiours te ſouuienne</orig>
+              <reg>Respire librement, et toujours te souvienne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s241">
+              <orig><lb/>Des iugemens de Dieu, de ſa ſaincte bonté,</orig>
+              <reg>Des jugements de Dieu, de sa sainte bonté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s242">
+              <orig><lb/>Des faueurs qu'il nous fait, ſans l'auoir merité.</orig>
+              <reg>Des faveurs qu'il nous fait, sans l'avoir mérité.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s243">
+              <orig><lb/>Te ſouuienne comment la diuine iuſtice,</orig>
+              <reg>Te souvienne comment la divine justice,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s244">
+              <orig><lb/>Tant ſoit tard, à la fin punit le malefice.</orig>
+              <reg>Tant soit tard, à la fin punit le maléfice.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s245">
+              <orig><lb/>Cela conſiderans, abaiſſons noſtre orgueil,</orig>
+              <reg>Cela considérant, abaissons notre orgueil,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s246">
+              <orig><lb/>Deteſtons nos pechez, ayons la larme à l'œil,</orig>
+              <reg>Détestons nos péchés, ayons la larme à l'œil,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s247">
+              <orig><lb/>Qu'il a fallu que Dieu ait permis tel exemple</orig>
+              <reg>Qu'il a fallu que Dieu ait permis tel exemple</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s248">
+              <orig><lb/>En ce tragique ieu, à fin que l'on contemple,</orig>
+              <reg>En ce tragique jeu, afin que l'on contemple,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s249">
+              <orig><lb/>Que chacun doit ſeruir &amp; honorer ſon Roy,</orig>
+              <reg>Que chacun doit servir et honorer son Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s250">
+              <orig><lb/>Que chacun doit tenir la Catholique foy.</orig>
+              <reg>Que chacun doit tenir la Catholique foi.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s251">
+              <orig><lb/>Ie ſay bien toutesfois que quelque politique</orig>
+              <reg>Je sais bien toutefois que quelque politique</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s252">
+              <orig><lb/>Dira, ce n'eſt au Roy de punir l'heretique.</orig>
+              <reg>Dira, ce n'est au Roi de punir l'hérétique.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s253">
+              <orig><lb/>Ce n'eſt dõc pas au Roy de maintenir ſon ſceptre,</orig>
+              <reg>Ce n'est donc pas au Roi de maintenir son sceptre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s254">
+              <orig><lb/>Son trone, ſans l'egliſe eſtably ne peut eſtre.</orig>
+              <reg resp="#relecture-claude">Son trône, sans l'église établi ne peut être.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s255">
+              <orig><lb/>IVSTICE ET PIETE font dominer les Rois.</orig>
+              <reg>JUSTICE ET PIÉTÉ font dominer les Rois.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s256">
+              <orig><lb/>C'eſt pourquoy nous voyons tant de diuines loix,</orig>
+              <reg>C'est pourquoi nous voyons tant de divines lois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s257">
+              <orig><lb/>De Valentinian, Conſtantin, Theodoze,</orig>
+              <reg resp="#relecture-claude">De Valentinien, Constantin, Théodose,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s258">
+              <orig><lb/>Gratian Empereurs, leſquels ſans autre gloſe,</orig>
+              <reg resp="#relecture-claude">Gratien Empereurs, lesquels sans autre glose,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s259">
+              <orig><lb/>A peine de la vie, ont voulu leurs ſuiets</orig>
+              <reg>À peine de la vie, ont voulu leurs sujets</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s260">
+              <orig><lb/>Tenir des peres ſaincts les ſtatuts, &amp; decrets,</orig>
+              <reg>Tenir des pères saints les statuts, et décrets,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s261">
+              <orig><lb/>Comme ils nous ſont dõnez en l'egliſe Romaine.</orig>
+              <reg>Comme ils nous sont donnés en l'église Romaine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s262">
+              <orig><lb/>Si pour exterminer la famille inhumaine</orig>
+              <reg>Si pour exterminer la famille inhumaine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s263">
+              <orig><lb/>De l'infidele Achab, Iehu fut oingt en Roy</orig>
+              <reg>De l'infidèle Achab, Jéhu fut oint en Roi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s264">
+              <orig><lb/>Du Prophete Helizee: &amp; ſi pour meſme foy</orig>
+              <reg resp="#relecture-claude">Du Prophète Élisée: et si pour même foi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s265">
+              <orig><lb/>Ioſias commanda que l'on oſtat la vie</orig>
+              <reg resp="#relecture-claude">Josias commanda que l'on ôtât la vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s266">
+              <orig><lb/>Sans eſpargner vn ſeul (comme d'vne furie)</orig>
+              <reg>Sans épargner un seul (comme d'une furie)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s267">
+              <orig><lb/>Aux ſacrificateurs des hauts lieux: &amp; auſsi</orig>
+              <reg>Aux sacrificateurs des hauts lieux: et aussi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s268">
+              <orig><lb/>Si par le feu du ciel moururent ſans mercy</orig>
+              <reg>Si par le feu du ciel moururent sans merci</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s269">
+              <orig><lb/>Tant de prophetes faux, à la voix d'Heliſee,</orig>
+              <reg>Tant de prophètes faux, à la voix d'Élisée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s270">
+              <orig><lb/>L'egliſe on doit venger de meſpris &amp; riſee.</orig>
+              <reg>L'église on doit venger de mépris et risée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Nabu</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/11"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s271">
+              <orig><lb/>Nabuchodonozor eſtant à Dieu tourné,</orig>
+              <reg>Nabuchodonozor étant à Dieu tourné,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s272">
+              <orig><lb/>Pouſſé de l'eſprit ſainct a il pas ordonné</orig>
+              <reg>Poussé de l'esprit saint a il pas ordonné</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s273">
+              <orig><lb/>Qu'en pieces on taillaſt qui n'auroit reuerence</orig>
+              <reg resp="#relecture-claude">Qu'en pièces on taillât qui n'aurait révérence</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s274">
+              <orig><lb/>A ce grand Dieu du ciel, honorant ſa puiſſance?</orig>
+              <reg>À ce grand Dieu du ciel, honorant sa puissance?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s275">
+              <orig><lb/>Fit auſsi Darius vn edict tout pareil,</orig>
+              <reg>Fit aussi Darius un édit tout pareil,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s276">
+              <orig><lb/>Que chacun adoraſt le Dieu de Daniel.</orig>
+              <reg resp="#relecture-claude">Que chacun adorât le Dieu de Daniel.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s277">
+              <orig><lb/>Mais qu'eſt il de beſoin de ce narré d'hiſtoire?</orig>
+              <reg>Mais qu'est il de besoin de ce narré d'histoire?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s278">
+              <orig><lb/>Dieu par expres voulut, c'eſt choſe trop notoire,</orig>
+              <reg>Dieu par exprès voulut, c'est chose trop notoire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s279">
+              <orig><lb/>Qu'à l'inſtant lapidé fuſt le blaſphemateur,</orig>
+              <reg>Qu'à l'instant lapidé fût le blasphémateur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s280">
+              <orig><lb/>Et quiconque ſeroit du Sabath contempteur.</orig>
+              <reg resp="#relecture-claude">Et quiconque serait du Sabbat contempteur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s281">
+              <orig><lb/>Ainſi le fort Sanſon par foy victorieuſe,</orig>
+              <reg resp="#relecture-claude">Ainsi le fort Samson par foi victorieuse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s282">
+              <orig><lb/>Et Gedeon, ont eu la main imperieuſe:</orig>
+              <reg resp="#relecture-claude">Et Gédéon, ont eu la main impérieuse:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s283">
+              <orig><lb/>Non moins que Ioſué, Samuel, &amp; Dauid,</orig>
+              <reg>Non moins que Josué, Samuel, et David,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s284">
+              <orig><lb/>Dont ils ont l'infidele incirconcis deſtruit.</orig>
+              <reg>Dont ils ont l'infidèle incirconcis détruit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s285">
+              <orig><lb/>Salomon, Abia, Ioſias, Ezechie,</orig>
+              <reg resp="#relecture-claude">Salomon, Abia, Josias, Ézéchie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s286">
+              <orig><lb/>Et tous les Rois Chreſtiens ont eu ſoin en leur vie</orig>
+              <reg>Et tous les Rois Chrétiens ont eu soin en leur vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s287">
+              <orig><lb/>De maintenir touſiours Iuſtice &amp; pieté, </orig>
+              <reg>De maintenir toujours Justice et piété,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s288">
+              <orig><lb/>Et l'Egliſe de Dieu en ſa ſyncerité.</orig>
+              <reg>Et l'Église de Dieu en sa sincérité.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s289">
+              <orig><lb/>O Roy donc treſchreſtiẽ, ayãt couru leurs traces,</orig>
+              <reg>Ô Roi donc très chrétien, ayant couru leurs traces,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s290">
+              <orig><lb/>Et du ciel herité tant de diuines graces.</orig>
+              <reg>Et du ciel hérité tant de divines grâces.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s291">
+              <orig><lb/>O Roy qui ſeulement n'as de Charles le nom,</orig>
+              <reg>Ô Roi qui seulement n'as de Charles le nom,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s292">
+              <orig><lb/>Mais bien d'vn Charlemagne egalés le renom,</orig>
+              <reg resp="#relecture-claude">Mais bien d'un Charlemagne égalés le renom,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s293">
+              <orig><lb/>Et d'vn Charles Martel la prudence ſubtile,</orig>
+              <reg>Et d'un Charles Martel la prudence subtile,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s294">
+              <orig><lb/>Tuans des Sarrazins trois cens vingtcinq mille,</orig>
+              <reg resp="#relecture-claude">Tuant des Sarrasins trois cent vingt-cinq mille,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s295">
+              <orig><lb/>C'eſt dõc l'eſtat d'vn Roy, d'vn Roy vray zelateur,</orig>
+              <reg>C'est donc l'état d'un Roi, d'un Roi vrai zélateur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s296">
+              <orig><lb/>Defendre de ſon Dieu le ſeruice &amp; l'honneur.</orig>
+              <reg>Défendre de son Dieu le service et l'honneur.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s297">
+              <orig><lb/>C'eſt donc l'eſtat d'vn Roy de garder la franchiſe,</orig>
+              <reg>C'est donc l'état d'un Roi de garder la franchise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s298">
+              <orig><lb/>L'vnité, le repos de la Chreſtienne Egliſe.</orig>
+              <reg>L'unité, le repos de la Chrétienne Église.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s299">
+              <orig><lb/>Enſemble ne viuront les loups, &amp; les agneaux:</orig>
+              <reg>Ensemble ne vivront les loups, et les agneaux:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s300">
+              <orig><lb/>Ny les poules en paix auec les renardeaux. (ture</orig>
+              <reg>Ni les poules en paix avec les renardeaux. (ture</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s301">
+              <orig><lb/>Touſiours les loups ſont loups, &amp; quelque couuer</orig>
+              <reg>Toujours les loups sont loups, et quelque couver</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B 2</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/12"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s302">
+              <orig><lb/>Que prenne le renard, ne change de nature.</orig>
+              <reg>Que prenne le renard, ne change de nature.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s303">
+              <orig><lb/>Or ſi ſans rentamer la playe de nos cœurs</orig>
+              <reg>Or si sans rentamer la plaie de nos cœurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s304">
+              <orig><lb/>Nous pouuions diſcourir ſur les triſtes malheurs</orig>
+              <reg>Nous pouvions discourir sur les tristes malheurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s305">
+              <orig><lb/>Que long temps a ſouffert ce Royaume Gallique,</orig>
+              <reg>Que longtemps a souffert ce Royaume Gallique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s306">
+              <orig><lb/>Sous le ioug trop peſant d'vne main heretique,</orig>
+              <reg>Sous le joug trop pesant d'une main hérétique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s307">
+              <orig><lb/>Impoſsible dirions de Belial l'eſprit</orig>
+              <reg>Impossible dirions de Bélial l'esprit</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s308">
+              <orig><lb/>Pouuoir ſimbolizer auecques Ieſus Chriſt.</orig>
+              <reg resp="#relecture-claude">Pouvoir symboliser avecques Jésus Christ.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s309">
+              <orig><lb/>Si ce Baal n'eſt Dieu, que l'on le brule encore:</orig>
+              <reg resp="#relecture-claude">Si ce Baal n'est Dieu, que l'on le brûle encore:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s310">
+              <orig><lb/>Mais ſi c'eſt Ieſus Chriſt, que luy ſeul on adore.</orig>
+              <reg>Mais si c'est Jésus Christ, que lui seul on adore.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s311">
+              <orig><lb/>Dieu menace vomir, de vomir de ſon cœur</orig>
+              <reg>Dieu menace vomir, de vomir de son cœur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s312">
+              <orig><lb/>Ceux qui ont tiede foy. Heureuſe donc l'ardeur</orig>
+              <reg resp="#relecture-claude">Ceux qui ont tiède foi. Heureuse donc l'ardeur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s313">
+              <orig><lb/>Du celeſte braſier qui, Roy Chreſtien, t'enflãme,</orig>
+              <reg>Du céleste brasier qui, Roi Chrétien, t'enflamme,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s314">
+              <orig><lb/>Pour faire euaporer le poiſon de noſtre ame.</orig>
+              <reg>Pour faire évaporer le poison de notre âme.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s315">
+              <orig><lb/>Apres tant de perils, ô plaiſante ſaiſon,</orig>
+              <reg>Après tant de périls, ô plaisante saison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s316">
+              <orig><lb/>Ou plus du curedent l'on ne craint trahiſon.</orig>
+              <reg resp="#relecture-claude">Où plus du cure-dent l'on ne craint trahison.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s317">
+              <orig><lb/>Curedent qui as fait plus de meurtres en France</orig>
+              <reg resp="#relecture-claude">Cure-dent qui as fait plus de meurtres en France</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s318">
+              <orig><lb/>Que n'a fait aux Troyens d'vn Achille la lance.</orig>
+              <reg>Que n'a fait aux Troyens d'un Achille la lance.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s319">
+              <orig><lb/>Mais maintenant changé, ô accident nouueau!</orig>
+              <reg>Mais maintenant changé, ô accident nouveau!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s320">
+              <orig><lb/>Par iuſtice diuine, au collier d'vn bourreau,</orig>
+              <reg>Par justice divine, au collier d'un bourreau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s321">
+              <orig><lb/>Par iuſtice diuine, eſt tombé ſur la teſte</orig>
+              <reg>Par justice divine, est tombé sur la tête</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s322">
+              <orig><lb/>De ce ſuperbe Aman, l'orage &amp; la tempeſte</orig>
+              <reg>De ce superbe Aman, l'orage et la tempête</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s323">
+              <orig><lb/>Qu'il auoit deſſeigné ſur le peuple de Dieu,</orig>
+              <reg>Qu'il avait desseigné sur le peuple de Dieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s324">
+              <orig><lb/>Et comme fut Aman pendu au meſme lieu</orig>
+              <reg>Et comme fut Aman pendu au même lieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s325">
+              <orig><lb/>Où auoit fait dreſſer gibet pour Mardochee,</orig>
+              <reg>Où avait fait dresser gibet pour Mardochée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s326">
+              <orig><lb/>Ainſi fut de ſon corps, &amp; des ſiens la ionchee</orig>
+              <reg resp="#relecture-claude">Ainsi fut de son corps, et des siens la jonchée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s327">
+              <orig><lb/>En la ville, que plus taſchoit de ſaccager:</orig>
+              <reg>En la ville, que plus tâchait de saccager:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s328">
+              <orig><lb/>Mais les eſleus de Dieu ſont ſortis du danger.</orig>
+              <reg>Mais les élus de Dieu sont sortis du danger.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s329">
+              <orig><lb/>N'auõs nous pas auſsi deux Heſters en la France?</orig>
+              <reg resp="#relecture-claude">N'avons nous pas aussi deux Esthers en la France?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s330">
+              <orig><lb/>Voy Paris maintenant, voy quelle recompenſe</orig>
+              <reg>Vois Paris maintenant, vois quelle récompense</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s331">
+              <orig><lb/>Tu reçois pour le bien de ta fidelité,</orig>
+              <reg>Tu reçois pour le bien de ta fidélité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s332">
+              <orig><lb/>O choſe memorable à la poſterité!</orig>
+              <reg>Ô chose mémorable à la postérité!</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Toy</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/13"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s333">
+              <orig><lb/>Toy qui as eu touſiours plus de ferme conſtance,</orig>
+              <reg>Toi qui as eu toujours plus de ferme constance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s334">
+              <orig><lb/>Plus d'animoſité, &amp; plus fait de deſpenſe</orig>
+              <reg>Plus d'animosité, et plus fait de dépense</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s335">
+              <orig><lb/>Que toute autre Cité, pour la religion,</orig>
+              <reg>Que toute autre Cité, pour la religion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s336">
+              <orig><lb/>Dieu a fauoriſé ta ſaincte affection,</orig>
+              <reg>Dieu a favorisé ta sainte affection,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s337">
+              <orig><lb/>Et a monſtré combien luy eſt choſe aggreable,</orig>
+              <reg>Et a montré combien lui est chose agréable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s338">
+              <orig><lb/>Dequoy touſiours as pris d'vne amour indoutable</orig>
+              <reg>De quoi toujours as pris d'une amour indoutable</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s339">
+              <orig><lb/>La querelle de Dieu, &amp; le party du Roy,</orig>
+              <reg>La querelle de Dieu, et le parti du Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s340">
+              <orig><lb/>Sans auoir iamais fait banqueroute de foy.</orig>
+              <reg>Sans avoir jamais fait banqueroute de foi.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s341">
+              <orig><lb/>Toy ſeule porteras ſur toute autre la gloire,</orig>
+              <reg>Toi seule porteras sur toute autre la gloire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s342">
+              <orig><lb/>La louange &amp; l'honneur de l'inſigne victoire,</orig>
+              <reg>La louange et l'honneur de l'insigne victoire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s343">
+              <orig><lb/>Que l'Eternel puiſſant, noſtre iuſte vengeur,</orig>
+              <reg>Que l'Éternel puissant, notre juste vengeur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s344">
+              <orig><lb/>A pris contre l'effort du rebelle moqueur.</orig>
+              <reg>A pris contre l'effort du rebelle moqueur.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s345">
+              <orig><lb/>Tu cognois maintenant que tu n'as point de perte</orig>
+              <reg>Tu connais maintenant que tu n'as point de perte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s346">
+              <orig><lb/>D'auoir eu pour tõ Roy touſiours la bourſe ouuer¬</orig>
+              <reg resp="#relecture-claude">D'avoir eu pour ton Roi toujours la bourse ouver</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s347">
+              <orig><lb/>Quelle allegreſſe en Dieu t'a priſe ces iours cy, (te.</orig>
+              <reg>Quelle allégresse en Dieu t'a prise ces jours ci, (te.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s348">
+              <orig><lb/>Quand tu as veu punir &amp; prendre ſans mercy</orig>
+              <reg>Quand tu as vu punir et prendre sans merci</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s349">
+              <orig><lb/>Ceux, que le temps paſſé, par arreſt de iuſtice</orig>
+              <reg>Ceux, que le temps passé, par arrêt de justice</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s350">
+              <orig><lb/>On bruloit au gibet, pour leur digne ſupplice?</orig>
+              <reg resp="#relecture-claude">On brûlait au gibet, pour leur digne supplice?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s351">
+              <orig><lb/>Quelle allegreſſe en Dieu, de voir morts eſtendus</orig>
+              <reg>Quelle allégresse en Dieu, de voir morts étendus</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s352">
+              <orig><lb/>Ceux, qui pour t'accabler, s'eſtoyẽt ſi fors rendus?</orig>
+              <reg resp="#relecture-claude">Ceux, qui pour t'accabler, s'étaient si forts rendus?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s353">
+              <orig><lb/>Quelle penſee en Dieu, de voir en la riuiere</orig>
+              <reg>Quelle pensée en Dieu, de voir en la rivière</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s354">
+              <orig><lb/>Ceux qui ne vouloyent point de noſtre cymetiere?</orig>
+              <reg resp="#relecture-claude">Ceux qui ne voulaient point de notre cimetière?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s355">
+              <orig><lb/>Ha! vous ſeriez ingrats, poiſſons, vous auriez tort</orig>
+              <reg>Ha! vous seriez ingrats, poissons, vous auriez tort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s356">
+              <orig><lb/>Si ne les receuiez, au moins apres la mort,</orig>
+              <reg>Si ne les receviez, au moins après la mort,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s357">
+              <orig><lb/>Puis que tant ils vous ont donné de courtoiſie,</orig>
+              <reg>Puisque tant ils vous ont donné de courtoisie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s358">
+              <orig><lb/>De ne vouloir iamais vous manger en leur vie.</orig>
+              <reg>De ne vouloir jamais vous manger en leur vie.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s359">
+              <orig><lb/>Tels œuures ſont effects de l'eternelle main,</orig>
+              <reg>Tels œuvres sont effets de l'éternelle main,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s360">
+              <orig><lb/>Et ſurpaſſent le port du iugement humain.</orig>
+              <reg>Et surpassent le port du jugement humain.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s361">
+              <orig><lb/>Nul ne peut toutesfois, s'il ſe ſent de prudence,</orig>
+              <reg>Nul ne peut toutefois, s'il se sent de prudence,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s362">
+              <orig><lb/>Nier qu'il ne falloit vſer d'autre puiſſance,</orig>
+              <reg>Nier qu'il ne fallait user d'autre puissance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s363">
+              <orig><lb/>Ny plus Chreſtienne auſsi: car ſeroit il ſaiſon</orig>
+              <reg>Ni plus Chrétienne aussi: car serait il saison</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B 3</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/14"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s364">
+              <orig><lb/>Que celuy qui verroit le feu en ſa maiſon</orig>
+              <reg>Que celui qui verrait le feu en sa maison</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s365">
+              <orig><lb/>Couruſt chercher cõſeil, pẽdant tout fuſt en cẽdre?</orig>
+              <reg resp="#relecture-claude">Courût chercher conseil, pendant tout fût en cendre?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s366">
+              <orig><lb/>Il ne faut point gouſter de quelle eau on doit pren</orig>
+              <reg resp="#relecture-claude">Il ne faut point goûter de quelle eau on doit pren</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s367">
+              <orig><lb/>Quand il eſt queſtiõ d'eſteindre prõptement (dre</orig>
+              <reg>Quand il est question d'éteindre promptement (dre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s368">
+              <orig><lb/>Vn feu, que l'on ne peut appaiſer autrement.</orig>
+              <reg>Un feu, que l'on ne peut apaiser autrement.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s369">
+              <orig><lb/>Puis que les ennemis de la Meſſe Chreſtienne</orig>
+              <reg>Puisque les ennemis de la Messe Chrétienne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s370">
+              <orig><lb/>Penſoyent nous dire veſpre à la Sicilienne,</orig>
+              <reg resp="#relecture-claude">Pensaient nous dire vêpre à la Sicilienne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s371">
+              <orig><lb/>C'a eſté iuſtement qu'ils ont deuant le iour,</orig>
+              <reg resp="#relecture-claude">Ç'a été justement qu'ils ont devant le jour,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s372">
+              <orig><lb/>Des matines ſenty vn ſemblable retour.</orig>
+              <reg>Des matines senti un semblable retour.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s373">
+              <orig><lb/>C'a eſté pour le bien, pour le repos publique,</orig>
+              <reg resp="#relecture-claude">Ç'a été pour le bien, pour le repos publique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s374">
+              <orig><lb/>Autrement ce ſeroit ia fait du Catholique,</orig>
+              <reg>Autrement ce serait jà fait du Catholique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s375">
+              <orig><lb/>Catholique, lequel honore tant ſon Roy,</orig>
+              <reg>Catholique, lequel honore tant son Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s376">
+              <orig><lb/>Qu'il n'a iamais voulu, pour quelque deſarroy,</orig>
+              <reg>Qu'il n'a jamais voulu, pour quelque désarroi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s377">
+              <orig><lb/>Ny tant fuſt opprimé, mettre la main aux armes</orig>
+              <reg>Ni tant fût opprimé, mettre la main aux armes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s378">
+              <orig><lb/>Sans ſon commandement, apres milles alarmes:</orig>
+              <reg>Sans son commandement, après mille alarmes:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s379">
+              <orig><lb/>Car voyant noſtre Roy, doux, humain, &amp; ſi bon,</orig>
+              <reg>Car voyant notre Roi, doux, humain, et si bon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s380">
+              <orig><lb/>Nous auons touſiours fait, en l'imitant, pardon,</orig>
+              <reg>Nous avons toujours fait, en l'imitant, pardon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s381">
+              <orig><lb/>Et n'auons pas plaiſir (comme on penſe) ny ioye,</orig>
+              <reg>Et n'avons pas plaisir (comme on pense) ni joie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s382">
+              <orig><lb/>De voir ces obſtinez eſtre à la mort en proye.</orig>
+              <reg>De voir ces obstinés être à la mort en proie.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s383">
+              <orig><lb/>Nous aimerions bien plus d'vn la conuerſion,</orig>
+              <reg>Nous aimerions bien plus d'un la conversion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s384">
+              <orig><lb/>Que la mort de cinq cens, voire d'vn million.</orig>
+              <reg>Que la mort de cinq cents, voire d'un million.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s385">
+              <orig><lb/>Mais toy ſeul, ô mon Dieu, toy ſeul as la puiſſance</orig>
+              <reg>Mais toi seul, ô mon Dieu, toi seul as la puissance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s386">
+              <orig><lb/>De leuer de leurs yeux ce bandeau d'ignorance.</orig>
+              <reg>De lever de leurs yeux ce bandeau d'ignorance.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s387">
+              <orig><lb/>Toy ſeul as, mon Seigneur, toy ſeul as le pouuoir</orig>
+              <reg>Toi seul as, mon Seigneur, toi seul as le pouvoir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s388">
+              <orig><lb/>D'inſpirer en leurs cœurs vn bon &amp; ſainct vouloir.</orig>
+              <reg>D'inspirer en leurs cœurs un bon et saint vouloir.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s389">
+              <orig><lb/>Pren pitié des enfans de tant de pauures femmes,</orig>
+              <reg>Prends pitié des enfants de tant de pauvres femmes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s390">
+              <orig><lb/>Qui n'ont ſymboliſé en leurs vices infames.</orig>
+              <reg>Qui n'ont symbolisé en leurs vices infâmes.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s391">
+              <orig><lb/>Conuertis l'abuſé: car tant ſoit inhumain,</orig>
+              <reg>Convertis l'abusé: car tant soit inhumain,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s392">
+              <orig><lb/>Si eſt il, ô mon Dieu, l'ouurage de ta main.</orig>
+              <reg>Si est il, ô mon Dieu, l'ouvrage de ta main.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s393">
+              <orig><lb/>Et voy nous proſternez deuant ta ſaincte face,</orig>
+              <reg>Et vois nous prosternés devant ta sainte face,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s394">
+              <orig><lb/>Accepte de nos cœurs l'humble action de grace,</orig>
+              <reg>Accepte de nos cœurs l'humble action de grâce,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Qui</fw>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/15"/>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s395">
+              <orig><lb/>Qui ne peut egaller la faueur de tes biens.</orig>
+              <reg>Qui ne peut égaler la faveur de tes biens.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s396">
+              <orig><lb/>Quelque peché qu'ayons, proteſtons mourir tiens,</orig>
+              <reg>Quelque péché qu'ayons, protestons mourir tiens,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s397">
+              <orig><lb/>Et de perpetuer l'heureuſe ſouuenance</orig>
+              <reg>Et de perpétuer l'heureuse souvenance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s398">
+              <orig><lb/>De ta ſaincte iuſtice en noſtre deliurance.</orig>
+              <reg>De ta sainte justice en notre délivrance.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s399">
+              <orig><lb/>Que dy ie deliurance? Tu nous l'as, ô Seigneur,</orig>
+              <reg>Que dis je délivrance? Tu nous l'as, ô Seigneur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s400">
+              <orig><lb/>Donnee, mais encor nous n'aurons pas ceſt heur</orig>
+              <reg>Donnée, mais encor nous n'aurons pas cet heur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s401">
+              <orig><lb/>D'en iouyr, iuſqu'à tant qu'on voye la iuſtice</orig>
+              <reg>D'en jouir, jusqu'à tant qu'on voie la justice</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s402">
+              <orig><lb/>Du rebelle obſtiné faire le ſacrifice,</orig>
+              <reg>Du rebelle obstiné faire le sacrifice,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s403">
+              <orig><lb/>Et lors qu'on donnera, non au ſang, &amp; faueurs,</orig>
+              <reg>Et lorsqu'on donnera, non au sang, et faveurs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s404">
+              <orig><lb/>Ains aux dignes vertus, les eſtats &amp; honneurs.</orig>
+              <reg>Ains aux dignes vertus, les états et honneurs.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s405">
+              <orig><lb/>Et tant que l'ignorant tiendra rang en l'Egliſe,</orig>
+              <reg>Et tant que l'ignorant tiendra rang en l'Église,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s406">
+              <orig><lb/>La France, ny la foy, ne ſeront en Franchiſe.</orig>
+              <reg>La France, ni la foi, ne seront en Franchise.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s407">
+              <orig><lb/>Pere donc ſouuerain, qui prens de nous le ſoin,</orig>
+              <reg>Père donc souverain, qui prends de nous le soin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s408">
+              <orig><lb/>Donne ce que tu ſais nous eſtre de beſoin,</orig>
+              <reg>Donne ce que tu sais nous être de besoin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s409">
+              <orig><lb/>Conſerue noſtre Roy en ſa volonté ſaincte,</orig>
+              <reg>Conserve notre Roi en sa volonté sainte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s410">
+              <orig><lb/>Que ſous luy nous voyons toute hereſie eſteinte.</orig>
+              <reg>Que sous lui nous voyons toute hérésie éteinte.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s411">
+              <orig><lb/>Conſerue noſtre Roy, &amp; tout le ſang Royal,</orig>
+              <reg>Conserve notre Roi, et tout le sang Royal,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s412">
+              <orig><lb/>Maintien luy bon conſeil, &amp; nous ſans aucun mal.</orig>
+              <reg resp="#relecture-claude">Maintiens lui bon conseil, et nous sans aucun mal.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s413">
+              <orig><lb/>Qu'admirant ſa grãdeur touſiours l'ennemy pẽſe,</orig>
+              <reg>Qu'admirant sa grandeur toujours l'ennemi pense,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s414">
+              <orig><lb/>IVSTICE ET PIETE, font dominer la France.</orig>
+              <reg>JUSTICE ET PIÉTÉ, font dominer la France.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s415">
+              <orig><lb/>IVSTICE ET PIETE y maintiennent la Loy,</orig>
+              <reg>JUSTICE ET PIÉTÉ y maintiennent la Loi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s416">
+              <orig><lb/>Pour n'y ſeruir qu'VN DIEV, VNE EGLISE,</orig>
+              <reg resp="#relecture-claude">Pour n'y servir qu'UN DIEU, UNE ÉGLISE,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s417">
+              <orig><lb/>ET VN ROY.</orig>
+              <reg>ET UN ROI.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/16" xml:id="vue16"/>
+        <head>
+          <seg xml:id="bsb10178209_p1-46_s418">
+            <orig><lb/>PYRAMIDE RENVERSEE,<lb/>Sur la mort de Gaſpar de Colligny,<lb/>iadis Admiral de France.</orig>
+            <reg resp="#relecture-claude">PYRAMIDE RENVERSÉE, Sur la mort de Gaspard de Coligny, jadis Amiral de France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s419">
+              <orig><lb/>Quel nouueau chãgemẽt? Quelle metamorphoſe?</orig>
+              <reg>Quel nouveau changement? Quelle métamorphose?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s420">
+              <orig><lb/>Sur le lict d'vn gibet, à maufauçon repoſe,</orig>
+              <reg resp="#relecture-claude">Sur le lit d'un gibet, à montfaucon repose,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s421">
+              <orig><lb/>Ce grand Achitophel, Plutonique Admiral</orig>
+              <reg>Ce grand Achitophel, Plutonique Amiral</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s422">
+              <orig><lb/>Inſidieux Vliſſe, &amp; perfide Hannibal,</orig>
+              <reg resp="#relecture-claude">Insidieux Ulysse, et perfide Hannibal,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s423">
+              <orig><lb/>Le Catilin ſeditieux, de France,</orig>
+              <reg>Le Catilin séditieux, de France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s424">
+              <orig><lb/>Dont Dieu a pris exemplaire vengeance,</orig>
+              <reg>Dont Dieu a pris exemplaire vengeance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s425">
+              <orig><lb/>Quãd il pẽſoit toucher du doig, les cieux</orig>
+              <reg resp="#relecture-claude">Quand il pensait toucher du doigt, les cieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s426">
+              <orig><lb/>Et s'eſiouir du comble de ſon mieux,</orig>
+              <reg resp="#relecture-claude">Et s'éjouir du comble de son mieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s427">
+              <orig><lb/>S'eſt par iuſtice Diuine,</orig>
+              <reg>S'est par justice Divine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s428">
+              <orig><lb/>Enſeuely en la ruyne</orig>
+              <reg>Enseveli en la ruine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s429">
+              <orig><lb/>De ſon ſiniſtre meſchef:</orig>
+              <reg>De son sinistre méchef:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s430">
+              <orig><lb/>Et a eſté ſon corps ſans chef,</orig>
+              <reg>Et a été son corps sans chef,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s431">
+              <orig><lb/>Trainé, ſelon ſon merite,</orig>
+              <reg>Traîné, selon son mérite,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s432">
+              <orig><lb/>Car ia la figure quite,</orig>
+              <reg resp="#relecture-claude">Car jà la figure quitte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s433">
+              <orig><lb/>Et cede à la verité.</orig>
+              <reg>Et cède à la vérité.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s434">
+              <orig><lb/>Luy, qui a inquieté,</orig>
+              <reg>Lui, qui a inquiété,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s435">
+              <orig><lb/>Le ciel, terre, &amp; l'onde,</orig>
+              <reg>Le ciel, terre, et l'onde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s436">
+              <orig><lb/>Ne pouuoit, au mõde,</orig>
+              <reg>Ne pouvait, au monde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s437">
+              <orig><lb/>Trouuer vn tombeau,</orig>
+              <reg>Trouver un tombeau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s438">
+              <orig><lb/>Qu'au corps dũ corbeau.</orig>
+              <reg resp="#relecture-claude">Qu'au corps d'un corbeau.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s439">
+              <orig><lb/>Et ſi ie doubte,</orig>
+              <reg>Et si je doute,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s440">
+              <orig><lb/>Qu'il ſe degoute,</orig>
+              <reg resp="#relecture-claude">Qu'il se dégoûte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s441">
+              <orig><lb/>S'entãt l'umeur,</orig>
+              <reg resp="#relecture-claude">Sentant l'humeur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s442">
+              <orig><lb/>De la fureur,</orig>
+              <reg>De la fureur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s443">
+              <orig><lb/>Qui ce cele,</orig>
+              <reg resp="#relecture-claude">Qui se cèle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s444">
+              <orig><lb/>En la moële</orig>
+              <reg resp="#relecture-claude">En la moelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s445">
+              <orig><lb/>De ſes os,</orig>
+              <reg>De ses os,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bsb10178209_p1-46_s446">
+              <orig><lb/>Sãs repos.</orig>
+              <reg>Sans repos.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/17" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/18" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/19" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/20" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/21" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/22" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/23" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/24" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/25" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/26" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/27" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/28" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00029/full/full/0/default.jpg" n="29" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/29" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00030/full/full/0/default.jpg" n="30" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/30" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00031/full/full/0/default.jpg" n="31" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/31" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00032/full/full/0/default.jpg" n="32" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/32" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00033/full/full/0/default.jpg" n="33" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/33"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00034/full/full/0/default.jpg" n="34" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/34" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00035/full/full/0/default.jpg" n="35" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/35"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00036/full/full/0/default.jpg" n="36" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/36" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00037/full/full/0/default.jpg" n="37" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/37"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00038/full/full/0/default.jpg" n="38" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/38" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00039/full/full/0/default.jpg" n="39" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/39"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00040/full/full/0/default.jpg" n="40" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/40" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00041/full/full/0/default.jpg" n="41" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/41"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00042/full/full/0/default.jpg" n="42" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/42" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00043/full/full/0/default.jpg" n="43" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/43" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00044/full/full/0/default.jpg" n="44" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/44" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00045/full/full/0/default.jpg" n="45" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/45" type="duplicate" sameAs="#vue16"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178209_00046/full/full/0/default.jpg" n="46" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178209/canvas/46" type="duplicate" sameAs="#vue16"/>
+      </div>
+    </body>
+  </text>
+</TEI>

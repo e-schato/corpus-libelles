@@ -1,0 +1,1503 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Coppie de la response faicte par un politique de ceste ville de Paris aux precedens memoires secrets qu'un sien amy luy avoit envoyes de Blois.</title>
+        <author>
+          <persName>N. L. D. I</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="64">64 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-45172</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>N. L. D. I</persName>
+          </author>
+          <title>Coppie de la response faicte par un politique de ceste ville de Paris aux precedens memoires secrets qu'un sien amy luy avoit envoyes de Blois.</title>
+          <publisher>Chez Iacques Gregoire imprimeur, M.D. LXXXIX.</publisher>
+          <date when="1589">1589</date>
+          <extent>57, [7] p. ;8⁰.</extent>
+          <idno type="USTC">45172</idno>
+          <idno type="OCLC">43237956</idno>
+          <ref target="https://www.ustc.ac.uk/editions/45172">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1569v no.18</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">coppiedelarespon00greg</idno>
+                <idno type="ARK">ark:/13960/t9f532s66</idno>
+                <ref target="https://archive.org/details/coppiedelarespon00greg">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/coppiedelarespon00greg/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="medium">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb36285963s">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+          <bibl>Hauser, Les sources de l'histoire de France, pt. II, v. 4, p. 126-127, no. 2857</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PQuoted">
+            <catDesc>longue citation détachée du texte : <gi>quote</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-22">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-22">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-22">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-45172</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$0/canvas"/>
+        <note type="handwritten"><lb/>8</note>
+        <note type="handwritten"><lb/>no. 18</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="coppiedelarespon00greg_s1">
+              <orig><lb/>COPPIE DE LA</orig>
+              <reg>COPIE DE LA</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s2">
+              <orig><lb/>RESPONCE FAITE PAR</orig>
+              <reg>RÉPONSE FAITE PAR</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s3">
+              <orig><lb/>VN POLYTIQVE DE CESTE</orig>
+              <reg>UN POLITIQUE DE CETTE</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s4">
+              <orig><lb/>Ville de Paris, aux precedens Me¬<lb/>moires ſecrets, qu'vn ſien Amy luy</orig>
+              <reg>Ville de Paris, aux précédents Mémoires secrets, qu'un sien Ami lui</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s5">
+              <orig><lb/>auoit enuoyés de Bloys, en forme</orig>
+              <reg>avait envoyés de Blois, en forme</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s6">
+              <orig><lb/>de Miſsiue.</orig>
+              <reg>de Missive.</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s7">
+              <orig><lb/>Chez Iacques Gregoire Imprimeur.</orig>
+              <reg>Chez Jacques Grégoire Imprimeur.</reg>
+            </seg>
+            <seg xml:id="coppiedelarespon00greg_s8">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>H. 2857</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$2/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s9">
+            <orig><lb/>COPPIE DE LA RESPON¬<lb/>ce faicte par vn Polytique de ceſte ville<lb/>de Paris, aux precedens Memoires ſe¬<lb/>crets, qu'vn ſien Amy luy auoit enuoyés<lb/>de Bloys, en forme de Mißiue.</orig>
+            <reg>COPIE DE LA RÉPONse faite par un Politique de cette ville de Paris, aux précédents Mémoires secrets, qu'un sien Ami lui avait envoyés de Blois, en forme de Missive.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s10"><orig><lb/><hi rend="drop-capital">M</hi>ONSIEVR, ie me propo¬<lb/>ſois qu'apres que i'aurois<lb/>aſſeuré quelques deniers &amp;<lb/>vaiſſelle d'argent que i'ay<lb/>en ma maiſõ, ie me mettrois au hazard<lb/>comme les autres de me deſguiſer en<lb/>quelque ſorte,</orig><reg>MONSIEUR, je me proposais qu'après que j'aurais assuré quelques deniers et vaisselle d'argent que j'ai en ma maison, je me mettrais au hasard comme les autres de me déguiser en quelque sorte,</reg></seg> <seg xml:id="coppiedelarespon00greg_s11"><orig>ou en Cordelier ou en<lb/>Muſnier, ou autrement, pour ſortir de<lb/>ceſte ville de Paris, &amp; m'affranchir de<lb/>la perpetuelle apprehenſion que i'ay,<lb/>&amp; de la Baſtille &amp; du Louure (car l'vn &amp;<lb/>l'autre ſeruent auiourd'huy de meſme<lb/>terreur.) Mais puis qu'ainſi eſt que ie<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$3/canvas"/><milestone unit="page" n="4"/><lb/>vois par tout,</orig><reg>ou en Cordelier ou en Meunier, ou autrement, pour sortir de cette ville de Paris, et m'affranchir de la perpétuelle appréhension que j'ai, et de la Bastille et du Louvre (car l'un et l'autre servent aujourd'hui de même terreur.) Mais puisqu'ainsi est que je vois partout,</reg></seg> <seg xml:id="coppiedelarespon00greg_s12"><orig>nos affaires ſi deſeſperez,<lb/>qu'ils ſemblent nous menaſſer d'vne<lb/>prochaine deſconfiture &amp; ruine, ie ſuis<lb/>contraint de me reſoudre de demeurer<lb/>en ceſte ville: car ie n'eſtime plus que le<lb/>ſejour d'ailleurs me puiſſe eſtre plus aſ¬<lb/>ſeuré que ceſtuy-cy.</orig><reg>nos affaires si désespérés, qu'ils semblent nous menacer d'une prochaine déconfiture et ruine, je suis contraint de me résoudre de demeurer en cette ville: car je n'estime plus que le séjour d'ailleurs me puisse être plus assuré que cestui-ci.</reg></seg> <seg xml:id="coppiedelarespon00greg_s13"><orig>Toutesfois quand<lb/>ie me repreſẽte tãt de captures, &amp; d'em¬<lb/>priſonnemẽs qui ſe font encor iournel¬<lb/>lemẽt en ceſte ville, Ie ne puis que ie ne<lb/>deſire la clef, &amp; la liberté des champs.</orig><reg resp="#relecture-claude">Toutefois quand je me représente tant de captures, et d'emprisonnements qui se font encor journellement en cette ville, Je ne puis que je ne désire la clef, et la liberté des champs.</reg></seg><seg xml:id="coppiedelarespon00greg_s14"><orig><lb/>Quand ie conſidere le paſſé, ie me dis<lb/>à moymeſme, Belle eſcappade.</orig><reg>Quand je considère le passé, je me dis à moi-même, Belle escapade.</reg></seg> <seg xml:id="coppiedelarespon00greg_s15"><orig>Ie ne dou¬<lb/>te pas auſsi que vous ne vous eſmerueil¬<lb/>lies aſſez comment ie l'ay eſchappé ſi<lb/>belle iuſques icy, puis que maintenant<lb/>dedans Paris les empriſonnemens ne<lb/>ſont quaſi plus que les paſſetemps &amp;<lb/>esbatemens ordinaires des Pariſiens.</orig><reg>Je ne doute pas aussi que vous ne vous émerveilliez assez comment je l'ai échappé si belle jusques ici, puisque maintenant dedans Paris les emprisonnements ne sont quasi plus que les passe-temps et ébattements ordinaires des Parisiens.</reg></seg><seg xml:id="coppiedelarespon00greg_s16"><orig><lb/>Mais ſçauez vous le braue moyen dont<lb/>ie me ſuis ſeruy pour me cõſeruer, &amp; le¬<lb/>quel ie pratique encor tous les iours.</orig><reg>Mais savez vous le brave moyen dont je me suis servi pour me conserver, et lequel je pratique encor tous les jours.</reg></seg><seg xml:id="coppiedelarespon00greg_s17"><orig><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$4/canvas"/><milestone unit="page" n="5"/><lb/>C'eſt que ſi toſt que nous ſõmes deux<lb/>ou trois enſemble, i'entame le propos<lb/>de la mort de Monſieur de Guiſe.</orig><reg>C'est que sitôt que nous sommes deux ou trois ensemble, j'entame le propos de la mort de Monsieur de Guise.</reg></seg> <seg xml:id="coppiedelarespon00greg_s18"><orig>Ie re¬<lb/>cite la liſte de ſes beaux faicts, Ie les lou¬<lb/>ange iuſques au Ciel, Puis, ie cõmẽce le<lb/>premier à bouche ouuerte de meſdire<lb/>du Roy, De deteſter ſes actions, D'exe¬<lb/>crer ſa vie.</orig><reg>Je récite la liste de ses beaux faits, Je les louange jusques au Ciel, Puis, je commence le premier à bouche ouverte de médire du Roi, De détester ses actions, D'exécrer sa vie.</reg></seg> <seg xml:id="coppiedelarespon00greg_s19"><orig>Et de repreſenter l'acte der¬<lb/>nier de Bloys, inhumain, cruel &amp; barba¬<lb/>re:</orig><reg>Et de représenter l'acte dernier de Blois, inhumain, cruel et barbare:</reg></seg> <seg xml:id="coppiedelarespon00greg_s20"><orig>Accompagnãt le tout de la plus tri¬<lb/>ſte &amp; funeſte contenance q̃ ie puis fein¬<lb/>dre, Et y entrelaſſant quelques iuremẽs<lb/>pour mieux cõtrefaire le paſsionné.</orig><reg resp="#relecture-claude">Accompagnant le tout de la plus triste et funeste contenance que je puis feindre, Et y entrelaçant quelques jurements pour mieux contrefaire le passionné.</reg></seg> <seg xml:id="coppiedelarespon00greg_s21"><orig>A¬<lb/>pres celà, ie ſuis reputé le plus hõme de<lb/>bien du mõde, Bon Catholique, Biẽ af¬<lb/>fectiõné, Biẽ zelé.</orig><reg>Après cela, je suis réputé le plus homme de bien du monde, Bon Catholique, Bien affectionné, Bien zélé.</reg></seg> <seg xml:id="coppiedelarespon00greg_s22"><orig>Et ainſi tous les ſoirs<lb/>i'inuente à par-moy quelque nouuelle<lb/>inuectiue pour l'expoſer le lendemain<lb/>en la meilleure compagnee que ie me<lb/>trouue.</orig><reg>Et ainsi tous les soirs j'invente à part moi quelque nouvelle invective pour l'exposer le lendemain en la meilleure compagnie que je me trouve.</reg></seg> <seg xml:id="coppiedelarespon00greg_s23"><orig>Or, Ce n'eſt pas pourtant à dire<lb/>que mon cœur aduoüe ce que mes le¬<lb/>ures proferent, non, non: tant s'en faut,<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$5/canvas"/><milestone unit="page" n="6"/><lb/>vous me cognoiſſez biẽ.</orig><reg>Or, Ce n'est pas pourtant à dire que mon cœur avoue ce que mes lèvres profèrent, non, non: tant s'en faut, vous me connaissez bien.</reg></seg> <seg xml:id="coppiedelarespon00greg_s24"><orig>Mais ce que i'en<lb/>fais ce n'eſt à autre but (comme vous le<lb/>pouuez croire) que pour fauuer ma vie,<lb/>à tout le moins pour me ſauuer d'vne<lb/>priſon, &amp; en conſequence d'icelle,</orig><reg>Mais ce que j'en fais ce n'est à autre but (comme vous le pouvez croire) que pour sauver ma vie, à tout le moins pour me sauver d'une prison, et en conséquence d'icelle,</reg></seg> <seg xml:id="coppiedelarespon00greg_s25"><orig>de la<lb/>perte de mes biens, &amp; poſsible du ſac de<lb/>ma maiſon, qu'autremẽt ie ne pourrois<lb/>pas euiter, &amp; en cela ie ne penſe nulle¬<lb/>ment lezer ny offẽcer l'integrité de ma<lb/>conſciẽce,</orig><reg>de la perte de mes biens, et possible du sac de ma maison, qu'autrement je ne pourrais pas éviter, et en cela je ne pense nullement léser ni offenser l'intégrité de ma conscience,</reg></seg> <seg xml:id="coppiedelarespon00greg_s26"><orig>ſoit que vous conſideriez les<lb/>Loix ou naturelles ou Ciuiles.</orig><reg>soit que vous considériez les Lois ou naturelles ou Civiles.</reg></seg> <seg xml:id="coppiedelarespon00greg_s27"><orig>Premie¬<lb/>rement la nature en nous eſleuant, elle<lb/>cree quant &amp; quant en nous, &amp; vne en¬<lb/>uie, &amp; vne liberté perpetuelle de nous<lb/>conſeruer en noſtre indiuidu.</orig><reg>Premièrement la nature en nous élevant, elle crée quant et quant en nous, et une envie, et une liberté perpétuelle de nous conserver en notre individu.</reg></seg> <seg xml:id="coppiedelarespon00greg_s28"><orig>Les Le¬<lb/>giſlateurs auſsi gardent pour reigle in¬<lb/>dubitable, Que par quelque moyẽ que<lb/>ce ſoit (ſans en excepter vn ſeul) Il eſt<lb/>loiſible à vn chacun de ſauuer &amp; redi¬<lb/>mer ſon ſang.</orig><reg>Les Législateurs aussi gardent pour règle indubitable, Que par quelque moyen que ce soit (sans en excepter un seul) Il est loisible à un chacun de sauver et rédimer son sang.</reg></seg> <seg xml:id="coppiedelarespon00greg_s29"><orig>Mais poſsible vous me di¬<lb/>res que tous ceux qui entrẽt en priſon,<lb/>ny perdent pas ny leur ſang ny leur vie.</orig><reg>Mais possible vous me direz que tous ceux qui entrent en prison, n'y perdent pas ni leur sang ni leur vie.</reg></seg><seg xml:id="coppiedelarespon00greg_s30"><orig><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$6/canvas"/><milestone unit="page" n="7"/><lb/>Et partant que cecy ſeroit bon à dire, ſi<lb/>en lieu des captures qu'on a faites à Pa¬<lb/>ris, on y euſt fait quelque tuerie ou maſ¬<lb/>ſacre, ce qu'õ n'a pas fait.</orig><reg>Et partant que ceci serait bon à dire, si en lieu des captures qu'on a faites à Paris, on y eût fait quelque tuerie ou massacre, ce qu'on n'a pas fait.</reg></seg> <seg xml:id="coppiedelarespon00greg_s31"><orig>A quoy ie vous<lb/>reſpondray d'vn ſeul mot, que pour mõ<lb/>eſgard ie ne fais pas grande difference<lb/>entre la ſeparatiõ de l'ame &amp; du corps,<lb/>&amp; la ſeparation du corps &amp; des biẽs: car<lb/>celuy qui vit,</orig><reg>À quoi je vous répondrai d'un seul mot, que pour mon égard je ne fais pas grande différence entre la séparation de l'âme et du corps, et la séparation du corps et des biens: car celui qui vit,</reg></seg> <seg xml:id="coppiedelarespon00greg_s32"><orig>ſans iceux meurt toute ſa<lb/>vie mil fois le iour, &amp; les autres ne meu¬<lb/>rent qu'vne fois ſeulement en leur vie.</orig><reg>sans iceux meurt toute sa vie mille fois le jour, et les autres ne meurent qu'une fois seulement en leur vie.</reg></seg><seg xml:id="coppiedelarespon00greg_s33"><orig><lb/>Mais, ie ne delaiſſe pas au plus profond<lb/>de mon cœur, de me deſmentir de tout<lb/>ce que i'ay dit, &amp; de maudire le ſort,<lb/>&amp; deteſter la fortune qui nous mal¬<lb/>traicte ſi impitoyablement, &amp; reſ¬<lb/>pand noz mal-heurs ſi largement par<lb/>tout.</orig><reg>Mais, je ne délaisse pas au plus profond de mon cœur, de me démentir de tout ce que j'ai dit, et de maudire le sort, et détester la fortune qui nous maltraite si impitoyablement, et répand nos malheurs si largement partout.</reg></seg> <seg xml:id="coppiedelarespon00greg_s34"><orig>Car ſi vous auez eü aſſez de ſuiect<lb/>pour faire vn cayer des mauuaiſes nou¬<lb/>uelles de par delà, croyez que quand il<lb/>faudra faire vn iuſte volume de celles<lb/>de pardeça, qu'on y trouuerra ſuffiſan¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$7/canvas"/><milestone unit="page" n="8"/><lb/>te matiere.</orig><reg>Car si vous avez eu assez de sujet pour faire un cahier des mauvaises nouvelles de par delà, croyez que quand il faudra faire un juste volume de celles de par-deçà, qu'on y trouvera suffisante matière.</reg></seg> <seg xml:id="coppiedelarespon00greg_s35"><orig>Que ſi ce n'eſtoit lé deuoir<lb/>qui m'oblige, puis que vous auez com¬<lb/>mencé, &amp; le ſeruice que ie vous dois qui<lb/>me contrainct de vous eſcrire le pauure<lb/>ſucces celles de par deça,</orig><reg>Que si ce n'était le devoir qui m'oblige, puisque vous avez commencé, et le service que je vous dois qui me contraint de vous écrire le pauvre succès celles de par deçà,</reg></seg> <seg xml:id="coppiedelarespon00greg_s36"><orig>ſoyez ſeur que<lb/>ie ne m'embarquerois pas à vous en fai¬<lb/>re vn triſte &amp; mal-agreable diſcours:<lb/>car il me ſemble que la ſouuenance des<lb/>maux, &amp; la recordation des malheurs<lb/>ſe ſont les vrayes abſtractions de noz<lb/>iours,</orig><reg>soyez sûr que je ne m'embarquerais pas à vous en faire un triste et mal-agréable discours: car il me semble que la souvenance des maux, et la recordation des malheurs ce sont les vraies abstractions de nos jours,</reg></seg> <seg xml:id="coppiedelarespon00greg_s37"><orig>&amp; racourciſſemẽts de noſtre vie.</orig><reg>et raccourcissements de notre vie.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s38"><orig><lb/>Mais afin que ie me reuanche d'vne<lb/>partie de la peine que vous auez prinſe,<lb/>m'eſcriuant ſi amplemẽt de toutes nou¬<lb/>uelles: &amp; de la bõne affliction que vous<lb/>y auez apportee,</orig><reg>Mais afin que je me revanche d'une partie de la peine que vous avez prise, m'écrivant si amplement de toutes nouvelles: et de la bonne affliction que vous y avez apportée,</reg></seg> <seg xml:id="coppiedelarespon00greg_s39"><orig>i'emploiray le temps<lb/>que ce porteur me voudra permettre,<lb/>au recit de ce qui me ſemblera le plus<lb/>important &amp; neceſſaire pour vous ſer¬<lb/>uir comme d'aduis en la reſolution que<lb/>vous deſirez de prendre en voz affaires,</orig><reg>j'emploierai le temps que ce porteur me voudra permettre, au récit de ce qui me semblera le plus important et nécessaire pour vous servir comme d'avis en la résolution que vous désirez de prendre en vos affaires,</reg></seg><seg xml:id="coppiedelarespon00greg_s40"><orig><lb/>&amp; pour l'aduenir.<fw type="quiremarks"><lb/>Ie</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$8/canvas"/><milestone unit="page" n="9"/></orig><reg>et pour l'avenir.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s41">
+            <orig><lb/>I.</orig>
+            <reg>I.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s42">
+            <orig><lb/><hi rend="drop-capital">I</hi>E m'aduiſe en premier lieu de vous<lb/>aduertir pour fondement de ce diſ¬<lb/>cours, qu'il faut que vous croyez de<lb/>deux choſes l'vne, ou que le Roy eſt tres<lb/>mal aduerty de ce qui ſe trame (ce qui<lb/>eſt peu croyable ) ou qu'induſtrieuſe¬<lb/>ment il cele ce qu'il en ſçait pour tenir<lb/>touſiours en halaine ceux qu'il a autour<lb/>de luy (comme vous le preſumies deſia<lb/>ſagement par voz dernieres.) Vous le<lb/>cognoiſtrez euidemmẽt s'il vous plaiſt<lb/>de conferer ce que le Roy vous promet,</orig>
+            <reg>JE m'avise en premier lieu de vous avertir pour fondement de ce discours, qu'il faut que vous croyez de deux choses l'une, ou que le Roi est très mal averti de ce qui se trame (ce qui est peu croyable ) ou qu'industrieusement il cèle ce qu'il en sait pour tenir toujours en haleine ceux qu'il a autour de lui (comme vous le présumiez déjà sagement par vos dernières.) Vous le connaîtrez évidemment s'il vous plaît de conférer ce que le Roi vous promet,</reg>
+          </seg>
+          <seg xml:id="coppiedelarespon00greg_s43">
+            <orig><lb/>tant de l'impuiſſance de Monſieur du<lb/>Maine, que du peu de courage, Du peu<lb/>d'effect, &amp; de l'auarice de Meſsieurs de<lb/>Paris, auec le diſcours veritable que ie<lb/>vous en feray preſentement: par lequel<lb/>vous verrez que leurs effects ſont bien<lb/>autres qu'il ne les a predit.</orig>
+            <reg>tant de l'impuissance de Monsieur du Maine, que du peu de courage, Du peu d'effet, et de l'avarice de Messieurs de Paris, avec le discours véritable que je vous en ferai présentement: par lequel vous verrez que leurs effets sont bien autres qu'il ne les a prédit.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s44">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s45"><orig><lb/>Premierement direz vous que les Pa¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$9/canvas"/><milestone unit="page" n="10"/><lb/>riſiens ont peu de courage &amp; de reſolu¬<lb/>tion, puis que tout le monde depuis le<lb/>plus grand, iuſques au plus petit (capa¬<lb/>ble de la fatigue) ſe diſpoſe à la guerre,</orig><reg>Premièrement direz vous que les Parisiens ont peu de courage et de résolution, puisque tout le monde depuis le plus grand, jusques au plus petit (capable de la fatigue) se dispose à la guerre,</reg></seg><seg xml:id="coppiedelarespon00greg_s46"><orig><lb/>&amp; à remuer les mains auec vne telle al¬<lb/>legreſſe, que le Bourgeois neglige ſa fa¬<lb/>mille, &amp; le marchant quitte ſon trafic,<lb/>pour faire nombre en ceſte guerre,</orig><reg>et à remuer les mains avec une telle allégresse, que le Bourgeois néglige sa famille, et le marchand quitte son trafic, pour faire nombre en cette guerre,</reg></seg> <seg xml:id="coppiedelarespon00greg_s47"><orig>En¬<lb/>tre autres, ſept ou huict Marchans de la<lb/>ruë S. Denis, aucuns aagez de cinquãte<lb/>ans, les autres de cinquãte-cinq &amp; plus,<lb/>ſe ſont eſquippez de trois &amp; quatre bõs<lb/>cheuaux,</orig><reg>Entre autres, sept ou huit Marchands de la rue S. Denis, aucuns âgés de cinquante ans, les autres de cinquante-cinq et plus, se sont équipés de trois et quatre bons chevaux,</reg></seg> <seg xml:id="coppiedelarespon00greg_s48"><orig>&amp; ſont partis auec les autres, la<lb/>Lance au poing, pour aller au ſecours<lb/>d'Orleans, ou en tel autre endroict que<lb/>on les voudra employer.</orig><reg>et sont partis avec les autres, la Lance au poing, pour aller au secours d'Orléans, ou en tel autre endroit que on les voudra employer.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s49">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s50">
+            <orig><lb/>D'ailleurs, ou trouuerez vous ce peu<lb/>d'effect, puis que deſia neuf ou dix cor¬<lb/>nettes de genſ-d'armes, &amp; vingt-cinq<lb/>ou trente enſeignes de gens de pied,<lb/>auec quelques compagnies d'arquebu¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$10/canvas"/><milestone unit="page" n="11"/><lb/>ziers à cheual ſont ſorties de Paris il y a<lb/>long temps.</orig>
+            <reg>D'ailleurs, où trouverez vous ce peu d'effet, puisque déjà neuf ou dix cornettes de gens d'armes, et vingt-cinq ou trente enseignes de gens de pied, avec quelques compagnies d'arquebusiers à cheval sont sorties de Paris il y a longtemps.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s51">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s52"><orig><lb/>Où pourrez-vous auſsi remarquer<lb/>l'auarice, puis qu'en la queſte &amp; cueil¬<lb/>lette qui ſe fit incontinẽt apres Noel, Il<lb/>ſe trouua des Bourgeois qui donnerẽt<lb/>volontairement cinq &amp; ſix cens eſcuz:<lb/>les vns plꝰ, les autres moins.</orig><reg>Où pourrez-vous aussi remarquer l'avarice, puisqu'en la quête et cueillette qui se fit incontinent après Noël, Il se trouva des Bourgeois qui donnèrent volontairement cinq et six cents écus: les uns plus, les autres moins.</reg></seg> <seg xml:id="coppiedelarespon00greg_s53"><orig>Les pauures<lb/>artiſans &amp; gens de meſtier, donnerent<lb/>deux &amp; trois eſcuz (outre la taxe à la¬<lb/>quelle ils ſe cottizerẽt encore eux meſ¬<lb/>mes, par chacũ moys.) En fin perſõne ne<lb/>fut refuſant de cõtribuer quelque cho¬<lb/>ſe, ſelon que ſes facultez le pouuoit<lb/>porter:</orig><reg>Les pauvres artisans et gens de métier, donnèrent deux et trois écus (outre la taxe à laquelle ils se cotisèrent encore eux-mêmes, par chacun mois.) Enfin personne ne fut refusant de contribuer quelque chose, selon que ses facultés le pouvait porter:</reg></seg> <seg xml:id="coppiedelarespon00greg_s54"><orig>La notable ſomme de deniers<lb/>qu'on feit de ladicte cueillette, teſmoi¬<lb/>gna aſſez l'amplitude de leurs bourſes<lb/>&amp; l'abondance de leur aſſection.</orig><reg>La notable somme de deniers qu'on fit de ladite cueillette, témoigna assez l'amplitude de leurs bourses et l'abondance de leur affection.</reg></seg> <seg xml:id="coppiedelarespon00greg_s55"><orig>Mais<lb/>comment ſe feroient-ils faict tirer l'o¬<lb/>reille, ny pour la cueillette, ny pour la<lb/>taxe par chacun moys: qu'au contraire<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$11/canvas"/><milestone unit="page" n="12"/><lb/>ils s'offrirent encor depuis, à contri¬<lb/>buer de nouueau, afin que leurs affai¬<lb/>res ne receuſſent aucun retardement<lb/>par faute d'argent &amp; de ſolde pour le<lb/>ſoldat.</orig><reg>Mais comment se feraient-ils fait tirer l'oreille, ni pour la cueillette, ni pour la taxe par chacun mois: qu'au contraire ils s'offrirent encor depuis, à contribuer de nouveau, afin que leurs affaires ne reçussent aucun retardement par faute d'argent et de solde pour le soldat.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s56">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s57"><orig><lb/>Quant à ce que le Roy aſſeure de Mõ¬<lb/>ſieur du Maine qu'il ſe contentera de ſe<lb/>maintenir en ſon gouuernement:</orig><reg>Quant à ce que le Roi assure de Monsieur du Maine qu'il se contentera de se maintenir en son gouvernement:</reg></seg> <seg xml:id="coppiedelarespon00greg_s58"><orig>Ie<lb/>crains &amp; ſçay bien que les effects de ſes<lb/>actions nous feront bien toſt tenir vn<lb/>autre langage.</orig><reg>Je crains et sais bien que les effets de ses actions nous feront bientôt tenir un autre langage.</reg></seg> <seg xml:id="coppiedelarespon00greg_s59"><orig>Mais tant s'en faut qu'il<lb/>ait iamais eü la conceptiõ ſi baſſe:</orig><reg>Mais tant s'en faut qu'il ait jamais eu la conception si basse:</reg></seg> <seg xml:id="coppiedelarespon00greg_s60"><orig>Que<lb/>quatre heures apres qu'il euſt receu la<lb/>nouuelle de la mort de Monſieur de<lb/>Guyſe ſon frere (qui fut le lendemain de<lb/>Noel, en ſortant de S. Iean de Lyon) il<lb/>monta à cheual,</orig><reg>Que quatre heures après qu'il eût reçu la nouvelle de la mort de Monsieur de Guise son frère (qui fut le lendemain de Noël, en sortant de S. Jean de Lyon) il monta à cheval,</reg></seg> <seg xml:id="coppiedelarespon00greg_s61"><orig>&amp; proteſta hautement<lb/>&amp; publiquement en la grande place de<lb/>Lyon, Que tãt que Dieu luy preſteroit<lb/>force pour eſtaindre l'eſpee qu'il tenoit<lb/>nuë au poing,</orig><reg>et protesta hautement et publiquement en la grande place de Lyon, Que tant que Dieu lui prêterait force pour éteindre l'épée qu'il tenait nue au poing,</reg></seg> <seg xml:id="coppiedelarespon00greg_s62"><orig>qu'il chercheroit par toꝰ<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$12/canvas"/><milestone unit="page" n="13"/><lb/>moyẽs la vengeãce de deffũct ſon frere:</orig><reg>qu'il chercherait par tous moyens la vengeance de défunt son frère:</reg></seg><seg xml:id="coppiedelarespon00greg_s63"><orig><lb/>Et finiſſant ces mots, il cõiura toꝰ les ca¬<lb/>tholiques par le ſang de ſon frere, reſpã¬<lb/>du pour la querelle de Dieu &amp; la leur,<lb/>de luy preſter main-forte &amp; ſecours en<lb/>vne ſi iuſte occaſion.</orig><reg>Et finissant ces mots, il conjura tous les catholiques par le sang de son frère, répandu pour la querelle de Dieu et la leur, de lui prêter main-forte et secours en une si juste occasion.</reg></seg> <seg xml:id="coppiedelarespon00greg_s64"><orig>Voila dõques deſ¬<lb/>ia ſon intention deſcouuerte, au cõtrai¬<lb/>re de l'aſſeurance que le Roy vous veut<lb/>donner de luy.</orig><reg>Voilà donc déjà son intention découverte, au contraire de l'assurance que le Roi vous veut donner de lui.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s65">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s66"><orig><lb/>Mais voyons ſi ceſte reſolution a eſté<lb/>ſuiuie de quelques effects.</orig><reg>Mais voyons si cette résolution a été suivie de quelques effets.</reg></seg> <seg xml:id="coppiedelarespon00greg_s67"><orig>La verité eſt<lb/>que ſortant de Lyon, il n'eſtoit que luy<lb/>dixhuict ou vingtieſme: car peu de gẽs,<lb/>de ſes Gentilshommes meſmes, eſtoiẽt<lb/>aduertis de ſon partement ſi ſoudain,</orig><reg>La vérité est que sortant de Lyon, il n'était que lui dix-huit ou vingtième: car peu de gens, de ses Gentilshommes mêmes, étaient avertis de son partement si soudain,</reg></seg><seg xml:id="coppiedelarespon00greg_s68"><orig><lb/>(vray eſt qu'à vne lieuë delà, il eſtoit biẽ<lb/>autremẽt accompagné:) Mais deſlors il<lb/>ſe remua ſi a bon eſciẽt &amp; ſi diligẽment,<lb/>qu'en quinze iours apres il meit enſẽble<lb/>cinq cẽs cheuaux,</orig><reg resp="#relecture-claude">(vrai est qu'à une lieue de là, il était bien autrement accompagné:) Mais dès lors il se remua si à bon escient et si diligemment, qu'en quinze jours après il mit ensemble cinq cents chevaux,</reg></seg> <seg xml:id="coppiedelarespon00greg_s69"><orig>&amp; quatre ou cinq mil<lb/>harquebuziers: comme ils furent lors<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$13/canvas"/><milestone unit="page" n="14"/><lb/>contez luy ſortant de Dijon.</orig><reg>et quatre ou cinq mille arquebusiers: comme ils furent lors comptés lui sortant de Dijon.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s70">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s71"><orig><lb/>Et depuis ce temps encor, l'on aſſeure<lb/>que ſes forces ſe ſont creuës quaſi de la<lb/>moitié, &amp; qu'elles ſe multipliẽt tous les<lb/>iours en marchãt, tout ainſi qu'vne plo¬<lb/>te de neige ſe groſsit en la roulãt.</orig><reg>Et depuis ce temps encor, l'on assure que ses forces se sont crues quasi de la moitié, et qu'elles se multiplient tous les jours en marchant, tout ainsi qu'une pelote de neige se grossit en la roulant.</reg></seg> <seg xml:id="coppiedelarespon00greg_s72"><orig>Voyés<lb/>donques de combien le Roy ſe meſcõ¬<lb/>te, ſi ce n'eſt au pẽſer à tout le moins au<lb/>parler:</orig><reg>Voyez donc de combien le Roi se mécompte, si ce n'est au penser à tout le moins au parler:</reg></seg> <seg xml:id="coppiedelarespon00greg_s73"><orig>Mais ie crains que ce ne ſoit en<lb/>l'vn &amp; en l'autre: car ie ſçay que ceux<lb/>qui l'ont engaigé au bourbier, dont ils<lb/>ne le pourront pas tirer, s'eſtudient to¬<lb/>tallement à luy bãder les yeux: afin qu'il<lb/>ne puiſſe pas pluſtoſt preuoir ſon mal¬<lb/>heur,</orig><reg resp="#relecture-claude">Mais je crains que ce ne soit en l'un et en l'autre: car je sais que ceux qui l'ont engagé au bourbier, dont ils ne le pourront pas tirer, s'étudient totalement à lui bander les yeux: afin qu'il ne puisse pas plus tôt prévoir son malheur,</reg></seg> <seg xml:id="coppiedelarespon00greg_s74"><orig>que lors ſeulement qu'il ſera tout<lb/>à ſes piedz, ou pluſtoſt abondamment<lb/>reſpandu ſur ſa teſte.</orig><reg>que lors seulement qu'il sera tout à ses pieds, ou plutôt abondamment répandu sur sa tête.</reg></seg> <seg xml:id="coppiedelarespon00greg_s75"><orig>Or ie vous ay bien<lb/>voulu eſclarcir de cecy, touchant mon¬<lb/>dit Sieur du Maine &amp; les Pariſiens, tant<lb/>parce que vous en parliez douteuſemẽt<lb/>par vos dernieres,</orig><reg>Or je vous ai bien voulu éclaircir de ceci, touchant mondit Sieur du Maine et les Parisiens, tant parce que vous en parliez douteusement par vos dernières,</reg></seg> <seg xml:id="coppiedelarespon00greg_s76"><orig>qu'auſsi pour vous<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$14/canvas"/><milestone unit="page" n="15"/><lb/>prier que d'oreſnauant vous armant de<lb/>la foy de Sainct Thomas, que vous ne<lb/>croyez pas de leger en choſes qui vous<lb/>ſont &amp; à nous tous,</orig><reg>qu'aussi pour vous prier que dorénavant vous armant de la foi de Saint Thomas, que vous ne croyez pas de léger en choses qui vous sont et à nous tous,</reg></seg> <seg xml:id="coppiedelarespon00greg_s77"><orig>ſi importantes: car<lb/>la difficulté de nos affaires giſt en ces<lb/>deux points, leſquels on nous veut diſ¬<lb/>ſimuler pour baſtir noz aſſeurances ſur<lb/>des Chimeres.</orig><reg>si importantes: car la difficulté de nos affaires gît en ces deux points, lesquels on nous veut dissimuler pour bâtir nos assurances sur des Chimères.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s78">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s79">
+            <orig><lb/>Mais puis que ie ſuis tombé ſur le pro¬<lb/>pos dudict Sieur du Maine, ie vous en<lb/>diray encor ce que i'en apprins l'autre<lb/>iour, Qu'il a eſté receu tres-honorable¬<lb/>ment à Troye: &amp; q̃ tous les Principaux<lb/>de la ville luy allerent au deuant auec<lb/>quelques compagnees de Lãciers &amp; de<lb/>gẽs de pied tous harnachez &amp; accõmo¬<lb/>dez de deüil.Il y ſeiourna deux iours<lb/>auec la meilleure reception de part &amp;<lb/>d'autre dont ils ſe peurent aduiſer.</orig>
+            <reg resp="#relecture-claude">Mais puisque je suis tombé sur le propos dudit Sieur du Maine, je vous en dirai encor ce que j'en appris l'autre jour, Qu'il a été reçu très honorablement à Troyes: et que tous les Principaux de la ville lui allèrent au devant avec quelques compagnies de Lanciers et de gens de pied tous harnachés et accommodés de deuil. Il y séjourna deux jours avec la meilleure réception de part et d'autre dont ils se purent aviser.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s80"><orig><lb/>L'on m'aſſeura auſsi que depuis qu'il<lb/>fut ſorty de Troye, quelques vnes de<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$15/canvas"/><milestone unit="page" n="16"/><lb/>ſes trouppes auoient deffait trois com¬<lb/>pagnees de Monſieur de Tinteuille.</orig><reg>L'on m'assura aussi que depuis qu'il fut sorti de Troyes, quelques unes de ses troupes avaient défait trois compagnies de Monsieur de Tinteville.</reg></seg> <seg xml:id="coppiedelarespon00greg_s81"><orig>Si<lb/>cela eſtoit, ce noꝰ ſeroit vn villain coup<lb/>de baſton:</orig><reg>Si cela était, ce nous serait un vilain coup de bâton:</reg></seg> <seg xml:id="coppiedelarespon00greg_s82"><orig>Mais parce que le bruit n'en<lb/>cõtinue pas, Ie ſuis bien aiſe de n'en rien<lb/>croire.</orig><reg>Mais parce que le bruit n'en continue pas, Je suis bien aise de n'en rien croire.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s83">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s84">
+            <orig><lb/>Ie ſuis aduerty ce iourd'huy, q̃ mõdit<lb/>S^r du Maine eſt deſia à Mõtargis, auquel<lb/>lieu Meſsieurs de Paris luy ont enuoyé<lb/>cẽt Cuiraſſes, Trois cens Lãces, Cinq cẽs<lb/>Mouſquets, &amp; quelques autres armes.</orig>
+            <reg resp="#relecture-claude">Je suis averti ce jourd'hui, que mondit Sieur du Maine est déjà à Montargis, auquel lieu Messieurs de Paris lui ont envoyé cent Cuirasses, Trois cents Lances, Cinq cents Mousquets, et quelques autres armes.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s85"><orig><lb/>Aucuns aſſeurent qu'il vient droict<lb/>en ceſte Ville, où il eſt extremement<lb/>deſiré de tout le monde, &amp; qu'il faict<lb/>ce pendant aduancer ſes forces vers<lb/>Orleans:</orig><reg>Aucuns assurent qu'il vient droit en cette Ville, où il est extrêmement désiré de tout le monde, et qu'il fait cependant avancer ses forces vers Orléans:</reg></seg> <seg xml:id="coppiedelarespon00greg_s86"><orig>Les autres diſent qu'il n'a¬<lb/>bandonnera pas ſeſdites forces pour<lb/>venir icy, qu'auparauant il n'ait reco¬<lb/>gneu l'eſtat auquel ſont les affaires de¬<lb/>dans &amp; dehors Orleans.</orig><reg>Les autres disent qu'il n'abandonnera pas sesdites forces pour venir ici, qu'auparavant il n'ait reconnu l'état auquel sont les affaires dedans et dehors Orléans.</reg></seg> <seg xml:id="coppiedelarespon00greg_s87"><orig>Mais quoy<lb/>qu'il en face, ils ſe repoſent aſſez ſur ſa<fw type="quiremarks"><lb/>pru¬</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$16/canvas"/><milestone unit="page" n="17"/><lb/>prudence qu'il fera tout pour leur<lb/>meilleur.</orig><reg>Mais quoi qu'il en fasse, ils se reposent assez sur sa prudence qu'il fera tout pour leur meilleur.</reg></seg> <seg xml:id="coppiedelarespon00greg_s88"><orig>Et ne vous puis diſsimuler<lb/>que ie crains infiniment ſon approche<lb/>&amp; encor plus ſa venuë: car il eſt plus Lyõ<lb/>que n'eſtoit deffunct Mõſieur de Guy¬<lb/>ſe ſon frere.</orig><reg>Et ne vous puis dissimuler que je crains infiniment son approche et encor plus sa venue: car il est plus Lion que n'était défunt Monsieur de Guise son frère.</reg></seg> <seg xml:id="coppiedelarespon00greg_s89"><orig>Trouuãt donques, ſoit icy,<lb/>ſoit deuant Orleãs, les affaires heureu¬<lb/>ſement acheminez, comme ils y ſont.</orig><reg>Trouvant donc, soit ici, soit devant Orléans, les affaires heureusement acheminés, comme ils y sont.</reg></seg> <seg xml:id="coppiedelarespon00greg_s90"><orig>Ie<lb/>vous laiſſe à pẽſer comme il ſçaura vſer<lb/>de la fortune &amp; de la proſperité qui luy<lb/>rit, en vne ſi belle occaſion.</orig><reg>Je vous laisse à penser comme il saura user de la fortune et de la prospérité qui lui rit, en une si belle occasion.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s91">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s92"><orig><lb/>Ces iours paſſez ie penſois que Dieu<lb/>nous euſt enuoyé du Ciel, vne conſola¬<lb/>tion &amp; vn reconfort parmy tant de de¬<lb/>ſeſpoirs, quand i'entendis la menteuſe<lb/>nouuelle de la deffaicte des deux mil<lb/>hommes de gens de pied que Monſieur<lb/>d'Aumalle auoit fait partir de ceſte vil¬<lb/>le pour aller deuant Orleans:</orig><reg>Ces jours passés je pensais que Dieu nous eût envoyé du Ciel, une consolation et un réconfort parmi tant de désespoirs, quand j'entendis la menteuse nouvelle de la défaite des deux mille hommes de gens de pied que Monsieur d'Aumalle avait fait partir de cette ville pour aller devant Orléans:</reg></seg> <seg xml:id="coppiedelarespon00greg_s93"><orig>Et com¬<lb/>bien qu'au commencemẽt ie le creuſſe<lb/>difficilement, tant pour la crainte que<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$17/canvas"/><milestone unit="page" n="18"/><lb/>i'auois qu'elle ne fuſt pas veritable, que<lb/>auſsi pour le peu d'apparẽce que i'y re¬<lb/>marquois.</orig><reg>Et combien qu'au commencement je le crusse difficilement, tant pour la crainte que j'avais qu'elle ne fût pas véritable, que aussi pour le peu d'apparence que j'y remarquais.</reg></seg> <seg xml:id="coppiedelarespon00greg_s94"><orig>Toutesfois voyant arriuer<lb/>en ceſte ville tant de ſoldats deſconfits,<lb/>qui ne parloient que de leur deffaicte,<lb/>&amp; de la braue ſorte dont ils s'eſtoient<lb/>eſchappez, Ie le tins en fin pour indubi¬<lb/>table:</orig><reg>Toutefois voyant arriver en cette ville tant de soldats déconfits, qui ne parlaient que de leur défaite, et de la brave sorte dont ils s'étaient échappés, Je le tins enfin pour indubitable:</reg></seg> <seg xml:id="coppiedelarespon00greg_s95"><orig>Et ſur cela r'appellant à moy la<lb/>ioye &amp; l'allegreſſe que i'auois bãnie de<lb/>mon cœur, I'en redis vn bon coup &amp; de<lb/>bõ cœur, graces à Dieu:</orig><reg>Et sur cela rappelant à moi la joie et l'allégresse que j'avais bannie de mon cœur, J'en redis un bon coup et de bon cœur, grâces à Dieu:</reg></seg> <seg xml:id="coppiedelarespon00greg_s96"><orig>Mais ceſte ioye<lb/>fuſt bien toſt rabbatue par les contre¬<lb/>nouuelles qu'on receut deux ou trois<lb/>heures apres, que non ſeulemẽt c'eſtoit<lb/>vn faux-bruict que quelques vaillãs ſol¬<lb/>dats,</orig><reg>Mais cette joie fut bientôt rabattue par les contrenouvelles qu'on reçut deux ou trois heures après, que non seulement c'était un faux-bruit que quelques vaillants soldats,</reg></seg> <seg xml:id="coppiedelarespon00greg_s97"><orig>du creu de l'Iſle de Frãce ſemoiẽt,<lb/>pour couurir leur couarde &amp; honteuſe<lb/>fuitte, Mais au contraire que les quatre<lb/>cens lanciers que Monſieur d'Aumalle<lb/>auoit enuoyé quant &amp; quant leſdictes<lb/>compagnees eſtoient entrez dedans<lb/>Orleans.<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$18/canvas"/><milestone unit="page" n="19"/></orig><reg resp="#relecture-claude">du cru de l'Île-de-France semaient, pour couvrir leur couarde et honteuse fuite, Mais au contraire que les quatre cents lanciers que Monsieur d'Aumalle avait envoyé quant et quant lesdites compagnies étaient entrés dedans Orléans.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s98">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s99"><orig><lb/>Et ie vous diray, au raport de ceux<lb/>qui en parlent le plus aſſeuremẽt, com¬<lb/>ment la choſe ſe paſſa, encor que le diſ¬<lb/>cours en ſoit vn peu plaiſant &amp; mal-cõ¬<lb/>uenable au deüil q̃ nous deuons auoir<lb/>empraint &amp; graué dedans le cœur:</orig><reg resp="#relecture-claude">Et je vous dirai, au rapport de ceux qui en parlent le plus assurément, comment la chose se passa, encor que le discours en soit un peu plaisant et mal-convenable au deuil que nous devons avoir empreint et gravé dedans le cœur:</reg></seg> <seg xml:id="coppiedelarespon00greg_s100"><orig>Mais<lb/>encor faut-il quelque fois monſtrer bõ<lb/>viſage à l'aduerſe fortune.</orig><reg>Mais encor faut-il quelquefois montrer bon visage à l'adverse fortune.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s101"><orig><lb/>Monſieur d'Aumale, nonobſtãt tou¬<lb/>tes les importunitez &amp; inſtãces que luy<lb/>ayent ſçeu faire &amp; les Pariſiẽs &amp; les en¬<lb/>uoyez d'Orleans pour faire prompte¬<lb/>ment ſortir quelque ſecours de Paris,</orig><reg>Monsieur d'Aumale, nonobstant toutes les importunités et instances que lui aient su faire et les Parisiens et les envoyés d'Orléans pour faire promptement sortir quelque secours de Paris,</reg></seg> <seg xml:id="coppiedelarespon00greg_s102"><orig>&amp;<lb/>l'enuoyer aux aſsiegez: vſant d'vne grã¬<lb/>diſsime ſageſſe, ne l'a iamais voulu faire,<lb/>ny entreprendre, qu'il n'ait veu le ſe¬<lb/>cours qu'il auoit pour y enuoyer,</orig><reg>et l'envoyer aux assiégés: usant d'une grandissime sagesse, ne l'a jamais voulu faire, ni entreprendre, qu'il n'ait vu le secours qu'il avait pour y envoyer,</reg></seg> <seg xml:id="coppiedelarespon00greg_s103"><orig>aſſez<lb/>fort pour reſiſter à vn beſoin aux forces<lb/>que le Roy tenoit deuant Orleans: pre¬<lb/>uoyãt l'incõmodité que ie croy, qui en<lb/>fuſt arriuee s'il euſt hazardé indiſcret¬<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$19/canvas"/><milestone unit="page" n="20"/><lb/>tement des ſoldats de Paris &amp; des enui¬<lb/>rons ſans autre ſaufconduitte &amp; aſſeu¬<lb/>rance.</orig><reg>assez fort pour résister à un besoin aux forces que le Roi tenait devant Orléans: prévoyant l'incommodité que je crois, qui en fût arrivée s'il eût hasardé indiscrètement des soldats de Paris et des environs sans autre sauf-conduite et assurance.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s104">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s105"><orig><lb/>Ayant donques enuiron le vingtieſ¬<lb/>me ou vingt &amp; vnieſme de ce moys, par<lb/>le moyen des commiſsions qu'il auoit<lb/>dõnées deux mil harquebuziers &amp; qua¬<lb/>tre cens Lãciers, il les fit partir pour s'a¬<lb/>cheminer vers Orleans.</orig><reg>Ayant donc environ le vingtième ou vingt et unième de ce mois, par le moyen des commissions qu'il avait données deux mille arquebusiers et quatre cents Lanciers, il les fit partir pour s'acheminer vers Orléans.</reg></seg> <seg xml:id="coppiedelarespon00greg_s106"><orig>Or s'eſtãs deſia<lb/>aduancez iuſques aux fauxbourgs de<lb/>Nemours, Monſieur de Congy qui cõ¬<lb/>duiſoit les deux mil harquebuziers, euſt<lb/>aduertiſſemẽt que quelques ſix ou ſept<lb/>vingts Lances &amp; trois cens,</orig><reg>Or s'étant déjà avancés jusques aux faubourgs de Nemours, Monsieur de Congy qui conduisait les deux mille arquebusiers, eut avertissement que quelques six ou sept vingts Lances et trois cents,</reg></seg> <seg xml:id="coppiedelarespon00greg_s107"><orig>tant Suiſſes<lb/>qu'harquebuziers du Roy, venoient à<lb/>eux, ou pour les charger, ou pour les re¬<lb/>cognoiſtre.</orig><reg>tant Suisses qu'arquebusiers du Roi, venaient à eux, ou pour les charger, ou pour les reconnaître.</reg></seg> <seg xml:id="coppiedelarespon00greg_s108"><orig>Quelques ſoldats experimẽ<lb break="no"/>tez en l'Arithmetique ouyrent le vẽt de<lb/>ceſt aduertiſſement, leſquels tout quãt<lb/>&amp; quãt multiplierent les vingts par cẽ¬<lb/>taines,</orig><reg>Quelques soldats expérimentés en l'Arithmétique ouïrent le vent de cet avertissement, lesquels tout quant et quant multiplièrent les vingts par centaines,</reg></seg> <seg xml:id="coppiedelarespon00greg_s109"><orig>&amp; les centaines par milliers, &amp; fi¬<lb/>rẽt voller d'vne meſme diligẽce le bruit,<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$20/canvas"/><milestone unit="page" n="21"/><lb/>Que le Roy enuoyoit ſix cens cheuaux,<lb/>deux mil harquebuziers, &amp; quatre cens<lb/>Suiſſes pour les tailler en pieces,</orig><reg>et les centaines par milliers, et firent voler d'une même diligence le bruit, Que le Roi envoyait six cents chevaux, deux mille arquebusiers, et quatre cents Suisses pour les tailler en pièces,</reg></seg> <seg xml:id="coppiedelarespon00greg_s110"><orig>Le<lb/>bruict (encor qu'il porta ſon aſſeurance<lb/>quant &amp; luy, pour le peu d'apparence<lb/>qu'il y auoit au nõbre qu'ils adiouſtoiẽt<lb/>donna toutesfois la larme à l'œil,</orig><reg>Le bruit (encor qu'il porta son assurance quant et lui, pour le peu d'apparence qu'il y avait au nombre qu'ils ajoutaient donna toutefois la larme à l'œil,</reg></seg> <seg xml:id="coppiedelarespon00greg_s111"><orig>&amp; l'a¬<lb/>larme au cœur, aux ſoldats qui auoient<lb/>les dents plus longues que la barbe, ſi<lb/>chaude &amp; violente, qu'ils regarderẽt &amp;<lb/>taſcherent tout à l'heure de recognoi¬<lb/>ſtre &amp; fleurer le chemin,</orig><reg>et l'alarme au cœur, aux soldats qui avaient les dents plus longues que la barbe, si chaude et violente, qu'ils regardèrent et tâchèrent tout à l'heure de reconnaître et fleurer le chemin,</reg></seg> <seg xml:id="coppiedelarespon00greg_s112"><orig>par lequel ils<lb/>eſtoient venus à ceſte buſcherie:</orig><reg>par lequel ils étaient venus à cette bûcherie:</reg></seg> <seg xml:id="coppiedelarespon00greg_s113"><orig>Et ſur<lb/>cela ayant aperceu les ſuſdites ſix vingts<lb/>Lances qui venoient, pluſtoſt pour les<lb/>recognoiſtre que pour les cõbatre, ils<lb/>ſe vont donner l'eſpouuente ſi grande<lb/>qu'il ne fut iamais poſsible de les aſſeu¬<lb/>rer,</orig><reg>Et sur cela ayant aperçu les susdites six vingts Lances qui venaient, plutôt pour les reconnaître que pour les combattre, ils se vont donner l'épouvante si grande qu'il ne fut jamais possible de les assurer,</reg></seg> <seg xml:id="coppiedelarespon00greg_s114"><orig>&amp; encor moins de les retenir: car ils<lb/>auoiẽt ramaſſé tout leur courage, pour<lb/>voir à qui courroit le mieux.</orig><reg>et encor moins de les retenir: car ils avaient ramassé tout leur courage, pour voir à qui courrait le mieux.</reg></seg> <seg xml:id="coppiedelarespon00greg_s115"><orig>Ainſi quel¬<lb/>ques deux cens reprindrent les briſees<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$21/canvas"/><milestone unit="page" n="22"/><lb/>de Paris à grandes iournees, s'eſcartans<lb/>&amp; s'eſparpillans, mais ie penſe qu'il y a<lb/>quelque autre mot, les vns deça, les au¬<lb/>tres de là, ſelon que la bõté de leurs nez<lb/>les reconduiſoit par les meſmes traces<lb/>qu'ils eſtoient venus.</orig><reg resp="#relecture-claude">Ainsi quelques deux cents reprirent les brisées de Paris à grandes journées, s'écartant et s'éparpillant, mais je pense qu'il y a quelque autre mot, les uns deçà, les autres delà, selon que la bonté de leurs nez les reconduisait par les mêmes traces qu'ils étaient venus.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s116">
+            <orig><lb/>XIII.</orig>
+            <reg>XIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s117"><orig><lb/>Or cela donna occaſion &amp; enuie aux<lb/>ſix vingts Lanciers, &amp; aux trois cẽs har¬<lb/>quebuziers du Roy de venir faire vne<lb/>charge ſur ceux qui eſtoient demeurez.</orig><reg>Or cela donna occasion et envie aux six vingts Lanciers, et aux trois cents arquebusiers du Roi de venir faire une charge sur ceux qui étaient demeurés.</reg></seg><seg xml:id="coppiedelarespon00greg_s118"><orig><lb/>Ce qu'ils feirent, figurans poſsible en<lb/>leurs cœurs le meſme merite qu'aux au¬<lb/>tres:</orig><reg>Ce qu'ils firent, figurant possible en leurs cœurs le même mérite qu'aux autres:</reg></seg> <seg xml:id="coppiedelarespon00greg_s119"><orig>Voyans auſsi que les quatre cens<lb/>Lances n'eſtoiẽt pas là pour les ſouſte¬<lb/>nir ſi promptement:</orig><reg>Voyant aussi que les quatre cents Lances n'étaient pas là pour les soutenir si promptement:</reg></seg> <seg xml:id="coppiedelarespon00greg_s120"><orig>Mais tant s'en faut<lb/>que ceux-cy ſuiuiſsẽt les airres de leurs<lb/>compagnons, qu'ils ſe monſtrerẽt auſsi<lb/>reſolus que les autres mal-aſſeurez &amp;<lb/>couards.</orig><reg>Mais tant s'en faut que ceux-ci suivissent les erres de leurs compagnons, qu'ils se montrèrent aussi résolus que les autres mal-assurés et couards.</reg></seg> <seg xml:id="coppiedelarespon00greg_s121"><orig>De ſorte que non ſeulement<lb/>ils ſouſtindrent les aſſaillãs, Mais encor<lb/>ils les repouſſerent ſi rudemẽt qu'ils les<lb/>recõduiſirent à vn quart de lieuë: ſi biẽ<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$22/canvas"/><milestone unit="page" n="23"/><lb/>qu'il ne leur reſta aucun empeſchemẽt,<lb/>qu'ils n'entraſſent eux &amp; leurs quatre<lb/>cens Lances aiſement dedans Orleans.</orig><reg>De sorte que non seulement ils soutinrent les assaillants, Mais encor ils les repoussèrent si rudement qu'ils les reconduisirent à un quart de lieue: si bien qu'il ne leur resta aucun empêchement, qu'ils n'entrassent eux et leurs quatre cents Lances aisément dedans Orléans.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s122">
+            <orig><lb/>XIIII.</orig>
+            <reg>XIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s123"><orig><lb/>Voila le diſcours comme il ſe con¬<lb/>te par ceux meſme qui font profeſsion<lb/>&amp; de la verité, &amp; de la bien ſçauoir.</orig><reg>Voilà le discours comme il se conte par ceux même qui font profession et de la vérité, et de la bien savoir.</reg></seg> <seg xml:id="coppiedelarespon00greg_s124"><orig>Et<lb/>toutesfois, ie m'en perſuade bien autre<lb/>choſe, &amp; croy ſãs doute qu'il y auoit en<lb/>ladite charge beaucoup plus grand nõ¬<lb/>bre, &amp; de Lanciers &amp; de gens de pied du<lb/>Roy qu'on ne dit:</orig><reg>Et toutefois, je m'en persuade bien autre chose, et crois sans doute qu'il y avait en ladite charge beaucoup plus grand nombre, et de Lanciers et de gens de pied du Roi qu'on ne dit:</reg></seg> <seg xml:id="coppiedelarespon00greg_s125"><orig>Mais que Monſieur<lb/>d'Aumale par vne ſubtile ruze, &amp; artifi¬<lb/>ce de guerre, auoit commandé à Mon¬<lb/>ſieur de Congy qu'il preſenta à l'enne¬<lb/>my occaſion aduantageuſe en apparen¬<lb/>ce,</orig><reg>Mais que Monsieur d'Aumale par une subtile ruse, et artifice de guerre, avait commandé à Monsieur de Congy qu'il présenta à l'ennemi occasion avantageuse en apparence,</reg></seg> <seg xml:id="coppiedelarespon00greg_s126"><orig>d'attaquer ſon infanterie: afin que,<lb/>ce pendãt que l'ennemy ſe ſeruiroit de<lb/>ceſte occaſion &amp; qu'ils s'entrechoque¬<lb/>roienr, ſa cauallerie (de laquelle ſpecia¬<lb/>lement Meſsieurs d'Orleans auoiẽt af¬<lb/>faire) ſe peuſt couler ſãs perte ny hazard<lb/>dedans Orleans: comme de faict il arri¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$23/canvas"/><milestone unit="page" n="24"/><lb/>ua que les quatre cens Lanciers y entre¬<lb/>rent,</orig><reg>d'attaquer son infanterie: afin que, cependant que l'ennemi se servirait de cette occasion et qu'ils s'entrechoqueraient, sa cavalerie (de laquelle spécialement Messieurs d'Orléans avaient affaire) se pût couler sans perte ni hasard dedans Orléans: comme de fait il arriva que les quatre cents Lanciers y entrèrent,</reg></seg> <seg xml:id="coppiedelarespon00greg_s127"><orig>ayans les flãcs tournez vers le dos<lb/>de leur infanterie, &amp; à couuert d'elle.</orig><reg>ayant les flancs tournés vers le dos de leur infanterie, et à couvert d'elle.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s128">
+            <orig><lb/>XV.</orig>
+            <reg>XV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s129"><orig><lb/>Le lendemain qu'elles furent arri¬<lb/>uees dedans Orleans, ceux de la ville<lb/>feirent ſauter par artifices de feux &amp; de<lb/>poudre vne Tour de la Citadelle ſur<lb/>ceux qui eſtoient dedans pour la def¬<lb/>fendre:</orig><reg>Le lendemain qu'elles furent arrivées dedans Orléans, ceux de la ville firent sauter par artifices de feux et de poudre une Tour de la Citadelle sur ceux qui étaient dedans pour la défendre:</reg></seg> <seg xml:id="coppiedelarespon00greg_s130"><orig>(car l'on faiſoit contenance de<lb/>la vouloir auoir par dehors &amp; par aſ¬<lb/>ſault.) Toutesfois l'artifice ne feit pas ſi<lb/>bien ſon effect, q̃ quelques ſoldats n'eſ¬<lb/>chappaſſent des ruines de ladite Tour,</orig><reg resp="#relecture-claude">(car l'on faisait contenance de la vouloir avoir par dehors et par assaut.) Toutefois l'artifice ne fit pas si bien son effet, que quelques soldats n'échappassent des ruines de ladite Tour,</reg></seg><seg xml:id="coppiedelarespon00greg_s131"><orig><lb/>Mais ils ne peurent pas apres eſchap¬<lb/>per là leur propre: car ſe voulãs r'allier<lb/>&amp; mettre en deffence contre ceux de la<lb/>ville, qui ſe preſentoient pour y entrer,</orig><reg>Mais ils ne purent pas après échapper la leur propre: car se voulant rallier et mettre en défense contre ceux de la ville, qui se présentaient pour y entrer,</reg></seg><seg xml:id="coppiedelarespon00greg_s132"><orig><lb/>ils furent tous taillez en pieces, pour la<lb/>trop grande inegalité d'eux à leurs en¬<lb/>nemis.</orig><reg>ils furent tous taillés en pièces, pour la trop grande inégalité d'eux à leurs ennemis.</reg></seg> <seg xml:id="coppiedelarespon00greg_s133"><orig>Cela faict les habitans entrerent<lb/>dedans ladite Tour fort aiſemẽt &amp; ſans<fw type="quiremarks"><lb/>plus</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$24/canvas"/><milestone unit="page" n="25"/><lb/>plus de reſiſtãce ou ils trouuerent grãd<lb/>quantité d'armes qu'ils prindrẽt &amp; por¬<lb/>terent en leur hoſtel de ville.</orig><reg>Cela fait les habitants entrèrent dedans ladite Tour fort aisément et sans plus de résistance où ils trouvèrent grand quantité d'armes qu'ils prirent et portèrent en leur hôtel de ville.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s134">
+            <orig><lb/>XVI.</orig>
+            <reg>XVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s135"><orig><lb/>Le iour enſuyuant, ils feirent vne ſor¬<lb/>tie de cinquante cuiraſſes ſeulemẽt, leſ¬<lb/>quelles donnerent iuſques aux enuirõs,<lb/>&amp; quaſi aux portes de Bloys, ou trou¬<lb/>uant dix ou douze Archers du Roy, ils<lb/>les prindrent &amp; emmenerent liez &amp; ga¬<lb/>rottez dedans leur ville.</orig><reg>Le jour ensuivant, ils firent une sortie de cinquante cuirasses seulement, lesquelles donnèrent jusques aux environs, et quasi aux portes de Blois, où trouvant dix ou douze Archers du Roi, ils les prirent et emmenèrent liés et garrottés dedans leur ville.</reg></seg> <seg xml:id="coppiedelarespon00greg_s136"><orig>Ces deux ex¬<lb/>ploits les rendirent ſi fiers, qu'ils man¬<lb/>derẽt tout à l'heure meſme à Meſsieurs<lb/>de Paris, confirmãt touſiours leurs let¬<lb/>tres precedentes qu'ils s'aſſeuraſſent,</orig><reg>Ces deux exploits les rendirent si fiers, qu'ils mandèrent tout à l'heure même à Messieurs de Paris, confirmant toujours leurs lettres précédentes qu'ils s'assurassent,</reg></seg> <seg xml:id="coppiedelarespon00greg_s137"><orig>&amp;<lb/>de leur reſolutiõ, &amp; de leur courage, &amp;<lb/>que tant s'en faut qu'ils ayent iamais<lb/>penſé de ſe rendre pour vne poignee<lb/>d'hommes qui eſtoit deuant leur ville,</orig><reg>et de leur résolution, et de leur courage, et que tant s'en faut qu'ils aient jamais pensé de se rendre pour une poignée d'hommes qui était devant leur ville,</reg></seg><seg xml:id="coppiedelarespon00greg_s138"><orig><lb/>qu'au contraire ils eſtoient tout diſpo¬<lb/>ſez &amp; reſolus de ſouſtenir vn camp de<lb/>trente, voire de quarante mil hommes<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$25/canvas"/><milestone unit="page" n="26"/><lb/>s'il ſe preſentoit, au parauãt qu'ils vou¬<lb/>luſſent ſeulement entamer vn propos<lb/>de compoſition,</orig><reg>qu'au contraire ils étaient tout disposés et résolus de soutenir un camp de trente, voire de quarante mille hommes s'il se présentait, auparavant qu'ils voulussent seulement entamer un propos de composition,</reg></seg> <seg xml:id="coppiedelarespon00greg_s139"><orig>&amp; moins encores de re¬<lb/>dition comme on leur auoit voulu im¬<lb/>poſer.</orig><reg>et moins encore de reddition comme on leur avait voulu imposer.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s140">
+            <orig><lb/>XVII.</orig>
+            <reg>XVII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s141"><orig><lb/>Et cõbien que ces nouuelles me ſoiẽt<lb/>aſſez nouuelles &amp; faſcheuſes.</orig><reg>Et combien que ces nouvelles me soient assez nouvelles et fâcheuses.</reg></seg> <seg xml:id="coppiedelarespon00greg_s142"><orig>Toutes¬<lb/>fois i'en ay receu d'autres par lettres de<lb/>Monſieur de Iardu mon beau-frere, qui<lb/>eſt deuant Orleans, leſquelles me mar¬<lb/>tellent beaucoup d'auantage.</orig><reg>Toutefois j'en ai reçu d'autres par lettres de Monsieur de Jardu mon beau-frère, qui est devant Orléans, lesquelles me martèlent beaucoup davantage.</reg></seg> <seg xml:id="coppiedelarespon00greg_s143"><orig>Ie vous<lb/>raporteray briefuemẽt quatre ou cinq<lb/>chefs quelles contiennent.</orig><reg>Je vous rapporterai brièvement quatre ou cinq chefs qu'elles contiennent.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s144"><orig><lb/>Le 1. Que ceux d'Orleans ſe ſoucient<lb/>ſi peu d'eux, qui ſont deuant la ville, que<lb/>ils fõt tous les iours à leur veüe, des ſor¬<lb/>ties de dix, douze, &amp; quinze cuiraſſes<lb/>ſeulement, ſans qu'ils ayent, ny le moyẽ,<lb/>ny poſsible le courage (car ils ne reçoi¬<lb/>uent point d'argent ) de les empeſcher.</orig><reg>Le 1. Que ceux d'Orléans se soucient si peu d'eux, qui sont devant la ville, que ils font tous les jours à leur vue, des sorties de dix, douze, et quinze cuirasses seulement, sans qu'ils aient, ni le moyen, ni possible le courage (car ils ne reçoivent point d'argent ) de les empêcher.</reg></seg><seg xml:id="coppiedelarespon00greg_s145"><orig><lb/>Le deuzieſme chef, Que ceux de dedãs<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$26/canvas"/><milestone unit="page" n="27"/><lb/>leur reſcriuent quelquefois par goſſe¬<lb/>rie des lettres, comme à leurs bõs amis,<lb/>diſans qu'ils ſe peuuent bien aſſeurer, au<lb/>nombre qu'ils ſont, que iamais ils ne re¬<lb/>ceuront aucun deſplaiſir de leur part:</orig><reg>Le deuxième chef, Que ceux de dedans leur récrivent quelquefois par gausserie des lettres, comme à leurs bons amis, disant qu'ils se peuvent bien assurer, au nombre qu'ils sont, que jamais ils ne recevront aucun déplaisir de leur part:</reg></seg><seg xml:id="coppiedelarespon00greg_s146"><orig><lb/>Car (diſent-ils) leur victoire n'auroit<lb/>point de louange ny d'honneur:</orig><reg>Car (disent-ils) leur victoire n'aurait point de louange ni d'honneur:</reg></seg> <seg xml:id="coppiedelarespon00greg_s147"><orig>Signi¬<lb/>fians par là, qu'ils les eſtiment indignes<lb/>de leur colere.</orig><reg>Signifiant par là, qu'ils les estiment indignes de leur colère.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s148"><orig><lb/>Le troiſieſme, Que depuis q̃ le bruit<lb/>de Monſieur du Maine leur a ſoufflé aux<lb/>oreilles, Ils ont perdu la ſixieſme partie<lb/>de leurs ſoldats: parce qu'ordinairemẽt<lb/>quand ils en mettent cinquante ou ſoi¬<lb/>xãte en embuſcade: quatre ou cinq heu<lb break="no"/>res apres,</orig><reg resp="#relecture-claude">Le troisième, Que depuis que le bruit de Monsieur du Maine leur a soufflé aux oreilles, Ils ont perdu la sixième partie de leurs soldats: parce qu'ordinairement quand ils en mettent cinquante ou soixante en embuscade: quatre ou cinq heures après,</reg></seg> <seg xml:id="coppiedelarespon00greg_s149"><orig>à tout le moins le lendemain,<lb/>il n'en reſte pas la moitié, quelquesfois<lb/>pas le quart, qu'ils ne ſoient tous entrez<lb/>dedans la ville:</orig><reg>à tout le moins le lendemain, il n'en reste pas la moitié, quelquefois pas le quart, qu'ils ne soient tous entrés dedans la ville:</reg></seg> <seg xml:id="coppiedelarespon00greg_s150"><orig>En fin le plus ſouuent il<lb/>ne s'en faut que ceux auſquels on a re¬<lb/>fuſé les portes, &amp; qui n'ont pas peu en¬<lb/>trer dedans pour n'eſtre d'aſſez belle<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$27/canvas"/><milestone unit="page" n="28"/><lb/>deffaite: leſquels,</orig><reg>Enfin le plus souvent il ne s'en faut que ceux auxquels on a refusé les portes, et qui n'ont pas pu entrer dedans pour n'être d'assez belle défaite: lesquels,</reg></seg> <seg xml:id="coppiedelarespon00greg_s151"><orig>ceux de la ville remer¬<lb/>ciẽt (par goſſerie) diſans, qu'ils n'en peu¬<lb/>uent pas heberger d'auantage pour vn<lb/>coup, &amp; qu'ils les prient de les excuſer<lb/>iuſques à vne autre fois.</orig><reg>ceux de la ville remercient (par gausserie) disant, qu'ils n'en peuvent pas héberger davantage pour un coup, et qu'ils les prient de les excuser jusques à une autre fois.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s152"><orig><lb/>Le quatrieſme, Que pour acheuer la<lb/>moquerie qu'ils veulent former, ils fõt<lb/>ſortir des viures de dedans leur ville, leſ¬<lb/>quels ils vendent aux aſsiegeans,</orig><reg>Le quatrième, Que pour achever la moquerie qu'ils veulent former, ils font sortir des vivres de dedans leur ville, lesquels ils vendent aux assiégeants,</reg></seg> <seg xml:id="coppiedelarespon00greg_s153"><orig>&amp; leur<lb/>diſent qu'ils leur ont beaucoup d'obli¬<lb/>gation: car eſtans cauſe qu'ils exercent<lb/>les œuures de charité, ils ſont par con¬<lb/>ſequent les inſtrumens,</orig><reg>et leur disent qu'ils leur ont beaucoup d'obligation: car étant cause qu'ils exercent les œuvres de charité, ils sont par conséquent les instruments,</reg></seg> <seg xml:id="coppiedelarespon00greg_s154"><orig>au moyen deſ¬<lb/>quels ils gaignẽt le Royaume des cieux.</orig><reg>au moyen desquels ils gagnent le Royaume des cieux.</reg></seg><seg xml:id="coppiedelarespon00greg_s155"><orig><lb/>Voulãs dire qu'ils reçoiuẽt, Les vns de¬<lb/>dans leur ville, craignans qu'ils ne meu¬<lb/>rent de froid deuant leurs portes.</orig><reg>Voulant dire qu'ils reçoivent, Les uns dedans leur ville, craignant qu'ils ne meurent de froid devant leurs portes.</reg></seg> <seg xml:id="coppiedelarespon00greg_s156"><orig>Aux<lb/>autres, qu'ils fõt adminiſtrer des viures<lb/>de peur qu'ils n'y enragent de faim.</orig><reg>Aux autres, qu'ils font administrer des vivres de peur qu'ils n'y enragent de faim.</reg></seg> <seg xml:id="coppiedelarespon00greg_s157"><orig>Ce<lb/>qui leur ſeroit (diſent-ils en ſe moquãs)<lb/>vn trop grand reproche deuant Dieu.</orig><reg>Ce qui leur serait (disent-ils en se moquant) un trop grand reproche devant Dieu.</reg></seg></p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s158">
+            <orig><lb/>Le cinquieſme, Que leur ſiege fait cõ¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$28/canvas"/><milestone unit="page" n="29"/><lb/>te de deſcamper auſsi toſt qu'il ſçaura<lb/>que Monſieur du Maine ſera proche: &amp;<lb/>qu'il n'y demeurera pas vn ſeul homme<lb/>pour tenir la campagne.</orig>
+            <reg>Le cinquième, Que leur siège fait compte de décamper aussitôt qu'il saura que Monsieur du Maine sera proche: et qu'il n'y demeurera pas un seul homme pour tenir la campagne.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s159"><orig><lb/>Le ſixieſme &amp; dernier chef, Que lors<lb/>le Roy ſe trouuera bien empeſché pour<lb/>ſe ſauuer luy meſme:</orig><reg>Le sixième et dernier chef, Que lors le Roi se trouvera bien empêché pour se sauver lui-même:</reg></seg> <seg xml:id="coppiedelarespon00greg_s160"><orig>Et ce pendant que<lb/>les priſonniers pourront bien auoir du<lb/>bõ: car le Roy aduiſera pluſtoſt à ſa ſau¬<lb/>uegarde qu'à leur ſerieuſe &amp; ſoigneuſe<lb/>garde.</orig><reg>Et cependant que les prisonniers pourront bien avoir du bon: car le Roi avisera plutôt à sa sauvegarde qu'à leur sérieuse et soigneuse garde.</reg></seg> <seg xml:id="coppiedelarespon00greg_s161"><orig>Voila ſommairement ce que cõ¬<lb/>tiennẽt les lettres dudict Sieur de Iardu,<lb/>leſquelles (afin que ie ne vous mente) ie<lb/>trouue ſouſtenuës de tres-grandes ap¬<lb/>parẽces, &amp; de raiſons biẽ vrgentes:</orig><reg>Voilà sommairement ce que contiennent les lettres dudit Sieur de Jardu, lesquelles (afin que je ne vous mente) je trouve soutenues de très grandes apparences, et de raisons bien urgentes:</reg></seg> <seg xml:id="coppiedelarespon00greg_s162"><orig>C'eſt<lb/>cela auſsi qui m'a donné occaſion de les<lb/>vous rapporter icy:</orig><reg>C'est cela aussi qui m'a donné occasion de les vous rapporter ici:</reg></seg> <seg xml:id="coppiedelarespon00greg_s163"><orig>Afin que vous y ad¬<lb/>iouſtiez tant &amp; ſi peu de creance qu'il<lb/>vous plaira.</orig><reg>Afin que vous y ajoutiez tant et si peu de créance qu'il vous plaira.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s164">
+            <orig><lb/>XVIII.</orig>
+            <reg>XVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s165"><orig><lb/>Ie ne vous ſçaurois dire ny exprimer:<lb/>combiẽ de fois ie me ſuis deſpité &amp; deſ¬<fw type="quiremarks"><lb/>D iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$29/canvas"/><milestone unit="page" n="30"/><lb/>pleu en moy-meſme, (comme encor ie<lb/>fais, quand i'y pẽſe) du refus que le Roy<lb/>feit aux deputez d'Orleans,</orig><reg>Je ne vous saurais dire ni exprimer: combien de fois je me suis dépité et déplu en moi-même, (comme encor je fais, quand j'y pense) du refus que le Roi fit aux députés d'Orléans,</reg></seg> <seg xml:id="coppiedelarespon00greg_s166"><orig>qui eſtoiẽt<lb/>venus vers luy, auſsi toſt qu'ils ſceurent<lb/>la nouuelle de Mõſieur de Guyſe, pour<lb/>luy mettre leur ville ſoubs ſon obeiſsã¬<lb/>ce:</orig><reg>qui étaient venus vers lui, aussitôt qu'ils surent la nouvelle de Monsieur de Guise, pour lui mettre leur ville sous son obéissance:</reg></seg> <seg xml:id="coppiedelarespon00greg_s167"><orig>Pourueu qu'il leur voulut paſſer les<lb/>deux conditions que vous ſçauez, L'vne<lb/>qu'ils auroiẽt vn autre Gouuerneur que<lb/>Mõſieur d'Antragues, L'autre que leur<lb/>Citadelle ſeroit razee, Ce que le Roy nõ<lb/>ſeulement ne leur voulut pas accorder:</orig><reg>Pourvu qu'il leur voulût passer les deux conditions que vous savez, L'une qu'ils auraient un autre Gouverneur que Monsieur d'Entragues, L'autre que leur Citadelle serait rasée, Ce que le Roi non seulement ne leur voulut pas accorder:</reg></seg><seg xml:id="coppiedelarespon00greg_s168"><orig><lb/>Mais encor il les menaſſa tres-aigremẽt<lb/>&amp; ſeuerement, à la tres-pernicieuſe per¬<lb/>ſuaſion de quelque Troubleur Do, le¬<lb/>quel penſoit indubitablemẽt &amp; en plain<lb/>iour peſcher des Daulphins, mais ie<lb/>croy qu'encor ſur le ſoir il ſe contente¬<lb/>ra bien de ſimples Saulmons.</orig><reg>Mais encor il les menaça très aigrement et sévèrement, à la très pernicieuse persuasion de quelque Troubleur d'O, lequel pensait indubitablement et en plein jour pêcher des Dauphins, mais je crois qu'encor sur le soir il se contentera bien de simples Saumons.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s169">
+            <orig><lb/>XIX.</orig>
+            <reg>XIX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s170">
+            <orig><lb/>En fin ie trouue que ce refus ſeruit de<lb/>planche aſſeuree à noſtre malheur, pour<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$30/canvas"/><milestone unit="page" n="31"/><lb/>faire ſon approche ſur nous.</orig>
+            <reg>Enfin je trouve que ce refus servit de planche assurée à notre malheur, pour faire son approche sur nous.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s171"><orig><lb/>Premierement il fut cauſe que Mon¬<lb/>ſieur le Cheualier d'Aumalle fut nõ ſeu¬<lb/>lemẽt admis dedans Orleans: mais tres-<lb/>bien receu &amp; accueilly de tout le peu¬<lb/>ple:</orig><reg>Premièrement il fut cause que Monsieur le Chevalier d'Aumalle fut non seulement admis dedans Orléans: mais très bien reçu et accueilli de tout le peuple:</reg></seg> <seg xml:id="coppiedelarespon00greg_s172"><orig>Car il leur venoit comme vn recõ¬<lb/>fort aſſeuré, ſur vn commencement de<lb/>deſeſpoir (auquel la reſponce du Roy<lb/>les auoit contraints &amp; quaſi precipitez)<lb/>&amp; de faict ſi toſt qu'il y fut entré, il leur<lb/>remeit le cœur au ventre &amp; l'aſſeurance<lb/>au cœur.</orig><reg>Car il leur venait comme un réconfort assuré, sur un commencement de désespoir (auquel la réponse du Roi les avait contraints et quasi précipités) et de fait sitôt qu'il y fut entré, il leur remit le cœur au ventre et l'assurance au cœur.</reg></seg> <seg xml:id="coppiedelarespon00greg_s173"><orig>Il diſtilla &amp; alãbiqua ſur leurs<lb/>eſtommachs refroidis, quelque peu, du<lb/>trop de hardieſſe, &amp; chaut courage qu'il<lb/>a en luy, ſi bien que la gueriſon de leur<lb/>eſtonnement &amp; inaſſeurance s'en enſui¬<lb/>uit prõptement.</orig><reg>Il distilla et alambiqua sur leurs estomacs refroidis, quelque peu, du trop de hardiesse, et chaud courage qu'il a en lui, si bien que la guérison de leur étonnement et inassurance s'en ensuivit promptement.</reg></seg> <seg xml:id="coppiedelarespon00greg_s174"><orig>La valeur laquelle leur<lb/>a depuis eſté plus que iamais domeſti¬<lb/>que &amp; familiere nous en a aſſez, &amp; trop<lb/>pour nous, donné de teſmoignage par<lb/>ſes effects.</orig><reg>La valeur laquelle leur a depuis été plus que jamais domestique et familière nous en a assez, et trop pour nous, donné de témoignage par ses effets.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s175">
+            <orig><lb/>XX.</orig>
+            <reg>XX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s176"><orig><lb/>De ce malheur s'en ſõt enſuiuis d'au¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$31/canvas"/><milestone unit="page" n="32"/><lb/>tres plus importans, en conſequence<lb/>toutesfois du premier:</orig><reg>De ce malheur s'en sont ensuivis d'autres plus importants, en conséquence toutefois du premier:</reg></seg> <seg xml:id="coppiedelarespon00greg_s177"><orig>C'eſt qu'Orleãs<lb/>s'eſtãt ainſi rebellé &amp; ayant enuoyé par<lb/>toutes les villes vne declaratiõ de ſa vo¬<lb/>lonté &amp; reſolution: alors elles ſe mire¬<lb/>rent &amp; comporterẽt toutes à ſon exem¬<lb/>ple,</orig><reg>C'est qu'Orléans s'étant ainsi rebellé et ayant envoyé par toutes les villes une déclaration de sa volonté et résolution: alors elles se mirèrent et comportèrent toutes à son exemple,</reg></seg> <seg xml:id="coppiedelarespon00greg_s178"><orig>ſçachant aſſez l'importance de la<lb/>ville, &amp; le moyen qu'elle auoit de leur<lb/>nuire, ou de les endõmager en cas qu'el¬<lb/>les ne ſe reſoudiſſent à courir la meſme<lb/>riſque qu'elle faiſoit.</orig><reg>sachant assez l'importance de la ville, et le moyen qu'elle avait de leur nuire, ou de les endommager en cas qu'elles ne se résoudissent à courir la même risque qu'elle faisait.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s179">
+            <orig><lb/>XXI.</orig>
+            <reg>XXI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s180"><orig><lb/>De là eſt venuë l'aſſeurance de Paris<lb/>(le comble de noſtre malheur) laquelle<lb/>eſtoit au commencemẽt compoſee aſ¬<lb/>ſez bijarrement, d'humeurs tiedes &amp;<lb/>froides:</orig><reg>De là est venue l'assurance de Paris (le comble de notre malheur) laquelle était au commencement composée assez bizarrement, d'humeurs tièdes et froides:</reg></seg> <seg xml:id="coppiedelarespon00greg_s181"><orig>Dõt on tiroit vne preſomption<lb/>tres-grande, que ſa manutention en tel<lb/>eſtat ne dureroit pas long temps: n'euſt<lb/>eſté la reciprocité de correſpondãce &amp;<lb/>d'intelligence qui interuint du depuis<lb/>entre elle &amp; Orleãs.</orig><reg>Dont on tirait une présomption très grande, que sa manutention en tel état ne durerait pas longtemps: n'eût été la réciprocité de correspondance et d'intelligence qui intervint du depuis entre elle et Orléans.</reg></seg> <seg xml:id="coppiedelarespon00greg_s182"><orig>Tout cela à creu le<fw type="quiremarks"><lb/>cœur,</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$32/canvas"/><milestone unit="page" n="33"/><lb/>cœur, appreſté le courage, &amp; renforce la<lb/>hardieſſe des ſubiects, mutins, &amp; enne¬<lb/>mis du Roy.</orig><reg>Tout cela a crû le cœur, apprêté le courage, et renforcé la hardiesse des sujets, mutins, et ennemis du Roi.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s183">
+            <orig><lb/>XXII.</orig>
+            <reg>XXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s184"><orig><lb/>Que ſi au cõtraire le Roy euſt accor¬<lb/>dé à ceux d'Orleãs ce qu'ils demãdoiẽt<lb/>(ſeruant pluſtoſt à ſes affaires, que s'ac¬<lb/>commodant à leur demande) ils ſe fuſ¬<lb/>ſent maintenus ſoubs ſon obeiſſance,</orig><reg>Que si au contraire le Roi eût accordé à ceux d'Orléans ce qu'ils demandaient (servant plutôt à ses affaires, que s'accommodant à leur demande) ils se fussent maintenus sous son obéissance,</reg></seg> <seg xml:id="coppiedelarespon00greg_s185"><orig>&amp;<lb/>par conſequẽt ils euſſent tenus, &amp; rete¬<lb/>nus en bride toutes les autres villes,<lb/>pour ſe contenir ſoubs la meſme ſubie¬<lb/>ction:</orig><reg>et par conséquent ils eussent tenus, et retenus en bride toutes les autres villes, pour se contenir sous la même sujétion:</reg></seg> <seg xml:id="coppiedelarespon00greg_s186"><orig>Et la meſme crainte qu'elles a¬<lb/>uoient d'Orleans (laquelle les auoit eſ¬<lb/>poinçõnees à ſe rebeller contre le Roy)<lb/>les euſt contrainct de ſe declarer pour<lb/>ſon ſeruice, &amp; m'aſſeure que Paris meſ¬<lb/>me, euſt ſongé deux fois à la reſolution<lb/>qu'elle y euſt prinſe.</orig><reg>Et la même crainte qu'elles avaient d'Orléans (laquelle les avait époinçonnées à se rebeller contre le Roi) les eût contraint de se déclarer pour son service, et m'assure que Paris même, eût songé deux fois à la résolution qu'elle y eût prise.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s187">
+            <orig><lb/>XXIII.</orig>
+            <reg>XXIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s188"><orig><lb/>Mais en tous cas, le Roy n'euſt-il pas<lb/>touſiours bien &amp; commodement prins<fw type="quiremarks"><lb/>E</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$33/canvas"/><milestone unit="page" n="34"/><lb/>la raiſon d'vne forfaiture &amp; requeſte ſi<lb/>impudẽte &amp; deſobeiſſante?</orig><reg>Mais en tous cas, le Roi n'eût-il pas toujours bien et commodément pris la raison d'une forfaiture et requête si impudente et désobéissante?</reg></seg> <seg xml:id="coppiedelarespon00greg_s189"><orig>Trop trop,<lb/>Quãd il ſe fuſt veu le plus fort ſans con¬<lb/>tredit.</orig><reg>Trop trop, Quand il se fût vu le plus fort sans contredit.</reg></seg> <seg xml:id="coppiedelarespon00greg_s190"><orig>Il y alloit d'vne ſimple diſsimula¬<lb/>tiõ, Parler de paix en la bouche, &amp; laiſ¬<lb/>ſer le ſãg en depoſt ſur le cœur, iuſques à<lb/>ce q̃ quelque occaſiõ choſie euſt appor¬<lb/>té la ſaiſon propre de s'en deſcharger<lb/>l'eſtomach, &amp; de vomir le fiel qui y euſt<lb/>couué.</orig><reg resp="#relecture-claude">Il y allait d'une simple dissimulation, Parler de paix en la bouche, et laisser le sang en dépôt sur le cœur, jusques à ce que quelque occasion choisie eût apporté la saison propre de s'en décharger l'estomac, et de vomir le fiel qui y eût couvé.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s191">
+            <orig><lb/>XXIIII.</orig>
+            <reg>XXIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s192"><orig><lb/>Ie croy bien ſans doute que le Roy<lb/>n'eſt pas à s'en repentir: mais (helas) ce¬<lb/>la ne nous garẽtit pas des malheurs qui<lb/>ſont trop prodiguement reſpandus ſur<lb/>noz fortunes,</orig><reg>Je crois bien sans doute que le Roi n'est pas à s'en repentir: mais (hélas) cela ne nous garantit pas des malheurs qui sont trop prodiguement répandus sur nos fortunes,</reg></seg> <seg xml:id="coppiedelarespon00greg_s193"><orig>Que s'il euſt ſeulement<lb/>entheriné l'vne des demandes de ceux<lb/>d'Orleans, Ie croy fermement qu'il fuſt<lb/>or leans, &amp; non pas en la peine, ny en la<lb/>plaine cõme il eſt: car il ne luy reſte pas<lb/>en tout ſon Royaume vne ſeule ville<lb/>d'aſſeurãce,</orig><reg>Que s'il eût seulement entériné l'une des demandes de ceux d'Orléans, Je crois fermement qu'il fût or léans, et non pas en la peine, ni en la plaine comme il est: car il ne lui reste pas en tout son Royaume une seule ville d'assurance,</reg></seg> <seg xml:id="coppiedelarespon00greg_s194"><orig>pour luy ſeruir d'Azil &amp; de<lb/>refuge inuiolable.<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$34/canvas"/><milestone unit="page" n="35"/></orig><reg>pour lui servir d'Asile et de refuge inviolable.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s195">
+            <orig><lb/>XXV.</orig>
+            <reg>XXV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s196"><orig><lb/>Mais pour me recueillir ſur tout ce<lb/>que ie vous ay diſcouru iuſques icy, &amp;<lb/>vous en dire mon aduis, iugemẽt, &amp; ar¬<lb/>reſt, auſsi franchement &amp; rondement<lb/>que vous m'en auez donné l'exemple,<lb/>&amp; la leçon par vos lettres.</orig><reg resp="#relecture-claude">Mais pour me recueillir sur tout ce que je vous ai discouru jusques ici, et vous en dire mon avis, jugement, et arrêt, aussi franchement et rondement que vous m'en avez donné l'exemple, et la leçon par vos lettres.</reg></seg> <seg xml:id="coppiedelarespon00greg_s197"><orig>Ie vous aſſeu¬<lb/>re, Si le Roy eſt diſgratié deuãt Orleãs,<lb/>Que i'eſtime que ce rebutement luy<lb/>importera de toute ſa fortune, voire<lb/>luy apportera vne conſequence neceſ¬<lb/>ſaire, q̃ tout ce qui en dependera, pren¬<lb/>dra la meſme deſroute: ſuyuant le vieil<lb/>Prouerbe, La premiere pince vaut la<lb/>pinte.</orig><reg resp="#relecture-claude">Je vous assure, Si le Roi est disgracié devant Orléans, Que j'estime que ce rebutement lui importera de toute sa fortune, voire lui apportera une conséquence nécessaire, que tout ce qui en dépendra, prendra la même déroute: suivant le vieil Proverbe, La première pince vaut la pinte.</reg></seg> <seg xml:id="coppiedelarespon00greg_s198"><orig>Que ſi vous me demandez main¬<lb/>tenant qu'elle opinion i'ay dudict Sie¬<lb/>ge, Ie vous diray à mon regret, que les<lb/>preſomptiõs que ie vous ay recité, ſont<lb/>en mon endroit ſi violentes,</orig><reg>Que si vous me demandez maintenant quelle opinion j'ai dudit Siège, Je vous dirai à mon regret, que les présomptions que je vous ai récité, sont en mon endroit si violentes,</reg></seg> <seg xml:id="coppiedelarespon00greg_s199"><orig>qu'en con¬<lb/>ſequence d'icelles, ie tiẽs ja le cãp pour<lb/>leué, Le Roy par ce moyen deſnué de<lb/>toutes ſes forces, Son Royaume treſper¬<fw type="quiremarks"><lb/>E ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$35/canvas"/><milestone unit="page" n="36"/><lb/>du pour luy,</orig><reg>qu'en conséquence d'icelles, je tiens jà le camp pour levé, Le Roi par ce moyen dénué de toutes ses forces, Son Royaume très perdu pour lui,</reg></seg> <seg xml:id="coppiedelarespon00greg_s200"><orig>luy-meſme tout rſepandu<lb/>à ruine: ſans qu'il me reſte aucune eſpe¬<lb/>rance de reſtabliſſement pour l'adue¬<lb/>nir.</orig><reg>lui-même tout répandu à ruine: sans qu'il me reste aucune espérance de rétablissement pour l'avenir.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s201">
+            <orig><lb/>XXVI.</orig>
+            <reg>XXVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s202"><orig><lb/>Mais ie ſuis contẽt de dõner moĩs de<lb/>foy à ces preſomptiõs &amp; conſequẽces:</orig><reg>Mais je suis content de donner moins de foi à ces présomptions et conséquences:</reg></seg><seg xml:id="coppiedelarespon00greg_s203"><orig><lb/>Ie vous veux monſtrer (encor q̃ le cœur<lb/>m'en fende) par raiſons plus viues, qu'il<lb/>luy eſt impoſsible, ny de ſe remettre ia¬<lb/>mais ſus, ny ſeulemẽt de ſe reconcilier à<lb/>ſon bon-heur &amp; proſperité paſſee:</orig><reg resp="#relecture-claude">Je vous veux montrer (encor que le cœur m'en fende) par raisons plus vives, qu'il lui est impossible, ni de se remettre jamais sus, ni seulement de se réconcilier à son bonheur et prospérité passée:</reg></seg> <seg xml:id="coppiedelarespon00greg_s204"><orig>Car</orig><reg>Car</reg></seg></p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s205">
+            <orig><lb/>Si lors, que la fortune eſtoit encor<lb/>droicte pour ſe pouuoir verſer auſsi biẽ<lb/>de ſon coſté que de l'autre,</orig>
+            <reg>Si lors, que la fortune était encor droite pour se pouvoir verser aussi bien de son côté que de l'autre,</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s206">
+            <orig><lb/>Il a eü tant de peine à faire vn meſ¬<lb/>chant corps-d'armee, qu'il a fallu qu'il<lb/>l'ait rapſodié &amp; mẽdié de mil endroits,</orig>
+            <reg>Il a eu tant de peine à faire un méchant corps-d'armée, qu'il a fallu qu'il l'ait rapsodié et mendié de mille endroits,</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s207"><orig><lb/>Maintenant que la fortune s'eſt du<lb/>tout declaree contre luy:</orig><reg>Maintenant que la fortune s'est du tout déclarée contre lui:</reg></seg> <seg xml:id="coppiedelarespon00greg_s208"><orig>Quelle atten¬<lb/>te en auez vous?</orig><reg>Quelle attente en avez vous?</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s209">
+            <orig><lb/>XXVII.</orig>
+            <reg>XXVII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s210">
+            <orig><lb/>Si lors, que la fortune ſẽbloit l'auoir<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$36/canvas"/><milestone unit="page" n="37"/><lb/>mis au deſſus de ſes entreprinſes,</orig>
+            <reg>Si lors, que la fortune semblait l'avoir mis au dessus de ses entreprises,</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s211">
+            <orig><lb/>Il n'a peu ny tous les Capitaines qu'il<lb/>y employoit leuer en tous ſes païs vne<lb/>ſeule compagnee,</orig>
+            <reg>Il n'a pu ni tous les Capitaines qu'il y employait lever en tous ses pays une seule compagnie,</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s212">
+            <orig><lb/>Maintenant que la fortune eſt pan¬<lb/>chee &amp; toute courbee ſur ſon malheur;<lb/>qu'en pouuez vous eſperer?</orig>
+            <reg>Maintenant que la fortune est penchée et toute courbée sur son malheur; qu'en pouvez vous espérer?</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s213">
+            <orig><lb/>XXVIII.</orig>
+            <reg>XXVIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s214">
+            <orig><lb/>Si lors, que la fortune ſembloit l'a¬<lb/>uoir leué ſur le Theatre de conqueſte,</orig>
+            <reg>Si lors, que la fortune semblait l'avoir levé sur le Théâtre de conquête,</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s215">
+            <orig><lb/>Il a trouué que les Commiſsiõs qu'il<lb/>decernoit pour conqueſter des hõmes,<lb/>ne ſeruoient que de riſee &amp; n'auoiẽt au¬<lb/>tre vertu que de faire enroller ſept ou<lb/>huict beliſtres, qu'encores les commu¬<lb/>nes vouloient maſſacrer,</orig>
+            <reg>Il a trouvé que les Commissions qu'il décernait pour conquêter des hommes, ne servaient que de risée et n'avaient autre vertu que de faire enrôler sept ou huit belîtres, qu'encore les communes voulaient massacrer,</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s216">
+            <orig><lb/>Maintenant que la fortune ſemble e¬<lb/>ſtre obligee à ſa ruine certaine &amp; gene¬<lb/>rale: qu'elles forces penſez vous qu'il<lb/>fera?</orig>
+            <reg>Maintenant que la fortune semble être obligée à sa ruine certaine et générale: quelles forces pensez vous qu'il fera?</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s217">
+            <orig><lb/> XXIX.</orig>
+            <reg>XXIX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s218">
+            <orig><lb/>Si lors, que la fortune l'auoit fait triõ¬<lb/>pher de ſes ennemis les plus iurez,<fw type="quiremarks"><lb/>E iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$37/canvas"/><milestone unit="page" n="38"/></orig>
+            <reg>Si lors, que la fortune l'avait fait triompher de ses ennemis les plus jurés,</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s219">
+            <orig><lb/>Il a rencontré tous ſes ſubiects eſgui¬<lb/>ſez &amp; appointez cõtre luy, diſans qu'ils<lb/>ne marcheroiẽt iamais ny ſoubs ſes dra¬<lb/>peaux, ny pour luy, Pour paſſer ſur le<lb/>ventre à leur Religion,</orig>
+            <reg>Il a rencontré tous ses sujets aiguisés et appointés contre lui, disant qu'ils ne marcheraient jamais ni sous ses drapeaux, ni pour lui, Pour passer sur le ventre à leur Religion,</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s220"><orig><lb/>Maintenãt que la fortune triomphe<lb/>de ſon malheur:</orig><reg>Maintenant que la fortune triomphe de son malheur:</reg></seg> <seg xml:id="coppiedelarespon00greg_s221"><orig>Quelle obeiſſance pen¬<lb/>ſez vous qu'il en tirera.</orig><reg>Quelle obéissance pensez vous qu'il en tirera.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s222">
+            <orig><lb/>XXX.</orig>
+            <reg>XXX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s223">
+            <orig><lb/>Si lors, que la fortune l'auoit rendu<lb/>plus à craindre, &amp; effroyable, que feu,<lb/>foudre &amp; tonnerre.</orig>
+            <reg>Si lors, que la fortune l'avait rendu plus à craindre, et effroyable, que feu, foudre et tonnerre.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s224">
+            <orig><lb/>Il a trouué toutes ſes villes, citadelles,<lb/>&amp; chaſteaux bandez contre ſes efforts,</orig>
+            <reg>Il a trouvé toutes ses villes, citadelles, et châteaux bandés contre ses efforts,</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s225"><orig><lb/>Maintenant que la fortune ſemble<lb/>pluſtoſt auoir irreuocablement iuré ſa<lb/>teſte à tout le monde, que l'auoir ſim¬<lb/>plement promiſe à quelqu'vn:</orig><reg>Maintenant que la fortune semble plutôt avoir irrévocablement juré sa tête à tout le monde, que l'avoir simplement promise à quelqu'un:</reg></seg> <seg xml:id="coppiedelarespon00greg_s226"><orig>Quelle<lb/>part trouuera-il ſon aſſeurance?</orig><reg>Quelle part trouvera-t-il son assurance?</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="coppiedelarespon00greg_s227">
+            <orig><lb/>Comment fera-il pour euiter<lb/>La terreur, La ruine, Le ſac, Le fer &amp; Le ſang qui<lb/>Le regarde, Le cõduit, Le ſuit, Le talõne, Le menaſſe<lb/>Et qui ont deſia barre ſur lui ineuitable.<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$38/canvas"/><milestone unit="page" n="39"/></orig>
+            <reg>Comment fera-t-il pour éviter La terreur, La ruine, Le sac, Le fer et Le sang qui Le regarde, Le conduit, Le suit, Le talonne, Le menace Et qui ont déjà barre sur lui inévitable.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s228">
+            <orig><lb/>Mais las! nos malheurs me ſaiſiſſent<lb/>le cœur, Ie me meurs, ſi ie n'adreſſe ce<lb/>diſcours à quelque ſubiect plus doux.</orig>
+            <reg>Mais las! nos malheurs me saisissent le cœur, Je me meurs, si je n'adresse ce discours à quelque sujet plus doux.</reg>
+          </seg>
+          <seg xml:id="coppiedelarespon00greg_s229">
+            <orig><lb/>C'eſt la peur (non pas ma main) eſcap¬<lb/>pee au deſeſpoir, qui a conduit ma plu¬<lb/>me iuſques icy.</orig>
+            <reg>C'est la peur (non pas ma main) échappée au désespoir, qui a conduit ma plume jusques ici.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s230">
+            <orig><lb/>XXXI.</orig>
+            <reg>XXXI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s231">
+            <orig><lb/>Ie reuiens maintenant à Monſieur<lb/>d'Aumalle &amp; à nos Pariſiens, leſquels<lb/>n'ont pas les nerfs moins bandez pour<lb/>apporter quelque choſe &amp; de leur in¬<lb/>duſtrie &amp; de leurs effets à la cauſe qu'ils<lb/>appellent commune, que ceux dont ie<lb/>vous viens de parler.</orig>
+            <reg>Je reviens maintenant à Monsieur d'Aumalle et à nos Parisiens, lesquels n'ont pas les nerfs moins bandés pour apporter quelque chose et de leur industrie et de leurs effets à la cause qu'ils appellent commune, que ceux dont je vous viens de parler.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedelarespon00greg_s232"><orig><lb/>La compagnee de deux cens Lances<lb/>que Monſieur d'Aumalle leue dedans<lb/>Paris, pour faire ou des courſes aux<lb/>enuirons, ou empeſcher celles qu'on y<lb/>pourroit faire,</orig><reg>La compagnie de deux cents Lances que Monsieur d'Aumalle lève dedans Paris, pour faire ou des courses aux environs, ou empêcher celles qu'on y pourrait faire,</reg></seg> <seg xml:id="coppiedelarespon00greg_s233"><orig>en dõne vn aſſez ample<lb/>teſmoignage, Et n'eſtime rien moins,<lb/>Qu'encores que la fortune nous vou¬<lb/>lut monſtrer meilleur viſage que nous<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$39/canvas"/><milestone unit="page" n="40"/><lb/>n'eſperons, Sinon que leſdictes Lances<lb/>romproiẽt le col à toutes les entreprin¬<lb/>ſes que nous pourrions faire ſur eux:</orig><reg>en donne un assez ample témoignage, Et n'estime rien moins, Qu'encore que la fortune nous voulût montrer meilleur visage que nous n'espérons, Sinon que lesdites Lances rompraient le col à toutes les entreprises que nous pourrions faire sur eux:</reg></seg><seg xml:id="coppiedelarespon00greg_s234"><orig><lb/>Car elles ſeront touſiours ſus-pied, &amp;<lb/>preſtes pour voltiger en la cãpagne en<lb/>cas de quelque deſcouuerture.</orig><reg>Car elles seront toujours sus-pied, et prêtes pour voltiger en la campagne en cas de quelque découverture.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s235">
+            <orig><lb/>XXXII.</orig>
+            <reg>XXXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s236"><orig><lb/>La reſolution que Monſieur d'Au¬<lb/>malle &amp; Meſsieurs de Paris ont prinſe,<lb/>me ſemble encor plus importãte &amp; pre¬<lb/>iudiciable au reſtabliſſement de nos af¬<lb/>faires:</orig><reg>La résolution que Monsieur d'Aumalle et Messieurs de Paris ont prise, me semble encor plus importante et préjudiciable au rétablissement de nos affaires:</reg></seg> <seg xml:id="coppiedelarespon00greg_s237"><orig>Car ils ont arreſté &amp; cõclu de fai¬<lb/>re en vn moys, la deſpence qu'ils ſe pro¬<lb/>poſoient au commencemẽt de faire en<lb/>ſept ou huit: pour aduãcer par le moyẽ<lb/>de ceſt aduance leurs affaires dedans le¬<lb/>dict moys,</orig><reg>Car ils ont arrêté et conclu de faire en un mois, la dépense qu'ils se proposaient au commencement de faire en sept ou huit: pour avancer par le moyen de cet avance leurs affaires dedans ledit mois,</reg></seg> <seg xml:id="coppiedelarespon00greg_s238"><orig>autant &amp; plus qu'ils feroient<lb/>en vn an entier, s'ils continuoient leurs<lb/>pointes plus froidement.</orig><reg>autant et plus qu'ils feraient en un an entier, s'ils continuaient leurs pointes plus froidement.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s239">
+            <orig><lb/>XXXIII.</orig>
+            <reg>XXXIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s240"><orig><lb/>A ceſte fin, ils font vn fonds de deux<lb/>à trois cens mil eſcus, pour non ſeule¬<fw type="quiremarks"><lb/>ment</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$40/canvas"/><milestone unit="page" n="41"/><lb/>ment auoir de l'argent à meſure de la<lb/>deſpence ordinaire de la guerre:</orig><reg resp="#relecture-claude">À cette fin, ils font un fonds de deux à trois cent mille écus, pour non seulement avoir de l'argent à mesure de la dépense ordinaire de la guerre:</reg></seg> <seg xml:id="coppiedelarespon00greg_s241"><orig>Mais<lb/>encor pour en auoir touſiours de reſer¬<lb/>ue, pour ſubuenir aux occurrences que<lb/>le temps traine touſiours apres ſoy.</orig><reg>Mais encor pour en avoir toujours de réserve, pour subvenir aux occurrences que le temps traîne toujours après soi.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s242">
+            <orig><lb/>XXXIIII.</orig>
+            <reg>XXXIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s243"><orig><lb/>Ce fonds ſe fera, tant des Tailles &amp;<lb/>Taillons qui ſont maintenant deſtinez<lb/>à ceſt vſage, Que par le moyen des Em¬<lb/>prunts, à iamais rẽdre, qui ſe ietterõt,</orig><reg>Ce fonds se fera, tant des Tailles et Taillons qui sont maintenant destinés à cet usage, Que par le moyen des Emprunts, à jamais rendre, qui se jetteront,</reg></seg> <seg xml:id="coppiedelarespon00greg_s244"><orig>tãt<lb/>ſur ceux qu'on appelle Politiques en ce¬<lb/>ſte Ville, Que ſur aucuns qu'on ſçaura<lb/>eſtre les plus ayſez en leurs biens, encor<lb/>qu'ils ne ſoyẽt pas de la qualité ſuſdite:</orig><reg>tant sur ceux qu'on appelle Politiques en cette Ville, Que sur aucuns qu'on saura être les plus aisés en leurs biens, encor qu'ils ne soient pas de la qualité susdite:</reg></seg><seg xml:id="coppiedelarespon00greg_s245"><orig><lb/>Mais à ceux-cy on fera rente des ſom¬<lb/>mes qu'ils preſterõt, &amp; leur dõnera-on<lb/>bonnes aſſeurances, tant du ſort princi¬<lb/>pal, que du payement &amp; continuation<lb/>de la rente.</orig><reg>Mais à ceux-ci on fera rente des sommes qu'ils prêteront, et leur donnera-t-on bonnes assurances, tant du sort principal, que du paiement et continuation de la rente.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s246">
+            <orig><lb/>XXXV.</orig>
+            <reg>XXXV.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s247">
+            <orig><lb/>A ce meſme effect ſeruiront tous les<lb/>deniers qu'õ pourra deſcouurir &amp; prẽ¬<fw type="quiremarks"><lb/>F</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$41/canvas"/><milestone unit="page" n="42"/><lb/>dre aux ſorties des portes, Aux enuirõs,<lb/>Et par tout ou l'on en trouuera appar¬<lb/>tenans aux Polytiques (i'vſe de ce mot<lb/>apres eux, parce qu'il comprent en leur<lb/>ramage toute ſorte de perſonnes, qui<lb/>ne ſont de leur eſtoffe.)</orig>
+            <reg>À ce même effet serviront tous les deniers qu'on pourra découvrir et prendre aux sorties des portes, Aux environs, Et partout où l'on en trouvera appartenant aux Politiques (j'use de ce mot après eux, parce qu'il comprend en leur ramage toute sorte de personnes, qui ne sont de leur étoffe.)</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s248">
+            <orig><lb/>XXXVI.</orig>
+            <reg>XXXVI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s249">
+            <orig><lb/>Et outre cela, i'ay entendu (mais ie ne<lb/>le puis croire) qu'on retranchera vne<lb/>partie du reuenu de quelques priſon¬<lb/>niers pour employer à faire ledit fõds:</orig>
+            <reg>Et outre cela, j'ai entendu (mais je ne le puis croire) qu'on retranchera une partie du revenu de quelques prisonniers pour employer à faire ledit fonds:</reg>
+          </seg>
+          <seg xml:id="coppiedelarespon00greg_s250">
+            <orig><lb/>Parce que (diſẽt les Pariſiẽs) Puis qu'ils<lb/>n'ont plus tãt de train en la Baſtille, que<lb/>ils auoient en leurs maiſons, Par conſe¬<lb/>quent ils font moins de deſpẽce, Et leur<lb/>faut moins de reuenu.</orig>
+            <reg>Parce que (disent les Parisiens) Puisqu'ils n'ont plus tant de train en la Bastille, que ils avaient en leurs maisons, Par conséquent ils font moins de dépense, Et leur faut moins de revenu.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s251">
+            <orig><lb/>XXXVII.</orig>
+            <reg>XXXVII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s252"><orig><lb/>Et puis par mil ouuertures qu'on<lb/>trouue iournellement dedãs Paris pour<lb/>tirer de l'argent de ceux auſquels la<lb/>fortune ſemble iniquement en auoir<lb/>fait trop bonne part:</orig><reg>Et puis par mille ouvertures qu'on trouve journellement dedans Paris pour tirer de l'argent de ceux auxquels la fortune semble iniquement en avoir fait trop bonne part:</reg></seg> <seg xml:id="coppiedelarespon00greg_s253"><orig>Mais ſpecialemẽt<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$42/canvas"/><milestone unit="page" n="43"/><lb/>de ceux leſquels depuis ou au parauant<lb/>ce remuëment ſe ſont abſentez de ceſte<lb/>Ville, Comme il eſt arriué ces iours paſ¬<lb/>ſez que chez Monſieur de Chones on a<lb/>trouué vne bourſe de douze ou treize<lb/>cens eſcus,</orig><reg>Mais spécialement de ceux lesquels depuis ou auparavant ce remuement se sont absentés de cette Ville, Comme il est arrivé ces jours passés que chez Monsieur de Chones on a trouvé une bourse de douze ou treize cents écus,</reg></seg> <seg xml:id="coppiedelarespon00greg_s254"><orig>vn buffet, &amp; le ſeruice d'vne<lb/>table en vaiſſelle d'argent, le tout caché<lb/>bien auãt dedans la terre.</orig><reg>un buffet, et le service d'une table en vaisselle d'argent, le tout caché bien avant dedans la terre.</reg></seg> <seg xml:id="coppiedelarespon00greg_s255"><orig>Et ſemblable¬<lb/>ment au logis de Monſieur de Perreuſe,<lb/>où l'on a deſcouuert dedãs vn mur vne<lb/>cachette, laquelle il y auoit quelques<lb/>mil eſcus, auec vne bonne quantité de<lb/>vaiſſelle d'argent.</orig><reg>Et semblablement au logis de Monsieur de Perreuse, où l'on a découvert dedans un mur une cachette, laquelle il y avait quelques mille écus, avec une bonne quantité de vaisselle d'argent.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s256">
+            <orig><lb/>XXXVIII.</orig>
+            <reg>XXXVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s257"><orig><lb/>De cecy inferez qu'auiourd'huy de¬<lb/>dans Paris, de tous bois l'on faict fleſ¬<lb/>ches, &amp; que les choſes qui autrefois y<lb/>eſtoiẽt les plus ſecrettes, y ſont auiour¬<lb/>d'huy reuelees &amp; renduës euidentes,</orig><reg>De ceci inférez qu'aujourd'hui dedans Paris, de tous bois l'on fait flèches, et que les choses qui autrefois y étaient les plus secrètes, y sont aujourd'hui révélées et rendues évidentes,</reg></seg><seg xml:id="coppiedelarespon00greg_s258"><orig><lb/>Non ſeulement en matiere d'argent,<lb/>Mais en toutes choſes, tant pour les de¬<lb/>portemens preſens, q̃ pour la vie paſſee.</orig><reg resp="#relecture-claude">Non seulement en matière d'argent, Mais en toutes choses, tant pour les déportements présents, que pour la vie passée.</reg></seg><seg xml:id="coppiedelarespon00greg_s259"><orig><fw type="quiremarks"><lb/>F ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$43/canvas"/><milestone unit="page" n="44"/><lb/>I'ay bien veu pour vn temps nos artifi¬<lb/>ces auoir ſi heureuſemẽt exploité, qu'a¬<lb/>pres s'eſtre ſecrettemẽt coulez aux con¬<lb/>ſciences de pluſieurs, Ils y auoient laiſſé<lb/>des impreſsions ſi grandes de mesfian¬<lb/>ces qu'ils eſtoient fort esbranſlez au<lb/>meſcontentement,</orig><reg>J'ai bien vu pour un temps nos artifices avoir si heureusement exploité, qu'après s'être secrètement coulés aux consciences de plusieurs, Ils y avaient laissé des impressions si grandes de méfiances qu'ils étaient fort ébranlés au mécontentement,</reg></seg> <seg xml:id="coppiedelarespon00greg_s260"><orig>&amp; à quelque choſe<lb/>encor de plus aigre:</orig><reg>et à quelque chose encor de plus aigre:</reg></seg> <seg xml:id="coppiedelarespon00greg_s261"><orig>Mais les Predica¬<lb/>teurs ſe ſont ſi robuſtemẽt oppoſez aux<lb/>baſtimens que nous tachions d'eſleuer,<lb/>qu'ils ont d'vn meſme coup &amp; ruiné l'e¬<lb/>difice &amp; ſappé tous les fondemens.</orig><reg>Mais les Prédicateurs se sont si robustement opposés aux bâtiments que nous tâchions d'élever, qu'ils ont d'un même coup et ruiné l'édifice et sapé tous les fondements.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s262">
+            <orig><lb/>XXXIX.</orig>
+            <reg>XXXIX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s263"><orig><lb/>Au ſurplus ie m'eſtonne que par delà<lb/>vous n'aportez la meſme diligence à<lb/>cõſeruer vniment enſemble les cœurs,<lb/>&amp; les volontez des hommes: comme ils<lb/>font par deça:</orig><reg>Au surplus je m'étonne que par delà vous n'apportez la même diligence à conserver uniment ensemble les cœurs, et les volontés des hommes: comme ils font par deçà:</reg></seg> <seg xml:id="coppiedelarespon00greg_s264"><orig>Ie dis cecy parce q̃ ie ſçay<lb/>qu'il y a des mouchards autour du Roy,<lb/>qui ne laiſſent pas perdre, ny vne ſeule<lb/>de ſes paroles, ny vne ſeule de ſes actiõs,</orig><reg resp="#relecture-claude">Je dis ceci parce que je sais qu'il y a des mouchards autour du Roi, qui ne laissent pas perdre, ni une seule de ses paroles, ni une seule de ses actions,</reg></seg><seg xml:id="coppiedelarespon00greg_s265"><orig><lb/>ny la moindre de ſes contenances, que<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0045.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$44/canvas"/><milestone unit="page" n="45"/><lb/>Mõſieur d'Aumalle &amp; meſsieurs de Pa¬<lb/>ris n'en ſoyent bien certiorez par ad¬<lb/>uertiſſemens auſsi ſeurs, qu'il eſt poſsi¬<lb/>ble d'en auoir.</orig><reg>ni la moindre de ses contenances, que Monsieur d'Aumalle et messieurs de Paris n'en soient bien certiorés par avertissements aussi sûrs, qu'il est possible d'en avoir.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s266"><orig><lb/>Vous me mandiez par les voſtres, ce<lb/>ce que le Roy auoit dit à Monſieur Do,<lb/>receuant la nouuelle de l'empriſonne¬<lb/>mẽt de Meſsieurs de ce Parlemẽt:</orig><reg>Vous me mandiez par les vôtres, ce ce que le Roi avait dit à Monsieur d'O, recevant la nouvelle de l'emprisonnement de Messieurs de ce Parlement:</reg></seg> <seg xml:id="coppiedelarespon00greg_s267"><orig>Mais<lb/>vous ne me mãdiez riẽ de ce qu'il auoit<lb/>dit à ceux qui luy apporterent la nou¬<lb/>uelle ſçauoir, Juſques icy les Pariſiens<lb/>n'eſtoient que des fols: mais maintenant ils<lb/>ſont des enragez.</orig><reg>Mais vous ne me mandiez rien de ce qu'il avait dit à ceux qui lui apportèrent la nouvelle savoir, Jusques ici les Parisiens n'étaient que des fous: mais maintenant ils sont des enragés.</reg></seg> <seg xml:id="coppiedelarespon00greg_s268"><orig>Et toutesfois ie le ſceuz<lb/>en meſme temps que ie receuoy les vo¬<lb/>ſtres:</orig><reg>Et toutefois je le sus en même temps que je recevais les vôtres:</reg></seg> <seg xml:id="coppiedelarespon00greg_s269"><orig>Cõme auſsi, tout ce que vous me<lb/>remarquiez de la contenance, des eſtõ¬<lb/>nemens, des ſouſpirs, &amp; des mesfiances<lb/>du Roy.</orig><reg>Comme aussi, tout ce que vous me remarquiez de la contenance, des étonnements, des soupirs, et des méfiances du Roi.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s270">
+            <orig><lb/>XL.</orig>
+            <reg>XL.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s271"><orig><lb/>Ie vous diray plus, que le Roy tient<lb/>peu de conſeils, qu'on ne ſçache en ce¬<lb/>ſte ville deux iours apres: &amp; les propo¬<fw type="quiremarks"><lb/>F iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0046.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$45/canvas"/><milestone unit="page" n="46"/><lb/>ſitions qu'on y a faites, &amp; les reſultatz<lb/>qui en ſont ſortis,</orig><reg>Je vous dirai plus, que le Roi tient peu de conseils, qu'on ne sache en cette ville deux jours après: et les propositions qu'on y a faites, et les résultats qui en sont sortis,</reg></seg> <seg xml:id="coppiedelarespon00greg_s272"><orig>&amp; les noms de ceux<lb/>qui y ont aſſiſté: teſmoing que le qua¬<lb/>trieſme iour apres la mort de Monſieur<lb/>de Guyſe, qui eſtoit le lendemain de<lb/>Noël, Ie ſceuz par nom &amp; par ſurnom<lb/>celuy que vous appelliez le Braue in¬<lb/>uẽteur De-Paix,</orig><reg>et les noms de ceux qui y ont assisté: témoin que le quatrième jour après la mort de Monsieur de Guise, qui était le lendemain de Noël, Je sus par nom et par surnom celui que vous appeliez le Brave inventeur De-Paix,</reg></seg> <seg xml:id="coppiedelarespon00greg_s273"><orig>pour auoir le premier<lb/>donné l'aduis, que l'vnique &amp; le ſouue¬<lb/>rain moyen d'eſtablir en France vne<lb/>perpetuelle paix, &amp; cõſequement d'en<lb/>bannir perpetuellement la guerre,</orig><reg>pour avoir le premier donné l'avis, que l'unique et le souverain moyen d'établir en France une perpétuelle paix, et conséquemment d'en bannir perpétuellement la guerre,</reg></seg> <seg xml:id="coppiedelarespon00greg_s274"><orig>C'e¬<lb/>ſtoit d'introduire l'inquiſition d'An¬<lb/>gleterre en France: &amp; nonobſtant, là<lb/>propoſition n'auoit eſté faite que le<lb/>ſoir du Samedy deuant Noël.</orig><reg>C'était d'introduire l'inquisition d'Angleterre en France: et nonobstant, la proposition n'avait été faite que le soir du Samedi devant Noël.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s275"><orig><lb/>Meſsieurs de Paris le ſçeurẽt ſembla¬<lb/>blemẽt, &amp; le receurẽt de tres-mauuaiſe<lb/>part, De celuy ſpecialemẽt qui en auoit<lb/>fait l'ouuerture, diſans, que c'eſtoit mal<lb/>recongnoiſtre l'obligation qu'il auoit<lb/>à leur ville,</orig><reg>Messieurs de Paris le surent semblablement, et le reçurent de très mauvaise part, De celui spécialement qui en avait fait l'ouverture, disant, que c'était mal reconnaître l'obligation qu'il avait à leur ville,</reg></seg> <seg xml:id="coppiedelarespon00greg_s276"><orig>le bon traitement qu'il y a¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0047.jp2/full/max/0/default.jpg" n="47" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$46/canvas"/><milestone unit="page" n="47"/><lb/>uoit receu, &amp; l'embonpoint qu'il y a¬<lb/>uoit prĩs: mais qu'il ne falloit pas beau¬<lb/>coup s'en eſtõner:</orig><reg>le bon traitement qu'il y avait reçu, et l'embonpoint qu'il y avait pris: mais qu'il ne fallait pas beaucoup s'en étonner:</reg></seg> <seg xml:id="coppiedelarespon00greg_s277"><orig>Puis qu'il ny euſt ia¬<lb/>mais ſi mauuaiſe cauſe, qui ne trouua<lb/>ſon Aduocat Du Roy:</orig><reg>Puisqu'il n'y eut jamais si mauvaise cause, qui ne trouva son Avocat Du Roi:</reg></seg> <seg xml:id="coppiedelarespon00greg_s278"><orig>Ils ſceurent qu'il<lb/>ne trouua pas ceſte ſaiſon propre ny<lb/>diſpoſee pour donner lieu a telle in¬<lb/>troduction: &amp; qu'ainſi la propoſition<lb/>en demeura infructueuſe &amp; ſans effect.</orig><reg>Ils surent qu'il ne trouva pas cette saison propre ni disposée pour donner lieu à telle introduction: et qu'ainsi la proposition en demeura infructueuse et sans effet.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s279">
+            <orig><lb/>XLI.</orig>
+            <reg>XLI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s280"><orig><lb/>Quant au deüil quon porte en ceſte<lb/>ville de la mort de Monſieur de Guyſe,<lb/>&amp; de Monſieur le Cardinal ſon frere, Il<lb/>eſt ſi grand &amp; ſi extreme (comme il eſt<lb/>aiſé à recognoiſtre par les demonſtra¬<lb/>tions) qu'il ne ſe peut ſuffiſamment ex¬<lb/>primer.</orig><reg>Quant au deuil qu'on porte en cette ville de la mort de Monsieur de Guise, et de Monsieur le Cardinal son frère, Il est si grand et si extrême (comme il est aisé à reconnaître par les démonstrations) qu'il ne se peut suffisamment exprimer.</reg></seg> <seg xml:id="coppiedelarespon00greg_s281"><orig>Ie le vous teſmoigneray en<lb/>trois choſes que i'y ay remarquees (ob¬<lb/>mettant les Larmes des plus conſtans,<lb/>Les paſsions des plus retenus.</orig><reg>Je le vous témoignerai en trois choses que j'y ai remarquées (omettant les Larmes des plus constants, Les passions des plus retenus.</reg></seg> <seg xml:id="coppiedelarespon00greg_s282"><orig>Bref les<lb/>regrets indicibles de tout le monde.)<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0048.jp2/full/max/0/default.jpg" n="48" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$47/canvas"/><milestone unit="page" n="48"/></orig><reg>Bref les regrets indicibles de tout le monde.)</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s283">
+            <orig><lb/>XLII.</orig>
+            <reg>XLII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s284"><orig><lb/>La premiere:</orig><reg>La première:</reg></seg> <seg xml:id="coppiedelarespon00greg_s285"><orig>C'eſt q̃ depuis ſa mort<lb/>on n'a pas ceſſé de faire cõtinuellemẽt,<lb/>&amp; chacun iour des Proceſsions dedans<lb/>Paris, tant Les Preſtres, Les Hommes:</orig><reg resp="#relecture-claude">C'est que depuis sa mort on n'a pas cessé de faire continuellement, et chacun jour des Processions dedans Paris, tant Les Prêtres, Les Hommes:</reg></seg><seg xml:id="coppiedelarespon00greg_s286"><orig><lb/>Les femmes, Que ſpecialement tous les<lb/>petis enfans, fils &amp; filles (qu'on appelle<lb/>les Proceſsions des Innocens) leſquels<lb/>s'aſſemblent tous les iours en quelque<lb/>Egliſe deça les Ponts,</orig><reg>Les femmes, Que spécialement tous les petits enfants, fils et filles (qu'on appelle les Processions des Innocents) lesquels s'assemblent tous les jours en quelque Église deçà les Ponts,</reg></seg> <seg xml:id="coppiedelarespon00greg_s287"><orig>&amp; vont en deuo¬<lb/>tion à Saincte Geneuiefue tous à piedz<lb/>nudz: &amp; encor d'entre dix ou douze, il<lb/>s'en trouue touſiours quelqu'vn (hõme<lb/>ou femme) qui n'eſt couuert que d'vn<lb/>ſimple linge ſur ſa chemiſe.</orig><reg>et vont en dévotion à Sainte Geneviève tous à pieds nus: et encor d'entre dix ou douze, il s'en trouve toujours quelqu'un (homme ou femme) qui n'est couvert que d'un simple linge sur sa chemise.</reg></seg> <seg xml:id="coppiedelarespon00greg_s288"><orig>On y conte<lb/>quelquefois d'vne ſeule ſuitte quatre &amp;<lb/>cinq mil perſonnes:</orig><reg>On y compte quelquefois d'une seule suite quatre et cinq mille personnes:</reg></seg> <seg xml:id="coppiedelarespon00greg_s289"><orig>Et voꝰ aſſeure qu'il<lb/>ne ſe peut rien voir de plus beau, en fait<lb/>de deuotion:</orig><reg>Et vous assure qu'il ne se peut rien voir de plus beau, en fait de dévotion:</reg></seg> <seg xml:id="coppiedelarespon00greg_s290"><orig>Car iuſques à minuict les<lb/>ruës en ſont toutes couuertes, &amp; ſem¬<lb/>ble quaſi que les iours ny ſoiẽt pas aſſez<lb/>longs.<fw type="quiremarks"><lb/>L'autre</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0049.jp2/full/max/0/default.jpg" n="49" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$48/canvas"/><milestone unit="page" n="49"/></orig><reg>Car jusques à minuit les rues en sont toutes couvertes, et semble quasi que les jours n'y soient pas assez longs.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s291">
+            <orig><lb/>LXIII.</orig>
+            <reg>LXIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s292"><orig><lb/>L'autre qu'à Paris on veoid vne ſi grã¬<lb/>de reformation, au retranchement du<lb/>luxe, qu'il eſt impoſsible de le croire à<lb/>ceux qui ne le voyent, Et ſemble plu¬<lb/>ſtoſt que la bombance en ſoit mainte¬<lb/>nant du tout bãnie,</orig><reg>L'autre qu'à Paris on voit une si grande réformation, au retranchement du luxe, qu'il est impossible de le croire à ceux qui ne le voient, Et semble plutôt que la bombance en soit maintenant du tout bannie,</reg></seg> <seg xml:id="coppiedelarespon00greg_s293"><orig>que dechaſſee pour<lb/>vn temps, Iuſques là meſme, que quand<lb/>vne Damoiſelle porte non ſeulement<lb/>vne freze à la confuſion, mais vn ſimple<lb/>rabat vn peu trop long,</orig><reg>que déchassée pour un temps, Jusques là même, que quand une Demoiselle porte non seulement une fraise à la confusion, mais un simple rabat un peu trop long,</reg></seg> <seg xml:id="coppiedelarespon00greg_s294"><orig>ou des mãches<lb/>trop decouppees ou quelque autre ſu¬<lb/>pérfluité, Les autres Damoiſelles ſe iet¬<lb/>tent ſur elle, &amp; luy arrachent, où ſon<lb/>collet, où luy deſchirent ſa robbe.</orig><reg>ou des manches trop découpées ou quelque autre superfluité, Les autres Demoiselles se jettent sur elle, et lui arrachent, ou son collet, ou lui déchirent sa robe.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s295"><orig><lb/>En fin vous ne voyez plus dedans Pa¬<lb/>ris que du drap en lieu de la ſoye, &amp; de<lb/>la ſoye en lieu de l'or, leſquelles choſes<lb/>à la verité y eſtoient trop prophanees,<lb/>de ceux meſme à qui il conuenoit le<lb/>moins:</orig><reg>Enfin vous ne voyez plus dedans Paris que du drap en lieu de la soie, et de la soie en lieu de l'or, lesquelles choses à la vérité y étaient trop profanées, de ceux même à qui il convenait le moins:</reg></seg> <seg xml:id="coppiedelarespon00greg_s296"><orig>Ce que le Roy n'a iamais peu<lb/>faire obſeruer, ny par l'interpoſition<fw type="quiremarks"><lb/>G</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0050.jp2/full/max/0/default.jpg" n="50" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$49/canvas"/><milestone unit="page" n="50"/><lb/>de ſõ authorité deſloyale, ny par la for¬<lb/>ce de ſes Edicts penaux.</orig><reg>Ce que le Roi n'a jamais pu faire observer, ni par l'interposition de son autorité déloyale, ni par la force de ses Édits pénaux.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s297">
+            <orig><lb/>LXIIII.</orig>
+            <reg>LXIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s298"><orig><lb/>La derniere eſt:</orig><reg>La dernière est:</reg></seg> <seg xml:id="coppiedelarespon00greg_s299"><orig>Que iamais on ne feit<lb/>pour aucun Roy de France mort, plus<lb/>de deux ſeruices dedans Paris, l'vn à S.<lb/>Germain de Lauxerrois leur paroiſſe,<lb/>&amp; l'autre (qu'on appelle le ſeruice ſolẽ¬<lb/>nel) à noſtre Dame:</orig><reg>Que jamais on ne fit pour aucun Roi de France mort, plus de deux services dedans Paris, l'un à S. Germain de l'Auxerrois leur paroisse, et l'autre (qu'on appelle le service solennel) à Notre-Dame:</reg></seg> <seg xml:id="coppiedelarespon00greg_s300"><orig>Et pour deffunct<lb/>Monſieur de Guiſe &amp; Mõſieur le Cardi¬<lb/>nal ſon frere, l'on en dit vn en chacune<lb/>Paroiſſe de Paris, touſiours accõpagné<lb/>de l'oraiſon funebre,</orig><reg>Et pour défunt Monsieur de Guise et Monsieur le Cardinal son frère, l'on en dit un en chacune Paroisse de Paris, toujours accompagné de l'oraison funèbre,</reg></seg> <seg xml:id="coppiedelarespon00greg_s301"><orig>l'Egliſe eſtãt toute<lb/>tenduë de deüil, toute tapiſſee d'armoi¬<lb/>ries, toute ceinte de chandelles, toute<lb/>claire de la Chapelle ardente: &amp; toute<lb/>remplie d'vn monde infiny,</orig><reg>l'Église étant toute tendue de deuil, toute tapissée d'armoiries, toute ceinte de chandelles, toute claire de la Chapelle ardente: et toute remplie d'un monde infini,</reg></seg> <seg xml:id="coppiedelarespon00greg_s302"><orig>lequel on<lb/>voit aiſement eſtre infiniment triſte.</orig><reg>lequel on voit aisément être infiniment triste.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s303">
+            <orig><lb/>XXV.</orig>
+            <reg>XXV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s304"><orig><lb/>L'on a deſia commẽcé à faire leſdicts<lb/>ſeruices à S. Iean, qui eſtoit la paroiſſe<lb/>de mondit Sieur de Guyſe, depuis l'on<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0051.jp2/full/max/0/default.jpg" n="51" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$50/canvas"/><milestone unit="page" n="51"/><lb/>a continué à S. Geruais &amp; à S. Paul,</orig><reg>L'on a déjà commencé à faire lesdits services à S. Jean, qui était la paroisse de mondit Sieur de Guise, depuis l'on a continué à S. Gervais et à S. Paul,</reg></seg> <seg xml:id="coppiedelarespon00greg_s305"><orig>Et<lb/>hier ce fut à noſtre Dame, ou fut cele¬<lb/>bré le ſeruice ſolẽnel auec l'oraiſon fu¬<lb/>nebre, &amp; beaucoup de belles ceremo¬<lb/>nies (que i'obmets pour briefueté) dõt<lb/>Meſsieurs de noſtre Dame ont rempor¬<lb/>té grãde loüange pour y auoir fait vne<lb/>honorable deſpence,</orig><reg>Et hier ce fut à Notre-Dame, où fut célébré le service solennel avec l'oraison funèbre, et beaucoup de belles cérémonies (que j'omets pour brièveté) dont Messieurs de Notre-Dame ont remporté grande louange pour y avoir fait une honorable dépense,</reg></seg> <seg xml:id="coppiedelarespon00greg_s306"><orig>&amp; s'eſtre acquité<lb/>de tout fort dignement.</orig><reg>et s'être acquitté de tout fort dignement.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s307">
+            <orig><lb/>LXXVI.</orig>
+            <reg>LXXVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s308"><orig><lb/>Madame de Guyſe, comme vous<lb/>pouuez ſçauoir, accoucha derniere¬<lb/>ment de ſon fils poſt-hume, lequel on<lb/>m'a aſſeuré eſtre venu au monde, ayant<lb/>les mains iointes, meſme que toutes les<lb/>fois qu'on le deſmaillotte, il ſe trouue<lb/>touſiours en ceſte ſorte.</orig><reg>Madame de Guise, comme vous pouvez savoir, accoucha dernièrement de son fils posthume, lequel on m'a assuré être venu au monde, ayant les mains jointes, même que toutes les fois qu'on le démaillote, il se trouve toujours en cette sorte.</reg></seg> <seg xml:id="coppiedelarespon00greg_s309"><orig>Et celà, ie le tiẽs<lb/>de bonne part, autrement, cõme vous<lb/>le pouuez croire, ie ne le voudroy pas<lb/>aduancer de mon creu:</orig><reg>Et cela, je le tiens de bonne part, autrement, comme vous le pouvez croire, je ne le voudrais pas avancer de mon cru:</reg></seg> <seg xml:id="coppiedelarespon00greg_s310"><orig>L'on tient qu'il<lb/>aura pour parains, les villes de Paris,<lb/>d'Orleans, &amp; d'Amiens.<fw type="quiremarks"><lb/>G ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0052.jp2/full/max/0/default.jpg" n="52" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$51/canvas"/><milestone unit="page" n="52"/></orig><reg>L'on tient qu'il aura pour parrains, les villes de Paris, d'Orléans, et d'Amiens.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s311"><orig><lb/>Or quant à ce que vous me mãdez de<lb/>la nouuelle que vous auez eü des em¬<lb/>priſonnemens de Meſsieurs de la Court<lb/>de Parlemẽt: cela eſt vray.</orig><reg>Or quant à ce que vous me mandez de la nouvelle que vous avez eu des emprisonnements de Messieurs de la Cour de Parlement: cela est vrai.</reg></seg> <seg xml:id="coppiedelarespon00greg_s312"><orig>Ce fut le xvj.<lb/>de ce moys:</orig><reg>Ce fut le xvi. de ce mois:</reg></seg> <seg xml:id="coppiedelarespon00greg_s313"><orig>Les Pariſiens s'en glorifiẽt,<lb/>comme d'vn excellent exploit d'armes,<lb/>&amp; diſent que S. Marceau leur Patrõ ſouz<lb/>le nom d'vn autre S. Marceau Pape (du¬<lb/>quel ce iour là c'eſtoit la feſte ) y opera<lb/>diuinement, à cauſe de l'affinité, ou plu¬<lb/>ſtoſt de l'identité de leurs noms.</orig><reg>Les Parisiens s'en glorifient, comme d'un excellent exploit d'armes, et disent que S. Marceau leur Patron sous le nom d'un autre S. Marceau Pape (duquel ce jour-là c'était la fête ) y opéra divinement, à cause de l'affinité, ou plutôt de l'identité de leurs noms.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s314">
+            <orig><lb/>LXVIII.</orig>
+            <reg>LXVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s315"><orig><lb/>Quant à du Belloy, il fut retiré du Pa¬<lb/>lais, &amp; mené en la Baſtille, &amp; s'en fallut<lb/>peu que le peuple ne le maſſacraſt, tant<lb/>il eſtoit animé cõtre luy:</orig><reg>Quant à du Belloy, il fut retiré du Palais, et mené en la Bastille, et s'en fallut peu que le peuple ne le massacrât, tant il était animé contre lui:</reg></seg> <seg xml:id="coppiedelarespon00greg_s316"><orig>Mais quelques<lb/>Predicateurs de Paris qui le cõduiſoiẽt<lb/>quant &amp; quant les ſatellites appaiſerẽt<lb/>la furie populaire, remonſtrans qu'il ne<lb/>demanderoit pas mieux q̃ d'eſtre quit¬<lb/>te de ce monde à ſi bon marché.<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0053.jp2/full/max/0/default.jpg" n="53" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$52/canvas"/><milestone unit="page" n="53"/></orig><reg resp="#relecture-claude">Mais quelques Prédicateurs de Paris qui le conduisaient quant et quant les satellites apaisèrent la furie populaire, remontrant qu'il ne demanderait pas mieux que d'être quitte de ce monde à si bon marché.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s317">
+            <orig><lb/>XLIX.</orig>
+            <reg>XLIX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s318"><orig><lb/>Or depuis leſdits empriſonnemens<lb/>( &amp; eſlargiſſemens de quelques vns) Le<lb/>Parlement n'a pas delaiſſé de cõtinuer,<lb/>&amp; meſmement deux iours apres, il au¬<lb/>thoriſa tout ce que la Ville deſiroit de<lb/>luy,</orig><reg>Or depuis lesdits emprisonnements ( et élargissements de quelques uns) Le Parlement n'a pas délaissé de continuer, et mêmement deux jours après, il autorisa tout ce que la Ville désirait de lui,</reg></seg> <seg xml:id="coppiedelarespon00greg_s319"><orig>tant pour la leuee des deniers ja<lb/>faicte (en laquelle ils auoient tous con¬<lb/>tribué comme les autres) Qu'auſsi pour<lb/>les autres leuees d'hommes &amp; de tail¬<lb/>les,</orig><reg>tant pour la levée des deniers jà faite (en laquelle ils avaient tous contribué comme les autres) Qu'aussi pour les autres levées d'hommes et de tailles,</reg></seg> <seg xml:id="coppiedelarespon00greg_s320"><orig>qui eſtoient encor à faire.</orig><reg>qui étaient encor à faire.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s321"><orig><lb/>Le meſme Parlement, depuis quatre<lb/>iours en ça a reuoqué la Cõmiſsion que<lb/>le Roy auoit decernee &amp; adreſſee au<lb/>grand Conſeil, pour faire le proces à<lb/>deffunct Monſieur de Guyſe,</orig><reg>Le même Parlement, depuis quatre jours en çà a révoqué la Commission que le Roi avait décernée et adressée au grand Conseil, pour faire le procès à défunt Monsieur de Guise,</reg></seg> <seg xml:id="coppiedelarespon00greg_s322"><orig>auec def¬<lb/>fence d'en cognoiſtre, ny de paſſer oul¬<lb/>tre, ſur peine d'attentat: &amp; d'autãt que<lb/>Bloys ſẽbloit inacceſsible pour faire les<lb/>ſignifications requiſes dudit Arreſt,</orig><reg>avec défense d'en connaître, ni de passer outre, sur peine d'attentat: et d'autant que Blois semblait inaccessible pour faire les significations requises dudit Arrêt,</reg></seg> <seg xml:id="coppiedelarespon00greg_s323"><orig>La<lb/>Cour ordonna que les exploicts &amp; aſsi¬<lb/>gnatiõs, qui ſeroiẽt faites aux plus pro¬<fw type="quiremarks"><lb/>G iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0054.jp2/full/max/0/default.jpg" n="54" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$53/canvas"/><milestone unit="page" n="54"/><lb/>chaines Villes de Bloys, ſeroient auſsi<lb/>bonnes &amp; vallables, que ſi elles eſtoient<lb/>faites dedans Bloys meſme,</orig><reg>La Cour ordonna que les exploits et assignations, qui seraient faites aux plus prochaines Villes de Blois, seraient aussi bonnes et valables, que si elles étaient faites dedans Blois même,</reg></seg> <seg xml:id="coppiedelarespon00greg_s324"><orig>au domi¬<lb/>cils &amp; perſonnes de ceux à qui il pour¬<lb/>roit toucher &amp; appartenir.</orig><reg>aux domiciles et personnes de ceux à qui il pourrait toucher et appartenir.</reg></seg></p>
+        <p><seg xml:id="coppiedelarespon00greg_s325"><orig><lb/>Depuis le meſme temps auſsi, il a reſ¬<lb/>pondu la requeſte preſentee par Mada¬<lb/>me de Guyſe, pour informer contre les<lb/>aſſaſsinnateurs de deffunt Monſieur de<lb/>Guyſe,</orig><reg>Depuis le même temps aussi, il a répondu la requête présentée par Madame de Guise, pour informer contre les assassinateurs de défunt Monsieur de Guise,</reg></seg> <seg xml:id="coppiedelarespon00greg_s326"><orig>auſquels i'eſtime qu'on fera le<lb/>proces &amp; n'en attens rien moins, ſinon<lb/>que l'vn de ſes iours l'on verra leurs ef¬<lb/>figies en la place de Greue.</orig><reg>auxquels j'estime qu'on fera le procès et n'en attends rien moins, sinon que l'un de ces jours l'on verra leurs effigies en la place de Grève.</reg></seg> <seg xml:id="coppiedelarespon00greg_s327"><orig>Si donques<lb/>l'on ne les peut apprehender au colet.</orig><reg>Si donc l'on ne les peut appréhender au collet.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s328">
+            <orig><lb/>L.</orig>
+            <reg>L.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s329">
+            <orig><lb/>Ie croy que vous ſçauez bien qu'on a<lb/>ſubſtitué vn Procureur general &amp; deux<lb/>Aduocats du Roy, au lieu des abſens:</orig>
+            <reg>Je crois que vous savez bien qu'on a substitué un Procureur général et deux Avocats du Roi, au lieu des absents:</reg>
+          </seg>
+          <seg xml:id="coppiedelarespon00greg_s330">
+            <orig><lb/>Comme auſsi qu'au parauant la conclu¬<lb/>ſion des Eſtatz, Meſsieurs de Paris a¬<lb/>uoient reuoqué les pouuoirs de leurs<lb/>deputez &amp; proteſté de nullité de tout<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0055.jp2/full/max/0/default.jpg" n="55" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$54/canvas"/><milestone unit="page" n="55"/><lb/>ce qu'ils feroient, ou deſia ſeroit faict,<lb/>depuis la mort de deffunct Monſieur de<lb/>Guyſe.</orig>
+            <reg>Comme aussi qu'auparavant la conclusion des États, Messieurs de Paris avaient révoqué les pouvoirs de leurs députés et protesté de nullité de tout ce qu'ils feraient, ou déjà serait fait, depuis la mort de défunt Monsieur de Guise.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s331">
+            <orig><lb/>LI.</orig>
+            <reg>LI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s332"><orig><lb/>Quant à Monſieur l'Eueſque de Pa¬<lb/>ris, on luy a enioinct de retourner en<lb/>ceſte ville &amp; d'y venir faire la reſidance<lb/>actuelle qu'il y doit d'office:</orig><reg>Quant à Monsieur l'Évêque de Paris, on lui a enjoint de retourner en cette ville et d'y venir faire la résidence actuelle qu'il y doit d'office:</reg></seg> <seg xml:id="coppiedelarespon00greg_s333"><orig>Autremẽt<lb/>qu'il ſera pourueu à l'Eueſché d'vn au¬<lb/>tre Paſteur.</orig><reg>Autrement qu'il sera pourvu à l'Évêché d'un autre Pasteur.</reg></seg></p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s334">
+            <orig><lb/>L'on m'a dit que Meſsieurs de Paris<lb/>auoient des memoires de tout ce qu'il a<lb/>dit, faict, &amp; negotié depuis qu'il eſt ſor¬<lb/>ty de ceſte ville, Mais on ne ma peu di¬<lb/>re ce qu'ils contiennent.</orig>
+            <reg>L'on m'a dit que Messieurs de Paris avaient des mémoires de tout ce qu'il a dit, fait, et négocié depuis qu'il est sorti de cette ville, Mais on ne m'a pu dire ce qu'ils contiennent.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s335">
+            <orig><lb/>LII.</orig>
+            <reg>LII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedelarespon00greg_s336"><orig><lb/>Quant au Heraut d'arme qui eſtoit<lb/>venu en ceſte ville, de la part du Roy,<lb/>pour commander à Monſieur d'Au¬<lb/>malle d'en ſortir dedans trois iours, &amp; à<lb/>tous eſtrangers d'en vuyder dedans le<lb/>meſme temps,</orig><reg>Quant au Héraut d'arme qui était venu en cette ville, de la part du Roi, pour commander à Monsieur d'Aumalle d'en sortir dedans trois jours, et à tous étrangers d'en vider dedans le même temps,</reg></seg> <seg xml:id="coppiedelarespon00greg_s337"><orig>&amp; à faute de ce faire qu'il<pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0056.jp2/full/max/0/default.jpg" n="56" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$55/canvas"/><milestone unit="page" n="56"/><lb/>interdiſoit le Parlement, La chambre<lb/>des Comptes &amp; toutes autres Iuriſdi¬<lb/>ctions, ie croy qu'il ne fut pas ſeulement<lb/>ouy,</orig><reg>et à faute de ce faire qu'il interdisait le Parlement, La chambre des Comptes et toutes autres Juridictions, je crois qu'il ne fut pas seulement ouï,</reg></seg> <seg xml:id="coppiedelarespon00greg_s338"><orig>à tout le moins ſon audiance luy<lb/>fut peu fructueuſe, Que ſi la populace<lb/>euſt eſté creuë, il euſt eſpouſé la priſon:<lb/>car elle crioit en public qu'il ne falloit<lb/>pas garder la foy à celuy qui leur auoit<lb/>plꝰ que barbaremẽt violee.</orig><reg>à tout le moins son audience lui fut peu fructueuse, Que si la populace eût été crue, il eût épousé la prison: car elle criait en public qu'il ne fallait pas garder la foi à celui qui leur avait plus que barbarement violée.</reg></seg> <seg xml:id="coppiedelarespon00greg_s339"><orig>Toutesfois<lb/>pour cela, il n'euſt ny receut aucũ tort,<lb/>Mais ie m'aſſeure bien qu'il euſt ſi belle<lb/>peur qu'il ne luy reſta aucune enuie d'y<lb/>retourner.</orig><reg>Toutefois pour cela, il n'eut ni reçut aucun tort, Mais je m'assure bien qu'il eut si belle peur qu'il ne lui resta aucune envie d'y retourner.</reg></seg></p>
+        <p>
+          <seg xml:id="coppiedelarespon00greg_s340">
+            <orig><lb/>Voila ce que pour le preſent ie vous<lb/>puis dire de l'Eſtat de nos affaires, tant<lb/>Polytiques que Militaires, &amp; d'autant<lb/>que en l'endroict ou ie ſuis tombé ſur le<lb/>propos de celles qui nous concernent<lb/>le plus, Ie vous en ay dit cordialement<lb/>&amp; cãdidemẽt mõ aduis &amp; mon opiniõ.</orig>
+            <reg>Voilà ce que pour le présent je vous puis dire de l'État de nos affaires, tant Politiques que Militaires, et d'autant que en l'endroit où je suis tombé sur le propos de celles qui nous concernent le plus, Je vous en ai dit cordialement et candidement mon avis et mon opinion.</reg>
+          </seg>
+          <seg xml:id="coppiedelarespon00greg_s341">
+            <orig><lb/>Ie n'allõgeray la preſente que de l'offre<fw type="quiremarks"><lb/>tres-</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0057.jp2/full/max/0/default.jpg" n="57" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$56/canvas"/><milestone unit="page" n="57"/><lb/>tres humble que ie vous faits, &amp; de<lb/>moy, &amp; de mon ſeruice lequel ie vous<lb/>rendray toute ma vie, d'auſsi bonne<lb/>volonté qu'humblement ie vous baiſe<lb/>les mains, &amp; prie le Seigneur vous tenir<lb/>&amp; maintenir,</orig>
+            <reg>Je n'allongerai la présente que de l'offre très humble que je vous fais, et de moi, et de mon service lequel je vous rendrai toute ma vie, d'aussi bonne volonté qu'humblement je vous baise les mains, et prie le Seigneur vous tenir et maintenir,</reg>
+          </seg>
+        </p>
+        <p rend="styled"><seg xml:id="coppiedelarespon00greg_s342"><orig><lb/>Monſieur en ſa ſaincte garde.</orig><reg>Monsieur en sa sainte garde.</reg></seg> <seg xml:id="coppiedelarespon00greg_s343"><orig>De Paris ce<lb/>trentieſme &amp; penultieſme de Januier<lb/>1589.</orig><reg>De Paris ce trentième et pénultième de Janvier 1589.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="coppiedelarespon00greg_s344">
+            <orig><lb/>Voſtre ſeruiteur, frere, &amp; plus aſſeuré<lb/>amy à vous oheyr,</orig>
+            <reg>Votre serviteur, frère, et plus assuré ami à vous obéir,</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="coppiedelarespon00greg_s345">
+            <orig><lb/>N. L. D. I.</orig>
+            <reg>N. L. D. I.</reg>
+          </seg>
+        </signed>
+        <fw type="quiremarks"><lb/>H</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0058.jp2/full/max/0/default.jpg" n="58" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$57/canvas"/>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s346">
+            <orig><lb/>Le Catholique qui a mis au net &amp; faict<lb/>Imprimer les precedentes Mißiues,<lb/>Au Lecteur Catholique.</orig>
+            <reg>Le Catholique qui a mis au net et fait Imprimer les précédentes Missives, Au Lecteur Catholique.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s347">
+            <orig><lb/>QVATRAIN.</orig>
+            <reg>QUATRAIN.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s348">
+              <orig><lb/><hi rend="drop-capital">I</hi>Vſques à quant (Lecteur) ſeras-tu ſoucieux</orig>
+              <reg resp="#relecture-claude">JUsques à quand (Lecteur) seras-tu soucieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s349">
+              <orig><lb/>Du ſuccez de ce temps? Vois-tu pas Dieu, Les</orig>
+              <reg>Du succès de ce temps? Vois-tu pas Dieu, Les</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s350">
+              <orig><lb/>Cieux,</orig>
+              <reg>Cieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s351">
+              <orig><lb/>Et le tout qui te rit: Tes ennemis de rage</orig>
+              <reg>Et le tout qui te rit: Tes ennemis de rage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s352">
+              <orig><lb/>T'en donnent malgré-eux vn ample teſmoignage.</orig>
+              <reg>T'en donnent malgré-eux un ample témoignage.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s353">
+            <orig><lb/>Epigramme du meſme Catholique au<lb/>meſme Lecteur.</orig>
+            <reg>Épigramme du même Catholique au même Lecteur.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s354">
+              <orig><lb/><hi rend="drop-capital">I</hi>E ſçay fort bien Lecteur le deſir que tu as</orig>
+              <reg>JE sais fort bien Lecteur le désir que tu as</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s355">
+              <orig><lb/>De ſçauoir de cés deux Arch'conteurs de<lb/>nouuelle</orig>
+              <reg>De savoir de ces deux Arch'conteurs de nouvelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s356">
+              <orig><lb/>Et le nom &amp; l'Eſtat: Mais toy tu ne ſçais pas</orig>
+              <reg>Et le nom et l'État: Mais toi tu ne sais pas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s357">
+              <orig><lb/>La raiſon qui me tient iuſtement en ceruelle</orig>
+              <reg>La raison qui me tient justement en cervelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s358">
+              <orig><lb/>De me taire: C'eſt que, Pour l'vn il ſeroit vain:</orig>
+              <reg>De me taire: C'est que, Pour l'un il serait vain:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s359">
+              <orig><lb/>Car il n'eſt d'entre nous reconneu de perſonne:</orig>
+              <reg>Car il n'est d'entre nous reconnu de personne:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s360">
+              <orig><lb/>Ie te dis ſeulement qu'il eſt homme de bien</orig>
+              <reg>Je te dis seulement qu'il est homme de bien</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s361">
+              <orig><lb/>Au Cabinet ſecret du plus ſcelerat homme</orig>
+              <reg>Au Cabinet secret du plus scélérat homme</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s362">
+              <orig><lb/>Qui iamais ayt eſté. Pour l'autre, ie ne veux</orig>
+              <reg>Qui jamais ait été. Pour l'autre, je ne veux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s363">
+              <orig><lb/>A ſa fame conneuë apporter aucun ombre,</orig>
+              <reg>À sa fame connue apporter aucun ombre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s364">
+              <orig><lb/>Ny obſcurcir ſon nom, ny ſes faicts valleureux</orig>
+              <reg>Ni obscurcir son nom, ni ses faits valeureux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s365">
+              <orig><lb/>Car il eſt ia en lieu aſſez obſcur &amp; ſombre</orig>
+              <reg>Car il est jà en lieu assez obscur et sombre</reg>
+            </seg>
+          </l>
+        </lg>
+        <quote>
+          <seg xml:id="coppiedelarespon00greg_s366">
+            <orig><lb/>Per diem ſol non vret eum, neque Luna per noctem.</orig>
+            <reg>Per diem sol non uret eum, neque Luna per noctem.</reg>
+          </seg>
+        </quote>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0059.jp2/full/max/0/default.jpg" n="59" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$58/canvas"/>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s367">
+            <orig><lb/>Epigrame du meſme Catholique.</orig>
+            <reg>Épigramme du même Catholique.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s368">
+              <orig><lb/><hi rend="drop-capital">I</hi>E trouue qu'on a tort d'auoir mis en priſon,</orig>
+              <reg>JE trouve qu'on a tort d'avoir mis en prison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s369">
+              <orig><lb/>Celuy qui a predit, ce qu'en ceſte ſaiſon</orig>
+              <reg>Celui qui a prédit, ce qu'en cette saison</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s370">
+              <orig><lb/>Nous voyons clerement arriué par effect:</orig>
+              <reg>Nous voyons clairement arrivé par effet:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s371">
+              <orig><lb/>Si ce n'eſt qu'il l'ait dit à ſon treſgrand regret.</orig>
+              <reg>Si ce n'est qu'il l'ait dit à son très grand regret.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s372">
+            <orig><lb/>Vn Pariſien au Catholique qui nous<lb/>a mis au net ces nouuelles.</orig>
+            <reg>Un Parisien au Catholique qui nous a mis au net ces nouvelles.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s373">
+              <orig><lb/><hi rend="drop-capital">O</hi>Dieu qu'ay-ie entendu? ne ſe peut-il pas faire</orig>
+              <reg>Ô Dieu qu'ai-je entendu? ne se peut-il pas faire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s374">
+              <orig><lb/>Que ie puiſſe alleger mes eſprits auxieux,</orig>
+              <reg>Que je puisse alléger mes esprits anxieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s375">
+              <orig><lb/>De cognoiſtre celuy qui d'vn ſtil gratieux,</orig>
+              <reg>De connaître celui qui d'un style gracieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s376">
+              <orig><lb/>Sçait ces nouuelles-cy tãt biẽ mettre en lumiere?</orig>
+              <reg>Sait ces nouvelles-ci tant bien mettre en lumière?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s377">
+              <orig><lb/>Qui d'vne affection parfaictement entiere,</orig>
+              <reg>Qui d'une affection parfaitement entière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s378">
+              <orig><lb/>Sçait ſi bien loüanger les effects glorieux</orig>
+              <reg>Sait si bien louanger les effets glorieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s379">
+              <orig><lb/>De Nous, &amp; de Celuy, qui l'enclos ſpatieux</orig>
+              <reg>De Nous, et de Celui, qui l'enclos spacieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s380">
+              <orig><lb/>De noſtre grãd Paris, &amp; gouuerne &amp; tempere:</orig>
+              <reg>De notre grand Paris, et gouverne et tempère:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s381">
+              <orig><lb/>Qui les plus froids rechauffe, &amp; aſſeure plus fort</orig>
+              <reg>Qui les plus froids réchauffe, et assure plus fort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s382">
+              <orig><lb/>Ceux, qui gelez de peur, n'eſperẽt que la mort:</orig>
+              <reg>Ceux, qui gelés de peur, n'espèrent que la mort:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s383">
+              <orig><lb/>Mais quel pourroit-il eſtre? eſt-ce quelque</orig>
+              <reg>Mais quel pourrait-il être? est-ce quelque</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s384">
+              <orig><lb/>eſtrange homme,</orig>
+              <reg>étrange homme,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s385">
+              <orig><lb/>Allemant, Eſpagnol, ou bien Italien?</orig>
+              <reg>Allemand, Espagnol, ou bien Italien?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s386">
+              <orig><lb/>Nõ c'eſt noſtre voiſin, à nous de nom cõforme:</orig>
+              <reg>Non c'est notre voisin, à nous de nom conforme:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s387">
+              <orig><lb/>Car hormis vn croiſſant, il eſt Pariſien.</orig>
+              <reg>Car hormis un croissant, il est Parisien.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>H ij</fw>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0060.jp2/full/max/0/default.jpg" n="60" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$59/canvas"/>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s388">
+            <orig><lb/>Le meſme au meſme.</orig>
+            <reg>Le même au même.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s389">
+            <orig><lb/>SONNET.</orig>
+            <reg>SONNET.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s390">
+              <orig><lb/><hi rend="drop-capital">Q</hi>Vand ie diray que Mars, le guerrier des grãds</orig>
+              <reg>QUand je dirai que Mars, le guerrier des grands</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s391">
+              <orig><lb/>Dieux,</orig>
+              <reg>Dieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s392">
+              <orig><lb/>Ne peut eſtre vaincu: mais que touſiours il dõpte</orig>
+              <reg>Ne peut être vaincu: mais que toujours il dompte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s393">
+              <orig><lb/>D'vn ĩuincible bras, ſoit Roy, ſoit Duc, ſoit Cõte,</orig>
+              <reg>D'un invincible bras, soit Roi, soit Duc, soit Comte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s394">
+              <orig><lb/>Et tous ceux qu'il luy plaiſt, tãt ſoient-ils furieux</orig>
+              <reg>Et tous ceux qu'il lui plaît, tant soient-ils furieux</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s395">
+              <orig><lb/>Quand auſsi ie diray, que cil qui curieux</orig>
+              <reg>Quand aussi je dirai, que cil qui curieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s396">
+              <orig><lb/>D'vn parler graue &amp; doux ces nouuelles raconte,</orig>
+              <reg>D'un parler grave et doux ces nouvelles raconte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s397">
+              <orig><lb/>Ne peut eſtre dõpté: Aĩs touſiours qu'il ſurmõte</orig>
+              <reg>Ne peut être dompté: Ains toujours qu'il surmonte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s398">
+              <orig><lb/>Er triomphant qu'il eſt de tous victorieux,</orig>
+              <reg>Et triomphant qu'il est de tous victorieux,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s399">
+              <orig><lb/>Mon propos ſera vray: Oy mais quelqu'vn poſsible</orig>
+              <reg>Mon propos sera vrai: Oui mais quelqu'un possible</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s400">
+              <orig><lb/>Me dira que ie faux: Car ſi Mars inuincible</orig>
+              <reg>Me dira que je faux: Car si Mars invincible</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s401">
+              <orig><lb/>Peut vaincre tout, il peut auſsi vaincre l'Autheur.</orig>
+              <reg>Peut vaincre tout, il peut aussi vaincre l'Auteur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s402">
+              <orig><lb/>Ie reſponds que l'Autheur à pareil aduantage,</orig>
+              <reg>Je réponds que l'Auteur a pareil avantage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s403">
+              <orig><lb/>Qui entend mon propos, ne m'appelle menteur:</orig>
+              <reg>Qui entend mon propos, ne m'appelle menteur:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s404">
+              <orig><lb/>Son nom, ſans ſa valeur, en donne teſmoignage.</orig>
+              <reg>Son nom, sans sa valeur, en donne témoignage.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0061.jp2/full/max/0/default.jpg" n="61" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$60/canvas"/>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s405">
+            <orig><lb/>Vn autre Pariſien au meſme<lb/>Catholique.</orig>
+            <reg>Un autre Parisien au même Catholique.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s406">
+            <orig><lb/>SONNET.</orig>
+            <reg>SONNET.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s407">
+              <orig><lb/><hi rend="drop-capital">M</hi>On Dieu qui gouuernez noz cœurs &amp; no¬<lb/>ſtre vie</orig>
+              <reg>MOn Dieu qui gouvernez nos cœurs et notre vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s408">
+              <orig><lb/>Recõpẽſez d'ẽhaut, C'eſt Auſtraſiẽ Gaulois</orig>
+              <reg>Récompensez d'en haut, Cet Austrasien Gaulois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s409">
+              <orig><lb/>Par la langue duquel vous auez ceſte fois</orig>
+              <reg>Par la langue duquel vous avez cette fois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s410">
+              <orig><lb/>Fait ceſte fuite entendre, Auant que fut vnie</orig>
+              <reg>Fait cette fuite entendre, Avant que fut unie</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s411">
+              <orig><lb/>L'armee du preux Duc à la ville munie</orig>
+              <reg>L'armée du preux Duc à la ville munie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s412">
+              <orig><lb/>De zelez Catholiques. Au vif ſon de ſa voix</orig>
+              <reg>De zélés Catholiques. Au vif son de sa voix</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s413">
+              <orig><lb/>Il a toſt r'aſſeuré les eſprits des François</orig>
+              <reg>Il a tôt rassuré les esprits des Français</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s414">
+              <orig><lb/>Qui pãchoiẽt ſouz le ioug de la troupe ennemie.</orig>
+              <reg>Qui penchaient sous le joug de la troupe ennemie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s415">
+              <orig><lb/>Au doux chant de Muſee vne ville print fin.</orig>
+              <reg>Au doux chant de Musée une ville prit fin.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s416">
+              <orig><lb/>Par ſes bonnes nouuelles exempts ſont du deſtin</orig>
+              <reg>Par ses bonnes nouvelles exempts sont du destin</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s417">
+              <orig><lb/>Preparé par ſes mots, Orleans &amp; la France.</orig>
+              <reg>Préparé par ses mots, Orléans et la France.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s418">
+              <orig><lb/>Par ſes bonnes nouuelles eſt chacun reſiouy:</orig>
+              <reg>Par ses bonnes nouvelles est chacun réjoui:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s419">
+              <orig><lb/>Sans elles l'on ne ſçeut le bõ heur d'auiourdhuy:</orig>
+              <reg>Sans elles l'on ne sut le bonheur d'aujourd'hui:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s420">
+              <orig><lb/>Sans ce preſage ſainct nous eſtiõs ſans puiſſance.</orig>
+              <reg>Sans ce présage saint nous étions sans puissance.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0062.jp2/full/max/0/default.jpg" n="62" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$61/canvas"/>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s421">
+            <orig><lb/>Eiuſdem Epigramma.</orig>
+            <reg>Ejusdem Epigramma.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="coppiedelarespon00greg_s422">
+            <orig><lb/>EIDEM.</orig>
+            <reg>EIDEM.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s423">
+              <orig><lb/><hi rend="drop-capital">N</hi>ON minor eſt Noſtro veraci virtus Aſyllæ</orig>
+              <reg>NON minor est Nostro veraci virtus Asyllæ</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s424">
+              <orig><lb/>Prædixiſſe ſuo ſanguinis ore tabem,</orig>
+              <reg>Prædixisse suo sanguinis ore tabem,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s425">
+              <orig><lb/> Quam qui tela manu trepidos intorſerit hostes,</orig>
+              <reg>Quam qui tela manu trepidos intorserit hostes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s426">
+              <orig><lb/>Et cuius iaculis terga dedere fugæ.</orig>
+              <reg>Et cujus jaculis terga dedere fugæ.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s427">
+              <orig><lb/>Qui quondam inſignis retuliſſet ſigna tropbæi</orig>
+              <reg>Qui quondam insignis retulisset signa trophæi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s428">
+              <orig><lb/>Prima, dabant ſubito præmia largua manu:</orig>
+              <reg>Prima, dabant subito præmia largua manu:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s429">
+              <orig><lb/>Nonne ergo dabimus celebrem isti iure coronam,</orig>
+              <reg>Nonne ergo dabimus celebrem isti jure coronam,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s430">
+              <orig><lb/>Cuius lingua dedit quod potis eſt nemini?</orig>
+              <reg>Cujus lingua dedit quod potis est nemini?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s431">
+              <orig><lb/>Hic dictis pugnas moderat, velut Aeolus Euros:</orig>
+              <reg>Hic dictis pugnas moderat, velut Aeolus Euros:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="coppiedelarespon00greg_s432">
+              <orig><lb/>Lætitiam haud Dux: ſed fauſta Nouella dedit.</orig>
+              <reg>Lætitiam haud Dux: sed fausta Novella dedit.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0063.jp2/full/max/0/default.jpg" n="63" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$62/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedelarespon00greg%2Fcoppiedelarespon00greg_jp2.zip%2Fcoppiedelarespon00greg_jp2%2Fcoppiedelarespon00greg_0064.jp2/full/max/0/default.jpg" n="64" corresp="https://iiif.archive.org/iiif/coppiedelarespon00greg$63/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

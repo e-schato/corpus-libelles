@@ -1,0 +1,1220 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Édict du roy, sur le pris des especes d'or et d'argent qu'il veut avoir cours en son royaume, païs, terres et seigneuries de son obeïssance, par forme de tollerance et prouision</title>
+        <author>
+          <orgName>France</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="85">85 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0142</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France</orgName>
+          </author>
+          <title>Édict du roy, sur le pris des especes d'or et d'argent qu'il veut avoir cours en son royaume, païs, terres et seigneuries de son obeïssance, par forme de tollerance et prouision</title>
+          <publisher>par Benoist Odo</publisher>
+          <date when="1571">1571</date>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Firenze</settlement>
+            <repository>Biblioteca nazionale centrale di Firenze</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <respStmt>
+                  <resp>Images</resp>
+                  <orgName>Google Books</orgName>
+                </respStmt>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">bub_gb_VcOT-OHsB7oC</idno>
+                <idno type="ARK">ark:/13960/t00z9zz00</idno>
+                <ref target="https://archive.org/details/bub_gb_VcOT-OHsB7oC">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-26">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-26">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-26">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0142</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0000.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$0/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>B. N. C.<lb/>FIRENZE<lb/>1070<lb/>1</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0001.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$1/canvas"/>
+        <note type="handwritten"><lb/>1070.1</note>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0002.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$2/canvas"/>
+          <ab>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s1">
+              <orig><lb/>EDICT</orig>
+              <reg>ÉDIT</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s2">
+              <orig><lb/>DV ROY, SVR</orig>
+              <reg>DU ROI, SUR</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s3">
+              <orig><lb/>LE PRIS DES ESPECES</orig>
+              <reg>LE PRIX DES ESPÈCES</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s4">
+              <orig><lb/>D'OR ET D'ARGENT</orig>
+              <reg>D'OR ET D'ARGENT</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s5">
+              <orig><lb/>qu'il veut auoir cours en ſon</orig>
+              <reg>qu'il veut avoir cours en son</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s6">
+              <orig><lb/>Royaume, païs, terres &amp; ſei¬<lb/>gneuries de ſon obeïſſan¬<lb/>ce, par forme de tolle¬<lb/>rance &amp; pro¬<lb/>uiſion.</orig>
+              <reg>Royaume, pays, terres et seigneuries de son obéissance, par forme de tolérance et provision.</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s7">
+              <orig><lb/>A LYON,</orig>
+              <reg>À LYON,</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s8">
+              <orig><lb/>Par Benoiſt Odo.</orig>
+              <reg>Par Benoît Odo.</reg>
+            </seg>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s9">
+              <orig><lb/>1571</orig>
+              <reg>1571</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <note type="handwritten"><lb/>1070<lb/>1</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0003.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$3/canvas"/>
+          <p rend="styled"><seg xml:id="bub_gb_VcOT-OHsB7oC_s10"><orig><lb/>Leuës &amp; publiees à ſon de trompe &amp;<lb/>cry public, par les carrefours de la ville<lb/>&amp; faulsbourgs de Paris, lieux &amp; pla¬<lb/>ces accoustumez à faire crys &amp; publica¬<lb/>tions,</orig><reg>Lues et publiées à son de trompe et cri public, par les carrefours de la ville et faubourgs de Paris, lieux et places accoutumés à faire cris et publications,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s11"><orig>par moy Paſquier Roßignol, crieur<lb/>iuré du Roy nostre ſire, és villes Preuo¬<lb/>ſté &amp; Viconté de Paris, accompaigné de<lb/>Michel Noiret, trompette iuré dudit Sei<lb break="no"/>gneur &amp; de trois autres trompettes aßi¬<lb/>ſté,</orig><reg>par moi Pasquier Rossignol, crieur juré du Roi notre sire, ès villes Prévôté et Vicomté de Paris, accompagné de Michel Noiret, trompette juré dudit Seigneur et de trois autres trompettes assisté,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s12"><orig>de maistre Estienne de Brizac com¬<lb/>mis au Greffier de ladicte Court des mon¬<lb/>noyes &amp; Charles Iamet Huißier en ladi¬<lb/>cte Court, le ſamedy cinquieſme iour de<lb/>May l'an mil cinq cens ſoixãte &amp; vnze.</orig><reg resp="#relecture-claude">de maître Estienne de Brizac commis au Greffier de ladite Cour des monnaies et Charles Jamet Huissier en ladite Cour, le samedi cinquième jour de Mai l'an mil cinq cent soixante-et-onze.</reg></seg></p>
+          <signed>
+            <seg xml:id="bub_gb_VcOT-OHsB7oC_s13">
+              <orig><lb/>Signé P. ROSSIGNOL.</orig>
+              <reg>Signé P. ROSSIGNOL.</reg>
+            </seg>
+          </signed>
+          <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0004.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$4/canvas"/>
+          <note type="handwritten"><lb/>2</note>
+        </div>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s14">
+            <orig><lb/>EDICT DV ROY SVR<lb/>le pris des especes d'or &amp; d'argent<lb/>qu'il veut auoir cours en ſon Royau¬<lb/>me, pays, terres &amp; ſeigneuries de<lb/>ſon obeyſſance par forme de tolleran¬<lb/>ce &amp; prouiſion.</orig>
+            <reg>ÉDIT DU ROI SUR le prix des espèces d'or et d'argent qu'il veut avoir cours en son Royaume, pays, terres et seigneuries de son obéissance par forme de tolérance et provision.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s15"><orig><lb/><hi rend="drop-capital">C</hi>HARLES par la<lb/>grace de Dieu Roy<lb/>de France.</orig><reg>CHARLES par la grâce de Dieu Roi de France.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s16"><orig>A tous<lb/>ceux qui ces preſen¬<lb/>tes lettres verront,<lb/>Comme pour le ſin¬<lb/>gulier deſir que nous auons de pour¬<lb/>ueoir au grãd deſordre eſtant de pre¬<lb/>ſent au faict de noz monnoyes,</orig><reg>À tous ceux qui ces présentes lettres verront, Comme pour le singulier désir que nous avons de pourvoir au grand désordre étant de présent au fait de nos monnaies,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s17"><orig>à cau¬<lb/>ſe du cours exceſsif que l'on donne<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0005.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$5/canvas"/><lb/>aux eſpeces d'or, ſpeciallement aux<lb/>eſtrangeres: &amp; les reduire au pris de<lb/>noſtre ordonnãce de l'an mille cinq<lb/>cens ſoixante &amp; vn,</orig><reg resp="#relecture-claude">à cause du cours excessif que l'on donne aux espèces d'or, spécialement aux étrangères: et les réduire au prix de notre ordonnance de l'an mille cinq cent soixante-et-un,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s18"><orig>&amp; par meſme<lb/>moyen empeſcher le tranſport hors<lb/>de noſtre Royaume des bonnes eſ¬<lb/>peces d'argent qui y ont cours pour<lb/>eſtre conuerties en monnoye plus<lb/>foible que la noſtre,</orig><reg>et par même moyen empêcher le transport hors de notre Royaume des bonnes espèces d'argent qui y ont cours pour être converties en monnaie plus faible que la nôtre,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s19"><orig>dont noſtre roy¬<lb/>aume eſt remply en diuers endroits<lb/>au grand preiudice &amp; dommage de<lb/>nous &amp; de noz ſubiects.</orig><reg>dont notre royaume est rempli en divers endroits au grand préjudice et dommage de nous et de nos sujets.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s20"><orig>Nous ayons<lb/>faict aſſembler en ceſte noſtre ville<lb/>de Paris pluſieurs notables perſon¬<lb/>nes verſez &amp; experimentez audit<lb/>faict des monnoyes, auec aucuns con<lb break="no"/>ſeilliers de noſtre priué conſeil,</orig><reg>Nous ayons fait assembler en cette notre ville de Paris plusieurs notables personnes versés et expérimentés audit fait des monnaies, avec aucuns conseillers de notre privé conseil,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s21"><orig>qui<lb/>nous auroyent donné leur aduis par<lb/>eſcrit: lequel nous auons faict veoir<lb/>en noſtre preſence en noſtredit con¬<lb/>ſeil.</orig><reg>qui nous auraient donné leur avis par écrit: lequel nous avons fait voir en notre présence en notredit conseil.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s22"><orig>Par deliberation duquel ne pou¬<fw type="quiremarks"><lb/>uans</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0006.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$6/canvas"/><note type="handwritten"><lb/>3</note><lb/>uans quant à preſent, pour les incom<lb break="no"/>moditez que noz ſubiects ont ſouf¬<lb/>fert à cauſe des troubles paſſez faire<lb/>ladicte reduction &amp; rabais.</orig><reg>Par délibération duquel ne pouvant quant à présent, pour les incommodités que nos sujets ont souffert à cause des troubles passés faire ladite réduction et rabais.</reg></seg></p>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s23"><orig><lb/>AVONS en attendant vne plus<lb/>ample prouiſion que nous eſperons<lb/>en brief donner en noſdictes mon¬<lb/>noyes, inhibé &amp; deffendu de met¬<lb/>tre, allouër ou expoſer les eſpeces<lb/>d'or &amp; d'argent cy apres deſignees:<lb/>leſquelles nous voulons auoir cours<lb/>en noz Royaume,</orig><reg>AVONS en attendant une plus ample provision que nous espérons en bref donner en nosdites monnaies, inhibé et défendu de mettre, allouer ou exposer les espèces d'or et d'argent ci-après désignées: lesquelles nous voulons avoir cours en nos Royaume,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s24"><orig>païs, terres, &amp; ſei¬<lb/>gneuries de noſtre obeïſſance, à plus<lb/>haut pris qu'il ſera cy apres declairé.</orig><reg>pays, terres, et seigneuries de notre obéissance, à plus haut prix qu'il sera ci-après déclaré.</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s25"><orig><lb/>Aſſçauoir noz eſcuz ſoleil du poix<lb/>de deux deniers quinze grains pour<lb/>cinquante quatre ſols tournois.</orig><reg>À savoir nos écus soleil du poids de deux deniers quinze grains pour cinquante-quatre sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s26"><orig>Eſ¬<lb/>cuz couronné du poix de deux de¬<lb/>niers quatorze grains, cinquante<lb/>trois ſols tournois.</orig><reg>Écus couronné du poids de deux deniers quatorze grains, cinquante-trois sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s27"><orig>Eſcuz vieils du<lb/>poix de trois deniers, ſoixante cinq<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0007.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$7/canvas"/><lb/>ſols tournois, Royaux &amp; francs à<lb/>pied &amp; à cheual du poix de deux de¬<lb/>niers vingt grains, cinquante neuf<lb/>ſols tournois.</orig><reg>Écus vieux du poids de trois deniers, soixante-cinq sols tournois, Royaux et francs à pied et à cheval du poids de deux deniers vingt grains, cinquante-neuf sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s28"><orig>Henry ſimples de pa¬<lb/>reil poix, cinquante huict ſols tour¬<lb/>nois.</orig><reg>Henri simples de pareil poids, cinquante-huit sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s29"><orig>Nobles à la roſe d'Angleterre<lb/>du poix de ſix deniers, ſix liures ſix<lb/>ſols tournois.</orig><reg>Nobles à la rose d'Angleterre du poids de six deniers, six livres six sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s30"><orig>Nobles Henry du<lb/>poix de cinq deniers dix grains, cent<lb/>quatorze ſols tournois.</orig><reg>Nobles Henri du poids de cinq deniers dix grains, cent quatorze sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s31"><orig>Vieils An¬<lb/>gellots dudit païs d'Angleterre du<lb/>poix de quatre deniers, quatre li¬<lb/>ures quatre ſols tournois.</orig><reg>Vieux Angelots dudit pays d'Angleterre du poids de quatre deniers, quatre livres quatre sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s32"><orig>Imperiales<lb/>&amp; royaux d'or de Flandres poiſant<lb/>quatre deniers quatre grains, quatre<lb/>liures ſix ſols tour.</orig><reg>Impériales et royaux d'or de Flandres pesant quatre deniers quatre grains, quatre livres six sols tour.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s33"><orig>Lyons du poix de<lb/>trois deniers quatre grains, ſoixante<lb/>cinq ſols tournois.</orig><reg>Lions du poids de trois deniers quatre grains, soixante-cinq sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s34"><orig>Riddes du poix<lb/>de deux deniers dixhuict grains, cin¬<lb/>quãte neuf ſols tournois.</orig><reg>Riddes du poids de deux deniers dix-huit grains, cinquante-neuf sols tournois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s35"><orig>Carolus de<lb/>Flandres du poix de deux deniers ſix<fw type="quiremarks"><lb/>grain,</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0008.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$8/canvas"/><note type="handwritten"><lb/>4</note><lb/>grains, vingt cinq ſols t. Philippus de<lb/>Flandres du poix de deux deniers<lb/>douze grains, trente trois ſols tourn.</orig><reg>Carolus de Flandres du poids de deux deniers six grains, vingt-cinq sols t. Philippus de Flandres du poids de deux deniers douze grains, trente-trois sols tourn.</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s36"><orig><lb/>Vieils Ducats d'Eſpaigne, Portugal,<lb/>Hongrie, Venize, &amp; Gennes, du poix<lb/>de deux deniers dixſept grains, cin¬<lb/>quante ſept ſols t. Eſcuz d'Eſpaigne,<lb/>dits Piſtolets enſemble ceux du Pa¬<lb/>pe,</orig><reg>Vieux Ducats d'Espagne, Portugal, Hongrie, Venise, et Gênes, du poids de deux deniers dix-sept grains, cinquante-sept sols t. Écus d'Espagne, dits Pistolets ensemble ceux du Pape,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s37"><orig>de Veniſe, Ferrare, Lucques, Cen<lb break="no"/>nes, &amp; les Eſcuz de Flandres, &amp; ceux<lb/>de Nauarre, du poix de deux deniers<lb/>quinze grains, cinquante deux ſols.</orig><reg>de Venise, Ferrare, Lucques, Gênes, et les Écus de Flandres, et ceux de Navarre, du poids de deux deniers quinze grains, cinquante-deux sols.</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s38"><orig><lb/>Eſcuz de Portugal à la courte croix<lb/>du poix de deux den. dixſept grains,<lb/>cinquante quatre ſols.</orig><reg>Écus de Portugal à la courte croix du poids de deux den. dix-sept grains, cinquante-quatre sols.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s39"><orig>Autres Eſcuz<lb/>de Portugal à la longue croix dudit<lb/>poix, cinquante trois ſols.</orig><reg>Autres Écus de Portugal à la longue croix dudit poids, cinquante-trois sols.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s40"><orig>Riddes de<lb/>Gueldre dits Caualots poiſans deux<lb/>deniers douze grains, vingt huict<lb/>ſols.</orig><reg>Riddes de Gueldre dits Cavalots pesant deux deniers douze grains, vingt-huit sols.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s41"><orig>Obolles de Gueldre &amp; du Rhin<lb/>de meſme poix, vingt ſept ſols.</orig><reg>Oboles de Gueldre et du Rhin de même poids, vingt-sept sols.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s42"><orig>Te¬<fw type="quiremarks"><lb/>ſtons</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0009.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$9/canvas"/><lb/>ſtons forgez &amp; qui ſe forgeront en<lb/>noz monnoyes, enſemble ceux de<lb/>Nauarre, Portugal, Milan, &amp; Gẽnes,<lb/>poiſans ſept deniers dix grains treſ¬<lb/>buchans, à douze ſols.</orig><reg>Testons forgés et qui se forgeront en nos monnaies, ensemble ceux de Navarre, Portugal, Milan, et Gênes, pesant sept deniers dix grains trébuchants, à douze sols.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s43"><orig>Vieils teſtons<lb/>de Lorraine de meſme poix, dix ſols<lb/>quatre deniers.</orig><reg>Vieux testons de Lorraine de même poids, dix sols quatre deniers.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s44"><orig>Vieils Teſtons de<lb/>Sauoye dudit poix vnze ſols.</orig><reg>Vieux Testons de Savoie dudit poids onze sols.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s45"><orig>Reaux<lb/>d'Eſpaigne de deux deniers quinze<lb/>grains, quatre ſols deux deniers.</orig><reg>Réaux d'Espagne de deux deniers quinze grains, quatre sols deux deniers.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s46"><orig>Les<lb/>doubles &amp; demies deſdictes eſpeces<lb/>tant d'or que d'argent à l'equipolent.</orig><reg>Les doubles et demies desdites espèces tant d'or que d'argent à l'équipollent.</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s47"><orig><lb/>Pieces de ſix blancs, trois blancs, trei<lb break="no"/>zains, douzains, dizains, &amp; demiz<lb/>douzains, non rongnez, liards, dou¬<lb/>bles &amp; deniers aux coings &amp; armes<lb/>de France, pour le pris accouſtumé.</orig><reg>Pièces de six blancs, trois blancs, treizains, douzains, dizains, et demis douzains, non rognés, liards, doubles et deniers aux coins et armes de France, pour le prix accoutumé.</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s48"><orig><lb/>En deffendant &amp; interdiſant bien ex¬<lb/>preſſement à toutes perſonnes tant<lb/>noz ſubiects qu'eſtrangiers, qu'ils ne<lb/>ayent à mettre, allouër ne receuoir<fw type="quiremarks"><lb/>aucune</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0010.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$10/canvas"/><note type="handwritten"><lb/>5</note><lb/>aucune des eſpeces ſuſdictes à plus<lb/>hault pris qu'il eſt porté par la pre¬<lb/>ſente tollerance &amp; permiſsion,</orig><reg>En défendant et interdisant bien expressément à toutes personnes tant nos sujets qu'étrangers, qu'ils n'aient à mettre, allouer ne recevoir aucune des espèces susdites à plus haut prix qu'il est porté par la présente tolérance et permission,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s49"><orig>ſur<lb/>peine de confiſcation deſdictes eſ¬<lb/>peces: à quelque ſomme qu'elles ſe<lb/>pourroyent monter, &amp; de cinquante<lb/>liures tournois d'amende pour la<lb/>premiere fois.</orig><reg>sur peine de confiscation desdites espèces: à quelque somme qu'elles se pourraient monter, et de cinquante livres tournois d'amende pour la première fois.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s50"><orig>Et pour la ſeconde du<lb/>double tant contre l'expoſiteur que<lb/>le preneur:</orig><reg>Et pour la seconde du double tant contre l'expositeur que le preneur:</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s51"><orig>Sauf ſi ledit preneur, vient<lb/>à le denoncer à iuſtice dans le iour<lb/>meſmes au plus tard: dont les deux<lb/>tiers applicables à noſtre prouffit,<lb/>l'autre au denontiateur.</orig><reg>Sauf si ledit preneur, vient à le dénoncer à justice dans le jour mêmes au plus tard: dont les deux tiers applicables à notre profit, l'autre au dénonciateur.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s52"><orig>Et en enſuy¬<lb/>uant noz precedens edicts &amp; deffen¬<lb/>ces:</orig><reg>Et en ensuivant nos précédents édits et défenses:</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s53"><orig>Auons de rechef d'eſcrié de tout<lb/>cours &amp; miſe les Philippus d'argent<lb/>forgez en Flandres nouueaux Dal¬<lb/>lers de Bourgongne &amp; toutes les Io¬<lb/>condalles d'Allemaigne,</orig><reg resp="#relecture-claude">Avons derechef décrié de tout cours et mise les Philippus d'argent forgés en Flandres nouveaux Dallers de Bourgogne et toutes les Jocondales d'Allemagne,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s54"><orig>par ce que<lb/>la plus part ne correſpondent à la<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0011.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$11/canvas"/><lb/>valleur de noz monnoyes, &amp; ne peu¬<lb/>uent noz ſubiects meſmes noſtre pau<lb break="no"/>ure peuple diſcerner en telle diuerſi¬<lb/>té qu'il s'en forge n'y cognoiſtre la<lb/>difference de loy &amp; bonté.</orig><reg resp="#relecture-claude">parce que la plupart ne correspondent à la valeur de nos monnaies, et ne peuvent nos sujets mêmes notre pauvre peuple discerner en telle diversité qu'il s'en forge ni connaître la différence de loi et bonté.</reg></seg></p>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s55"><orig><lb/>DEFFENDONS auſsi toutes<lb/>eſpeces de billon eſtrãgeres qui cou¬<lb/>rent en noz Duché de Bourgongne<lb/>Comté de Champaigne: païs de Lyõ<lb break="no"/>nois &amp; autres noz païs.</orig><reg>DÉFENDONS aussi toutes espèces de billon étrangères qui courent en nos Duché de Bourgogne Comté de Champagne: pays de Lyonnais et autres nos pays.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s56"><orig>Enioignant<lb/>tres expreſſement à tout ceux qui<lb/>en ont en leur poſſeſsion de les por¬<lb/>ter en noz monnoyes ou aux chan¬<lb/>geurs dans vn mois apres la publi¬<lb/>cation des preſentes,</orig><reg>Enjoignant très expressément à tout ceux qui en ont en leur possession de les porter en nos monnaies ou aux changeurs dans un mois après la publication des présentes,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s57"><orig>ſur peine de<lb/>confiſcation deſdictes pieces &amp; d'a¬<lb/>mende arbitraire contre ceux qui en<lb/>ſeront trouuez ſaiſiz apres ledit tẽps<lb/>paſſé.</orig><reg>sur peine de confiscation desdites pièces et d'amende arbitraire contre ceux qui en seront trouvés saisis après ledit temps passé.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s58"><orig>Pareillement deffendons à<lb/>toutes perſonnes, &amp; meſmement aux<lb/>orfeures, ioalliers, affineurs, depar¬<fw type="quiremarks"><lb/>teurs.</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0012.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$12/canvas"/><note type="handwritten"><lb/>6</note><lb/>teurs, tireurs, eſcacheurs, batteurs<lb/>d'or &amp; d'argent,</orig><reg>Pareillement défendons à toutes personnes, et mêmement aux orfèvres, joailliers, affineurs, départeurs, tireurs, écacheurs, batteurs d'or et d'argent,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s59"><orig>&amp; changeurs, d a¬<lb/>cheter ou vendre cy apres l'or &amp;<lb/>l'argent en maſſe ou ouurage à plus<lb/>hault pris qu'il eſt porté par ladicte<lb/>ordonnance mille cinq cens ſoixan¬<lb/>te &amp; vn.</orig><reg resp="#relecture-claude">et changeurs, d'acheter ou vendre ci-après l'or et l'argent en masse ou ouvrage à plus haut prix qu'il est porté par ladite ordonnance mille cinq cent soixante-et-un.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s60"><orig>Aſſauoir ſoiſſante &amp; quator¬<lb/>ze eſcuz ſoleil le marc d'or fin, &amp;<lb/>quinze liures quinze ſols le marc de<lb/>argent le Roy, ſur peine de confiſca¬<lb/>tion des matieres &amp; ouuraiges &amp; de<lb/>cent liures tournois d'amende pour<lb/>chacune fois qu'ils ſeront atteints<lb/>de tranſgreſsion contre ceſte prohi¬<lb/>bitiõ &amp; deffence.</orig><reg resp="#relecture-claude">À savoir soixante-et-quatorze écus soleil le marc d'or fin, et quinze livres quinze sols le marc de argent le Roi, sur peine de confiscation des matières et ouvrages et de cent livres tournois d'amende pour chacune fois qu'ils seront atteints de transgression contre cette prohibition et défense.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s61"><orig>Et par ce que nous<lb/>ſommes deuëment aduertiz que plu¬<lb/>ſieurs marchans tant regnicolles que<lb/>eſtrangers delaiſſans la vraye nego¬<lb/>tiation: par laquelle les païs ſont ſe¬<lb/>couruz des marchandiſes &amp; com¬<lb/>moditez qui leur deffaillent,</orig><reg resp="#relecture-claude">Et parce que nous sommes dûment avertis que plusieurs marchands tant régnicoles que étrangers délaissant la vraie négociation: par laquelle les pays sont secourus des marchandises et commodités qui leur défaillent,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s62"><orig>traffic¬<fw type="quiremarks"><lb/>B ij</fw><fw type="quiremarks"><lb/>quent</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0013.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$13/canvas"/><lb/>quent ordinairement de toutes eſpe¬<lb/>ces de monnoye &amp; billon.</orig><reg>trafiquent ordinairement de toutes espèces de monnaie et billon.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s63"><orig>Nous en<lb/>enſuyuant les anciennes ordonnan¬<lb/>ces de noz predeceſſeurs Roys:</orig><reg>Nous en ensuivant les anciennes ordonnances de nos prédécesseurs Rois:</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s64"><orig>A¬<lb/>uons interdit &amp; deffendu tres eſtroi¬<lb/>ctement à tous marchans &amp; autres<lb/>perſonnes quelsconques, de porter<lb/>hors noz Royaume &amp; païs de no¬<lb/>ſtre obeïſſance,</orig><reg>Avons interdit et défendu très étroitement à tous marchands et autres personnes quelconques, de porter hors nos Royaume et pays de notre obéissance,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s65"><orig>or ou argent, mon¬<lb/>noyé ou non monnoyé, ouuraiges<lb/>d'orfeurerie, ſoit en groſſerie ou en<lb/>menuiſerie, n'y meſmes les mon¬<lb/>noyes deffendues, ou matieres quelſ¬<lb/>conques d'or,</orig><reg>or ou argent, monnayé ou non monnayé, ouvrages d'orfèvrerie, soit en grosserie ou en menuiserie, ni mêmes les monnaies défendues, ou matières quelconques d'or,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s66"><orig>argent ou billon, ſur<lb/>pareille peine de cẽt liures tournois<lb/>d'amende outre la confiſcation deſ¬<lb/>dictes monnoyes, ouuraiges, &amp; ma¬<lb/>tieres: enſemble de toutes les mar¬<lb/>chandiſes parmy leſquelles ſe trou¬<lb/>uera emballé ou empacqueté ledit<lb/>or ou argent,</orig><reg>argent ou billon, sur pareille peine de cent livres tournois d'amende outre la confiscation desdites monnaies, ouvrages, et matières: ensemble de toutes les marchandises parmi lesquelles se trouvera emballé ou empaqueté ledit or ou argent,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s67"><orig>&amp; des cheuaux &amp; mu¬<fw type="quiremarks"><lb/>lets,</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0014.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$14/canvas"/><note type="handwritten"><lb/>7</note><lb/>lets, harnois, &amp; chariots, qui la con¬<lb/>duyront pour la premiere fois, &amp;<lb/>pour la ſeconde fois de cõfiſcation<lb/>de corps &amp; de biens.</orig><reg>et des chevaux et mulets, harnais, et chariots, qui la conduiront pour la première fois, et pour la seconde fois de confiscation de corps et de biens.</reg></seg></p>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s68"><orig><lb/>ET POVR touſiours empeſ¬<lb/>cher le tranſport, difformation &amp;<lb/>refonte de noz monnoyes par le<lb/>moyen deſquelles noz armes, nom,<lb/>&amp; effigie, ſont repreſentez à noz<lb/>ſubiects &amp; conſeruez à la poſteri¬<lb/>té.</orig><reg>ET POUR toujours empêcher le transport, difformation et refonte de nos monnaies par le moyen desquelles nos armes, nom, et effigie, sont représentés à nos sujets et conservés à la postérité.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s69"><orig>Auons ordonné &amp; ordonnons<lb/>que à l'aduenir à commencer du<lb/>premier iour de Ianuier prochain,<lb/>tous deniers qui nous ſont deubs,<lb/>tant pour noz domaine,</orig><reg>Avons ordonné et ordonnons que à l'avenir à commencer du premier jour de Janvier prochain, tous deniers qui nous sont dus, tant pour nos domaine,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s70"><orig>aydes,<lb/>tailles, que impoſitions &amp; ſubuen¬<lb/>tions quelsconques ſernot payez<lb/>en monnoye à noz coings &amp; armes,<lb/>ou du moins en eſcuz piſtollets &amp;<lb/>reals d'Eſpaigne.</orig><reg>aides, tailles, que impositions et subventions quelconques seront payés en monnaie à nos coins et armes, ou du moins en écus pistolets et réals d'Espagne.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s71"><orig>Deffendant à tous<lb/>noz receueurs tant Generaulx que<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0015.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$15/canvas"/><lb/>particuliers de prendre ou receuoir<lb/>quelsconques autres eſpeces de quel<lb/>que ſorte que ce ſoit:</orig><reg>Défendant à tous nos receveurs tant Généraux que particuliers de prendre ou recevoir quelconques autres espèces de quelque sorte que ce soit:</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s72"><orig>Enjoignants<lb/>à noz Cours de Parlemens Gene¬<lb/>raulx de noz monnoyes &amp; tous au¬<lb/>tres Iuges Royaulx, faire eſtroicte¬<lb/>ment &amp; inuiolablement obſeruer<lb/>&amp; garder le contenu cy deſſus,</orig><reg>Enjoignant à nos Cours de Parlements Généraux de nos monnaies et tous autres Juges Royaux, faire étroitement et inviolablement observer et garder le contenu ci-dessus,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s73"><orig>ſans<lb/>qu'ils puiſſent aucunement mode¬<lb/>rer les amendes &amp; confiſcations ſuſ¬<lb/>dictes, A peine d'en reſpondre en<lb/>leurs propres &amp; priuez noms, com¬<lb/>me auſsi enjoignons aux Preuoſt<lb/>des marchans &amp; Eſcheuins de no¬<lb/>ſtre bonne ville de Paris,</orig><reg>sans qu'ils puissent aucunement modérer les amendes et confiscations susdites, À peine d'en répondre en leurs propres et privés noms, comme aussi enjoignons aux Prévôt des marchands et Échevins de notre bonne ville de Paris,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s74"><orig>&amp; à tous<lb/>Maires, Iurats, Capitouls, Eſcheuins<lb/>Conſeilliers &amp; Conſuls de villes,<lb/>bourgs &amp; bourgades d'y tenir la<lb/>main diligemment &amp; y auoir l'œil<lb/>de leur part,</orig><reg>et à tous Maires, Jurats, Capitouls, Échevins Conseillers et Consuls de villes, bourgs et bourgades d'y tenir la main diligemment et y avoir l'œil de leur part,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s75"><orig>ſur meſme peine que<lb/>deſſus:</orig><reg>sur même peine que dessus:</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s76"><orig>Deſquelles &amp; amendes &amp;<fw type="quiremarks"><lb/>con</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0016.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$16/canvas"/><note type="handwritten"><lb/>8</note><lb/>confiſcations: nous voulons &amp; en¬<lb/>tendons le tiers eſtre baillé &amp; deli¬<lb/>uré au denonciateur, par le moyen<lb/>duquel les fautes &amp; contrauentions<lb/>auront eſté auerees &amp; deſcouuer¬<lb/>tes.</orig><reg>Desquelles et amendes et confiscations: nous voulons et entendons le tiers être baillé et délivré au dénonciateur, par le moyen duquel les fautes et contraventions auront été avérées et découvertes.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s77"><orig>Et que tous iugemens donnez<lb/>par noſdits Generaulx &amp; autres Iu¬<lb/>ges Royaulx portans adiudications<lb/>d'amendes pecuniaires ou confiſca¬<lb/>tions ſoyent executees reaument &amp;<lb/>de fait par priſe de corps,</orig><reg>Et que tous jugements donnés par nosdits Généraux et autres Juges Royaux portant adjudications d'amendes pécuniaires ou confiscations soient exécutées réaument et de fait par prise de corps,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s78"><orig>nonobſtant<lb/>oppoſitions ou appellations quels¬<lb/>conques &amp; ſans preiudice d'icelles:<lb/>pour leſquelles ne voulons eſtre au¬<lb/>cunement differé.</orig><reg>nonobstant oppositions ou appellations quelconques et sans préjudice d'icelles: pour lesquelles ne voulons être aucunement différé.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s79"><orig>Auons pareille¬<lb/>ment prohibé &amp; deffendu à tous or¬<lb/>feures de noſtre Royaume, de faire<lb/>dans trois ans prochains du iour de<lb/>la publication des preſentes aucune<lb/>vaiſſelle d'or de quelque poix que<lb/>ce ſoit, n'y vaiſſelle ou autre ouura¬<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0017.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$17/canvas"/><lb/>ge d'argent excedant vn marc &amp; de¬<lb/>my.</orig><reg>Avons pareillement prohibé et défendu à tous orfèvres de notre Royaume, de faire dans trois ans prochains du jour de la publication des présentes aucune vaisselle d'or de quelque poids que ce soit, ni vaisselle ou autre ouvrage d'argent excédant un marc et demi.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s80"><orig>Et à tous plombiers, coutel¬<lb/>liers, paintres, armuriers &amp; autres<lb/>artiſans dorer ne argenter planchers<lb/>ou cheminees ne ſur fer, plomb, cuy¬<lb/>ure ou acier.</orig><reg>Et à tous plombiers, couteliers, peintres, armuriers et autres artisans dorer ne argenter planchers ou cheminées ne sur fer, plomb, cuivre ou acier.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s81"><orig>Et à tous noz ſubiects<lb/>de faire faire doreſnauant chauſſes,<lb/>pourpoincts ou habits quelscon¬<lb/>ques de drap ou toille d'or ou d'ar¬<lb/>gent, ou employer ſur quelconques<lb/>eſtoffes,</orig><reg>Et à tous nos sujets de faire faire dorénavant chausses, pourpoints ou habits quelconques de drap ou toile d'or ou d'argent, ou employer sur quelconques étoffes,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s82"><orig>paſſemens ou canetilles du¬<lb/>dict or ou argent, ou de ſoye &amp; or ou<lb/>argent meſlez, ſur peine de confiſca¬<lb/>tion deſdits habits &amp; d'amende arbi¬<lb/>traire contre les tailleurs qui les au¬<lb/>ront faits ou en ſeront trouuez ſaiſiz:</orig><reg>passements ou cannetilles dudit or ou argent, ou de soie et or ou argent mêlés, sur peine de confiscation desdits habits et d'amende arbitraire contre les tailleurs qui les auront faits ou en seront trouvés saisis:</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s83"><orig><lb/>Et de toutes contrauentions qui ſe¬<lb/>ront faictes contre ces preſentes def¬<lb/>fences: nous en auons par preuention<lb/>&amp; concurrence auec le Preuoſt de<lb/>Paris, noz Baillifs &amp; Seneſchaulx,<fw type="quiremarks"><lb/>ou</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0018.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$18/canvas"/><lb/>ou autres Iuges ordinaires attribué<lb/>la iuriſdiction &amp; congnoiſſance aux<lb/>Generaulx de noz monnoyes.</orig><reg>Et de toutes contraventions qui seront faites contre ces présentes défenses: nous en avons par prévention et concurrence avec le Prévôt de Paris, nos Baillis et Sénéchaux, ou autres Juges ordinaires attribué la juridiction et connaissance aux Généraux de nos monnaies.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s84"><orig>Auſ¬<lb/>quels nous mandons &amp; ordonnons<lb/>reduire les orfeures, affineurs, de¬<lb/>parteurs, tireurs, eſcacheurs &amp; bat¬<lb/>teurs d'or &amp; d'argent, tant de noſtre¬<lb/>dicte ville de Paris qu'aucunes villes<lb/>de noz Royaume,</orig><reg>Auxquels nous mandons et ordonnons réduire les orfèvres, affineurs, départeurs, tireurs, écacheurs et batteurs d'or et d'argent, tant de notredite ville de Paris qu'aucunes villes de nos Royaume,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s85"><orig>païs, terres, &amp; ſei¬<lb/>gneuries de noſtre obeïſſance, à cer¬<lb/>tain petit nombre, tel qu'ils verront<lb/>eſtre neceſſaire pour le bien public<lb/>&amp; commodité de noz villes.</orig><reg>pays, terres, et seigneuries de notre obéissance, à certain petit nombre, tel qu'ils verront être nécessaire pour le bien public et commodité de nos villes.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s86"><orig>Vou¬<lb/>lons neantmoins &amp; entendons que<lb/>ceux qui ſont à preſent maiſtres deſ¬<lb/>dits meſtiers les exercent leur vie du<lb break="no"/>rant, &amp; qu'aucun ny ſoit doreſna¬<lb/>uant receu, ſinon à meſure que leſ¬<lb/>dits maiſtres mourront apres ladicte<lb/>reduction executee.</orig><reg>Voulons néanmoins et entendons que ceux qui sont à présent maîtres desdits métiers les exercent leur vie durant, et qu'aucun n'y soit dorénavant reçu, sinon à mesure que lesdits maîtres mourront après ladite réduction exécutée.</reg></seg></p>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s87"><orig><lb/>SI DONNONS en mandement<fw type="quiremarks"><lb/>C</fw><fw type="quiremarks"><lb/>à noz</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0019.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$19/canvas"/><lb/>à noz amez &amp; feaux Conſeillers les<lb/>Generaux tenans noſtre Cour des<lb/>Monnoyes, Preuoſt de Paris, Bail¬<lb/>lifs, Seneſchaux ou leurs lieutenans,</orig><reg>SI DONNONS en mandement à nos amés et féaux Conseillers les Généraux tenant notre Cour des Monnaies, Prévôt de Paris, Baillis, Sénéchaux ou leurs lieutenants,</reg></seg><seg xml:id="bub_gb_VcOT-OHsB7oC_s88"><orig><lb/>que ceſte preſente noſtre ordonnan¬<lb/>ce ils facent lire, publier, &amp; enregi¬<lb/>ſtrer: &amp; le contenu en icelle entrete¬<lb/>nir, garder, &amp; obſeruer, &amp; punir les<lb/>infracteurs d'icelle des peines y con<lb break="no"/>tenues.</orig><reg>que cette présente notre ordonnance ils fassent lire, publier, et enregistrer: et le contenu en icelle entretenir, garder, et observer, et punir les infracteurs d'icelle des peines y contenues.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s89"><orig>Commandans treſexpreſſe¬<lb/>ment à tous noz Procureurs de fai¬<lb/>re les pourſuittes &amp; diligence re¬<lb/>quiſes, tant pour la publication que<lb/>pour l'obſeruation &amp; entretenement<lb/>de ceſtedicte ordonnance, à peine<lb/>de priuation de leurs eſtats &amp; offi¬<lb/>ces.</orig><reg resp="#relecture-claude">Commandant très expressément à tous nos Procureurs de faire les poursuites et diligence requises, tant pour la publication que pour l'observation et entretènement de cettedite ordonnance, à peine de privation de leurs états et offices.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s90"><orig>Et pource que des preſentes l'on<lb/>pourra auoir affaire en pluſieurs &amp;<lb/>diuers lieux, voulons qu'au vidimus<lb/>ou a l'impreſsion qui en ſera faicte<lb/>par ordõnance de noſtredicte Cour<fw type="quiremarks"><lb/>des</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0020.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$20/canvas"/><note type="handwritten"><lb/>10</note><lb/>des monnoyes collations par l'vn<lb/>de noz Notaires,</orig><reg>Et pource que des présentes l'on pourra avoir affaire en plusieurs et divers lieux, voulons qu'au vidimus ou à l'impression qui en sera faite par ordonnance de notredite Cour des monnaies collations par l'un de nos Notaires,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s91"><orig>&amp; Secretaires, où<lb/>par le Greffier de noſtredicte Cour,<lb/>foy ſoit adiouſtee comme au pre¬<lb/>ſent original, auquel.</orig><reg>et Secrétaires, ou par le Greffier de notredite Cour, foi soit ajoutée comme au présent original, auquel.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s92"><orig>En teſmoing<lb/>de ce nous auons faict mettre noſtre<lb/>ſeel.</orig><reg>En témoin de ce nous avons fait mettre notre sceau.</reg></seg></p>
+        <dateline>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s93">
+            <orig><lb/>DONNE à Paris le vingtvnieſme<lb/>iour d'Auril l'an de grace mil cinq<lb/>cens ſoixante &amp; vnze.</orig>
+            <reg resp="#relecture-claude">DONNÉ à Paris le vingt-unième jour d'Avril l'an de grâce mil cinq cent soixante-et-onze.</reg>
+          </seg>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s94">
+            <orig><lb/>Et de noſtre regne l'vnzieſme.</orig>
+            <reg>Et de notre règne l'onzième.</reg>
+          </seg>
+        </dateline>
+        <signed>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s95">
+            <orig><lb/>SIGNE SVR LE REPLY,<lb/>PAR LE ROY ESTANT EN<lb/>SON CONSEIL.</orig>
+            <reg>SIGNÉ SUR LE REPLI, PAR LE ROI ÉTANT EN SON CONSEIL.</reg>
+          </seg>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s96">
+            <orig><lb/>CLAVSSE.</orig>
+            <reg>CLAUSSE.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s97">
+            <orig><lb/>Et ſeellé ſur double queüe du<lb/>grant ſeel de cire jaulne.<fw type="quiremarks"><lb/>C ij</fw><fw type="quiremarks"><lb/>Ext</fw></orig>
+            <reg>Et scellé sur double queue du grand sceau de cire jaune.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0021.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$21/canvas"/>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s98">
+            <orig><lb/>Extraict des Registres, de la Court<lb/>des Monnoyes.</orig>
+            <reg>Extrait des Registres, de la Cour des Monnaies.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s99"><orig><lb/>SVR les lettres patentes du Roy,<lb/>donnees à Paris le xxj. iour d'Auril,<lb/>dernier contenant deffences de pren<lb break="no"/>dre les eſpeces d'or, &amp; d'argent y de¬<lb/>ſignees à plus haut pris qu'il eſt porté<lb/>par leſdictes lettres &amp; le renouuelle¬<lb/>ment du deſcry d'autres eſpeces,</orig><reg>SUR les lettres patentes du Roi, données à Paris le xxi. jour d'Avril, dernier contenant défenses de prendre les espèces d'or, et d'argent y désignées à plus haut prix qu'il est porté par lesdites lettres et le renouvellement du décri d'autres espèces,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s100"><orig>at¬<lb/>tendant le reiglement que ledit Sei¬<lb/>gneur eſpere donner en brief auſdi¬<lb/>ctes monnoyes.</orig><reg>attendant le règlement que ledit Seigneur espère donner en bref auxdites monnaies.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s101"><orig>Apres que le Procu<lb break="no"/>reur general du Roy, en a requis la<lb/>publication, &amp; ouy le rapport d'au¬<lb/>cuns Preſidens &amp; conſeillers de ladi¬<lb/>cte Cour, preſens au conſeil du Roy,<lb/>lors de la deliberation deſdictes let¬<lb/>tres.</orig><reg>Après que le Procureur général du Roi, en a requis la publication, et ouï le rapport d'aucuns Présidents et conseillers de ladite Cour, présents au conseil du Roi, lors de la délibération desdites lettres.</reg></seg></p>
+        <p><seg xml:id="bub_gb_VcOT-OHsB7oC_s102"><orig><lb/>La Court à ordonné que leſdi¬<lb/>ctes lettres ſeront publiees à ſon de<fw type="quiremarks"><lb/>trom</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0022.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$22/canvas"/><note type="handwritten"><lb/>11</note><lb/>trompe &amp; cry public, tant en ceſte<lb/>ville de Paris, que autres bonnes vil<lb break="no"/>les de ce Royaume.</orig><reg>La Cour a ordonné que lesdites lettres seront publiées à son de trompe et cri public, tant en cette ville de Paris, que autres bonnes villes de ce Royaume.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s103"><orig>Et à ceſte fin en<lb/>ſera enuoyé vne coppie, ou impreſ¬<lb/>ſion ſignee par le Greffier de ladicte<lb/>Court, aux Ballifs, Seneſchaux, ou<lb/>autres Iuges Royaux, auſquels eſt<lb/>enioinct de faire publier leſdictes let<lb break="no"/>tres, incontinant apres qu'ils les au¬<lb/>ront receuës.</orig><reg>Et à cette fin en sera envoyé une copie, ou impression signée par le Greffier de ladite Cour, aux Baillis, Sénéchaux, ou autres Juges Royaux, auxquels est enjoint de faire publier lesdites lettres, incontinent après qu'ils les auront reçues.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s104"><orig>Et icelles faire garder<lb/>&amp; obſeruer, ſur peine de s'en pren¬<lb/>dre à eux, ſuyuant le vouloir &amp; in¬<lb/>tention du Roy contenu eſdictes<lb/>lettres: &amp; enioinct aux maiſtres des<lb/>monnoyes &amp; changeurs,</orig><reg>Et icelles faire garder et observer, sur peine de s'en prendre à eux, suivant le vouloir et intention du Roi contenu èsdites lettres: et enjoint aux maîtres des monnaies et changeurs,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s105"><orig>payer la iu¬<lb/>ſte valleur deſdictes pieces deſcriees<lb/>ſelon la ſupputation qui en a eſté<lb/>faicte inſeree au bas de l'impreſsion<lb/>deſdictes lettres patentes,</orig><reg>payer la juste valeur desdites pièces décriées selon la supputation qui en a été faite insérée au bas de l'impression desdites lettres patentes,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s106"><orig>&amp; de tenir<lb/>en lieu eminent de leur bouticque<lb/>ladicte ſupputation, ſizailler leſdictes<fw type="quiremarks"><lb/>C iij</fw><fw type="quiremarks"><lb/>eſpe</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0023.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$23/canvas"/><lb/>eſpeces au parauant de les payer, ſur<lb/>peine de confiſcation de corps &amp; de<lb/>biens.</orig><reg>et de tenir en lieu éminent de leur boutique ladite supputation, cisailler lesdites espèces auparavant de les payer, sur peine de confiscation de corps et de biens.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s107"><orig>Et au ſurplus ſe conduire en<lb/>leurs eſtats, ſuyuant les ordonnances<lb/>du Roy, &amp; reiglemens de ladicte<lb/>Gourt.</orig><reg>Et au surplus se conduire en leurs états, suivant les ordonnances du Roi, et règlements de ladite Cour.</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s108"><orig>Et aux orfeures, ioalliers, af¬<lb/>fineurs, &amp; departeurs auoir pareille¬<lb/>ment en lieu apparent de leur bou¬<lb/>ticque, vn tableau contenant les pris<lb/>&amp; valleur tant des marcs d'or fin que<lb/>à xxij. trarats,</orig><reg>Et aux orfèvres, joailliers, affineurs, et départeurs avoir pareillement en lieu apparent de leur boutique, un tableau contenant les prix et valeur tant des marcs d'or fin que à xxii. carats,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s109"><orig>&amp; d'argent le Roy à rai¬<lb/>ſon de ſoixante quatorze eſcuz ſols<lb/>le marc d'or fin, &amp; quinze liures quin<lb break="no"/>ze ſols le marc d'argent, le Roy.</orig><reg>et d'argent le Roi à raison de soixante-quatorze écus sols le marc d'or fin, et quinze livres quinze sols le marc d'argent, le Roi.</reg></seg></p>
+        <dateline>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s110">
+            <orig><lb/>FAICT en la Court des mon¬<lb/>noyes, le quatrieſme iour de May,<lb/>l'an mil cinq cens ſoixante &amp; vnze.</orig>
+            <reg resp="#relecture-claude">FAIT en la Cour des monnaies, le quatrième jour de Mai, l'an mil cinq cent soixante-et-onze.</reg>
+          </seg>
+        </dateline>
+        <signed>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s111">
+            <orig><lb/>Signé DE BRIZAC commis.</orig>
+            <reg>Signé DE BRIZAC commis.</reg>
+          </seg>
+        </signed>
+        <fw type="quiremarks"><lb/>EN</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0024.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$24/canvas"/>
+        <note type="handwritten"><lb/>12</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s112">
+            <orig><lb/>ENSVYVENT LES<lb/>POVRTRAITS, POIX ET<lb/>pris des monnoyes, tant d'Or que<lb/>d'Argent &amp; billon, auſquelles le<lb/>Roy veut &amp; entend eſtre donné<lb/>cours en ſon Royaume.</orig>
+            <reg>ENSUIVENT LES PORTRAITS, POIDS ET prix des monnaies, tant d'Or que d'Argent et billon, auxquelles le Roi veut et entend être donné cours en son Royaume.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s113">
+            <orig><lb/>Et premierement.</orig>
+            <reg>Et premièrement.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s114">
+            <orig><lb/>LES MONNOYES DE<lb/>FRANCE, TANT D'OR<lb/>que d'argent.</orig>
+            <reg>LES MONNAIES DE FRANCE, TANT D'OR que d'argent.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s115">
+            <orig><lb/>Doubles Henriz du Poix de cinq<lb/>deniers dixſept grains trebuchans,<lb/>pour cent ſeize ſols tournois.<fw type="quiremarks"><lb/>Henry</fw></orig>
+            <reg>Doubles Henris du Poids de cinq deniers dix-sept grains trébuchants, pour cent seize sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0025.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$25/canvas"/>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s116">
+            <orig><lb/>Henry ſimples du poix de deux de<lb break="no"/>niers vingt grains trebuchans, pour<lb/>cinquante huict ſols tournois.</orig>
+            <reg>Henri simples du poids de deux deniers vingt grains trébuchants, pour cinquante-huit sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s117">
+            <orig><lb/>Demy Henry peſans vn denier<lb/>dix grains trebuchans, pour vingt¬<lb/>neuf ſols tournois.<fw type="quiremarks"><lb/>Eſcuz</fw></orig>
+            <reg>Demi Henri pesant un denier dix grains trébuchants, pour vingt-neuf sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0026.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$26/canvas"/>
+        <note type="handwritten"><lb/>13</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s118">
+            <orig><lb/>Eſcuz ſol, du poix de deux deniers<lb/>quinze grains trebuchans: pour cin¬<lb/>quante quatre ſols tournois.</orig>
+            <reg>Écus sol, du poids de deux deniers quinze grains trébuchants: pour cinquante-quatre sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s119">
+            <orig><lb/>Autres Eſcuz ſol, du poix de deux<lb/>deniers quinze grains trebuchans,<lb/>pour cinquante quatre ſols tourn.<fw type="quiremarks"><lb/>Eſcuz</fw><fw type="quiremarks"><lb/>D</fw></orig>
+            <reg>Autres Écus sol, du poids de deux deniers quinze grains trébuchants, pour cinquante-quatre sols tourn.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0027.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$27/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s120">
+            <orig><lb/>Eſcuz ſol, nouuellement forgez<lb/>ſoubs le nom du Roy noſtre ſire à<lb/>preſent regnant, du poix de deux de¬<lb/>niers quinze grains trebuchans, pour<lb/>cinquante quatre ſols tournois.</orig>
+            <reg>Écus sol, nouvellement forgés sous le nom du Roi notre sire à présent régnant, du poids de deux deniers quinze grains trébuchants, pour cinquante-quatre sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s121">
+            <orig><lb/>Autre Eſcuz ſol, du poix de deux<lb/>deniers quinze grains trebuchans,<lb/>pour cinquante quatre ſols tourn.<fw type="quiremarks"><lb/>Autres</fw></orig>
+            <reg>Autre Écus sol, du poids de deux deniers quinze grains trébuchants, pour cinquante-quatre sols tourn.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0028.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$28/canvas"/>
+        <note type="handwritten"><lb/>14</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s122">
+            <orig><lb/>Autres Eſcuz ſol de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres Écus sol de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s123">
+            <orig><lb/>Demy Eſcuz de nouuelle fabrica¬<lb/>tion, à l'equipolent des Eſcuz, pour<lb/>vingtſept ſols tournois.<fw type="quiremarks"><lb/>D ij</fw><fw type="quiremarks"><lb/>Autres</fw></orig>
+            <reg>Demi Écus de nouvelle fabrication, à l'équipollent des Écus, pour vingt-sept sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0029.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$29/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s124">
+            <orig><lb/>Autres demy Eſcuz de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres demi Écus de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s125">
+            <orig><lb/>Autres demy Eſcuz de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres demi Écus de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s126">
+            <orig><lb/>Autres demy Eſcuz de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>Eſcuz</fw></orig>
+            <reg>Autres demi Écus de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0030.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$30/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s127">
+            <orig><lb/>Eſcuz couronné, du poix de deux<lb/>deniers quatorze grains, pour cin¬<lb/>quante trois ſols tournois.</orig>
+            <reg>Écus couronné, du poids de deux deniers quatorze grains, pour cinquante-trois sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s128">
+            <orig><lb/>Eſcuz vieils du poix de trois de¬<lb/>niers trebuchans, pour ſoixante cinq<lb/>ſols tournois.<fw type="quiremarks"><lb/>D iij</fw><fw type="quiremarks"><lb/>Roy</fw></orig>
+            <reg>Écus vieux du poids de trois deniers trébuchants, pour soixante-cinq sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0031.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$31/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s129">
+            <orig><lb/>Royaux, frãcs à pied &amp; à cheual, du<lb/>poix de deux deniers vingt grains tre<lb break="no"/>buchans, pour cinquante neuf ſols t.<fw type="quiremarks"><lb/>GROS</fw></orig>
+            <reg>Royaux, francs à pied et à cheval, du poids de deux deniers vingt grains trébuchants, pour cinquante-neuf sols t.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0032.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$32/canvas"/>
+        <note type="handwritten"><lb/>16</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s130">
+            <orig><lb/>GROS TESTONS DE<lb/>nouuelle fabrication, du poix de ſept<lb/>deniers dix grains trebuchans, pour<lb/>douze ſols tournois.</orig>
+            <reg>GROS TESTONS DE nouvelle fabrication, du poids de sept deniers dix grains trébuchants, pour douze sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s131">
+            <orig><lb/>Autres Teſtons vieils, de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>Autres</fw></orig>
+            <reg>Autres Testons vieux, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0033.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$33/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s132">
+            <orig><lb/>Autres Teſtons de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s133">
+            <orig><lb/>Autres Teſtons de meſme<lb/>pois &amp; pris.<fw type="quiremarks"><lb/>Autres</fw></orig>
+            <reg>Autres Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0034.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$34/canvas"/>
+        <note type="handwritten"><lb/>17</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s134">
+            <orig><lb/>Autres Teſtons de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s135">
+            <orig><lb/>Autres Teſtons de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>E</fw></orig>
+            <reg>Autres Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0035.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$35/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s136">
+            <orig><lb/>Les demy Teſtons de nouuelle fa<lb break="no"/>brication, à l'equipolent des Teſtons<lb/>pour ſix ſols tournois.</orig>
+            <reg>Les demi Testons de nouvelle fabrication, à l'équipollent des Testons pour six sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s137">
+            <orig><lb/>Autres demy Teſtons de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres demi Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s138">
+            <orig><lb/>Autres demy Teſtons de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Autres demi Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0036.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$36/canvas"/>
+        <note type="handwritten"><lb/>18</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s139">
+            <orig><lb/>Pieces de ſix Blancs, &amp; de trois<lb/>Blancs, de nouuelle fabrication, en¬<lb/>ſemble les grans Blancs, Douzains,<lb/>&amp; Dizains non rongnez, demy Dou<lb break="no"/>zains, Liards, Doubles, &amp; Deniers t.<lb/>de nouuelle fabrication de France,<lb/>pour leurs pris accouſtumez.<fw type="quiremarks"><lb/>E ij</fw></orig>
+            <reg>Pièces de six Blancs, et de trois Blancs, de nouvelle fabrication, ensemble les grands Blancs, Douzains, et Dizains non rognés, demi Douzains, Liards, Doubles, et Deniers t. de nouvelle fabrication de France, pour leurs prix accoutumés.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0037.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$37/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s140">
+            <orig><lb/>Autres pieces de meſme pris.</orig>
+            <reg>Autres pièces de même prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s141">
+            <orig><lb/>Douzains non rongnez, pour leur<lb/>pris accouſtumez.</orig>
+            <reg>Douzains non rognés, pour leur prix accoutumés.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0038.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$38/canvas"/>
+        <note type="handwritten"><lb/>19</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s142">
+            <orig><lb/>Autres Douzains.</orig>
+            <reg>Autres Douzains.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s143">
+            <orig><lb/>Autres Douzains.</orig>
+            <reg>Autres Douzains.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s144">
+            <orig><lb/>Demy Douzains pour ſix<lb/>deniers tournois.<fw type="quiremarks"><lb/>E iij</fw></orig>
+            <reg>Demi Douzains pour six deniers tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0039.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$39/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s145">
+            <orig><lb/>Liards de nouuelle fabrication.</orig>
+            <reg>Liards de nouvelle fabrication.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s146">
+            <orig><lb/>Autres Liards.</orig>
+            <reg>Autres Liards.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s147">
+            <orig><lb/>Deniers de nouuelle<lb/>fabrication.</orig>
+            <reg>Deniers de nouvelle fabrication.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0040.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$40/canvas"/>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s148">
+            <orig><lb/>ENSVYVENT LES MON<lb break="no"/>noyes d'Or &amp; d'Argent eſtrangeres,<lb/>ayans cours, auec leurs poix, &amp; pris<lb/>contenus en ladicte ordonnance.</orig>
+            <reg>ENSUIVENT LES MONnaies d'Or et d'Argent étrangères, ayant cours, avec leurs poids, et prix contenus en ladite ordonnance.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s149">
+            <orig><lb/>ET PREMIEREMENT.</orig>
+            <reg>ET PREMIÈREMENT.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s150">
+            <orig><lb/>Les nobles à la Roſe d'Angleter¬<lb/>re, du poix de ſix deniers trebuchans,<lb/>pour ſix liures ſix ſols tournois.</orig>
+            <reg>Les nobles à la Rose d'Angleterre, du poids de six deniers trébuchants, pour six livres six sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0041.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$41/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s151">
+            <orig><lb/>Nobles Henriz du poix de cinq<lb/>deniers dix grains, pour cent quator¬<lb/>ze ſols tournois.</orig>
+            <reg>Nobles Henris du poids de cinq deniers dix grains, pour cent quatorze sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s152">
+            <orig><lb/>Vieils Angelots d'Angleterre, du<lb/>poix de quatre deniers; pour quatre<lb/>liures quatre ſols tournois.<fw type="quiremarks"><lb/>Lyons</fw></orig>
+            <reg>Vieux Angelots d'Angleterre, du poids de quatre deniers; pour quatre livres quatre sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0042.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$42/canvas"/>
+        <note type="handwritten"><lb/>21</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s153">
+            <orig><lb/>Lyons du poix de trois deniers<lb/>quatre grains, pour ſoixate cinq ſols<lb/>tournois.</orig>
+            <reg>Lions du poids de trois deniers quatre grains, pour soixante-cinq sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s154">
+            <orig><lb/>Riddes du poix de deux deniers<lb/>dixhuict grains, pour cinquante neuf<lb/>ſols tournois.<fw type="quiremarks"><lb/>F</fw></orig>
+            <reg>Riddes du poids de deux deniers dix-huit grains, pour cinquante-neuf sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0043.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$43/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s155">
+            <orig><lb/>Imperiales de Flandres du poix de<lb/>quatre deniers quatre grains, pour<lb/>quatre liures ſix ſols tournois.</orig>
+            <reg>Impériales de Flandres du poids de quatre deniers quatre grains, pour quatre livres six sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s156">
+            <orig><lb/>Nouueaux Reals de Flandres, du<lb/>poix de quatre deniers quatre grains<lb/>pour quatre liures ſix ſols tournoix.</orig>
+            <reg>Nouveaux Réals de Flandres, du poids de quatre deniers quatre grains pour quatre livres six sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0044.jp2/full/max/0/default.jpg" n="45" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$44/canvas"/>
+        <note type="handwritten"><lb/>22</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s157">
+            <orig><lb/>Demyes Imperiales du poix de<lb/>deux deniers dixſept grains trebu¬<lb/>chans, pour quarante trois ſols tour.</orig>
+            <reg>Demies Impériales du poids de deux deniers dix-sept grains trébuchants, pour quarante-trois sols tour.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s158">
+            <orig><lb/>Philippus de Flandres du poix de<lb/>deux deniers douze grains trebu¬<lb/>chans, pour trente trois ſols tourn.<fw type="quiremarks"><lb/>F ij</fw></orig>
+            <reg>Philippus de Flandres du poids de deux deniers douze grains trébuchants, pour trente-trois sols tourn.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0045.jp2/full/max/0/default.jpg" n="46" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$45/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s159">
+            <orig><lb/>Carolus de Flandres du poix de<lb/>deux deniers ſix grains, pour vingt<lb/>cinq ſols tournois.</orig>
+            <reg>Carolus de Flandres du poids de deux deniers six grains, pour vingt-cinq sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s160">
+            <orig><lb/>Vieils doubles Ducats d'Eſpaigne,<lb/>du poix de cinq deniers dix grains<lb/>trebuchans, pour cent quatorze ſols<lb/>tournois.</orig>
+            <reg>Vieux doubles Ducats d'Espagne, du poids de cinq deniers dix grains trébuchants, pour cent quatorze sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0046.jp2/full/max/0/default.jpg" n="47" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$46/canvas"/>
+        <note type="handwritten"><lb/>23</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s161">
+            <orig><lb/>Vieils Ducats d'Eſpaigne, du poix<lb/>de deux deniers dixſept grains trebu<lb break="no"/>chans, pour cinquante ſept ſols tour¬<lb/>nois.</orig>
+            <reg>Vieux Ducats d'Espagne, du poids de deux deniers dix-sept grains trébuchants, pour cinquante-sept sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s162">
+            <orig><lb/>Vieils Ducats de Portugal, du<lb/>poix de deux deniers dixſept grains<lb/>trebuchans, pour cinquante ſept ſols<lb/>tournois.<fw type="quiremarks"><lb/>F iij</fw></orig>
+            <reg>Vieux Ducats de Portugal, du poids de deux deniers dix-sept grains trébuchants, pour cinquante-sept sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0047.jp2/full/max/0/default.jpg" n="48" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$47/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s163">
+            <orig><lb/>Vieils Ducats de Hongrie, du<lb/>meſme poix &amp; pris.</orig>
+            <reg>Vieux Ducats de Hongrie, du même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s164">
+            <orig><lb/>Vieils Ducats de Veniſe, du<lb/>meſme poix &amp; pris.</orig>
+            <reg>Vieux Ducats de Venise, du même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s165">
+            <orig><lb/>Vieils Ducats de Gennes, du<lb/>meſme poix &amp; pris.</orig>
+            <reg>Vieux Ducats de Gênes, du même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0048.jp2/full/max/0/default.jpg" n="49" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$48/canvas"/>
+        <note type="handwritten"><lb/>24</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s166">
+            <orig><lb/>Eſcuz de Portugal à la courte croix,<lb/>du poix de deux deniers dixſept<lb/>grains, pour cinquante quatre ſols<lb/>tousnois.</orig>
+            <reg>Écus de Portugal à la courte croix, du poids de deux deniers dix-sept grains, pour cinquante-quatre sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s167">
+            <orig><lb/>Autres Eſcuz dudict Portugal à la<lb/>longue croix, eſtant de meſme poix,<lb/>pour cinquante trois ſols tournois.</orig>
+            <reg>Autres Écus dudit Portugal à la longue croix, étant de même poids, pour cinquante-trois sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0049.jp2/full/max/0/default.jpg" n="50" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$49/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s168">
+            <orig><lb/>Eſcuz d'Eſpaigne dicts Piſtolets,<lb/>du poix de deux deniers quinze<lb/>grains trebuchains, pour cinquante<lb/>deux ſols tournois.</orig>
+            <reg>Écus d'Espagne dits Pistolets, du poids de deux deniers quinze grains trébuchants, pour cinquante-deux sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s169">
+            <orig><lb/>Eſcuz de Pape, de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>Eſcuz</fw></orig>
+            <reg>Écus de Pape, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0050.jp2/full/max/0/default.jpg" n="51" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$50/canvas"/>
+        <note type="handwritten"><lb/>25</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s170">
+            <orig><lb/>Eſcuz de Veniſe, de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Écus de Venise, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s171">
+            <orig><lb/>Eſcuz de Ferrare, de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Écus de Ferrare, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s172">
+            <orig><lb/>Autres Eſcuz de Ferrare, de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>G</fw><fw type="quiremarks"><lb/>Eſcuz</fw></orig>
+            <reg>Autres Écus de Ferrare, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0051.jp2/full/max/0/default.jpg" n="52" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$51/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s173">
+            <orig><lb/>Eſcuz de Luques de deux ſortes,<lb/>de meſme poix &amp; pris.</orig>
+            <reg>Écus de Lucques de deux sortes, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s174">
+            <orig><lb/>Eſcuz de Gennes, de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>Eſcuz</fw></orig>
+            <reg>Écus de Gênes, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0052.jp2/full/max/0/default.jpg" n="53" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$52/canvas"/>
+        <note type="handwritten"><lb/>26</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s175">
+            <orig><lb/>Eſcuz de Flandres de meſme<lb/>poix &amp; pris.</orig>
+            <reg>Écus de Flandres de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s176">
+            <orig><lb/>Eſcuz de Nauuare de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>G ij</fw><fw type="quiremarks"><lb/>Obol</fw></orig>
+            <reg resp="#relecture-claude">Écus de Navarre de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0053.jp2/full/max/0/default.jpg" n="54" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$53/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s177">
+            <orig><lb/>Oboles de Gueldres, appellez longs<lb/>veſtus, de deux deniers xij. grains,<lb/>pour vingtſept ſols tournois.</orig>
+            <reg>Oboles de Gueldres, appelés longs vêtus, de deux deniers xii. grains, pour vingt-sept sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s178">
+            <orig><lb/>Oboles du Rhin, de meſ. poix &amp; pris.</orig>
+            <reg>Oboles du Rhin, de mes. poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s179">
+            <orig><lb/>Obole de meſme poix &amp; pris.</orig>
+            <reg>Obole de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0054.jp2/full/max/0/default.jpg" n="55" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$54/canvas"/>
+        <note type="handwritten"><lb/>27</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s180">
+            <orig><lb/>Oboles de meſme poix &amp; pris.</orig>
+            <reg>Oboles de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s181">
+            <orig><lb/>Oboles de meſme pois &amp; pris.</orig>
+            <reg>Oboles de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s182">
+            <orig><lb/>Oboles de meſme poix &amp; pris.<fw type="quiremarks"><lb/>G iij</fw><fw type="quiremarks"><lb/>Obo</fw></orig>
+            <reg>Oboles de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0055.jp2/full/max/0/default.jpg" n="56" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$55/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s183">
+            <orig><lb/>Oboles de meſme poix &amp; pris.</orig>
+            <reg>Oboles de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s184">
+            <orig><lb/>Oboles de meſme poix &amp; pris.<fw type="quiremarks"><lb/>Teſtons</fw></orig>
+            <reg>Oboles de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0056.jp2/full/max/0/default.jpg" n="57" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$56/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s185">
+            <orig><lb/>Teſtons de Nauarre de poix de<lb/>ſept deniers dix grains trebuchans,<lb/>pour douze ſols tournois.<note type="handwritten"><lb/>28</note></orig>
+            <reg>Testons de Navarre de poids de sept deniers dix grains trébuchants, pour douze sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s186">
+            <orig><lb/>Vieils Teſtons de Portugal de<lb/>meſme poix &amp; pris.<fw type="quiremarks"><lb/>Vieils</fw></orig>
+            <reg>Vieux Testons de Portugal de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0057.jp2/full/max/0/default.jpg" n="58" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$57/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s187">
+            <orig><lb/>Viels Teſtons de Milan de deux<lb/>ſortes, de meſme poix &amp; pris.<fw type="quiremarks"><lb/>Vieils</fw></orig>
+            <reg>Vieux Testons de Milan de deux sortes, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0058.jp2/full/max/0/default.jpg" n="59" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$58/canvas"/>
+        <note type="handwritten"><lb/>29</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s188">
+            <orig><lb/>Vieils Teſtons de Gennes, de<lb/>meſme poix &amp; pris.</orig>
+            <reg>Vieux Testons de Gênes, de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s189">
+            <orig><lb/>Autres Teſtons de meſme<lb/>poix &amp; pris.<fw type="quiremarks"><lb/>H</fw><fw type="quiremarks"><lb/>Vieils</fw></orig>
+            <reg>Autres Testons de même poids et prix.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0059.jp2/full/max/0/default.jpg" n="60" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$59/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s190">
+            <orig><lb/>Vieils Teſtons de Lorraine, pour<lb/>dix ſols quatre deniers tournois.</orig>
+            <reg>Vieux Testons de Lorraine, pour dix sols quatre deniers tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s191">
+            <orig><lb/>Vieils Teſtons de Sçauoye, pour<lb/>vnze ſols tournois.<fw type="quiremarks"><lb/>Pieces</fw></orig>
+            <reg>Vieux Testons de Savoie, pour onze sols tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0060.jp2/full/max/0/default.jpg" n="61" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$60/canvas"/>
+        <note type="handwritten"><lb/>30</note>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s192">
+            <orig><lb/>Pieces de quatre Realles d'Eſpai¬<lb/>gne, peſant dix deniers ſeize grains<lb/>trebuchans, pour ſeize ſols huict de¬<lb/>niers tournois.</orig>
+            <reg>Pièces de quatre Réales d'Espagne, pesant dix deniers seize grains trébuchants, pour seize sols huit deniers tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s193">
+            <orig><lb/>Pieces de deux Realles d'Eſpaigne,<lb/>peſant cinq deniers huict grains,<lb/>pour huict ſols quatre deniers tour¬<lb/>nois.<fw type="quiremarks"><lb/>H ij</fw></orig>
+            <reg>Pièces de deux Réales d'Espagne, pesant cinq deniers huit grains, pour huit sols quatre deniers tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0061.jp2/full/max/0/default.jpg" n="62" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$61/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s194">
+            <orig><lb/>Simples Realles peſans deux de¬<lb/>niers quinze grains, &amp; au deſſus, pour<lb/>quatre ſols deux deniers tournois.</orig>
+            <reg>Simples Réales pesant deux deniers quinze grains, et au dessus, pour quatre sols deux deniers tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s195">
+            <orig><lb/>Les demis à l'equipolent, pour deux<lb/>ſols vn denier tournois.<fw type="quiremarks"><lb/>ENS</fw></orig>
+            <reg>Les demis à l'équipollent, pour deux sols un denier tournois.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0062.jp2/full/max/0/default.jpg" n="63" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$62/canvas"/>
+        <note type="handwritten"><lb/>31</note>
+        <head><seg xml:id="bub_gb_VcOT-OHsB7oC_s196"><orig><lb/>ENSVIVENT LES POVR<lb break="no"/>traicts &amp; figures d'aucunes especes d'Ar<lb break="no"/>gent qui ſont expreſſement deſcriees, par<lb/>ladicte ordonnance du Roy, auec leurs va<lb break="no"/>leurs,</orig><reg>ENSUIVENT LES PORtraits et figures d'aucunes espèces d'Argent qui sont expressément décriées, par ladite ordonnance du Roi, avec leurs valeurs,</reg></seg> <seg xml:id="bub_gb_VcOT-OHsB7oC_s197"><orig>&amp; ſupputation de ce qui en doit<lb/>eſtre donné au peuple par les maiſtres des<lb/>monnoyes &amp; Changeurs, en ce compris<lb/>leurs ſalaires &amp; tous dechets de fonte.</orig><reg>et supputation de ce qui en doit être donné au peuple par les maîtres des monnaies et Changeurs, en ce compris leurs salaires et tous déchets de fonte.</reg></seg></head>
+        <head>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s198">
+            <orig><lb/>PHILIPPVS D'ARGENT<lb/>FORGEZ EN FLANDRES.</orig>
+            <reg>PHILIPPUS D'ARGENT FORGÉS EN FLANDRES.</reg>
+          </seg>
+        </head>
+        <figure/>
+        <figure/>
+        <fw type="quiremarks"><lb/>H iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0063.jp2/full/max/0/default.jpg" n="64" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$63/canvas"/>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s199">
+            <orig><lb/>Iocondales d'Allemaigne, eſtans de<lb/>pluſieurs differentes fabrications.</orig>
+            <reg>Jocondales d'Allemagne, étant de plusieurs différentes fabrications.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s200">
+            <orig><lb/>Le marc vault quatorze liures, huict ſols<lb/>tournois.</orig>
+            <reg>Le marc vaut quatorze livres, huit sols tournois.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s201">
+            <orig><lb/>L'once trente ſix ſols tournois.</orig>
+            <reg>L'once trente-six sols tournois.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s202">
+            <orig><lb/>Le gros, quatre ſols ſix deniers tournois.</orig>
+            <reg>Le gros, quatre sols six deniers tournois.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s203">
+            <orig><lb/>Le denier dixhuict deniers.</orig>
+            <reg>Le denier dix-huit deniers.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_VcOT-OHsB7oC_s204">
+            <orig><lb/>Le grain dixhuict grains.</orig>
+            <reg>Le grain dix-huit grains.</reg>
+          </seg>
+        </p>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0064.jp2/full/max/0/default.jpg" n="65" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$64/canvas"/>
+        <note type="handwritten"><lb/>32</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0065.jp2/full/max/0/default.jpg" n="66" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$65/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0066.jp2/full/max/0/default.jpg" n="67" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$66/canvas"/>
+        <note type="handwritten"><lb/>33</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <fw type="quiremarks"><lb/>I</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0067.jp2/full/max/0/default.jpg" n="68" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$67/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0068.jp2/full/max/0/default.jpg" n="69" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$68/canvas"/>
+        <note type="handwritten"><lb/>34</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0069.jp2/full/max/0/default.jpg" n="70" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$69/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0070.jp2/full/max/0/default.jpg" n="71" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$70/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0071.jp2/full/max/0/default.jpg" n="72" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$71/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0072.jp2/full/max/0/default.jpg" n="73" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$72/canvas"/>
+        <note type="handwritten"><lb/>36</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0073.jp2/full/max/0/default.jpg" n="74" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$73/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0074.jp2/full/max/0/default.jpg" n="75" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$74/canvas"/>
+        <note type="handwritten"><lb/>37</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <fw type="quiremarks"><lb/>K</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0075.jp2/full/max/0/default.jpg" n="76" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$75/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0076.jp2/full/max/0/default.jpg" n="77" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$76/canvas"/>
+        <note type="handwritten"><lb/>38</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0077.jp2/full/max/0/default.jpg" n="78" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$77/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0078.jp2/full/max/0/default.jpg" n="79" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$78/canvas"/>
+        <note type="handwritten"><lb/>39</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <note type="handwritten"><lb/>99 958725</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0079.jp2/full/max/0/default.jpg" n="80" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$79/canvas"/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0080.jp2/full/max/0/default.jpg" n="81" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$80/canvas"/>
+        <note type="handwritten"><lb/>40</note>
+        <figure/>
+        <figure/>
+        <figure/>
+        <figure/>
+        <note type="handwritten"><lb/>Z 1070<lb/>1</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0081.jp2/full/max/0/default.jpg" n="82" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$81/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0082.jp2/full/max/0/default.jpg" n="83" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$82/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0083.jp2/full/max/0/default.jpg" n="84" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$83/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_VcOT-OHsB7oC%2Fbub_gb_VcOT-OHsB7oC_jp2.zip%2Fbub_gb_VcOT-OHsB7oC_jp2%2Fbub_gb_VcOT-OHsB7oC_0084.jp2/full/max/0/default.jpg" n="85" corresp="https://iiif.archive.org/iiif/bub_gb_VcOT-OHsB7oC$84/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

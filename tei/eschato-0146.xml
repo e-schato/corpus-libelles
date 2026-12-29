@@ -1,0 +1,360 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettres patentes dv Roy povr la continvation des Grandz Iours en la ville de Poictiers iusques à la vueille de Noel, 1579.</title>
+        <author>
+          <orgName>France</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="28">28 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0146</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France</orgName>
+          </author>
+          <title>Lettres patentes dv Roy povr la continvation des Grandz Iours en la ville de Poictiers iusques à la vueille de Noel, 1579.</title>
+          <publisher>A. Mesnier</publisher>
+          <date when="1579">1579</date>
+          <extent>[11] p. 16 cm.</extent>
+          <idno type="OCLC">61212490</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1579fr no.6</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lettrespatentesd00fra_quy</idno>
+                <idno type="ARK">ark:/13960/t61600j9b</idno>
+                <ref target="https://archive.org/details/lettrespatentesd00fra_quy">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0146</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$0/canvas"/>
+          <ab>
+            <seg xml:id="lettrespatentesd00fra_quy_s1">
+              <orig><lb/>LETTRES</orig>
+              <reg>LETTRES</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s2">
+              <orig><lb/>PATENTES DV ROY,</orig>
+              <reg>PATENTES DU ROI,</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s3">
+              <orig><lb/>POVR LA CONTINVA¬<lb/>tion des Grandz Iours en</orig>
+              <reg resp="#relecture-claude">POUR LA CONTINUAtion des Grands Jours en</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s4">
+              <orig><lb/>la Ville de Poictiers iuſ¬<lb/>ques à la vueille de</orig>
+              <reg resp="#relecture-claude">la Ville de Poitiers jusques à la veille de</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s5">
+              <orig><lb/>Noel. 1579.</orig>
+              <reg>Noël. 1579.</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s6">
+              <orig><lb/>A POICTIERS,</orig>
+              <reg>À POITIERS,</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s7">
+              <orig><lb/>De l'Imprimerie d'Aymé Meſnier.</orig>
+              <reg>De l'Imprimerie d'Aimé Mesnier.</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s8">
+              <orig><lb/>1579.</orig>
+              <reg>1579.</reg>
+            </seg>
+            <seg xml:id="lettrespatentesd00fra_quy_s9">
+              <orig><lb/>PAR PERMISSION.</orig>
+              <reg>PAR PERMISSION.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <note type="handwritten"><lb/>.42.</note>
+          <note type="handwritten"><lb/>no. 6</note>
+          <note type="handwritten"><lb/>de auſſi<lb/>ol. 82.</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$1/canvas"/>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$2/canvas"/>
+          <note type="handwritten"><lb/>.43.</note>
+          <p><seg xml:id="lettrespatentesd00fra_quy_s10"><orig><lb/><hi rend="drop-capital">H</hi>ENRY par la<lb/>grace de Dieu<lb/>Roy de Fran¬<lb/>ce &amp; de Poloi<lb break="no"/>gne:</orig><reg>HENRI par la grâce de Dieu Roi de France et de Pologne:</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s11"><orig>A noz a¬<lb/>mez &amp; feaulx les gens tenans<lb/>noſtre Court de Parlement à<lb/>Paris ou chambre par nous or¬<lb/>dõnée au temps des vacatiõs,<lb/>&amp; à noſtre Court des grandz<lb/>Iours de Poictiers, Salut.</orig><reg>À nos amés et féaux les gens tenant notre Cour de Parlement à Paris ou chambre par nous ordonnée au temps des vacations, et à notre Cour des grands Jours de Poitiers, Salut.</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s12"><orig>Sça¬<lb/>uoir vous faiſons que pour au¬<lb/>cunes bonnes &amp; grandes con¬<lb/>ſiderations a ce nous mouuãs:<lb/>meſmement pour la ſincere ad<lb break="no"/>miniſtration de la Iuſtice,</orig><reg resp="#relecture-claude">Savoir vous faisons que pour aucunes bonnes et grandes considérations à ce nous mouvant: mêmement pour la sincère administration de la Justice,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s13"><orig>à la¬<fw type="quiremarks"><lb/>A ii</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$3/canvas"/><lb/>quelle noſtredicte Court des<lb/>Grandz Iours à deſia vacqué à<lb/>noſtre contentement, Auons<lb/>prorogé &amp; continué, &amp; par ces<lb/>preſentes ſignées de noſtre<lb/>main,</orig><reg resp="#relecture-claude">à laquelle notredite Cour des Grands Jours a déjà vaqué à notre contentement, Avons prorogé et continué, et par ces présentes signées de notre main,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s14"><orig>prorogeons &amp; continu¬<lb/>ons de noſtre plaine puiſſance<lb/>&amp; auctorité Royal icelle court<lb/>&amp; iuriſdiction des Grãdz Iours<lb/>laquelle ſelon noz ordonnãces<lb/>&amp; commiſſions ſur-ce faictes<lb/>&amp; expediées debuoit finir le<lb/>neufieſme iour de Nouembre<lb/>prochain venant,</orig><reg resp="#relecture-claude">prorogeons et continuons de notre pleine puissance et autorité Royal icelle cour et juridiction des Grands Jours laquelle selon nos ordonnances et commissions sur ce faites et expédiées devait finir le neuvième jour de Novembre prochain venant,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s15"><orig>&amp; ce iuſ¬<lb/>ques au iour de la veille Nati¬<lb/>uité noſtre Seigneur auſſi pro¬<lb/>chain enſuyuant, auec telle &amp;<lb/>ſemblable iuriſdiction, con¬<lb/>gnoiſſance, pouuoir &amp; aucto¬<lb/>rité qui ſont attribuez à ladicte<pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$4/canvas"/><note type="handwritten"><lb/>44.</note><lb/>Court des Grandz Iours,</orig><reg>et ce jusques au jour de la veille Nativité notre Seigneur aussi prochain ensuivant, avec telle et semblable juridiction, connaissance, pouvoir et autorité qui sont attribués à ladite Cour des Grands Jours,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s16"><orig>ſans<lb/>qu'il ſoit beſoing les ſpecifier<lb/>&amp; declarer plus particuliere¬<lb/>ment, &amp; leſquelz nous tenons<lb/>icy comme pour ſpecifiez &amp;<lb/>declarez, y comprenant &amp; ad¬<lb/>iouſtant noſtre pays &amp; Duché<lb/>de Berry &amp; Combraille.</orig><reg>sans qu'il soit besoin les spécifier et déclarer plus particulièrement, et lesquels nous tenons ici comme pour spécifiés et déclarés, y comprenant et ajoutant notre pays et Duché de Berry et Combraille.</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s17"><orig>Vou¬<lb/>lans auſſi pour euiter aux ſur¬<lb/>prinſes &amp; autres bonnes conſi¬<lb/>derations, que tous les proces<lb/>pẽdans en noſtredite Court de<lb/>Parlement de Paris, eſtans des<lb/>pays du reſſort de ladite Court<lb/>des grãdz iours ſoyẽt tenuz en<lb/>ſurſeãce par noſtredicte Court<lb/>de Parlement iuſques audict<lb/>iour de Noel,</orig><reg resp="#relecture-claude">Voulant aussi pour éviter aux surprises et autres bonnes considérations, que tous les procès pendants en notredite Cour de Parlement de Paris, étant des pays du ressort de ladite Cour des grands jours soient tenus en surséance par notredite Cour de Parlement jusques audit jour de Noël,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s18"><orig>que expireront<lb/>leſdictz Grandz Iours, ſinon<lb/>que aucuns d'iceulx y ſoyent<pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$5/canvas"/><lb/>enuoyez comme noſtre-di¬<lb/>te Court de Parlement verra<lb/>eſtre à faire, pour y eſtre vuy¬<lb/>dez &amp; iugez.</orig><reg resp="#relecture-claude">que expireront lesdits Grands Jours, sinon que aucuns d'iceux y soient envoyés comme notredite Cour de Parlement verra être à faire, pour y être vidés et jugés.</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s19"><orig>Voulans auſſi que<lb/>les gaiges ou taxations de la¬<lb/>dicte Court des Grandz Iours<lb/>ſoyent d'autant augmentez &amp;<lb/>qu'ilz en ſoyent payez &amp; ſatis¬<lb/>faictz ſelon l'ordre &amp; fondz<lb/>que nous y auons faict mettre.</orig><reg resp="#relecture-claude">Voulant aussi que les gages ou taxations de ladite Cour des Grands Jours soient d'autant augmentés et qu'ils en soient payés et satisfaits selon l'ordre et fonds que nous y avons fait mettre.</reg></seg></p>
+          <p><seg xml:id="lettrespatentesd00fra_quy_s20"><orig><lb/>A CESTE cauſe nous<lb/>mandons &amp; treſ-expreſſement<lb/>ordonnons &amp; enioignons que<lb/>aduenant l'expiration dudict<lb/>iour neufieſme de Nouembre<lb/>noſtredicte Court des Grandz<lb/>Iours n'ayt a deſemparer neãt¬<lb/>moins le ſeruice,</orig><reg resp="#relecture-claude">À CETTE cause nous mandons et très expressément ordonnons et enjoignons que advenant l'expiration dudit jour neuvième de Novembre notredite Cour des Grands Jours n'ait à désemparer néanmoins le service,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s21"><orig>ains en vertu<lb/>de noſtre preſente Ordonnan¬<pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$6/canvas"/><note type="handwritten"><lb/>.45.</note><lb/>ce &amp; prorogation continuer<lb/>iuſques audict iour veille Na¬<lb/>tiuité noſtre Seigneur, auec la<lb/>meſme bonne ſommaire &amp; ſin¬<lb/>cere adminiſtration de iuſtice<lb/>qu'il à eſté faict,</orig><reg>ains en vertu de notre présente Ordonnance et prorogation continuer jusques audit jour veille Nativité notre Seigneur, avec la même bonne sommaire et sincère administration de justice qu'il a été fait,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s22"><orig>laquelle entãt<lb/>que beſoing eſt auons auctori¬<lb/>ſé &amp; auctoriſons par ceſdictes<lb/>preſentes que vous ferez re¬<lb/>ſpectiuemẽt lire publier &amp; en¬<lb/>regiſtrer,</orig><reg>laquelle en tant que besoin est avons autorisé et autorisons par cesdites présentes que vous ferez respectivement lire publier et enregistrer,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s23"><orig>ceſſans &amp; faiſans ceſ¬<lb/>ſer tous troubles &amp; empeſche¬<lb/>mens au contraire.</orig><reg>cessant et faisant cesser tous troubles et empêchements au contraire.</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s24"><orig>Car tel eſt<lb/>noſtre plaiſir.</orig><reg>Car tel est notre plaisir.</reg></seg></p>
+          <dateline>
+            <seg xml:id="lettrespatentesd00fra_quy_s25">
+              <orig><lb/>Donné à Paris le vingt-ieſ¬<lb/>me iour d'Octobre, l'an de gra¬<lb/>ce mil cinq cens ſoixante dix-<lb/>neuf.</orig>
+              <reg resp="#relecture-claude">Donné à Paris le vingtième jour d'Octobre, l'an de grâce mil cinq cent soixante-dix-neuf.</reg>
+            </seg>
+          </dateline>
+        </div>
+        <div>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$7/canvas"/>
+          <ab rend="continued">
+            <seg xml:id="lettrespatentesd00fra_quy_s26">
+              <orig><lb/>Et de noſtre regne le ſixieſme.</orig>
+              <reg>Et de notre règne le sixième.</reg>
+            </seg>
+          </ab>
+          <signed>
+            <seg xml:id="lettrespatentesd00fra_quy_s27">
+              <orig><lb/>Signé,<lb/>HENRY.</orig>
+              <reg>Signé, HENRI.</reg>
+            </seg>
+          </signed>
+          <signed>
+            <seg xml:id="lettrespatentesd00fra_quy_s28">
+              <orig><lb/>Et plus bas, Par le Roy.</orig>
+              <reg>Et plus bas, Par le Roi.</reg>
+            </seg>
+          </signed>
+          <signed>
+            <seg xml:id="lettrespatentesd00fra_quy_s29">
+              <orig><lb/>DE NEVF-VILLE.</orig>
+              <reg resp="#relecture-claude">DE NEUFVILLE.</reg>
+            </seg>
+          </signed>
+        </div>
+        <div>
+          <p>
+            <seg xml:id="lettrespatentesd00fra_quy_s30">
+              <orig><lb/>Et ſeellées ſur ſimple queüe<lb/>en cire iaulne du grand ſeel.</orig>
+              <reg>Et scellées sur simple queue en cire jaune du grand sceau.</reg>
+            </seg>
+          </p>
+          <p><seg xml:id="lettrespatentesd00fra_quy_s31"><orig><lb/>LEVES à la bar¬<lb/>re de Parlement &amp; regiſtrées<lb/>es regiſtres de la Court à la<lb/>charge que l'ampliation du<lb break="no"/>dict Bailliage de Berry &amp; pays<lb/>de Combraille aura ſeulement<lb/>lieu pour le regard du criminel<lb/>&amp; ſurſeoirra le iugement des<fw type="quiremarks"><lb/>proces</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$8/canvas"/><note type="handwritten"><lb/>.46.</note><lb/>proces par eſcript dont eſt fai¬<lb/>te mention par leſdictes lettres<lb/>eſtans du reſſort de la commiſ<lb break="no"/>ſion des Grandz Iours,</orig><reg resp="#relecture-claude">LUES à la barre de Parlement et registrées ès registres de la Cour à la charge que l'ampliation dudit Bailliage de Berry et pays de Combraille aura seulement lieu pour le regard du criminel et surseoira le jugement des procès par écrit dont est faite mention par lesdites lettres étant du ressort de la commission des Grands Jours,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s32"><orig>ſinon<lb/>que les parties de conſente¬<lb/>ment commun en requiſſent &amp;<lb/>pourſuyuiſſent le iugement.</orig><reg>sinon que les parties de consentement commun en requissent et poursuivissent le jugement.</reg></seg></p>
+          <dateline>
+            <seg xml:id="lettrespatentesd00fra_quy_s33">
+              <orig><lb/>A Paris par ordonnance de la<lb/>Chãbre des vacations le vingt<lb/>deuxieſme iour d'Octobre, l'an<lb/>mil cinq cẽs ſoixante dix-neuf.</orig>
+              <reg resp="#relecture-claude">À Paris par ordonnance de la Chambre des vacations le vingt-deuxième jour d'Octobre, l'an mil cinq cent soixante-dix-neuf.</reg>
+            </seg>
+          </dateline>
+          <signed>
+            <seg xml:id="lettrespatentesd00fra_quy_s34">
+              <orig><lb/>Signé,<lb/>DE-HEVEZ.</orig>
+              <reg>Signé, DE-HEVEZ.</reg>
+            </seg>
+          </signed>
+        </div>
+        <div>
+          <fw type="quiremarks"><lb/>B</fw>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$9/canvas"/>
+          <p><seg xml:id="lettrespatentesd00fra_quy_s35"><orig><lb/>LEVES publiées &amp; regi¬<lb/>ſtrées de rechef oy &amp; ce reque<lb break="no"/>rant le Procureur General du<lb/>Roy.</orig><reg>LUES publiées et registrées derechef ouï et ce requérant le Procureur Général du Roi.</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s36"><orig>Et à la Court ordonné<lb/>qu'elles ſerõt publiées par tous<lb/>les ſieges du reſſort des grandz<lb/>Iours tant generaulx que par¬<lb/>ticuliers, &amp; à enioinct aux Iu¬<lb/>ges &amp; Subſtitutz dudict Pro¬<lb/>cureur General en chaſcun deſ<lb break="no"/>dictz ſieges de ſatis-faire aux<lb/>Arreſtz par cy deuant donnez<lb/>en icelle dedãs quinzaine pour<lb/>toutes prefixions &amp; delaiz ſur<lb/>peine de ſuſpenſion de leurs<lb/>eſtatz,</orig><reg resp="#relecture-claude">Et a la Cour ordonné qu'elles seront publiées par tous les sièges du ressort des grands Jours tant généraux que particuliers, et a enjoint aux Juges et Substituts dudit Procureur Général en chacun desdits sièges de satisfaire aux Arrêts par ci-devant donnés en icelle dedans quinzaine pour toutes préfixions et délais sur peine de suspension de leurs états,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s37"><orig>&amp; des deſpens domma¬<lb/>ges &amp; intereſtz des parties.</orig><reg>et des dépens dommages et intérêts des parties.</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s38"><orig>Et<lb/>enterinant la requeſte dudict<lb/>Procureur General, à faict in¬<lb/>hibitions &amp; deffences aux Pro¬<pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$10/canvas"/><note type="handwritten"><lb/>.47.</note><lb/>cureurs qui ſont en ceſte ſean¬<lb/>ce de deſemparer icelle ſans<lb/>congé &amp; permiſſiõ de la Court<lb/>&amp; de ne rayer les cauſes eſtans<lb/>es roolles ſi elles n'ont eſté ex¬<lb/>pediées,</orig><reg resp="#relecture-claude">Et entérinant la requête dudit Procureur Général, a fait inhibitions et défenses aux Procureurs qui sont en cette séance de désemparer icelle sans congé et permission de la Cour et de ne rayer les causes étant ès rôles si elles n'ont été expédiées,</reg></seg> <seg xml:id="lettrespatentesd00fra_quy_s39"><orig>ſur peine auſſi de ſu¬<lb/>ſpenſion de leurs eſtatz &amp; des<lb/>deſpens dommages &amp; inte¬<lb/>reſtz de leurs parties.</orig><reg>sur peine aussi de suspension de leurs états et des dépens dommages et intérêts de leurs parties.</reg></seg></p>
+          <dateline>
+            <seg xml:id="lettrespatentesd00fra_quy_s40">
+              <orig><lb/>A Poictiers en ladicte Court<lb/>des Grandz Iours le vingt-ſix¬<lb/>ïeſme iour d'Octobre l'an mil<lb/>cinq cens ſoixante dix-neuf.</orig>
+              <reg resp="#relecture-claude">À Poitiers en ladite Cour des Grands Jours le vingt-sixième jour d'Octobre l'an mil cinq cent soixante-dix-neuf.</reg>
+            </seg>
+          </dateline>
+          <signed>
+            <seg xml:id="lettrespatentesd00fra_quy_s41">
+              <orig><lb/>Ainſi ſigné,<lb/>DV-TILLET.</orig>
+              <reg>Ainsi signé, DU-TILLET.</reg>
+            </seg>
+          </signed>
+          <note type="handwritten"><lb/>Vide fo 82. autres lettres<lb/>patentes por la Retenue des<lb/>aduocatz &amp; procrs eſd grandz Jours.</note>
+          <fw type="quiremarks"><lb/>B ij</fw>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$11/canvas"/>
+          <note type="handwritten"><lb/>Extraict des Regr̃es des<lb/>grandz Jours<lb/>Sur la Reqte faicte par le<lb/>procurr gñal du Roy pour le<lb/>Reſtabliſſement du diuin ſeruice<lb/>es cures du dioceſe de poictiers<lb/>La court des grandz Jours a<lb/>ordonne &amp; Ordonne que les curez<lb/>&amp; aũes beneficiers ayans charge<lb/>d'ames dud dioceſe de poictiers &amp;<lb/>aũes dioceſes du Reſſort deſd<lb/>grandz Jours Reſideront ꝑſonnellemt<lb/>&amp; actuellemt ez leurs cures &amp; eſd<lb/>benefices nonobſtant toutes<lb/>diſpenſes &amp; Lr̃es de non<lb/>Reſidẽce Synon quilz ſoient<lb/>excuſez par excuſes Legitimes<lb/>&amp; Receues de droict Et<lb/>ſeront admoneſtez les eueſques<lb/>&amp; prelatz deſd dioceſes de</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$12/canvas"/>
+          <note type="handwritten"><lb/>.48.</note>
+          <note type="handwritten"><lb/>ne donner &amp; octroyer doreſnauant<lb/>Leſd Lr̃es Ains tenir la main<lb/>eſtroictement a la Reſidence deſd<lb/>curez adminiſtraõn des ſainctz ſacremens<lb/>&amp; predicaõn de la parolle de Dieu<lb/>eſd cures &amp; benefices ayans charge<lb/>d'ames Et pour ceſt effect y porueoir<lb/>de perſonnes capables Auſſi a ordonne<lb/>&amp; ordonne q̃ certains ꝑſonnages de<lb/>La Juſtice &amp; officiers du roy qui<lb/>ſont par elle ꝯmis auec aũes<lb/>du clerge qui ſeront depputez par<lb/>Leueſque dud dioceſe de poictiers<lb/>ou ſon vicaire Se tranſporteront<lb/>es cures &amp; aũes benefices ayans<lb/>charge d'ames dud dioceſe qui<lb/>Leur ſont baillez par extraict &amp;<lb/>memoire S'informeront des noms &amp;<lb/>qualitez d'iceulx qui en ſont pourueuz</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$13/canvas"/>
+          <note type="handwritten"><lb/>Et a quel tiltre du debuoir<lb/>quilz font au diuin ſeruice et<lb/>adminiſtraõn deſd ſainctz ſacremens<lb/>En quel eſtat ſont les Edifices<lb/>Tant des Egl̃es q̃ maiſons<lb/>preſbiteralles En quoy conſiſte le<lb/>Reuenu d'icelles Et ſi les vraiz<lb/>titullaires en Jouiſſent paiſiblemt<lb/>Si ſoubz leur nom aũes ꝑſonnes<lb/>en preignent les fruictz en tout<lb/>ou partye Et depuis quel temps<lb/>enſemble de leurs noms qualitez<lb/>&amp; demourances Quel Reuenu Jl y<lb/>A es fabricques &amp; ꝯfrairyes Et<lb/>A quel vſaige Les biens &amp; Reuenuz<lb/>d'icelles ſont employez Et quelles<lb/>allienaõns en ont eſte faictes<lb/>Et a ceſte fin ſont exhibez</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$14/canvas"/>
+          <note type="handwritten"><lb/>.49.</note>
+          <note type="handwritten"><lb/>auſd̃ ꝯmiſſaires Tous &amp; chũns les<lb/>baulx a ferme Tiltres &amp; Enſeignemens<lb/>Et comptes deſd̃ egl̃es fabricques<lb/>&amp; confrairyes Et a ce fẽ ſeront<lb/>ꝯtrainctz toutes ꝑſonnes qui les ont<lb/>en leur poſſeſſion ꝑ toutes voyes<lb/>deues &amp; Raiſonnables meſmes par<lb/>empriſonnement de leurs ꝑſonnes<lb/>ſil y eſcheoit feront aſſembler ꝑ d̃<lb/>eulx leſd̃ curez ſilz ſont ſur les<lb/>Lieuz ou leurs vicaires Auec<lb/>marguilliers chappellains &amp; adminiſtrateurs<lb/>deſd̃ ꝯfrairyes Auec patrons<lb/>fondateurs &amp; haultz Juſticiers des<lb/>Lieux &amp; egl̃es abſence des officiers<lb/>de la Juſtice auec tel nombre des<lb/>parroiſſiens q̃l verra bon eſtre<lb/>Si tous les deſſuſd̃ ſe peuuent</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$15/canvas"/>
+          <note type="handwritten"><lb/>ayſement aſſembler ou bien telz<lb/>quilz pourront auoyr ſelon la ꝯmodite<lb/>des lieux Deſquelz Jlz prendront<lb/>aduis des moyens de pouuoyr<lb/>Rebaſtyr &amp; Reedifier les Egliſes<lb/>demolyes ou dumoinges pour les<lb/>Mettre en tel eſtat q̃ le ſeruice<lb/>Diuin y puiſſe ꝯmodement eſtre<lb/>faict &amp; celebre Et ordonneront<lb/>Leſd̃ ꝯmiſſaires eſtans ſur leſd̃<lb/>lieux Ce quilz verront eſtre<lb/>a fẽ pour les Reparaõns<lb/>deſd̃ Egl̃es &amp; maiſons<lb/>preſbiteralles Celebraõn Du<lb/>Diuin ſeruice adminiſtraõn deſd̃<lb/>ſacremens &amp; obſeruaõn des Edictz<lb/>&amp; ordonnances Du roy &amp; arreſtz<lb/>de lad̃ court meſmement contre</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$16/canvas"/>
+          <note type="handwritten"><lb/>.50.</note>
+          <note type="handwritten"><lb/>ceulx qui durant le diuin ſeruice<lb/>ſont aux tauernes &amp; Jeuz publicqz<lb/>&amp; font ſcandal ou donnent empeſchem̃<lb/>a la celebraõn dud̃ diuin ſeruice<lb/>Auſſi ordonneront de la ꝯtribution<lb/>des fraiz neceſſaires pour leſd̃<lb/>Reparaõns &amp; entretenem̃ dudict<lb/>Diuin ſeruice ſur les ꝑſonnes q̃ en<lb/>ſont tenues &amp; ainſi quilz verront<lb/>eſtre a fẽ par Raiſon Et ou Jl<lb/>ſe trouueroit aulcun Refractaire<lb/>a lordonnañ deſd̃ ꝯmiſſaires Et<lb/>JnJuſte detempteur occupateur &amp;<lb/>Vſurpateur deſd̃ cures &amp; aultres<lb/>benefices, biens, dommaines, Rentes, &amp;<lb/>Reuenuz q̃ en deppendent Seront ꝑ<lb/>eulx aſſignez en lad̃ court, pour y<lb/>Comparoir en ꝑſonne Et Rñdre<lb/>a telles ꝯcluõns que le procureur</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$17/canvas"/>
+          <note type="handwritten"><lb/>gñal du Roy Vouldra prendre<lb/>allencontre deulx, Et ce pendant<lb/>&amp; par ꝓuiſion ce q̃ ſera par<lb/>Leſd̃ ꝯmiſſaires ordonne en<lb/>tout ce q̃ deſſus ſera execute<lb/>nonobſtant oppõns ou appellations<lb/>quelzconques &amp; ſans preIudice<lb/>Dicelles Et feront leſd̃ ꝯmiſſaires<lb/>Leurs ꝓces verbaulx qui ſeront<lb/>Rapportez en lad̃ court &amp; ꝯmuniquez<lb/>aud̃ procur̃ gñal du Roy<lb/>pour luy oy eſtre ordonne ſur<lb/>Le tout ainſy quil apꝑtiendra<lb/>Et pour fournir aux fraiz<lb/>quil ꝯuiendra fẽ a lexecuõn<lb/>Du pñt arreſt Ordonne La<lb/>court quil ſera prins certaine<lb/>ſomme ſur tout Le clerge dud̃<lb/>Dioceſe de poictiers ſelon le</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$18/canvas"/>
+          <note type="handwritten"><lb/>departement &amp; taxe qui en ſera faicte<lb/>par leueſque &amp; aũes dud̃<lb/>depputez dud̃ dioceſe Soubz le bon<lb/>plaiſir du Roy Et neantmoinges põ<lb/>proceder plus promptement a lad̃<lb/>execuõn ordonne lad̃ court quil ſera<lb/>prins par forme dauance La ſomme<lb/>de Cinq cens eſcuz Aſſcauoir ſur<lb/>Led̃ eueſque de poictiers Cent eſcuz<lb/>Sur Le chapp̃re de lad̃ egliſe<lb/>de poictiers aũes Cent eſcuz Sur<lb/>Le chapp̃re ſainct hillaire Cent<lb/>eſcuz Sur Les chapp̃res Ste Radegonde<lb/>&amp; noẽ dame Lagrand Cent eſcuz<lb/>par moictye; Sur Labbe de<lb/>monſtierneuf Soixante eſcuz Et<lb/>ſur Labbe de la ſelle quarente<lb/>eſcuz Deſquelles ſommes Leſd̃</note>
+          <note type="handwritten"><lb/>.51.</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$19/canvas"/>
+          <note type="handwritten"><lb/>eueſque Chapp̃res &amp; abbez<lb/>ſont Rembourſez ꝑ la taxe<lb/>qui ſera faicte ſur led̃ clerge<lb/>de ce q̃ excedera leur cotite<lb/>faict eſd̃ grandz Jours<lb/>Le xxix^me Jõ doctobre<lb/>Lan mil vᶜ lxxix Signe<lb/>Laurens</note>
+          <note type="handwritten"><lb/>Extraict des Regr̃es<lb/>des grandz Jours<lb/>Sur Lexoine Judiciairement<lb/>propoſee en la court de ſceans<lb/>par I de La Roche procur̃<lb/>de gaſton de la Rochefoucault<lb/>ſr &amp; baron de ſalles defendr̃<lb/>&amp; adIourne a ꝯꝑoir en<lb/>ꝑſonne En Jcelle A la Req^te</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$20/canvas"/>
+          <note type="handwritten"><lb/>Du procur̃ gñal du Roy ſuiuant<lb/>Larreſt du xiij^e octobre dernier<lb/>Apres q̃ arnault teſtault A<lb/>dict eſtre dem̃ aud̃ lieu de ſalles<lb/>&amp; auoyr eſte enuoye expres ꝑ led̃<lb/>de la Rochefoucault q̃l a afferme<lb/>eſtre tellement malade dun catharre<lb/>qui Luy eſt tumbe ſur Les bras<lb/>&amp; Jambes &amp; ſans danger &amp; Jnconueniant<lb/>de ſa ꝑſonne Jl ne pouuoit ꝯꝑoir<lb/>en quelque ſorte que ce ſoit<lb/>Et que briſſon pour Le procureur<lb/>gñal du Roy A dict q̃ laudiance<lb/>eſt ſouuent empeſchee des exoines<lb/>qu'on faict ꝓpoſer pour ce pend̃t<lb/>eſcouler ceſte ſeance Et a fin<lb/>qu'on nen abuſe plus A ſupplye<lb/>Lacourt de declairer q̃ ceulx</note>
+          <note type="handwritten"><lb/>.52.</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$21/canvas"/>
+          <note type="handwritten"><lb/>contre Leſquelz y aura decret<lb/>de prinſe de Corps ꝑ arreſt<lb/>ne ſont plus Receuz a ꝓpoſer<lb/>exoines Sinon quilz ſe ſoient<lb/>p̃mierement Renduz priſonniers<lb/>es priſons du plus ꝓchain<lb/>ſiege Royal des lieux Et<lb/>neantmoinges pour Le ꝑticulier<lb/>dud̃ de la Rochefoucault A Requis<lb/>default ſauf lexoine &amp; ꝯmiſſ̃<lb/>pour en Jnformer Lacourt<lb/>A donne &amp; donne default au<lb/>procur̃ gñal du roy Contre<lb/>Led̃ de la Rochefoucault ſauf<lb/>lexoine Et aura celluy quila<lb/>faict ꝓpoſer ꝯmiſſion pour<lb/>Jnformer de la verite dicelle<lb/>a quinzaine &amp; led̃ procur̃ gñal</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$22/canvas"/>
+          <note type="handwritten"><lb/>pour Jnformer au contraire Et<lb/>faiſant droict ſur La req^te ꝑ luy<lb/>faicte A ordonne &amp; ordonne q̃<lb/>par cy apres ceulx contre Leſquelz<lb/>y a eu ou aura par arreſt<lb/>de prinſe de corps ne ſont<lb/>Receuz a propoſer exoine ſinon<lb/>q̃ prealablem̃ Jlz ſe ſoient<lb/>Renduz p̃ſonniers En la ꝯciergerye<lb/>du pallais ou es priſons du<lb/>plus prochain ſiege Royal des<lb/>Lieux faict eſd̃ grandz Jours<lb/>tenuz a poictiers Le troiſieſme<lb/>Jour de nouembre Lan mil Vᶜ<lb/>ſoixante dixneuf Signe Du<lb/>tillet</note>
+          <note type="handwritten"><lb/>.53.</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$23/canvas"/>
+          <note type="handwritten"><lb/>Extraict des Regr̃es<lb/>des grandz Jõrs<lb/>Veu par la court des grandz<lb/>Jours ſeans a poictiers la<lb/>Requeſte a elle pñtee par<lb/>Charlotte bigot damoyſ̃<lb/>par laquelle põr les cauſes y<lb/>ꝯtenues Et attendu q̃ au moyen<lb/>que Rene de la creſſonniere<lb/>eſcuyer ſon mary auoit eſte<lb/>condamne a mort par<lb/>cõtumace Et execute ꝑ figure<lb/>elle ne pouuoit põrſuyure<lb/>ſes actions delle Et ſes<lb/>enfans ne defendre aux<lb/>põrſuytes que lon faiſoit<lb/>contre elle Requeroit eſtre<lb/>declairee capable põr Joyr<lb/>de ſes biens propres</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$24/canvas"/>
+          <note type="handwritten"><lb/>.54.</note>
+          <note type="handwritten"><lb/>vſer de ſes droictz comme<lb/>ſolue de la puiſſance de ſon<lb/>mary. defendre &amp; ſouſtenir<lb/>ſes droictz, Et a ceſte<lb/>fin lauctoriſer tant en ſon<lb/>nom q̃ ꝯme tutrice naturelle<lb/>de ſes enfans, Les pieces<lb/>attachees a lad̃ Requeſte<lb/>oy le ꝓcur̃ gñal du Roy<lb/>Et tout conſidere Lad̃<lb/>cõrt a ꝑmis &amp; ꝑmect a lad̃<lb/>bigot de põrſuyure ſes<lb/>droictz põr le Regard des<lb/>Jmmeubles a elle apꝑten̄s<lb/>de ſon chef Et Joyſſance<lb/>Diceulx a laduenir Et<lb/>a ceſte fin la auctoriſee<lb/>&amp; auctoriſe, Et ſans</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$25/canvas"/>
+          <note type="handwritten"><lb/>preIudice des meubles. actions<lb/>Jmmobiliaires Et fruictz du paſſe<lb/>põr le Regard deſquelz led̃<lb/>procur̃ gñal Et les cocreancers<lb/>oyz ſera ordonne ce q̃ de<lb/>Raiſon faict a poictiers En<lb/>lad̃ cõrt des grandz Jõrs<lb/>le xij^e Jõr de nõbre<lb/>mil vᶜ lxxix Signe<lb/>Dutillet.</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$26/canvas"/>
+          <note type="handwritten"><lb/>.55.</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettrespatentesd00fra_quy%2Flettrespatentesd00fra_quy_jp2.zip%2Flettrespatentesd00fra_quy_jp2%2Flettrespatentesd00fra_quy_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/lettrespatentesd00fra_quy$27/canvas"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
