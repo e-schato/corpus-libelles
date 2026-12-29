@@ -1,0 +1,587 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours de ce qui s'est passe en Poictou sur la deffaicte du vicomte de la Guyerche, &amp; de toutes ses trouppes, durant le mois de feurier de l'ãnee presente ... Auec la liste de plusieurs morts &amp; prisonniers.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-norm">
+          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
+          <name>e-schato</name>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0119</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discours de ce qui s'est passe en Poictou sur la deffaicte du vicomte de la Guyerche, &amp; de toutes ses trouppes, durant le mois de feurier de l'ãnee presente ... Auec la liste de plusieurs morts &amp; prisonniers.</title>
+          <pubPlace ref="https://www.geonames.org/3027487">Châlons-en-Champagne</pubPlace>
+          <publisher>par C. Guyor</publisher>
+          <date when="1592">1592</date>
+          <extent>15 p. 17 cm.</extent>
+          <idno type="OCLC">59669226</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1592dis</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discoursdecequis00guyo</idno>
+                <idno type="ARK">ark:/13960/t9f533c86</idno>
+                <ref target="https://archive.org/details/discoursdecequis00guyo">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discoursdecequis00guyo/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. nat. Cat. de la hist. de France, v. 1, p. 376, no. 412B</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Item">
+            <catDesc>élément de liste : <gi>item</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-08">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0119</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$0/canvas"/>
+          <ab>
+            <seg xml:id="discoursdecequis00guyo_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg>DISCOURS</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s2">
+              <orig><lb/>DE CE QVI S'EST</orig>
+              <reg>DE CE QUI S'EST</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s3">
+              <orig><lb/>PASSE EN POICTOV SVR</orig>
+              <reg>PASSÉ EN POITOU SUR</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s4">
+              <orig><lb/>LA DEFFAICTE DV VICOMTE DE</orig>
+              <reg>LA DÉFAITE DU VICOMTE DE</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s5">
+              <orig><lb/>la Guyerche, &amp; de toutes ſes</orig>
+              <reg>La Guerche, et de toutes ses</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s6">
+              <orig><lb/>trouppes, durant le mois de Fe¬<lb/>urier de l'ãnee preſente, mil cinq</orig>
+              <reg>troupes, durant le mois de Février de l'année présente, mil cinq</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s7">
+              <orig><lb/>cens quatre vingts douze.</orig>
+              <reg resp="#relecture-claude">cent quatre-vingt-douze.</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s8">
+              <orig><lb/>Auec la liſte de pluſieurs morts &amp; priſonniers.</orig>
+              <reg>Avec la liste de plusieurs morts et prisonniers.</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s9">
+              <orig><lb/>A CHAALONS,</orig>
+              <reg>À CHÂLONS,</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s10">
+              <orig><lb/>Par Claude Guyot, Imprimeur ordinaire du Roy.</orig>
+              <reg>Par Claude Guyot, Imprimeur ordinaire du Roi.</reg>
+            </seg>
+            <seg xml:id="discoursdecequis00guyo_s11">
+              <orig><lb/>M. D. XCII.</orig>
+              <reg>M. D. XCII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <note type="handwritten"><lb/>sure Marne</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$1/canvas"/>
+          <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1592 dis</note>
+          <note type="stamp">
+            <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+          </note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$2/canvas"/>
+          <note type="handwritten"><lb/>54-2356</note>
+          <milestone unit="page" n="3"/>
+          <p><seg xml:id="discoursdecequis00guyo_s12"><orig><lb/><hi rend="drop-capital">I</hi>L eſtoit aſſez notoire aux plus clair voyans, que la<lb/>ville &amp; chaſteau de la Guyerche (paſſage ſur la ri¬<lb/>uiere de Creuſe) donnoient pluſieurs vmbrages &amp;<lb/>empeſchement au bien du ſeruice du Roy,</orig><reg>IL était assez notoire aux plus clairvoyants, que la ville et château de La Guerche (passage sur la rivière de Creuse) donnaient plusieurs ombrages et empêchement au bien du service du Roi,</reg></seg> <seg xml:id="discoursdecequis00guyo_s13"><orig>&amp; fa¬<lb/>ueur à ſes ennemis, ſur le pretexte de ce que ce vieil¬<lb/>lard, Seigneur du lieu, auoit recherché quelque aſ¬<lb/>ſeurance de ſa Maieſté ſur l'excuſe de ſa vieilleſſe<lb/>(ayãt aſſez de ſeureté au party cõtraire par le moyẽ<lb/>du Vicomte ſon fils qui en eſtoit chef en Poictou)<lb/>afin de demourer,</orig><reg>et faveur à ses ennemis, sur le prétexte de ce que ce vieillard, Seigneur du lieu, avait recherché quelque assurance de sa Majesté sur l'excuse de sa vieillesse (ayant assez de sûreté au parti contraire par le moyen du Vicomte son fils qui en était chef en Poitou) afin de demeurer,</reg></seg> <seg xml:id="discoursdecequis00guyo_s14"><orig>en apparence ſeruiteur du Roy,<lb/>&amp; en effect touſiours pere, &amp; le protecteur d'vn<lb/>Eſpagnol d'affection, comme eſtoit le Vicomte<lb/>ſon fils vnique.</orig><reg>en apparence serviteur du Roi, et en effet toujours père, et le protecteur d'un Espagnol d'affection, comme était le Vicomte son fils unique.</reg></seg> <seg xml:id="discoursdecequis00guyo_s15"><orig>Et de fait, depuis ces rebellions, il<lb/>ne ſe trouuera point que ce vieillard ayt voulu per¬<lb/>mettre paſſage aux trouppes du Roy, mais bien a-il<lb/>fermé les yeux quãd ceux de la Ligue y ſont paſſez:<lb/>&amp; qui pis eſt,</orig><reg>Et de fait, depuis ces rébellions, il ne se trouvera point que ce vieillard ait voulu permettre passage aux troupes du Roi, mais bien a-t-il fermé les yeux quand ceux de la Ligue y sont passés: et qui pis est,</reg></seg> <seg xml:id="discoursdecequis00guyo_s16"><orig>il auoit tellement laiſſé gliſſer ceſte<lb/>contagion à l'endroit de pluſieurs habitas de ſa vil¬<lb/>le, affectionnez au Vicomte, qu'aucuns d'eux ayãs<lb/>eſté rencontrez par les trouppes du Roy,</orig><reg>il avait tellement laissé glisser cette contagion à l'endroit de plusieurs habitants de sa ville, affectionnés au Vicomte, qu'aucuns d'eux ayant été rencontrés par les troupes du Roi,</reg></seg> <seg xml:id="discoursdecequis00guyo_s17"><orig>&amp; infor¬<lb/>mation faite de leurs comportemens, ils ont eſté iu¬<lb/>gez de bonne prinſe, &amp; volontairemẽt payé rãçon.</orig><reg>et information faite de leurs comportements, ils ont été jugés de bonne prise, et volontairement payé rançon.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s18"><orig><lb/>Outre ce, le Vicomte aduerty de la maladie de ſon<lb/>pere, auoit fait introduire à ſa deuotion pluſieurs<lb/>perſonnes aupres de luy, afin de s'emparer de la pla¬<lb/>ce à la premiere occaſion,</orig><reg>Outre ce, le Vicomte averti de la maladie de son père, avait fait introduire à sa dévotion plusieurs personnes auprès de lui, afin de s'emparer de la place à la première occasion,</reg></seg> <seg xml:id="discoursdecequis00guyo_s19"><orig>Et en eſtoit à la veille ſans<lb/>la bonne preuoyance &amp; diligence de Monſieur de<lb/>Sallerin, gouuerneur pour ſa Maieſté de la ville &amp;<lb/>chaſteau de Loches.</orig><reg>Et en était à la veille sans la bonne prévoyance et diligence de Monsieur de Sallerin, gouverneur pour sa Majesté de la ville et château de Loches.</reg></seg> <seg xml:id="discoursdecequis00guyo_s20"><orig>Lequel ayant recognu de lon¬<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$3/canvas"/><milestone unit="page" n="4"/><lb/>gue main toutes ces actions, &amp; l'incommodité que<lb/>ceſte place pouroit encores dõner cy apres en tout<lb/>ce pays là, meſme à la ville de Loches, qui n'en eſt<lb/>eſloignee que de cinq ou ſix lieües, Il iugea qu'il<lb/>eſtoit neceſſaire d'y remedier promptement.</orig><reg>Lequel ayant reconnu de longue main toutes ces actions, et l'incommodité que cette place pourrait encore donner ci-après en tout ce pays là, même à la ville de Loches, qui n'en est éloignée que de cinq ou six lieues, Il jugea qu'il était nécessaire d'y remédier promptement.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s21"><orig><lb/>Et pour ne perdre point temps, il enuoya le Di¬<lb/>manche deuxieſme du preſent mois de Feurier le<lb/>ſieur de Campagnol le ieune pour ſe ſaiſir de ladite<lb/>ville de la Guyerche,</orig><reg>Et pour ne perdre point temps, il envoya le Dimanche deuxième du présent mois de Février le sieur de Campagnol le jeune pour se saisir de ladite ville de La Guerche,</reg></seg> <seg xml:id="discoursdecequis00guyo_s22"><orig>aſsiſté des Capitaines Prat,<lb/>Brunet, Gardellia, de l'Aage, Beray, Orignac,<lb/>Cormier, &amp; quelques autres, eſtans d'ordinaire à la<lb/>ſuitte dudit ſieur de Sallerin.</orig><reg>assisté des Capitaines Prat, Brunet, Gardellia, de l'Aage, Beray, Orignac, Cormier, et quelques autres, étant d'ordinaire à la suite dudit sieur de Sallerin.</reg></seg> <seg xml:id="discoursdecequis00guyo_s23"><orig>Leſquels executerent<lb/>ſi heureuſement leur entrepriſe, que s'eſtãs ſaiſis de<lb/>ladite ville le Lundy 3 dudit mois, ſur les ſept heu¬<lb/>res du matin, par le moyen que ledit ſieur de Salle¬<lb/>rin leur en auoit donné.</orig><reg>Lesquels exécutèrent si heureusement leur entreprise, que s'étant saisis de ladite ville le Lundi 3 dudit mois, sur les sept heures du matin, par le moyen que ledit sieur de Sallerin leur en avait donné.</reg></seg> <seg xml:id="discoursdecequis00guyo_s24"><orig>Il n'y à eu plus grand de¬<lb/>ſordre, que de la mort du ſieur de la Chatiere, qui<lb/>y fut tué en voulant faire quelque reſiſtance, à cau¬<lb/>ſe qu'il eſtoit celuy qui commandoit en ladite ville,<lb/>&amp; du tout à la deuotion dudit Vicomte.</orig><reg>Il n'y a eu plus grand désordre, que de la mort du sieur de la Chatière, qui y fut tué en voulant faire quelque résistance, à cause qu'il était celui qui commandait en ladite ville, et du tout à la dévotion dudit Vicomte.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s25"><orig><lb/>Cela eſtant fait, incontinant apres le ſieur de Cã¬<lb/>pagnol depeſcha vers ledit ſieur de Sallerin, pour<lb/>luy donner aduis de ceſt exploict, afin qu'il pour¬<lb/>ueuſt à ce qui s'en pouroit enſuyure,</orig><reg>Cela étant fait, incontinent après le sieur de Campagnol dépêcha vers ledit sieur de Sallerin, pour lui donner avis de cet exploit, afin qu'il pourvût à ce qui s'en pourrait ensuivre,</reg></seg> <seg xml:id="discoursdecequis00guyo_s26"><orig>à cauſe que le<lb/>chaſteau tenoit encore, &amp; qu'il n'y auoit moyen<lb/>pour lors de le forcer, Meſme que le vieillard auoit<lb/>en meſme temps fait aduertir le Vicomte ſon fils<lb/>pour venir à ſon ſecours.</orig><reg>à cause que le château tenait encore, et qu'il n'y avait moyen pour lors de le forcer, Même que le vieillard avait en même temps fait avertir le Vicomte son fils pour venir à son secours.</reg></seg> <seg xml:id="discoursdecequis00guyo_s27"><orig>Ce qui teſmogne aſſez de<lb/>l'intelligence qui eſtoit entre le pere &amp; le fils, &amp; que<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$4/canvas"/><milestone unit="page" n="5"/><lb/>l'apparence que le vieillard monſtroit auoir d'eſtre<lb/>ſeruiteur du Roy, n'eſtoit que pour la cõſeruation<lb/>de ſon bien, Eſtant en effect ſon intention &amp; vo¬<lb/>lonté du tout repugnante au ſeruice de ſa Maieſté.</orig><reg>Ce qui témoigne assez de l'intelligence qui était entre le père et le fils, et que l'apparence que le vieillard montrait avoir d'être serviteur du Roi, n'était que pour la conservation de son bien, Étant en effet son intention et volonté du tout répugnante au service de sa Majesté.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s28"><orig><lb/>Ledit ſieur de Sallerin ſur ceſt aduis print reſolu¬<lb/>tion d'y aller en perſonne, tant pour ne vouloir<lb/>abandonner les ſiens, que pour ne laiſſer vn tel œu¬<lb/>ure imperfaict, preuoyant qu'il en pouroit faire<lb/>naiſtre quelque autre ſuccez de plus d'importance<lb/>au ſeruice du Roy, &amp; à tout le pays.</orig><reg>Ledit sieur de Sallerin sur cet avis prit résolution d'y aller en personne, tant pour ne vouloir abandonner les siens, que pour ne laisser un tel œuvre imparfait, prévoyant qu'il en pourrait faire naître quelque autre succès de plus d'importance au service du Roi, et à tout le pays.</reg></seg> <seg xml:id="discoursdecequis00guyo_s29"><orig>Et pour ceſt<lb/>effect, voulant s'ayder des moyens qu'il auoit pre¬<lb/>parez pour ladite entrepriſe, il luy fut enuoyé in¬<lb/>continant par monſieur de Vaure, frere de mõſieur<lb/>de Montigny, trente cuiraſſes, &amp; cinquante har¬<lb/>quebuſiers à cheual, commãdez par le ſieur du Bois<lb/>la Vigne.</orig><reg>Et pour cet effet, voulant s'aider des moyens qu'il avait préparés pour ladite entreprise, il lui fut envoyé incontinent par monsieur de Vaure, frère de monsieur de Montigny, trente cuirasses, et cinquante arquebusiers à cheval, commandés par le sieur du Bois la Vigne.</reg></seg> <seg xml:id="discoursdecequis00guyo_s30"><orig>Il aduertit auſsi le Capitaine Courſelles,<lb/>Lieutenant du ſieur de Leſſart à Chaſtillon, pour y<lb/>venir auec ſa garniſõ, &amp; les Capitaines la Houſſaye,<lb/>&amp; Merey auec ſoixante harquebuſiers à cheual.</orig><reg>Il avertit aussi le Capitaine Courselles, Lieutenant du sieur de Lessart à Châtillon, pour y venir avec sa garnison, et les Capitaines la Houssaye, et Merey avec soixante arquebusiers à cheval.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s31"><orig><lb/>En ce meſme temps ledict ſieur de Sallerin auoit<lb/>auſsi fait auancer les Capitaines S. Anne, S. Michel.<lb/>&amp; les Cluzeaux, du Regiment du ſieur de Vatan:</orig><reg>En ce même temps ledit sieur de Sallerin avait aussi fait avancer les Capitaines S. Anne, S. Michel. et les Cluzeaux, du Régiment du sieur de Vatan:</reg></seg><seg xml:id="discoursdecequis00guyo_s32"><orig><lb/>Leſquels trois Capitaines il fit rendre audit lieu de<lb/>la Guyerche peu apres l'execution dudit ſieur de<lb/>Cãpagnol pour luy ſeruir en ceſte affaire.</orig><reg>Lesquels trois Capitaines il fit rendre audit lieu de La Guerche peu après l'exécution dudit sieur de Campagnol pour lui servir en cette affaire.</reg></seg> <seg xml:id="discoursdecequis00guyo_s33"><orig>Et vſa le¬<lb/>dit ſieur de Sallerin de meſme diligẽce en toutes les<lb/>autres choſes qu'il iugea eſtre neceſſaires pour l'a¬<lb/>uancement de ſon deſſein, le meſme iour qu'il eut<lb/>aduis de la prinſe de ladite ville.</orig><reg>Et usa ledit sieur de Sallerin de même diligence en toutes les autres choses qu'il jugea être nécessaires pour l'avancement de son dessein, le même jour qu'il eut avis de la prise de ladite ville.</reg></seg> <seg xml:id="discoursdecequis00guyo_s34"><orig>Apres auoir diſpoſé<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$5/canvas"/><milestone unit="page" n="6"/><lb/>tout ce q̃ deſſus, il fit equiper, &amp; atteler deux Cou¬<lb/>leurines preſtes à marcher, comme il eſtimoit qu'il<lb/>en ſeroit beſoin.</orig><reg resp="#relecture-norm">Après avoir disposé tout ce que dessus, il fit équiper, et atteler deux Couleurines prêtes à marcher, comme il estimait qu'il en serait besoin.</reg></seg> <seg xml:id="discoursdecequis00guyo_s35"><orig>Depeſcha vers monſieur le Maire<lb/>de Tours, le priãt luy enuoyer le Capitaine la Val¬<lb/>lade auec ſoixante harquebuſiers, pour la conduite<lb/>deſdites pieces.</orig><reg>Dépêcha vers monsieur le Maire de Tours, le priant lui envoyer le Capitaine la Vallade avec soixante arquebusiers, pour la conduite desdites pièces.</reg></seg> <seg xml:id="discoursdecequis00guyo_s36"><orig>Et ſe propoſant ledit ſieur de s'a¬<lb/>cheminer deuant, donna ordre de faire receuoir le¬<lb/>dit Capitaine la Vallade audit Loches, &amp; l'aduertir<lb/>d'attendre là de ſes nouuelles, &amp; d'autres forces<lb/>qu'il luy enuoyeroit pour accõpagner leſdites pie¬<lb/>ces, s'il en auoit le temps.</orig><reg>Et se proposant ledit sieur de s'acheminer devant, donna ordre de faire recevoir ledit Capitaine la Vallade audit Loches, et l'avertir d'attendre là de ses nouvelles, et d'autres forces qu'il lui enverrait pour accompagner lesdites pièces, s'il en avait le temps.</reg></seg> <seg xml:id="discoursdecequis00guyo_s37"><orig>Auſsi dés le meſme iour<lb/>de Lũdy ledit ſieur fit acheminer des charettes char¬<lb/>gees de poudres, picques, pics, pelles, &amp; autres in¬<lb/>ſtruments qui peuuent ſeruir à telles occaſions.</orig><reg>Aussi dès le même jour de Lundi ledit sieur fit acheminer des charrettes chargées de poudres, piques, pics, pelles, et autres instruments qui peuvent servir à telles occasions.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s38"><orig><lb/>Le landemain, qui fut le Mardy, ſur les neuf heu¬<lb/>res du matin ledit ſieur de Sallerin partit dudit Lo¬<lb/>ches auec ledit ſieur de Bois la Vigne, les ſieurs Cõ¬<lb/>mandeur de Fretey,</orig><reg>Le lendemain, qui fut le Mardi, sur les neuf heures du matin ledit sieur de Sallerin partit dudit Loches avec ledit sieur de Bois la Vigne, les sieurs Commandeur de Fretey,</reg></seg> <seg xml:id="discoursdecequis00guyo_s39"><orig>de Marenes, Chaſtrain, la Bi¬<lb/>geaye, les Moulins, &amp; le Puy-Becheron, Gentils¬<lb/>hommes proches dudit Loches, qu'il auoit le iour<lb/>precedant conuiez à l'aſsiſter.</orig><reg>de Marenes, Chastrain, la Bigeaye, les Moulins, et le Puy-Becheron, Gentilshommes proches dudit Loches, qu'il avait le jour précédent conviés à l'assister.</reg></seg> <seg xml:id="discoursdecequis00guyo_s40"><orig>Et faiſant en tout<lb/>cinquante bons cheuaux, arriua audit lieu de la<lb/>Guyerche ſur les cinq heures du ſoir, ou ledit ſieur<lb/>eut auſsi toſt aduis certain que le Vicomte de la<lb/>Guyerche s'acheminoit auec deux cens bons che¬<lb/>uaux,</orig><reg>Et faisant en tout cinquante bons chevaux, arriva audit lieu de La Guerche sur les cinq heures du soir, où ledit sieur eut aussitôt avis certain que le Vicomte de La Guerche s'acheminait avec deux cents bons chevaux,</reg></seg> <seg xml:id="discoursdecequis00guyo_s41"><orig>autant d'arquebuſiers à cheual, deux cẽs hõ¬<lb/>mes de pied, Eſpagnols, &amp; autant de François, fai¬<lb/>ſant auſsi amener vne piece de Campagne.</orig><reg>autant d'arquebusiers à cheval, deux cents hommes de pied, Espagnols, et autant de Français, faisant aussi amener une pièce de Campagne.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s42"><orig><lb/>Sur ceſt aduis, ledit ſieur de Sallerin depeſcha ſou¬<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$6/canvas"/><milestone unit="page" n="7"/><lb/>dain vers mõſieur d'Abain, gouuerneur de la hau¬<lb/>te &amp; baſſe Marche, qui eſtoit aſſez proche de là<lb/>pour autres occaſions, &amp; le ſupplia de l'aſsiſter en<lb/>celle cy auec ſes forces, Ce que ledit ſieur d'Abain<lb/>effectua tout incontinant.</orig><reg>Sur cet avis, ledit sieur de Sallerin dépêcha soudain vers monsieur d'Abain, gouverneur de la haute et basse Marche, qui était assez proche de là pour autres occasions, et le supplia de l'assister en celle-ci avec ses forces, Ce que ledit sieur d'Abain effectua tout incontinent.</reg></seg> <seg xml:id="discoursdecequis00guyo_s43"><orig>Et ayant le ſieur Baron<lb/>d'Abain ſon fils auec luy, s'en alla ioindre ledit Sr.<lb/>de Sallerin audit lieu de la Guyerche auec trente<lb/>bons cheuaux, &amp; cent harquebuſiers à cheual,</orig><reg>Et ayant le sieur Baron d'Abain son fils avec lui, s'en alla joindre ledit Sr. de Sallerin audit lieu de La Guerche avec trente bons chevaux, et cent arquebusiers à cheval,</reg></seg> <seg xml:id="discoursdecequis00guyo_s44"><orig>qui<lb/>premierement reſolurent enſemble d'aller veoir les<lb/>trois trouppes du Regiment de Vatan, qui eſtoient<lb/>logees aux fauxbourgs du bout du pont de la Guy¬<lb/>erche,</orig><reg>qui premièrement résolurent ensemble d'aller voir les trois troupes du Régiment de Vatan, qui étaient logées aux faubourgs du bout du pont de La Guerche,</reg></seg> <seg xml:id="discoursdecequis00guyo_s45"><orig>&amp; ſçauoir particulierement d'eux s'ils auoiẽt<lb/>faute de munitions de guerre pour leur deffence,<lb/>leur donner aduis, &amp; ordonner ce qu'ils auroient<lb/>à faire pour ſe parer de l'effort qu'ils croyoiẽt qu'on<lb/>leur donneroit la nuict enſuyuant.</orig><reg>et savoir particulièrement d'eux s'ils avaient faute de munitions de guerre pour leur défense, leur donner avis, et ordonner ce qu'ils auraient à faire pour se parer de l'effort qu'ils croyaient qu'on leur donnerait la nuit ensuivant.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s46"><orig><lb/>Cependant ledit ſieur de Sallerin reſolut de preſ¬<lb/>ſer le chaſteau, &amp; y faire vn effort, preuoyant bien,<lb/>que ſi le Vicomte arriuoit auparauant, il luy pou¬<lb/>roit rendre la choſe plus difficile.</orig><reg>Cependant ledit sieur de Sallerin résolut de presser le château, et y faire un effort, prévoyant bien, que si le Vicomte arrivait auparavant, il lui pourrait rendre la chose plus difficile.</reg></seg> <seg xml:id="discoursdecequis00guyo_s47"><orig>Suyuant cela, il<lb/>fait propoſer aux Gentils-hommes qui eſtoient de¬<lb/>dans de ſortir, &amp; luy rendre la place, ou qu'autre¬<lb/>ment il feroit bruſler leurs maiſons qui ſont pro¬<lb/>ches dudit lieu de la Guyerche,</orig><reg>Suivant cela, il fait proposer aux Gentilshommes qui étaient dedans de sortir, et lui rendre la place, ou qu'autrement il ferait brûler leurs maisons qui sont proches dudit lieu de La Guerche,</reg></seg> <seg xml:id="discoursdecequis00guyo_s48"><orig>&amp; de les faire cha¬<lb/>ſtier rigoureuſement en leurs perſonnes, apres qu'il<lb/>auroit forcé la place, cõme il en eſtoit en bon che¬<lb/>min.</orig><reg>et de les faire châtier rigoureusement en leurs personnes, après qu'il aurait forcé la place, comme il en était en bon chemin.</reg></seg> <seg xml:id="discoursdecequis00guyo_s49"><orig>Ce qui en fin les eſtonna.</orig><reg>Ce qui enfin les étonna.</reg></seg> <seg xml:id="discoursdecequis00guyo_s50"><orig>De ſorte qu'ils prin¬<lb/>drent ce party pour le meilleur, &amp; ſortirent du cha¬<lb/>ſteau le Mercredy cinquieſme dudit mois ſur les<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$7/canvas"/><milestone unit="page" n="8"/><lb/>trois heures du ſoir: qui fut nenantmoins contre la<lb/>volonté du vieillard,</orig><reg>De sorte qu'ils prirent ce parti pour le meilleur, et sortirent du château le Mercredi cinquième dudit mois sur les trois heures du soir: qui fut néanmoins contre la volonté du vieillard,</reg></seg> <seg xml:id="discoursdecequis00guyo_s51"><orig>ayant au meſme tẽps ledit Sr.<lb/>de Sallerin cõmandé audit ſieur de Cãpagnol d'en¬<lb/>trer dedans le chaſteau auec vingt ſoldats ſeulemẽt.</orig><reg>ayant au même temps ledit Sr. de Sallerin commandé audit sieur de Campagnol d'entrer dedans le château avec vingt soldats seulement.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s52"><orig><lb/>Ceſte redition vint bien à propos, Pource que le<lb/>Vicomte ne faillit d'arriuer la nuict enſuyuant ſur<lb/>les trois heures du matin auec ſes trouppes, baſtan¬<lb/>tes à la verité pour aſsieger la ville &amp; chaſteau, auec<lb/>ceux qui y eſtoient auparauant les aſsiegeans.</orig><reg>Cette reddition vint bien à propos, Pource que le Vicomte ne faillit d'arriver la nuit ensuivant sur les trois heures du matin avec ses troupes, bastantes à la vérité pour assiéger la ville et château, avec ceux qui y étaient auparavant les assiégeants.</reg></seg> <seg xml:id="discoursdecequis00guyo_s53"><orig>Ledit<lb/>Vicomte &amp; les ſiens firent leur effort au fauxbourg<lb/>du bout du Pont, qui eſtoit le quartier des trois cõ¬<lb/>pagnies cy deſſus nommees, leſquelles il força d'a¬<lb/>bordee,</orig><reg>Ledit Vicomte et les siens firent leur effort au faubourg du bout du Pont, qui était le quartier des trois compagnies ci-dessus nommées, lesquelles il força d'abordée,</reg></seg> <seg xml:id="discoursdecequis00guyo_s54"><orig>Mais ayãt depuis eſté contraint de le quit¬<lb/>ter, &amp; recogneu auſsi que le chaſteau eſtoit rendu,<lb/>ledit Vicomte ſe reſolut de ſe retirer, &amp; repaſſer la<lb/>riuiere à Iſle,</orig><reg>Mais ayant depuis été contraint de le quitter, et reconnu aussi que le château était rendu, ledit Vicomte se résolut de se retirer, et repasser la rivière à Isle,</reg></seg> <seg xml:id="discoursdecequis00guyo_s55"><orig>ou il y à vne bonne maiſon ſur le paſ¬<lb/>ſage qui eſtoit à ſa deuotion.</orig><reg>où il y a une bonne maison sur le passage qui était à sa dévotion.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s56"><orig><lb/>Le iour eſtant venu, ledit ſieur de Sallerin reſolut<lb/>auec ledit ſieur d'Abain de pourueoir à la garde de<lb/>la place, &amp; de monter incontinant à cheual,</orig><reg>Le jour étant venu, ledit sieur de Sallerin résolut avec ledit sieur d'Abain de pourvoir à la garde de la place, et de monter incontinent à cheval,</reg></seg> <seg xml:id="discoursdecequis00guyo_s57"><orig>auec<lb/>quatre vingts bons cheuaux, &amp; deux cens harque¬<lb/>buſiers à cheual, qui leur pouuoient reſter, afin de<lb/>faire l'honneur entier au Vicomte, pour le cõduire<lb/>pluſtoſt iuſques aux portes de Poictiers,</orig><reg>avec quatre-vingts bons chevaux, et deux cents arquebusiers à cheval, qui leur pouvaient rester, afin de faire l'honneur entier au Vicomte, pour le conduire plutôt jusques aux portes de Poitiers,</reg></seg> <seg xml:id="discoursdecequis00guyo_s58"><orig>&amp; le recõ¬<lb/>penſer, s'il leur eſtoit poſsible, par les chemins, à<lb/>quelque pris que ce fuſt, de la peine qu'il auoit pri¬<lb/>ſe.</orig><reg>et le récompenser, s'il leur était possible, par les chemins, à quelque prix que ce fût, de la peine qu'il avait prise.</reg></seg> <seg xml:id="discoursdecequis00guyo_s59"><orig>Ainſi s'eſtans mis ſur leur piſte, &amp; donné iuſ¬<lb/>ques au bourg de Chaſteau-Vieux, diſtant dudit<fw type="quiremarks"><lb/>lieu</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$8/canvas"/><milestone unit="page" n="9"/><lb/>lieu de la Guyerche de trois lieües, ils firent rencon¬<lb/>tre d'vne de leurs compagnies d'arquebuſiers à che¬<lb/>ual qui s'y eſtoient amuſez à repaiſtre,</orig><reg>Ainsi s'étant mis sur leur piste, et donné jusques au bourg de Château-Vieux, distant dudit lieu de La Guerche de trois lieues, ils firent rencontre d'une de leurs compagnies d'arquebusiers à cheval qui s'y étaient amusés à repaître,</reg></seg> <seg xml:id="discoursdecequis00guyo_s60"><orig>laquelle auſsi<lb/>toſt fut deffaicte, &amp; miſe en pieces ſans beaucoup<lb/>de reſiſtance.</orig><reg>laquelle aussitôt fut défaite, et mise en pièces sans beaucoup de résistance.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s61"><orig><lb/>Leſdits ſieurs reprindrent incontinant leur che¬<lb/>min pour ſuyure leur reſolution premiere, Et avãt<lb/>à vne lieue de là commancé à deſcouurir ceux qui<lb/>faiſoient leur retraicte en bel ordre,</orig><reg>Lesdits sieurs reprirent incontinent leur chemin pour suivre leur résolution première, Et ayant à une lieue de là commencé à découvrir ceux qui faisaient leur retraite en bel ordre,</reg></seg> <seg xml:id="discoursdecequis00guyo_s62"><orig>commancerẽt<lb/>auſsi à les faire preſſer par leurs coureurs, menez par<lb/>leſdits ſieurs Baron d'Abain, &amp; Bois la Vigne, qui<lb/>cherchoient tous moyens de pouuoir bien reco¬<lb/>gnoiſtre les forces ennemies,</orig><reg>commencèrent aussi à les faire presser par leurs coureurs, menés par lesdits sieurs Baron d'Abain, et Bois la Vigne, qui cherchaient tous moyens de pouvoir bien reconnaître les forces ennemies,</reg></seg> <seg xml:id="discoursdecequis00guyo_s63"><orig>pour apres prẽdre leur<lb/>aduantage du combat auquel ils eſtoient reſolus.</orig><reg>pour après prendre leur avantage du combat auquel ils étaient résolus.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s64"><orig><lb/>Mais leur ayant eſté le moyen oſté de le pouuoir<lb/>faire à cauſe des eſcarmouches frequentes qui ſe fai¬<lb/>ſoient durant le chemin qu'ils ſuyuoient droit à<lb/>leur paſſage,</orig><reg>Mais leur ayant été le moyen ôté de le pouvoir faire à cause des escarmouches fréquentes qui se faisaient durant le chemin qu'ils suivaient droit à leur passage,</reg></seg> <seg xml:id="discoursdecequis00guyo_s65"><orig>&amp; le pays que ceux du Vicomte te¬<lb/>noient eſtant fort couuert, leſdits ſieurs d'Abain &amp;<lb/>de Sallerin ſe reſolurent de quitter la piſte, &amp; pren¬<lb/>dre la main droite du coſté de la tour d'Oyzay,</orig><reg>et le pays que ceux du Vicomte tenaient étant fort couvert, lesdits sieurs d'Abain et de Sallerin se résolurent de quitter la piste, et prendre la main droite du côté de la tour d'Oyzay,</reg></seg> <seg xml:id="discoursdecequis00guyo_s66"><orig>aſ¬<lb/>ſize ſur vn haut, d'ou ils pouuoiẽt mieux veoir leur<lb/>ordre, &amp; forces, dont ils n'eſtoient encores aſſeu¬<lb/>rez, &amp; qu'en ce faiſant, ils vouloient donner temps<lb/>au ſieur des Preaux d'eſtre de la partie,</orig><reg>assise sur un haut, d'où ils pouvaient mieux voir leur ordre, et forces, dont ils n'étaient encore assurés, et qu'en ce faisant, ils voulaient donner temps au sieur des Préaux d'être de la partie,</reg></seg> <seg xml:id="discoursdecequis00guyo_s67"><orig>comme ils<lb/>l'en auoient prié, Et deſia auoient receu nouuelles<lb/>qu'il s'acheminoit le long de la riuiere de Vienne<lb/>auec cent cinquante, ou deux cẽs hommes de pied,</orig><reg>comme ils l'en avaient prié, Et déjà avaient reçu nouvelles qu'il s'acheminait le long de la rivière de Vienne avec cent cinquante, ou deux cents hommes de pied,</reg></seg><seg xml:id="discoursdecequis00guyo_s68"><orig><lb/>&amp; quarente cuiraſſes, tant de la garniſon dudit<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$9/canvas"/><milestone unit="page" n="10"/><lb/>Chaſtelleraut, que des habitans qu'ils allerent ioin¬<lb/>dre à la plaine proche de la riuiere, bien toſt apres.</orig><reg>et quarante cuirasses, tant de la garnison dudit Châtellerault, que des habitants qu'ils allèrent joindre à la plaine proche de la rivière, bientôt après.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s69"><orig><lb/>Ledit ſieur de Sallerin, laiſſant le gros s'en alla<lb/>trouuer leſdits ſieurs Baron d'Abain, &amp; Bois la Vi¬<lb/>gne, qui eſtoient aduancez auec douze ou quinze<lb/>cheuaux ſeulemẽt, afin de recognoiſtre luy meſme<lb/>le paſſage des ennemis, leur ordre &amp; forces.</orig><reg>Ledit sieur de Sallerin, laissant le gros s'en alla trouver lesdits sieurs Baron d'Abain, et Bois la Vigne, qui étaient avancés avec douze ou quinze chevaux seulement, afin de reconnaître lui-même le passage des ennemis, leur ordre et forces.</reg></seg> <seg xml:id="discoursdecequis00guyo_s70"><orig>Ce qu'il<lb/>fit de ſi pres, &amp; ſi à propos, qu'il iugea incontinant<lb/>ce qui en arriua depuis, &amp; dit auſdits ſieurs Baron<lb/>d'Abain, &amp; Bois la Vigne, qu'il s'en alloit faire ad¬<lb/>uancer le gros,</orig><reg>Ce qu'il fit de si près, et si à propos, qu'il jugea incontinent ce qui en arriva depuis, et dit auxdits sieurs Baron d'Abain, et Bois la Vigne, qu'il s'en allait faire avancer le gros,</reg></seg> <seg xml:id="discoursdecequis00guyo_s71"><orig>&amp; trouuer les ſieurs d'Abain, &amp;<lb/>Preaux qui y eſtoient demourez enuiron à mil pas<lb/>de là, &amp; qu'il falloit combattre au pluſtoſt, que<lb/>pour ceſt effect il leur enuoyeroit renfort de vingt<lb/>bons cheuaux,</orig><reg resp="#relecture-claude">et trouver les sieurs d'Abain, et Préaux qui y étaient demeurés environ à mille pas de là, et qu'il fallait combattre au plus tôt, que pour cet effet il leur enverrait renfort de vingt bons chevaux,</reg></seg> <seg xml:id="discoursdecequis00guyo_s72"><orig>&amp; cinquante harquebuſiers à cheual<lb/>pour commancer:</orig><reg>et cinquante arquebusiers à cheval pour commencer:</reg></seg> <seg xml:id="discoursdecequis00guyo_s73"><orig>Ce que ledit ſieur de Sallerin<lb/>fit ſoudain.</orig><reg>Ce que ledit sieur de Sallerin fit soudain.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s74"><orig><lb/>Ledit ſieur des Preaux fit auſsi incontinant aduã¬<lb/>cer ſes gens de pied, leſquels il ſouſtenoit auec ſa<lb/>cauallerie, &amp; qui allerent tous fort brauement atta¬<lb/>quer l'infanterie de l'ennemy,</orig><reg>Ledit sieur des Préaux fit aussi incontinent avancer ses gens de pied, lesquels il soutenait avec sa cavalerie, et qui allèrent tous fort bravement attaquer l'infanterie de l'ennemi,</reg></seg> <seg xml:id="discoursdecequis00guyo_s75"><orig>qui eſtoit logee à la<lb/>faueur d vn moulin, d'vn ruiſſeau, &amp; quelques pa¬<lb/>liſſades &amp; foſſez, qui eſtoient les lieux plus aduan¬<lb/>tageux qu'ils auoient peu choiſir.</orig><reg>qui était logée à la faveur d'un moulin, d'un ruisseau, et quelques palissades et fossés, qui étaient les lieux plus avantageux qu'ils avaient pu choisir.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s76"><orig><lb/>Ceſte trouppe eſſuya pluſieurs coups de canon<lb/>que l'on tiroit de dedans ledit chaſteau d'Iſle, &amp;<lb/>force harquebuzades du gros des ennemis, &amp; de<lb/>dedans ledit moulin, &amp; ſe feit là pluſieurs beaux ex¬<lb/>ploicts d'armes, le François &amp; l'Eſpagnol, y com¬<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$10/canvas"/><milestone unit="page" n="11"/><lb/>battans main à main.</orig><reg resp="#relecture-claude">Cette troupe essuya plusieurs coups de canon que l'on tirait de dedans ledit château d'Isle, et force arquebusades du gros des ennemis, et de dedans ledit moulin, et se fit là plusieurs beaux exploits d'armes, le Français et l'Espagnol, y combattant main à main.</reg></seg> <seg xml:id="discoursdecequis00guyo_s77"><orig>Mais en fin par la braue reſo¬<lb/>lution dudit ſieur des Preaux, &amp; des ſieurs de Gar¬<lb/>deuil, Meſsignac, Cornezat, Bois-redon, de Vau¬<lb/>ure, la Bruere, &amp; de Creuze,</orig><reg>Mais enfin par la brave résolution dudit sieur des Préaux, et des sieurs de Gardeuil, Messignac, Cornezat, Bois-redon, de Vauvre, la Bruère, et de Creuze,</reg></seg> <seg xml:id="discoursdecequis00guyo_s78"><orig>ſes capitaines qui fei¬<lb/>rent auec tout le reſte de leurs trouppes fort vaillã¬<lb/>ment, franchirent les foſſez, gaignerent le moulin,<lb/>&amp; le pré, &amp; les Eſpagnols à demy vaincus,</orig><reg>ses capitaines qui firent avec tout le reste de leurs troupes fort vaillamment, franchirent les fossés, gagnèrent le moulin, et le pré, et les Espagnols à demi vaincus,</reg></seg> <seg xml:id="discoursdecequis00guyo_s79"><orig>ſe retire¬<lb/>rent à leurs gros, &amp; eſtans pourſuiuis &amp; attaquez<lb/>fort viuement.</orig><reg>se retirèrent à leurs gros, et étant poursuivis et attaqués fort vivement.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s80"><orig><lb/>Et d'autre coſté leſdits ſieurs Baron d'Abain, &amp;<lb/>de la Vigne, ayans auſsi attaqué la cauallerie, tout ce<lb/>gros s'accorda à la fuitte, vaincus plus du courage<lb/>des noſtres que de la force,</orig><reg>Et d'autre côté lesdits sieurs Baron d'Abain, et de la Vigne, ayant aussi attaqué la cavalerie, tout ce gros s'accorda à la fuite, vaincus plus du courage des nôtres que de la force,</reg></seg> <seg xml:id="discoursdecequis00guyo_s81"><orig>&amp; là ſe fit vne grande<lb/>boucherie des ennemis, leſquels furent alors ſi viue¬<lb/>ment pourſuyuis, que voyans le paſſage de leur re¬<lb/>traitte du coſté de Chauuigny au haut de la riuiere,</orig><reg>et là se fit une grande boucherie des ennemis, lesquels furent alors si vivement poursuivis, que voyant le passage de leur retraite du côté de Chauvigny au haut de la rivière,</reg></seg><seg xml:id="discoursdecequis00guyo_s82"><orig><lb/>clos des trouppes de meſdits ſieurs d'Abain &amp; de<lb/>Sallerin, &amp; qu'il ne pouuoient euiter le trenchant<lb/>du coutelas, aymerẽt mieux chercher leur ſalut par<lb/>le milieu de l'eau,</orig><reg resp="#relecture-claude">clos des troupes de mesdits sieurs d'Abain et de Sallerin, et qu'ils ne pouvaient éviter le tranchant du coutelas, aimèrent mieux chercher leur salut par le milieu de l'eau,</reg></seg> <seg xml:id="discoursdecequis00guyo_s83"><orig>ou tout ce qui s'y ietta fut noyé.</orig><reg>où tout ce qui s'y jeta fut noyé.</reg></seg><seg xml:id="discoursdecequis00guyo_s84"><orig><lb/>Ledit Vicomte penſant en auoir meilleur marché<lb/>que les autres, ſe mit auec nombre des principaux<lb/>Ligueurs dans vn grand bateau, &amp; eſſayerent de<lb/>paſſer,</orig><reg>Ledit Vicomte pensant en avoir meilleur marché que les autres, se mit avec nombre des principaux Ligueurs dans un grand bateau, et essayèrent de passer,</reg></seg> <seg xml:id="discoursdecequis00guyo_s85"><orig>Mais leur eſtant tiré force coups d'harque¬<lb/>buſades, qui portoiẽt ſur hommes &amp; ſur cheuaux,<lb/>ſe fit vn tel branlement dans ledit bateau, auec cela,<lb/>que pluſieurs de ceux que l'eau auoit enueloppez,</orig><reg>Mais leur étant tiré force coups d'arquebusades, qui portaient sur hommes et sur chevaux, se fit un tel branlement dans ledit bateau, avec cela, que plusieurs de ceux que l'eau avait enveloppés,</reg></seg><seg xml:id="discoursdecequis00guyo_s86"><orig><lb/>ſe grimperent pour monter dedans afin de ſe ſau¬<lb/>uer, mais ils le renuerſerent ſans deſſus deſſoubs à la<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$11/canvas"/><milestone unit="page" n="12"/><lb/>mercy des vagues.</orig><reg>se grimpèrent pour monter dedans afin de se sauver, mais ils le renversèrent sens dessus dessous à la merci des vagues.</reg></seg> <seg xml:id="discoursdecequis00guyo_s87"><orig>Ce fut alors vne choſe eſpouuẽ¬<lb/>table de voir ce ſpectacle, qui reſſembloit à vn abre¬<lb/>gé du Deluge:</orig><reg>Ce fut alors une chose épouvantable de voir ce spectacle, qui ressemblait à un abrégé du Déluge:</reg></seg> <seg xml:id="discoursdecequis00guyo_s88"><orig>Car lon oyoit horribles cris d'hom¬<lb/>mes &amp; de cheuaux.</orig><reg>Car l'on oyait horribles cris d'hommes et de chevaux.</reg></seg> <seg xml:id="discoursdecequis00guyo_s89"><orig>La riuiere ſe couure de cha¬<lb/>peaux &amp; manteaux, &amp; d'hommes, &amp; de cheuaux<lb/>noyez, &amp; à demy noyez, qui alloient au fonds, &amp;<lb/>reuenoient ſur l'eau.</orig><reg>La rivière se couvre de chapeaux et manteaux, et d'hommes, et de chevaux noyés, et à demi noyés, qui allaient au fond, et revenaient sur l'eau.</reg></seg> <seg xml:id="discoursdecequis00guyo_s90"><orig>Les vns la teſte leur paroiſſoit:<lb/>aux autres les iambes, ou les bras, la pluſpart armez,<lb/>&amp; bottez, le tout ſi eſpouuentable, que c'eſt vn<lb/>vray iugement de Dieu ſur ces miſerables Ligueurs:<lb/>leſquels apres auoir ruyné tant de gens de bien,</orig><reg>Les uns la tête leur paraissait: aux autres les jambes, ou les bras, la plupart armés, et bottés, le tout si épouvantable, que c'est un vrai jugement de Dieu sur ces misérables Ligueurs: lesquels après avoir ruiné tant de gens de bien,</reg></seg> <seg xml:id="discoursdecequis00guyo_s91"><orig>re¬<lb/>çoiuent de Dieu le guerdon de leur perfidie, &amp; le<lb/>iuſte chaſtiment qu'ils ont merité.</orig><reg>reçoivent de Dieu le guerdon de leur perfidie, et le juste châtiment qu'ils ont mérité.</reg></seg> <seg xml:id="discoursdecequis00guyo_s92"><orig>Ledit Vicomte<lb/>guidé de l'œil par l'vn des ſiẽs, priſonnier, ſon corps<lb/>fut tiré de l'eau, &amp; emporté ſur vne iument audit<lb/>Chaſtelleraut.</orig><reg>Ledit Vicomte guidé de l'œil par l'un des siens, prisonnier, son corps fut tiré de l'eau, et emporté sur une jument audit Châtellerault.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s93"><orig><lb/>En ceſte deffaict, aduenue le ſixieſme de ce mois,<lb/>y eſt mort des ennemis plus de cinq cens hommes,<lb/>entre leſquels y à pour le moins huict vingts Gen¬<lb/>tils-hommes, ou Capitaines.</orig><reg>En cette défaite, advenue le sixième de ce mois, y est mort des ennemis plus de cinq cents hommes, entre lesquels y a pour le moins huit vingts Gentilshommes, ou Capitaines.</reg></seg> <seg xml:id="discoursdecequis00guyo_s94"><orig>Et par le rapport des<lb/>trompettes, tambours, &amp; femmes qui ſont venus de<lb/>Poictiers chercher les morts, ſe trouuent, que de<lb/>huict cens hommes qu'ils eſtoient ſortis, n'y en eſt<lb/>point retourné cinquante, le ſurplus eſtans morts,<lb/>ou pris.</orig><reg>Et par le rapport des trompettes, tambours, et femmes qui sont venus de Poitiers chercher les morts, se trouvent, que de huit cents hommes qu'ils étaient sortis, n'y en est point retourné cinquante, le surplus étant morts, ou pris.</reg></seg> <seg xml:id="discoursdecequis00guyo_s95"><orig>Ceſt œuure de Dieu eſt admirable, &amp; ne ſe<lb/>peut aſſez louer.</orig><reg>Cet œuvre de Dieu est admirable, et ne se peut assez louer.</reg></seg> <seg xml:id="discoursdecequis00guyo_s96"><orig>Pource qu'encores qu'vn des no¬<lb/>ſtres ayt combatu trois des ennemis, neantmoins<lb/>nous n'auons eu vn ſeul homme tué, ne bleſſé à<lb/>mort, ſeulement quatre ou cinq ſoldats ſont bleſ¬<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$12/canvas"/><milestone unit="page" n="13"/><lb/>ſez de playes legeres, dõt la plus difficile ſerà guarie<lb/>dans douze iours, &amp; y à eu trois cheuaux tuez.</orig><reg>Pource qu'encore qu'un des nôtres ait combattu trois des ennemis, néanmoins nous n'avons eu un seul homme tué, ne blessé à mort, seulement quatre ou cinq soldats sont blessés de plaies légères, dont la plus difficile sera guérie dans douze jours, et y a eu trois chevaux tués.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s97"><orig><lb/>La nuict ſuruint ſi obſcure, &amp; le defaut des ba¬<lb/>teaux fut cauſe que lon ne peut ſuyure la victoire<lb/>au delà de l'eau apres ceux qui auoient paſſé aupa¬<lb/>rauant le conflict.</orig><reg>La nuit survint si obscure, et le défaut des bateaux fut cause que l'on ne put suivre la victoire au delà de l'eau après ceux qui avaient passé auparavant le conflit.</reg></seg> <seg xml:id="discoursdecequis00guyo_s98"><orig>Tellement que meſdits ſieurs<lb/>d'Abain &amp; de Sallerin ſe logerent aux villages pro¬<lb/>chains, tirat du coſté de la Guyerche, &amp; ledit ſieur<lb/>des Preaux retourna à Chaſtelleraut.</orig><reg>Tellement que mesdits sieurs d'Abain et de Sallerin se logèrent aux villages prochains, tirant du côté de La Guerche, et ledit sieur des Préaux retourna à Châtellerault.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s99"><orig><lb/>Le landemain Vendredy ſeptieſme de ce mois,<lb/>ledit ſieur des Preaux enuoya inueſtir, &amp; ſommer<lb/>le chaſteau d'Iſle, ou ledit Vicomte auoit retiré ſon<lb/>canon,</orig><reg>Le lendemain Vendredi septième de ce mois, ledit sieur des Préaux envoya investir, et sommer le château d'Isle, où ledit Vicomte avait retiré son canon,</reg></seg> <seg xml:id="discoursdecequis00guyo_s100"><orig>&amp; la meilleure partie de ſon bagage, lequel<lb/>chaſteau fut auſsi toſt rendu audit ſieur des Preaux<lb/>par le capitaine l'Eſpinette qui y commandoit, &amp;<lb/>a eſté ledit canon &amp; bagage mené à Chaſtelleraut.</orig><reg>et la meilleure partie de son bagage, lequel château fut aussitôt rendu audit sieur des Préaux par le capitaine l'Espinette qui y commandait, et a été ledit canon et bagage mené à Châtellerault.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s101"><orig><lb/>Le Samedy au ſoir, &amp; Dimanche matin, lon tira<lb/>de l'eau plus de deux cens cinquante corps, entre<lb/>autres celuy du ſieur de Bonnes, de Perigueux,<lb/>lieutenant dudit Vicomte, du ſieur de Grandmõd<lb/>ſon neueu, de Paluſtre, dit Chamboneau, &amp; nom¬<lb/>bre d'autres qui furent bien recognus.</orig><reg>Le Samedi au soir, et Dimanche matin, l'on tira de l'eau plus de deux cent cinquante corps, entre autres celui du sieur de Bonnes, de Périgueux, lieutenant dudit Vicomte, du sieur de Grandmond son neveu, de Palustre, dit Chamboneau, et nombre d'autres qui furent bien reconnus.</reg></seg> <seg xml:id="discoursdecequis00guyo_s102"><orig>Mais il s'en<lb/>eſt trouué pluſieurs autres biẽ veſtus &amp; armez, qui<lb/>ne ſe peuuent recognoiſtre, &amp; ſi d heure en heure<lb/>ſe trouuent corps nouueaux de ladite riuiere, en<lb/>ſorte qu'il ſẽble que la ſource en ſoit inexpuiſable.</orig><reg>Mais il s'en est trouvé plusieurs autres bien vêtus et armés, qui ne se peuvent reconnaître, et si d'heure en heure se trouvent corps nouveaux de ladite rivière, en sorte qu'il semble que la source en soit inépuisable.</reg></seg></p>
+          <p><seg xml:id="discoursdecequis00guyo_s103"><orig><lb/>Ceſte deffaicte qui eſt aduenue le Ieudy ſixieſme<lb/>du mois de Feurier, ſur les quatre heures du ſoir, eſt<lb/>vne des plus ſignalees qui ayt eſté en ces dernieres<pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$13/canvas"/><milestone unit="page" n="14"/><lb/>guerres.</orig><reg>Cette défaite qui est advenue le Jeudi sixième du mois de Février, sur les quatre heures du soir, est une des plus signalées qui ait été en ces dernières guerres.</reg></seg> <seg xml:id="discoursdecequis00guyo_s104"><orig>Il y à apparence que Dieu en fera encores<lb/>produire quelque fruict aux affaires du Roy en ces<lb/>quartiers de deçà.</orig><reg>Il y a apparence que Dieu en fera encore produire quelque fruit aux affaires du Roi en ces quartiers de deçà.</reg></seg> <seg xml:id="discoursdecequis00guyo_s105"><orig>Pour y auoir eſtez tuez, ou prins<lb/>la pluſpart des chefs de la Ligue de Poictou, Lymo¬<lb/>ſin, &amp; Perigort, dont les noms s'enſuyuent.</orig><reg>Pour y avoir été tués, ou pris la plupart des chefs de la Ligue de Poitou, Limousin, et Périgord, dont les noms s'ensuivent.</reg></seg></p>
+        </div>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdecequis00guyo_s106">
+            <orig><lb/>Premierement il y à entre les morts.</orig>
+            <reg>Premièrement il y a entre les morts.</reg>
+          </seg>
+        </head>
+        <list>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s107">
+              <orig><lb/>Le Vicomte de la Guyerche, Le ſieur de Bonnes,<lb/>qui eſtoit ſon lieutenant au gouuernement.</orig>
+              <reg>Le Vicomte de La Guerche, Le sieur de Bonnes, qui était son lieutenant au gouvernement.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s108">
+              <orig><lb/>Le Sr. de Mõtaumart, enſeigne de ladite cõpagnie.</orig>
+              <reg>Le Sr. de Montaumart, enseigne de ladite compagnie.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s109">
+              <orig><lb/>Le ſieur de la Barte Sauuagere.</orig>
+              <reg>Le sieur de la Barte Sauvagère.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s110">
+              <orig><lb/>Le ſieur de Sarraudiere du Bournais.</orig>
+              <reg>Le sieur de Sarraudière du Bournais.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s111">
+              <orig><lb/>Le ſieur Paluſtre, lieutenant de la compagnie de<lb/>gens d'armes de ceux de la ville.</orig>
+              <reg>Le sieur Palustre, lieutenant de la compagnie de gens d'armes de ceux de la ville.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s112">
+              <orig><lb/>Les ſieurs des Anbus, freres.</orig>
+              <reg>Les sieurs des Anbus, frères.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s113">
+              <orig><lb/>Le ſieur de Luuy ſur Creuſe.</orig>
+              <reg resp="#relecture-claude">Le sieur de Luvy-sur-Creuse.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s114">
+              <orig><lb/>Le ſieur de la Bardiere.</orig>
+              <reg>Le sieur de la Bardière.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s115">
+              <orig><lb/>Le ſieur des Marchais.</orig>
+              <reg>Le sieur des Marchais.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s116">
+              <orig><lb/>Le ſieur du Puy de la Barde.</orig>
+              <reg>Le sieur du Puy de la Barde.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s117">
+              <orig><lb/>Le ſieur de la Mothe-Bureau.</orig>
+              <reg>Le sieur de la Mothe-Bureau.</reg>
+            </seg>
+          </item>
+          <item><seg xml:id="discoursdecequis00guyo_s118"><orig><lb/>Le Sr. de la Bouueliere, lieutenãt du ſieur de Mor¬<lb/>taigne.</orig><reg>Le Sr. de la Bouvelière, lieutenant du sieur de Mortaigne.</reg></seg> <seg xml:id="discoursdecequis00guyo_s119"><orig>Le ſieur Eſplaudian, capitaine d'vne cõ¬<lb/>pagnie d'arquebuſiers à cheual.</orig><reg>Le sieur Esplaudian, capitaine d'une compagnie d'arquebusiers à cheval.</reg></seg></item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s120">
+              <orig><lb/>Le capitaine Charrau ayant vne compagnie de cin¬<lb/>quante harquebuſiers à cheual.</orig>
+              <reg>Le capitaine Charrau ayant une compagnie de cinquante arquebusiers à cheval.</reg>
+            </seg>
+          </item>
+          <item><seg xml:id="discoursdecequis00guyo_s121"><orig><lb/>Le Capitaine Beauuais, ayãt vne compagnie d'har¬<lb/>quebuſiers.</orig><reg>Le Capitaine Beauvais, ayant une compagnie d'arquebusiers.</reg></seg> <seg xml:id="discoursdecequis00guyo_s122"><orig>Le capitaine Curſay, capitaine des<lb/>gardes dudit Vicomte.</orig><reg>Le capitaine Cursay, capitaine des gardes dudit Vicomte.</reg></seg></item>
+        </list>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$14/canvas"/>
+        <milestone unit="page" n="15"/>
+        <list>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s123">
+              <orig><lb/>Le ſeigneur Feret, capitaine de deux cẽs Eſpagnols.</orig>
+              <reg>Le seigneur Feret, capitaine de deux cents Espagnols.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s124">
+              <orig><lb/>Le ſieur Grandmond, neueu de Bonnes.</orig>
+              <reg>Le sieur Grandmond, neveu de Bonnes.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s125">
+              <orig><lb/>Le ſieur de Ville-cheze.</orig>
+              <reg>Le sieur de Ville-cheze.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s126">
+              <orig><lb/>Le ſieur de Grand-Meyne, d'Angoumois.</orig>
+              <reg>Le sieur de Grand-Meyne, d'Angoumois.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s127">
+              <orig><lb/>Le ſieur de l'Eſtang, frere de Bois-Gillet.</orig>
+              <reg>Le sieur de l'Estang, frère de Bois-Gillet.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s128">
+              <orig><lb/>Le ſieur de Chaſtillon Soucy.</orig>
+              <reg>Le sieur de Chastillon Soucy.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s129">
+              <orig><lb/>Le ſieur de Sainct Pardoux.</orig>
+              <reg>Le sieur de Saint-Pardoux.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s130">
+              <orig><lb/>Le ſieur de l'Argot.</orig>
+              <reg>Le sieur de l'Argot.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s131">
+              <orig><lb/>le ſieur de la Peruſſe.</orig>
+              <reg>le sieur de la Perusse.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s132">
+              <orig><lb/>le ſieur de Mougyn.</orig>
+              <reg>le sieur de Mougyn.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s133">
+              <orig><lb/>le ſieur de l'Ardiller.</orig>
+              <reg>le sieur de l'Ardiller.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s134">
+              <orig><lb/>le ſieur de la Vernaye.</orig>
+              <reg>le sieur de la Vernaye.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s135">
+              <orig><lb/>la Gonterie, maiſtre d'Hoſtel de madame de Mõt¬<lb/>penſier. le ſieur de Ceryer, fils de Montenac.</orig>
+              <reg>la Gonterie, maître d'Hôtel de madame de Montpensier. le sieur de Ceryer, fils de Montenac.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s136">
+              <orig><lb/>le ſieur de Fons Sarmoys.</orig>
+              <reg>le sieur de Fons Sarmoys.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s137">
+              <orig><lb/>le ſieur de Michenyer.</orig>
+              <reg>le sieur de Michenyer.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s138">
+              <orig><lb/>les deux la Grue de Nyort.</orig>
+              <reg>les deux la Grue de Niort.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s139">
+              <orig><lb/>Et enuiron de cent cinquante autres, tous Capitai¬<lb/>nes, &amp; Gentils-hommes.</orig>
+              <reg>Et environ de cent cinquante autres, tous Capitaines, et Gentilshommes.</reg>
+            </seg>
+          </item>
+        </list>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdecequis00guyo_s140">
+            <orig><lb/>PRISONNIERS.</orig>
+            <reg>PRISONNIERS.</reg>
+          </seg>
+        </head>
+        <list>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s141">
+              <orig><lb/>le ſieur de Villechize, lieutenant de la compagnie<lb/>de gens-d'armes dudit Vicomte.</orig>
+              <reg>le sieur de Villechize, lieutenant de la compagnie de gens-d'armes dudit Vicomte.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s142">
+              <orig><lb/>le ſieur de Moule, Eſcuyer dudit Vicomte.</orig>
+              <reg>le sieur de Moule, Écuyer dudit Vicomte.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s143">
+              <orig><lb/>le ſieur de Meré d'Angoulmois, ayãt charge d'vn<lb/>regimẽt, qui auoit conduit l'entrepriſe d'Angou¬<lb/>leſme contre monſieur d'Eſpernon.</orig>
+              <reg>le sieur de Méré d'Angoumois, ayant charge d'un régiment, qui avait conduit l'entreprise d'Angoulême contre monsieur d'Épernon.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s144">
+              <orig><lb/>le ſieur de la Conterie.</orig>
+              <reg>le sieur de la Conterie.</reg>
+            </seg>
+          </item>
+        </list>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdecequis00guyo%2Fdiscoursdecequis00guyo_jp2.zip%2Fdiscoursdecequis00guyo_jp2%2Fdiscoursdecequis00guyo_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discoursdecequis00guyo$15/canvas"/>
+        <milestone unit="page" n="16"/>
+        <list>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s145">
+              <orig><lb/>le ſieur de Fougere.</orig>
+              <reg>le sieur de Fougère.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s146">
+              <orig><lb/>le ſieur du Brueil d'Auſigny, &amp; le capitaine Brueil<lb/>ſon frere, auec le fils dudit Auſigny.</orig>
+              <reg>le sieur du Brueil d'Ausigny, et le capitaine Brueil son frère, avec le fils dudit Ausigny.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s147">
+              <orig><lb/>le ſieur de la Contour.</orig>
+              <reg>le sieur de la Contour.</reg>
+            </seg>
+          </item>
+        </list>
+        <p>
+          <seg xml:id="discoursdecequis00guyo_s148">
+            <orig><lb/>Outre ce, il ſe trouue pluſieurs perſonnes de mer¬<lb/>que d'entre eux que lon ne ſçait qu'ils ſõt deuenus,<lb/>&amp; que lon penſe s'eſtre pluſtoſt noyez, qu'autre¬<lb/>ment, Sçauoir:</orig>
+            <reg>Outre ce, il se trouve plusieurs personnes de marque d'entre eux que l'on ne sait qu'ils sont devenus, et que l'on pense s'être plutôt noyés, qu'autrement, Savoir:</reg>
+          </seg>
+        </p>
+        <list>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s149">
+              <orig><lb/>le ſieur d'Alhiou, commandant à vne compagnie<lb/>de gens d'armes.</orig>
+              <reg>le sieur d'Alhiou, commandant à une compagnie de gens d'armes.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s150">
+              <orig><lb/>le ſieur de la Briaudiere.</orig>
+              <reg>le sieur de la Briaudière.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s151">
+              <orig><lb/>le ſieur de Grauouliou.</orig>
+              <reg>le sieur de Gravouliou.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s152">
+              <orig><lb/>le ſieur de Mortaigne fils du ſieur d'Ounac.</orig>
+              <reg>le sieur de Mortaigne fils du sieur d'Ounac.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s153">
+              <orig><lb/>le ſieur d'Ardiliere.</orig>
+              <reg>le sieur d'Ardilière.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s154">
+              <orig><lb/>la Bonneliere, lieutenant du ſieur de Mortaigne.</orig>
+              <reg>la Bonnelière, lieutenant du sieur de Mortaigne.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s155">
+              <orig><lb/>le Capitaine Chaucarre.</orig>
+              <reg>le Capitaine Chaucarre.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="discoursdecequis00guyo_s156">
+              <orig><lb/>le lieutenant de Chautagny.</orig>
+              <reg>le lieutenant de Chautagny.</reg>
+            </seg>
+          </item>
+        </list>
+        <p>
+          <seg xml:id="discoursdecequis00guyo_s157">
+            <orig><lb/>Pour le regard du pere dudict Vicomte, il eſt de¬<lb/>mouré dans ſon chaſteau de la Guyerche, iuſques<lb/>à tant qu'il ayt pleu au Roy d'ordonner ce qui ſera<lb/>fait de luy.</orig>
+            <reg>Pour le regard du père dudit Vicomte, il est demeuré dans son château de La Guerche, jusques à tant qu'il ait plu au Roi d'ordonner ce qui sera fait de lui.</reg>
+          </seg>
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

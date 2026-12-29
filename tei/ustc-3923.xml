@@ -1,0 +1,680 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Advis sur ce qui est a faire tant contre les catholiques simulez que les ennemis ouverts de l'Eglise catholique</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="32">32 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-3923</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Advis sur ce qui est a faire tant contre les catholiques simulez que les ennemis ouverts de l'Eglise catholique</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>N. Nivelle et R. Thierry</publisher>
+          <date when="1590">1590</date>
+          <extent>32 p. 16 cm.</extent>
+          <idno type="USTC">3923</idno>
+          <idno type="OCLC">54423501</idno>
+          <ref target="https://www.ustc.ac.uk/editions/3923">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589a</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">advissurce00unse</idno>
+                <idno type="ARK">ark:/13960/t4bp5gq5d</idno>
+                <ref target="https://archive.org/details/advissurce00unse">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/advissurce00unse/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="medium">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb36286030k">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+          <bibl>Bibl. nat. Cat. de l'histoire de France, v. 1, p. 337, no. 703</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-3923</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/advissurce00unse$0/canvas"/>
+        <note type="handwritten"><lb/>13</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="advissurce00unse_s1">
+              <orig><lb/>ADVIS, SVR</orig>
+              <reg>AVIS, SUR</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s2">
+              <orig><lb/>CE QVI EST A FAIRE,</orig>
+              <reg>CE QUI EST À FAIRE,</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s3">
+              <orig><lb/>TANT CONTRE LES CATHO¬<lb/>liques ſimulez, que les ennemis</orig>
+              <reg resp="#relecture-claude">TANT CONTRE LES CATHOliques simulés, que les ennemis</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s4">
+              <orig><lb/>ouuerts de l'Egliſe Catholique</orig>
+              <reg>ouverts de l'Église Catholique</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s5">
+              <orig><lb/>Apoſtolique &amp; Romaine.</orig>
+              <reg>Apostolique et Romaine.</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s6">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s7">
+              <orig><lb/>Chez Nicolas NIVELLE, ruë S. Iaques,</orig>
+              <reg>Chez Nicolas NIVELLE, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s8">
+              <orig><lb/>aux deux Colonnes.</orig>
+              <reg>aux deux Colonnes.</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s9">
+              <orig><lb/>Et Rolin THIERRY, ruë des Anglois,</orig>
+              <reg>Et Rolin THIERRY, rue des Anglais,</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s10">
+              <orig><lb/>pres la place Maubert.</orig>
+              <reg>près la place Maubert.</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s11">
+              <orig><lb/>Libraire &amp; Imprimeur de la ſaincte Vnion.</orig>
+              <reg>Libraire et Imprimeur de la sainte Union.</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s12">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="advissurce00unse_s13">
+              <orig><lb/>AVEC PRIVILEGE.</orig>
+              <reg>AVEC PRIVILÈGE.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>19260</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/advissurce00unse$1/canvas"/>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589a</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/advissurce00unse$2/canvas"/>
+        <note type="handwritten"><lb/>14</note>
+        <note type="handwritten"><lb/>54-2356 (47-2035 mutilated &amp; discarded).</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="advissurce00unse_s14">
+            <orig><lb/>ADVIS, SVR<lb/>CE QVI EST A FAI¬<lb/>re, tant contre les Catholiques ſimu¬<lb/>lez, que les ennemis ouuerts de l'E¬<lb/>gliſe Catholique Apoſtolique &amp;<lb/>Romaine.</orig>
+            <reg resp="#relecture-claude">AVIS, SUR CE QUI EST À FAIre, tant contre les Catholiques simulés, que les ennemis ouverts de l'Église Catholique Apostolique et Romaine.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="advissurce00unse_s15"><orig><lb/><hi rend="drop-capital">L</hi>E ſalut du peuple eſt pre¬<lb/>ferable à toutes choſes,<lb/>dict la Loy des douze Ta¬<lb/>bles, qui merite eſtre en¬<lb/>tẽduë d'vn chacun, &amp; eſ¬<lb/>crite en lettres d'or,</orig><reg resp="#relecture-claude">LE salut du peuple est préférable à toutes choses, dit la Loi des douze Tables, qui mérite être entendue d'un chacun, et écrite en lettres d'or,</reg></seg> <seg xml:id="advissurce00unse_s16"><orig>non ſeulement par<lb/>tous les coings des ruës, mais en toutes<lb/>les parois de noz maiſons: à fin qu'ayans<lb/>ceſte Loy perpetuellement deuant les<lb/>yeux, nous ne pretendions rien qui ne<lb/>ſoit au bien &amp; ſalut commun de la Re¬<lb/>publique,</orig><reg>non seulement par tous les coins des rues, mais en toutes les parois de nos maisons: afin qu'ayant cette Loi perpétuellement devant les yeux, nous ne prétendions rien qui ne soit au bien et salut commun de la République,</reg></seg> <seg xml:id="advissurce00unse_s17"><orig>de la bonne ou mauuaiſe diſ¬<lb/>poſition de laquelle, depend la conſer¬<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/advissurce00unse$3/canvas"/><milestone unit="page" n="4"/><lb/>uation ou perte des biẽs &amp; de la vie d'vn<lb/>chacun.</orig><reg>de la bonne ou mauvaise disposition de laquelle, dépend la conservation ou perte des biens et de la vie d'un chacun.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s18">
+            <orig><lb/>IL n'y a homme de bien qui ne ſoit<lb/>d'accord qu'il faut inuiolablemẽt obſer¬<lb/>uer ceſte Loy, mais il y en a beaucoup<lb/>qui ſont diuertis de l'obſeruation, trom¬<lb/>pez &amp; deceuz d'vne vaine apparence des<lb/>choſes.</orig>
+            <reg>IL n'y a homme de bien qui ne soit d'accord qu'il faut inviolablement observer cette Loi, mais il y en a beaucoup qui sont divertis de l'observation, trompés et déçus d'une vaine apparence des choses.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s19">
+            <orig><lb/>ILS eſleuent iuſques au ciel la clemẽ¬<lb/>ce &amp; miſericorde, &amp; ont en ſi grand hor¬<lb/>reur toute rigueur &amp; cruauté, que pour<lb/>pardonner à quelques-vns, ils mettent<lb/>le public en extreme danger.</orig>
+            <reg resp="#relecture-claude">ILS élèvent jusques au ciel la clémence et miséricorde, et ont en si grand horreur toute rigueur et cruauté, que pour pardonner à quelques-uns, ils mettent le public en extrême danger.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s20">
+            <orig><lb/>NOVS recognoiſſons auec eux qu'il<lb/>n'y a rien plus loüable &amp; digne d'vn per¬<lb/>ſonnage grand &amp; illuſtre que la clemen¬<lb/>ce, &amp; que la miſericorde eſt la premiere<lb/>&amp; plus honoree de toutes les vertuz.</orig>
+            <reg>NOUS reconnaissons avec eux qu'il n'y a rien plus louable et digne d'un personnage grand et illustre que la clémence, et que la miséricorde est la première et plus honorée de toutes les vertus.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s21"><orig><lb/>MAIS vſer de miſericorde &amp; ſageſſe<lb/>tout enſemble, il n'eſt pas donné à tous.</orig><reg>MAIS user de miséricorde et sagesse tout ensemble, il n'est pas donné à tous.</reg></seg><seg xml:id="advissurce00unse_s22"><orig><lb/>S. Auguſtin dict, que noſtre Dieu a faict<lb/>miſericorde à pluſieurs les faiſant mou¬<lb/>rir temporellement.</orig><reg>S. Augustin dit, que notre Dieu a fait miséricorde à plusieurs les faisant mourir temporellement.</reg></seg> <seg xml:id="advissurce00unse_s23"><orig>La chair &amp; le ſang<lb/>n'apprennẽt pas celà.</orig><reg>La chair et le sang n'apprennent pas cela.</reg></seg> <seg xml:id="advissurce00unse_s24"><orig>Si nous les croyõs,<lb/>nous ſerons bien ſouuent cruels à nous<lb/>meſmes, quant nous voudrons faire mi¬<lb/>ſericorde à autruy, comme pluſieurs ont<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/advissurce00unse$4/canvas"/><note type="handwritten"><lb/>15</note><milestone unit="page" n="5"/><lb/>faict durant ces troubles,</orig><reg>Si nous les croyons, nous serons bien souvent cruels à nous-mêmes, quand nous voudrons faire miséricorde à autrui, comme plusieurs ont fait durant ces troubles,</reg></seg> <seg xml:id="advissurce00unse_s25"><orig>n'ayans ceſte<lb/>Loy du bien public aſſez imprimee en<lb/>l'eſprit, &amp; craignant par trop d'eſtre eſti¬<lb/>mez cruels, à faute de conſiderer, pour¬<lb/>quoy, &amp; cõtre quels ennemis nous auõs<lb/>à faire. </orig><reg>n'ayant cette Loi du bien public assez imprimée en l'esprit, et craignant par trop d'être estimés cruels, à faute de considérer, pourquoi, et contre quels ennemis nous avons à faire.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s26">
+            <orig><lb/>ENTRE les guerres paſſees, les vnes<lb/>ont eſté pour l'eſtat ſeulement, les autres<lb/>ont eſté pour l'eſtat &amp; pour la vie, &amp; les<lb/>aucunes pour l'eſtat, pour la vie &amp; pour<lb/>la religion.</orig>
+            <reg>ENTRE les guerres passées, les unes ont été pour l'état seulement, les autres ont été pour l'état et pour la vie, et les aucunes pour l'état, pour la vie et pour la religion.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s27"><orig><lb/>DE la premiere qualité eſtoit la guer¬<lb/>re d'entre Pyrrhus &amp; les Romains, leſ¬<lb/>quels ont vſé les vns enuers les autres de<lb/>pluſieurs hõneſtetez:</orig><reg resp="#relecture-claude">DE la première qualité était la guerre d'entre Pyrrhus et les Romains, lesquels ont usé les uns envers les autres de plusieurs honnêtetés:</reg></seg> <seg xml:id="advissurce00unse_s28"><orig>Pyrrhus leur a dõ¬<lb/>né ſes priſonniers de guerre ſans rançon,<lb/>&amp; ils luy ont enuoyé pieds &amp; mains liez<lb/>vn des ſiens qui promettoit de le tuer.</orig><reg>Pyrrhus leur a donné ses prisonniers de guerre sans rançon, et ils lui ont envoyé pieds et mains liés un des siens qui promettait de le tuer.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s29">
+            <orig><lb/>POVR la ſeconde eſpece, on tire en<lb/>exemple Hannibal &amp; les Romains, leſ¬<lb/>quels ayans faict preuue de la perfidie &amp;<lb/>deſloyauté Punique, ont faict la guerre<lb/>à outrance, &amp; n'ont iamais ceſſé qu'ils<lb/>n'ayent raſé leur ville, &amp; pourſuiuy Han¬<lb/>nibal iuſques à la mort.</orig>
+            <reg resp="#relecture-claude">POUR la seconde espèce, on tire en exemple Hannibal et les Romains, lesquels ayant fait preuve de la perfidie et déloyauté Punique, ont fait la guerre à outrance, et n'ont jamais cessé qu'ils n'aient rasé leur ville, et poursuivi Hannibal jusques à la mort.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s30"><orig><lb/>ET quant à la troiſieſme on peut voir<lb/>en l'eſcriture ſaincte, les enfans d'Iſraël<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/advissurce00unse$5/canvas"/><milestone unit="page" n="6"/><lb/>contre Amalech, où il a eſté commandé<lb/>faire mourir les Amalechites iuſques au<lb/>dernier: ce que n'ayant eſté faict en la<lb/>perſonne du Roy Agag prins à mercy<lb/>par Saül,</orig><reg resp="#relecture-claude">ET quant à la troisième on peut voir en l'écriture sainte, les enfants d'Israël contre Amalech, où il a été commandé faire mourir les Amalécites jusques au dernier: ce que n'ayant été fait en la personne du Roi Agag pris à merci par Saül,</reg></seg> <seg xml:id="advissurce00unse_s31"><orig>il en a perdu la vie &amp; ſa poſteri¬<lb/>té, le Royaume.</orig><reg>il en a perdu la vie et sa postérité, le Royaume.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s32">
+            <orig><lb/>LA guerre que nous auons contre<lb/>Henry Baſtard d'Albret eſt de ceſte eſ¬<lb/>pece, il pretend la Courõne encore qu'il<lb/>ſoit eſloigné du tyran dernier decedé de<lb/>plus de dix degrez ſelon le droit Canon,<lb/>&amp; de plus de vingt &amp; vn ſelon le Droict<lb/>Ciuil.</orig>
+            <reg>LA guerre que nous avons contre Henri Bâtard d'Albret est de cette espèce, il prétend la Couronne encore qu'il soit éloigné du tyran dernier décédé de plus de dix degrés selon le droit Canon, et de plus de vingt et un selon le Droit Civil.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s33"><orig><lb/>IL n'y a bandoulier ſi adonné à lar¬<lb/>cin qu'il a touſiours eſté dés ſa ieuneſſe:<lb/>c'eſt vn paillard infame, qui a laiſſé la vil¬<lb/>le d'Agen teſmoin du tour le plus laſche<lb/>qui fut iamais commis en aſſemblee de<lb/>femmes chaſtes &amp; pudiques:</orig><reg>IL n'y a bandoulier si adonné à larcin qu'il a toujours été dès sa jeunesse: c'est un paillard infâme, qui a laissé la ville d'Agen témoin du tour le plus lâche qui fut jamais commis en assemblée de femmes chastes et pudiques:</reg></seg> <seg xml:id="advissurce00unse_s34"><orig>C'eſt vn<lb/>tyran qui a ſupprimé la religiõ en Bearn,<lb/>nonobſtant ſa profeſſion Catholique<lb/>faicte à Paris, &amp; ſa confeſſion de foy par<lb/>luy enuoyee exprez par ſes Ambaſſa¬<lb/>deurs à Noſtre Sainct Pere:</orig><reg>C'est un tyran qui a supprimé la religion en Béarn, nonobstant sa profession Catholique faite à Paris, et sa confession de foi par lui envoyée exprès par ses Ambassadeurs à Notre Saint Père:</reg></seg> <seg xml:id="advissurce00unse_s35"><orig>C'eſt vn he¬<lb/>retique relaps, qui a deffendu &amp; deffend<lb/>à ſes ſubiects tout exercice de religion<lb/>Catholique, &amp; faict proceder extraor¬<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/advissurce00unse$6/canvas"/><note type="handwritten"><lb/>16</note><milestone unit="page" n="7"/><lb/>dinairement, contre ceux qui vont au<lb/>païs du voiſin participer aux ſaincts Sa¬<lb/>cremens:</orig><reg>C'est un hérétique relaps, qui a défendu et défend à ses sujets tout exercice de religion Catholique, et fait procéder extraordinairement, contre ceux qui vont au pays du voisin participer aux saints Sacrements:</reg></seg> <seg xml:id="advissurce00unse_s36"><orig>C'eſt vn fedifrage qui n'a ia¬<lb/>mais voulu entretenir aucun traicté de<lb/>paix:</orig><reg resp="#relecture-claude">C'est un fédifrage qui n'a jamais voulu entretenir aucun traité de paix:</reg></seg> <seg xml:id="advissurce00unse_s37"><orig>C'eſt vn perfide, qui a touſiours<lb/>cõtre ſa foy retenu les villes que par plu¬<lb/>ſieurs Edicts de pacification il auoit pro¬<lb/>mis rendre.</orig><reg>C'est un perfide, qui a toujours contre sa foi retenu les villes que par plusieurs Édits de pacification il avait promis rendre.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s38"><orig><lb/>DONC en ceſte guerre où il ſ'agiſt de<lb/>l'eſtat de la vie &amp; de la religion, il faut fai¬<lb/>re ce que Dieu a commandé à Saül con¬<lb/>tre Amalech, &amp; ce qu'il ordõne aux au¬<lb/>tres Rois,</orig><reg resp="#relecture-claude">DONC en cette guerre où il s'agit de l'état de la vie et de la religion, il faut faire ce que Dieu a commandé à Saül contre Amalech, et ce qu'il ordonne aux autres Rois,</reg></seg> <seg xml:id="advissurce00unse_s39"><orig>quand il dict, qu'il donnera le<lb/>Royaume à celuy qui ne ſera point infle¬<lb/>xible aux prieres des meſchans &amp; ne leur<lb/>pardonnera point.</orig><reg>quand il dit, qu'il donnera le Royaume à celui qui ne sera point inflexible aux prières des méchants et ne leur pardonnera point.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s40">
+            <orig><lb/>IL NOVS faut donc conclure auec<lb/>la parole de Dieu, que l'on ne doit en ce¬<lb/>ſte guerre pardonner à qui que ce ſoit, ſi<lb/>nous ne voulons en imitant Saül ſubir<lb/>les meſmes peines qu'il a endurees.</orig>
+            <reg>IL NOUS faut donc conclure avec la parole de Dieu, que l'on ne doit en cette guerre pardonner à qui que ce soit, si nous ne voulons en imitant Saül subir les mêmes peines qu'il a endurées.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s41">
+            <orig><lb/>TOVTESFOIS ſi la redemption des<lb/>captifs diſſuade pour vn temps l'obſer¬<lb/>uation de ceſte ordonnance, à tout le<lb/>moins nous doit elle ſeruir pour vne de¬<lb/>fence de demourer auec les adherans &amp;<lb/>complices de ce baſtard tyran.<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/advissurce00unse$7/canvas"/><milestone unit="page" n="8"/></orig>
+            <reg>TOUTEFOIS si la rédemption des captifs dissuade pour un temps l'observation de cette ordonnance, à tout le moins nous doit elle servir pour une défense de demeurer avec les adhérents et complices de ce bâtard tyran.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s42">
+            <orig><lb/>IOINCT que Noſtre Sainct Pere par<lb/>ſa Bulle excommunie tous les adherans<lb/>de ceſt heretique, tellemẽt qu'il ne nous<lb/>eſt poſſible viure auec eux en repos de<lb/>conſcience.</orig>
+            <reg>JOINT que Notre Saint Père par sa Bulle excommunie tous les adhérents de cet hérétique, tellement qu'il ne nous est possible vivre avec eux en repos de conscience.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s43"><orig><lb/>D'AVTRE-PART l'experience nous<lb/>enſeigne, que le mauuais demourãt auec<lb/>le bon, ne ſe faict pas meilleur, &amp; qu'au<lb/>contraire, le bon eſt contaminé par la<lb/>preſence du meſchant: de façon que laiſ¬<lb/>ſer entre nous les ſimulez Catholiques<lb/>adherans du Bearnois,</orig><reg>D'AUTRE-PART l'expérience nous enseigne, que le mauvais demeurant avec le bon, ne se fait pas meilleur, et qu'au contraire, le bon est contaminé par la présence du méchant: de façon que laisser entre nous les simulés Catholiques adhérents du Béarnois,</reg></seg> <seg xml:id="advissurce00unse_s44"><orig>c'eſt ſe reculer de<lb/>l'amandement &amp; reformation eſperee<lb/>auſſi loing comme nous penſons en ap¬<lb/>procher.</orig><reg resp="#relecture-claude">c'est se reculer de l'amendement et réformation espérée aussi loin comme nous pensons en approcher.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s45">
+            <orig><lb/>D'AVANTAGE apres tant de trauer¬<lb/>ſes que nous auons eu, il n'y a celuy qui<lb/>puiſſe ignorer que l'ennemy domeſtic<lb/>eſt plus dangereux que l'eſtranger, les<lb/>pertes de Rennes, Senlis, &amp; d'vne infini¬<lb/>té d'autres villes nous le font ſentir à no¬<lb/>ſtre grand malheur.</orig>
+            <reg resp="#relecture-claude">DAVANTAGE après tant de traverses que nous avons eu, il n'y a celui qui puisse ignorer que l'ennemi domestique est plus dangereux que l'étranger, les pertes de Rennes, Senlis, et d'une infinité d'autres villes nous le font sentir à notre grand malheur.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s46"><orig><lb/>OVTRE plus ces ſimulez Catholi¬<lb/>ques viuẽt en crainte perpetuelle d'eſtre<lb/>tirez en Iuſtice, ou autrement preuenuz<lb/>pour quelque ſoupçon que l'on aura cõ¬<lb/>tre eux,</orig><reg>OUTRE plus ces simulés Catholiques vivent en crainte perpétuelle d'être tirés en Justice, ou autrement prévenus pour quelque soupçon que l'on aura contre eux,</reg></seg> <seg xml:id="advissurce00unse_s47"><orig>dont ils ſont continuellement<fw type="quiremarks"><lb/>bourrelez</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/advissurce00unse$8/canvas"/><note type="handwritten"><lb/>17</note><milestone unit="page" n="9"/><lb/>bourrelez en leurs ames, tellemẽt qu'ils<lb/>ſont contraints ou de ſ'en aller d'eux-<lb/>meſmes, ou de faire quelque entrepriſe<lb/>contre nous,</orig><reg>dont ils sont continuellement bourrelés en leurs âmes, tellement qu'ils sont contraints ou de s'en aller d'eux-mêmes, ou de faire quelque entreprise contre nous,</reg></seg> <seg xml:id="advissurce00unse_s48"><orig>pour auoir moyen de ſ'exẽ¬<lb/>pter de leur miſere par noſtre perte &amp;<lb/>ruine.</orig><reg resp="#relecture-claude">pour avoir moyen de s'exempter de leur misère par notre perte et ruine.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s49"><orig><lb/>LVTHER ſouloit dire que cependãt<lb/>que l'on ſ'amuſeroit à combattre vne de<lb/>ſes hereſies, il en inuenteroit touſiours<lb/>quelque autre: ainſi ces ſimulez Catho¬<lb/>liques deſcouuerts en vne de leurs con¬<lb/>ſpirations,</orig><reg>LUTHER soulait dire que cependant que l'on s'amuserait à combattre une de ses hérésies, il en inventerait toujours quelque autre: ainsi ces simulés Catholiques découverts en une de leurs conspirations,</reg></seg> <seg xml:id="advissurce00unse_s50"><orig>dreſſeront touſiours quelque<lb/>nouuelle partie, pour nous perdre entie¬<lb/>rement auec la religion.</orig><reg>dresseront toujours quelque nouvelle partie, pour nous perdre entièrement avec la religion.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s51">
+            <orig><lb/>SI DONC nous ne pouuons demeu¬<lb/>rer auec noz ſimulez Catholiques ſans<lb/>extreme danger, qu'elles occaſions nous<lb/>peuuent empeſcher de les mettre hors?</orig>
+            <reg resp="#relecture-claude">SI DONC nous ne pouvons demeurer avec nos simulés Catholiques sans extrême danger, quelles occasions nous peuvent empêcher de les mettre hors?</reg>
+          </seg>
+          <seg xml:id="advissurce00unse_s52">
+            <orig><lb/>On dit qu'il y en a ſept.</orig>
+            <reg>On dit qu'il y en a sept.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s53">
+            <orig><lb/>A SÇAVOIR qu'ils ſont difficiles à<lb/>congnoiſtre, pour ce qu'ils aſſiſtent tous<lb/>au ſeruice diuin faiſans contenance de<lb/>Catholiques.</orig>
+            <reg>À SAVOIR qu'ils sont difficiles à connaître, pour ce qu'ils assistent tous au service divin faisant contenance de Catholiques.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s54"><orig><lb/>QVE ſi nous les chaſſons:</orig><reg>QUE si nous les chassons:</reg></seg> <seg xml:id="advissurce00unse_s55"><orig>Les enne¬<lb/>mis chaſſerõt auſſi de leurs villes les Ca¬<lb/>tholiques qu'ils laiſſent viure en paix a¬<lb/>uec eux.<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/advissurce00unse$9/canvas"/><milestone unit="page" n="10"/></orig><reg>Les ennemis chasseront aussi de leurs villes les Catholiques qu'ils laissent vivre en paix avec eux.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s56">
+            <orig><lb/>QVE le nombre de noz Catholiques<lb/>ſimulez eſt grãd, en ſorte que ſi nous les<lb/>enuoyons dehors nous rendrons noſtre<lb/>ville deſerte.</orig>
+            <reg>QUE le nombre de nos Catholiques simulés est grand, en sorte que si nous les envoyons dehors nous rendrons notre ville déserte.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s57">
+            <orig><lb/>QVE les parens des chaſſez ſerõt mal<lb/>contens, &amp; pourront executer vne dan¬<lb/>gereuſe ſedition ou quitter la ville.</orig>
+            <reg>QUE les parents des chassés seront mal contents, et pourront exécuter une dangereuse sédition ou quitter la ville.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s58">
+            <orig><lb/>QVE par ce moyen les artiſans ne ſe¬<lb/>ront plus employez à gaigner leurs vies,<lb/>ce qui pourra cauſer vne reuolte ou quel¬<lb/>que grand deſaſtre.</orig>
+            <reg>QUE par ce moyen les artisans ne seront plus employés à gagner leurs vies, ce qui pourra causer une révolte ou quelque grand désastre.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s59">
+            <orig><lb/>QVE quand il ſera beſoing de quelque<lb/>ſubuention pour la guerre, il ſera impoſ¬<lb/>ſible de la leuer pour le peu d'habitãs qui<lb/>reſtera en ceſte ville.</orig>
+            <reg>QUE quand il sera besoin de quelque subvention pour la guerre, il sera impossible de la lever pour le peu d'habitants qui restera en cette ville.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s60">
+            <orig><lb/>QV'AV contraire les chaſſez fortifie¬<lb/>ront l'ennemy de leurs perſonnes &amp;<lb/>biens.</orig>
+            <reg resp="#relecture-claude">QU'AU contraire les chassés fortifieront l'ennemi de leurs personnes et biens.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s61"><orig><lb/>QVANT à la premiere obiection, la<lb/>preuue ne nous manque point cõtre vne<lb/>infinité, qui depuis l'execution du iuſte<lb/>iugement de Dieu contre le dernier de<lb/>Valois ont parlé à l'aduantage du tyran<lb/>de Bearn,</orig><reg>QUANT à la première objection, la preuve ne nous manque point contre une infinité, qui depuis l'exécution du juste jugement de Dieu contre le dernier de Valois ont parlé à l'avantage du tyran de Béarn,</reg></seg> <seg xml:id="advissurce00unse_s62"><orig>choſe deffenduë ſur peine de<lb/>la vie par ordonnance publiee en tous<lb/>les carrefours de ceſte ville.</orig><reg>chose défendue sur peine de la vie par ordonnance publiée en tous les carrefours de cette ville.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s63">
+            <orig><lb/>A LA deuxieſme obiection, il eſt fa¬<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/advissurce00unse$10/canvas"/><note type="handwritten"><lb/>18</note><milestone unit="page" n="11"/><lb/>cile de reſpondre, que les Catholiques<lb/>demourans és villes ennemies ſont en li¬<lb/>berté ou captifs.</orig>
+            <reg>À LA deuxième objection, il est facile de répondre, que les Catholiques demeurant ès villes ennemies sont en liberté ou captifs.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s64"><orig><lb/>SI en liberté on ne peut dire qu'ils ne<lb/>ſoient excommuniez, puis qu'ils conti¬<lb/>nuent de demourer volontairemẽt auec<lb/>les declarez &amp; manifeſtes ennemis de<lb/>Dieu.</orig><reg>SI en liberté on ne peut dire qu'ils ne soient excommuniés, puisqu'ils continuent de demeurer volontairement avec les déclarés et manifestes ennemis de Dieu.</reg></seg> <seg xml:id="advissurce00unse_s65"><orig>Tels excommuniez ne nous doi¬<lb/>uent faire deſuoyer du chemin de ſa¬<lb/>lut.</orig><reg resp="#relecture-claude">Tels excommuniés ne nous doivent faire dévoyer du chemin de salut.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s66">
+            <orig><lb/>SI contre leur volonté, ils ſeront bien<lb/>aiſes d'eſtre chaſſez, pour ce qu'ils rece¬<lb/>uront liberté par ce moyen.</orig>
+            <reg>SI contre leur volonté, ils seront bien aises d'être chassés, pour ce qu'ils recevront liberté par ce moyen.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s67">
+            <orig><lb/>QVOY que ſoit ſi les vns &amp; les autres<lb/>ont bonne volonté, il leur eſt plus expe¬<lb/>dient de ſortir de Sodome &amp; de Gomo¬<lb/>re que d'y demourer.</orig>
+            <reg resp="#relecture-claude">QUOI que soit si les uns et les autres ont bonne volonté, il leur est plus expédient de sortir de Sodome et de Gomorrhe que d'y demeurer.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s68">
+            <orig><lb/>A LA tierce &amp; quatrieſme obiection<lb/>il ſe peut dire en general, que ſi la quan¬<lb/>tité des meſchans eſt ſi grande, &amp; ſi le<lb/>nombre de leurs parens affectionnez eſt<lb/>tel que l'on pretend, c'eſt vn pur aueu¬<lb/>glement de tenir tant d'ennemis auec<lb/>nous.</orig>
+            <reg>À LA tierce et quatrième objection il se peut dire en général, que si la quantité des méchants est si grande, et si le nombre de leurs parents affectionnés est tel que l'on prétend, c'est un pur aveuglement de tenir tant d'ennemis avec nous.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s69">
+            <orig><lb/>ET pour reſpõdre à la troiſieſme ob¬<lb/>iection en particulier, les Catholiques<lb/>de l'Vnion ne ſont graces à Dieu en ſi<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/advissurce00unse$11/canvas"/><milestone unit="page" n="12"/><lb/>petit nombre, que quand ils ſeront ſeuls<lb/>à Paris on puiſſe appeller leur ville deſer¬<lb/>te, elle ſera touſiours la plus peuplee du<lb/>Royaume.</orig>
+            <reg>ET pour répondre à la troisième objection en particulier, les Catholiques de l'Union ne sont grâces à Dieu en si petit nombre, que quand ils seront seuls à Paris on puisse appeler leur ville déserte, elle sera toujours la plus peuplée du Royaume.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s70"><orig><lb/>SAINCT Auguſtin dict, que celuy<lb/>qui eſt ſans amis eſt ſeul en quelque grã¬<lb/>de compagnie qu'il ſe puiſſe trouuer.</orig><reg>SAINT Augustin dit, que celui qui est sans amis est seul en quelque grande compagnie qu'il se puisse trouver.</reg></seg> <seg xml:id="advissurce00unse_s71"><orig>Et<lb/>S. Gregoire philoſophant en Chreſtien,<lb/>dict, que celuy qui eſt delaiſſé de Dieu<lb/>eſt ſeul, nous donnant à entendre que<lb/>nous ne pouuons eſtre qu'aſſez accom¬<lb/>pagnez, quand il plaiſt à Dieu nous aſſi¬<lb/>ster par ſa grace, ce qu'il ne fait auec ceux<lb/>qui demeurent volontairement auec ſes<lb/>ennemis.</orig><reg>Et S. Grégoire philosophant en Chrétien, dit, que celui qui est délaissé de Dieu est seul, nous donnant à entendre que nous ne pouvons être qu'assez accompagnés, quand il plaît à Dieu nous assister par sa grâce, ce qu'il ne fait avec ceux qui demeurent volontairement avec ses ennemis.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s72">
+            <orig><lb/>AV reſte ſi les ennemis chaſſent d'a¬<lb/>uec eux les Catholiques, il y en a beau¬<lb/>coup qui ſe viendront rendre auec nous<lb/>ſi nous poliçons bien ceſte ville, &amp; ſup¬<lb/>pleront par ce moyẽ au deffault des ab¬<lb/>ſens.</orig>
+            <reg resp="#relecture-claude">AU reste si les ennemis chassent d'avec eux les Catholiques, il y en a beaucoup qui se viendront rendre avec nous si nous poliçons bien cette ville, et suppléeront par ce moyen au défaut des absents.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s73">
+            <orig><lb/>LA quatrieſme obiection, ſera refu¬<lb/>tee en particulier, quãd nous conſidere¬<lb/>rons que ceux qui ſeront marriz d'eſtre<lb/>ſeparez des ennemis de Dieu ſont excõ¬<lb/>muniez.</orig>
+            <reg resp="#relecture-claude">LA quatrième objection, sera réfutée en particulier, quand nous considérerons que ceux qui seront marris d'être séparés des ennemis de Dieu sont excommuniés.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s74">
+            <orig><lb/>A LA cinquieſme, les ouurages ſer¬<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/advissurce00unse$12/canvas"/><note type="handwritten"><lb/>19</note><milestone unit="page" n="13"/><lb/>uans à la guerre &amp; aux viures ſerõt touſ¬<lb/>iours de requeſte, &amp; y aura par ce moyẽ<lb/>dequoy employer beaucoup de gens.</orig>
+            <reg>À LA cinquième, les ouvrages servant à la guerre et aux vivres seront toujours de requête, et y aura par ce moyen de quoi employer beaucoup de gens.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s75">
+            <orig><lb/>QVANT aux autres artiſans ſi à fau¬<lb/>te d'eſtre employez ils ſe trouuẽt en ne¬<lb/>ceſſité, auſſi bien nous faut-il ioindre à<lb/>l'armee ou beſongner aux fortifications<lb/>pour la plus part.</orig>
+            <reg resp="#relecture-claude">QUANT aux autres artisans si à faute d'être employés ils se trouvent en nécessité, aussi bien nous faut-il joindre à l'armée ou besogner aux fortifications pour la plupart.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s76">
+            <orig><lb/>ET en tout cas eſliſans de deux maux<lb/>le moindre, il n'y a pas ſi grand danger<lb/>qu'vne partie endure que de voir perdre<lb/>toute la Republique Chreſtienne.</orig>
+            <reg resp="#relecture-claude">ET en tout cas élisant de deux maux le moindre, il n'y a pas si grand danger qu'une partie endure que de voir perdre toute la République Chrétienne.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s77">
+            <orig><lb/>A LA ſixieſme obiection, tant ſ'en<lb/>faut que les Catholiques ſimulez ſubuiẽ¬<lb/>nẽt aux neceſſitez de ceſte guerre, qu'au<lb/>contraire ils deſtournent &amp; empeſchent<lb/>les autres d'y ſuruenir, &amp; qui plus eſt, ils<lb/>enuoyent &amp; font tenir à l'ennemy tout<lb/>ce qu'ils peuuẽt gaigner &amp; recouurer des<lb/>noſtres.</orig>
+            <reg>À LA sixième objection, tant s'en faut que les Catholiques simulés subviennent aux nécessités de cette guerre, qu'au contraire ils détournent et empêchent les autres d'y survenir, et qui plus est, ils envoient et font tenir à l'ennemi tout ce qu'ils peuvent gagner et recouvrer des nôtres.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s78">
+            <orig><lb/>LES chaſſant, nous pourrons retenir<lb/>tout ce qu'ils ont en meubles, &amp; nous ai¬<lb/>der des immeubles qu'ils poſſederõt en<lb/>ceſte ville, és enuirons, &amp; és pais où noz<lb/>chefs ont commandement, ce qui ſup¬<lb/>plera tres-abondamment au deffault de<lb/>leur abſence.<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/advissurce00unse$13/canvas"/><milestone unit="page" n="14"/></orig>
+            <reg resp="#relecture-claude">LES chassant, nous pourrons retenir tout ce qu'ils ont en meubles, et nous aider des immeubles qu'ils posséderont en cette ville, ès environs, et ès pays où nos chefs ont commandement, ce qui suppléera très abondamment au défaut de leur absence.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s79"><orig><lb/>FINALEMENT pour reſpondre à la<lb/>ſeptieſme &amp; derniere obiection, ſi noz<lb/>Catholiques ſimulez pouuoient ſeruir à<lb/>la guerre, ils ne demoureroient pas en<lb/>ceſte ville inutils à leur party, ils ſ'y tien¬<lb/>nent pour nous induire à faire paix auec<lb/>l'heretique, pour accorder les brebis a¬<lb/>uec le loup.</orig><reg resp="#relecture-claude">FINALEMENT pour répondre à la septième et dernière objection, si nos Catholiques simulés pouvaient servir à la guerre, ils ne demeureraient pas en cette ville inutiles à leur parti, ils s'y tiennent pour nous induire à faire paix avec l'hérétique, pour accorder les brebis avec le loup.</reg></seg> <seg xml:id="advissurce00unse_s80"><orig>Ils ne manquent iamais d'ar¬<lb/>tifice pour ceſt effect par le miniſtere de<lb/>Sathan: ils transfigurent vn ſanguinaire<lb/>tyran de Bearn en vn Roy bening &amp; pa¬<lb/>cifique: ils nous propoſent l'aſſeurance<lb/>des promeſſes du plus perfide &amp; fedifra¬<lb/>ge heretique qui fut iamais: ils nous pro¬<lb/>mettent la conuerſion de ceſt abomina¬<lb/>ble Renegat,</orig><reg resp="#relecture-claude">Ils ne manquent jamais d'artifice pour cet effet par le ministère de Satan: ils transfigurent un sanguinaire tyran de Béarn en un Roi bénin et pacifique: ils nous proposent l'assurance des promesses du plus perfide et fédifrage hérétique qui fut jamais: ils nous promettent la conversion de cet abominable Renégat,</reg></seg> <seg xml:id="advissurce00unse_s81"><orig>lequel ayãt deux fois renié<lb/>Dieu &amp; ſon Egliſe, a faict guerre contre<lb/>ſon Roy, contre ſon païs, &amp; cõtre tous<lb/>les Chreſtiens de l'Europe pour y plãter<lb/>ſon erreur: ils nous repreſentent vaine¬<lb/>ment &amp; faulſement ſes vertuz,</orig><reg>lequel ayant deux fois renié Dieu et son Église, a fait guerre contre son Roi, contre son pays, et contre tous les Chrétiens de l'Europe pour y planter son erreur: ils nous représentent vainement et faussement ses vertus,</reg></seg> <seg xml:id="advissurce00unse_s82"><orig>comme<lb/>ſa charité enuers le païs qu'il a tant de<lb/>fois deſtruit, ſa vaillance Arabeſque, ſa<lb/>chaſteté cõiugalle, &amp; nous vſent de mil¬<lb/>le paroles fardees,</orig><reg>comme sa charité envers le pays qu'il a tant de fois détruit, sa vaillance Arabesque, sa chasteté conjugale, et nous usent de mille paroles fardées,</reg></seg> <seg xml:id="advissurce00unse_s83"><orig>meſlans l'amer auec le<lb/>doux: ils nous mettent deuant les yeux<lb/>ſes dragons ſerpens &amp; Anglois quouez<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/advissurce00unse$14/canvas"/><note type="handwritten"><lb/>20</note><milestone unit="page" n="15"/><lb/>faiſans mille peurs aux petits enfans.</orig><reg resp="#relecture-claude">mêlant l'amer avec le doux: ils nous mettent devant les yeux ses dragons serpents et Anglais coués faisant mille peurs aux petits enfants.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s84"><orig><lb/>QVE ſ'ils ne peuuent rien par ces mo¬<lb/>yens &amp; par les faulſes nouuelles dont ils<lb/>trauaillent noz ſimples &amp; credules, ils<lb/>cherchent &amp; eſpient toute occaſion de<lb/>nous trahir &amp; liurer le pluſtoſt qu'il ſera<lb/>poſſible és mains de ces bourreaux,</orig><reg resp="#relecture-claude">QUE s'ils ne peuvent rien par ces moyens et par les fausses nouvelles dont ils travaillent nos simples et crédules, ils cherchent et épient toute occasion de nous trahir et livrer le plus tôt qu'il sera possible ès mains de ces bourreaux,</reg></seg> <seg xml:id="advissurce00unse_s85"><orig>qui<lb/>ont accordé auec le tyran qu'à la prinſe<lb/>de Paris, ils pourront en vengeance de la<lb/>ſainct Berthelemy continuer leur bou¬<lb/>cherie quatre heures entieres,</orig><reg resp="#relecture-claude">qui ont accordé avec le tyran qu'à la prise de Paris, ils pourront en vengeance de la saint Barthélemy continuer leur boucherie quatre heures entières,</reg></seg> <seg xml:id="advissurce00unse_s86"><orig>à fin qu'ils<lb/>puiſſent de ceſte ville faire vne colonie<lb/>par le mariage de leurs ſoldats auec les<lb/>femmes &amp; filles qui pourront eſchapper<lb/>leurs ſanglantes mains.</orig><reg>afin qu'ils puissent de cette ville faire une colonie par le mariage de leurs soldats avec les femmes et filles qui pourront échapper leurs sanglantes mains.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s87">
+            <orig><lb/>OR ſi nous chaſſons ces ſimulez Ca¬<lb/>tholiques, nous rompons en vn coup<lb/>tous leurs mauuais deſſeings, nous ren¬<lb/>dons leurs perſonnes du tout inutiles à<lb/>l'ennemy, &amp; quant à leurs biens ſi nous<lb/>les ſaiſiſſons dequoy aideront-ils à leur<lb/>party.</orig>
+            <reg>OR si nous chassons ces simulés Catholiques, nous rompons en un coup tous leurs mauvais desseins, nous rendons leurs personnes du tout inutiles à l'ennemi, et quant à leurs biens si nous les saisissons de quoi aideront-ils à leur parti.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s88">
+            <orig><lb/>CES choſes eſtant ainſi comme elles<lb/>ſont vrayes, ie meſmerueille cõme il eſt<lb/>poſſible de trouuer des hõmes qui font<lb/>ſi bon marché de leurs cõſciences &amp; de<lb/>leurs vies, que de tenir auec eux les en¬<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/advissurce00unse$15/canvas"/><milestone unit="page" n="16"/><lb/>nemis de Dieu.</orig>
+            <reg resp="#relecture-claude">CES choses étant ainsi comme elles sont vraies, je m'émerveille comme il est possible de trouver des hommes qui font si bon marché de leurs consciences et de leurs vies, que de tenir avec eux les ennemis de Dieu.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s89">
+            <orig><lb/>IOINCT que pluſieurs gens de bien<lb/>ſe ſont deſia retirez de ceſte ville pour ne<lb/>viure auec tãt de faux freres, &amp; que plu¬<lb/>ſieurs perſonnages d'honneur tiennent<lb/>propos d'en faire de meſmes ſi on ne<lb/>prend meilleur conſeil.</orig>
+            <reg>JOINT que plusieurs gens de bien se sont déjà retirés de cette ville pour ne vivre avec tant de faux frères, et que plusieurs personnages d'honneur tiennent propos d'en faire de mêmes si on ne prend meilleur conseil.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s90"><orig><lb/>IL y a plus encores dequoy ſ'esbahir<lb/>d'aucuns qui donnent aduis de pardon¬<lb/>ner à ceux qui ont conſpiré la perte &amp;<lb/>ruine entiere de ceſte ville le iour de<lb/>Touſſaincts,</orig><reg resp="#relecture-claude">IL y a plus encore de quoi s'ébahir d'aucuns qui donnent avis de pardonner à ceux qui ont conspiré la perte et ruine entière de cette ville le jour de Toussaints,</reg></seg> <seg xml:id="advissurce00unse_s91"><orig>voulans faire croire qu'en<lb/>cas ſemblable apres la punition de quel¬<lb/>que petit nombre de coniurez on a par¬<lb/>donné &amp; laiſſé viure les autres au milieu<lb/>des gens de bien.</orig><reg>voulant faire croire qu'en cas semblable après la punition de quelque petit nombre de conjurés on a pardonné et laissé vivre les autres au milieu des gens de bien.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s92">
+            <orig><lb/>IL ſe pourra bien trouuer qu'en ſedi¬<lb/>tion populaire apres la punitiõ d'aucuns<lb/>on a relaſché les autres.</orig>
+            <reg>IL se pourra bien trouver qu'en sédition populaire après la punition d'aucuns on a relâché les autres.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s93">
+            <orig><lb/>EN cas de rebelliõ d'vne ville ou d'v¬<lb/>ne prouince, il ſe trouue des exemples de<lb/>pardon.</orig>
+            <reg>EN cas de rébellion d'une ville ou d'une province, il se trouve des exemples de pardon.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s94">
+            <orig><lb/>MAIS en coniuration de particuliers<lb/>habitans contre l'eſtat vniuerſel de la vil¬<lb/>le, non ſeulement la iuſtice a faict mou¬<lb/>rir ceux dont elle ſ'eſt peu ſaiſir en ville,</orig>
+            <reg>MAIS en conjuration de particuliers habitants contre l'état universel de la ville, non seulement la justice a fait mourir ceux dont elle s'est pu saisir en ville,</reg>
+          </seg>
+          <seg xml:id="advissurce00unse_s95">
+            <orig><lb/>comme à Rome Lentulus &amp; Cethegus,<fw type="quiremarks"><lb/>mais</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/advissurce00unse$16/canvas"/><note type="handwritten"><lb/>21</note><milestone unit="page" n="17"/><lb/>mais on a pourſuiuy Catilina &amp; ſes cõ¬<lb/>pagnons fugitifs iuſques à les deffaire en<lb/>bataille rangee.</orig>
+            <reg>comme à Rome Lentulus et Céthégus, mais on a poursuivi Catilina et ses compagnons fugitifs jusques à les défaire en bataille rangée.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s96"><orig><lb/>QVE ſera ce donc ſi la coniuration eſt<lb/>accompagnee de prodition &amp; trahiſon<lb/>de la patrie és mains d'vn tyran qui a iu¬<lb/>ré la perte de la religion de la vie &amp; des<lb/>biens.</orig><reg>QUE sera ce donc si la conjuration est accompagnée de prodition et trahison de la patrie ès mains d'un tyran qui a juré la perte de la religion de la vie et des biens.</reg></seg> <seg xml:id="advissurce00unse_s97"><orig>Vitellius a faict mourir tous les ſix<lb/>vingts traiſtres coulpables de la mort de<lb/>Galba, encores que ce fuſt ſon ennemy,<lb/>que faut-il donc faire d'vne prodition &amp;<lb/>trahiſon ſi abominable que celle des po¬<lb/>lytiques du iour de Touſſaincts.</orig><reg>Vitellius a fait mourir tous les six vingts traîtres coupables de la mort de Galba, encore que ce fût son ennemi, que faut-il donc faire d'une prodition et trahison si abominable que celle des politiques du jour de Toussaints.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s98">
+            <orig><lb/>AMVRATES ne pouuant pardonner<lb/>à celuy, qui par trahiſon luy auoit liuré<lb/>Conſtantinople, il le fit eſcorcher &amp; iet¬<lb/>ter ſur luy des cendres chaudes &amp; du ſel,</orig>
+            <reg resp="#relecture-claude">AMURATES ne pouvant pardonner à celui, qui par trahison lui avait livré Constantinople, il le fit écorcher et jeter sur lui des cendres chaudes et du sel,</reg>
+          </seg>
+          <seg xml:id="advissurce00unse_s99">
+            <orig><lb/>puis il le fit coucher en vn lict ſoubs vm¬<lb/>bre de luy faire reuenir vne peau nouuel¬<lb/>le, pour le rendre capable du mariage de<lb/>ſa fille qu'il luy auoit accordé lors qu'il fit<lb/>promeſſe de trahir la ville.</orig>
+            <reg>puis il le fit coucher en un lit sous ombre de lui faire revenir une peau nouvelle, pour le rendre capable du mariage de sa fille qu'il lui avait accordé lorsqu'il fit promesse de trahir la ville.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s100"><orig><lb/>NOZ coniurez ſe ſont mis en effort<lb/>de pis faire au Chriſtianiſme, que ne fit<lb/>iamais le trahiſtre de Conſtantinople,<lb/>d'autant que le Turc laiſſe viure chacun<lb/>en ſa religiõ,</orig><reg>NOS conjurés se sont mis en effort de pis faire au Christianisme, que ne fit jamais le traître de Constantinople, d'autant que le Turc laisse vivre chacun en sa religion,</reg></seg> <seg xml:id="advissurce00unse_s101"><orig>au lieu que le tyrã de Bearn<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/advissurce00unse$17/canvas"/><milestone unit="page" n="18"/><lb/>&amp; ſes complices, cõme la Iezabel d'An¬<lb/>gleterre ne laiſſent tourment ny cruauté<lb/>en arriere, dont ils n'vſent enuers les Ca¬<lb/>tholiques,</orig><reg>au lieu que le tyran de Béarn et ses complices, comme la Jézabel d'Angleterre ne laissent tourment ni cruauté en arrière, dont ils n'usent envers les Catholiques,</reg></seg> <seg xml:id="advissurce00unse_s102"><orig>pour leur faire perdre auec la<lb/>religion la vie eternelle.</orig><reg>pour leur faire perdre avec la religion la vie éternelle.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s103"><orig><lb/>IL y a encore vne autre opinion de<lb/>ceux qui eſtiment, que non ſeulement il<lb/>faut pardonner aux trahiſtres, mais qu'il<lb/>faut benignemẽt les receuoir auec nous<lb/>en leurs maiſons pour la cõmodité des<lb/>deniers comptans qu'ils offrent,</orig><reg>IL y a encore une autre opinion de ceux qui estiment, que non seulement il faut pardonner aux traîtres, mais qu'il faut bénignement les recevoir avec nous en leurs maisons pour la commodité des deniers comptants qu'ils offrent,</reg></seg> <seg xml:id="advissurce00unse_s104"><orig>comme<lb/>ſi les biens des crimineux de leze Maje¬<lb/>ſté, n'eſtoient pas confiſcables.</orig><reg>comme si les biens des crimineux de lèse-Majesté, n'étaient pas confiscables.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s105"><orig><lb/>OR à iceux qui ſ'eſloignent tellemẽt<lb/>de toute apparence de raiſon, ie ne diray<lb/>autre choſe que ce qu'à eſcrit le Sage,<lb/>qui aime le peril, il perira en iceluy,</orig><reg resp="#relecture-claude">OR à iceux qui s'éloignent tellement de toute apparence de raison, je ne dirai autre chose que ce qu'a écrit le Sage, qui aime le péril, il périra en icelui,</reg></seg> <seg xml:id="advissurce00unse_s106"><orig>Dieu<lb/>vueille que leur perte ne ſoit de telle cõ¬<lb/>ſequẽce, qu'elle attire quãt &amp; quãt auec<lb/>ſoy la ruine de tous les bons, de tout le<lb/>païs &amp; de la religion en toute l'Europe.</orig><reg>Dieu veuille que leur perte ne soit de telle conséquence, qu'elle attire quant et quand avec soi la ruine de tous les bons, de tout le pays et de la religion en toute l'Europe.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s107">
+            <orig><lb/>EN ces difficultez i'eſpere que la mi¬<lb/>ſericorde &amp; bonté de Dieu qui nous a<lb/>miraculeuſement conſerué iuſques icy,<lb/>nous ouurira les yeux pour voir noſtre<lb/>erreur, &amp; nous remettre au chemin de<lb/>cõſeruer auec noz vies ſa ſaincte religiõ.<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/advissurce00unse$18/canvas"/><note type="handwritten"><lb/>22</note><milestone unit="page" n="19"/></orig>
+            <reg>EN ces difficultés j'espère que la miséricorde et bonté de Dieu qui nous a miraculeusement conservé jusques ici, nous ouvrira les yeux pour voir notre erreur, et nous remettre au chemin de conserver avec nos vies sa sainte religion.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s108">
+            <orig><lb/>IL nous fera d'auantage par ſon infi¬<lb/>nie bõté cognoiſtre qu'il ne le faut point<lb/>tenter &amp; meſpriſer le ſecours qu'il nous<lb/>offre par noz voiſins vrayement Catho¬<lb/>liques.</orig>
+            <reg>IL nous fera davantage par son infinie bonté connaître qu'il ne le faut point tenter et mépriser le secours qu'il nous offre par nos voisins vraiment Catholiques.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s109"><orig><lb/>IL ne ſe peut nier que nous n'ayons<lb/>beaucoup de Princes tres-dignes &amp; tres-<lb/>ſuffiſans de gouuerner vne Monarchie,<lb/>plus grande ſans comparaiſon que la no¬<lb/>ſtre,</orig><reg>IL ne se peut nier que nous n'ayons beaucoup de Princes très dignes et très suffisants de gouverner une Monarchie, plus grande sans comparaison que la nôtre,</reg></seg> <seg xml:id="advissurce00unse_s110"><orig>&amp; toutesfois ſ'il plaiſoit à Dieu nous<lb/>diſgracier de tant que de nous en oſter<lb/>vn, comme il eſt mortel, ie ne ſçay ſi noz<lb/>guerriers ſe pourroient accorder ſoubs<lb/>les autres,</orig><reg>et toutefois s'il plaisait à Dieu nous disgracier de tant que de nous en ôter un, comme il est mortel, je ne sais si nos guerriers se pourraient accorder sous les autres,</reg></seg> <seg xml:id="advissurce00unse_s111"><orig>le danger y eſt trop grand &amp;<lb/>irreparable.</orig><reg>le danger y est trop grand et irréparable.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s112">
+            <orig><lb/>D'AVTRE-PART ſi nous venons à<lb/>conferer noſtre eſtat &amp; diſpoſition aux<lb/>qualitez de noz ennemis, beaucoup de<lb/>choſes nous feront penſer plus ſoigneu¬<lb/>ſement à noz affaires.</orig>
+            <reg>D'AUTRE-PART si nous venons à conférer notre état et disposition aux qualités de nos ennemis, beaucoup de choses nous feront penser plus soigneusement à nos affaires.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s113">
+            <orig><lb/>LE tyrã de Bearn à deux ſortes d'hõ¬<lb/>mes deſtinez à ſõ ſeruice, les heretiques<lb/>&amp; coulpables de l'aſſaſſinat de Blois, &amp;<lb/>encore d'autres qui ſe laiſſent aller aux<lb/>promeſſes des biens d'Egliſe &amp; des con¬<lb/>fiſcations, &amp; font la guerre à outrance.</orig>
+            <reg resp="#relecture-claude">LE tyran de Béarn a deux sortes d'hommes destinés à son service, les hérétiques et coupables de l'assassinat de Blois, et encore d'autres qui se laissent aller aux promesses des biens d'Église et des confiscations, et font la guerre à outrance.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s114">
+            <orig><lb/>ENTRE ceux qui ſuyuent noz chefs,<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/advissurce00unse$19/canvas"/><milestone unit="page" n="20"/><lb/>il y en a beaucoup qui ſupportent les en¬<lb/>nemis, ſoubs pretexte de parẽté, d'alliã¬<lb/>ce ou ancienne conuerſation.</orig>
+            <reg>ENTRE ceux qui suivent nos chefs, il y en a beaucoup qui supportent les ennemis, sous prétexte de parenté, d'alliance ou ancienne conversation.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s115">
+            <orig><lb/>CE tyran peut faire fons d'argent en<lb/>Bourdelois, Limoſin, Xainctonge, Ro¬<lb/>chelois, bas Poictou, Angoulmois, Tou¬<lb/>raine &amp; Anjou, de toutes parts les here¬<lb/>tiques contribuẽt &amp; meſmes les païſans,<lb/>il n'eſt pas iuſques aux ſoldats qui n'ayẽt<lb/>bourſillé pour le payement de ſes eſtran¬<lb/>gers.</orig>
+            <reg resp="#relecture-claude">CE tyran peut faire fonds d'argent en Bordelais, Limousin, Saintonge, Rochelois, Bas-Poitou, Angoumois, Touraine et Anjou, de toutes parts les hérétiques contribuent et mêmes les paysans, il n'est pas jusques aux soldats qui n'aient boursillé pour le paiement de ses étrangers.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s116"><orig><lb/>TOVT ce que nous poſſedons eſt en¬<lb/>uironné d'ennemis, il n'y a que ceſte ville<lb/>qui ait peu fournir argent pour le gene¬<lb/>ral, auiourd'huy elle eſt ſi eſpuiſee qu'à<lb/>peine ſe pourra elle fortifier,</orig><reg resp="#relecture-claude">TOUT ce que nous possédons est environné d'ennemis, il n'y a que cette ville qui ait pu fournir argent pour le général, aujourd'hui elle est si épuisée qu'à peine se pourra elle fortifier,</reg></seg> <seg xml:id="advissurce00unse_s117"><orig>comme il<lb/>eſt neceſſaire, &amp; continuer la ſubuention<lb/>des mois qui ne peut ſuffire que pour ſa<lb/>deffence particuliere.</orig><reg>comme il est nécessaire, et continuer la subvention des mois qui ne peut suffire que pour sa défense particulière.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s118">
+            <orig><lb/>CE tyran à ſecours d'hommes, d'ar¬<lb/>gent &amp; de munitions d'Angleterre &amp;<lb/>d'Eſcoſſe auſſi certain &amp; plus proche que<lb/>noſtre ſecours d'Italie.</orig>
+            <reg resp="#relecture-claude">CE tyran a secours d'hommes, d'argent et de munitions d'Angleterre et d'Écosse aussi certain et plus proche que notre secours d'Italie.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s119">
+            <orig><lb/>IL a en Allemaigne &amp; Suiſſe des ad¬<lb/>herans plus que nous, Dannemarc luy<lb/>eſt aſſeuré.</orig>
+            <reg>IL a en Allemagne et Suisse des adhérents plus que nous, Danemark lui est assuré.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s120">
+            <orig><lb/>ON a recogneu des actions de ce tyrã<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/advissurce00unse$20/canvas"/><note type="handwritten"><lb/>23</note><milestone unit="page" n="21"/><lb/>qu'il ne combat iamais ſ'il n'eſt plus fort<lb/>de nõbre, ou en lieu ſi aduantageux, que<lb/>la victoire luy ſoit certaine, &amp; a touſiours<lb/>ainſi tẽporiſé depuis quinze ans, n'ayant<lb/>le quart des moyẽs qu'il poſſede auiour¬<lb/>d'huy.</orig>
+            <reg resp="#relecture-claude">ON a reconnu des actions de ce tyran qu'il ne combat jamais s'il n'est plus fort de nombre, ou en lieu si avantageux, que la victoire lui soit certaine, et a toujours ainsi temporisé depuis quinze ans, n'ayant le quart des moyens qu'il possède aujourd'hui.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s121">
+            <orig><lb/>IL ne nous eſt donc poſſible de ſubſi¬<lb/>ſter, ſi nous ne prenons le ſecours du<lb/>Roy Catholique, quelque choſe que l'on<lb/>puiſſe alleguer au contraire.</orig>
+            <reg>IL ne nous est donc possible de subsister, si nous ne prenons le secours du Roi Catholique, quelque chose que l'on puisse alléguer au contraire.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s122">
+            <orig><lb/>CAR de dire que nous ſoyons aſſez<lb/>forts ſans tel ſecours, les doubles piſto¬<lb/>lets &amp; pieces de quarante ſols enuoyees<lb/>d'Eſpaigne ſont venuz bien à propos,<lb/>nous eſtiõs mal ſans celà, &amp; auiourd'huy<lb/>nous ſommes plus deſnuez que iamais.</orig>
+            <reg>CAR de dire que nous soyons assez forts sans tel secours, les doubles pistolets et pièces de quarante sols envoyées d'Espagne sont venus bien à propos, nous étions mal sans cela, et aujourd'hui nous sommes plus dénués que jamais.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s123">
+            <orig><lb/>ET de dire que ſi on appelle l'Eſpa¬<lb/>gnol, la nobleſſe &amp; beaucoup d'autres ſe<lb/>rendront du party contraire.</orig>
+            <reg>ET de dire que si on appelle l'Espagnol, la noblesse et beaucoup d'autres se rendront du parti contraire.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s124">
+            <orig><lb/>PERSONNE ne ſe rẽdra du party ſ'il<lb/>eſt des noſtres, ſelon le teſmoignage de<lb/>l'eſcriture, &amp; puis qu'ils ne ſont des no¬<lb/>ſtres, il vaut mieux qu'ils ſ'en aillent que<lb/>de demourer icy, attendant quelque oc¬<lb/>caſion de nous faire quelque mauuais<lb/>tour.</orig>
+            <reg>PERSONNE ne se rendra du parti s'il est des nôtres, selon le témoignage de l'écriture, et puisqu'ils ne sont des nôtres, il vaut mieux qu'ils s'en aillent que de demeurer ici, attendant quelque occasion de nous faire quelque mauvais tour.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s125"><orig><lb/>D'ALLEGVER que ſon ſecours ne<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/advissurce00unse$21/canvas"/><milestone unit="page" n="22"/><lb/>ſçauroit eſtre que de peu, &amp; neantmoins<lb/>qu'il vſurpera le Royaume, ſ'il a ſi peu de<lb/>moyen, commẽt pourra-il faire vne tel¬<lb/>le vſurpation &amp; la maintenir:</orig><reg resp="#relecture-claude">D'ALLÉGUER que son secours ne saurait être que de peu, et néanmoins qu'il usurpera le Royaume, s'il a si peu de moyen, comment pourra-t-il faire une telle usurpation et la maintenir:</reg></seg> <seg xml:id="advissurce00unse_s126"><orig>Il en faut<lb/>parler à la verité:</orig><reg>Il en faut parler à la vérité:</reg></seg> <seg xml:id="advissurce00unse_s127"><orig>Il eſt ſi puiſſant que du¬<lb/>rant la guerre de Flandres, il a auec le Pa¬<lb/>pe &amp; le Venitien combattu à Lepanthe,<lb/>les forces du Turc que nous eſtimiõs in¬<lb/>uincible,</orig><reg resp="#relecture-claude">Il est si puissant que durant la guerre de Flandres, il a avec le Pape et le Vénitien combattu à Lépante, les forces du Turc que nous estimions invincible,</reg></seg> <seg xml:id="advissurce00unse_s128"><orig>chaſſé le baſtard vſurpateur de<lb/>Portugal, deffaict l'armee de la Royne<lb/>mere, rompu les Anglois, qui depuis vn<lb/>an auoient prins terre en Eſpaigne, il a<lb/>deffendu ceux de Malte de l'inuaſion du<lb/>Turc,</orig><reg>chassé le bâtard usurpateur de Portugal, défait l'armée de la Reine mère, rompu les Anglais, qui depuis un an avaient pris terre en Espagne, il a défendu ceux de Malte de l'invasion du Turc,</reg></seg> <seg xml:id="advissurce00unse_s129"><orig>&amp; deliuré l'Archeueſque &amp; Ele¬<lb/>cteur de Coloigne de la puiſſance de Ca¬<lb/>ſimir &amp; de ſes adherans.</orig><reg resp="#relecture-claude">et délivré l'Archevêque et Électeur de Cologne de la puissance de Casimir et de ses adhérents.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s130"><orig><lb/>ON adiouſte que ſ'il ſe trouue fort en<lb/>France, il ſe ſaiſira de noz villes, qui eſt<lb/>vne obiection ordinaire d'heretiques,<lb/>comme ils ont mis ſus à feu Monſieur de<lb/>Guyſe qu'il vouloit enuahir la Couron¬<lb/>ne,</orig><reg>ON ajoute que s'il se trouve fort en France, il se saisira de nos villes, qui est une objection ordinaire d'hérétiques, comme ils ont mis sus à feu Monsieur de Guise qu'il voulait envahir la Couronne,</reg></seg> <seg xml:id="advissurce00unse_s131"><orig>&amp; que Monſieur de Mercueur ſe veut<lb/>faire Duc de Bretaigne: l'Eſpagnol nous<lb/>a pluſieurs fois ſecouru auec toute fideli¬<lb/>té &amp; ſans rien entreprendre ſur nous,</orig><reg>et que Monsieur de Mercœur se veut faire Duc de Bretagne: l'Espagnol nous a plusieurs fois secouru avec toute fidélité et sans rien entreprendre sur nous,</reg></seg><seg xml:id="advissurce00unse_s132"><orig><lb/>comme auſſi le Maltois &amp; l'Electeur de<lb/>Coloigne, ne diront pas qu'il ait rien eu<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/advissurce00unse$22/canvas"/><note type="handwritten"><lb/>24</note><milestone unit="page" n="23"/><lb/>du leur, il a Hollande &amp; Zelande païs de<lb/>tres-difficile conqueſte à recouurer cõ¬<lb/>tre l'Anglois,</orig><reg resp="#relecture-claude">comme aussi le Maltais et l'Électeur de Cologne, ne diront pas qu'il ait rien eu du leur, il a Hollande et Zélande pays de très difficile conquête à recouvrer contre l'Anglais,</reg></seg> <seg xml:id="advissurce00unse_s133"><orig>&amp; reparer les pertes de Por¬<lb/>tugal contre le Turc, ayant ces affaires,<lb/>il ne peut qu'il ne nous aime mieux auoir<lb/>pour amis que pour ennemis: au reſte le<lb/>Royaume eſtant moindre qu'il n'eſt &amp;<lb/>repurgé d'hereſie,</orig><reg>et réparer les pertes de Portugal contre le Turc, ayant ces affaires, il ne peut qu'il ne nous aime mieux avoir pour amis que pour ennemis: au reste le Royaume étant moindre qu'il n'est et repurgé d'hérésie,</reg></seg> <seg xml:id="advissurce00unse_s134"><orig>il pourra plus faire de<lb/>bien à la Republique Chreſtienne &amp; à<lb/>ſoy-meſme, qu'il ne ſçauroit faire auec la<lb/>corruption preſente, quand il ſeroit plus<lb/>grand que toute l'Aſie.</orig><reg>il pourra plus faire de bien à la République Chrétienne et à soi-même, qu'il ne saurait faire avec la corruption présente, quand il serait plus grand que toute l'Asie.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s135">
+            <orig><lb/>TANT y a que ſ'il nous faut craindre<lb/>vſurpation de l'eſtranger, il y en a beau¬<lb/>coup plus de matiere de la part de l'An¬<lb/>glois que du coſté de l'Eſpagnol.</orig>
+            <reg>TANT y a que s'il nous faut craindre usurpation de l'étranger, il y en a beaucoup plus de matière de la part de l'Anglais que du côté de l'Espagnol.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s136"><orig><lb/>L'ANGLOIS eſt vn oyſeau de proye<lb/>qui volle par tout, il a entrepris ſur l'Eſ¬<lb/>coſſois ce qui luy appartient en Irlande,<lb/>ſur nous en diuers temps pluſieurs pro¬<lb/>uinces,</orig><reg>L'ANGLAIS est un oiseau de proie qui vole partout, il a entrepris sur l'Écossois ce qui lui appartient en Irlande, sur nous en divers temps plusieurs provinces,</reg></seg> <seg xml:id="advissurce00unse_s137"><orig>puis le Royaume du temps de<lb/>Charles 6. en l'an 562. il ſ'eſt ſaiſi du Ha¬<lb/>ure de grace, &amp; auiourd'huy il tiẽt la vil¬<lb/>le de Dieppe, il a vſurpé ſur l'Eſpagnol,</orig><reg resp="#relecture-claude">puis le Royaume du temps de Charles 6. en l'an 562. il s'est saisi du Havre-de-Grâce, et aujourd'hui il tient la ville de Dieppe, il a usurpé sur l'Espagnol,</reg></seg><seg xml:id="advissurce00unse_s138"><orig><lb/>Hollande &amp; Zelande.</orig><reg>Hollande et Zélande.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s139">
+            <orig><lb/>L'ESPAGNOL de noſtre temps n'a<lb/>entrepris ſur perſonne, ce qu'il ſ'eſt ſaiſi<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/advissurce00unse$23/canvas"/><milestone unit="page" n="24"/><lb/>de Portugal a eſté à tiltre hereditaire, &amp;<lb/>comme parent du Roy dernier decedé,<lb/>plus proche que le baſtard Domp Anto¬<lb/>nio, quand il ſeroit legitime.</orig>
+            <reg resp="#relecture-claude">L'ESPAGNOL de notre temps n'a entrepris sur personne, ce qu'il s'est saisi de Portugal a été à titre héréditaire, et comme parent du Roi dernier décédé, plus proche que le bâtard Dom Antonio, quand il serait légitime.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s140"><orig><lb/>LES Anglois &amp; Eſpagnols ont tous<lb/>deux fait guerre contre noz peres, les Eſ¬<lb/>pagnols auec telle obſeruation du droict<lb/>des Gens, que nous auons touſiours eu<lb/>meilleure compoſitiõ d'eux que de tous<lb/>autres: &amp; de faict en la guerre de Charles<lb/>cinquieſme,</orig><reg>LES Anglais et Espagnols ont tous deux fait guerre contre nos pères, les Espagnols avec telle observation du droit des Gens, que nous avons toujours eu meilleure composition d'eux que de tous autres: et de fait en la guerre de Charles cinquième,</reg></seg> <seg xml:id="advissurce00unse_s141"><orig>noz peres parlans de leurs<lb/>ennemis en general, ils les appelloient<lb/>Bourguignons &amp; non Eſpagnols, mais<lb/>quand aux Anglois, ils nous ont faict la<lb/>guerre ſi cruellement qu'il ne ſe peut di¬<lb/>re,</orig><reg resp="#relecture-claude">nos pères parlant de leurs ennemis en général, ils les appelaient Bourguignons et non Espagnols, mais quant aux Anglais, ils nous ont fait la guerre si cruellement qu'il ne se peut dire,</reg></seg> <seg xml:id="advissurce00unse_s142"><orig>les veſtiges y ſont encores, leur haine<lb/>eſt inueterée &amp; immortelle contre nous<lb/>pour les auoir chaſſé du Royaume, qu'ils<lb/>pretendẽt obſtinement leur appartenir,</orig><reg resp="#relecture-claude">les vestiges y sont encore, leur haine est invétérée et immortelle contre nous pour les avoir chassé du Royaume, qu'ils prétendent obstinément leur appartenir,</reg></seg><seg xml:id="advissurce00unse_s143"><orig><lb/>comme ils donnent aſſez à entendre par<lb/>leur eſcu, qui eſt my-party des armes<lb/>d'Angleterre &amp; de Frãce, meſmes le iour<lb/>de Touſſaincts, ils ont fait ſentir leur cru¬<lb/>auté iuſques aux enfans de dix à douze<lb/>ans.</orig><reg>comme ils donnent assez à entendre par leur écu, qui est mi-parti des armes d'Angleterre et de France, mêmes le jour de Toussaints, ils ont fait sentir leur cruauté jusques aux enfants de dix à douze ans.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s144">
+            <orig><lb/>QVAND il nous rencontrent en leur<lb/>païs, ils nous couldoient ſ'ils ne peuuent<fw type="quiremarks"><lb/>pis faire,</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/advissurce00unse$24/canvas"/><note type="handwritten"><lb/>25</note><milestone unit="page" n="25"/><lb/>pis faire, en France meſmes ils ſe prefe¬<lb/>rent à nous, de contenance, de parole &amp;<lb/>d'effect ſ'il leur eſt poſſible.</orig>
+            <reg resp="#relecture-claude">QUAND ils nous rencontrent en leur pays, ils nous coudoient s'ils ne peuvent pis faire, en France mêmes ils se préfèrent à nous, de contenance, de parole et d'effet s'il leur est possible.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s145">
+            <orig><lb/>L'ESPAGNOL nous laiſſe marcher<lb/>librement en Eſpagne, hors ſon païs &amp; le<lb/>noſtre, il confere auec nous par raiſon.</orig>
+            <reg resp="#relecture-claude">L'ESPAGNOL nous laisse marcher librement en Espagne, hors son pays et le nôtre, il confère avec nous par raison.</reg>
+          </seg>
+          <seg xml:id="advissurce00unse_s146">
+            <orig><lb/>S'il a la parole &amp; la contenance graue,<lb/>l'Anglois eſt encores plus fier.</orig>
+            <reg>S'il a la parole et la contenance grave, l'Anglais est encore plus fier.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s147"><orig><lb/>IL y en a qui paſſent outre, &amp; dient<lb/>qu'és villes que l'Eſpagnol tient, il don¬<lb/>ne les Offices &amp; Benefices à ceux de ſa<lb/>nation, comme ſi par notorieté de faict,<lb/>il ne dõnoit pas les Offices aux originai¬<lb/>res des païs où il commãde, &amp; ſ'il ne laiſ¬<lb/>ſoit pas les Benefices aux Eſlections.</orig><reg>IL y en a qui passent outre, et disent qu'ès villes que l'Espagnol tient, il donne les Offices et Bénéfices à ceux de sa nation, comme si par notoriété de fait, il ne donnait pas les Offices aux originaires des pays où il commande, et s'il ne laissait pas les Bénéfices aux Élections.</reg></seg> <seg xml:id="advissurce00unse_s148"><orig>La<lb/>Flandres &amp; la Frãche-Comté ſont trop<lb/>pres pour en doubter.</orig><reg>La Flandres et la Franche-Comté sont trop près pour en douter.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s149">
+            <orig><lb/>ON nous veult faire encores d'autres<lb/>terreurs Panniques, on dict que ſes gens<lb/>de guerre ſont cruels, ſa domination ty¬<lb/>rannique, &amp; ſon inquiſition inſupporta¬<lb/>ble.</orig>
+            <reg>ON nous veut faire encore d'autres terreurs Paniques, on dit que ses gens de guerre sont cruels, sa domination tyrannique, et son inquisition insupportable.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s150"><orig><lb/>QVANT à la cruauté des guerres, les<lb/>Flamẽs depuis leur rebellion recognoiſ¬<lb/>ſent que leurs propres ſoldats originai¬<lb/>res ſont plus moleſtes que l'Eſpagnol, ils<lb/>ſçauent qu'apres la redeuance ordinaire,<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/advissurce00unse$25/canvas"/><milestone unit="page" n="26"/><lb/>il ne ſe parle plus de ſubſides.</orig><reg resp="#relecture-claude">QUANT à la cruauté des guerres, les Flamands depuis leur rébellion reconnaissent que leurs propres soldats originaires sont plus molestes que l'Espagnol, ils savent qu'après la redevance ordinaire, il ne se parle plus de subsides.</reg></seg> <seg xml:id="advissurce00unse_s151"><orig>Sicile, Na¬<lb/>ples, Milan, la Franche-Comté, &amp; toutes<lb/>les autres prouinces qui luy obeïſſent en<lb/>diront autant: &amp; au regard de l'inquiſi¬<lb/>tion, ce n'eſt que douceur aupres de no¬<lb/>ſtre chambre ardente,</orig><reg>Sicile, Naples, Milan, la Franche-Comté, et toutes les autres provinces qui lui obéissent en diront autant: et au regard de l'inquisition, ce n'est que douceur auprès de notre chambre ardente,</reg></seg> <seg xml:id="advissurce00unse_s152"><orig>&amp; ſi on la cõpare<lb/>à l'inquiſition d'Angleterre, c'eſt iuſtice<lb/>contre iniuſtice, equité contre iniquité.</orig><reg resp="#relecture-claude">et si on la compare à l'inquisition d'Angleterre, c'est justice contre injustice, équité contre iniquité.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s153">
+            <orig><lb/>IL n'y a peuple qui ne haïſſe ordinai¬<lb/>rement ſes voiſins, le Portugois en a eſté<lb/>ainſi à l'endroit de l'Eſpagnol, mais de¬<lb/>puis qu'il a experimenté la droicte &amp; en¬<lb/>tiere iuſtice du Roy Catholique, il ſ'eſti¬<lb/>me plus heureux que iamais.</orig>
+            <reg resp="#relecture-claude">IL n'y a peuple qui ne haïsse ordinairement ses voisins, le Portugais en a été ainsi à l'endroit de l'Espagnol, mais depuis qu'il a expérimenté la droite et entière justice du Roi Catholique, il s'estime plus heureux que jamais.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s154"><orig><lb/>DONC pour mettre fin à ce propos,<lb/>ſi à faute d'employer le ſecours d'Eſpa¬<lb/>gne, nous cedõs en force à l'ennemy, cõ¬<lb/>me nous ne pouuõs long-temps reſiſter<lb/>ſans miracle,</orig><reg resp="#relecture-claude">DONC pour mettre fin à ce propos, si à faute d'employer le secours d'Espagne, nous cédons en force à l'ennemi, comme nous ne pouvons longtemps résister sans miracle,</reg></seg> <seg xml:id="advissurce00unse_s155"><orig>nous ſerons deuant Dieu<lb/>coulpables de la religion perduë, &amp; tout<lb/>le monde vniuerſel nous dõnera blaſme<lb/>de noſtre ruine &amp; des pertes qui ſ'en en¬<lb/>ſuiuront.</orig><reg>nous serons devant Dieu coupables de la religion perdue, et tout le monde universel nous donnera blâme de notre ruine et des pertes qui s'en ensuivront.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s156"><orig><lb/>AV demourant chacun ſçait les con¬<lb/>queſtes faites par le Turc en la Chreſtiẽ¬<lb/>té depuis l'alliance des Valois auec ce<lb/>chien, qui eſt continuee par le Bearnois<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/advissurce00unse$26/canvas"/><note type="handwritten"><lb/>26</note><milestone unit="page" n="27"/><lb/>eſperant que par ce moyen les forces du<lb/>Roy d'Eſpagne deſtruictes,</orig><reg resp="#relecture-claude">AU demeurant chacun sait les conquêtes faites par le Turc en la Chrétienté depuis l'alliance des Valois avec ce chien, qui est continuée par le Béarnois espérant que par ce moyen les forces du Roi d'Espagne détruites,</reg></seg> <seg xml:id="advissurce00unse_s157"><orig>il plantera li¬<lb/>brement ſon hereſie &amp; recouurira ſon<lb/>Royaume de Nauarre pretendu, ne pre¬<lb/>uoyant que ce chien qui abbaie par tout<lb/>apres auoir ſubiugué le ſurplus de l'Eu¬<lb/>rope,</orig><reg resp="#relecture-claude">il plantera librement son hérésie et recouvrira son Royaume de Navarre prétendu, ne prévoyant que ce chien qui aboie partout après avoir subjugué le surplus de l'Europe,</reg></seg> <seg xml:id="advissurce00unse_s158"><orig>luy fera porter le Turban ou perdre<lb/>tout ce qu'il poſſedera.</orig><reg>lui fera porter le Turban ou perdre tout ce qu'il possédera.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s159"><orig><lb/>OR ſi nous conuenons auec le Ca¬<lb/>tholique, il eſt à eſperer que le Turc ne<lb/>nous oſera regarder pour mal faire, nous<lb/>ferons donc noz deuotieuſes prieres à la<lb/>bonté diuine qu'il diſſipe ces tenebres<lb/>d'ignorance,</orig><reg resp="#relecture-claude">OR si nous convenons avec le Catholique, il est à espérer que le Turc ne nous osera regarder pour mal faire, nous ferons donc nos dévotieuses prières à la bonté divine qu'il dissipe ces ténèbres d'ignorance,</reg></seg> <seg xml:id="advissurce00unse_s160"><orig>dõt Sathan veut offuſquer<lb/>noz eſprits, &amp; qu'il luy plaiſe nous illumi¬<lb/>ner &amp; inſpirer en ſorte que nous ne re¬<lb/>tardions rien, mais que nous pourſui¬<lb/>uions inceſſamment tout ce qui eſt de<lb/>noſtre ſalut &amp; de ſon honneur:</orig><reg>dont Satan veut offusquer nos esprits, et qu'il lui plaise nous illuminer et inspirer en sorte que nous ne retardions rien, mais que nous poursuivions incessamment tout ce qui est de notre salut et de son honneur:</reg></seg> <seg xml:id="advissurce00unse_s161"><orig>Gardõs<lb/>nous bien de penſer que ce ſoit peu de<lb/>mettre en hazard la religion, comme elle<lb/>eſt ſi nous negligeons le ſecours des voi¬<lb/>ſins qui boiuent &amp; mangent auec nous,<lb/>en meſme table vne meſme viãde &amp; meſ¬<lb/>me breuuage celeſte.</orig><reg>Gardons nous bien de penser que ce soit peu de mettre en hasard la religion, comme elle est si nous négligeons le secours des voisins qui boivent et mangent avec nous, en même table une même viande et même breuvage céleste.</reg></seg> <seg xml:id="advissurce00unse_s162"><orig>Ceux qui abuſent<lb/>d'vne choſe prophane baillee en depoſt<lb/>commettent larcin, Que ſera-ce ſi nous<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/advissurce00unse$27/canvas"/><milestone unit="page" n="28"/><lb/>abandonnons vne choſe ſacree &amp; ſi ſain¬<lb/>cte, que la religion qui nous a eſté baillee<lb/>en garde pour la laiſſer à noz ſucceſſeurs?</orig><reg>Ceux qui abusent d'une chose profane baillée en dépôt commettent larcin, Que sera-ce si nous abandonnons une chose sacrée et si sainte, que la religion qui nous a été baillée en garde pour la laisser à nos successeurs?</reg></seg><seg xml:id="advissurce00unse_s163"><orig><lb/>Noz peres nous l'ont conſeruee &amp; miſe<lb/>en main à la perte de leurs biens &amp; de<lb/>leurs vies, ils ſont auec leurs ſaints Rois,<lb/>Charles &amp; Loys vollez heureuſement au<lb/>ciel.</orig><reg>Nos pères nous l'ont conservée et mise en main à la perte de leurs biens et de leurs vies, ils sont avec leurs saints Rois, Charles et Louis volés heureusement au ciel.</reg></seg> <seg xml:id="advissurce00unse_s164"><orig>Noz enfans attendent de nous les<lb/>meſmes offices, ſi nous les en fruſtrons,<lb/>nous ne ſerons pas tant ſeulement coul¬<lb/>pables du mal que nous ferons en noz<lb/>perſonnes,</orig><reg>Nos enfants attendent de nous les mêmes offices, si nous les en frustrons, nous ne serons pas tant seulement coupables du mal que nous ferons en nos personnes,</reg></seg> <seg xml:id="advissurce00unse_s165"><orig>mais de toutes les offences<lb/>qui ſeront cõmiſes par la poſterité à fau¬<lb/>te de iouïr du bien de la parole de Dieu<lb/>&amp; de ſes ſaincts Sacremens, tellemẽt que<lb/>de iour en autre,</orig><reg>mais de toutes les offenses qui seront commises par la postérité à faute de jouir du bien de la parole de Dieu et de ses saints Sacrements, tellement que de jour en autre,</reg></seg> <seg xml:id="advissurce00unse_s166"><orig>nous ſentirõs augmen¬<lb/>ter les peines de noſtre damnation.</orig><reg>nous sentirons augmenter les peines de notre damnation.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s167"><orig><lb/>QVEL regret penſez vous que ce ſoit<lb/>aux pauures Anglois Catholiques de<lb/>n'auoir entendu aux belles ouuertures<lb/>qui luy ont eſté faictes par le Roy d'Eſ¬<lb/>paigne,</orig><reg>QUEL regret pensez vous que ce soit aux pauvres Anglais Catholiques de n'avoir entendu aux belles ouvertures qui lui ont été faites par le Roi d'Espagne,</reg></seg> <seg xml:id="advissurce00unse_s168"><orig>durant ſon mariage &amp; de la Roy¬<lb/>ne Marie, par le moyen deſquelles ils<lb/>pouuoient ſauuer la vie à cinq cens mil<lb/>perſonnes, que la Iezabel a depuis faict<lb/>mourir par les mains des bourreaux,</orig><reg resp="#relecture-claude">durant son mariage et de la Reine Marie, par le moyen desquelles ils pouvaient sauver la vie à cinq cent mille personnes, que la Jézabel a depuis fait mourir par les mains des bourreaux,</reg></seg> <seg xml:id="advissurce00unse_s169"><orig>ou<lb/>par dures &amp; cruelles priſons, ou par fuit¬<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/advissurce00unse$28/canvas"/><note type="handwritten"><lb/>27</note><milestone unit="page" n="29"/><lb/>tes, banniſſement &amp; ſpoliations de tous<lb/>biens.</orig><reg>ou par dures et cruelles prisons, ou par fuites, bannissement et spoliations de tous biens.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s170"><orig><lb/>CES pauures gens auoient les eſprits<lb/>eutorpiques de ces ſottes opinions d'ar¬<lb/>rogance Eſpagnole, &amp; perſuadez de vai¬<lb/>nes preſomptions d'eux-meſmes, ſ'aſſeu¬<lb/>roient que ſans le ſecours de l'Eſpagnol,</orig><reg>CES pauvres gens avaient les esprits eutorpiques de ces sottes opinions d'arrogance Espagnole, et persuadés de vaines présomptions d'eux-mêmes, s'assuraient que sans le secours de l'Espagnol,</reg></seg><seg xml:id="advissurce00unse_s171"><orig><lb/>ils ſe pouuoient maintenir au Chriſtia¬<lb/>niſme cõtre qui q̃ ce fuſt, chacun ſçait ce<lb/>qui en eſt aduenu, ils ont miſerablemẽt<lb/>perdu leurs parens, leurs amis,</orig><reg resp="#relecture-claude">ils se pouvaient maintenir au Christianisme contre qui que ce fût, chacun sait ce qui en est advenu, ils ont misérablement perdu leurs parents, leurs amis,</reg></seg> <seg xml:id="advissurce00unse_s172"><orig>leur li¬<lb/>berté, leurs biens, &amp; ce qui eſt le plus<lb/>lamentable &amp; deſplorable, la religion.</orig><reg>leur liberté, leurs biens, et ce qui est le plus lamentable et déplorable, la religion.</reg></seg></p>
+        <p>
+          <seg xml:id="advissurce00unse_s173">
+            <orig><lb/>NOZ voiſins endurent iournellemẽt<lb/>toutes extremitez pour ſe deffendre cõ¬<lb/>tre le Turc, à fin que par ſa conference le<lb/>Chriſtianiſme ne reçoiue diminutiõ, en¬<lb/>cores que ce ſoit choſe experimentee de<lb/>tout temps qu'il laiſſe liberté de religion<lb/>à ſes ſubiets.</orig>
+            <reg>NOS voisins endurent journellement toutes extrémités pour se défendre contre le Turc, afin que par sa conférence le Christianisme ne reçoive diminution, encore que ce soit chose expérimentée de tout temps qu'il laisse liberté de religion à ses sujets.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="advissurce00unse_s174">
+            <orig><lb/>NOSTRE tyran de Bearn poſtpoſant<lb/>tous honneurs tous biẽs &amp; toutes com¬<lb/>moditez de la vie, ſ'eſt expoſé en mil &amp;<lb/>mil dangers pour ſemer les hereſies de<lb/>Caluin.</orig>
+            <reg resp="#relecture-claude">NOTRE tyran de Béarn postposant tous honneurs tous biens et toutes commodités de la vie, s'est exposé en mille et mille dangers pour semer les hérésies de Calvin.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="advissurce00unse_s175"><orig><lb/>ET nous quoy? ſerons nous enfans<lb/>legitimes, ou baſtards infames de ces<fw type="quiremarks"><lb/>D iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/advissurce00unse$29/canvas"/><milestone unit="page" n="30"/><lb/>François anciens qui ont outrepaſſé les<lb/>mers pour faire la guerre cõtre les Turcs<lb/>dont ils ont rapporté tant de belles vi¬<lb/>ctoires,</orig><reg>ET nous quoi? serons nous enfants légitimes, ou bâtards infâmes de ces Français anciens qui ont outrepassé les mers pour faire la guerre contre les Turcs dont ils ont rapporté tant de belles victoires,</reg></seg> <seg xml:id="advissurce00unse_s176"><orig>ſerõs nous ſubmis honteuſemẽt<lb/>à la puiſſance heretique plus inſupporta¬<lb/>ble mille &amp; millions de fois que la domi¬<lb/>nation des Turcs, leſquels permettẽt au<lb/>Chreſtien faire ſon ſalut,</orig><reg>serons nous soumis honteusement à la puissance hérétique plus insupportable mille et millions de fois que la domination des Turcs, lesquels permettent au Chrétien faire son salut,</reg></seg> <seg xml:id="advissurce00unse_s177"><orig>dont il eſt em¬<lb/>peſché par les Caluiniſtes, tellemẽt im¬<lb/>patiens de noſtre religion, que quand<lb/>leur Roy les voudroit contraindre de vi¬<lb/>ure auec nous,</orig><reg>dont il est empêché par les Calvinistes, tellement impatients de notre religion, que quand leur Roi les voudrait contraindre de vivre avec nous,</reg></seg> <seg xml:id="advissurce00unse_s178"><orig>il luy ſeroit impoſſible ſe<lb/>faire obeïr trois mois entiers.</orig><reg>il lui serait impossible se faire obéir trois mois entiers.</reg></seg> <seg xml:id="advissurce00unse_s179"><orig>On ſçait<lb/>trop quels ſont leurs deportemens, dont<lb/>Dieu nous preſeruera ſ'il luy plaiſt, au¬<lb/>quel ſoit honneur &amp; gloire par tous les<lb/>ſiecles des ſiecles.</orig><reg>On sait trop quels sont leurs déportements, dont Dieu nous préservera s'il lui plaît, auquel soit honneur et gloire par tous les siècles des siècles.</reg></seg> <seg xml:id="advissurce00unse_s180"><orig>Amen.</orig><reg>Amen.</reg></seg></p>
+        <p><seg xml:id="advissurce00unse_s181"><orig><lb/><hi rend="drop-capital">M</hi>ONSIEVR mon couſin i'eſpe¬<lb/>rois que mes prieres auroient quel¬<lb/>que force en voſtre endroit, &amp;<lb/>qu'en voſtre diſcours vous parle¬<lb/>riez des cauſes pour leſquelles il n'eſt poßible<lb/>faire paix auec le tyrã de Bearn,</orig><reg>MONSIEUR mon cousin j'espérais que mes prières auraient quelque force en votre endroit, et qu'en votre discours vous parleriez des causes pour lesquelles il n'est possible faire paix avec le tyran de Béarn,</reg></seg> <seg xml:id="advissurce00unse_s182"><orig>ſans nous per¬<lb/>dre auec la religiõ, ce que toutesfois vous auez<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/advissurce00unse$30/canvas"/><note type="handwritten"><lb/>28</note><milestone unit="page" n="31"/><lb/>paſſé ſoubs ſilence:</orig><reg>sans nous perdre avec la religion, ce que toutefois vous avez passé sous silence:</reg></seg> <seg xml:id="advissurce00unse_s183"><orig>Vous auez, comme ie croy<lb/>eſtimé choſe indigne traicter ceſte queſtion en¬<lb/>tre Catholiques, auſquels ſeuls voſtre eſcrit<lb/>ſ'addreſſe, außi eſt-ce la verité que Iehu par la<lb/>volonté de noſtre Dieu à rabattu toutes paro¬<lb/>les de paix qui luy ont eſté tenuës par les hereti¬<lb/>ques de ſon temps: toutesfois vous n'auez peu<lb/>faire en ſorte que parlant d'autre choſe,</orig><reg resp="#relecture-claude">Vous avez, comme je crois estimé chose indigne traiter cette question entre Catholiques, auxquels seuls votre écrit s'adresse, aussi est-ce la vérité que Jéhu par la volonté de notre Dieu a rabattu toutes paroles de paix qui lui ont été tenues par les hérétiques de son temps: toutefois vous n'avez pu faire en sorte que parlant d'autre chose,</reg></seg> <seg xml:id="advissurce00unse_s184"><orig>vous<lb/>n'en ayez touché cinq raiſons pertinentes:</orig><reg>vous n'en ayez touché cinq raisons pertinentes:</reg></seg> <seg xml:id="advissurce00unse_s185"><orig>La<lb/>premiere, que noſtre Dieu deffend aux ſiens<lb/>toute communication auec les heretiques, com¬<lb/>me on voit que Ioſaphat a eſté puny de ſ'eſtre<lb/>aſſocié auec Ochozias:</orig><reg>La première, que notre Dieu défend aux siens toute communication avec les hérétiques, comme on voit que Josaphat a été puni de s'être associé avec Ochozias:</reg></seg> <seg xml:id="advissurce00unse_s186"><orig>Et au contraire Iehu<lb/>recommãde d'auoir mis en arriere tous propos<lb/>de la paix que les heretiques luy ont demandee:</orig><reg resp="#relecture-claude">Et au contraire Jéhu recommandé d'avoir mis en arrière tous propos de la paix que les hérétiques lui ont demandée:</reg></seg><seg xml:id="advissurce00unse_s187"><orig><lb/>La ſeconde, que le tyran &amp; tous les ſiens ſont<lb/>excommuniez par la Bulle du S.Pere:</orig><reg resp="#relecture-claude">La seconde, que le tyran et tous les siens sont excommuniés par la Bulle du S. Père:</reg></seg> <seg xml:id="advissurce00unse_s188"><orig>La troi¬<lb/>ſieſme, que c'eſt vn fedifrage qui a rompu &amp;<lb/>viollé toutes ſes promeſſes iurees en faiſant les<lb/>Edicts de pacificatiõ:</orig><reg resp="#relecture-claude">La troisième, que c'est un fédifrage qui a rompu et violé toutes ses promesses jurées en faisant les Édits de pacification:</reg></seg> <seg xml:id="advissurce00unse_s189"><orig>La quatrieſme, que quãd<lb/>il ſeroit homme de parole, ce qu'il n'a iamais<lb/>eſté, il luy ſeroit impoßible ſe faire obeyr par les<lb/>ſiens en la conſeruation de noſtre religion:</orig><reg resp="#relecture-claude">La quatrième, que quand il serait homme de parole, ce qu'il n'a jamais été, il lui serait impossible se faire obéir par les siens en la conservation de notre religion:</reg></seg> <seg xml:id="advissurce00unse_s190"><orig>Et<lb/>la cinquieſme que ceſte paix faciliteroit les en¬<lb/>trepriſes du Turc, cõtre le Roy Catholique ſans<lb/>le ſecours duquel noſtre Royaume ny les pro¬<lb/>uinces adiacentes ne ſe peuuent deffendre d'vne<pb facs="https://iiif.archive.org/image/iiif/3/advissurce00unse%2Fadvissurce00unse_jp2.zip%2Fadvissurce00unse_jp2%2Fadvissurce00unse_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/advissurce00unse$31/canvas"/><milestone unit="page" n="32"/><lb/>prochaine inuaſiõ de ce Mahometiſte:</orig><reg resp="#relecture-claude">Et la cinquième que cette paix faciliterait les entreprises du Turc, contre le Roi Catholique sans le secours duquel notre Royaume ni les provinces adjacentes ne se peuvent défendre d'une prochaine invasion de ce Mahométiste:</reg></seg> <seg xml:id="advissurce00unse_s191"><orig>Au re¬<lb/>ſte ie vous apprens vne hiſtoire que ie tiens de<lb/>gés de bien, &amp; teſmoins ſans reproche, Le Cõte<lb/>de Montbazon ayant propoſé à ceux de la No¬<lb/>bleſſe qu'il eſtimoit Catholique,</orig><reg resp="#relecture-claude">Au reste je vous apprends une histoire que je tiens de gens de bien, et témoins sans reproche, Le Comte de Montbazon ayant proposé à ceux de la Noblesse qu'il estimait Catholique,</reg></seg> <seg xml:id="advissurce00unse_s192"><orig>que noſtre en¬<lb/>nemy faiſoit dés long-tẽps contenance de vou¬<lb/>loir entendre à noſtre religiõ, mais qu'il failloit<lb/>qu'il ſ'en reſoluſt, &amp; qu'au demeurant il aſſeu¬<lb/>raſt les Eccleſiaſtiques,</orig><reg resp="#relecture-claude">que notre ennemi faisait dès longtemps contenance de vouloir entendre à notre religion, mais qu'il fallait qu'il s'en résolût, et qu'au demeurant il assurât les Ecclésiastiques,</reg></seg> <seg xml:id="advissurce00unse_s193"><orig>il fuſt deſcouuert au<lb/>tyran, lequel pour fruſtrer ce ieune ſeigneur<lb/>d'vne entrepriſe qu'il cognoiſſoit luy eſtre ſi<lb/>dommageable, il luy fit tant d'honneur &amp; de<lb/>careſſes,</orig><reg>il fut découvert au tyran, lequel pour frustrer ce jeune seigneur d'une entreprise qu'il connaissait lui être si dommageable, il lui fit tant d'honneur et de caresses,</reg></seg> <seg xml:id="advissurce00unse_s194"><orig>&amp; vſa au ſurplus de tant d'artifices,<lb/>qu'il luy ferma la bouche iuſques à ſa maladie,<lb/>dont il eſt decedé, auec deux regrets extremes,<lb/>l'vn d'auoir ſuiuy le party de l'ennemy,</orig><reg>et usa au surplus de tant d'artifices, qu'il lui ferma la bouche jusques à sa maladie, dont il est décédé, avec deux regrets extrêmes, l'un d'avoir suivi le parti de l'ennemi,</reg></seg> <seg xml:id="advissurce00unse_s195"><orig>l'autre<lb/>de ne l'auoir preſſé de ſe reſoudre à la religion,<lb/>&amp; d'aſſeurer l'eſtat Eccleſiaſtique:</orig><reg>l'autre de ne l'avoir pressé de se résoudre à la religion, et d'assurer l'état Ecclésiastique:</reg></seg> <seg xml:id="advissurce00unse_s196"><orig>Vous<lb/>m'excuſerez ſi i'ay fait ioindre c'eſt extraict<lb/>au bout de voſtre aduis, quand vous ſçaurez<lb/>que i'en ay eſté prié par vn de noz amis com¬<lb/>muns, lequel ſe delibere d'en eſcrire plus ample¬<lb/>ment, ſ'il ſe trouue quelqu'vn ſi impudent que<lb/>de ſouſtenir le contraire.</orig><reg resp="#relecture-claude">Vous m'excuserez si j'ai fait joindre cet extrait au bout de votre avis, quand vous saurez que j'en ai été prié par un de nos amis communs, lequel se délibère d'en écrire plus amplement, s'il se trouve quelqu'un si impudent que de soutenir le contraire.</reg></seg> <seg xml:id="advissurce00unse_s197"><orig>Et ſur ce, ie prieray<lb/>noſtre Seigneur vous continuer ſes ſainctes<lb/>graces.</orig><reg>Et sur ce, je prierai notre Seigneur vous continuer ses saintes grâces.</reg></seg></p>
+        <signed>
+          <seg xml:id="advissurce00unse_s198">
+            <orig><lb/>Voſtre couſin &amp; meilleur amy.</orig>
+            <reg>Votre cousin et meilleur ami.</reg>
+          </seg>
+        </signed>
+      </div>
+    </body>
+  </text>
+</TEI>

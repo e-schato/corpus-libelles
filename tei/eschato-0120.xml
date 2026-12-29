@@ -1,0 +1,3577 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours de la bataille de Dreux,</title>
+        <author>
+          <persName>Guise, François de Lorraine, duc de (1519-1563)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="44">44 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0120</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Guise, François de Lorraine, duc de (1519-1563)</persName>
+          </author>
+          <title>Discours de la bataille de Dreux,</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>Pour la veufeu V. Sertenas &amp; V. Norment</publisher>
+          <date when="1569">1569</date>
+          <extent>16 ℓ.16 cm.</extent>
+          <idno type="OCLC">61490022</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1569g</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discoursdelabata00guis</idno>
+                <idno type="ARK">ark:/13960/t5v74v27g</idno>
+                <ref target="https://archive.org/details/discoursdelabata00guis">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discoursdelabata00guis/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. nat. Cat. de l'histoire de France, v. 1, p. 258, no. 93</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0120</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$6/canvas"/>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s1">
+            <orig><lb/>EPITAPHES DE<lb/>Louys de Bourbon, prin¬<lb/>ce de Condé, &amp;c.</orig>
+            <reg cert="low">ÉPITAPHES DE Louis de Bourbon, prince de Condé, etc.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s2">
+            <orig><lb/>D. D.<lb/>AV DIEV TRESBON ET<lb/>TRESPVISSANT.</orig>
+            <reg resp="#relecture-claude">D. D. AU DIEU TRÈS BON ET TRÈS PUISSANT.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discoursdelabata00guis_s3"><orig><lb/>L'EGLISE RACHETEE PAR<lb/>LE SANG DE CHRIST, APRES<lb/>AVOIR INVOQVE DIEV LE<lb/>SOVVERAIN IVGE ET VAN¬<lb/>GEVR, DEDIOIT CEST EPI¬<lb/>TAPHE A LOVYS DE BOVR¬<lb/>BON, PRINCE DE CONDE,</orig><reg resp="#relecture-claude">L'ÉGLISE RACHETÉE PAR LE SANG DE CHRIST, APRÈS AVOIR INVOQUÉ DIEU LE SOUVERAIN JUGE ET VENGEUR, DÉDIAIT CET ÉPITAPHE À LOUIS DE BOURBON, PRINCE DE CONDÉ,</reg></seg><seg xml:id="discoursdelabata00guis_s4"><orig><lb/>DVC D'ANGVIEN, PAIR DE<lb/>FRANCE, ISSV DV SANG<lb/>ROYAL, MAINTENEVR DE LA<lb/>SACREE ROYALE MAIESTE,<lb/>PROTECTEVR DE LA PATRIE,<lb/>DEFENSEVR DE LA FOY<lb/>CHRESTIENNE, TRESEN¬<lb/>TIER,</orig><reg resp="#relecture-claude">DUC D'ENGHIEN, PAIR DE FRANCE, ISSU DU SANG ROYAL, MAINTENEUR DE LA SACRÉE ROYALE MAJESTÉ, PROTECTEUR DE LA PATRIE, DÉFENSEUR DE LA FOI CHRÉTIENNE, TRÈS ENTIER,</reg></seg> <seg xml:id="discoursdelabata00guis_s5"><orig>TRESMAGNANIME,<lb/>ET TRESCONSTANT.</orig><reg resp="#relecture-claude">TRÈS MAGNANIME, ET TRÈS CONSTANT.</reg></seg> <seg xml:id="discoursdelabata00guis_s6"><orig>LE¬<lb/>QVEL APRES AVOIR MIS EN<lb/>FVITE L'ENNEMI, VAINCV<lb/>EN PLVSIEVRS COMBATS,<lb/>ESTANS DEMOVREZ MORTS<stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp><fw type="quiremarks"><lb/>Aa.i.</fw><pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$7/canvas"/><note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1569e</note><milestone unit="page" n="2"/><lb/>SAINCTANDRE, DE GVISE<lb/>ET MONTMORENCI CONE¬<lb/>STABLE:</orig><reg resp="#relecture-claude">LEQUEL APRÈS AVOIR MIS EN FUITE L'ENNEMI, VAINCU EN PLUSIEURS COMBATS, ÉTANT DEMEURÉS MORTS SAINT-ANDRÉ, DE GUISE ET MONTMORENCY CONNÉTABLE:</reg></seg> <seg xml:id="discoursdelabata00guis_s7"><orig>APRES AVOIR A¬<lb/>VEC BIEN PETITE FORCE<lb/>COMBATV VNE GRANDE ET<lb/>PVISSANTE ARMEE, ET GAN<lb/>GNE MIRACVLEVSEMENT<lb/>LA REMERQVABLE VICTOI¬<lb/>RE PRES SAINCT DENYS<lb/>EN FRANCE:</orig><reg resp="#relecture-claude">APRÈS AVOIR AVEC BIEN PETITE FORCE COMBATTU UNE GRANDE ET PUISSANTE ARMÉE, ET GAGNÉ MIRACULEUSEMENT LA REMARQUABLE VICTOIRE PRÈS SAINT-DENIS EN FRANCE:</reg></seg> <seg xml:id="discoursdelabata00guis_s8"><orig>APRES AVOIR<lb/>PAR DEVX FOIS RESTABLI<lb/>LA PVRE DOCTRINE DE<lb/>CHRIST, REMIS SVS L'AV¬<lb/>TORITE ROYALE, ET RE¬<lb/>CONFERME LA PAIX EN¬<lb/>TRE LES FRANCOIS:</orig><reg resp="#relecture-claude">APRÈS AVOIR PAR DEUX FOIS RÉTABLI LA PURE DOCTRINE DE CHRIST, REMIS SUS L'AUTORITÉ ROYALE, ET RECONFIRMÉ LA PAIX ENTRE LES FRANÇAIS:</reg></seg> <seg xml:id="discoursdelabata00guis_s9"><orig>E¬<lb/>STANT POVR LA TROISIE¬<lb/>ME FOIS ASSAILLI PAR LES<lb/>CONIVREZ, IMPVNEEMENT<lb/>PERVERTISSANS LES<lb/>LOIS ET LES DROICTS DV<lb/>PVBLIC:</orig><reg resp="#relecture-claude">ÉTANT POUR LA TROISIÈME FOIS ASSAILLI PAR LES CONJURÉS, IMPUNÉMENT PERVERTISSANT LES LOIS ET LES DROITS DU PUBLIC:</reg></seg> <seg xml:id="discoursdelabata00guis_s10"><orig>A LA FIN COMBA<lb/>TANT VAILLAMMENT A¬<lb/>VEC BIEN PETITE TROVP¬<lb/>PE, SON CHEVAL RENVER¬<lb/>SE ET MORT SOVS LVY,<lb/>S'ESTANT RENDV SOVS<lb/>LEVR FOY, FVT CE NON¬<lb/>OBSTANT, EN DEFENDANT<lb/>LA ROYALE MAIESTE, LA<lb/>PATRIE ET LA FOY CHRE¬<lb/>STIENNE, LASCHEMENT<pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$8/canvas"/><note type="handwritten"><lb/>51-327</note><milestone unit="page" n="3"/><lb/>ET DESLOYALEMENT MEVR¬<lb/>DRI.</orig><reg resp="#relecture-claude">À LA FIN COMBATTANT VAILLAMMENT AVEC BIEN PETITE TROUPE, SON CHEVAL RENVERSÉ ET MORT SOUS LUI, S'ÉTANT RENDU SOUS LEUR FOI, FUT CE NONOBSTANT, EN DÉFENDANT LA ROYALE MAJESTÉ, LA PATRIE ET LA FOI CHRÉTIENNE, LÂCHEMENT ET DÉLOYALEMENT MEURTRI.</reg></seg> <seg xml:id="discoursdelabata00guis_s11"><orig>DONT IL MOVRVT<lb/>CONSTAMMENT ET CHRE¬<lb/>STIENNEMENT, LE XIII DE<lb/>MARS M. D. LXIX.</orig><reg resp="#relecture-claude">DONT IL MOURUT CONSTAMMENT ET CHRÉTIENNEMENT, LE XIII DE MARS M. D. LXIX.</reg></seg></p>
+        <signed>
+          <seg xml:id="discoursdelabata00guis_s12">
+            <orig><lb/>I. C. D. C. L'ESCRIVOIT<lb/>AVEC LARMES.</orig>
+            <reg resp="#relecture-claude">I. C. D. C. L'ÉCRIVAIT AVEC LARMES.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s13">
+            <orig><lb/>EPITAPHE DE LOVYS<lb/>de Bourbon, prince de Condé,<lb/>Par H. E. </orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS de Bourbon, prince de Condé, Par H. E.</reg>
+          </seg>
+        </head>
+        <note type="handwritten"><lb/>stienne</note>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s14">
+              <orig><lb/>Ce prince ayant porté de la guerre le faix,</orig>
+              <reg cert="high">Ce prince ayant porté de la guerre le faix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s15">
+              <orig><lb/>Se fiant aux ſermens qui ont iuré la paix,</orig>
+              <reg cert="high">Se fiant aux serments qui ont juré la paix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s16">
+              <orig><lb/>Donna treſvolontiers congé à toutes armes,</orig>
+              <reg cert="low">Donna très volontiers congé à toutes armes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s17">
+              <orig><lb/>Ne voulãt plus penſer aux aſſaux &amp; alarmes:</orig>
+              <reg resp="#relecture-claude">Ne voulant plus penser aux assauts et alarmes:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s18">
+              <orig><lb/>Mais ceſte fauſſe paix la guerre a rapporté,</orig>
+              <reg cert="high">Mais cette fausse paix la guerre a rapporté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s19">
+              <orig><lb/>Guerre (helas) qui nous a ce bõ prince emporté.</orig>
+              <reg cert="high">Guerre (hélas) qui nous a ce bon prince emporté.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s20">
+              <orig><lb/>Qu'enfantera ta guerre, ô malheureuſe terre,</orig>
+              <reg cert="high">Qu'enfantera ta guerre, ô malheureuse terre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s21">
+              <orig><lb/>Puiſque meſme ta paix a enfanté la guerre?</orig>
+              <reg cert="high">Puisque même ta paix a enfanté la guerre?</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s22">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s23">
+              <orig><lb/>Ainſi que Dieu permet vne meſchãte mere,</orig>
+              <reg cert="high">Ainsi que Dieu permet une méchante mère,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s24">
+              <orig><lb/>Qui du ſang &amp; du cueur maternel degenere,</orig>
+              <reg cert="low">Qui du sang et du cœur maternel dégénère,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Aa.ij.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$9/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="4"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s25">
+              <orig><lb/>Mourir auec l'enfãt qu'en ſon vẽtre inhumain</orig>
+              <reg resp="#relecture-claude">Mourir avec l'enfant qu'en son ventre inhumain</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s26">
+              <orig><lb/>Plus que cruellemẽt ell' occit de ſa main, (re,</orig>
+              <reg resp="#relecture-claude">Plus que cruellement elle occit de sa main,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s27">
+              <orig><lb/>Et reſter pour cercueil au meurdri la meurdrie¬</orig>
+              <reg resp="#relecture-claude">Et rester pour cercueil au meurtri la meurtrière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s28">
+              <orig><lb/>Cercueil, maiſõ à luy &amp; premiere &amp; derniere:</orig>
+              <reg cert="high">Cercueil, maison à lui et première et dernière:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s29">
+              <orig><lb/>Pareillement ô France, ayant le ſens perdu,</orig>
+              <reg cert="high">Pareillement ô France, ayant le sens perdu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s30">
+              <orig><lb/>De ton fis en ton ventre as le ſang eſpandu,</orig>
+              <reg resp="#relecture-claude">De ton fils en ton ventre as le sang épandu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s31">
+              <orig><lb/>Et enſemble le tien: par vangence diuine,</orig>
+              <reg resp="#relecture-claude">Et ensemble le tien: par vengeance divine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s32">
+              <orig><lb/>Qui deſia de long temps te monſtroit ta ruine.</orig>
+              <reg cert="high">Qui déjà de longtemps te montrait ta ruine.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s33">
+              <orig><lb/>Il a donc, quant à luy, ton vẽtre pour cercueil,</orig>
+              <reg cert="high">Il a donc, quant à lui, ton ventre pour cercueil,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s34">
+              <orig><lb/>Cercueil enuironné de larmes &amp; de dueil:</orig>
+              <reg cert="high">Cercueil environné de larmes et de deuil:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s35">
+              <orig><lb/>Mais le tien où eſt il? par ta rage &amp; outrance</orig>
+              <reg resp="#relecture-claude">Mais le tien où est il? par ta rage et outrance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s36">
+              <orig><lb/>Poure France tu es enſeuelie en France.</orig>
+              <reg resp="#relecture-claude">Pauvre France tu es ensevelie en France.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s37">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s38">
+              <orig><lb/>Bourbon auoit deſia vne corne abbatu</orig>
+              <reg cert="high">Bourbon avait déjà une corne abattu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s39">
+              <orig><lb/>A ce gros animal dont Chriſt eſt combatu:</orig>
+              <reg cert="high">À ce gros animal dont Christ est combattu:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s40">
+              <orig><lb/>L'autre Bourbon luy a l'autre corne arraché,</orig>
+              <reg cert="high">L'autre Bourbon lui a l'autre corne arraché,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s41">
+              <orig><lb/>Combienqu'à meſme but tous deux n'ayent<lb/>taſché.</orig>
+              <reg resp="#relecture-claude">Combien qu'à même but tous deux n'aient tâché.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s42">
+              <orig><lb/>Mais ils ſont mors tous deux auant qu'à ceſte<lb/>beſte</orig>
+              <reg resp="#relecture-claude">Mais ils sont morts tous deux avant qu'à cette bête</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s43">
+              <orig><lb/>Ils ayent peu couper &amp; abbatre la teste.</orig>
+              <reg cert="low">Ils aient pu couper et abattre la tête.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s44">
+              <orig><lb/>Dõt eſt venu cela? Dieu veut que de ſa main</orig>
+              <reg cert="high">Dont est venu cela? Dieu veut que de sa main</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$10/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="5"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s45">
+              <orig><lb/>Elle recoiue vn coup, vn coup autre qu'hu¬<lb/>main.</orig>
+              <reg cert="low">Elle reçoive un coup, un coup autre qu'humain.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s46">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s47">
+              <orig><lb/>France, tuant ton fis le prince de Condé,</orig>
+              <reg resp="#relecture-claude">France, tuant ton fils le prince de Condé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s48">
+              <orig><lb/>Auquel a la vertu pluſqu'en autre abondé,</orig>
+              <reg cert="high">Auquel a la vertu plus qu'en autre abondé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s49">
+              <orig><lb/>Tu commets vn forfaict qui t'eſt moins pardõ¬<lb/>nable,</orig>
+              <reg cert="high">Tu commets un forfait qui t'est moins pardonnable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s50">
+              <orig><lb/>Que n'eſtoit ce que fit Medee miſerable.</orig>
+              <reg cert="low">Que n'était ce que fit Médée misérable.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s51">
+              <orig><lb/>Sa ialouſie oſta à ſes enfans la vie,</orig>
+              <reg cert="high">Sa jalousie ôta à ses enfants la vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s52">
+              <orig><lb/>Tu as meurdri le tien faute de ialouſie.</orig>
+              <reg resp="#relecture-claude">Tu as meurtri le tien faute de jalousie.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s53">
+            <orig><lb/>AVTRE, Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s54">
+              <orig><lb/>Ce prince genereux auoit long tẽps faict teſte</orig>
+              <reg cert="low">Ce prince généreux avait longtemps fait tête</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s55">
+              <orig><lb/>Aux efforts de la grande &amp; catholique beſte,</orig>
+              <reg cert="high">Aux efforts de la grande et catholique bête,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s56">
+              <orig><lb/>Et aux deux qui auoyent le deſſein deſloyal</orig>
+              <reg cert="high">Et aux deux qui avaient le dessein déloyal</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s57">
+              <orig><lb/>D'arracher la couronne à tout le ſang royal:</orig>
+              <reg cert="high">D'arracher la couronne à tout le sang royal:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s58">
+              <orig><lb/>Mais aux laqs d'vne paix fourree õ le fit met¬<lb/>tre:</orig>
+              <reg cert="low">Mais aux lacs d'une paix fourrée on le fit mettre:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s59">
+              <orig><lb/>(remettre:</orig>
+              <reg cert="low">(remettre:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s60">
+              <orig><lb/>Leſquels ayant rompus, aux champs ſe vint</orig>
+              <reg resp="#relecture-claude">Lesquels ayant rompus, aux champs se vint remettre:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s61">
+              <orig><lb/>Diſant, L'ame du corps pluſtoſt me partira,</orig>
+              <reg cert="high">Disant, L'âme du corps plutôt me partira,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s62">
+              <orig><lb/>Qu'vne troiſieme paix ainſi me trahira.</orig>
+              <reg cert="low">Qu'une troisième paix ainsi me trahira.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s63">
+              <orig><lb/>Et depuis n'a quitté iuſqu'à la mort les armes,</orig>
+              <reg cert="high">Et depuis n'a quitté jusqu'à la mort les armes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s64">
+              <orig><lb/>S'eſtant touſiours trouué des premiers aux<lb/>alarmes.</orig>
+              <reg cert="high">S'étant toujours trouvé des premiers aux alarmes.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Aa.iij.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$11/canvas"/>
+        <milestone unit="page" n="6"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s65">
+              <orig><lb/>Mais en mourant il n'a goutte de ſang ietté,</orig>
+              <reg cert="high">Mais en mourant il n'a goutte de sang jeté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s66">
+              <orig><lb/>Qui n'ait à tous les ſiens le courage augmenté</orig>
+              <reg cert="high">Qui n'ait à tous les siens le courage augmenté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s67">
+              <orig><lb/>D'enſuyure à leur pouuoir ſa ſaincte hardieſſe,</orig>
+              <reg resp="#relecture-claude">D'ensuivre à leur pouvoir sa sainte hardiesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s68">
+              <orig><lb/>Preferant mille mors à vne paix traiſtreſſe.</orig>
+              <reg resp="#relecture-claude">Préférant mille morts à une paix traîtresse.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s69">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s70">
+              <orig><lb/>Comm' vn homme au combat de courroux<lb/>tranſporté,</orig>
+              <reg resp="#relecture-claude">Comme un homme au combat de courroux transporté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s71">
+              <orig><lb/>Qui luy a tout l'eſprit &amp; le ſens emporté,</orig>
+              <reg cert="high">Qui lui a tout l'esprit et le sens emporté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s72">
+              <orig><lb/>Recoit des coups mortels qu'il ne ſent point ſur<lb/>l'heure,</orig>
+              <reg resp="#relecture-claude">Reçoit des coups mortels qu'il ne sent point sur l'heure,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s73">
+              <orig><lb/>Mais ſeulement vn peu auparauant qu'il<lb/>meure:</orig>
+              <reg cert="high">Mais seulement un peu auparavant qu'il meure:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s74">
+              <orig><lb/>Ainſi Frãce inſenſee ayãt meurdri ſon fis, (lis,</orig>
+              <reg resp="#relecture-claude">Ainsi France insensée ayant meurtri son fils,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s75">
+              <orig><lb/>Le ſouſtien de ſon ſceptre &amp; des trois fleurs de</orig>
+              <reg resp="#relecture-claude">Le soutien de son sceptre et des trois fleurs de lis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s76">
+              <orig><lb/>Ne peut ſentir encor (helas) la playe ſienne,</orig>
+              <reg cert="high">Ne peut sentir encor (hélas) la plaie sienne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s77">
+              <orig><lb/>Et ne la ſentira que la mort ne luy vienne.</orig>
+              <reg cert="high">Et ne la sentira que la mort ne lui vienne.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s78">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s79">
+              <orig><lb/>Frãce tu ne ſcais plus que c'eſt que de la paix,</orig>
+              <reg resp="#relecture-claude">France tu ne sais plus que c'est que de la paix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s80">
+              <orig><lb/>Et plus ni bonne paix ni bonne guerre fais.</orig>
+              <reg cert="high">Et plus ni bonne paix ni bonne guerre fais.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s81">
+              <orig><lb/>Au milieu de la paix que tu auois iuree,</orig>
+              <reg cert="low">Au milieu de la paix que tu avais jurée,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$12/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="7"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s82">
+              <orig><lb/>Tu t'es incontinent aux armes retiree.</orig>
+              <reg resp="#relecture-claude">Tu t'es incontinent aux armes retirée.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s83">
+              <orig><lb/>Et puis en ceſte guerre, eſtant ſemblable à toy,</orig>
+              <reg cert="high">Et puis en cette guerre, étant semblable à toi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s84">
+              <orig><lb/>Ce bon prince as tué, en luy fauſſant la foy.</orig>
+              <reg cert="high">Ce bon prince as tué, en lui faussant la foi.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s85">
+              <orig><lb/>Qu'as tu donc merité? d'abyſmer ſous la terre,</orig>
+              <reg resp="#relecture-claude">Qu'as tu donc mérité? d'abîmer sous la terre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s86">
+              <orig><lb/>Où plꝰ n'auras beſoin ni de paix ni de guerre.</orig>
+              <reg resp="#relecture-claude">Où plus n'auras besoin ni de paix ni de guerre.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s87">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s88">
+              <orig><lb/>Comme tenant deſia ſous tes pates la proye,</orig>
+              <reg resp="#relecture-claude">Comme tenant déjà sous tes pattes la proie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s89">
+              <orig><lb/>France tu allumas par tout les feus de ioye,</orig>
+              <reg resp="#relecture-claude">France tu allumas partout les feux de joie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s90">
+              <orig><lb/>Quãd Louys de Bourbon par toy fut maſſacré,</orig>
+              <reg cert="high">Quand Louis de Bourbon par toi fut massacré,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s91">
+              <orig><lb/>Lequel t'auoit ſes biens &amp; ſon ſang conſacré.</orig>
+              <reg cert="high">Lequel t'avait ses biens et son sang consacré.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s92">
+              <orig><lb/>On te reproche donc que deuant la victoire</orig>
+              <reg cert="high">On te reproche donc que devant la victoire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s93">
+              <orig><lb/>Tu as voulu auoir de triompher la gloire.</orig>
+              <reg cert="high">Tu as voulu avoir de triompher la gloire.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s94">
+              <orig><lb/>Mais moy ie di qu'encor pour le preſẽt tu peus</orig>
+              <reg resp="#relecture-claude">Mais moi je dis qu'encor pour le présent tu peux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s95">
+              <orig><lb/>En ſigne de triomphe allumer force feus,</orig>
+              <reg resp="#relecture-claude">En signe de triomphe allumer force feux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s96">
+              <orig><lb/>Et qu'à bon droit te peus nommer victorieuſe:</orig>
+              <reg cert="low">Et qu'à bon droit te peux nommer victorieuse:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s97">
+              <orig><lb/>Mais de toymeſme as eu victoire, ô malheu¬<lb/>reuſe.</orig>
+              <reg resp="#relecture-claude">Mais de toi-même as eu victoire, ô malheureuse.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s98">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s99">
+              <orig><lb/>Frãce n'a point vaincu ce prince genereux,</orig>
+              <reg resp="#relecture-claude">France n'a point vaincu ce prince généreux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s100">
+              <orig><lb/>Le prince de Condé, prince cheualureux.</orig>
+              <reg cert="high">Le prince de Condé, prince chevalureux.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Aa.iiij.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$13/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="8"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s101">
+              <orig><lb/>Car deſia de long temps la vraye France eſt<lb/>morte,</orig>
+              <reg cert="high">Car déjà de longtemps la vraie France est morte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s102">
+              <orig><lb/>Et celle de preſent ce nom emprunté porte.</orig>
+              <reg cert="high">Et celle de présent ce nom emprunté porte.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s103">
+              <orig><lb/>Il n'a point donc eſté par la France vaincu,</orig>
+              <reg cert="high">Il n'a point donc été par la France vaincu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s104">
+              <orig><lb/>Puiſqu'à la France il a fort lõg tẽps ſurueſcu.</orig>
+              <reg resp="#relecture-claude">Puisqu'à la France il a fort longtemps survécu.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s105">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s106">
+              <orig><lb/>Cõme le mois de Mars, portant ſaiſon nou¬</orig>
+              <reg resp="#relecture-claude">Comme le mois de Mars, portant saison nouvelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s107">
+              <orig><lb/>Apres le triſte hyuer la terre renouuelle, (uelle,</orig>
+              <reg resp="#relecture-claude">Après le triste hiver la terre renouvelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s108">
+              <orig><lb/>Le prince de Condé ainſi au meſme mois</orig>
+              <reg cert="high">Le prince de Condé ainsi au même mois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s109">
+              <orig><lb/>La guerre auoit changee en paix deſia deux<lb/>fois.</orig>
+              <reg cert="low">La guerre avait changée en paix déjà deux fois.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s110">
+              <orig><lb/>Mais la grand' Maieſté du grand Roy offenſee</orig>
+              <reg resp="#relecture-claude">Mais la grand' Majesté du grand Roi offensée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s111">
+              <orig><lb/>D'auoir veu ia deux fois la foy de paix fauſſee,</orig>
+              <reg cert="low">D'avoir vu jà deux fois la foi de paix faussée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s112">
+              <orig><lb/>Au lieu que de ce prince on eſperoit beaucoup,</orig>
+              <reg cert="high">Au lieu que de ce prince on espérait beaucoup,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s113">
+              <orig><lb/>Qu'il feroit voir la paix en Mars encor vn<lb/>coup,</orig>
+              <reg cert="high">Qu'il ferait voir la paix en Mars encor un coup,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s114">
+              <orig><lb/>Non ſeulement la paix a retiré de France,</orig>
+              <reg cert="high">Non seulement la paix a retiré de France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s115">
+              <orig><lb/>Mais celuy qui donnoit de la paix l'eſperance.</orig>
+              <reg cert="high">Mais celui qui donnait de la paix l'espérance.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s116">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s117">
+              <orig><lb/>Celuy ſur qui la mort n'auoit eſté maiſtreſſe,</orig>
+              <reg cert="high">Celui sur qui la mort n'avait été maîtresse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s118">
+              <orig><lb/>Lors qu'en guerre il monſtroit ſa vaillance &amp;<lb/>proueſſe,</orig>
+              <reg resp="#relecture-claude">Lorsqu'en guerre il montrait sa vaillance et prouesse,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$14/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="9"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s119">
+              <orig><lb/>Et qui en maints dangers euidens &amp; certains</orig>
+              <reg cert="high">Et qui en maints dangers évidents et certains</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s120">
+              <orig><lb/>Auoit peu eſchapper des ennemis les mains,</orig>
+              <reg resp="#relecture-claude">Avait pu échapper des ennemis les mains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s121">
+              <orig><lb/>Maintenant eſt meurdri par les mains de ſa</orig>
+              <reg resp="#relecture-claude">Maintenant est meurtri par les mains de sa</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s122">
+              <orig><lb/>France,</orig>
+              <reg cert="high">France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s123">
+              <orig><lb/>En partant du combat, &amp; ayant aſſeurance.</orig>
+              <reg cert="high">En partant du combat, et ayant assurance.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s124">
+              <orig><lb/>Voila comment tout eſt renuerſé ſur la terre:</orig>
+              <reg resp="#relecture-claude">Voilà comment tout est renversé sur la terre:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s125">
+              <orig><lb/>Seureté eſt danger, &amp; la paix eſt la guerre.</orig>
+              <reg resp="#relecture-claude">Sûreté est danger, et la paix est la guerre.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s126">
+            <orig><lb/>DIZAIN AVX ENFANS<lb/>dudict ſieur prince de Condé,<lb/>Par le meſme.</orig>
+            <reg resp="#relecture-claude">DIZAIN AUX ENFANTS dudit sieur prince de Condé, Par le même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s127">
+              <orig><lb/>Enfans, enfans, ißus d'vne ſi bonne race,</orig>
+              <reg resp="#relecture-claude">Enfants, enfants, issus d'une si bonne race,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s128">
+              <orig><lb/>Et qui de ſes vertus voulez ſuyure la trace,</orig>
+              <reg cert="high">Et qui de ses vertus voulez suivre la trace,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s129">
+              <orig><lb/>Il ne vous faut aller iuſques à vos maieurs</orig>
+              <reg resp="#relecture-claude">Il ne vous faut aller jusques à vos majeurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s130">
+              <orig><lb/>Pour congnoiſtre leurs faicts, &amp; leurs dicts, &amp;</orig>
+              <reg resp="#relecture-claude">Pour connaître leurs faits, et leurs dits, et</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s131">
+              <orig><lb/>leurs meurs:</orig>
+              <reg resp="#relecture-claude">leurs mœurs:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s132">
+              <orig><lb/>En voſtre pere eſtoit la treſgrande ſageſſe,</orig>
+              <reg cert="low">En votre père était la très grande sagesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s133">
+              <orig><lb/>La treſgrande bonté, la treſgrande proueſſe.</orig>
+              <reg resp="#relecture-claude">La très grande bonté, la très grande prouesse.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s134">
+              <orig><lb/>Si vous auez cela, vous acquerrez außi</orig>
+              <reg resp="#relecture-claude">Si vous avez cela, vous acquerrez aussi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s135">
+              <orig><lb/>Le los qu'il s'eſt acquis quand il viuoit ici.</orig>
+              <reg resp="#relecture-claude">Le los qu'il s'est acquis quand il vivait ici.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s136">
+              <orig><lb/>Mais pour n'endurer point la mort par telle<lb/>outrance,</orig>
+              <reg cert="high">Mais pour n'endurer point la mort par telle outrance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s137">
+              <orig><lb/>Ayez de ces meſchans plus grande deffiance.</orig>
+              <reg cert="high">Ayez de ces méchants plus grande défiance.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$15/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="10"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s138">
+            <orig><lb/>EPITAPHE DE LOVYS<lb/>de Bourbon, prince de Condé,<lb/>Par A. D. C.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS de Bourbon, prince de Condé, Par A. D. C.</reg>
+          </seg>
+        </head>
+        <note type="handwritten"><lb/>handieu</note>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s139">
+              <orig><lb/>Bourbon voyant les troubles de l'Egliſe</orig>
+              <reg cert="high">Bourbon voyant les troubles de l'Église</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s140">
+              <orig><lb/>Renouuelez par les ſeditieux,</orig>
+              <reg resp="#relecture-claude">Renouvelés par les séditieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s141">
+              <orig><lb/>Pour toy, dit-il, pour toy, race des cieux,</orig>
+              <reg cert="high">Pour toi, dit-il, pour toi, race des cieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s142">
+              <orig><lb/>A ce coup ci ma vie ſera miſe.</orig>
+              <reg cert="high">À ce coup ci ma vie sera mise.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s143">
+              <orig><lb/>Ainſi aduint: ſa perſonne fut priſe,</orig>
+              <reg cert="high">Ainsi advint: sa personne fut prise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s144">
+              <orig><lb/>Et l'ennemi traiſtre &amp; malicieux</orig>
+              <reg cert="high">Et l'ennemi traître et malicieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s145">
+              <orig><lb/>L'oſa tuer, &amp; d'vn bras furieux</orig>
+              <reg cert="high">L'osa tuer, et d'un bras furieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s146">
+              <orig><lb/>Rompre la foy qu'il luy auoit promiſe.</orig>
+              <reg cert="high">Rompre la foi qu'il lui avait promise.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s147">
+              <orig><lb/>Bourbon promit, Bourbon donna ſa vie:</orig>
+              <reg cert="high">Bourbon promit, Bourbon donna sa vie:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s148">
+              <orig><lb/>Mais l'ennemi qui la luy a rauie,</orig>
+              <reg cert="high">Mais l'ennemi qui la lui a ravie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s149">
+              <orig><lb/>Contre ſa foy vſa de cruauté.</orig>
+              <reg cert="high">Contre sa foi usa de cruauté.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s150">
+              <orig><lb/>En ce faict donc, paſſant, ie te demande,</orig>
+              <reg cert="high">En ce fait donc, passant, je te demande,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s151">
+              <orig><lb/>Qui de ces deux te ſemble eſtre pluſgrande,</orig>
+              <reg resp="#relecture-claude">Qui de ces deux te semble être plus grande,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s152">
+              <orig><lb/>La loyauté, ou la deſloyauté.</orig>
+              <reg cert="high">La loyauté, ou la déloyauté.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s153">
+            <orig><lb/>AVTRE,<lb/>Par luy meſme.</orig>
+            <reg cert="high">AUTRE, Par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s154">
+              <orig><lb/>Ce grand prince François, dont la poſterité</orig>
+              <reg cert="high">Ce grand prince Français, dont la postérité</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s155">
+              <orig><lb/>Nourrira pour iamais la louange immortelle,</orig>
+              <reg cert="high">Nourrira pour jamais la louange immortelle,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$16/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="11"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s156">
+              <orig><lb/>Eſt mort en pourſuyuant vne iuſte querelle,</orig>
+              <reg cert="high">Est mort en poursuivant une juste querelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s157">
+              <orig><lb/>Et ſemble eſtre au milieu de ſa courſe arreſté:</orig>
+              <reg cert="high">Et semble être au milieu de sa course arrêté:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s158">
+              <orig><lb/>Mais puis que ſon deſſein a ſeulement eſté</orig>
+              <reg cert="low">Mais puisque son dessein a seulement été</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s159">
+              <orig><lb/>De voir fleurir de Dieu la parolle eternelle,</orig>
+              <reg cert="high">De voir fleurir de Dieu la parole éternelle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s160">
+              <orig><lb/>Et de voir les trauaux de la trouppe fidele</orig>
+              <reg cert="high">Et de voir les travaux de la troupe fidèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s161">
+              <orig><lb/>Eſtre changeZ en paix &amp; en tranquillité:</orig>
+              <reg resp="#relecture-claude">Être changés en paix et en tranquillité:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s162">
+              <orig><lb/>Il n'eſt donc pas fruſtré de ſon intention:</orig>
+              <reg cert="low">Il n'est donc pas frustré de son intention:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s163">
+              <orig><lb/>Car eſtant deliuré de toute affliction,</orig>
+              <reg cert="high">Car étant délivré de toute affliction,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s164">
+              <orig><lb/>Il voit la paix des bons, il voit de Dieu la gloi¬</orig>
+              <reg resp="#relecture-claude">Il voit la paix des bons, il voit de Dieu la gloire.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s165">
+              <orig><lb/>Ce qu'il a deſiré, maintenant il recoit, (re.</orig>
+              <reg resp="#relecture-claude">Ce qu'il a désiré, maintenant il reçoit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s166">
+              <orig><lb/>Et iouit par ſa mort du fruict de ſa victoire,</orig>
+              <reg cert="high">Et jouit par sa mort du fruit de sa victoire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s167">
+              <orig><lb/>Ayãt trouué au ciel ce qu'en terre il cherchoit.</orig>
+              <reg cert="high">Ayant trouvé au ciel ce qu'en terre il cherchait.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s168">
+            <orig><lb/>AVTRE,<lb/>Par luy meſme.</orig>
+            <reg cert="high">AUTRE, Par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s169">
+              <orig><lb/>Ceße de te vanter ô parricide eſpee,</orig>
+              <reg resp="#relecture-claude">Cesse de te vanter ô parricide épée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s170">
+              <orig><lb/>Meurdriere de celuy qui, pere des Francois,</orig>
+              <reg resp="#relecture-claude">Meurtrière de celui qui, père des Français,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s171">
+              <orig><lb/>A pour leur liberté combatu tant de fois</orig>
+              <reg resp="#relecture-claude">A pour leur liberté combattu tant de fois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s172">
+              <orig><lb/>Cõtre ceux qui l'auoyẽt en leur cueur vſurpee.</orig>
+              <reg cert="low">Contre ceux qui l'avaient en leur cœur usurpée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s173">
+              <orig><lb/>Ton coup tombe ſur toy, ta ruſe t'a trompee:</orig>
+              <reg cert="high">Ton coup tombe sur toi, ta ruse t'a trompée:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s174">
+              <orig><lb/>Car en tuant celuy que priſonnier auois,</orig>
+              <reg resp="#relecture-claude">Car en tuant celui que prisonnier avais,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s175">
+              <orig><lb/>Mort il combat encor: &amp; à ſa ſeule voix,</orig>
+              <reg cert="high">Mort il combat encor: et à sa seule voix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s176">
+              <orig><lb/>Toy qui l'oſas frapper, es maintenant frappee.</orig>
+              <reg resp="#relecture-claude">Toi qui l'osas frapper, es maintenant frappée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$17/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="12"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s177">
+              <orig><lb/>Luy qui vn peu de temps priſonnier a eſté,</orig>
+              <reg cert="high">Lui qui un peu de temps prisonnier a été,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s178">
+              <orig><lb/>Iouit d'vne eternelle &amp; vraye liberté,</orig>
+              <reg cert="high">Jouit d'une éternelle et vraie liberté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s179">
+              <orig><lb/>Recueilli au repos où Dieu les ſiens aſſemble:</orig>
+              <reg cert="high">Recueilli au repos où Dieu les siens assemble:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s180">
+              <orig><lb/>Sõ cueur n'eſt plus ſerré d'angoiſſe &amp; de ſouci,</orig>
+              <reg cert="low">Son cœur n'est plus serré d'angoisse et de souci,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s181">
+              <orig><lb/>L'eſprit n'eſt plus captif dans le corps: et ainſi,</orig>
+              <reg cert="high">L'esprit n'est plus captif dans le corps: et ainsi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s182">
+              <orig><lb/>Vne mort l'a tiré de trois priſons enſemble.</orig>
+              <reg cert="high">Une mort l'a tiré de trois prisons ensemble.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s183">
+            <orig><lb/>AVTRE,<lb/>Par luymeſme.</orig>
+            <reg cert="high">AUTRE, Par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s184">
+              <orig><lb/>I'ouy le bruit ailé decoupant ſa carriere,</orig>
+              <reg resp="#relecture-claude">J'ouïs le bruit ailé découpant sa carrière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s185">
+              <orig><lb/>Et animant le creux d'vn clairon argentin,</orig>
+              <reg cert="high">Et animant le creux d'un clairon argentin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s186">
+              <orig><lb/>Pour annoncer à tous que le Francois mutin</orig>
+              <reg resp="#relecture-claude">Pour annoncer à tous que le Français mutin</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s187">
+              <orig><lb/>Auoit tué Bourbon, des Francois la lumiere.</orig>
+              <reg resp="#relecture-claude">Avait tué Bourbon, des Français la lumière.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s188">
+              <orig><lb/>Soudain ſoudain ie vey ceſte troupe guer¬<lb/>riere,</orig>
+              <reg resp="#relecture-claude">Soudain soudain je vis cette troupe guerrière,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s189">
+              <orig><lb/>Qui va perdre ſa ſoif dedãs les eaux du Rhin,</orig>
+              <reg cert="high">Qui va perdre sa soif dedans les eaux du Rhin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s190">
+              <orig><lb/>D'vn courage effrayant ſe ietter en chemin,</orig>
+              <reg cert="high">D'un courage effrayant se jeter en chemin,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s191">
+              <orig><lb/>Hauſſant ſon bras vãgeur ſur la France meur¬<lb/>driere.</orig>
+              <reg resp="#relecture-claude">Haussant son bras vengeur sur la France meurtrière.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s192">
+              <orig><lb/>Ha France qu'as tu faict! faut-il donc que</orig>
+              <reg cert="high">Ha France qu'as tu fait! faut-il donc que</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s193">
+              <orig><lb/>tu ſois</orig>
+              <reg cert="high">tu sois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s194">
+              <orig><lb/>Deuenue eſtrãgere &amp; barbare aux Francois?</orig>
+              <reg resp="#relecture-claude">Devenue étrangère et barbare aux Français?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s195">
+              <orig><lb/>Qui ne ſ'eſtonnera de choſe tant eſtrange?</orig>
+              <reg cert="high">Qui ne s'étonnera de chose tant étrange?</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$18/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="13"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s196">
+              <orig><lb/>France chaſſe les ſiens, l'eſtranger les luy rend:</orig>
+              <reg cert="high">France chasse les siens, l'étranger les lui rend:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s197">
+              <orig><lb/>France enuahit les ſiens, l'eſtrãger les defend:</orig>
+              <reg cert="high">France envahit les siens, l'étranger les défend:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s198">
+              <orig><lb/>France tue les ſiens, &amp; l'eſtranger les vange.</orig>
+              <reg cert="high">France tue les siens, et l'étranger les venge.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s199">
+            <orig><lb/>EPITAPHE DE LOVYS<lb/>de Bourbon, prince de Condé,<lb/>Par C. C.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS de Bourbon, prince de Condé, Par C. C.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s200">
+              <orig><lb/>Lors que Laocoon d'vn bras robuſte &amp; fort</orig>
+              <reg cert="high">Lorsque Laocoon d'un bras robuste et fort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s201">
+              <orig><lb/>Fit reſonner le creux du grand cheual de bois,</orig>
+              <reg cert="high">Fit résonner le creux du grand cheval de bois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s202">
+              <orig><lb/>Qui cachoit en ſes flancs tant de ſoldats Gre¬<lb/>geois,</orig>
+              <reg cert="high">Qui cachait en ses flancs tant de soldats Grégeois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s203">
+              <orig><lb/>La cendre d'Ilion, &amp; des Troyens la mort:</orig>
+              <reg cert="high">La cendre d'Ilion, et des Troyens la mort:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s204">
+              <orig><lb/>Deux grands ſerpents venus du mariti¬<lb/>me bord,</orig>
+              <reg cert="high">Deux grands serpents venus du maritime bord,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s205">
+              <orig><lb/>Saiſirent ſes enfans: luy à leur triſte voix</orig>
+              <reg cert="high">Saisirent ses enfants: lui à leur triste voix</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s206">
+              <orig><lb/>Courut pour les ſauuer: mais tant et tãt de fois</orig>
+              <reg cert="high">Courut pour les sauver: mais tant et tant de fois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s207">
+              <orig><lb/>L'enlacent ces ſerpents, qu'il meurt par leur<lb/>effort.</orig>
+              <reg cert="high">L'enlacent ces serpents, qu'il meurt par leur effort.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s208">
+              <orig><lb/>Ainſi (ô prince heureux) lors que par ta<lb/>vaillance</orig>
+              <reg cert="high">Ainsi (ô prince heureux) lorsque par ta vaillance</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s209">
+              <orig><lb/>Tu voulois empeſcher qu'on ne rauiſt la Frãce:</orig>
+              <reg resp="#relecture-claude">Tu voulais empêcher qu'on ne ravît la France:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s210">
+              <orig><lb/>Vn grand aſpic Lorrain &amp; l'hydre Italienne,</orig>
+              <reg cert="high">Un grand aspic Lorrain et l'hydre Italienne,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$19/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="14"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s211">
+              <orig><lb/>Enlacerent les tiens: les voulant ſecourir,</orig>
+              <reg cert="high">Enlacèrent les tiens: les voulant secourir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s212">
+              <orig><lb/>Ces ſerpẽts tortillards en fin t'ont faict mourir:</orig>
+              <reg resp="#relecture-claude">Ces serpents tortillards enfin t'ont fait mourir:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s213">
+              <orig><lb/>Mais de France la mort viendra de la mort<lb/>tienne.</orig>
+              <reg cert="high">Mais de France la mort viendra de la mort tienne.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s214">
+            <orig><lb/>EPITAPHE DE LOVYS<lb/>de Bourbon, prince de Condé,<lb/>Par I. G.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS de Bourbon, prince de Condé, Par I. G.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s215">
+              <orig><lb/>Pour la foy, pour la France, &amp; pour la li¬<lb/>berté,</orig>
+              <reg cert="high">Pour la foi, pour la France, et pour la liberté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s216">
+              <orig><lb/>Louys plein de vertu, de cueur, &amp; de proueſſe</orig>
+              <reg resp="#relecture-claude">Louis plein de vertu, de cœur, et de prouesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s217">
+              <orig><lb/>Trois fois fit aſſembler la Francoiſe ieuneſſe,</orig>
+              <reg cert="low">Trois fois fit assembler la Française jeunesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s218">
+              <orig><lb/>Et trois fois combatit contre l'impieté.</orig>
+              <reg cert="low">Et trois fois combattit contre l'impiété.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s219">
+              <orig><lb/>La vertu defendit l'antique Verité,</orig>
+              <reg cert="high">La vertu défendit l'antique Vérité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s220">
+              <orig><lb/>Le cueur franc ſ'oppoſa à l'audace traiſtreſſe</orig>
+              <reg cert="high">Le cœur franc s'opposa à l'audace traîtresse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s221">
+              <orig><lb/>De ceux qui abuſoyent la royale ieuneſſe,</orig>
+              <reg cert="high">De ceux qui abusaient la royale jeunesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s222">
+              <orig><lb/>La proueſſe vainquit leur foible laſcheté.</orig>
+              <reg cert="high">La prouesse vainquit leur faible lâcheté.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s223">
+              <orig><lb/>Puis voyant que la foy demouroit violee,</orig>
+              <reg resp="#relecture-claude">Puis voyant que la foi demeurait violée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s224">
+              <orig><lb/>Voyant de tous coſtez la France deſolee,</orig>
+              <reg cert="high">Voyant de tous côtés la France désolée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s225">
+              <orig><lb/>Voyant la ſeruitude &amp; l'infidelité,</orig>
+              <reg cert="high">Voyant la servitude et l'infidélité,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s226">
+              <orig><lb/>Vertueux, courageux, armé de vaillantiſe,</orig>
+              <reg cert="high">Vertueux, courageux, armé de vaillantise,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$20/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="15"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s227">
+              <orig><lb/>Ce grãd prince mourut pour la foy de l'Egliſe,</orig>
+              <reg cert="high">Ce grand prince mourut pour la foi de l'Église,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s228">
+              <orig><lb/>Pour la France outragee, &amp; pour ſa liberté.</orig>
+              <reg resp="#relecture-claude">Pour la France outragée, et pour sa liberté.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s229">
+            <orig><lb/>AVTRE, Par luymeſme, à l'imi¬<lb/>tation de celuy de G. P.</orig>
+            <reg resp="#relecture-claude">AUTRE, Par lui-même, à l'imitation de celui de G. P.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s230">
+              <orig><lb/>Deux fois en Mars, maugré Mars, fut ren¬</orig>
+              <reg resp="#relecture-claude">Deux fois en Mars, malgré Mars, fut rendue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s231">
+              <orig><lb/>La liberté à la paix attendue: (due</orig>
+              <reg resp="#relecture-claude">La liberté à la paix attendue:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s232">
+              <orig><lb/>Mais Mars, craignant qu'encor vne autre<lb/>fois</orig>
+              <reg cert="high">Mais Mars, craignant qu'encor une autre fois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s233">
+              <orig><lb/>On ne vouluſt le ſemblable luy faire,</orig>
+              <reg cert="high">On ne voulût le semblable lui faire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s234">
+              <orig><lb/>Fait maſſacrer en vn iour de ſon mois</orig>
+              <reg cert="high">Fait massacrer en un jour de son mois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s235">
+              <orig><lb/>Le defenſeur de la paix ſa contraire.</orig>
+              <reg cert="high">Le défenseur de la paix sa contraire.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s236">
+            <orig><lb/>AVTRE,<lb/>tiré du Latin par luymeſme.</orig>
+            <reg resp="#relecture-claude">AUTRE, tiré du Latin par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s237">
+              <orig><lb/>De quelle part du mõde ont tiré leurs naiſ¬<lb/>ſances</orig>
+              <reg cert="high">De quelle part du monde ont tiré leurs naissances</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s238">
+              <orig><lb/>Ces guerrieres moiſſons? &amp; quel arc deſcoché</orig>
+              <reg cert="high">Ces guerrières moissons? et quel arc décoché</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s239">
+              <orig><lb/>A ſemé tant de traits ſur ce tombeau caché?</orig>
+              <reg cert="low">A semé tant de traits sur ce tombeau caché?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s240">
+              <orig><lb/>Dont viennent ces boucliers, ces aſſaux, ces</orig>
+              <reg resp="#relecture-claude">Dont viennent ces boucliers, ces assauts, ces</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s241">
+              <orig><lb/>defenſes?</orig>
+              <reg cert="high">défenses?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s242">
+              <orig><lb/>Ceſte guerre ciuile, &amp; ces foreſts de lances,</orig>
+              <reg cert="high">Cette guerre civile, et ces forêts de lances,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s243">
+              <orig><lb/>Et ces grands coutelats? quel tonnerre laché.</orig>
+              <reg resp="#relecture-claude">Et ces grands coutelas? quel tonnerre lâché.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s244">
+              <orig><lb/>A rempli de rumeur ce peuple deſbauché?</orig>
+              <reg cert="high">A rempli de rumeur ce peuple débauché?</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$21/canvas"/>
+        <milestone unit="page" n="16"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s245">
+              <orig><lb/>Que veulent ces corbeaux, qui appreſtẽt leurs</orig>
+              <reg resp="#relecture-claude">Que veulent ces corbeaux, qui apprêtent leurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s246">
+              <orig><lb/>pances?</orig>
+              <reg resp="#relecture-claude">panses?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s247">
+              <orig><lb/>Tu te trompes, paſſant, ſi les voyant tu crois</orig>
+              <reg cert="high">Tu te trompes, passant, si les voyant tu crois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s248">
+              <orig><lb/>Qu'ici ſoit le trophee à Bellone inhumaine,</orig>
+              <reg cert="high">Qu'ici soit le trophée à Bellone inhumaine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s249">
+              <orig><lb/>Ou les monſtres ſemeZ par la race Thebaine.</orig>
+              <reg resp="#relecture-claude">Ou les monstres semés par la race Thébaine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s250">
+              <orig><lb/>Dans ce tombeau couuert eſt la paix des</orig>
+              <reg cert="high">Dans ce tombeau couvert est la paix des</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s251">
+              <orig><lb/>Francois,</orig>
+              <reg cert="low">Français,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s252">
+              <orig><lb/>Mere des affligez. Bon Dieu! eſt-ce merueille</orig>
+              <reg cert="low">Mère des affligés. Bon Dieu! est-ce merveille</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s253">
+              <orig><lb/>Que morte eſtãt la paix la guerre ſe reſueille?</orig>
+              <reg cert="high">Que morte étant la paix la guerre se réveille?</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s254">
+            <orig><lb/>AVTRE,<lb/>Par luymeſme.</orig>
+            <reg cert="high">AUTRE, Par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s255">
+              <orig><lb/>La vertu amaſſa de mains religieuſes</orig>
+              <reg cert="high">La vertu amassa de mains religieuses</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s256">
+              <orig><lb/>Les os d'vn prince empli de magnanimité,</orig>
+              <reg cert="high">Les os d'un prince empli de magnanimité,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s257">
+              <orig><lb/>Prince qui fut occis par l'infidelité</orig>
+              <reg resp="#relecture-claude">Prince qui fut occis par l'infidélité</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s258">
+              <orig><lb/>Dont vn faux preſtre armoit ſes troupes mal¬<lb/>heureuſes.</orig>
+              <reg cert="high">Dont un faux prêtre armait ses troupes malheureuses.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s259">
+              <orig><lb/>Et ores qu'elle n'euſt des pierres ſõptueuſes,</orig>
+              <reg cert="low">Et ores qu'elle n'eût des pierres somptueuses,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s260">
+              <orig><lb/>Du iaſpe, du porfire, ou du marbre emprunté,</orig>
+              <reg resp="#relecture-claude">Du jaspe, du porphyre, ou du marbre emprunté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s261">
+              <orig><lb/>Si mit-elle deſſous ce labeur indonté</orig>
+              <reg resp="#relecture-claude">Si mit-elle dessous ce labeur indompté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s262">
+              <orig><lb/>Les choſes qu'elle auoit cõme plus precieuſes.</orig>
+              <reg cert="high">Les choses qu'elle avait comme plus précieuses.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s263">
+              <orig><lb/>L'enterrãt elle dict, Afin qu'on puiſſe voir,</orig>
+              <reg cert="high">L'enterrant elle dit, Afin qu'on puisse voir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s264">
+              <orig><lb/>France, qu'orenauant tu ſeras ſans eſpoir,</orig>
+              <reg cert="low">France, qu'orénavant tu seras sans espoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s265">
+              <orig><lb/>Saches qu'auecque luy la paix est ici miſe.</orig>
+              <reg resp="#relecture-claude">Saches qu'avecque lui la paix est ici mise.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$22/canvas"/>
+        <milestone unit="page" n="17"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s266">
+              <orig><lb/>Qu'attens-tu, miſerable, en telle aduerſité?</orig>
+              <reg resp="#relecture-claude">Qu'attends-tu, misérable, en telle adversité?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s267">
+              <orig><lb/>Puiſqu'ores tu es ſerue à l'infidelité?</orig>
+              <reg resp="#relecture-claude">Puisqu'ores tu es serve à l'infidélité?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s268">
+              <orig><lb/>France, laiſſe le nom de franche &amp; de fran¬<lb/>chiſe.</orig>
+              <reg cert="high">France, laisse le nom de franche et de franchise.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s269">
+            <orig><lb/>AVTRE,<lb/>Par luymeſme.</orig>
+            <reg cert="high">AUTRE, Par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s270">
+              <orig><lb/>Louys, t'eſtant ſouuent &amp; ſauué &amp; remis</orig>
+              <reg cert="high">Louis, t'étant souvent et sauvé et remis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s271">
+              <orig><lb/>En maints &amp; maints dangers, pour la iuſte<lb/>defenſe</orig>
+              <reg cert="high">En maints et maints dangers, pour la juste défense</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s272">
+              <orig><lb/>Du ſceptre de ton Roy &amp; de la poure France,</orig>
+              <reg resp="#relecture-claude">Du sceptre de ton Roi et de la pauvre France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s273">
+              <orig><lb/>Helas tu meurs aux tiens &amp; à tes ennemis.</orig>
+              <reg cert="high">Hélas tu meurs aux tiens et à tes ennemis.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s274">
+              <orig><lb/>Ils ont egalement vn regret lamentable,</orig>
+              <reg cert="high">Ils ont également un regret lamentable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s275">
+              <orig><lb/>Comme viuant tu fus à tous deux equitable.</orig>
+              <reg cert="high">Comme vivant tu fus à tous deux équitable.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s276">
+            <orig><lb/>AVTRE,<lb/>Par luymeſme.</orig>
+            <reg cert="high">AUTRE, Par lui-même.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s277">
+              <orig><lb/>Si tu veux, France ingrate, vne tombe e¬<lb/>leuer</orig>
+              <reg cert="high">Si tu veux, France ingrate, une tombe élever</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s278">
+              <orig><lb/>A Bourbon, maſſacré contre la foy iuree,</orig>
+              <reg cert="low">À Bourbon, massacré contre la foi jurée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s279">
+              <orig><lb/>Fais la tienne: ains pluſtoſt, pauure deſeſperee,</orig>
+              <reg cert="low">Fais la tienne: ains plutôt, pauvre désespérée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s280">
+              <orig><lb/>Fais-en vne où puißiez enſemble demeurer.</orig>
+              <reg cert="high">Fais-en une où puissiez ensemble demeurer.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s281">
+              <orig><lb/>Car ceux qui ſont peris d'vne meſme ad¬<lb/>uenture,</orig>
+              <reg cert="high">Car ceux qui sont péris d'une même aventure,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Bb.i.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$23/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="18"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s282">
+              <orig><lb/>Doiuent eſtre enterrez ſous meſme ſepul¬<lb/>ture.</orig>
+              <reg resp="#relecture-claude">Doivent être enterrés sous même sépulture.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s283">
+            <orig><lb/>EPITAPHE DE LOVYS DE<lb/>Bourbon, prince de Condé,<lb/>Par N. S.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS DE Bourbon, prince de Condé, Par N. S.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s284">
+              <orig><lb/>Combienque le ſoleil par ſa grande chaleur</orig>
+              <reg resp="#relecture-claude">Combien que le soleil par sa grande chaleur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s285">
+              <orig><lb/>Conſomme le Phenix, ſi eſt ſa cendre telle</orig>
+              <reg cert="low">Consomme le Phénix, si est sa cendre telle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s286">
+              <orig><lb/>Qu'elle ne ſert pas moins qu'à la poulle ſon<lb/>aile,</orig>
+              <reg cert="high">Qu'elle ne sert pas moins qu'à la poule son aile,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s287">
+              <orig><lb/>Pour couuer ſes petis &amp; leur donner vigueur.</orig>
+              <reg resp="#relecture-claude">Pour couver ses petits et leur donner vigueur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s288">
+              <orig><lb/>Tellement que penſant par vne telle ardeur</orig>
+              <reg resp="#relecture-claude">Tellement que pensant par une telle ardeur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s289">
+              <orig><lb/>Auoir du tout eſteint ceſte race tant belle,</orig>
+              <reg cert="high">Avoir du tout éteint cette race tant belle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s290">
+              <orig><lb/>La remet en auant, &amp; produit immortelle:</orig>
+              <reg cert="high">La remet en avant, et produit immortelle:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s291">
+              <orig><lb/>L'oiſeau dõc de la mort demeure le vainqueur.</orig>
+              <reg cert="low">L'oiseau donc de la mort demeure le vainqueur.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s292">
+              <orig><lb/>Tu dis außi mutin par ton ardente rage,</orig>
+              <reg cert="high">Tu dis aussi mutin par ton ardente rage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s293">
+              <orig><lb/>Et toy cruelle mort, auoir du tout eſtainte</orig>
+              <reg cert="low">Et toi cruelle mort, avoir du tout éteinte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s294">
+              <orig><lb/>Du prince de Condé la memoire ſi ſaincte.</orig>
+              <reg cert="high">Du prince de Condé la mémoire si sainte.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s295">
+              <orig><lb/>Mais la mort de Bourbon qu'il a, d'vn grand</orig>
+              <reg cert="high">Mais la mort de Bourbon qu'il a, d'un grand</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s296">
+              <orig><lb/>courage</orig>
+              <reg cert="high">courage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s297">
+              <orig><lb/>(contree,</orig>
+              <reg resp="#relecture-claude">(contrée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s298">
+              <orig><lb/>Combatant pour ſon Chriſt, par ta main ren¬</orig>
+              <reg resp="#relecture-claude">Combattant pour son Christ, par ta main rencontrée,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$24/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="19"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s299">
+              <orig><lb/>Ceſte meſme luy fait au ciel heureuſe entree.</orig>
+              <reg cert="low">Cette même lui fait au ciel heureuse entrée.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s300">
+            <orig><lb/>AVTRE EPITAPHE,<lb/>par forme de dialogue de la Vie<lb/>&amp; de la Mort.</orig>
+            <reg resp="#relecture-claude">AUTRE ÉPITAPHE, par forme de dialogue de la Vie et de la Mort.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s301">
+              <orig><lb/>Di moy, cruelle Mort, d'où viẽt que tõ enuie</orig>
+              <reg resp="#relecture-claude">Dis moi, cruelle Mort, d'où vient que ton envie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s302">
+              <orig><lb/>Veut la gloire eſtouffer de Bourbon que tu vois</orig>
+              <reg cert="high">Veut la gloire étouffer de Bourbon que tu vois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s303">
+              <orig><lb/>La querelle ẽbraſſer de Chriſt, &amp; des Frãcois?</orig>
+              <reg cert="low">La querelle embrasser de Christ, et des Français?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s304">
+              <orig><lb/>Pourquoy par ton effort m'as tu de luy rauie?</orig>
+              <reg cert="high">Pourquoi par ton effort m'as tu de lui ravie?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s305">
+              <orig><lb/>Mais toymeſme raui m'as, ô puiſſante Vie,</orig>
+              <reg resp="#relecture-claude">Mais toi-même ravi m'as, ô puissante Vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s306">
+              <orig><lb/>Celuy duquel ſi fort triompher ie penſois:</orig>
+              <reg cert="high">Celui duquel si fort triompher je pensais:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s307">
+              <orig><lb/>Tu m'as le Prince oſté, celuy lequel i'auois</orig>
+              <reg cert="high">Tu m'as le Prince ôté, celui lequel j'avais</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s308">
+              <orig><lb/>D'enſerrer en mes laqs vne ſi grande enuie.</orig>
+              <reg cert="low">D'enserrer en mes lacs une si grande envie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s309">
+              <orig><lb/>Comment doncque ce fait que toutes deux<lb/>ayons</orig>
+              <reg resp="#relecture-claude">Comment doncque se fait que toutes deux ayons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s310">
+              <orig><lb/>L'auantage perdu que ſur luy nous auions?</orig>
+              <reg cert="high">L'avantage perdu que sur lui nous avions?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s311">
+              <orig><lb/>La Vie l'a laiſſé, &amp; la Mort la receu:</orig>
+              <reg resp="#relecture-claude">La Vie l'a laissé, et la Mort l'a reçu:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s312">
+              <orig><lb/>Mais il a parapres la meſme Mort deceu:</orig>
+              <reg resp="#relecture-claude">Mais il a par après la même Mort déçu:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s313">
+              <orig><lb/>L'eſprit, qui ne meurt point, s'eſt à Dieu retiré,</orig>
+              <reg cert="high">L'esprit, qui ne meurt point, s'est à Dieu retiré,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s314">
+              <orig><lb/>Et la mort pour vn temps a le corps attiré.</orig>
+              <reg cert="high">Et la mort pour un temps a le corps attiré.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Bb.ij.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$25/canvas"/>
+        <milestone unit="page" n="20"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s315">
+            <orig><lb/>EPITAPHE DE LOVYS<lb/>de Bourbon, prince de Condé,<lb/>par I. P. L.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS de Bourbon, prince de Condé, par I. P. L.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s316">
+              <orig><lb/>Et la France, &amp; le Roy, le ſubiet, l'eſtrãger,</orig>
+              <reg cert="low">Et la France, et le Roi, le sujet, l'étranger,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s317">
+              <orig><lb/>Doiuẽt or' ſe triſter &amp; craĩdre &amp; ſe complain¬<lb/>dre,</orig>
+              <reg resp="#relecture-claude">Doivent or' se trister et craindre et se complaindre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s318">
+              <orig><lb/>Puiſque celuy eſt mort lequel pouuoit eſtain<lb/>dre</orig>
+              <reg resp="#relecture-claude">Puisque celui est mort lequel pouvait éteindre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s319">
+              <orig><lb/>Le feu qui ne ſe peut ni moindrir ni changer.</orig>
+              <reg cert="high">Le feu qui ne se peut ni moindrir ni changer.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s320">
+              <orig><lb/>Mais puiſqu'ils ſont plongez au milieu du<lb/>danger,</orig>
+              <reg cert="high">Mais puisqu'ils sont plongés au milieu du danger,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s321">
+              <orig><lb/>Ils ont beau ſe triſter, ſe douloir &amp; ſe plaindre:</orig>
+              <reg cert="high">Ils ont beau se trister, se douloir et se plaindre:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s322">
+              <orig><lb/>Rien ne ſert de pallir, de trembler, ou de crain¬<lb/>dre,</orig>
+              <reg cert="low">Rien ne sert de pâlir, de trembler, ou de craindre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s323">
+              <orig><lb/>Puiſque le deſeſpoir s'y eſt venu ranger.</orig>
+              <reg cert="high">Puisque le désespoir s'y est venu ranger.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s324">
+              <orig><lb/>L'eſtranger, le ſubiet, &amp; le Roy, &amp; la Frãce,</orig>
+              <reg cert="high">L'étranger, le sujet, et le Roi, et la France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s325">
+              <orig><lb/>Perdent ſupport, appuy, &amp; force, &amp; deliurãce,</orig>
+              <reg cert="high">Perdent support, appui, et force, et délivrance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s326">
+              <orig><lb/>Et ſe ſentent par tout de dueil enuironner:</orig>
+              <reg cert="high">Et se sentent partout de deuil environner:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s327">
+              <orig><lb/>Car ils ont faict ainſi que l'hõme en ſa furie,</orig>
+              <reg cert="high">Car ils ont fait ainsi que l'homme en sa furie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s328">
+              <orig><lb/>Qui ia deſeſperé ſe deſrobe la vie,</orig>
+              <reg cert="high">Qui jà désespéré se dérobe la vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s329">
+              <orig><lb/>Laquelle puis apres il ne ſe peut donner.</orig>
+              <reg cert="high">Laquelle puis après il ne se peut donner.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$26/canvas"/>
+        <milestone unit="page" n="21"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s330">
+            <orig><lb/>EPITAPHE DE LOVYS<lb/>de Bourbon, prince de Condé,<lb/>par L. A.</orig>
+            <reg resp="#relecture-claude">ÉPITAPHE DE LOUIS de Bourbon, prince de Condé, par L. A.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s331">
+              <orig><lb/>Le Papiſte penſoit que ce Prince abbatu,</orig>
+              <reg cert="high">Le Papiste pensait que ce Prince abattu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s332">
+              <orig><lb/>Il verroit enfuir le Huguenot batu:</orig>
+              <reg resp="#relecture-claude">Il verrait enfuir le Huguenot battu:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s333">
+              <orig><lb/>Le Huguenot penſoit tout luy eſtre poßible,</orig>
+              <reg cert="high">Le Huguenot pensait tout lui être possible,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s334">
+              <orig><lb/>Pourueu qu'il euſt pour chef ce Prince ſi ter¬<lb/>rible.</orig>
+              <reg cert="high">Pourvu qu'il eût pour chef ce Prince si terrible.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s335">
+              <orig><lb/>Mais l'ayant le Seigneur en ſon repos receu,</orig>
+              <reg cert="high">Mais l'ayant le Seigneur en son repos reçu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s336">
+              <orig><lb/>A monſtré à chaſcun comm'il eſtoit deceu.</orig>
+              <reg cert="low">A montré à chacun comme il était déçu.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s337">
+              <orig><lb/>Le Papiſte cõgnoist ores qu'il a affaire</orig>
+              <reg cert="low">Le Papiste connaît ores qu'il a affaire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s338">
+              <orig><lb/>Non aux hommes ſans plus, mais qu'il a Dieu</orig>
+              <reg cert="high">Non aux hommes sans plus, mais qu'il a Dieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s339">
+              <orig><lb/>contraire:</orig>
+              <reg cert="high">contraire:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s340">
+              <orig><lb/>Le Huguenot cõgnoist qu'il n'eſtoit ſouſtenu</orig>
+              <reg cert="high">Le Huguenot connaît qu'il n'était soutenu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s341">
+              <orig><lb/>Des armes de la chair, mais de Dieu main¬<lb/>tenu.</orig>
+              <reg cert="high">Des armes de la chair, mais de Dieu maintenu.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s342">
+              <orig><lb/>Heureuſe mort vrayement, qui te dõne la vie,</orig>
+              <reg cert="high">Heureuse mort vraiment, qui te donne la vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s343">
+              <orig><lb/>Confond tes ennemis, &amp; les tiens fortifie.</orig>
+              <reg cert="high">Confond tes ennemis, et les tiens fortifie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Bb.iii.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$27/canvas"/>
+        <fw type="runningTitle"><lb/>EPITAPHES</fw>
+        <milestone unit="page" n="22"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s344">
+            <orig><lb/>EPITAFIO DEL SIGNO¬<lb/>re Ludouico Borbonio, Prencipe di Condé,<lb/>Compoſto da S. P. A.</orig>
+            <reg resp="#relecture-claude">EPITAFIO DEL SIGNOre Ludovico Borbonio, Prencipe di Condé, Composto da S. P. A.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s345">
+              <orig><lb/>Ve' come è ſparſo il ſangue, &amp; freddo il core</orig>
+              <reg resp="#relecture-claude">Ve' come è sparso il sangue, et freddo il core</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s346">
+              <orig><lb/>Del prencipe real, che tanto ardea,</orig>
+              <reg resp="#relecture-claude">Del prencipe real, che tanto ardea,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s347">
+              <orig><lb/>Quanto alcun mai, contra la gente rea,</orig>
+              <reg resp="#relecture-claude">Quanto alcun mai, contra la gente rea,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s348">
+              <orig><lb/>Per far à l'vn &amp; à l'altro Sire honore?</orig>
+              <reg resp="#relecture-claude">Per far à l'un et à l'altro Sire honore?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s349">
+              <orig><lb/>Nobil ramo Borbonio, che l'ardore</orig>
+              <reg cert="high">Nobil ramo Borbonio, che l'ardore</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s350">
+              <orig><lb/>Hoſtil, perc'hor ſia ſecco, pria vincea:</orig>
+              <reg resp="#relecture-claude">Hostil, perc'hor sia secco, pria vincea:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s351">
+              <orig><lb/>Verdeggia in ciel, chi ſua ſcorza mouea,</orig>
+              <reg resp="#relecture-claude">Verdeggia in ciel, chi sua scorza movea,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s352">
+              <orig><lb/>Laſciando qui radici, &amp; grato odore.</orig>
+              <reg cert="high">Lasciando qui radici, et grato odore.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s353">
+              <orig><lb/>Et voi' cui ſcalda &amp; questo, &amp; quel bel ſole,</orig>
+              <reg resp="#relecture-claude">Et voi' cui scalda et questo, et quel bel sole,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s354">
+              <orig><lb/>Compagni ſuoi, ſeguite l'alta inſegna,</orig>
+              <reg resp="#relecture-claude">Compagni suoi, seguite l'alta insegna,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s355">
+              <orig><lb/>Poco prezzando il mondo cieco &amp; empio.</orig>
+              <reg resp="#relecture-claude">Poco prezzando il mondo cieco et empio.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s356">
+              <orig><lb/>L'oßa morte vi ſian viue parole:</orig>
+              <reg resp="#relecture-claude">L'ossa morte vi sian vive parole:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s357">
+              <orig><lb/>Siaui'l cener, e inchioſtro, &amp; charta degna:</orig>
+              <reg resp="#relecture-claude">Siavi'l cener, e inchiostro, et charta degna:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s358">
+              <orig><lb/>O d'ogni alta virtude altero eßempio!</orig>
+              <reg resp="#relecture-claude">O d'ogni alta virtude altero essempio!</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s359">
+            <orig><lb/>ALTRO,<lb/>dal medeſimo.</orig>
+            <reg resp="#relecture-claude">ALTRO, dal medesimo.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s360">
+              <orig><lb/>Alma ch'a ſi alta impreſa foſti eletta,</orig>
+              <reg resp="#relecture-claude">Alma ch'a si alta impresa fosti eletta,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s361">
+              <orig><lb/>Chi ti congiunſe in terra ben moſtrasti,</orig>
+              <reg cert="high">Chi ti congiunse in terra ben mostrasti,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$28/canvas"/>
+        <fw type="runningTitle"><lb/>DE LOVYS DE BOVRBON.</fw>
+        <milestone unit="page" n="23"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s362">
+              <orig><lb/>Chi reſſe, &amp; ſciolse, &amp; doue poi n'andaſti</orig>
+              <reg resp="#relecture-claude">Chi resse, et sciolse, et dove poi n'andasti</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s363">
+              <orig><lb/>Da queſta carne gia, hor polue detta.</orig>
+              <reg resp="#relecture-claude">Da questa carne gia, hor polve detta.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s364">
+              <orig><lb/>L'oro, gli honori, &amp; tua ſpoglia diletta,</orig>
+              <reg cert="high">L'oro, gli honori, et tua spoglia diletta,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s365">
+              <orig><lb/>Per Gieſu, per lo pio choro ſprezzaſti:</orig>
+              <reg cert="low">Per Giesu, per lo pio choro sprezzasti:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s366">
+              <orig><lb/>Hor di ben' vero adorna, &amp; d'honor' casti,</orig>
+              <reg resp="#relecture-claude">Hor di ben' vero adorna, et d'honor' casti,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s367">
+              <orig><lb/>Tua prima vesta anchor piu bella aſpetta.</orig>
+              <reg cert="low">Tua prima vesta anchor piu bella aspetta.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s368">
+              <orig><lb/>Non puo far morte la tua morte oſcura:</orig>
+              <reg cert="high">Non puo far morte la tua morte oscura:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s369">
+              <orig><lb/>Ma chiara morte puo tua morte pia:</orig>
+              <reg cert="high">Ma chiara morte puo tua morte pia:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s370">
+              <orig><lb/>Non di te triumphar puo gente fella: (dura</orig>
+              <reg resp="#relecture-claude">Non di te triumphar puo gente fella:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s371">
+              <orig><lb/>Che in terra, e in cielo, in pace, e in guerra</orig>
+              <reg resp="#relecture-claude">Che in terra, e in cielo, in pace, e in guerra dura</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s372">
+              <orig><lb/>Di lor triumphi viuo &amp; morto: &amp; fia</orig>
+              <reg resp="#relecture-claude">Di lor triumphi vivo et morto: et fia</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s373">
+              <orig><lb/>Che ſu in eterno ſplendi come ſtella.</orig>
+              <reg resp="#relecture-claude">Che su in eterno splendi come stella.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s374">
+            <orig><lb/>ALTRO,<lb/>dal medeſimo.</orig>
+            <reg resp="#relecture-claude">ALTRO, dal medesimo.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s375">
+              <orig><lb/>Come cre' che fia lieto il Machabeo,</orig>
+              <reg resp="#relecture-claude">Come cre' che fia lieto il Machabeo,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s376">
+              <orig><lb/>De l'arme ſacre tutto deſioſo,</orig>
+              <reg resp="#relecture-claude">De l'arme sacre tutto desioso,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s377">
+              <orig><lb/>Et fatto al maggior'uopo Duce Hebreo,</orig>
+              <reg resp="#relecture-claude">Et fatto al maggior'uopo Duce Hebreo,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s378">
+              <orig><lb/>Seco veggendo ſpirto ſi animoſo?</orig>
+              <reg cert="low">Seco veggendo spirto si animoso?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s379">
+              <orig><lb/>Come Samſon, che contra il Philiſteo</orig>
+              <reg cert="high">Come Samson, che contra il Philisteo</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s380">
+              <orig><lb/>Al popol ſconoſcente &amp; iniurioſo,</orig>
+              <reg resp="#relecture-claude">Al popol sconoscente et iniurioso,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s381">
+              <orig><lb/>Forza &amp; valor ſacrò, quanto poteo:</orig>
+              <reg cert="low">Forza et valor sacrò, quanto poteo:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s382">
+              <orig><lb/>Pur non hebbe egual merto il valoroſo?</orig>
+              <reg resp="#relecture-claude">Pur non hebbe egual merto il valoroso?</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Bb.iiij.</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$29/canvas"/>
+        <milestone unit="page" n="24"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s383">
+              <orig><lb/>Vantati ſecol noſtro con l'andato</orig>
+              <reg resp="#relecture-claude">Vantati secol nostro con l'andato</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s384">
+              <orig><lb/>De tuoi tai cauallier. ma duro, afflitto</orig>
+              <reg resp="#relecture-claude">De tuoi tai cavallier. ma duro, afflitto</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s385">
+              <orig><lb/>Piangi pur l inconſtanza diſleale.</orig>
+              <reg resp="#relecture-claude">Piangi pur l'inconstanza disleale.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s386">
+              <orig><lb/>O fidanza gentil: O petto inuito:</orig>
+              <reg resp="#relecture-claude">O fidanza gentil: O petto invito:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s387">
+              <orig><lb/>Come potei poca terra mortale</orig>
+              <reg resp="#relecture-claude">Come potei poca terra mortale</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s388">
+              <orig><lb/>Stringer qua giu valore ſi laudato?</orig>
+              <reg resp="#relecture-claude">Stringer qua giu valore si laudato?</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$30/canvas"/>
+        <milestone unit="page" n="25"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discoursdelabata00guis_s389">
+            <orig><lb/>ADIEV A LA FRANCE,<lb/>Par I. G.</orig>
+            <reg cert="low">ADIEU À LA FRANCE, Par I. G.</reg>
+          </seg>
+        </head>
+        <note type="handwritten"><lb/>revin.</note>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s390">
+              <orig><lb/>Le prompt deſir de reuoir ma maiſon,</orig>
+              <reg cert="high">Le prompt désir de revoir ma maison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s391">
+              <orig><lb/>N'a point encor aſſerui ma raiſon</orig>
+              <reg resp="#relecture-claude">N'a point encor asservi ma raison</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s392">
+              <orig><lb/>A la douceur d'une eſperance vaine</orig>
+              <reg cert="high">À la douceur d'une espérance vaine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s393">
+              <orig><lb/>De voir vn iour mettre fin à ma peine.</orig>
+              <reg cert="high">De voir un jour mettre fin à ma peine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s394">
+              <orig><lb/>Car ie confeße (&amp; ſi la Deité</orig>
+              <reg cert="low">Car je confesse (et si la Déité</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s395">
+              <orig><lb/>Congnoist aſſez que ie di verité)</orig>
+              <reg resp="#relecture-claude">Connaît assez que je dis vérité)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s396">
+              <orig><lb/>Ie le cõfeſſe, &amp; pour vray ie le penſe,</orig>
+              <reg cert="low">Je le confesse, et pour vrai je le pense,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s397">
+              <orig><lb/>Que des mortels eſt vaine l'eſperance.</orig>
+              <reg cert="high">Que des mortels est vaine l'espérance.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s398">
+              <orig><lb/>L'eſpoir mortel ne ſera donc celuy</orig>
+              <reg cert="high">L'espoir mortel ne sera donc celui</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s399">
+              <orig><lb/>Que l'on dira adoucir mon ennuy,</orig>
+              <reg cert="high">Que l'on dira adoucir mon ennui,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s400">
+              <orig><lb/>Et moins encor le repos deſirable</orig>
+              <reg cert="high">Et moins encor le repos désirable</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s401">
+              <orig><lb/>Donra vigueur à mon chant pitoyable.</orig>
+              <reg resp="#relecture-claude">Donra vigueur à mon chant pitoyable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s402">
+              <orig><lb/>Mais bien ayant vn ferme penſement</orig>
+              <reg cert="high">Mais bien ayant un ferme pensement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s403">
+              <orig><lb/>Que rien ne peut perſiſter longuement,</orig>
+              <reg cert="high">Que rien ne peut persister longuement,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s404">
+              <orig><lb/>Et ſentant ia ma vie preſque eſtainte,</orig>
+              <reg cert="low">Et sentant jà ma vie presque éteinte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s405">
+              <orig><lb/>La finiſſant, ie finiray ma plainte.</orig>
+              <reg cert="high">La finissant, je finirai ma plainte.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s406">
+              <orig><lb/>L'oeil annuel qui mipartit touſiours</orig>
+              <reg resp="#relecture-claude">L'œil annuel qui mipartit toujours</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s407">
+              <orig><lb/>Du haut du ciel la carriere des iours,</orig>
+              <reg cert="high">Du haut du ciel la carrière des jours,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s408">
+              <orig><lb/>A veu le chef de la ſeconde annee</orig>
+              <reg cert="high">A vu le chef de la seconde année</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s409">
+              <orig><lb/>Par vn long fil lentement retournee:</orig>
+              <reg cert="high">Par un long fil lentement retournée:</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$31/canvas"/>
+        <fw type="runningTitle"><lb/>ADIEV A LA FR.</fw>
+        <milestone unit="page" n="26"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s410">
+              <orig><lb/>I'ay voyagé cà &amp; là cependant</orig>
+              <reg resp="#relecture-claude">J'ai voyagé çà et là cependant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s411">
+              <orig><lb/>Par terre &amp; mer, l'alme paix attendant:</orig>
+              <reg resp="#relecture-claude">Par terre et mer, l'alme paix attendant:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s412">
+              <orig><lb/>Mais de malheur ell'eſt encor à naiſtre,</orig>
+              <reg cert="high">Mais de malheur elle est encor à naître,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s413">
+              <orig><lb/>Ou s'elle fut, on ne la peut congnoiſtre.</orig>
+              <reg cert="low">Ou s'elle fut, on ne la peut connaître.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s414">
+              <orig><lb/>Ie l'apperceu par deux fois remonter</orig>
+              <reg resp="#relecture-claude">Je l'aperçus par deux fois remonter</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s415">
+              <orig><lb/>Au haut du ciel, &amp; auec ſoy porter</orig>
+              <reg cert="high">Au haut du ciel, et avec soi porter</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s416">
+              <orig><lb/>Iuſtice &amp; foy, qu'on banißoyt des villes,</orig>
+              <reg resp="#relecture-claude">Justice et foi, qu'on bannissait des villes,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s417">
+              <orig><lb/>Auec le droict des veufues &amp; pupilles.</orig>
+              <reg cert="high">Avec le droit des veuves et pupilles.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s418">
+              <orig><lb/>Las que pourroy-ie attendre ici viuant,</orig>
+              <reg resp="#relecture-claude">Las que pourrais-je attendre ici vivant,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s419">
+              <orig><lb/>Puis que la paix on banniſt ſi ſouuant?</orig>
+              <reg resp="#relecture-claude">Puisque la paix on bannit si souvent?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s420">
+              <orig><lb/>Et puis que ceux qui le repos demandent,</orig>
+              <reg cert="high">Et puisque ceux qui le repos demandent,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s421">
+              <orig><lb/>A plus grand bien qu'à l'exil ne s'attendent?</orig>
+              <reg cert="high">À plus grand bien qu'à l'exil ne s'attendent?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s422">
+              <orig><lb/>Viuez, viuez, ſi viure vous pouuez,</orig>
+              <reg cert="high">Vivez, vivez, si vivre vous pouvez,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s423">
+              <orig><lb/>Qui de iuſtice &amp; de foy plus n'auez:</orig>
+              <reg cert="high">Qui de justice et de foi plus n'avez:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s424">
+              <orig><lb/>Mais ſi la vie eſt vne choſe bonne,</orig>
+              <reg cert="high">Mais si la vie est une chose bonne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s425">
+              <orig><lb/>Ne vous bandez contre qui vous la donne.</orig>
+              <reg cert="high">Ne vous bandez contre qui vous la donne.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s426">
+              <orig><lb/>Viuez ſans foy, &amp; par mille tourmens</orig>
+              <reg cert="high">Vivez sans foi, et par mille tourments</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s427">
+              <orig><lb/>Payez l'honneur de vos gouuernemens,</orig>
+              <reg cert="high">Payez l'honneur de vos gouvernements,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s428">
+              <orig><lb/>Et vous gardeZ de perdre voſtre terre,</orig>
+              <reg cert="high">Et vous gardez de perdre votre terre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s429">
+              <orig><lb/>Si vous rompez la foy pour faire guerre.</orig>
+              <reg cert="high">Si vous rompez la foi pour faire guerre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s430">
+              <orig><lb/>Viuez de ſang, tout ainſi que lions,</orig>
+              <reg cert="high">Vivez de sang, tout ainsi que lions,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s431">
+              <orig><lb/>Donnez la vie à vos ambitions,</orig>
+              <reg cert="high">Donnez la vie à vos ambitions,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s432">
+              <orig><lb/>Puis en la fin n'ayez pour recompanſe</orig>
+              <reg cert="low">Puis en la fin n'ayez pour récompense</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$32/canvas"/>
+        <fw type="runningTitle"><lb/>ADIEV A LA FR.</fw>
+        <milestone unit="page" n="27"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s433">
+              <orig><lb/>Qu'un long regret d'auoir perdu la France.</orig>
+              <reg cert="high">Qu'un long regret d'avoir perdu la France.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s434">
+              <orig><lb/>Et cependant que loin ie me tiendray,</orig>
+              <reg cert="high">Et cependant que loin je me tiendrai,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s435">
+              <orig><lb/>Non mon malheur, mais le tien ie plaindray,</orig>
+              <reg cert="high">Non mon malheur, mais le tien je plaindrai,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s436">
+              <orig><lb/>Le tien, ô France, où maintenant abonde</orig>
+              <reg cert="high">Le tien, ô France, où maintenant abonde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s437">
+              <orig><lb/>L'ambition &amp; l'audace du monde.</orig>
+              <reg cert="high">L'ambition et l'audace du monde.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s438">
+              <orig><lb/>Tes beaux threſors aux granges ordõnez,</orig>
+              <reg cert="high">Tes beaux trésors aux granges ordonnés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s439">
+              <orig><lb/>Sont faicts butins des ſoldats mutinez:</orig>
+              <reg cert="high">Sont faits butins des soldats mutinés:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s440">
+              <orig><lb/>Et ſont encor tes citez abondantes</orig>
+              <reg cert="high">Et sont encor tes cités abondantes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s441">
+              <orig><lb/>En meurdre, en ſang, en flammes cõſumantes.</orig>
+              <reg resp="#relecture-claude">En meurtre, en sang, en flammes consumantes.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s442">
+              <orig><lb/>Mais ton Neron, qui le mal ne ſent pas,</orig>
+              <reg cert="high">Mais ton Néron, qui le mal ne sent pas,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s443">
+              <orig><lb/>Pres du danger ne s'approche d'vn pas:</orig>
+              <reg resp="#relecture-claude">Près du danger ne s'approche d'un pas:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s444">
+              <orig><lb/>Ains eleué au lieu où on l'adore,</orig>
+              <reg cert="high">Ains élevé au lieu où on l'adore,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s445">
+              <orig><lb/>Se rit ioyeux du feu qui te deuore.</orig>
+              <reg cert="high">Se rit joyeux du feu qui te dévore.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s446">
+              <orig><lb/>Il congnoiſt bien que ton repos heureux</orig>
+              <reg cert="low">Il connaît bien que ton repos heureux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s447">
+              <orig><lb/>Eſteint l'ardeur de ſon feu deſireux,</orig>
+              <reg cert="high">Éteint l'ardeur de son feu désireux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s448">
+              <orig><lb/>Quand, pour nourrir ſon deſir, il offenſe</orig>
+              <reg cert="high">Quand, pour nourrir son désir, il offense</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s449">
+              <orig><lb/>La foy, la loy, la police, et la France.</orig>
+              <reg resp="#relecture-claude">La foi, la loi, la police, et la France.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s450">
+              <orig><lb/>Et congnoiſſant qu'en te perdant il peut</orig>
+              <reg cert="high">Et connaissant qu'en te perdant il peut</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s451">
+              <orig><lb/>Rompre d'vn coup le repos qu'il ne veut,</orig>
+              <reg cert="high">Rompre d'un coup le repos qu'il ne veut,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s452">
+              <orig><lb/>Ne ceſſera tant qu'il rompe &amp; deſtruiſe</orig>
+              <reg cert="high">Ne cessera tant qu'il rompe et détruise</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s453">
+              <orig><lb/>La royauté que les ſiens n'ont acquiſe.</orig>
+              <reg cert="high">La royauté que les siens n'ont acquise.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s454">
+              <orig><lb/>Ne t'esbahis s'il hazarde ton bien,</orig>
+              <reg cert="high">Ne t'ébahis s'il hasarde ton bien,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s455">
+              <orig><lb/>Puis qu'en perdant, il ne perd rien du ſien:</orig>
+              <reg cert="high">Puisqu'en perdant, il ne perd rien du sien:</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$33/canvas"/>
+        <fw type="runningTitle"><lb/>ADIEV A LA FR.</fw>
+        <milestone unit="page" n="28"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s456">
+              <orig><lb/>Et puis que c'eſt choſe du tout aperte,</orig>
+              <reg cert="high">Et puisque c'est chose du tout aperte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s457">
+              <orig><lb/>Que tout ſon gain procede de ta perte.</orig>
+              <reg cert="high">Que tout son gain procède de ta perte.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s458">
+              <orig><lb/>Mais, France, helas, la douleur que ie ſens,</orig>
+              <reg cert="high">Mais, France, hélas, la douleur que je sens,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s459">
+              <orig><lb/>M'a tellement deſrobé à mes ſens,</orig>
+              <reg cert="high">M'a tellement dérobé à mes sens,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s460">
+              <orig><lb/>Qu'en oubliant la vengeance mutine,</orig>
+              <reg cert="high">Qu'en oubliant la vengeance mutine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s461">
+              <orig><lb/>I'ay remarqué l'auteur de ta ruine.</orig>
+              <reg cert="high">J'ai remarqué l'auteur de ta ruine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s462">
+              <orig><lb/>Demeure donc veufue de tout ſecours,</orig>
+              <reg cert="high">Demeure donc veuve de tout secours,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s463">
+              <orig><lb/>Soit que du ciel l'irreuocable cours</orig>
+              <reg resp="#relecture-claude">Soit que du ciel l'irrévocable cours</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s464">
+              <orig><lb/>Le vueille ainſi, (ie ne di pas fortune</orig>
+              <reg resp="#relecture-claude">Le veuille ainsi, (je ne dis pas fortune</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s465">
+              <orig><lb/>Laquelle n'a ſur nous puiſſance aucune)</orig>
+              <reg cert="high">Laquelle n'a sur nous puissance aucune)</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s466">
+              <orig><lb/>Soit que l'eſtat d'un empire puiſſant</orig>
+              <reg cert="high">Soit que l'état d'un empire puissant</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s467">
+              <orig><lb/>Voiſe de droit peu à peu finiſſant:</orig>
+              <reg cert="high">Voise de droit peu à peu finissant:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s468">
+              <orig><lb/>Ou ſoit que Dieu vueille par ſa iuſtice</orig>
+              <reg cert="low">Ou soit que Dieu veuille par sa justice</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s469">
+              <orig><lb/>Ores punir noſtre grande malice.</orig>
+              <reg cert="high">Ores punir notre grande malice.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s470">
+              <orig><lb/>Mais, s'il te plaiſt, tu receuras, au lieu</orig>
+              <reg cert="high">Mais, s'il te plaît, tu recevras, au lieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s471">
+              <orig><lb/>De mon ſecours, ce pitoyable adieu,</orig>
+              <reg cert="high">De mon secours, ce pitoyable adieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s472">
+              <orig><lb/>Et de ce chant les plaintes entendues</orig>
+              <reg cert="high">Et de ce chant les plaintes entendues</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s473">
+              <orig><lb/>Par les rochers des grands Alpes chenues.</orig>
+              <reg cert="high">Par les rochers des grands Alpes chenues.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s474">
+              <orig><lb/>Or adieu donc mon pays bien aimé,</orig>
+              <reg cert="high">Or adieu donc mon pays bien aimé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s475">
+              <orig><lb/>Qui maintenant contre toy meſme armé</orig>
+              <reg resp="#relecture-claude">Qui maintenant contre toi-même armé</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s476">
+              <orig><lb/>As prins le glaiue &amp; la lance mutine,</orig>
+              <reg cert="low">As pris le glaive et la lance mutine,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s477">
+              <orig><lb/>Pour les baigner dans ta propre poictrine.</orig>
+              <reg cert="low">Pour les baigner dans ta propre poitrine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s478">
+              <orig><lb/>Adieu pays que nul prince eſtranger</orig>
+              <reg cert="high">Adieu pays que nul prince étranger</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$34/canvas"/>
+        <fw type="runningTitle"><lb/>ADIEV A LA FR.</fw>
+        <milestone unit="page" n="29"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s479">
+              <orig><lb/>N'eust peu domter ſans vn pareil danger,</orig>
+              <reg cert="low">N'eût pu dompter sans un pareil danger,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s480">
+              <orig><lb/>Et qui n'ayant autre force ſemblable,</orig>
+              <reg cert="high">Et qui n'ayant autre force semblable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s481">
+              <orig><lb/>Eſtre ne peus qu'à toymeſme domtable.</orig>
+              <reg resp="#relecture-claude">Être ne peux qu'à toi-même domptable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s482">
+              <orig><lb/>Charles adieu, roy de maintes citez,</orig>
+              <reg cert="high">Charles adieu, roi de maintes cités,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s483">
+              <orig><lb/>Prince innocent des infidelitez,</orig>
+              <reg cert="high">Prince innocent des infidélités,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s484">
+              <orig><lb/>Qui vois (helas) maugré toy dechaſſee</orig>
+              <reg resp="#relecture-claude">Qui vois (hélas) malgré toi déchassée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s485">
+              <orig><lb/>La paix que tant tu auois careſſee.</orig>
+              <reg resp="#relecture-claude">La paix que tant tu avais caressée.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s486">
+              <orig><lb/>Adieu mon roy, de qui le ſceptre eſt mis</orig>
+              <reg cert="high">Adieu mon roi, de qui le sceptre est mis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s487">
+              <orig><lb/>En ieu aux tiens, en proye aux ennemis,</orig>
+              <reg cert="high">En jeu aux tiens, en proie aux ennemis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s488">
+              <orig><lb/>Pour n'eſtre plus roy de terres couuertes</orig>
+              <reg cert="high">Pour n'être plus roi de terres couvertes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s489">
+              <orig><lb/>De grands citez, ains de foreſts deſertes.</orig>
+              <reg cert="low">De grands cités, ains de forêts désertes.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s490">
+              <orig><lb/>M'eſtant banni moy-meſme, plus contant</orig>
+              <reg resp="#relecture-claude">M'étant banni moi-même, plus content</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s491">
+              <orig><lb/>Que ne ſerois, ie me vay lamentant,</orig>
+              <reg cert="high">Que ne serais, je me vais lamentant,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s492">
+              <orig><lb/>Nommant cent fois la France miſerable,</orig>
+              <reg cert="high">Nommant cent fois la France misérable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s493">
+              <orig><lb/>Et toy ſon roy poure prince incoulpable.</orig>
+              <reg resp="#relecture-claude">Et toi son roi pauvre prince incoupable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s494">
+              <orig><lb/>Adieu Paris, ſource des bons eſprits,</orig>
+              <reg cert="high">Adieu Paris, source des bons esprits,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s495">
+              <orig><lb/>Ores fouyer de tant de feus eſpris:</orig>
+              <reg resp="#relecture-claude">Ores foyer de tant de feux épris:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s496">
+              <orig><lb/>Paris, qui dois (ſi ce mal continue)</orig>
+              <reg cert="high">Paris, qui dois (si ce mal continue)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s497">
+              <orig><lb/>Rendre en la fin ton aßiette incognue.</orig>
+              <reg cert="high">Rendre en la fin ton assiette inconnue.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s498">
+              <orig><lb/>Souuienne toy des deux freres germains,</orig>
+              <reg cert="high">Souvienne toi des deux frères germains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s499">
+              <orig><lb/>Souuienne toy des deux princes Rõmains:</orig>
+              <reg cert="high">Souvienne toi des deux princes Romains:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s500">
+              <orig><lb/>Et garde encor de nourrir &amp; eſpandre</orig>
+              <reg resp="#relecture-claude">Et garde encor de nourrir et épandre</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$36/canvas"/>
+        <fw type="runningTitle"><lb/>ADIEV A LA FR.</fw>
+        <milestone unit="page" n="30"/>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s501">
+              <orig><lb/>Le feu cruel qui te peut mettre en cendre.</orig>
+              <reg cert="high">Le feu cruel qui te peut mettre en cendre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s502">
+              <orig><lb/>Et vous außi, mes amis egarez,</orig>
+              <reg cert="low">Et vous aussi, mes amis égarés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s503">
+              <orig><lb/>Qui cõme moy par le monde courez:</orig>
+              <reg cert="high">Qui comme moi par le monde courez:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s504">
+              <orig><lb/>Vous qui chez vous ne demeurez qu'ẽ craĩte,</orig>
+              <reg cert="low">Vous qui chez vous ne demeurez qu'en crainte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discoursdelabata00guis_s505">
+              <orig><lb/>Pour tout Adieu prenez ceſte complainte.</orig>
+              <reg cert="high">Pour tout Adieu prenez cette complainte.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$42/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>THE<lb/>NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discoursdelabata00guis%2Fdiscoursdelabata00guis_jp2.zip%2Fdiscoursdelabata00guis_jp2%2Fdiscoursdelabata00guis_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/discoursdelabata00guis$43/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1891 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Declaration par laquelle Henry de Valois, confesse estre tyran &amp; ennemy de l'Eglise catholique apostolique &amp; romaine.</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="24">24 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0131</idno>
+        <date when="2026-12-29">2026-12-29</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Declaration par laquelle Henry de Valois, confesse estre tyran &amp; ennemy de l'Eglise catholique apostolique &amp; romaine.</title>
+          <publisher>G. Binet</publisher>
+          <date when="1589">1589</date>
+          <extent>14 p. 17 cm.</extent>
+          <idno type="OCLC">58564270</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589dep</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">declarationparla00bine</idno>
+                <idno type="ARK">ark:/13960/t24b8gq84</idno>
+                <ref target="https://archive.org/details/declarationparla00bine">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/declarationparla00bine/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="high">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb33337776s">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+          <bibl>Bibl. nat. Cat. de l'histoire de France, v. 1, p. 331</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant eschato-0131</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/declarationparla00bine$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/declarationparla00bine$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/declarationparla00bine$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/declarationparla00bine$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/declarationparla00bine$4/canvas"/>
+        <note type="handwritten"><lb/>R</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="declarationparla00bine_s1">
+              <orig><lb/>Declaration par la¬<lb/>quelle Henry de Valois,</orig>
+              <reg>Déclaration par laquelle Henri de Valois,</reg>
+            </seg>
+            <seg xml:id="declarationparla00bine_s2">
+              <orig><lb/>confeſſe eſtre Tyran &amp; ennemy de</orig>
+              <reg>confesse être Tyran et ennemi de</reg>
+            </seg>
+            <seg xml:id="declarationparla00bine_s3">
+              <orig><lb/>l'Egliſe Catholique Apoſtolique &amp;</orig>
+              <reg>l'Église Catholique Apostolique et</reg>
+            </seg>
+            <seg xml:id="declarationparla00bine_s4">
+              <orig><lb/>Romaine.</orig>
+              <reg>Romaine.</reg>
+            </seg>
+            <seg xml:id="declarationparla00bine_s5">
+              <orig><lb/>Pour Guillaume Binet, Imprimeur.</orig>
+              <reg>Pour Guillaume Binet, Imprimeur.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/declarationparla00bine$5/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589 dep</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/declarationparla00bine$6/canvas"/>
+        <note type="handwritten"><lb/>52-47<lb/>GR</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s6">
+            <orig><lb/>DECLARATION PAR<lb/>LAQVELLE HENRY DE VALOIS<lb/>confeſſe eſtre tyran &amp; ennemy de l'E¬<lb/>gliſe Catholique, Apoſtolique &amp; Ro¬<lb/>maine.</orig>
+            <reg>DÉCLARATION PAR LAQUELLE HENRI DE VALOIS confesse être tyran et ennemi de l'Église Catholique, Apostolique et Romaine.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="declarationparla00bine_s7">
+            <orig><lb/>I.</orig>
+            <reg>I.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s8">
+              <orig><lb/><hi rend="drop-capital">I</hi>E ſuis eſmerueillé d'vn ſi hautain<lb/>courage</orig>
+              <reg>JE suis émerveillé d'un si hautain courage</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s9">
+              <orig><lb/>De vouloir contre moy entonner<lb/>vn ramage,</orig>
+              <reg>De vouloir contre moi entonner un ramage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s10">
+              <orig><lb/>Et vouloir enarrer ma grande cruauté:</orig>
+              <reg resp="#relecture-claude">Et vouloir énarrer ma grande cruauté:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s11">
+              <orig><lb/>Mon deſloyal ſerment m'oſter la priuauté.</orig>
+              <reg>Mon déloyal serment m'ôter la privauté.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s12">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s13">
+              <orig><lb/>Laquelle i'ay acquis par le grãd Duc de Guyſe,</orig>
+              <reg>Laquelle j'ai acquis par le grand Duc de Guise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s14">
+              <orig><lb/>Deffenſeur &amp; pillier de voſtre ſaincte Egliſe</orig>
+              <reg>Défenseur et pilier de votre sainte Église</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s15">
+              <orig><lb/>Contre luy i'ay commis vn meurtre treſcruel:</orig>
+              <reg resp="#relecture-claude">Contre lui j'ai commis un meurtre très cruel:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s16">
+              <orig><lb/>I'ay esté deſloyal tyran &amp; trop cruel.</orig>
+              <reg>J'ai été déloyal tyran et trop cruel.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s17">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s18">
+              <orig><lb/>I'ay deſiré ſouuent ſa famille perdue</orig>
+              <reg>J'ai désiré souvent sa famille perdue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s19">
+              <orig><lb/>Son nom estre aboly ſa mort bien peu vendue</orig>
+              <reg>Son nom être aboli sa mort bien peu vendue</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s20">
+              <orig><lb/>J'ay vendu Marquiſats Abayés &amp; Duchez</orig>
+              <reg resp="#relecture-claude">J'ai vendu Marquisats Abbayes et Duchés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s21">
+              <orig><lb/>Monaſteres Contez Egliſes Eueſchez.</orig>
+              <reg>Monastères Comtés Églises Évêchés.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/declarationparla00bine$7/canvas"/>
+        <milestone unit="page" n="4"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s22">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s23">
+              <orig><lb/>I'ay fait venir des gens de la haute Allemagne</orig>
+              <reg>J'ai fait venir des gens de la haute Allemagne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s24">
+              <orig><lb/>Des Reiſtres, &amp; voleurs obtenir la cãpagne:</orig>
+              <reg>Des Reîtres, et voleurs obtenir la campagne:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s25">
+              <orig><lb/>Soubs l'hombre d'abolir ſa ſaincte legion,</orig>
+              <reg resp="#relecture-claude">Sous l'ombre d'abolir sa sainte légion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s26">
+              <orig><lb/>L'accuſant mais a faux d'vne rebellion.</orig>
+              <reg resp="#relecture-claude">L'accusant mais à faux d'une rébellion.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s27">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s28">
+              <orig><lb/>Pour cela ne pouuant le faire maſſacrer,</orig>
+              <reg>Pour cela ne pouvant le faire massacrer,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s29">
+              <orig><lb/>Et ſans bruit au logis meſchamment l'attraper</orig>
+              <reg>Et sans bruit au logis méchamment l'attraper</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s30">
+              <orig><lb/>Ie l'ay fait cheminer ſur ma gendarmerie</orig>
+              <reg>Je l'ai fait cheminer sur ma gendarmerie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s31">
+              <orig><lb/>Penſant venir a bout de ſa caualerie.</orig>
+              <reg>Pensant venir à bout de sa cavalerie.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s32">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s33">
+              <orig><lb/>Mais moy grand contemneur &amp; meſpriſeur<lb/>des Dieux</orig>
+              <reg resp="#relecture-claude">Mais moi grand contemneur et mépriseur des Dieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s34">
+              <orig><lb/>Qui habitent la haut ſur le ſommet des cieux</orig>
+              <reg>Qui habitent là-haut sur le sommet des cieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s35">
+              <orig><lb/>Qui ne veux point de Dieu ny foy ny loy au¬<lb/>cune,</orig>
+              <reg>Qui ne veux point de Dieu ni foi ni loi aucune,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s36">
+              <orig><lb/>Je preins de ſa valeur vne ſi grand rancune.</orig>
+              <reg resp="#relecture-claude">Je pris de sa valeur une si grand rancune.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s37">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s38">
+              <orig><lb/>Qu'hipocrite vouluz ſanglantir mon couſteau</orig>
+              <reg>Qu'hypocrite voulus sanglantir mon couteau</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s39">
+              <orig><lb/>De ſon ſang, le fourrer au trauers de ſa peau,</orig>
+              <reg>De son sang, le fourrer au travers de sa peau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s40">
+              <orig><lb/>Incontinant voila les plus ſaincts ſe rebellent,</orig>
+              <reg>Incontinent voilà les plus saints se rebellent,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s41">
+              <orig><lb/>Et tyran a bon droit, comme ie ſuis m'appellẽt.</orig>
+              <reg resp="#relecture-claude">Et tyran à bon droit, comme je suis m'appellent.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s42">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s43">
+              <orig><lb/>S'aſſeurent cõtre moy dreſſent des barricades,</orig>
+              <reg>S'assurent contre moi dressent des barricades,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/declarationparla00bine$8/canvas"/>
+        <milestone unit="page" n="5"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s44">
+              <orig><lb/>Et iouẽt d'vn ſaint cœur terribles maſcarades,</orig>
+              <reg>Et jouent d'un saint cœur terribles mascarades,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s45">
+              <orig><lb/>Me chaſſent de Paris, &amp; font ſi ſainctement,</orig>
+              <reg resp="#relecture-claude">Me chassent de Paris, et font si saintement,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s46">
+              <orig><lb/>Que ne peux acheuer mon deſir traitrement.</orig>
+              <reg resp="#relecture-claude">Que ne peux achever mon désir traîtrement.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s47">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s48">
+              <orig><lb/>Moy peruers, &amp; meſchant cruel plus que ia¬<lb/>mais</orig>
+              <reg>Moi pervers, et méchant cruel plus que jamais</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s49">
+              <orig><lb/>Je m'excuſe du mieux que faire ie pouuois</orig>
+              <reg>Je m'excuse du mieux que faire je pouvais</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s50">
+              <orig><lb/>Ma malice couurant ie refiz l'alliance,</orig>
+              <reg>Ma malice couvrant je refis l'alliance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s51">
+              <orig><lb/>Entre tous les plus ſaints, &amp; le Duc de vail¬<lb/>lance.</orig>
+              <reg>Entre tous les plus saints, et le Duc de vaillance.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s52">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s53">
+              <orig><lb/>Ne me cognoiſſant point ma demande accor¬<lb/>derent</orig>
+              <reg>Ne me connaissant point ma demande accordèrent</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s54">
+              <orig><lb/>Et a eux pluſieurs fois treſbien me r'appellerent</orig>
+              <reg resp="#relecture-claude">Et à eux plusieurs fois très bien me rappelèrent</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s55">
+              <orig><lb/>Ce que ie recuſay palliant des Eſtats,</orig>
+              <reg resp="#relecture-claude">Ce que je récusai palliant des États,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s56">
+              <orig><lb/>De ce merueilleux Duc la mort &amp; le treſpas.</orig>
+              <reg>De ce merveilleux Duc la mort et le trépas.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s57">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s58">
+              <orig><lb/>De toutes nations arriuent eſtrangers</orig>
+              <reg>De toutes nations arrivent étrangers</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s59">
+              <orig><lb/>Pour venir aux Eſtats par malice rangez,</orig>
+              <reg>Pour venir aux États par malice rangés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s60">
+              <orig><lb/>Promettant toute foy ie fais a moy venir</orig>
+              <reg resp="#relecture-claude">Promettant toute foi je fais à moi venir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s61">
+              <orig><lb/>De la treſſaincte Egliſe le bras le ſouuenir.</orig>
+              <reg resp="#relecture-claude">De la très sainte Église le bras le souvenir.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s62">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s63">
+              <orig><lb/>Le Prince vertueux ne ſçachant l'entrepriſe,</orig>
+              <reg>Le Prince vertueux ne sachant l'entreprise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s64">
+              <orig><lb/>Que d'Eſpernon &amp; moy iadis auons acquiſe</orig>
+              <reg>Que d'Épernon et moi jadis avons acquise</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/declarationparla00bine$9/canvas"/>
+        <milestone unit="page" n="6"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s65">
+              <orig><lb/>S'achemine vers moy m'eſtimant bien meilleur</orig>
+              <reg>S'achemine vers moi m'estimant bien meilleur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s66">
+              <orig><lb/>Du tout que ie n'eſtois au profond de mõ cœur.</orig>
+              <reg>Du tout que je n'étais au profond de mon cœur.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s67">
+            <orig><lb/>XIII.</orig>
+            <reg>XIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s68">
+              <orig><lb/>Arriué ie luy fis la chere la plus grande,</orig>
+              <reg>Arrivé je lui fis la chère la plus grande,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s69">
+              <orig><lb/>Qu'on pourroit ſouhaitter &amp; toute noſtre bãde</orig>
+              <reg>Qu'on pourrait souhaiter et toute notre bande</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s70">
+              <orig><lb/>De traiſtres comme moy coniurants ſon treſpas</orig>
+              <reg resp="#relecture-claude">De traîtres comme moi conjurant son trépas</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s71">
+              <orig><lb/>Luy feiſmes bon recueil ſimulant les Eſtats.</orig>
+              <reg>Lui fîmes bon recueil simulant les États.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s72">
+            <orig><lb/>XIIII.</orig>
+            <reg>XIIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s73">
+              <orig><lb/>A mon maiſtre ſouuent le diable i'ay donné,</orig>
+              <reg>À mon maître souvent le diable j'ai donné,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s74">
+              <orig><lb/>Mon ame mon eſprit mon corps abandonné,</orig>
+              <reg>Mon âme mon esprit mon corps abandonné,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s75">
+              <orig><lb/>Luy promettant la foy d'eſtre ſa ſauuegarde,</orig>
+              <reg>Lui promettant la foi d'être sa sauvegarde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s76">
+              <orig><lb/>Qu'il n'auroit point de mal qu'il n'en priſt</orig>
+              <reg resp="#relecture-claude">Qu'il n'aurait point de mal qu'il n'en prît</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s77">
+              <orig><lb/>point de garde.</orig>
+              <reg>point de garde.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s78">
+            <orig><lb/>XV.</orig>
+            <reg>XV.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s79">
+              <orig><lb/>Luy grand Duc &amp; puiſſant aymé de tous les</orig>
+              <reg>Lui grand Duc et puissant aimé de tous les</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s80">
+              <orig><lb/>Roys,</orig>
+              <reg>Rois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s81">
+              <orig><lb/>Du Pape des AbbeZ ne penſoit que ferois</orig>
+              <reg>Du Pape des Abbés ne pensait que ferais</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s82">
+              <orig><lb/>Un acte ſi cruel, celuy vouloir occire,</orig>
+              <reg>Un acte si cruel, celui vouloir occire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s83">
+              <orig><lb/>Que i'auois aux Estats diſſimulé d'elire.</orig>
+              <reg>Que j'avais aux États dissimulé d'élire.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s84">
+            <orig><lb/>XVI.</orig>
+            <reg>XVI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s85">
+              <orig><lb/>Les Estats ſe paſſoient où on venoit à bout,</orig>
+              <reg>Les États se passaient où on venait à bout,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s86">
+              <orig><lb/>Que ſoudain en mon cœur ie delibere a tout,</orig>
+              <reg resp="#relecture-claude">Que soudain en mon cœur je délibère à tout,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s87">
+              <orig><lb/>J'appelle d'Eſpernon comme moy homicide,</orig>
+              <reg>J'appelle d'Épernon comme moi homicide,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s88">
+              <orig><lb/>Coquin &amp; deſloyal pariure &amp; perfide.</orig>
+              <reg>Coquin et déloyal parjure et perfide.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/declarationparla00bine$10/canvas"/>
+        <milestone unit="page" n="7"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s89">
+            <orig><lb/>XVII.</orig>
+            <reg>XVII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s90">
+              <orig><lb/>Pour le tout arreſter ne pouuant endurer,</orig>
+              <reg>Pour le tout arrêter ne pouvant endurer,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s91">
+              <orig><lb/>Ce Duc treſualeureux pres de moy ſ'aſſeurer:</orig>
+              <reg resp="#relecture-claude">Ce Duc très valeureux près de moi s'assurer:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s92">
+              <orig><lb/>Le fait deliberé &amp; ſa mort arreſtee,</orig>
+              <reg>Le fait délibéré et sa mort arrêtée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s93">
+              <orig><lb/>Je luy commets le tout faiſant bonne pipee.</orig>
+              <reg>Je lui commets le tout faisant bonne pipée.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s94">
+            <orig><lb/>XVIII.</orig>
+            <reg>XVIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s95">
+              <orig><lb/>Mon couſin l'appellay toutesfois n'ẽ ſuis digne,</orig>
+              <reg resp="#relecture-claude">Mon cousin l'appelai toutefois n'en suis digne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s96">
+              <orig><lb/>Ayant commis vn fait ſi cruel &amp; inſigne,</orig>
+              <reg>Ayant commis un fait si cruel et insigne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s97">
+              <orig><lb/>Luy dis que ie voulois à luy le tout commettre,</orig>
+              <reg>Lui dis que je voulais à lui le tout commettre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s98">
+              <orig><lb/>Et mes Estats en main (veu que plus digne)<lb/>mettre.</orig>
+              <reg>Et mes États en main (vu que plus digne) mettre.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s99">
+            <orig><lb/>XIX.</orig>
+            <reg>XIX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s100">
+              <orig><lb/>Et pour plus l'aſſeurer ie reçois le Sauueur,</orig>
+              <reg>Et pour plus l'assurer je reçois le Sauveur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s101">
+              <orig><lb/>De tous les repentãs non point de moy pecheur,</orig>
+              <reg>De tous les repentants non point de moi pécheur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s102">
+              <orig><lb/>Luy iurant luy garder la foy iadis promiſe,</orig>
+              <reg>Lui jurant lui garder la foi jadis promise,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s103">
+              <orig><lb/>Et qu'il ne ſe doutaſt point d'embuſche ou en¬<lb/>trepriſe.</orig>
+              <reg resp="#relecture-claude">Et qu'il ne se doutât point d'embûche ou entreprise.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s104">
+            <orig><lb/>XX.</orig>
+            <reg>XX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s105">
+              <orig><lb/>Deux ou trois iours apres ie le fis appeller</orig>
+              <reg>Deux ou trois jours après je le fis appeler</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s106">
+              <orig><lb/>Pour dans mon cabinet quelque lettre ſeeller:</orig>
+              <reg>Pour dans mon cabinet quelque lettre sceller:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s107">
+              <orig><lb/>Ou feignãt de vouloir luy dõner quelque lettre,</orig>
+              <reg>Ou feignant de vouloir lui donner quelque lettre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s108">
+              <orig><lb/>Ou bien quelque autre Eſtat ſur le doz luy re¬<lb/>mettre.</orig>
+              <reg>Ou bien quelque autre État sur le dos lui remettre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/declarationparla00bine$11/canvas"/>
+        <milestone unit="page" n="8"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s109">
+            <orig><lb/>XXI.</orig>
+            <reg>XXI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s110">
+              <orig><lb/>Y estant arriué ſans verge ny baſton,</orig>
+              <reg>Y étant arrivé sans verge ni bâton,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s111">
+              <orig><lb/>Vn ſigne ie baillay au coquin Gauerſton,</orig>
+              <reg>Un signe je baillai au coquin Gaverston,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s112">
+              <orig><lb/>De le tuer ſubit quinze ou ſeize maſtins,</orig>
+              <reg resp="#relecture-claude">De le tuer subit quinze ou seize mâtins,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s113">
+              <orig><lb/>Acheuẽt de poignards, ſes malheureux deſtins.</orig>
+              <reg resp="#relecture-claude">Achèvent de poignards, ses malheureux destins.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s114">
+            <orig><lb/>XXII.</orig>
+            <reg>XXII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s115">
+              <orig><lb/>Voyla de tous les bons l'infinie bonté</orig>
+              <reg>Voilà de tous les bons l'infinie bonté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s116">
+              <orig><lb/>Des meſchans le degaſt, de coquins ſurmonté</orig>
+              <reg>Des méchants le dégât, de coquins surmonté</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s117">
+              <orig><lb/>Moy trahiſtre &amp; deſloyal indigne de Courõne</orig>
+              <reg>Moi traître et déloyal indigne de Couronne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s118">
+              <orig><lb/>Je dois eſtre noyé au fleuue de garonne.</orig>
+              <reg resp="#relecture-claude">Je dois être noyé au fleuve de Garonne.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s119">
+            <orig><lb/>XXIII.</orig>
+            <reg>XXIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s120">
+              <orig><lb/>Non content de ce fait du tout abominable:</orig>
+              <reg>Non content de ce fait du tout abominable:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s121">
+              <orig><lb/>I'en commis par apres vn bien plus execrable:</orig>
+              <reg>J'en commis par après un bien plus exécrable:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s122">
+              <orig><lb/>Ne pouuant endurer de perſonnes treſſaincts,</orig>
+              <reg resp="#relecture-claude">Ne pouvant endurer de personnes très saints,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s123">
+              <orig><lb/>Vn cœur me deſchirer &amp; rompre mes deſſeints.</orig>
+              <reg>Un cœur me déchirer et rompre mes desseins.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s124">
+            <orig><lb/>XXIIII.</orig>
+            <reg>XXIIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s125">
+              <orig><lb/>I'appellay du ſainct Duc le frere Cardinal,</orig>
+              <reg resp="#relecture-claude">J'appelai du saint Duc le frère Cardinal,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s126">
+              <orig><lb/>Pour luy mõſtrer le corps &amp; luy faire du mal,</orig>
+              <reg>Pour lui montrer le corps et lui faire du mal,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s127">
+              <orig><lb/>Couurãt tout toutesfois luy dire quelque choſe,</orig>
+              <reg>Couvrant tout toutefois lui dire quelque chose,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s128">
+              <orig><lb/>De vouloir enfermer dans ma chambre recloſe.</orig>
+              <reg>De vouloir enfermer dans ma chambre reclose.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s129">
+            <orig><lb/>XXV.</orig>
+            <reg>XXV.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s130">
+              <orig><lb/>Eſtant à moy venu le corps luy ay monſtré,</orig>
+              <reg>Étant à moi venu le corps lui ai montré,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s131">
+              <orig><lb/>Du valeureux Guiſard puis luy ay remonſtré,</orig>
+              <reg>Du valeureux Guisard puis lui ai remontré,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s132">
+              <orig><lb/>Comme de moy Pluton auoit ia poſſedees:</orig>
+              <reg>Comme de moi Pluton avait jà possédées:</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>L'ame</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/declarationparla00bine$12/canvas"/>
+        <milestone unit="page" n="9"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s133">
+              <orig><lb/>L'ame l'eſprit le corps &amp; toutes mes penſees.</orig>
+              <reg>L'âme l'esprit le corps et toutes mes pensées.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s134">
+            <orig><lb/>XXVI.</orig>
+            <reg>XXVI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s135">
+              <orig><lb/>Magnanime &amp; prudent il me diſt tout ſubit</orig>
+              <reg>Magnanime et prudent il me dit tout subit</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s136">
+              <orig><lb/>Par le grand Roy des Roys qui tout le mõde fit</orig>
+              <reg>Par le grand Roi des Rois qui tout le monde fit</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s137">
+              <orig><lb/>Il eſt expediant que maintenant ie meure,</orig>
+              <reg resp="#relecture-claude">Il est expédient que maintenant je meure,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s138">
+              <orig><lb/>Et que pour ton profit ce ſoit ma derniere heure.</orig>
+              <reg>Et que pour ton profit ce soit ma dernière heure.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s139">
+            <orig><lb/>XXVII.</orig>
+            <reg>XXVII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s140">
+              <orig><lb/>Car ſi tu n'eſtois point auec ta beliſtraille,</orig>
+              <reg resp="#relecture-claude">Car si tu n'étais point avec ta bélîtraille,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s141">
+              <orig><lb/>Auec tous ces coquins auec ceſte quanaille,</orig>
+              <reg resp="#relecture-claude">Avec tous ces coquins avec cette canaille,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s142">
+              <orig><lb/>Ie ferois reſſentir au trauers de ta peau,</orig>
+              <reg>Je ferais ressentir au travers de ta peau,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s143">
+              <orig><lb/>Combien peut receuoir de force mon couſteau.</orig>
+              <reg>Combien peut recevoir de force mon couteau.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s144">
+            <orig><lb/>XXVIII.</orig>
+            <reg>XXVIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s145">
+              <orig><lb/>Ou ſi i'auois ſeulement apporté mon eſpee</orig>
+              <reg>Ou si j'avais seulement apporté mon épée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s146">
+              <orig><lb/>I'acheurois maintenant ta dure deſtinee</orig>
+              <reg resp="#relecture-claude">J'achevrais maintenant ta dure destinée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s147">
+              <orig><lb/>Ie te mettrois a mort, &amp; de ces inhumains:</orig>
+              <reg resp="#relecture-claude">Je te mettrais à mort, et de ces inhumains:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s148">
+              <orig><lb/>Ie ſouillerois du ſang mon glaiue auec mes<lb/>mains.</orig>
+              <reg>Je souillerais du sang mon glaive avec mes mains.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s149">
+            <orig><lb/>XXIX.</orig>
+            <reg>XXIX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s150">
+              <orig><lb/>Eſt-ce cy la façon de conuoquer a toy</orig>
+              <reg resp="#relecture-claude">Est-ce ci la façon de convoquer à toi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s151">
+              <orig><lb/>Ton peuple o desloyal fauſeur de toute foy,</orig>
+              <reg resp="#relecture-claude">Ton peuple ô déloyal fausseur de toute foi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s152">
+              <orig><lb/>De faire maſſacrer le ſouſtien de l'Egliſe,</orig>
+              <reg>De faire massacrer le soutien de l'Église,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s153">
+              <orig><lb/>La bonté des bontez le puiſſant Duc de Guyſe.</orig>
+              <reg>La bonté des bontés le puissant Duc de Guise.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s154">
+            <orig><lb/>XXX.</orig>
+            <reg>XXX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s155">
+              <orig><lb/>Mon dire rugiſſant tout ainſi qu'vn Lyon,</orig>
+              <reg resp="#relecture-claude">Mon dire rugissant tout ainsi qu'un Lion,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/declarationparla00bine$13/canvas"/>
+        <milestone unit="page" n="10"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s156">
+              <orig><lb/>En la plaine eſchauffé, desloyal &amp; coyon</orig>
+              <reg resp="#relecture-claude">En la plaine échauffé, déloyal et coïon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s157">
+              <orig><lb/>Craignant quelque dur coup ſoudain ie me<lb/>retire,</orig>
+              <reg>Craignant quelque dur coup soudain je me retire,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s158">
+              <orig><lb/>Dedans mon cabinet &amp; la porte à moy tire.</orig>
+              <reg>Dedans mon cabinet et la porte à moi tire.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s159">
+            <orig><lb/>XXXI.</orig>
+            <reg>XXXI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s160">
+              <orig><lb/>Vn ſigne de rechef ie baille à ces coquins</orig>
+              <reg>Un signe derechef je baille à ces coquins</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s161">
+              <orig><lb/>Trahiſtres &amp; deſloyaux perfides &amp; maſtins,</orig>
+              <reg resp="#relecture-claude">Traîtres et déloyaux perfides et mâtins,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s162">
+              <orig><lb/>Pour ſe ietter deſſus &amp; faire que ſon heure</orig>
+              <reg>Pour se jeter dessus et faire que son heure</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s163">
+              <orig><lb/>S'acheuaſt ſur le champ, &amp; ſans trop grand</orig>
+              <reg resp="#relecture-claude">S'achevât sur le champ, et sans trop grand</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s164">
+              <orig><lb/>demeure.</orig>
+              <reg>demeure.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s165">
+            <orig><lb/>XXXII.</orig>
+            <reg>XXXII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s166">
+              <orig><lb/>Incontinant voyla poignards &amp; halebardes</orig>
+              <reg resp="#relecture-claude">Incontinent voilà poignards et hallebardes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s167">
+              <orig><lb/>Eſpees coutelas &amp; d'aguettes mignardes</orig>
+              <reg resp="#relecture-claude">Épées coutelas et daguettes mignardes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s168">
+              <orig><lb/>Occupent tout le corps de voſtre Cardinal,</orig>
+              <reg>Occupent tout le corps de votre Cardinal,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s169">
+              <orig><lb/>Lequel i'auois congneu touſiours a moy loyal.</orig>
+              <reg resp="#relecture-claude">Lequel j'avais connu toujours à moi loyal.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s170">
+            <orig><lb/>XXXIII.</orig>
+            <reg>XXXIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s171">
+              <orig><lb/>Sans cauſe donc i'ay fait les freres maſſacrer</orig>
+              <reg>Sans cause donc j'ai fait les frères massacrer</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s172">
+              <orig><lb/>Par vn tas de coquins poltronement tuer:</orig>
+              <reg resp="#relecture-claude">Par un tas de coquins poltronnement tuer:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s173">
+              <orig><lb/>Pour ce que ie penſois (tout faux &amp; au con¬<lb/>traire)</orig>
+              <reg>Pour ce que je pensais (tout faux et au contraire)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s174">
+              <orig><lb/>Qu'ils ne fiſſent du tout qu'à ma Couronne<lb/>attraire.</orig>
+              <reg>Qu'ils ne fissent du tout qu'à ma Couronne attraire.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s175">
+            <orig><lb/>XXXIIII.</orig>
+            <reg>XXXIIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s176">
+              <orig><lb/>Aduiſe d'Eſpernon combien de eruauteZ,</orig>
+              <reg resp="#relecture-claude">Avise d'Épernon combien de cruautés,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/declarationparla00bine$14/canvas"/>
+        <milestone unit="page" n="11"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s177">
+              <orig><lb/>I'ay fait par ton conſeil, &amp; de meſchancetez,</orig>
+              <reg>J'ai fait par ton conseil, et de méchancetés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s178">
+              <orig><lb/>Me voila non ſans tort fruſtré d'vne courõne,</orig>
+              <reg>Me voilà non sans tort frustré d'une couronne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s179">
+              <orig><lb/>Qui mieux que ſur mon chef ſur vn autre<lb/>fleuronne.</orig>
+              <reg>Qui mieux que sur mon chef sur un autre fleuronne.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s180">
+            <orig><lb/>XXXV.</orig>
+            <reg>XXXV.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s181">
+              <orig><lb/>Nous faiſons icy bas tout ce que nous voulons</orig>
+              <reg>Nous faisons ici-bas tout ce que nous voulons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s182">
+              <orig><lb/>Et le genre mortel ſous noz pieds nous foulõs</orig>
+              <reg>Et le genre mortel sous nos pieds nous foulons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s183">
+              <orig><lb/>Sans doute vn iour viendra que noſtre corps</orig>
+              <reg>Sans doute un jour viendra que notre corps</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s184">
+              <orig><lb/>&amp; ame,</orig>
+              <reg>et âme,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s185">
+              <orig><lb/>Les diables emporteront deſirant noſtre trame.</orig>
+              <reg>Les diables emporteront désirant notre trame.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="declarationparla00bine_s186">
+            <orig><lb/>FIN.<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/declarationparla00bine$15/canvas"/><milestone unit="page" n="12"/></orig>
+            <reg>FIN.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s187">
+            <orig><lb/>ORAISON A DIEV POVR<lb/>EXVLER ET DECHASSER<lb/>Henry de Valois, de tout eſpoir de<lb/>Couronne, enſemble d'exterminer<lb/>toute l'hereſie de la France.</orig>
+            <reg resp="#relecture-claude">ORAISON À DIEU POUR EXULER ET DÉCHASSER Henri de Valois, de tout espoir de Couronne, ensemble d'exterminer toute l'hérésie de la France.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="declarationparla00bine_s188">
+            <orig><lb/>I</orig>
+            <reg>I</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s189">
+              <orig><lb/><hi rend="drop-capital">O</hi>Seigneur tout puiſſant qui le ciel, mer</orig>
+              <reg resp="#relecture-claude">Ô Seigneur tout puissant qui le ciel, mer</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s190">
+              <orig><lb/>&amp; terre,</orig>
+              <reg>et terre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s191">
+              <orig><lb/>Le feu dedãs tes mains tiens enclos &amp; enſerre,</orig>
+              <reg>Le feu dedans tes mains tiens enclos et enserre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s192">
+              <orig><lb/>Qui pour noꝰ deliurer d'vne grãd'cruauté,</orig>
+              <reg>Qui pour nous délivrer d'une grand'cruauté,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s193">
+              <orig><lb/>Tu t'es voulu iadis oſter la priuauté.</orig>
+              <reg>Tu t'es voulu jadis ôter la privauté.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s194">
+            <orig><lb/>II</orig>
+            <reg>II</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s195">
+              <orig><lb/>Qui as voulu aller aux enfers tenebreux,</orig>
+              <reg>Qui as voulu aller aux enfers ténébreux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s196">
+              <orig><lb/>As eſté par trois iours, &amp; trois nuicts en ce<lb/>creux</orig>
+              <reg>As été par trois jours, et trois nuits en ce creux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s197">
+              <orig><lb/>Du regne de Pluton pour rachepter le monde</orig>
+              <reg>Du règne de Pluton pour racheter le monde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s198">
+              <orig><lb/>De tõ precieux ſang, s'eſcoulãt à groſſe onde.</orig>
+              <reg>De ton précieux sang, s'écoulant à grosse onde.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s199">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s200">
+              <orig><lb/>Ayes pitié de nous &amp; de la pauure France,</orig>
+              <reg resp="#relecture-claude">Aies pitié de nous et de la pauvre France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s201">
+              <orig><lb/>Qui d'Henry de Valois te demande vẽgeãce,</orig>
+              <reg>Qui d'Henri de Valois te demande vengeance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s202">
+              <orig><lb/>Pour auoir maſſacré le ſouſtien de ta loy,</orig>
+              <reg>Pour avoir massacré le soutien de ta loi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s203">
+              <orig><lb/>Le ſeul &amp; vray appuy de ta tres-ſaincte foy.</orig>
+              <reg>Le seul et vrai appui de ta très sainte foi.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s204">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s205">
+              <orig><lb/>Tu ſçais Seigñr, tu ſçais, &amp; tu vois de tes yeux</orig>
+              <reg resp="#relecture-claude">Tu sais Seigneur, tu sais, et tu vois de tes yeux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s206">
+              <orig><lb/>Ce que maſſacreur contẽneur de tous Dieux,</orig>
+              <reg resp="#relecture-claude">Ce que massacreur contemneur de tous Dieux,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/declarationparla00bine$16/canvas"/>
+        <milestone unit="page" n="13"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s207">
+              <orig><lb/>A faict deuant pluſieurs qui rendront teſmoi¬<lb/>gnage,</orig>
+              <reg>A fait devant plusieurs qui rendront témoignage,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s208">
+              <orig><lb/>De ſa cruelle foy &amp; deſloyal langage.</orig>
+              <reg>De sa cruelle foi et déloyal langage.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s209">
+            <orig><lb/>V</orig>
+            <reg>V</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s210">
+              <orig><lb/>Nous te prions Seigneur le chaſſer loing de<lb/>nous,</orig>
+              <reg>Nous te prions Seigneur le chasser loin de nous,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s211">
+              <orig><lb/>Le faire deuorer &amp; deſcrirer aux loupse</orig>
+              <reg resp="#relecture-claude">Le faire dévorer et déchirer aux loups</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s212">
+              <orig><lb/>Fay le Seigneur, fay le quitter ceſte couronne,</orig>
+              <reg>Fais le Seigneur, fais le quitter cette couronne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s213">
+              <orig><lb/>Laquelle tous les Rois bien grãdemẽt eſtõne.</orig>
+              <reg>Laquelle tous les Rois bien grandement étonne.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s214">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s215">
+              <orig><lb/>Aduerſaire à ta loy ſe monſtre tous les iours,</orig>
+              <reg>Adversaire à ta loi se montre tous les jours,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s216">
+              <orig><lb/>Il eſt pire enuers toy que le Tigre enuers l'ours,</orig>
+              <reg>Il est pire envers toi que le Tigre envers l'ours,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s217">
+              <orig><lb/>Il tue tous les bons le meſchant Politique,</orig>
+              <reg>Il tue tous les bons le méchant Politique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s218">
+              <orig><lb/>Il detient, &amp; ſouſtient en tout ſon heretique.</orig>
+              <reg resp="#relecture-claude">Il détient, et soutient en tout son hérétique.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s219">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s220">
+              <orig><lb/>Oſte le nous d'icy, &amp; donne nous vn Roy,</orig>
+              <reg resp="#relecture-claude">Ôte le nous d'ici, et donne nous un Roi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s221">
+              <orig><lb/>Qui ſoit obeyſſant, &amp; qui garde ta loy:</orig>
+              <reg resp="#relecture-claude">Qui soit obéissant, et qui garde ta loi:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s222">
+              <orig><lb/>Qui ne ſoit point tyran, qui ne ſoit homicide:</orig>
+              <reg>Qui ne soit point tyran, qui ne soit homicide:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s223">
+              <orig><lb/>Traiſtre comme vn Iudas, deſloyal ou perfide.</orig>
+              <reg>Traître comme un Judas, déloyal ou perfide.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s224">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s225">
+              <orig><lb/>Retire auſſi de nous l'aduerſaire hereſie,</orig>
+              <reg>Retire aussi de nous l'adversaire hérésie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s226">
+              <orig><lb/>Qui ne nourriſt en ſoy que toute hipocriſie:</orig>
+              <reg resp="#relecture-claude">Qui ne nourrit en soi que toute hypocrisie:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s227">
+              <orig><lb/>Monſtre toy bon vengeur du maſſacre des tiẽs,</orig>
+              <reg>Montre toi bon vengeur du massacre des tiens,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s228">
+              <orig><lb/>Car iamais noſtre Dieu ne delaiſſe les ſiens.</orig>
+              <reg>Car jamais notre Dieu ne délaisse les siens.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s229">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s230">
+              <orig><lb/>Concede auſſi Seigneur à tous bons vne paix,</orig>
+              <reg>Concède aussi Seigneur à tous bons une paix,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s231">
+              <orig><lb/>Qui ferme &amp; ſtable ſoit, &amp; dure à tout iamais:</orig>
+              <reg>Qui ferme et stable soit, et dure à tout jamais:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s232">
+              <orig><lb/>Fay que le cœur des bons ſoit tãt vny ensẽble,</orig>
+              <reg>Fais que le cœur des bons soit tant uni ensemble,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/declarationparla00bine$17/canvas"/>
+        <milestone unit="page" n="14"/>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s233">
+              <orig><lb/>Que de ta ſaincte loy, toute la terre tremble.</orig>
+              <reg>Que de ta sainte loi, toute la terre tremble.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s234">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s235">
+              <orig><lb/>Extermine tous ceux qui pourroiẽt ſe vanter</orig>
+              <reg>Extermine tous ceux qui pourraient se vanter</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s236">
+              <orig><lb/>Et contre tous les bõs quelque malheur tẽtet</orig>
+              <reg resp="#relecture-claude">Et contre tous les bons quelque malheur tenter</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s237">
+              <orig><lb/>Concede nous en fin tout ce qu'vn Catholi¬<lb/> que,</orig>
+              <reg>Concède nous enfin tout ce qu'un Catholique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s238">
+              <orig><lb/>Iour &amp; nuict te requiert chaſſer le Politique.</orig>
+              <reg>Jour et nuit te requiert chasser le Politique.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="declarationparla00bine_s239">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="declarationparla00bine_s240">
+              <orig><lb/>Fay que tous vne foy, vn Dieu, &amp; vne loy,</orig>
+              <reg>Fais que tous une foi, un Dieu, et une loi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s241">
+              <orig><lb/>Ne cognoiſſenr ſinon, prouenante de toy,</orig>
+              <reg resp="#relecture-claude">Ne connaissent sinon, provenante de toi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s242">
+              <orig><lb/>Afin que tous ioyeux ſortans de ceſte vie,</orig>
+              <reg>Afin que tous joyeux sortant de cette vie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="declarationparla00bine_s243">
+              <orig><lb/>Pres toy en Paradis ſoyons encor' enuie.</orig>
+              <reg resp="#relecture-claude">Près toi en Paradis soyons encor' en vie.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="declarationparla00bine_s244">
+            <orig><lb/>AMEN.</orig>
+            <reg>AMEN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/declarationparla00bine$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/declarationparla00bine$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/declarationparla00bine$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/declarationparla00bine$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/declarationparla00bine$22/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/declarationparla00bine%2Fdeclarationparla00bine_jp2.zip%2Fdeclarationparla00bine_jp2%2Fdeclarationparla00bine_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/declarationparla00bine$23/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
