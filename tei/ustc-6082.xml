@@ -1,0 +1,646 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>De l'estat et succez des affaires de France</title>
+        <author>
+          <persName>D. G</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="32">32 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-6082</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>D. G</persName>
+          </author>
+          <title>De l'estat et succez des affaires de France</title>
+          <date when="1594">1594</date>
+          <extent>30, [2] p. ;8⁰.</extent>
+          <idno type="USTC">6082</idno>
+          <idno type="OCLC">43237935</idno>
+          <ref target="https://www.ustc.ac.uk/editions/6082">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1569v no.17</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">coppiedesmemoire00dg</idno>
+                <idno type="ARK">ark:/13960/t12p0j044</idno>
+                <ref target="https://archive.org/details/coppiedesmemoire00dg">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/coppiedesmemoire00dg/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://books.google.com/books?id=47SOjdl65wQC">Google Books</ref>
+          </bibl>
+        </listBibl>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="medium">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb30370058n">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+          <bibl>Hauser, Les sources de l'histoire de France, pt. II, v. 4, p. 126-127, no. 2857</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-14">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-14">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-14">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-6082</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$0/canvas"/>
+        <note type="handwritten"><lb/>7</note>
+        <note type="handwritten"><lb/>no. 17</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="coppiedesmemoire00dg_s1">
+              <orig><lb/>COPPIE</orig>
+              <reg>COPIE</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s2">
+              <orig><lb/>DES MEMOIRES SE¬<lb/>CRETS EN FORME DE</orig>
+              <reg>DES MÉMOIRES SECRETS EN FORME DE</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s3">
+              <orig><lb/>Miſsiue, Enuoyez de Bloys par vn</orig>
+              <reg>Missive, Envoyés de Blois par un</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s4">
+              <orig><lb/>Polytique mal-aſſeuré à vn ſien amy</orig>
+              <reg>Politique mal-assuré à un sien ami</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s5">
+              <orig><lb/>auſsi Polytique de ceſte ville de Paris.</orig>
+              <reg>aussi Politique de cette ville de Paris.</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s6">
+              <orig><lb/>Auec la reſponce laquelle a eſté deſcouuerte</orig>
+              <reg>Avec la réponse laquelle a été découverte</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s7">
+              <orig><lb/>ſur vn Lacquais ſortant de ceſte ville,</orig>
+              <reg>sur un Laquais sortant de cette ville,</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s8">
+              <orig><lb/>lequel a dõné l'addreſſe dudit Polytique,</orig>
+              <reg>lequel a donné l'adresse dudit Politique,</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s9">
+              <orig><lb/>au logis duquel leſdicts Memoires ont</orig>
+              <reg>au logis duquel lesdits Mémoires ont</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s10">
+              <orig><lb/>eſté trouuez.</orig>
+              <reg>été trouvés.</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s11">
+              <orig><lb/>Contenant ſommairement &amp; au vray l'Eſtat auquel</orig>
+              <reg>Contenant sommairement et au vrai l'État auquel</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s12">
+              <orig><lb/>preſentement ſont les affaires du Roy &amp;</orig>
+              <reg>présentement sont les affaires du Roi et</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s13">
+              <orig><lb/>de l'vnion Catholique &amp; Generalle</orig>
+              <reg>de l'union Catholique et Générale</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s14">
+              <orig><lb/>de France.</orig>
+              <reg>de France.</reg>
+            </seg>
+            <seg xml:id="coppiedesmemoire00dg_s15">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>H 2857</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$2/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s16">
+            <orig><lb/>COPPIE DES MEMOIRES<lb/>ſecrets, en forme de Miſſiue, enuoyez de<lb/>Blois par vn Polytique mal-aſſeuré à<lb/>vn ſien amy auſſi Polytique de ceſte<lb/>ville de Paris.</orig>
+            <reg>COPIE DES MÉMOIRES secrets, en forme de Missive, envoyés de Blois par un Politique mal-assuré à un sien ami aussi Politique de cette ville de Paris.</reg>
+          </seg>
+        </head>
+        <p rend="styled">
+          <seg xml:id="coppiedesmemoire00dg_s17">
+            <orig><lb/>Auec la reſponce laquelle a eſté deſcouuerte ſur vn Laquais<lb/>ſortant de ceſte ville, lequel a donné l'adreſſe dudict<lb/>Polytique au logis duquel leſdicts<lb/>Memoires ont eſté tronuez.</orig>
+            <reg resp="#relecture-claude">Avec la réponse laquelle a été découverte sur un Laquais sortant de cette ville, lequel a donné l'adresse dudit Politique au logis duquel lesdits Mémoires ont été trouvés.</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="coppiedesmemoire00dg_s18">
+            <orig><lb/>Contenant ſommairement &amp; au vray l'eſtat auquel<lb/>preſentement ſont les affaires du Roy &amp; de l'v¬<lb/>nion Catholique &amp; generalle de France.</orig>
+            <reg>Contenant sommairement et au vrai l'état auquel présentement sont les affaires du Roi et de l'union Catholique et générale de France.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="coppiedesmemoire00dg_s19"><orig><lb/><hi rend="drop-capital">M</hi>Onſieur, ie ne vous veux<lb/>point remettre au deuant<lb/>les bons fondemens &amp; pi¬<lb/>lotis ſur leſquels noſtre re¬<lb/>ciproque &amp; mutuelle amitié eſt de long<lb/>temps baſtie: car par la mention que<lb/>i'en ferois, il ſembleroit auſsi que ie fiſ¬<lb/>ſe quelque doute d'icelle:</orig><reg>MOnsieur, je ne vous veux point remettre au devant les bons fondements et pilotis sur lesquels notre réciproque et mutuelle amitié est de longtemps bâtie: car par la mention que j'en ferais, il semblerait aussi que je fisse quelque doute d'icelle:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s20"><orig>Mais ie vous<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$3/canvas"/><milestone unit="page" n="4"/><lb/>veux coniurer par là, de me fauoriſer<lb/>de tant que de me vouloir par la pre¬<lb/>miere aſſeuree commodité certiorer<lb/>de l'eſtat des affaires de par delà: com¬<lb/>ment elles ſont diſpoſees, comment ai¬<lb/>gries, comment adoucies, Brief quelle<lb/>opinion vous en auez:</orig><reg>Mais je vous veux conjurer par là, de me favoriser de tant que de me vouloir par la première assurée commodité certiorer de l'état des affaires de par delà: comment elles sont disposées, comment aigries, comment adoucies, Bref quelle opinion vous en avez:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s21"><orig>En vous ſuppliãt<lb/>auſsi de me dõner ſur le tout voſtre bõ<lb/>aduis: afin que ſuiuant iceluy ie me re¬<lb/>ſolue ou à bis ou à blanc, à ſuyure l'vn<lb/>ou l'autre party le plus aſſeuré &amp; fauo¬<lb/>rable.</orig><reg>En vous suppliant aussi de me donner sur le tout votre bon avis: afin que suivant icelui je me résolue ou à bis ou à blanc, à suivre l'un ou l'autre parti le plus assuré et favorable.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s22"><orig>Et pour ne vous laiſſer matiere<lb/>ny occaſion de m'eſconduire en vne ſi<lb/>iuſte priere, Ie me ſuis le premier mis en<lb/>mõ deuoir de vous repreſenter au vray<lb/>le cours des affaires de pardeça: afin que<lb/>enſemblemẽt s'il vous plaiſt nous puiſ¬<lb/>ſions nous reſoudre en quelque ſorte<lb/>pour cõſeruer,</orig><reg resp="#relecture-claude">Et pour ne vous laisser matière ni occasion de m'éconduire en une si juste prière, Je me suis le premier mis en mon devoir de vous représenter au vrai le cours des affaires de par deçà: afin que ensemblement s'il vous plaît nous puissions nous résoudre en quelque sorte pour conserver,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s23"><orig>&amp; nos vies, &amp; nos moyẽs<lb/>&amp; ſi peu de cõmoditez que Dieu nous<lb/>a diſperſez en ce miſerable ſiecle: auquel<lb/>ie voyois les choſes ſi embaraſſees que<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$4/canvas"/><milestone unit="page" n="5"/><lb/>d'oreſnauant ie m'y meſcognois tota¬<lb/>lement.</orig><reg resp="#relecture-claude">et nos vies, et nos moyens et si peu de commodités que Dieu nous a dispersés en ce misérable siècle: auquel je voyais les choses si embarrassées que dorénavant je m'y méconnais totalement.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s24">
+            <orig><lb/>I.</orig>
+            <reg>I.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s25"><orig><lb/>Ie commenceray donques par no¬<lb/>ſtre ſiege d'Orleans: duquel nous auõs<lb/>receu nouuelles que les cõpagnies des<lb/>Sieurs de Montigny &amp; de Fargy y ont<lb/>eſté deffaites par les aſsiegez: &amp; les mu¬<lb/>lets de bagage de Monſieur le grand<lb/>Prieur prins &amp; emmenez dedans la vil¬<lb/>le.</orig><reg resp="#relecture-claude">Je commencerai donc par notre siège d'Orléans: duquel nous avons reçu nouvelles que les compagnies des Sieurs de Montigny et de Fargy y ont été défaites par les assiégés: et les mulets de bagage de Monsieur le grand Prieur pris et emmenés dedans la ville.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s26"><orig>Le fils de Monſieur le Mareſchal de<lb/>Matignon, &amp; leſdicts Sieurs de Monti¬<lb/>gny &amp; de Fargys, auec quelques autres<lb/>Gentilshommes ſe ſont ſauuez à la fuit¬<lb/>te.</orig><reg>Le fils de Monsieur le Maréchal de Matignon, et lesdits Sieurs de Montigny et de Fargys, avec quelques autres Gentilshommes se sont sauvés à la fuite.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s27"><orig>Ie crains fort que ceſte deſroute ſera<lb/>cauſe que noſtredit ſiege deſcãpera biẽ<lb/>toſt, ſi deſia il n'eſt leué: attendu que ja<lb/>au parauant l'on nous auoit aſſeuré que<lb/>les forces du Roy s'y fondoient &amp; di¬<lb/>minuoient tous les iours à veüe d'œil:<lb/>meſmemẽt que ſi ceux de dedans ſe fuſ¬<lb/>ſent entrentẽdus qu'ils pouuoient d'vn<lb/>ſeul effort,</orig><reg resp="#relecture-claude">Je crains fort que cette déroute sera cause que notredit siège décampera bientôt, si déjà il n'est levé: attendu que jà auparavant l'on nous avait assuré que les forces du Roi s'y fondaient et diminuaient tous les jours à vue d'œil: mêmement que si ceux de dedans se fussent entrentendus qu'ils pouvaient d'un seul effort,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s28"><orig>tailler toꝰ les noſtres en pie¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$5/canvas"/><milestone unit="page" n="6"/><lb/>ces: mais qu'ils n'oſoiẽt librement faire<lb/>ſortie en gros: parce qu'ils n'eſtoient<lb/>pas aſſeurez du retour &amp; de la rentree,</orig><reg resp="#relecture-claude">tailler tous les nôtres en pièces: mais qu'ils n'osaient librement faire sortie en gros: parce qu'ils n'étaient pas assurés du retour et de la rentrée,</reg></seg><seg xml:id="coppiedesmemoire00dg_s29"><orig><lb/>pour la meſfiance grãde qui eſtoit par¬<lb/>my eux, laquelle targuoit d'auantage<lb/>les aſsiegeans que leurs propres forces.</orig><reg resp="#relecture-claude">pour la méfiance grande qui était parmi eux, laquelle targuait davantage les assiégeants que leurs propres forces.</reg></seg><seg xml:id="coppiedesmemoire00dg_s30"><orig><lb/>Nous ſçauons biẽ que le Roy a des bõs<lb/>ſeruiteurs dedans la ville: mais ils ſont<lb/>en beaucoup plus petit nombre que ſes<lb/>ennemis.</orig><reg>Nous savons bien que le Roi a des bons serviteurs dedans la ville: mais ils sont en beaucoup plus petit nombre que ses ennemis.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s31">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s32"><orig><lb/>Pour l'eſgard de Rouen le Roy re¬<lb/>ceut ces iours paſsez lettres de Mõſieur<lb/>de Carrouge, par leſquelles il mandoit<lb/>que ceux du Haure auoiẽt menacé Meſ¬<lb/>ſieurs de Rouën de ne plus leur laiſſer<lb/>paſſer aucunes commoditez ny de vi¬<lb/>ures ny autrement: &amp; de leur faire tous<lb/>les deſplaiſirs dont ils ſe pourroient ad¬<lb/>uiſer,</orig><reg resp="#relecture-claude">Pour l'égard de Rouen le Roi reçut ces jours passés lettres de Monsieur de Carouge, par lesquelles il mandait que ceux du Havre avaient menacé Messieurs de Rouen de ne plus leur laisser passer aucunes commodités ni de vivres ni autrement: et de leur faire tous les déplaisirs dont ils se pourraient aviser,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s33"><orig>s'ils n'ẽbraſſoient le party de l'v¬<lb/>nion &amp; de la religion Catholique.</orig><reg>s'ils n'embrassaient le parti de l'union et de la religion Catholique.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s34"><orig>Ce<lb/>qu'entendu par ceux de Rouen, auec<lb/>l'inclination qu'ils y auoient deſia, Ils<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$6/canvas"/><milestone unit="page" n="7"/><lb/>proteſterent en deux aſſemblees gene¬<lb/>rales qu'ils feirent entre eux,</orig><reg resp="#relecture-claude">Ce qu'entendu par ceux de Rouen, avec l'inclination qu'ils y avaient déjà, Ils protestèrent en deux assemblées générales qu'ils firent entre eux,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s35"><orig>de ne re¬<lb/>ceuoir ny admettre dedans leur ville<lb/>garniſons ny forces aucunes de la part<lb/>du Roy: diſans que la derniere fois que<lb/>il y fut, il leur apporta tant d'incõmo¬<lb/>dité &amp; au plat pays (ſans parler de leurs<lb/>femmes) qu'ils s'en reſſentoient enco¬<lb/>res.</orig><reg>de ne recevoir ni admettre dedans leur ville garnisons ni forces aucunes de la part du Roi: disant que la dernière fois que il y fut, il leur apporta tant d'incommodité et au plat pays (sans parler de leurs femmes) qu'ils s'en ressentaient encore.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s36"><orig>Occaſion, diſoiẽt-ils, qu'ils ne pou¬<lb/>uoient maintenãt que le ſouhaiter auſsi<lb/>loing d'eux que poſsible il en voudroit<lb/>eſtre pres: &amp; meſmement ils firent aſſa¬<lb/>uoir à mondit Sieur de Carouge qu'au<lb/>cas qu'il fiſt ſemblant d'entreprendre<lb/>quelque choſe contre eux &amp; leur reſo¬<lb/>lution,</orig><reg resp="#relecture-claude">Occasion, disaient-ils, qu'ils ne pouvaient maintenant que le souhaiter aussi loin d'eux que possible il en voudrait être près: et mêmement ils firent savoir à mondit Sieur de Carouge qu'au cas qu'il fît semblant d'entreprendre quelque chose contre eux et leur résolution,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s37"><orig>qu'il ne s'y trouueroit pas le plus<lb/>fort.</orig><reg>qu'il ne s'y trouverait pas le plus fort.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s38"><orig>Cela donna occaſion audict Sieur<lb/>de Carouge (comme il y en auoit aſſez<lb/>de matiere) de deſpecher ſoudain vn<lb/>courier au Roy pour, ſur l'aduertiſse¬<lb/>ment de cecy luy demãder ſecours.</orig><reg resp="#relecture-claude">Cela donna occasion audit Sieur de Carouge (comme il y en avait assez de matière) de dépêcher soudain un courrier au Roi pour, sur l'avertissement de ceci lui demander secours.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s39"><orig>Ce<lb/>que le Roy luy accorda &amp; luy enuoya<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$7/canvas"/><milestone unit="page" n="8"/><lb/>ſoudain quelques Suiſses: mais ſi toſt<lb/>que ceux de Rouen en furent aduertis,<lb/>quant &amp; quant ils manderent auſdicts<lb/>Suiſſes, que s'ils ſe vouloient appro¬<lb/>cher d'auantage qu'ils fiſſent leurs te¬<lb/>ſtaments de bonne heure.</orig><reg resp="#relecture-claude">Ce que le Roi lui accorda et lui envoya soudain quelques Suisses: mais sitôt que ceux de Rouen en furent avertis, quant et quant ils mandèrent auxdits Suisses, que s'ils se voulaient approcher davantage qu'ils fissent leurs testaments de bonne heure.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s40"><orig>Ce contre¬<lb/>mandement receu par les Suiſſes (qui<lb/>eſtoient deſia à deux lieues de Rouen)<lb/>euſt tant de force ſur eux qu'ils ne vou¬<lb/>lurent iamais paſſer outre, pour quel¬<lb/>que inſtance &amp; commandement qu'on<lb/>leur en peuſt faire.</orig><reg resp="#relecture-claude">Ce contremandement reçu par les Suisses (qui étaient déjà à deux lieues de Rouen) eut tant de force sur eux qu'ils ne voulurent jamais passer outre, pour quelque instance et commandement qu'on leur en pût faire.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s41">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s42"><orig><lb/>Or depuis cela, Mõſieur de Carou¬<lb/>ge à touſiours eſté veillé de ſi pres, que<lb/>ie n'eſtime pas qu'il puiſſe ny oſe d'o¬<lb/>reſnauant remuer quelque choſe.</orig><reg resp="#relecture-claude">Or depuis cela, Monsieur de Carouge a toujours été veillé de si près, que je n'estime pas qu'il puisse ni ose dorénavant remuer quelque chose.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s43"><orig>Et ce<lb/>qui luy eſt &amp; ſera le plus contraire, c'eſt<lb/>l'appuy &amp; le ſecours que ſon propre<lb/>fils donne aux habitans dudict Rouen,<lb/>lequel s'eſt bandé contre ſon Pere pour<lb/>embraſſer la cauſe &amp; le party deſdits ha¬<lb/>bitans, violant par là toutes les Loix &amp;<fw type="quiremarks"><lb/>de</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$8/canvas"/><milestone unit="page" n="9"/><lb/>de raiſon &amp; de nature.</orig><reg>Et ce qui lui est et sera le plus contraire, c'est l'appui et le secours que son propre fils donne aux habitants dudit Rouen, lequel s'est bandé contre son Père pour embrasser la cause et le parti desdits habitants, violant par là toutes les Lois et de raison et de nature.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s44">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s45"><orig><lb/>Quant à ceux de Troye, vous ſça¬<lb/>uez comment depuis la mort de Mon¬<lb/>ſieur de Guyſe, ils ſe ſont declarez ou¬<lb/>uertement contre le Roy, pour le par¬<lb/>ty des Catholiques:</orig><reg resp="#relecture-claude">Quant à ceux de Troyes, vous savez comment depuis la mort de Monsieur de Guise, ils se sont déclarés ouvertement contre le Roi, pour le parti des Catholiques:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s46"><orig>Ce qu'ils n'auoient<lb/>pas faict du viuant dudict Sieur de Guy¬<lb/>ſe.</orig><reg>Ce qu'ils n'avaient pas fait du vivant dudit Sieur de Guise.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s47"><orig>Enquoy le Roy a eſté bien deceu de<lb/>ſon expectation: car il en faiſoit aſſeuré<lb/>eſtat.</orig><reg>En quoi le Roi a été bien déçu de son expectation: car il en faisait assuré état.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s48">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s49"><orig><lb/>Monſieur de Tinteuille depuis n'a¬<lb/>guere auoit enuoyé audict Troye Mõ¬<lb/>ſieur de Villemoriẽ pour taſcher de les<lb/>reconuertir au ſeruice du Roy:</orig><reg resp="#relecture-claude">Monsieur de Tinteville depuis naguère avait envoyé audit Troyes Monsieur de Villemorien pour tâcher de les reconvertir au service du Roi:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s50"><orig>Mais ſi<lb/>toſt qu'ils eurẽt deſcouuert ſes menees,<lb/>ils le pourſuiuirẽt ſi viuement, que ſans<lb/>vn ſoudain pre-aduertiſſemẽt qu'il euſt<lb/>par l'vn de ſes gens (lequel en paſſant,<lb/>fortuitement en auoit ouy quelque<lb/>bruict ) indubitablement il y euſt per¬<lb/>du la vie. </orig><reg resp="#relecture-claude">Mais sitôt qu'ils eurent découvert ses menées, ils le poursuivirent si vivement, que sans un soudain pré-avertissement qu'il eut par l'un de ses gens (lequel en passant, fortuitement en avait ouï quelque bruit ) indubitablement il y eût perdu la vie.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s51">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s52"><orig><lb/>Auant-hier, ou le iour precedent,<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$9/canvas"/><milestone unit="page" n="10"/><lb/>vn marchant d'icy receut lettres dudict<lb/>Troye, par leſquelles on luy mandoit<lb/>d'vn certain officier du Roy, lequel<lb/>pour auoir parlé vn peu trop ouuerte¬<lb/>ment des troubles de ce temps à l'aduã¬<lb/>tage du Roy, auoit eſté maſſacré par la<lb/>commune:</orig><reg resp="#relecture-claude">Avant-hier, ou le jour précédent, un marchand d'ici reçut lettres dudit Troyes, par lesquelles on lui mandait d'un certain officier du Roi, lequel pour avoir parlé un peu trop ouvertement des troubles de ce temps à l'avantage du Roi, avait été massacré par la commune:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s53"><orig>Mais de cela nous n'en auõs<lb/>certitude que par leſdictes lettres: auſ¬<lb/>quelles ie ne donne point de foy.</orig><reg>Mais de cela nous n'en avons certitude que par lesdites lettres: auxquelles je ne donne point de foi.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s54"><orig>Il eſt<lb/>bien vray qu'vn artiſan y fuſt tué tout<lb/>au commencement de ce remuement,<lb/>pour auoir ſeulement dit, oyant la mort<lb/>de Mõſieur de Guyſe, qu'il eſtoit mor¬<lb/>tel comme vn autre.</orig><reg>Il est bien vrai qu'un artisan y fut tué tout au commencement de ce remuement, pour avoir seulement dit, oyant la mort de Monsieur de Guise, qu'il était mortel comme un autre.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s55">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s56"><orig><lb/>Quant à ceux de Poitiers le Roy<lb/>a fort taſché de les gaigner par promeſ¬<lb/>ſes &amp; belles offres:</orig><reg>Quant à ceux de Poitiers le Roi a fort tâché de les gagner par promesses et belles offres:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s57"><orig>Mais on n'en a ſceu<lb/>tirer autre raiſon ny reſponce, ſinõ que<lb/>ils portent tant de reſpect à la memoire<lb/>de deffunct Monſieur de Guyſe, duquel<lb/>ils tiennent la conſeruation de leurs<lb/>biens,</orig><reg>Mais on n'en a su tirer autre raison ni réponse, sinon que ils portent tant de respect à la mémoire de défunt Monsieur de Guise, duquel ils tiennent la conservation de leurs biens,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s58"><orig>la protection de leurs vies, &amp; la<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$10/canvas"/><milestone unit="page" n="11"/><lb/>manutention de leur ville, qu'ils ne ſe<lb/>rengeront iamais au ſeruice de celuy<lb/>qui la opprimé.</orig><reg resp="#relecture-claude">la protection de leurs vies, et la manutention de leur ville, qu'ils ne se rangeront jamais au service de celui qui l'a opprimé.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s59">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s60">
+            <orig><lb/>Ceux de Dijon n'ont pas mieux fait<lb/>que les autres: car auſsi toſt qu'ils ſceu¬<lb/>rent la mort de Monſieur de Guyſe, ils<lb/>conſtituerent priſonniers quelques of¬<lb/>ficiers du Roy, &amp; mirent garniſons aux<lb/>logis d'aucuns Conſeilliers de leur Par¬<lb/>lement.</orig>
+            <reg resp="#relecture-claude">Ceux de Dijon n'ont pas mieux fait que les autres: car aussitôt qu'ils surent la mort de Monsieur de Guise, ils constituèrent prisonniers quelques officiers du Roi, et mirent garnisons aux logis d'aucuns Conseillers de leur Parlement.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s61">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s62"><orig><lb/>Ceux d'Angers ſont de meſme fa¬<lb/>rine &amp; auſsi peu zelez au ſeruice du Roy<lb/>que les autres: car ils ont tant faict que<lb/>ils ſe voyent auiourd'huy les plus forts.</orig><reg>Ceux d'Angers sont de même farine et aussi peu zélés au service du Roi que les autres: car ils ont tant fait que ils se voient aujourd'hui les plus forts.</reg></seg><seg xml:id="coppiedesmemoire00dg_s63"><orig><lb/>Et combien que l'vne &amp; l'autre ville ſe<lb/>ſoit aſſez declaree, toutesfois le Roy<lb/>n'eſt pas encores hors d'eſperãce de les<lb/>ramener toutes deux à ſa deuotion.</orig><reg resp="#relecture-claude">Et combien que l'une et l'autre ville se soit assez déclarée, toutefois le Roi n'est pas encore hors d'espérance de les ramener toutes deux à sa dévotion.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s64"><orig>Et<lb/>à ceſt effect il y a ſecrettement enuoyé<lb/>quelques perſonnages entendus &amp; fa¬<lb/>ctieux (que vous cognoiſſez) pour y pra¬<lb/>tiquer des hommes &amp; y negotier ce<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$11/canvas"/><milestone unit="page" n="12"/><lb/>qu'ils pourront.</orig><reg>Et à cet effet il y a secrètement envoyé quelques personnages entendus et factieux (que vous connaissez) pour y pratiquer des hommes et y négocier ce qu'ils pourront.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s65">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s66">
+            <orig><lb/>Pour l'eſgard de la Picardie, exce¬<lb/>pté Sainct Quentin &amp; Boulongne, nous<lb/>l'auons toute perdue, ſans eſperance de<lb/>recouuremẽt, ſi ce n'eſt à belles forces.</orig>
+            <reg resp="#relecture-claude">Pour l'égard de la Picardie, excepté Saint-Quentin et Boulogne, nous l'avons toute perdue, sans espérance de recouvrement, si ce n'est à belles forces.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s67">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s68"><orig><lb/>Les Picards ont prins vn paſſe¬<lb/>droict plus grand que les autres: car ils<lb/>ont faict publier par tout le païs, def¬<lb/>fences treſ-expreſſes à tous Seigneurs,</orig><reg resp="#relecture-claude">Les Picards ont pris un passe-droit plus grand que les autres: car ils ont fait publier par tout le pays, défenses très expresses à tous Seigneurs,</reg></seg><seg xml:id="coppiedesmemoire00dg_s69"><orig><lb/>Gentils-hommes &amp; autres de quelque<lb/>qualité qu'ils ſoyent, de monter à che¬<lb/>ual, n'y s'armer en quelque façon que<lb/>ce ſoit pour le ſeruice du Roy: ains ſeu¬<lb/>lement pour l'vnion generale des Ca¬<lb/>tholiques de la France.</orig><reg resp="#relecture-claude">Gentilshommes et autres de quelque qualité qu'ils soient, de monter à cheval, ni s'armer en quelque façon que ce soit pour le service du Roi: ains seulement pour l'union générale des Catholiques de la France.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s70"><orig>Et au cas que<lb/>quelqu'vn ou pluſieurs vueillent cõtre¬<lb/>uenir, &amp; de faict qu'il contreuiennent à<lb/>telles deffẽces, ils ont permis aux com¬<lb/>munes &amp; à toutes perſonnes de ſe ruer<lb/>ſur eux,</orig><reg resp="#relecture-claude">Et au cas que quelqu'un ou plusieurs veuillent contrevenir, et de fait qu'ils contreviennent à telles défenses, ils ont permis aux communes et à toutes personnes de se ruer sur eux,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s71"><orig>auec pouuoir &amp; liberté de les<lb/>aſſommer: &amp; de là d'aller ruiner abba¬<lb/>tre &amp; foudroyer leurs maiſons, ou cha¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$12/canvas"/><milestone unit="page" n="13"/><lb/>ſteaux, ce qu'ils ont tous proteſté &amp; iu¬<lb/>ré de faire &amp; garder inuiolablemẽt iuſ¬<lb/>ques à la mort.</orig><reg>avec pouvoir et liberté de les assommer: et de là d'aller ruiner abattre et foudroyer leurs maisons, ou châteaux, ce qu'ils ont tous protesté et juré de faire et garder inviolablement jusques à la mort.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s72">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s73">
+            <orig><lb/>Mais ſi vous voyez ainſi, le Roy<lb/>grandement affligé par dehors: croyez<lb/>qu'il ne l'eſt guere moins chez luy, teſ¬<lb/>moing meſme que pluſieurs de ſes gar¬<lb/>des ſe desbandent, &amp; s'en vont trouuer<lb/>les vns Monſieur du Maine, les autres le<lb/>Cheualier d'Aumalle, &amp; les autres s'en<lb/>retournent à Paris.</orig>
+            <reg resp="#relecture-claude">Mais si vous voyez ainsi, le Roi grandement affligé par dehors: croyez qu'il ne l'est guère moins chez lui, témoin même que plusieurs de ses gardes se débandent, et s'en vont trouver les uns Monsieur du Maine, les autres le Chevalier d'Aumalle, et les autres s'en retournent à Paris.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s74">
+            <orig><lb/>XIII.</orig>
+            <reg>XIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s75"><orig><lb/>Et puis au plus fort de ſes affaires,<lb/>comment penſez vous que la mort de<lb/>la Royne ſa mere luy eſt venue mal à<lb/>propos?</orig><reg>Et puis au plus fort de ses affaires, comment pensez vous que la mort de la Reine sa mère lui est venue mal à propos?</reg></seg> <seg xml:id="coppiedesmemoire00dg_s76"><orig>Certes i'eſtime qu'il ne ſe peut<lb/>aſſez exprimer.</orig><reg>Certes j'estime qu'il ne se peut assez exprimer.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s77"><orig>Auſsi depuis icelle mort<lb/>ie le trouue fort chãgé &amp; touſiours fort<lb/>mesfiant, voire de la moitié plus qu'il<lb/>n'eſtoit au parauant: car il ne s'aſſeure<lb/>quaſi plus de perſonne,</orig><reg resp="#relecture-claude">Aussi depuis icelle mort je le trouve fort changé et toujours fort méfiant, voire de la moitié plus qu'il n'était auparavant: car il ne s'assure quasi plus de personne,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s78"><orig>ce qui nous eſt<lb/>vn grandiſsime malheur, voire le vray<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$13/canvas"/><milestone unit="page" n="14"/><lb/>moyen par lequel ſes affaires &amp; les no¬<lb/>ſtres receuront beaucoup de diminu¬<lb/>tion &amp; de retardement,</orig><reg>ce qui nous est un grandissime malheur, voire le vrai moyen par lequel ses affaires et les nôtres recevront beaucoup de diminution et de retardement,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s79"><orig>&amp; poſsible en<lb/>fin vne ruine certaine &amp; ineuitable.</orig><reg>et possible enfin une ruine certaine et inévitable.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s80">
+            <orig><lb/>XIIII.</orig>
+            <reg>XIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s81"><orig><lb/>Mais encor n'y a-il choſe iuſques icy<lb/>qui ait rendu le Roy ſi penſif &amp; eſtonné<lb/>que la declaration de la Sorbonne, tou¬<lb/>chant la diſpence qu'elle dit &amp; aſſeure<lb/>que ſes ſubiects ont de l'obeiſſance que<lb/>ils luy deuoient, &amp; de la fidelité qu'ils<lb/>luy auoiẽt iuree:</orig><reg>Mais encor n'y a-t-il chose jusques ici qui ait rendu le Roi si pensif et étonné que la déclaration de la Sorbonne, touchant la dispense qu'elle dit et assure que ses sujets ont de l'obéissance que ils lui devaient, et de la fidélité qu'ils lui avaient jurée:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s82"><orig>A laquelle declaratiõ,<lb/>penſant apporter quelque antidote, &amp;<lb/>la rendre par là infructueuſe, il aſſembla<lb/>quelque nombre d'Eueſques &amp; d'au¬<lb/>tres Eccleſiaſtiques, pour leur faire de¬<lb/>clarer ladite Declaration &amp; reſolution<lb/>nulle, &amp; de nul effect, &amp; du tout incom¬<lb/>petente:</orig><reg resp="#relecture-claude">À laquelle déclaration, pensant apporter quelque antidote, et la rendre par là infructueuse, il assembla quelque nombre d'Évêques et d'autres Ecclésiastiques, pour leur faire déclarer ladite Déclaration et résolution nulle, et de nul effet, et du tout incompétente:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s83"><orig>Mais ils rapporterent tous au<lb/>Roy qu'il les prioit d'vne choſe du tout<lb/>impoſsible à eux, d'autant que la Sorbõ¬<lb/>ne n'auoit rien decreté que ſuyuant &amp;<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$14/canvas"/><milestone unit="page" n="15"/><lb/>conformément aux Saincts Concils &amp;<lb/>Decrets, leſquels perſonne ne ſçauroit<lb/>contredire.</orig><reg>Mais ils rapportèrent tous au Roi qu'il les priait d'une chose du tout impossible à eux, d'autant que la Sorbonne n'avait rien décrété que suivant et conformément aux Saints Concils et Décrets, lesquels personne ne saurait contredire.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s84">
+            <orig><lb/>XV.</orig>
+            <reg>XV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s85"><orig><lb/>Or voila l'eſtat d'vne partie des af¬<lb/>faires de pardeça, leſquels ie vous ay<lb/>repreſenté ſans flatterie &amp; tels qu'ils ſõt<lb/>à mon grãd regret, mais la verité,</orig><reg resp="#relecture-claude">Or voilà l'état d'une partie des affaires de par deçà, lesquels je vous ai représenté sans flatterie et tels qu'ils sont à mon grand regret, mais la vérité,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s86"><orig>la peur<lb/>qui m'en reuient, l'obligation dont ie<lb/>vous ſuis attenu, &amp; le deſir que i'ay que<lb/>vous en vſiez de meſme en mõ endroit,<lb/>m'y ont neceſſairement contrainct.</orig><reg>la peur qui m'en revient, l'obligation dont je vous suis attenu, et le désir que j'ai que vous en usiez de même en mon endroit, m'y ont nécessairement contraint.</reg></seg></p>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s87">
+            <orig><lb/>Quant à l'autre partie elle vous ap¬<lb/>portera vn peu plus de contentement.</orig>
+            <reg>Quant à l'autre partie elle vous apportera un peu plus de contentement.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s88">
+            <orig><lb/>XVI.</orig>
+            <reg>XVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s89"><orig><lb/>Premierement la Royne d'Angle¬<lb/>terre a offert au Roy ſecours, &amp; de ſes<lb/>moyens, &amp; de ſon pouuoir, en le priant<lb/>de cõtinuer ſes pointes, &amp; diſant qu'en<lb/>tous cas elle luy promet touſiours de le<lb/>releuer d'vne mauuaiſe cheute,</orig><reg>Premièrement la Reine d'Angleterre a offert au Roi secours, et de ses moyens, et de son pouvoir, en le priant de continuer ses pointes, et disant qu'en tous cas elle lui promet toujours de le relever d'une mauvaise chute,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s90"><orig>mais ie<lb/>n'en fais pas de cela grand bouclier:<lb/>car i'eſtime la conſolation bien deſo¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$15/canvas"/><milestone unit="page" n="16"/><lb/>lee laquelle ne propoſe qu'vn remede<lb/>au mal.</orig><reg>mais je n'en fais pas de cela grand bouclier: car j'estime la consolation bien désolée laquelle ne propose qu'un remède au mal.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s91">
+            <orig><lb/>XVII.</orig>
+            <reg>XVII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s92"><orig><lb/>Quant aux forces du Roy de Nauar¬<lb/>re, nous en ſommes treſ-aſſeurez: car<lb/>outre qu'il l'auoit deſia promis, il en¬<lb/>uoya encor ces iours paſſez vers le Roy<lb/>Monſieur,</orig><reg>Quant aux forces du Roi de Navarre, nous en sommes très assurés: car outre qu'il l'avait déjà promis, il envoya encor ces jours passés vers le Roi Monsieur,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s93"><orig>de Roquelaure, tãt pour l'aſ¬<lb/>ſeurer de ſon ſeruice, qu'auſsi pour les<lb/>Trefues que le Roy &amp; luy ont accor¬<lb/>dees reſpectiuement par enſemble.</orig><reg>de Roquelaure, tant pour l'assurer de son service, qu'aussi pour les Trêves que le Roi et lui ont accordées respectivement par ensemble.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s94">
+            <orig><lb/>XVIII.</orig>
+            <reg>XVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s95"><orig><lb/>Ledict Sieur de Roquelaure n'eſtoit<lb/>pas ſeulement enuoyé pour ceſte aſſeu¬<lb/>rãce &amp; trefues: mais pour pluſieurs au¬<lb/>tres chefs, leſquels nous ne ſçauons en¬<lb/>cor' ny quels il ſõt, ny quelle reſolutiõ<lb/>le Roy luy en a donné, d'autãt q̃ le Roy<lb/>s'y tient le plus couuert qu'il peut:</orig><reg resp="#relecture-claude">Ledit Sieur de Roquelaure n'était pas seulement envoyé pour cette assurance et trêves: mais pour plusieurs autres chefs, lesquels nous ne savons encor' ni quels ils sont, ni quelle résolution le Roi lui en a donné, d'autant que le Roi s'y tient le plus couvert qu'il peut:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s96"><orig>Mais<lb/>il me ſemble qu'il ſeroit plus expedient<lb/>pour luy qu'on s'apperceuſt de ce qu'il<lb/>negotie auec ledit Roy de Nauarre, que<lb/>de ſa ruine &amp; de la noſtre: car les diſsi¬<fw type="quiremarks"><lb/>mula¬</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$16/canvas"/><milestone unit="page" n="17"/><lb/>mulations qu'il y veut apporter (pour<lb/>paſſer outre a des choſes qui ſeront de<lb/>plus mal-aiſee digeſtion à nos ennemis<lb/>que leſdites trefues) le rendent plus tar¬<lb/>dif au boute-hors de ſes cõceptions,</orig><reg resp="#relecture-claude">Mais il me semble qu'il serait plus expédient pour lui qu'on s'aperçût de ce qu'il négocie avec ledit Roi de Navarre, que de sa ruine et de la nôtre: car les dissimulations qu'il y veut apporter (pour passer outre à des choses qui seront de plus malaisée digestion à nos ennemis que lesdites trêves) le rendent plus tardif au boute-hors de ses conceptions,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s97"><orig>&amp;<lb/>deſſeins, &amp; ce pendant nos affaires s'ac¬<lb/>culent, &amp; demeurent là.</orig><reg>et desseins, et cependant nos affaires s'acculent, et demeurent là.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s98"><orig>Nos ennemis<lb/>ne perdent point de temps, &amp; nous le<lb/>prodiguons eſciemment.</orig><reg resp="#relecture-claude">Nos ennemis ne perdent point de temps, et nous le prodiguons sciemment.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s99">
+            <orig><lb/>XX.</orig>
+            <reg>XX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s100"><orig><lb/>L'on parle icy que le Roy veut faire<lb/>declarer ſõ ſucceſſeur à la courõne Mõ¬<lb/>ſieur le grand Prieur de France, mais ie<lb/>ne vous en puis rien aſſeurer, ſinon que<lb/>il en eſt grand bruict: neantmoins ie le<lb/>croy mal-aiſement:</orig><reg resp="#relecture-claude">L'on parle ici que le Roi veut faire déclarer son successeur à la couronne Monsieur le grand Prieur de France, mais je ne vous en puis rien assurer, sinon que il en est grand bruit: néanmoins je le crois malaisément:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s101"><orig>Car par ce moyen<lb/>le Roy neceſsiteroit ſes affaires &amp; ſon<lb/>Roiaume à vne combuſtion tres-gran¬<lb/>de, d'autant qu'indubitablement ceſte<lb/>declaration ſeruiroit d'allumette à la<lb/>maiſon de Bourbon pour faire la guer¬<lb/>re au Roy,</orig><reg resp="#relecture-claude">Car par ce moyen le Roi nécessiterait ses affaires et son Royaume à une combustion très grande, d'autant qu'indubitablement cette déclaration servirait d'allumette à la maison de Bourbon pour faire la guerre au Roi,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s102"><orig>&amp; ainſi il ſe creeroit touſ¬<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$17/canvas"/><milestone unit="page" n="18"/><lb/>iours d'auantage d'ennemis, dont il a<lb/>deſia ſans cela, aſſez copieux nombre.</orig><reg resp="#relecture-claude">et ainsi il se créerait toujours davantage d'ennemis, dont il a déjà sans cela, assez copieux nombre.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s103">
+            <orig><lb/>XX.</orig>
+            <reg>XX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s104"><orig><lb/>Monſieur de Montpenſier &amp; Mon¬<lb/>ſieur le Prince ſon Fils ſont en chemin<lb/>pour venir trouuer le Roy, Ils ſont ſui¬<lb/>uis de beaucoup de Gentilshõmes, leſ¬<lb/>quels pour la plus part venoiẽt icy,</orig><reg>Monsieur de Montpensier et Monsieur le Prince son Fils sont en chemin pour venir trouver le Roi, Ils sont suivis de beaucoup de Gentilshommes, lesquels pour la plupart venaient ici,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s105"><orig>eſti¬<lb/>mans que la mort de Monſieur de Guy¬<lb/>ſe euſt terminé la guerre, mais ils ſe ver¬<lb/>ront trompez de tout le Ciel.</orig><reg>estimant que la mort de Monsieur de Guise eût terminé la guerre, mais ils se verront trompés de tout le Ciel.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s106">
+            <orig><lb/>XXI.</orig>
+            <reg>XXI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s107">
+            <orig><lb/>Quant à Niort ie ne vous en mande<lb/>rien, parce que vous ſçauez comme le<lb/>tout s'y eſt paſſé, &amp; que Monſieur de<lb/>Malicorne y a laiſſé entrer les gens du<lb/>Roy de Nauarre ſans coup ferir.</orig>
+            <reg>Quant à Niort je ne vous en mande rien, parce que vous savez comme le tout s'y est passé, et que Monsieur de Malicorne y a laissé entrer les gens du Roi de Navarre sans coup férir.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s108">
+            <orig><lb/>XXII.</orig>
+            <reg>XXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s109"><orig><lb/>Quant à Chaalons en Champagne,<lb/>vous ſçauez auſsi (comme i'eſtime) qu'il<lb/>eſt à la deuotion du Roy, &amp; que Mon¬<lb/>ſieur de Tinteuille eſt dedans qui y<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$18/canvas"/><milestone unit="page" n="19"/><lb/>commande.</orig><reg resp="#relecture-claude">Quant à Châlons en Champagne, vous savez aussi (comme j'estime) qu'il est à la dévotion du Roi, et que Monsieur de Tinteville est dedans qui y commande.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s110"><orig>Toutesfois il eſt encor à<lb/>craindre que ceux du dedans ne veuil¬<lb/>lent tenir deux cordes en leur arc (com¬<lb/>me l'on dit) &amp; ſe reſeruer touſiours la<lb/>puiſſance de ſe pouuoir rẽger du coſté<lb/>de l'vn ou l'autre party, lequel ils ver¬<lb/>ront auec le temps eſtre le plus fort.</orig><reg resp="#relecture-claude">Toutefois il est encor à craindre que ceux du dedans ne veuillent tenir deux cordes en leur arc (comme l'on dit) et se réserver toujours la puissance de se pouvoir ranger du côté de l'un ou l'autre parti, lequel ils verront avec le temps être le plus fort.</reg></seg></p>
+        <p><seg xml:id="coppiedesmemoire00dg_s111"><orig><lb/>L'occaſion que i'ay de ceſte mesfian¬<lb/>ce, c'eſt qu'ils ne veulent pas permettre<lb/>que Monſieur de Tinteuille s'y rende<lb/>le plus fort, dont le Roy a bon aduer¬<lb/>tiſſement.</orig><reg resp="#relecture-claude">L'occasion que j'ai de cette méfiance, c'est qu'ils ne veulent pas permettre que Monsieur de Tinteville s'y rende le plus fort, dont le Roi a bon avertissement.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s112"><orig>Occaſion qu'il a commandé<lb/>audit Sieur de Tinteuille par deux deſ¬<lb/>peſches conſecutiues, qu'il y mette ſi<lb/>bõne garniſon qu'il luy en puiſſe touſ¬<lb/>iours rendre bon compte.</orig><reg resp="#relecture-claude">Occasion qu'il a commandé audit Sieur de Tinteville par deux dépêches consécutives, qu'il y mette si bonne garnison qu'il lui en puisse toujours rendre bon compte.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s113"><orig>Dieu vueille<lb/>qu'il le puiſſe ainſi effectuer: car la ville<lb/>eſt de grandiſsime importance pour e¬<lb/>ſtre forte &amp; bien munie comme vous<lb/>ſçauez.</orig><reg>Dieu veuille qu'il le puisse ainsi effectuer: car la ville est de grandissime importance pour être forte et bien munie comme vous savez.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s114">
+            <orig><lb/>XXIII.</orig>
+            <reg>XXIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s115"><orig><lb/>Pour le ſurplus, ledit Sieur de Tinte¬<lb/>uille s'y comporte tres-bien.</orig><reg resp="#relecture-claude">Pour le surplus, ledit Sieur de Tinteville s'y comporte très bien.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s116"><orig>Il faict des<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$19/canvas"/><milestone unit="page" n="20"/><lb/>courſes tout aux enuirõs, il arreſte tous<lb/>les courriers.</orig><reg>Il fait des courses tout aux environs, il arrête tous les courriers.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s117"><orig>Il en a fouillé &amp; retenu<lb/>quelque temps deux qui eſtoient en¬<lb/>uoyez de la part de Mõſieur le Duc de<lb/>Lorraine vers Monſieur d'Aumalle, &amp;<lb/>Meſsieurs de Paris.</orig><reg>Il en a fouillé et retenu quelque temps deux qui étaient envoyés de la part de Monsieur le Duc de Lorraine vers Monsieur d'Aumalle, et Messieurs de Paris.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s118"><orig>La ſubſtãce des deſ¬<lb/>peſches qu'ils portoient, ie ne la ſçay<lb/>pas, mais elle eſt aſſez aiſee à preſu¬<lb/>mer.</orig><reg>La substance des dépêches qu'ils portaient, je ne la sais pas, mais elle est assez aisée à présumer.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s119">
+            <orig><lb/>XXIIII.</orig>
+            <reg>XXIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s120"><orig><lb/>Quãd M. de Tinteuille ſe ſera acquis<lb/>plus de creance &amp; d'intelligence dans<lb/>Chaalons, il promet au Roy qu'il fera<lb/>des courſes iuſques en Lorraine, ce qui<lb/>reſiouit tellement le Roy,</orig><reg resp="#relecture-claude">Quand M. de Tinteville se sera acquis plus de créance et d'intelligence dans Châlons, il promet au Roi qu'il fera des courses jusques en Lorraine, ce qui réjouit tellement le Roi,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s121"><orig>que cela cõ¬<lb/>trepoiſe vne partie des faſcheries qu'il<lb/>reçoit d'infinis autres endroits, leſquel¬<lb/>les encor qu'elles ſoiẽt grãdes &amp; ineſti¬<lb/>mables,</orig><reg>que cela contrepoise une partie des fâcheries qu'il reçoit d'infinis autres endroits, lesquelles encor qu'elles soient grandes et inestimables,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s122"><orig>ſi eſt-ce qu'il les diſsimule le plꝰ<lb/>qu'il peut, mais ce n'eſt ſi dextrement<lb/>qu'on ne remarque aiſement en ſon vi¬<lb/>ſage aſſez de martel &amp; d'inquietude,</orig><reg resp="#relecture-claude">si est-ce qu'il les dissimule le plus qu'il peut, mais ce n'est si dextrement qu'on ne remarque aisément en son visage assez de martel et d'inquiétude,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s123"><orig>&amp;<lb/>poſsible beaucoup d'eſtonnement, &amp;<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$20/canvas"/><milestone unit="page" n="21"/><lb/>de peur qu'il a, de ſe veoir ſi mal traicté<lb/>en tant de villes de ſon Royaume, &amp;<lb/>crains, pour le recognoiſtre ingenuë¬<lb/>mẽt,</orig><reg resp="#relecture-claude">et possible beaucoup d'étonnement, et de peur qu'il a, de se voir si mal traité en tant de villes de son Royaume, et crains, pour le reconnaître ingénument,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s124"><orig>qu'il ſe courbera, &amp; poſsible qu'en<lb/>fin il ſuccombera ſoubs le fais de tant<lb/>d'affaires &amp; de triſteſſes qu'iceux trai¬<lb/>nent infailliblement apres ſoy.</orig><reg resp="#relecture-claude">qu'il se courbera, et possible qu'enfin il succombera sous le faix de tant d'affaires et de tristesses qu'iceux traînent infailliblement après soi.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s125">
+            <orig><lb/>XXV.</orig>
+            <reg>XXV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s126"><orig><lb/>Et vous diray neantmoins qu'a voir<lb/>noz actiõs &amp; deportemẽs, l'on ne nous<lb/>iugeroit pas ſeulement affairez, ou biẽ<lb/>l'on nous eſtimeroit quãt &amp; quant pu¬<lb/>rement inſenſibles: car nous ne nous eſ¬<lb/>mouuons quaſi non plus,</orig><reg resp="#relecture-claude">Et vous dirai néanmoins qu'à voir nos actions et déportements, l'on ne nous jugerait pas seulement affairés, ou bien l'on nous estimerait quant et quant purement insensibles: car nous ne nous émouvons quasi non plus,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s127"><orig>que ſi le Roy<lb/>eſtoit encor paiſiblement iouiſſant de<lb/>ſon Roiaume, &amp; que ſes ennemis &amp; ſub¬<lb/>iects ne ſe fuſſent aucunement rebellez<lb/>contre lui.</orig><reg>que si le Roi était encor paisiblement jouissant de son Royaume, et que ses ennemis et sujets ne se fussent aucunement rebellés contre lui.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s128">
+            <orig><lb/>XXVI.</orig>
+            <reg>XXVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s129"><orig><lb/>Quand on dit au Roy que les Pariſi¬<lb/>ens ſõt tres reſolus à ceſte guerre, Que<lb/>ils y veulẽt expoſer tout leurs moyens,<lb/>&amp; le ſãg d'eux &amp; de leurs enfans,</orig><reg>Quand on dit au Roi que les Parisiens sont très résolus à cette guerre, Que ils y veulent exposer tout leurs moyens, et le sang d'eux et de leurs enfants,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s130"><orig>Qu'ils<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$21/canvas"/><milestone unit="page" n="22"/><lb/>ſont bien à craindre, ſi ce n'eſt pour leur<lb/>valeur, à tout le moins tant par ce qu'ils<lb/>tiennent le principal nerf de la guerre<lb/>par deuers eux,</orig><reg resp="#relecture-claude">Qu'ils sont bien à craindre, si ce n'est pour leur valeur, à tout le moins tant parce qu'ils tiennent le principal nerf de la guerre par devers eux,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s131"><orig>qui eſt l'argent, qu'auſsi<lb/>de Paris deppend la reſolutiõ generale<lb/>de toute la France:</orig><reg>qui est l'argent, qu'aussi de Paris dépend la résolution générale de toute la France:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s132"><orig>Il ſe mocque de tout<lb/>cela, &amp; dit qu'il cognoiſt les Pariſiens<lb/>mieux qu'homme de ſõ Roiaume, Qu'il<lb/>ſ'aſſeure, puis que leur Roy Guiſard eſt<lb/>mort, que par conſequent leur coura¬<lb/>ge eſt amorty: &amp; qu'en tous cas qu'ils<lb/>n'ont qu'vne boutade ſur leur paué.</orig><reg>Il se moque de tout cela, et dit qu'il connaît les Parisiens mieux qu'homme de son Royaume, Qu'il s'assure, puisque leur Roi Guisard est mort, que par conséquent leur courage est amorti: et qu'en tous cas qu'ils n'ont qu'une boutade sur leur pavé.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s133"><orig>Et<lb/>pour l'eſgard de l'argẽt, Qu'ils ſõt trop<lb/>mal-aiſez au deſgel, Que tel qui fait pa¬<lb/>rade de dõner mil eſcuz, ne donera pas<lb/>mil ſols quand ſe viendra au fait &amp; au<lb/>prẽdre.</orig><reg resp="#relecture-claude">Et pour l'égard de l'argent, Qu'ils sont trop malaisés au dégel, Que tel qui fait parade de donner mil écus, ne donnera pas mille sols quand ce viendra au fait et au prendre.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s134"><orig>Bref que ſur ſon honneur, il reſ¬<lb/>pond que deuãt qui les ait laiſſé en trẽ¬<lb/>pe deux ou trois moys, qu'ils ſerõt con¬<lb/>traints de venir à lui &amp; lui crier miſeri¬<lb/>corde: &amp; lors qu'il en ſçaura bien tirer<lb/>ſa raiſon par vne punition ſi cruelle &amp;<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$22/canvas"/><milestone unit="page" n="23"/><lb/>exemplaire qu'ils ſeruiront de frayeur<lb/>à tous leurs adherents &amp; confederez.</orig><reg resp="#relecture-claude">Bref que sur son honneur, il répond que devant qu'il les ait laissé en trempe deux ou trois mois, qu'ils seront contraints de venir à lui et lui crier miséricorde: et lors qu'il en saura bien tirer sa raison par une punition si cruelle et exemplaire qu'ils serviront de frayeur à tous leurs adhérents et confédérés.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s135">
+            <orig><lb/>XXVII.</orig>
+            <reg>XXVII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s136">
+            <orig><lb/>Quand on lui parle de M. du Maine,<lb/>il dit qu'il ſera biẽ empeſché de ſe main¬<lb/>tenir en ſon gouuernement, &amp; qu'il ſe<lb/>gardera biẽ de leuer la teſte plus hault,<lb/>Mais ie croy qu'il n'en dit pas tout ce<lb/>qu'il en penſe.</orig>
+            <reg>Quand on lui parle de M. du Maine, il dit qu'il sera bien empêché de se maintenir en son gouvernement, et qu'il se gardera bien de lever la tête plus haut, Mais je crois qu'il n'en dit pas tout ce qu'il en pense.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s137">
+            <orig><lb/>XXVIII.</orig>
+            <reg>XXVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s138"><orig><lb/>Que pleuſt à Dieu que nous fuſsiõs à<lb/>recommencer nos ieux:</orig><reg>Que plût à Dieu que nous fussions à recommencer nos jeux:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s139"><orig>Las nous pen¬<lb/>ſions qu'ils ſe conuertiroient en ioyeu¬<lb/>ſes Comedies, mais ie crains que la fin<lb/>les nous fera appeller Tragedies bien<lb/>ſanglantes.</orig><reg>Las nous pensions qu'ils se convertiraient en joyeuses Comédies, mais je crains que la fin les nous fera appeler Tragédies bien sanglantes.</reg></seg></p>
+        <p><seg xml:id="coppiedesmemoire00dg_s140"><orig><lb/>Quant à moy ie n'en eus oncques<lb/>bonne eſperance, &amp; encores maintenãt<lb/>moins que iamais:</orig><reg>Quant à moi je n'en eus oncques bonne espérance, et encore maintenant moins que jamais:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s141"><orig>Car ie ne veoy point<lb/>de moyen par lequel le Roy puiſſe re¬<lb/>conqueſter en toute ſa vie, ſeulement<lb/>le dixſme de ce qu'il a perdu en vn<lb/>moment de temps.<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$23/canvas"/><milestone unit="page" n="24"/></orig><reg resp="#relecture-claude">Car je ne vois point de moyen par lequel le Roi puisse reconquêter en toute sa vie, seulement le dixième de ce qu'il a perdu en un moment de temps.</reg></seg></p>
+        <p><seg xml:id="coppiedesmemoire00dg_s142"><orig><lb/>Que ſi aucuns de ſes predeceſſeurs<lb/>auec grandes finances, bonne quantité<lb/>d'hommes, &amp; l'aſſeurance du cœur d'i¬<lb/>ceux (qui eſt vn rempart inexpugnable)<lb/>ont eſté bien employez &amp; empeſchez<lb/>au recouurement d'vne ſeulle villette<lb/>eſtrangee de leur obeiſſance,</orig><reg resp="#relecture-claude">Que si aucuns de ses prédécesseurs avec grandes finances, bonne quantité d'hommes, et l'assurance du cœur d'iceux (qui est un rempart inexpugnable) ont été bien employés et empêchés au recouvrement d'une seule villette étrangée de leur obéissance,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s143"><orig>Quelle eſ¬<lb/>perance peut-il auiourd'huy auoir de<lb/>recouurer vne centaine de villes fortes<lb/>&amp; aguerries qui ſe ſont declarees cõtre<lb/>luy?</orig><reg>Quelle espérance peut-il aujourd'hui avoir de recouvrer une centaine de villes fortes et aguerries qui se sont déclarées contre lui?</reg></seg> <seg xml:id="coppiedesmemoire00dg_s144"><orig>Car (&amp; ie le confeſſe à grand regret)<lb/>il n'a ny fonds ny argent, ny eſperance<lb/>d'en auoir.</orig><reg resp="#relecture-claude">Car (et je le confesse à grand regret) il n'a ni fonds ni argent, ni espérance d'en avoir.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s145"><orig>Il n'auoit pas trois cens hõ¬<lb/>mes aupres de lui quand les huict cens<lb/>harquebuſiers luy arriuerẽt que Mon¬<lb/>ſieur d'Eſpernon luy enuoya.</orig><reg>Il n'avait pas trois cents hommes auprès de lui quand les huit cents arquebusiers lui arrivèrent que Monsieur d'Épernon lui envoya.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s146"><orig>Il n'a in¬<lb/>telligence quelconque en ſon Roiau¬<lb/>me: au contraire vous voyez que tous<lb/>ſes ſubiets &amp; toutes ſes villes s'vniſſent<lb/>pour ſe bander contre lui.</orig><reg>Il n'a intelligence quelconque en son Royaume: au contraire vous voyez que tous ses sujets et toutes ses villes s'unissent pour se bander contre lui.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s147"><orig>De credence<lb/>ie croy qu'il en aura d'oreſnauant fort<lb/>peu parmi les eſtrangers: encor qu'il<fw type="quiremarks"><lb/>nous</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$24/canvas"/><milestone unit="page" n="25"/><lb/>nous en promette grand ſecours.</orig><reg resp="#relecture-claude">De crédence je crois qu'il en aura dorénavant fort peu parmi les étrangers: encor qu'il nous en promette grand secours.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s148"><orig>Mais<lb/>pour moy, ie vous aſſeure que ce ſe¬<lb/>cours là eſt auſſi loing de mon eſperan¬<lb/>ce, qu'il eſt proche de mõ deſir.</orig><reg>Mais pour moi, je vous assure que ce secours là est aussi loin de mon espérance, qu'il est proche de mon désir.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s149"><orig>Premie¬<lb/>rement l'Italien ny viendra pas, l'Eſpa¬<lb/>gnol encor moins, l'Allemant ſe ſou¬<lb/>uiendra du traictement qu'il y a receu,<lb/>des promeſſes inaccomplies qu'on lui à<lb/>faictes, des payements qu'on luy doibt.</orig><reg resp="#relecture-claude">Premièrement l'Italien n'y viendra pas, l'Espagnol encor moins, l'Allemand se souviendra du traitement qu'il y a reçu, des promesses inaccomplies qu'on lui a faites, des paiements qu'on lui doit.</reg></seg><seg xml:id="coppiedesmemoire00dg_s150"><orig><lb/>Et ſans tout cela: encor ne marchera-il<lb/>qu'en vertu, de ce dõt nous auons fau¬<lb/>te, ou pluſtoſt penurie tres-extreſme.</orig><reg resp="#relecture-claude">Et sans tout cela: encor ne marchera-t-il qu'en vertu, de ce dont nous avons faute, ou plutôt pénurie très extrême.</reg></seg></p>
+        <p>
+          <seg xml:id="coppiedesmemoire00dg_s151">
+            <orig><lb/>Ce ſont les raiſons &amp; particularitez<lb/>qui me font quaſi deſeſperer, que le<lb/>Roy ſe puiſſe iamais ſortir du Labyrin¬<lb/>the ou il s'eſt precipité &amp; nous apres<lb/>luy.</orig>
+            <reg resp="#relecture-claude">Ce sont les raisons et particularités qui me font quasi désespérer, que le Roi se puisse jamais sortir du Labyrinthe où il s'est précipité et nous après lui.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s152">
+            <orig><lb/>XXIX.</orig>
+            <reg>XXIX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s153"><orig><lb/>Mais ie crains de vous ennuyer de ce<lb/>diſcours, auquel certes ie me ſuis d'auã¬<lb/>tage engaigé que ie n'auois enuie du<lb/>commancement.</orig><reg>Mais je crains de vous ennuyer de ce discours, auquel certes je me suis davantage engagé que je n'avais envie du commencement.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s154"><orig>Ie vous diray toutes¬<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$25/canvas"/><milestone unit="page" n="26"/><lb/>fois encor vn mot des Eſtatz leſquels<lb/>ſont concluz &amp; arreſtez:</orig><reg>Je vous dirai toutefois encor un mot des États lesquels sont conclus et arrêtés:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s155"><orig>Car des Lun¬<lb/>dy dernier XVI. de ce mois, Monſieur<lb/>l'Archeueſque de Bourges &amp; Monſieur<lb/>de Briſſac feirent leurs Harangues tant<lb/>pour le Clergé que pour la Nobleſſe.</orig><reg>Car dès Lundi dernier XVI. de ce mois, Monsieur l'Archevêque de Bourges et Monsieur de Brissac firent leurs Harangues tant pour le Clergé que pour la Noblesse.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s156"><orig>Ie<lb/>ne ſçay pas le nom de celui qui fut eſleu<lb/>&amp; ſubrogé au lieu du Preuoſt des Mar¬<lb/>chans de Paris pour le tiers Eſtat.</orig><reg>Je ne sais pas le nom de celui qui fut élu et subrogé au lieu du Prévôt des Marchands de Paris pour le tiers État.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s157"><orig>Quãt<lb/>aux deputez ils ſont maintenant quaſi<lb/>tous partis de ceſte ville: vray eſt qu'en<lb/>la concluſion deſdits Eſtats: il n'y en<lb/>auoit pas la moitié de tous ceux qui y<lb/>eſtoient au parauant la mort de Mon¬<lb/>ſieur de Guiſe:</orig><reg>Quant aux députés ils sont maintenant quasi tous partis de cette ville: vrai est qu'en la conclusion desdits États: il n'y en avait pas la moitié de tous ceux qui y étaient auparavant la mort de Monsieur de Guise:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s158"><orig>Car elle apporta vn tel<lb/>eſtonnement, que de cent &amp; dix depu¬<lb/>tez qui eſtoient icy pour la Nobleſſe<lb/>deuant Noel, apres la feſte il ne ſ'y en<lb/>trouua plus que trentedeux: leſquels<lb/>encor pour la pluſpart n'auoient peu eſ¬<lb/>chapper.</orig><reg resp="#relecture-claude">Car elle apporta un tel étonnement, que de cent et dix députés qui étaient ici pour la Noblesse devant Noël, après la fête il ne s'y en trouva plus que trente-deux: lesquels encor pour la plupart n'avaient pu échapper.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s159"><orig>Voila ce qui ſe peut dire pour<lb/>le preſent de nos affaires.</orig><reg>Voilà ce qui se peut dire pour le présent de nos affaires.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s160"><orig>Ie vous ſuplie<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$26/canvas"/><milestone unit="page" n="27"/><lb/>encor vne autre fois bien humblement<lb/>d'vſer de reciproque enuers moy &amp; ex¬<lb/>cuſer la liberté de mon ſtil.</orig><reg resp="#relecture-claude">Je vous supplie encor une autre fois bien humblement d'user de réciproque envers moi et excuser la liberté de mon style.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s161"><orig>A laquelle<lb/>ie me ſuis laiſſé aller vn peu plus hardi¬<lb/>ment, pour l'aſſeurance que nous a¬<lb/>uons pardeça que les Pariſiens ne font<lb/>aucune difficulté ny refuz de l'entree<lb/>de leur ville: &amp; qu'ils ſe rendent ſeule¬<lb/>ment difficiles pour la ſortie (Ie trouue<lb/>toutesfois ceſte pratique fort nouuelle<lb/>pour ſe bien aſſeurer d'vne ville) Auſsi<lb/>que ie me faicts biẽ fort que le porteur<lb/>de la preſente eſt tãt aduiſé,</orig><reg resp="#relecture-claude">À laquelle je me suis laissé aller un peu plus hardiment, pour l'assurance que nous avons par deçà que les Parisiens ne font aucune difficulté ni refus de l'entrée de leur ville: et qu'ils se rendent seulement difficiles pour la sortie (Je trouve toutefois cette pratique fort nouvelle pour se bien assurer d'une ville) Aussi que je me fais bien fort que le porteur de la présente est tant avisé,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s162"><orig>qui ſe pren¬<lb/>dra biẽ garde d'eux:</orig><reg>qui se prendra bien garde d'eux:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s163"><orig>Car ſãs cela i'euſſe<lb/>eſté poſsible auſsi retenu à tout ce que<lb/>ie vous ay recité que i'y ay eſté libre &amp;<lb/>facile.</orig><reg>Car sans cela j'eusse été possible aussi retenu à tout ce que je vous ai récité que j'y ai été libre et facile.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s164">
+            <orig><lb/>XXX.</orig>
+            <reg>XXX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s165"><orig><lb/>Ainſi que i'acheuois hier ce propos,<lb/>&amp; que ie voulois fermer la preſente, les<lb/>nouuelles arriuerent en ceſte ville que<lb/>les Pariſiens (à l'imitation de ceux de<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$27/canvas"/><milestone unit="page" n="28"/><lb/>Dijon) auoient conſtituez priſonniers<lb/>en la Baſtille tous les Preſidents &amp; Cõ¬<lb/>ſeillers de la Cour de Parlemẽt (fort peu<lb/>exceptez) Aucuns &amp; plus probablemẽt<lb/>dient qu'il n'y a eü d'empriſonnez que<lb/>ceux qui leur eſtoiẽt ſuſpects.</orig><reg>Ainsi que j'achevais hier ce propos, et que je voulais fermer la présente, les nouvelles arrivèrent en cette ville que les Parisiens (à l'imitation de ceux de Dijon) avaient constitués prisonniers en la Bastille tous les Présidents et Conseillers de la Cour de Parlement (fort peu exceptés) Aucuns et plus probablement disent qu'il n'y a eu d'emprisonnés que ceux qui leur étaient suspects.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s166"><orig>Mais ſoit<lb/>l'vn ou l'autre vray, il me ſemble qu'ils<lb/>n'ont pas ſeulement immité ceux de<lb/>Dijon: mais qu'ils ont largement com¬<lb/>menté ſur leurs œuures.</orig><reg>Mais soit l'un ou l'autre vrai, il me semble qu'ils n'ont pas seulement imité ceux de Dijon: mais qu'ils ont largement commenté sur leurs œuvres.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s167"><orig>Or on dit que<lb/>les raiſons deſdites captures ſõt en pre¬<lb/>mier lieu, par ce que la Cour de Parle¬<lb/>ment n'auoit voulu faire ny parfaire le<lb/>proces à Dubelloy, s'excuſant qu'elle<lb/>auoit les mains liees:</orig><reg resp="#relecture-claude">Or on dit que les raisons desdites captures sont en premier lieu, parce que la Cour de Parlement n'avait voulu faire ni parfaire le procès à Dubelloy, s'excusant qu'elle avait les mains liées:</reg></seg> <seg xml:id="coppiedesmemoire00dg_s168"><orig>Aquoy, dit-on, les<lb/>Pariſiens reſpondirent qu'elle les auoit<lb/>dõques eü trop libres &amp; legeres a con¬<lb/>damner le Breton.</orig><reg resp="#relecture-claude">À quoi, dit-on, les Parisiens répondirent qu'elle les avait donc eu trop libres et légères à condamner le Breton.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s169"><orig>L'autre raiſon par<lb break="no"/>çe que les empriſonnez auoient eſté<lb/>trop lents, voire &amp; retifs à s'vnir auec<lb/>eux, &amp; à authoriſer les leuees d'hom¬<lb/>mes &amp; de deniers qu'ils font.</orig><reg resp="#relecture-claude">L'autre raison parce que les emprisonnés avaient été trop lents, voire et rétifs à s'unir avec eux, et à autoriser les levées d'hommes et de deniers qu'ils font.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s170"><orig>Ou poſ¬<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$28/canvas"/><milestone unit="page" n="29"/><lb/>ſible à cauſe de leurs vies &amp; deporte¬<lb/>mens precedens.</orig><reg>Ou possible à cause de leurs vies et déportements précédents.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s171"><orig>Aucuns diſent encor,<lb/>pour n'auoir voulu verifier la declara¬<lb/>tion de la Sorbonne.</orig><reg>Aucuns disent encor, pour n'avoir voulu vérifier la déclaration de la Sorbonne.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s172">
+            <orig><lb/>XXXI.</orig>
+            <reg>XXXI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s173"><orig><lb/>Quoy que s'en ſoit le Roy fuſt fort<lb/>eſtonné, receuãt la nouuelle, diſant que<lb/>cela ſe tourneroit en conſequẽce pour<lb/>ſes autres villes, &amp; qu'il s'esbaiſſoit que<lb/>ſes Officiers de Paris ayent eſté ſi peu<lb/>forts &amp; entenduz.</orig><reg resp="#relecture-claude">Quoi que c'en soit le Roi fut fort étonné, recevant la nouvelle, disant que cela se tournerait en conséquence pour ses autres villes, et qu'il s'ébahissait que ses Officiers de Paris aient été si peu forts et entendus.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s174"><orig>Puis ayant quelque<lb/>peu ruminé cela, Il ſe tourna vers Mon¬<lb/>ſieur Do, &amp; luy diſt ces mots, quaſi en<lb/>le menaſſant, Ce ſont voz jeux Do, vous<lb/>voyez maintenant que vous me perdez.</orig><reg resp="#relecture-claude">Puis ayant quelque peu ruminé cela, Il se tourna vers Monsieur d'O, et lui dit ces mots, quasi en le menaçant, Ce sont vos jeux d'O, vous voyez maintenant que vous me perdez.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="coppiedesmemoire00dg_s175">
+            <orig><lb/>XXXII.</orig>
+            <reg>XXXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="coppiedesmemoire00dg_s176"><orig><lb/>Auiourd'huy le Roy a eſté toute la<lb/>matinee au conſeil ſur ce fait là: &amp; tiens<lb/>de bõne part qu'il en eſt ſi eſfrayé, auec<lb/>le peu d'aſſeurãce qu'il auoit deſia,</orig><reg resp="#relecture-claude">Aujourd'hui le Roi a été toute la matinée au conseil sur ce fait là: et tiens de bonne part qu'il en est si effrayé, avec le peu d'assurance qu'il avait déjà,</reg></seg> <seg xml:id="coppiedesmemoire00dg_s177"><orig>qu'il<lb/>a mis en deliberation s'il deuroit eſlar¬<lb/>gir les priſonniers qu'il tient: tant pour<pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$29/canvas"/><milestone unit="page" n="30"/><lb/>la deliurance de tous ſes Officiers, que<lb/>pour arreſter le cours des choſes qui ſe<lb/>braſſent contre luy &amp; ſon Eſtat.</orig><reg>qu'il a mis en délibération s'il devrait élargir les prisonniers qu'il tient: tant pour la délivrance de tous ses Officiers, que pour arrêter le cours des choses qui se brassent contre lui et son État.</reg></seg></p>
+        <p><seg xml:id="coppiedesmemoire00dg_s178"><orig><lb/>Ie vous ſupplie ſatisfaiſant à ma prie¬<lb/>re, Par meſme moyen me mander la ve¬<lb/>rité de ce dernier chef par plus prõpte<lb/>voye, s'il vous plaiſt, que de ce porteur:<lb/>car il ſeiournera quelque temps à Paris,<lb/>où il eſt enuoyé pour apprẽdre la lan¬<lb/>gue, &amp; s'il peut quelque credence.</orig><reg resp="#relecture-claude">Je vous supplie satisfaisant à ma prière, Par même moyen me mander la vérité de ce dernier chef par plus prompte voie, s'il vous plaît, que de ce porteur: car il séjournera quelque temps à Paris, où il est envoyé pour apprendre la langue, et s'il peut quelque crédence.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s179"><orig>Icy<lb/>donques, Apres vous auoir bien hum¬<lb/>blement baiſé les mains, Ie priray le<lb/>Seigneur vous prodiguer,</orig><reg>Ici donc, Après vous avoir bien humblement baisé les mains, Je prierai le Seigneur vous prodiguer,</reg></seg></p>
+        <p rend="styled"><seg xml:id="coppiedesmemoire00dg_s180"><orig><lb/>Monſieur ſes ſainctes graces &amp; me te¬<lb/>nir aux voſtres.</orig><reg>Monsieur ses saintes grâces et me tenir aux vôtres.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s181"><orig>De Bloys ce dixneu¬<lb/>fieſme Ianuier.</orig><reg>De Blois ce dix-neuvième Janvier.</reg></seg> <seg xml:id="coppiedesmemoire00dg_s182"><orig>1589.</orig><reg>1589.</reg></seg></p>
+        <signed>
+          <seg xml:id="coppiedesmemoire00dg_s183">
+            <orig><lb/>Voſtre ſeruiteur &amp; treſ-aſſeuré<lb/>amy D. G.</orig>
+            <reg>Votre serviteur et très assuré ami D. G.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/coppiedesmemoire00dg%2Fcoppiedesmemoire00dg_jp2.zip%2Fcoppiedesmemoire00dg_jp2%2Fcoppiedesmemoire00dg_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/coppiedesmemoire00dg$31/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

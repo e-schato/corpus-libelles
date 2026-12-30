@@ -1,0 +1,759 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Seconde oraison funebre du treschrestien et puissant roy de France, Charles 9. ... prononcee en l'eglise S. Denys en France, le treizieme iour du mois de Iuillet, 1574. Par A. Sorbin, dit De Saincte Foy, ..</title>
+        <author>
+          <persName>Arnaud Sorbin</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="32">32 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0190</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Arnaud Sorbin</persName>
+          </author>
+          <title>Seconde oraison funebre du treschrestien et puissant roy de France, Charles 9. ... prononcee en l'eglise S. Denys en France, le treizieme iour du mois de Iuillet, 1574. Par A. Sorbin, dit De Saincte Foy, ..</title>
+          <publisher>chez Guillaume Chaudiere, rue sainct Iaques, à l'enseigne du Temps, &amp; de l'Homme sauuage</publisher>
+          <date when="1574">1574</date>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Roma</settlement>
+            <repository>Biblioteca nazionale centrale di Roma</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <respStmt>
+                  <resp>Images</resp>
+                  <orgName>Google Books</orgName>
+                </respStmt>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">bub_gb_7r1mxZewBtYC</idno>
+                <idno type="ARK">ark:/13960/t7tn14x6r</idno>
+                <ref target="https://archive.org/details/bub_gb_7r1mxZewBtYC">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="high">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb340040079">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="DigitizationArtefactZone">
+            <catDesc>élément étranger au livre, dû à la numérisation</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PQuoted">
+            <catDesc>longue citation détachée du texte : <gi>quote</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-15">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-15">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-15">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0190</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0000.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$0/canvas"/>
+          <ab>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s1">
+              <orig><lb/>SECONDE</orig>
+              <reg>SECONDE</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s2">
+              <orig><lb/>ORAISON FV¬<lb/>NEBRE DV TRES¬<lb/>CHRESTIEN ET PVISSANT</orig>
+              <reg resp="#relecture-claude">ORAISON FUNÈBRE DU TRÈS CHRÉTIEN ET PUISSANT</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s3">
+              <orig><lb/>Roy de France, CHARLES IX.</orig>
+              <reg>Roi de France, CHARLES IX.</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s4">
+              <orig><lb/>Prince debonnaire, propugnateur</orig>
+              <reg>Prince débonnaire, propugnateur</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s5">
+              <orig><lb/>de la Foy, &amp; amateur des bons eſ¬<lb/>prits: Pronõcee en l'Egliſe S. Denys</orig>
+              <reg>de la Foi, et amateur des bons esprits: Prononcée en l'Église S. Denis</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s6">
+              <orig><lb/>en Frãce, le treizieme iour du mois</orig>
+              <reg resp="#relecture-claude">en France, le treizième jour du mois</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s7">
+              <orig><lb/>de Iuillet, M.D.LXXIIII.</orig>
+              <reg>de Juillet, M.D.LXXIIII.</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s8">
+              <orig><lb/>Par A. Sorbin, dit De Saincte Foy,</orig>
+              <reg resp="#relecture-claude">Par A. Sorbin, dit De Sainte-Foy,</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s9">
+              <orig><lb/>ſon Predicateur ordinaire.</orig>
+              <reg>son Prédicateur ordinaire.</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s10">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s11">
+              <orig><lb/>Chez Guillaume Chaudiere, rue ſainct Iaques, à</orig>
+              <reg resp="#relecture-claude">Chez Guillaume Chaudière, rue Saint-Jacques, à</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s12">
+              <orig><lb/>l'enſeigne du Temps, &amp; de l'Homme ſauuage.</orig>
+              <reg>l'enseigne du Temps, et de l'Homme sauvage.</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s13">
+              <orig><lb/>M. D. LXXIIII.</orig>
+              <reg>M. D. LXXIIII.</reg>
+            </seg>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s14">
+              <orig><lb/>AVEC PRIVILEGE DV ROY.</orig>
+              <reg>AVEC PRIVILÈGE DU ROI.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>(4)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0001.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0002.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$2/canvas"/>
+        <milestone unit="page" n="2"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s15">
+            <orig><lb/>SECONDE ORAISON<lb/>funebre du treſchreſtien &amp; puißant<lb/>Roy de France, CHARLES IX.</orig>
+            <reg resp="#relecture-claude">SECONDE ORAISON funèbre du très chrétien et puissant Roi de France, CHARLES IX.</reg>
+          </seg>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s16">
+            <orig><lb/>Prince debonnaire, propugnateur de<lb/>la Foy, &amp; amateur des bons eſprits:</orig>
+            <reg>Prince débonnaire, propugnateur de la Foi, et amateur des bons esprits:</reg>
+          </seg>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s17">
+            <orig><lb/>Prononcee en l'Egliſe S. Denys en<lb/>France, le treizieme iour du mois de<lb/>Iuillet, M. D. LXXIIII.</orig>
+            <reg resp="#relecture-claude">Prononcée en l'Église S. Denis en France, le treizième jour du mois de Juillet, M. D. LXXIIII.</reg>
+          </seg>
+        </head>
+        <quote><seg xml:id="bub_gb_7r1mxZewBtYC_s18"><orig><lb/><hi rend="drop-capital">R</hi>EVERTATVR<lb/>puluis in terram<lb/>ſuã, vnde erat: &amp;<lb/>ſpiritus redeat ad<lb/>Deum, qui dedit<lb/>illũ.</orig><reg>REVERTATUR pulvis in terram suam, unde erat: et spiritus redeat ad Deum, qui dedit illum.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s19"><orig>Eccleſiaſt.12.</orig><reg>Ecclesiast.12.</reg></seg></quote>
+        <p><seg xml:id="bub_gb_7r1mxZewBtYC_s20"><orig><lb/>ON dit com¬<lb/>munement, qu'à chacun le ſien<lb/>ce n'eſt pas trop.</orig><reg>ON dit communément, qu'à chacun le sien ce n'est pas trop.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s21"><orig>Et c'eſt pourquoy<lb/>les anciens Iuriſconſultes, parlans<lb/>de la Iuſtice diſtributiue, l'ont defi¬<lb/>nie pour vne conſtante &amp; perpe¬<lb/>tuelle volonté, rendant à vn chacũ<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0003.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$3/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>ce qui luy appartient.</orig><reg resp="#relecture-claude">Et c'est pourquoi les anciens Jurisconsultes, parlant de la Justice distributive, l'ont définie pour une constante et perpétuelle volonté, rendant à un chacun ce qui lui appartient.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s22"><orig>A quoy ſ'ac¬<lb/>corde fort bien ſainct Auguſtin, di¬<lb/>ſant, Moderamen iuſtitiæ eſt ſua cuique<lb/>tribuere:</orig><reg>À quoi s'accorde fort bien saint Augustin, disant, Moderamen justitiæ est sua cuique tribuere:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s23"><orig>Le deuoir de Iuſtice eſt de<lb/>rendre à vn chacun ce qui luy ap¬<lb/>partiẽt. lequel deuoir Nature ſem¬<lb/>ble obſeruer preſque en l'ordre de<lb/>toutes choſes, diſtribuant à chacu¬<lb/>ne ce qui luy appartient,</orig><reg>Le devoir de Justice est de rendre à un chacun ce qui lui appartient. lequel devoir Nature semble observer presque en l'ordre de toutes choses, distribuant à chacune ce qui lui appartient,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s24"><orig>ſans con¬<lb/>fuſion aucune: à fin que les hõmes<lb/>apprennent, à l'imitation de leur<lb/>Dieu, de qui ils portent l'image, à<lb/>diſtribuer toutes choſes ſelon le<lb/>deuoir d'icelle iuſtice.</orig><reg>sans confusion aucune: afin que les hommes apprennent, à l'imitation de leur Dieu, de qui ils portent l'image, à distribuer toutes choses selon le devoir d'icelle justice.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s25"><orig>Telle fut la<lb/>reſponſe, que noſtre Seigneur feit<lb/>aux diſciples des Phariſiens, deſi¬<lb/>reux de le ſurprendre au langage,<lb/>&amp; à ces fins luy propoſans la que¬<lb/>ſtiõ du tribut: qu'il rembarra ainſi,<lb/>Rendez à Ceſar les choſes qui ſont<lb/>à Ceſar, &amp; à Dieu celles qui ſont à<lb/>Dieu.</orig><reg>Telle fut la réponse, que notre Seigneur fit aux disciples des Pharisiens, désireux de le surprendre au langage, et à ces fins lui proposant la question du tribut: qu'il rembarra ainsi, Rendez à César les choses qui sont à César, et à Dieu celles qui sont à Dieu.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s130"><orig><lb/>Auguſt. lib.</orig><reg>August. lib.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s131"><orig><lb/>2. de Geneſ.<lb/>ad literam.<lb/>cap.27.</orig><reg resp="#relecture-claude">2. de Genes. ad litteram. cap.27.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s132"><orig><lb/>Matt.22.</orig><reg>Matt.22.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s26"><orig>Cela, diſt-il, apres leur auoir<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0004.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$4/canvas"/><milestone unit="page" n="3"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>demandé quelque piece de mon¬<lb/>noye, qui luy fut ſoudain mõſtree,<lb/>&amp; leur auoir demandé à qui eſtoit<lb/>l'image &amp; eſcriteau d'icelle: qu'ils<lb/>reſpondirent eſtre celle de Ceſar.</orig><reg resp="#relecture-claude">Cela, dit-il, après leur avoir demandé quelque pièce de monnaie, qui lui fut soudain montrée, et leur avoir demandé à qui était l'image et écriteau d'icelle: qu'ils répondirent être celle de César.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s27"><orig><lb/>En quoy (comme dit S. Ambroiſe)<lb/>nous ſommes inſtruits à recercher<lb/>la qualité de l'image que nous por¬<lb/>tons, &amp; apprẽdre à payer le didrag¬<lb/>me, ou moictié de ſa valeur, ſelon<lb/>le preſcrit de la Loy, pour le ra¬<lb/>chapt de noſtre ame.</orig><reg resp="#relecture-claude">En quoi (comme dit S. Ambroise) nous sommes instruits à rechercher la qualité de l'image que nous portons, et apprendre à payer le didrachme, ou moitié de sa valeur, selon le prescrit de la Loi, pour le rachat de notre âme.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s28"><orig>Et en ce con¬<lb/>ſiſte principalement ce que nous<lb/>deuons à l'obſeruation de ceſte iu¬<lb/>ſtice diſtributiue, que Iamblichus<lb/>meſme a eſtimé diſtribution de de¬<lb/>uoir ſelon les dignitez des perſon¬<lb/>nes,</orig><reg>Et en ce consiste principalement ce que nous devons à l'observation de cette justice distributive, que Jamblichus même a estimé distribution de devoir selon les dignités des personnes,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s29"><orig>ou qualitez des choſes, hon¬<lb/>neurs, tributs &amp; recompenſes: &amp;<lb/>par le moyen de ceſte iuſte diſtri¬<lb/>bution on ſ'achemine peu à peu à<lb/>celle ſaincte Iuſtice,</orig><reg resp="#relecture-claude">ou qualités des choses, honneurs, tributs et récompenses: et par le moyen de cette juste distribution on s'achemine peu à peu à celle sainte Justice,</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s133"><orig><lb/>Ambroſ. ad<lb/>Iuſtũ epi.</orig><reg resp="#relecture-claude">Ambros. ad Justum epi.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s134"><orig>1.</orig><reg>1.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s135"><orig><lb/>Exod.</orig><reg>Exod.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s136"><orig>30.</orig><reg>30.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s137"><orig><lb/>Iamblich.<lb/>epiſt. ad<lb/>Anatol.</orig><reg>Jamblich. epist. ad Anatol.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s30"><orig>ou iuſte ſain¬<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0005.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$5/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>cteté, que Platon meſmes n'a point<lb/>ignoree, &amp; qu'il dit eſtre tellement<lb/>ſemblable à la ſaĩcteté, qu'il n'eſt riẽ<lb/>de plus ſemblable: de maniere que<lb/>quelle la iuſtice,</orig><reg resp="#relecture-claude">ou juste sainteté, que Platon mêmes n'a point ignorée, et qu'il dit être tellement semblable à la sainteté, qu'il n'est rien de plus semblable: de manière que quelle la justice,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s31"><orig>telle la ſaĩcteté (dit<lb/>il) &amp; quelle la ſaincteté, telle la iu¬<lb/>ſtice.</orig><reg resp="#relecture-claude">telle la sainteté (dit il) et quelle la sainteté, telle la justice.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s32"><orig>Et pourautãt q̃ ſommes com<lb break="no"/>poſez de deux matieres, l'vne ter¬<lb/>rienne, &amp; l'autre celeſte: à ceſte cau<lb break="no"/>ſe, pour le peché contracté en Adã,<lb/>nous deuons tribut à la terre &amp; au<lb/>ciel, ſelõ ce qui fut dit à Adã (le pere<lb/>des hommes pecheurs) du deuoir<lb/>deu à la terre:</orig><reg resp="#relecture-claude">Et pour autant que sommes composés de deux matières, l'une terrienne, et l'autre céleste: à cette cause, pour le péché contracté en Adam, nous devons tribut à la terre et au ciel, selon ce qui fut dit à Adam (le père des hommes pécheurs) du devoir dû à la terre:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s33"><orig>Puluis es, &amp; in puluerẽ<lb/>reuerteris, Tu es poulſiere, Adam, &amp;<lb/>retourneras en poulſiere: l'ame ce<lb/>pendãt reſeruee à celuy qui l'a dõ¬<lb/>nee.</orig><reg resp="#relecture-claude">Pulvis es, et in pulverem reverteris, Tu es poussière, Adam, et retourneras en poussière: l'âme cependant réservée à celui qui l'a donnée.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s34"><orig>Et c'eſt pourquoy S. Bernard,<lb/>parlãt de ceſte cõditiõ de mort cõ¬<lb/>mune à toꝰ, diſoit, Grãdis ſanè eſt hæc<lb/>ſententia, ſed non ſine miſericordiæ tẽpe¬<lb/>ramento:</orig><reg resp="#relecture-claude">Et c'est pourquoi S. Bernard, parlant de cette condition de mort commune à tous, disait, Grandis sane est hæc sententia, sed non sine misericordiæ temperamento:</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s138"><orig><lb/>Plato in<lb/>Protagora.</orig><reg>Plato in Protagora.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s139"><orig><lb/>Geneſ.</orig><reg>Genes.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s140"><orig>3.</orig><reg>3.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s141"><orig><lb/>Bernardus<lb/>in verba Sa¬<lb/>pien.</orig><reg>Bernardus in verba Sapien.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s142"><orig>Serm.</orig><reg>Serm.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s35"><orig>Ceſte ſentence, certes, eſt<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0006.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$6/canvas"/><milestone unit="page" n="4"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>grãde (dit-il) mais non ſans tẽpera¬<lb/>mẽt de miſericorde: pourueu q̃ noꝰ<lb/>nous preniõs garde à la cõſeruatiõ<lb/>de l'image celeſte, pour fidelement<lb/>la rendre à qui il appartient, luy di¬<lb/>ſant, comme il eſt eſcrit, Tolle quod<lb/>tuum eſt, Prẽ ce qui eſt à toy.</orig><reg resp="#relecture-claude">Cette sentence, certes, est grande (dit-il) mais non sans tempérament de miséricorde: pourvu que nous nous prenions garde à la conservation de l'image céleste, pour fidèlement la rendre à qui il appartient, lui disant, comme il est écrit, Tolle quod tuum est, Prends ce qui est à toi.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s36"><orig>Qu'eſt-<lb/>ce que l'Apoſtre nous perſuade, di¬<lb/>ſant, Sicut portauimus imaginem terre¬<lb/>ni, ita &amp; portemus imaginem cœleſtis:</orig><reg resp="#relecture-claude">Qu'est-ce que l'Apôtre nous persuade, disant, Sicut portavimus imaginem terreni, ita et portemus imaginem cælestis:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s37"><orig><lb/>Comme nous auons porté l'image<lb/>du terrien Adam, tant en conditiõ<lb/>de terreſtre nature, qu'en tache de<lb/>peché, ainſi portons l'image du ce¬<lb/>leſte?</orig><reg>Comme nous avons porté l'image du terrien Adam, tant en condition de terrestre nature, qu'en tache de péché, ainsi portons l'image du céleste?</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s38"><orig>A fin que nous rẽdions à Ce¬<lb/>ſar le terreſtre ce qui luy appartiẽt,<lb/>&amp; au celeſte ce qui luy eſt deu, qui<lb/>eſt la moictié du didragme, princi¬<lb/>pale partie de l'homme, ſçauoir l'a¬<lb/>me, en laquelle reluit principale¬<lb/>ment la diuine image de Dieu.</orig><reg resp="#relecture-claude">Afin que nous rendions à César le terrestre ce qui lui appartient, et au céleste ce qui lui est dû, qui est la moitié du didrachme, principale partie de l'homme, savoir l'âme, en laquelle reluit principalement la divine image de Dieu.</reg></seg><note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s143"><orig><lb/>Matth.</orig><reg>Matth.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s144"><orig>20.</orig><reg>20.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s145"><orig><lb/>1. Corin.</orig><reg>1. Corin.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s146"><orig>15.</orig><reg>15.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s147"><orig><lb/>Geneſ.</orig><reg>Genes.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s148"><orig>2.<lb/>Pſal.</orig><reg>2. Psal.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s149"><orig>4.</orig><reg>4.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s39"><orig><lb/>Signatum eſt ſuper nos lumen vultus<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0007.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$7/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>tui, Domine:</orig><reg>Signatum est super nos lumen vultus tui, Domine:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s40"><orig>La lumiere de ta face,<lb/>Seigneur, eſt marquee ſur nous.</orig><reg>La lumière de ta face, Seigneur, est marquée sur nous.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s41"><orig>A<lb/>quoy ſi nous nous diſpoſons heu¬<lb/>reuſemẽt, aduenãt l'heure du paye¬<lb/>ment, chacun pourra dire ſans re¬<lb/>gret, ce à quoy l'Eccleſiaſte nous<lb/>inſtruit par ces propos, Reuertatur<lb/>puluis in terram ſuam, vnde erat, &amp;<lb/>ſpiritus redeat ad Deum, qui dedit illum:</orig><reg resp="#relecture-claude">À quoi si nous nous disposons heureusement, advenant l'heure du paiement, chacun pourra dire sans regret, ce à quoi l'Ecclesiaste nous instruit par ces propos, Revertatur pulvis in terram suam, unde erat, et spiritus redeat ad Deum, qui dedit illum:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s42"><orig><lb/>Retourne la poulſiere en ſa terre,<lb/>d'où elle eſtoit, &amp; l'eſprit à Dieu, ꝗ<lb/>l'a donné.</orig><reg resp="#relecture-claude">Retourne la poussière en sa terre, d'où elle était, et l'esprit à Dieu, qui l'a donné.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s43"><orig>Paroles certes, qui pro¬<lb/>uenantes de la bouche d'vn bon<lb/>Chreſtien, &amp; qui tout le temps de<lb/>ſa vie ſ'eſt eſtudié à rẽdre tel deuoir<lb/>heureuſement, apportent infinie<lb/>conſolation.</orig><reg>Paroles certes, qui provenantes de la bouche d'un bon Chrétien, et qui tout le temps de sa vie s'est étudié à rendre tel devoir heureusement, apportent infinie consolation.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s44"><orig>Et à fin que nous co¬<lb/>gnoiſſions, tel auoir eſté le ſoin &amp;<lb/>la ſollicitude de noſtre bon Roy, il<lb/>reſte à diſcourir encores de l'ordre<lb/>qu'il a tenu,</orig><reg>Et afin que nous connaissions, tel avoir été le soin et la sollicitude de notre bon Roi, il reste à discourir encore de l'ordre qu'il a tenu,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s45"><orig>pour embellir ſon di¬<lb/>dragme, à fin d'en pouuoir faire vn<fw type="quiremarks"><lb/>Royal</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0008.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$8/canvas"/><milestone unit="page" n="5"/><lb/>Royal payement entre les mains<lb/>de celuy grand Dieu, à qui il ſe co¬<lb/>gnoiſſoit &amp; confeſſoit ſi tres-tant<lb/>tenu &amp; obligé,</orig><reg resp="#relecture-claude">pour embellir son didrachme, afin d'en pouvoir faire un Royal paiement entre les mains de celui grand Dieu, à qui il se connaissait et confessait si très tant tenu et obligé,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s46"><orig>que l'infinité des<lb/>graces &amp; faueurs, dont luy auoit<lb/>pleu l'honorer, l'en occaſionnoiẽt.</orig><reg>que l'infinité des grâces et faveurs, dont lui avait plu l'honorer, l'en occasionnaient.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s47"><orig><lb/>Et cõme celuy, qui a à faire quel¬<lb/>que rare &amp; ſingulier payement,<lb/>compte ſa monnoye, &amp; l'eſpreuue,<lb/>ſepare les bõnes des faulſes pieces,<lb/>les ſuſpectes des ſinceres, pour<lb/>mettre les vnes au billon, &amp; bailler<lb/>les autres au crediteur:</orig><reg resp="#relecture-claude">Et comme celui, qui a à faire quelque rare et singulier paiement, compte sa monnaie, et l'éprouve, sépare les bonnes des fausses pièces, les suspectes des sincères, pour mettre les unes au billon, et bailler les autres au créditeur:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s48"><orig>Ainſi ce<lb/>Roy ſentant approcher la mort, re¬<lb/>court au Sacrement de Penitence,<lb/>vraye touche de noz actiõs: nom¬<lb/>bre ſes œuures, remet au billon les<lb/>vicieuſes, &amp; entre les mains de<lb/>Dieu les bõnes, par la grace duquel<lb/>il les confeſſoit auoir faites:</orig><reg>Ainsi ce Roi sentant approcher la mort, recourt au Sacrement de Pénitence, vraie touche de nos actions: nombre ses œuvres, remet au billon les vicieuses, et entre les mains de Dieu les bonnes, par la grâce duquel il les confessait avoir faites:</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s150"><orig><lb/>Belle ſimili¬<lb/>tude.</orig><reg>Belle similitude.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s49"><orig>Brief,<lb/>diſpoſe ſi bien ſon payement, ſ'in¬<lb/>corporant à la ſubſtance du fils de<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0009.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$9/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>Dieu, par l'incorporation de ſon<lb/>corps au ſacrement de l'autel, que<lb/>ſentant la mort approcher,</orig><reg resp="#relecture-claude">Bref, dispose si bien son paiement, s'incorporant à la substance du fils de Dieu, par l'incorporation de son corps au sacrement de l'autel, que sentant la mort approcher,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s50"><orig>chacun<lb/>le voyoit reſolu, ſans crainte &amp; ſans<lb/>terreur, preſt à rẽdre à Dieu ce qui<lb/>luy appartenoit, ſçauoir ſon ame<lb/>(principale partie du payement) &amp;<lb/>le corps à la terre,</orig><reg>chacun le voyait résolu, sans crainte et sans terreur, prêt à rendre à Dieu ce qui lui appartenait, savoir son âme (principale partie du paiement) et le corps à la terre,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s51"><orig>d'où il eſt proce¬<lb/>dé.</orig><reg>d'où il est procédé.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s52"><orig>De maniere que nous pouuons<lb/>iuſtemẽt dire auec ſainct Ambroi¬<lb/>ſe, regrettant &amp; pleurãt ſon Theo¬<lb/>doſe le grand, Theodoſii fides fuit ve¬<lb/>ſtra victoria, veſtra fides, filiorum eius<lb/>ſit fortitudo:</orig><reg>De manière que nous pouvons justement dire avec saint Ambroise, regrettant et pleurant son Théodose le grand, Theodosii fides fuit vestra victoria, vestra fides, filiorum ejus sit fortitudo:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s53"><orig>La foy de Theodoſe<lb/>(dit-il) a eſté voſtre victoire, voſtre<lb/>foy ſoit la force de ſes fils.</orig><reg>La foi de Théodose (dit-il) a été votre victoire, votre foi soit la force de ses fils.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s54"><orig>De meſ¬<lb/>me puis-ie dire:</orig><reg>De même puis-je dire:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s55"><orig>La foy du Roy<lb/>CHARLES IX. a eſté voſtre vi¬<lb/>ctoire, Catholiques Frãçois, voſtre<lb/>foy ſoit la force de HENRY III.<lb/>ſon frere &amp; ſucceſſeur.</orig><reg>La foi du Roi CHARLES IX. a été votre victoire, Catholiques Français, votre foi soit la force de HENRI III. son frère et successeur.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s151"><orig><lb/>Ambroſ.<lb/>orat.</orig><reg>Ambros. orat.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s152"><orig>De o¬<lb/>bitu Theo¬<lb/>doſ.</orig><reg>De obitu Theodos.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s56"><orig>Au reſte, ſ'il<lb/>y eut iamais Prince charitable au<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0010.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$10/canvas"/><milestone unit="page" n="6"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>monde, ceſtuy-cy l'a eſté: &amp; telle¬<lb/>ment charitable, &amp; plein de pieté,<lb/>non ſeulement à l'endroit de ſes<lb/>parens &amp; amis,</orig><reg>Au reste, s'il y eut jamais Prince charitable au monde, cestui-ci l'a été: et tellement charitable, et plein de piété, non seulement à l'endroit de ses parents et amis,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s57"><orig>mais encores enne¬<lb/>mis: q̃ croy, que par la charité ſiẽ¬<lb/>ne, non ſeulemẽt il a peu dire auec<lb/>Dauid, Dilexi, quoniam exaudiet Do¬<lb/>minus:</orig><reg resp="#relecture-claude">mais encore ennemis: que crois, que par la charité sienne, non seulement il a pu dire avec David, Dilexi, quoniam exaudiet Dominus:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s58"><orig>I'ay aymé, par ce que Dieu<lb/>m'exaucera. mais bien encores, cõ¬<lb/>me dit cy deſſus ſainct Ambroiſe,<lb/>Exaudiet Dominus, quoniam dilexi:</orig><reg resp="#relecture-claude">J'ai aimé, parce que Dieu m'exaucera. mais bien encore, comme dit ci-dessus saint Ambroise, Exaudiet Dominus, quoniam dilexi:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s59"><orig><lb/>Dieu m'exaucera, pour autant que<lb/>i'ay aymé.</orig><reg>Dieu m'exaucera, pour autant que j'ai aimé.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s60"><orig>Auſſi l'a Dieu fauoriſé<lb/>en tous ſes deſſeins, &amp; au ſuccez de<lb/>tous ſes affaires, qui luy eſtoient<lb/>infiniement plus heureux, qu'vne<lb/>grande partie du monde n'oſoit ſe<lb/>promettre.</orig><reg>Aussi l'a Dieu favorisé en tous ses desseins, et au succès de tous ses affaires, qui lui étaient infiniment plus heureux, qu'une grande partie du monde n'osait se promettre.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s153"><orig><lb/>Pſal.</orig><reg>Psal.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s154"><orig>114.</orig><reg>114.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s155"><orig><lb/>Cantic.</orig><reg>Cantic.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s156"><orig>8.</orig><reg>8.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s61"><orig>Au reſte, ſa charité &amp;<lb/>dilection eſtoit ſi treſgrãde, que les<lb/>eaux de toutes les tribulations du<lb/>mõde n'ont iamais peu l'eſtaindre:<lb/>practiquant touſiours le ſuſdit<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0011.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$11/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>Pſeaume du Royal Prophete,</orig><reg>Au reste, sa charité et dilection était si très grande, que les eaux de toutes les tribulations du monde n'ont jamais pu l'éteindre: pratiquant toujours le susdit Psaume du Royal Prophète,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s62"><orig>com<lb break="no"/>me il auoit vn cueur veritablement<lb/>Royal, pouuant touſiours dire de<lb/>ſoy meſme, Circundederunt me dolo¬<lb/>res mortis, dilexi: &amp; pericula inferni in¬<lb/>uenerunt me,</orig><reg resp="#relecture-claude">comme il avait un cœur véritablement Royal, pouvant toujours dire de soi-même, Circumdederunt me dolores mortis, dilexi: et pericula inferni invenerunt me,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s63"><orig>dilexi: tribulationem &amp;<lb/>dolorem inueni, dilexi: comme ayant<lb/>le moyẽ de proteſter, Les douleurs<lb/>de la mort m'ont enuironné, i'ay<lb/>aimé: les perils d'enfer m'ont trou¬<lb/>ué,</orig><reg resp="#relecture-claude">dilexi: tribulationem et dolorem inveni, dilexi: comme ayant le moyen de protester, Les douleurs de la mort m'ont environné, j'ai aimé: les périls d'enfer m'ont trouvé,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s64"><orig>i'ay aimé.</orig><reg>j'ai aimé.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s65"><orig>Que ſi i'ay trouué tri¬<lb/>bulation &amp; douleur, encores ay-ie<lb/>aimé.</orig><reg>Que si j'ai trouvé tribulation et douleur, encore ai-je aimé.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s66"><orig>Brief, l'amour &amp; dilection<lb/>ſienne luy ſeruoit d'vn propugna¬<lb/>cle contre tous ennuis, toutes tri¬<lb/>bulations &amp; toutes aduerſitez, la<lb/>charité ayant en luy les effects, dõt<lb/>parle l'Apoſtre, diſant, Charitas om¬<lb/>nia ſuffert, omnia ſperat, omnia ſuſtinet:</orig><reg resp="#relecture-claude">Bref, l'amour et dilection sienne lui servait d'un propugnacle contre tous ennuis, toutes tribulations et toutes adversités, la charité ayant en lui les effets, dont parle l'Apôtre, disant, Caritas omnia suffert, omnia sperat, omnia sustinet:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s67"><orig><lb/>La charité ſouffre toutes choſes,<lb/>eſpere tout, &amp; ſouſtient tout.</orig><reg>La charité souffre toutes choses, espère tout, et soutient tout.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s157"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s158"><orig>13.</orig><reg>13.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s68"><orig>Les<lb/>paroles meſmes qu'il diſt ſur la fin<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0012.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$12/canvas"/><milestone unit="page" n="7"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>de ſa vie à la Royne ſa mere, luy<lb/>priant qu'elle fiſt faire iuſtice des<lb/>perturbateurs du repos de ce Roy¬<lb/>aume,</orig><reg resp="#relecture-claude">Les paroles mêmes qu'il dit sur la fin de sa vie à la Reine sa mère, lui priant qu'elle fît faire justice des perturbateurs du repos de ce Royaume,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s69"><orig>monſtrẽt aſſez, quelle eſtoit<lb/>la dilection qu'il portoit à ſon po¬<lb/>ure peuple: pour le repos duquel il<lb/>a ſouuent deſiré ſon frere, à preſent<lb/>regnant,</orig><reg resp="#relecture-claude">montrent assez, quelle était la dilection qu'il portait à son pauvre peuple: pour le repos duquel il a souvent désiré son frère, à présent régnant,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s70"><orig>eſtre pluſtoſt ſon ſucceſ¬<lb/>ſeur, que non pas mourant en ſon<lb/>ieune aage, voir vn ſien ieune fils<lb/>ſucceder plus aux miſeres, par où il<lb/>eſtoit paſſé, venant ieune à la Cou¬<lb/>ronne,</orig><reg>être plutôt son successeur, que non pas mourant en son jeune âge, voir un sien jeune fils succéder plus aux misères, par où il était passé, venant jeune à la Couronne,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s71"><orig>que paiſible poſſeſſeur d'i¬<lb/>celle: cognoiſſant à veuë d'œil, à<lb/>combien de maux ſont ſubiets les<lb/>Royaumes &amp; Eſtats d'iceux, tom¬<lb/>bans entre les mains des ieunes<lb/>Princes,</orig><reg>que paisible possesseur d'icelle: connaissant à vue d'œil, à combien de maux sont sujets les Royaumes et États d'iceux, tombant entre les mains des jeunes Princes,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s72"><orig>pour les querelles qui ſur¬<lb/>uiennent à cauſe des Gouuerne¬<lb/>mens, ou perſonnes qui pretendent<lb/>à iceux.</orig><reg>pour les querelles qui surviennent à cause des Gouvernements, ou personnes qui prétendent à iceux.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s159"><orig><lb/>Rare prote<lb break="no"/>ſtatiõ, &amp; di¬<lb/>gne d'vn<lb/>Roy.</orig><reg resp="#relecture-claude">Rare protestation, et digne d'un Roi.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s73"><orig>Qui, ie vous prie, ouyt ia¬<lb/>mais parler d'vne plus ſincere ami¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0013.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$13/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>tié de pere à l'endroit de ſes enfans,<lb/>que celle de ce bon Roy à l'endroit<lb/>de ſon peuple,</orig><reg resp="#relecture-claude">Qui, je vous prie, ouït jamais parler d'une plus sincère amitié de père à l'endroit de ses enfants, que celle de ce bon Roi à l'endroit de son peuple,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s74"><orig>poſtpoſant ce que<lb/>Nature produit en tous hommes,<lb/>ſçauoir la legitime procreation de<lb/>ſon ſemblable, à l'affection &amp; bon¬<lb/>ne amitié, que tous les Princes ne<lb/>rendent pas touſiours,</orig><reg resp="#relecture-claude">postposant ce que Nature produit en tous hommes, savoir la légitime procréation de son semblable, à l'affection et bonne amitié, que tous les Princes ne rendent pas toujours,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s75"><orig>bien qu'ils<lb/>le deuſſent faire, à leurs ſubiets?</orig><reg>bien qu'ils le dussent faire, à leurs sujets?</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s76"><orig>Ly¬<lb/>curgus eſt grandement loué, pour<lb/>auoir preferé le fils de ſon frere à la<lb/>ſucceſſion de la Couronne, à ſoy¬<lb/>meſme, qui pouuoit facilemẽt l'v¬<lb/>ſurper.</orig><reg>Lycurgus est grandement loué, pour avoir préféré le fils de son frère à la succession de la Couronne, à soi-même, qui pouvait facilement l'usurper.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s77"><orig>Penſez combien eſt admi¬<lb/>rable, que ce Prince preferaſt le re¬<lb/>pos public, meſmes au fils proce¬<lb/>dãt de ſes entrailles: qui eſt par vne<lb/>naturelle amitié en vaincre vne<lb/>plus naturelle, voire pour l'amour<lb/>d'autruy vaincre l'amitié de ſoy¬<lb/>meſme.</orig><reg resp="#relecture-claude">Pensez combien est admirable, que ce Prince préférât le repos public, mêmes au fils procédant de ses entrailles: qui est par une naturelle amitié en vaincre une plus naturelle, voire pour l'amour d'autrui vaincre l'amitié de soi-même.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s160"><orig><lb/>Plutarch.<lb/>in vita Ly¬<lb/>curg.</orig><reg>Plutarch. in vita Lycurg.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s161"><orig><lb/>Ioann.</orig><reg resp="#relecture-claude">Joann.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s162"><orig>13.</orig><reg>13.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s78"><orig>Ie ne ſçay qui me tient que<lb/>ie ne die, Maiorem hanc dilectionẽ ne¬<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0014.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$14/canvas"/><milestone unit="page" n="8"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>mo habuit.</orig><reg resp="#relecture-claude">Je ne sais qui me tient que je ne die, Majorem hanc dilectionem nemo habuit.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s79"><orig>Voire ie le diray, parlant<lb/>des hommes ſimples, pour ne le<lb/>comparer à Ieſus Chriſt, qu'entre<lb/>les hommes, principalemẽt de ſon<lb/>rang (entre leſquels bien ſouuent<lb/>l'ambition precede la raiſon) peu,<lb/>ou point du tout, ſ'en trouue, qui<lb/>ayt vne ſi pure &amp; ſi claire dilectiõ.</orig><reg>Voire je le dirai, parlant des hommes simples, pour ne le comparer à Jésus Christ, qu'entre les hommes, principalement de son rang (entre lesquels bien souvent l'ambition précède la raison) peu, ou point du tout, s'en trouve, qui ait une si pure et si claire dilection.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s80"><orig><lb/>Et n'eſt-ce pas, à dire vray, l'effigie<lb/>du vray didragme, que nous de¬<lb/>uons rendre à noſtre Dieu?</orig><reg resp="#relecture-claude">Et n'est-ce pas, à dire vrai, l'effigie du vrai didrachme, que nous devons rendre à notre Dieu?</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s81"><orig>La ple¬<lb/>nitude de la loy n'eſt-ce pas la dile¬<lb/>ction?</orig><reg>La plénitude de la loi n'est-ce pas la dilection?</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s82"><orig>Auſſi le comble des vertus<lb/>de noz ames, eſt la vraye dilection:<lb/>de laquelle orné, prochain de la<lb/>mort, il proteſta deuãt tous, n'auoir<lb/>aucune haine priuee cõtre perſon¬<lb/>ne du monde,</orig><reg>Aussi le comble des vertus de nos âmes, est la vraie dilection: de laquelle orné, prochain de la mort, il protesta devant tous, n'avoir aucune haine privée contre personne du monde,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s83"><orig>comme ont bien fait<lb/>paroiſtre toute ſa vie les liberali¬<lb/>tez, dont il a vſé à l'endroit de ſes<lb/>plus diametraux ennemis.</orig><reg resp="#relecture-claude">comme ont bien fait paraître toute sa vie les libéralités, dont il a usé à l'endroit de ses plus diamétraux ennemis.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s163"><orig><lb/>Rom.</orig><reg>Rom.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s164"><orig>15.</orig><reg>15.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s84"><orig>Et c'eſt<lb/>pourquoy, cõme dit l'Eccleſiaſte,<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0015.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$15/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>la cordelle d'argent de ſa vie glo¬<lb/>rieuſe, prochaine d'eſtre rompue,<lb/>&amp; l'hydrie ou cruche de ſon corps,</orig><reg>Et c'est pourquoi, comme dit l'Ecclesiaste, la cordelle d'argent de sa vie glorieuse, prochaine d'être rompue, et l'hydrie ou cruche de son corps,</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s85"><orig><lb/>prochaine d'eſtre rompue, print en<lb/>vn inſtant la reſolution de la mort,<lb/>qu'il declara à la Royne ſa mere,<lb/>l'exhortant de n'en pleurer, ou ſ'en<lb/>contriſter en façon du monde,</orig><reg>prochaine d'être rompue, prit en un instant la résolution de la mort, qu'il déclara à la Reine sa mère, l'exhortant de n'en pleurer, ou s'en contrister en façon du monde,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s86"><orig>di¬<lb/>ſant en ſon cueur les paroles de<lb/>l'Eccleſiaſte, Reuertatur puluis in ter¬<lb/>ram ſuam, vnde erat, &amp; ſpiritus redeat<lb/>ad Deum, qui dedit illum:</orig><reg resp="#relecture-claude">disant en son cœur les paroles de l'Ecclesiaste, Revertatur pulvis in terram suam, unde erat, et spiritus redeat ad Deum, qui dedit illum:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s87"><orig>Retourne<lb/>la poulſiere en la terre, d'où elle<lb/>eſtoit, &amp; l'eſprit à Dieu, qui l'a dõ¬<lb/>né:</orig><reg resp="#relecture-claude">Retourne la poussière en la terre, d'où elle était, et l'esprit à Dieu, qui l'a donné:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s88"><orig>Diſant deuãt tous ceux qui l'aſ¬<lb/>ſiſtoient en telle neceſſité, Ie ſuis en<lb/>la main de Dieu: vienne la mort,<lb/>quand luy plaira l'enuoyer: ie la<lb/>receuray volontiers, &amp; ſans aucun<lb/>regret:</orig><reg>Disant devant tous ceux qui l'assistaient en telle nécessité, Je suis en la main de Dieu: vienne la mort, quand lui plaira l'envoyer: je la recevrai volontiers, et sans aucun regret:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s89"><orig>Paroles excellentes, que la<lb/>mort tiroit de ce bon Prince.</orig><reg>Paroles excellentes, que la mort tirait de ce bon Prince.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s165"><orig><lb/>Eccle.</orig><reg>Eccle.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s166"><orig>12.</orig><reg>12.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s167"><orig><lb/>Seneca tra.</orig><reg>Seneca tra.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s168"><orig><lb/>6.act.2</orig><reg>6.act.2</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s90"><orig>Auſſi<lb/>le ſouloit dire Seneca en l'vne de<fw type="quiremarks"><lb/>ſes</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0016.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$16/canvas"/><milestone unit="page" n="9"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>ſes Tragedies:</orig><reg>Aussi le soulait dire Seneca en l'une de ses Tragédies:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s91"><orig>Verba magnifica excu¬<lb/>tit mors propè:</orig><reg resp="#relecture-claude">Verba magnifica excutit mors prope:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s92"><orig>La mort prochaine<lb/>ſecouë des paroles magnifiques:<lb/>ſçauoir, les hommes prochains de<lb/>la mort le plus communément tiẽ¬<lb/>nent des propos memorables.</orig><reg resp="#relecture-claude">La mort prochaine secoue des paroles magnifiques: savoir, les hommes prochains de la mort le plus communément tiennent des propos mémorables.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s93"><orig>Aux<lb/>ſuſdits propos ioignit-il la priere,<lb/>qu'il faiſoit à Dieu, de le mettre au<lb/>nombre de ſes eſleuz, comme deſi¬<lb/>rant ce que l'Eccleſiaſte adiouſte<lb/>aux propos ſuſdits:</orig><reg>Aux susdits propos joignit-il la prière, qu'il faisait à Dieu, de le mettre au nombre de ses élus, comme désirant ce que l'Ecclesiaste ajoute aux propos susdits:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s94"><orig>Redeat ſpiritus ad<lb/>Deum, qui dedit illum:</orig><reg>Redeat spiritus ad Deum, qui dedit illum:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s95"><orig>Retourne l'e¬<lb/>ſprit (dit-il) à Dieu qui l'a donné.</orig><reg>Retourne l'esprit (dit-il) à Dieu qui l'a donné.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s96"><orig><lb/>Ainſi la mere des Machabees, ex¬<lb/>hortãt ſes enfans à la mort, prote¬<lb/>ſtoit ne leur auoir donné l'ame ve¬<lb/>nue de Dieu, qui auoit le moyen<lb/>de la leur reſtituer, quand ils endu¬<lb/>reroient la mort pour ſon ſeruice.</orig><reg resp="#relecture-claude">Ainsi la mère des Machabées, exhortant ses enfants à la mort, protestait ne leur avoir donné l'âme venue de Dieu, qui avait le moyen de la leur restituer, quand ils endureraient la mort pour son service.</reg></seg><note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s169"><orig><lb/>2. Machab.</orig><reg>2. Machab.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s170"><orig><lb/>7.</orig><reg>7.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s97"><orig><lb/>Iuſtement, donques, ce bon Prince<lb/>pouuoit dire auec le Prophete<lb/>Royal, Conuertere, anima mea, in re¬<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0017.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$17/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>quiem tuam, quia Deus benefecit tibi:</orig><reg resp="#relecture-claude">Justement, donc, ce bon Prince pouvait dire avec le Prophète Royal, Convertere, anima mea, in requiem tuam, quia Deus benefecit tibi:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s98"><orig><lb/>Retourne, mon ame, à ton repos,<lb/>car ton Dieu t'a fait vn bien. com¬<lb/>me diſant auec ſainct Ambroiſe,<lb/>Hæc mundana habitatio non tua eſt re¬<lb/>quies, ſed illa cœleſtis.</orig><reg resp="#relecture-claude">Retourne, mon âme, à ton repos, car ton Dieu t'a fait un bien. comme disant avec saint Ambroise, Hæc mundana habitatio non tua est requies, sed illa cælestis.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s99"><orig>Conuertitur (ait<lb/>Ambroſius) equus ad ſtabulum, vbi cur¬<lb/>ſum impleuerit: nauis ad portum, vbi ad<lb/>ſtationem fidam à fluctuum mole ſub¬<lb/>ducitur:</orig><reg>Convertitur (ait Ambrosius) equus ad stabulum, ubi cursum impleverit: navis ad portum, ubi ad stationem fidam a fluctuum mole subducitur:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s100"><orig>Ceſte mondaine habitatiõ<lb/>n'eſt pas ton repos, mais bien la ce¬<lb/>leſte.</orig><reg>Cette mondaine habitation n'est pas ton repos, mais bien la céleste.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s101"><orig>Retourne dõc là, de mort à la<lb/>vie, de la guerre à la paix, &amp; du la¬<lb/>beur au repos.</orig><reg>Retourne donc là, de mort à la vie, de la guerre à la paix, et du labeur au repos.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s102"><orig>Le cheual ayant cou<lb break="no"/>ru ſa courſe, retourne à l'eſtable.</orig><reg>Le cheval ayant couru sa course, retourne à l'étable.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s103"><orig>La<lb/>nef ſe deſrobant de la grandeur des<lb/>flots, eſtant paruenue à ſon ſtatiõ,<lb/>reuient au port.</orig><reg resp="#relecture-claude">La nef se dérobant de la grandeur des flots, étant parvenue à son station, revient au port.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s171"><orig><lb/>Ambroſ.O¬<lb/>rat. de obit.</orig><reg>Ambros.Orat. de obit.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s172"><orig><lb/>Theodoſij.</orig><reg resp="#relecture-claude">Theodosii.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s173"><orig><lb/>2. Timoth.</orig><reg>2. Timoth.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s174"><orig><lb/>4.</orig><reg>4.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s104"><orig>Ainſi les hommes<lb/>Chreſtiens, leur courſe cõſommee,<lb/>repetent leur ancien logis de la vie<lb/>eternelle, &amp; apres les troubles &amp;<lb/>agitations de la fluctueuſe &amp; tur¬<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0018.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$18/canvas"/><milestone unit="page" n="10"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>bulente mer de ce monde, ſ'arreſtẽt<lb/>au port ſeul aſſeuré d'vne vie futu¬<lb/>re, où ils paruiennent par la mort.</orig><reg resp="#relecture-claude">Ainsi les hommes Chrétiens, leur course consommée, répètent leur ancien logis de la vie éternelle, et après les troubles et agitations de la fluctueuse et turbulente mer de ce monde, s'arrêtent au port seul assuré d'une vie future, où ils parviennent par la mort.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s105"><orig><lb/>Là eſt ce grand repos ſi fort loué<lb/>en la parole de Dieu.</orig><reg>Là est ce grand repos si fort loué en la parole de Dieu.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s106"><orig>L'Apoſtre<lb/>nous perſuade de toutes ſes forces,<lb/>de nous haſter, pour entrer à ce<lb/>grand repos.</orig><reg>L'Apôtre nous persuade de toutes ses forces, de nous hâter, pour entrer à ce grand repos.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s107"><orig>Iuſtement donques<lb/>ce bon Roy de toutes ſes forces<lb/>aſpiroit à y paruenir, &amp; reſtituer le<lb/>didrachme, auquel il eſtoit obligé,<lb/>laiſſant à la terre le corps terreſtre,<lb/>&amp; rapportant au ciel ſon ame cele¬<lb/>ſte.</orig><reg>Justement donc ce bon Roi de toutes ses forces aspirait à y parvenir, et restituer le didrachme, auquel il était obligé, laissant à la terre le corps terrestre, et rapportant au ciel son âme céleste.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s108"><orig>N'eſt-ce pas auiourd'huy le<lb/>iour de la depoſition de ſon corps,<lb/>qu'il baille au grand depoſitaire<lb/>Ieſus Chriſt, qui fidelement le ren¬<lb/>dra au temps du depoſt, ou reſtitu¬<lb/>tiõ d'iceluy, comme dit Tertulliã?</orig><reg resp="#relecture-claude">N'est-ce pas aujourd'hui le jour de la déposition de son corps, qu'il baille au grand dépositaire Jésus Christ, qui fidèlement le rendra au temps du dépôt, ou restitution d'icelui, comme dit Tertullien?</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s109"><orig><lb/>Eſt enim tutißimus &amp; fidißimus ſeque¬<lb/>ſter Dei &amp; hominum Ieſus Chriſtus:</orig><reg>Est enim tutissimus et fidissimus sequester Dei et hominum Jesus Christus:</reg></seg><note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s175"><orig><lb/>Pſal.</orig><reg>Psal.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s176"><orig>94.</orig><reg>94.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s177"><orig><lb/>Heb.</orig><reg>Heb.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s178"><orig>3. &amp; 4.</orig><reg>3. et 4.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s179"><orig><lb/>Tertull. lib.</orig><reg>Tertull. lib.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s180"><orig><lb/>De reſurr.<lb/>carnis.</orig><reg>De resurr. carnis.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s110"><orig><lb/>C'eſt le treſloyal &amp; treſaſſeuré ſe¬<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0019.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$19/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>queſtre de Dieu &amp; des hommes<lb/>Ieſus Chriſt: entre les mains du¬<lb/>quel, pour la certaine eſperãce qu'il<lb/>auoit,</orig><reg resp="#relecture-claude">C'est le très loyal et très assuré séquestre de Dieu et des hommes Jésus Christ: entre les mains duquel, pour la certaine espérance qu'il avait,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s111"><orig>auec vn repos ſi treſgrand, il<lb/>rendit ſon eſprit, qu'il ſembla plus<lb/>toſt, auec Dauid &amp; ſainct Eſtienne,<lb/>receuoir vn ſommeil delectable,<lb/>qu'vne mort dure &amp; inſupporta¬<lb/>ble.</orig><reg resp="#relecture-claude">avec un repos si très grand, il rendit son esprit, qu'il sembla plutôt, avec David et saint Étienne, recevoir un sommeil délectable, qu'une mort dure et insupportable.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s112"><orig>Que ſi la mort de ceux, qui ont<lb/>veſcu Chreſtiennement, &amp; enduré<lb/>beaucoup pour la querelle de<lb/>Dieu, eſt eſtimee precieuſe, quelle<lb/>doit-on eſtimer la mort de ce grãd<lb/>Roy, orné de ſi grandes vertus, &amp;<lb/>eſprouué par tant de tribulations?</orig><reg>Que si la mort de ceux, qui ont vécu Chrétiennement, et enduré beaucoup pour la querelle de Dieu, est estimée précieuse, quelle doit-on estimer la mort de ce grand Roi, orné de si grandes vertus, et éprouvé par tant de tribulations?</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s113"><orig><lb/>Le grand Roy Charlemaigne eſt<lb/>iuſtement cõprins entre les Saincts,<lb/>pour auoir reſtitué la Foy aux Eſ¬<lb/>pagnes, &amp; dilaté le Royaume de<lb/>Ieſus Chriſt de toutes ſes forces.</orig><reg>Le grand Roi Charlemagne est justement compris entre les Saints, pour avoir restitué la Foi aux Espagnes, et dilaté le Royaume de Jésus Christ de toutes ses forces.</reg></seg><note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s181"><orig><lb/>2.Reg.2.</orig><reg>2.Reg.2.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s182"><orig><lb/>Act.7.</orig><reg>Act.7.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s183"><orig><lb/>Pſal.115.</orig><reg>Psal.115.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s114"><orig><lb/>Sainct Loys eſt iuſtement tenu &amp;<lb/>canoniſé pour Sainct, pour ſes pie¬<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0020.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$20/canvas"/><milestone unit="page" n="11"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>té, vertus, &amp; ardeur en la Religion<lb/>Chreſtienne: pour la dilatation de<lb/>laquelle il laiſſa ſon Royaume,<lb/>pour aller mourir aux terres eſtrã¬<lb/>geres.</orig><reg>Saint Louis est justement tenu et canonisé pour Saint, pour ses piété, vertus, et ardeur en la Religion Chrétienne: pour la dilatation de laquelle il laissa son Royaume, pour aller mourir aux terres étrangères.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s115"><orig>Mais noſtre Roy CHARLES<lb/>meurt, &amp; quant &amp; nous, &amp; pour<lb/>l'amour de nous, par vne langueur<lb/>que l'amour des ſiens luy a de lon¬<lb/>gue main tramee.</orig><reg>Mais notre Roi CHARLES meurt, et quant et nous, et pour l'amour de nous, par une langueur que l'amour des siens lui a de longue main tramée.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s116"><orig>Que ſi ſainct<lb/>Gregoire de Nanzianze n'a point<lb/>fait difficulté de prier ſon pere treſ¬<lb/>paſſé, pourquoy ne pourrons nous<lb/>vſer à l'endroit de noſtre bon Roy,<lb/>des paroles dont il ſe ſeruoit en¬<lb/>uers ſon pere?</orig><reg resp="#relecture-claude">Que si saint Grégoire de Nazianze n'a point fait difficulté de prier son père trépassé, pourquoi ne pourrons nous user à l'endroit de notre bon Roi, des paroles dont il se servait envers son père?</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s117"><orig>Diſons, donques,<lb/>quant &amp; luy, Fac ſciamus, quæ ſit tua<lb/>gloria, quod lumen te circumſtet:</orig><reg>Disons, donc, quant et lui, Fac sciamus, quæ sit tua gloria, quod lumen te circumstet:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s118"><orig>Fay,<lb/>que nous ſachiõs quelle eſt ta gloi¬<lb/>re, &amp; quelle lumiere t'enuironne:<lb/>quel repos te cõſole apres tãt d'en¬<lb/>nuys, l'eſprit eſtant remis entre les<lb/>mains de celuy qui l'a donné.</orig><reg>Fais, que nous sachions quelle est ta gloire, et quelle lumière t'environne: quel repos te console après tant d'ennuis, l'esprit étant remis entre les mains de celui qui l'a donné.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s184"><orig><lb/>Greg.</orig><reg>Greg.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s185"><orig>Nan¬<lb/>ziãz.</orig><reg>Nanzianz.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s186"><orig>Orat.<lb/>defun. patr.</orig><reg>Orat. defun. patr.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s119"><orig>Que<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0021.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$21/canvas"/><fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw><lb/>Xenophõ me cede en ceſt endroit,<lb/>&amp; Socrates à toy, qu'il a loué pour<lb/>auoir receu la mort plus conſtam¬<lb/>ment que tout autre, ou pour le<lb/>moins autant conſtamment: atten¬<lb/>du que ie puis teſmoigner ta mort<lb/>ſurpaſſer,</orig><reg resp="#relecture-claude">Que Xénophon me cède en cet endroit, et Socrate à toi, qu'il a loué pour avoir reçu la mort plus constamment que tout autre, ou pour le moins autant constamment: attendu que je puis témoigner ta mort surpasser,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s120"><orig>pour vne infinité de cau¬<lb/>ſes &amp; raiſons, la mort de Socrates:<lb/>ta conſtance, la ſienne: ton eſperan¬<lb/>ce, celle qu'il pouuoit auoir, petite,<lb/>ou nulle,</orig><reg resp="#relecture-claude">pour une infinité de causes et raisons, la mort de Socrate: ta constance, la sienne: ton espérance, celle qu'il pouvait avoir, petite, ou nulle,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s121"><orig>au reſpect de la tienne.</orig><reg>au respect de la tienne.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s122"><orig>Il<lb/>n'oſoit parler des choſes diuines,<lb/>de peur de la Cigue, ou bruuage<lb/>d'icelle: &amp; toutes les guerres, con¬<lb/>iurations, &amp; trahiſons, qui d'heure<lb/>à autre te menaçoient d'infinies<lb/>morts,</orig><reg resp="#relecture-claude">Il n'osait parler des choses divines, de peur de la Ciguë, ou breuvage d'icelle: et toutes les guerres, conjurations, et trahisons, qui d'heure à autre te menaçaient d'infinies morts,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s123"><orig>n'ont peu te diſſuader de la<lb/>confeſſion publique du nom de<lb/>Ieſus Chriſt, &amp; de la doctrine de<lb/>ſon Egliſe Catholique.</orig><reg>n'ont pu te dissuader de la confession publique du nom de Jésus Christ, et de la doctrine de son Église Catholique.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s187"><orig><lb/>Xenoph.<lb/>de fact. &amp;<lb/>dict.</orig><reg resp="#relecture-claude">Xenoph. de fact. et dict.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s188"><orig>Socrat<lb/>lib.4.</orig><reg>Socrat lib.4.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s124"><orig>Donques<lb/>que Socrates te cede, &amp; que ſon<lb/>Xenophon me donne le lieu en<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0022.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$22/canvas"/><milestone unit="page" n="12"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>ceſt endroit, autant que les tene¬<lb/>bres cedent au iour, le mal au bien,<lb/>&amp; le plus foible des contraires au<lb/>plus fort &amp; inuiolable.</orig><reg resp="#relecture-claude">Donc que Socrate te cède, et que son Xénophon me donne le lieu en cet endroit, autant que les ténèbres cèdent au jour, le mal au bien, et le plus faible des contraires au plus fort et inviolable.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s125"><orig>Nox præceſ¬<lb/>ſit, dies autem appropinquauit:</orig><reg>Nox præcessit, dies autem appropinquavit:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s126"><orig>La<lb/>nuict a precedé, &amp; le iour ſ'eſt ap¬<lb/>proché.</orig><reg resp="#relecture-claude">La nuit a précédé, et le jour s'est approché.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s127"><orig>Et n'y a analogie ny pro¬<lb/>portion aucune entre la fermeté &amp;<lb/>conſtance de Socrates à celle du<lb/>Roy treſchreſtien, entre la cauſe de<lb/>ſa mort &amp; celle du Roy,</orig><reg resp="#relecture-claude">Et n'y a analogie ni proportion aucune entre la fermeté et constance de Socrate à celle du Roi très chrétien, entre la cause de sa mort et celle du Roi,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s128"><orig>que l'en¬<lb/>nuy &amp; la triſteſſe des miſeres pu¬<lb/>bliques a contraint mourir au tẽps<lb/>qu'il deuoit commencer à viure &amp;<lb/>à regner, nomplus que la ſaiſon de<lb/>Socrates,</orig><reg resp="#relecture-claude">que l'ennui et la tristesse des misères publiques a contraint mourir au temps qu'il devait commencer à vivre et à régner, non plus que la saison de Socrate,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s129"><orig>ſaiſon d'ignorance &amp; in¬<lb/>fidelité, n'approche en façon que<lb/>ce ſoit du temps, auquel la cognoiſ<lb break="no"/>ſance de Dieu a eſté manifeſtee par<lb/>Ieſus Chriſt noſtre redempteur.</orig><reg>saison d'ignorance et infidélité, n'approche en façon que ce soit du temps, auquel la connaissance de Dieu a été manifestée par Jésus Christ notre rédempteur.</reg></seg></p>
+        <note>
+          <p><seg xml:id="bub_gb_7r1mxZewBtYC_s189"><orig><lb/>Rom̃.</orig><reg resp="#relecture-claude">Rom.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s190"><orig>13.</orig><reg>13.</reg></seg></p>
+        </note>
+        <fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s191">
+              <orig><lb/>Cædant tenebræ lumini,</orig>
+              <reg resp="#relecture-claude">Cedant tenebræ lumini,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s192">
+              <orig><lb/>Et nox diurno ſideri,</orig>
+              <reg>Et nox diurno sideri,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0023.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$23/canvas"/>
+        <fw type="runningTitle"><lb/>SEC. SER. FVNEBRE</fw>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s193">
+              <orig><lb/>Vt culpa, quam nox intulit,</orig>
+              <reg>Ut culpa, quam nox intulit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s194">
+              <orig><lb/>Lucis labaſcat munere,</orig>
+              <reg>Lucis labascat munere,</reg>
+            </seg>
+          </l>
+        </lg>
+        <ab rend="continued"><seg xml:id="bub_gb_7r1mxZewBtYC_s195"><orig><lb/>dict le<lb/>Poëte Chreſtien:</orig><reg>dit le Poète Chrétien:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s196"><orig>Que les tenebres<lb/>cedent à la lumiere, &amp; la nuict à<lb/>l'aſtre du iour, à fin que la coulpe,<lb/>que la nuict a apportee, ſoit ruïnee<lb/>par le moyen de la lumiere, &amp; ver¬<lb/>tu d'icelle.</orig><reg resp="#relecture-claude">Que les ténèbres cèdent à la lumière, et la nuit à l'astre du jour, afin que la coulpe, que la nuit a apportée, soit ruinée par le moyen de la lumière, et vertu d'icelle.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s197"><orig>Qu'il ſoit ainſi, que l'en¬<lb/>nuy &amp; la triſteſſe ayt abbregé les<lb/>iours de ce bon Roy, ie m'en rap¬<lb/>porte à la verification qui en a eſté<lb/>faite à la ſection de ſon corps, à la¬<lb/>quelle ſon cueur a eſté trouué de¬<lb/>ſtitué de pericardie, &amp; de l'humeur<lb/>qui luy eſt propre &amp; conuenable:</orig><reg resp="#relecture-claude">Qu'il soit ainsi, que l'ennui et la tristesse ait abrégé les jours de ce bon Roi, je m'en rapporte à la vérification qui en a été faite à la section de son corps, à laquelle son cœur a été trouvé destitué de péricarde, et de l'humeur qui lui est propre et convenable:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s198"><orig><lb/>De maniere qu'il pouuoit iuſte¬<lb/>ment dire à ſa nation, ce qui eſt<lb/>eſcrit au Cantique des cantiques:</orig><reg>De manière qu'il pouvait justement dire à sa nation, ce qui est écrit au Cantique des cantiques:</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s199"><orig><lb/>Tu as blecé mon cueur, ma ſœur,<lb/>mon eſpouſe.</orig><reg>Tu as blessé mon cœur, ma sœur, mon épouse.</reg></seg> <note><p><seg xml:id="bub_gb_7r1mxZewBtYC_s205"><orig><lb/>Cant.2.</orig><reg>Cant.2.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s206"><orig><lb/>Matt.5.</orig><reg>Matt.5.</reg></seg></p><p><seg xml:id="bub_gb_7r1mxZewBtYC_s207"><orig><lb/>Pſal.</orig><reg>Psal.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s208"><orig>37.</orig><reg>37.</reg></seg></p></note><seg xml:id="bub_gb_7r1mxZewBtYC_s200"><orig>Que ſi ceux ſont<lb/>louez, qui endurent des perſecu¬<lb/>tions pour la iuſtice, qui pluſtoſt<fw type="quiremarks"><lb/>en</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0024.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$24/canvas"/><milestone unit="page" n="13"/><fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw><lb/>en merite la recompenſe &amp; le loz,<lb/>que celuy qui eſt mort par le moyẽ<lb/>de ceux, qui retribuent les maux<lb/>pour les biens receuz?</orig><reg resp="#relecture-claude">Que si ceux sont loués, qui endurent des persécutions pour la justice, qui plutôt en mérite la récompense et le los, que celui qui est mort par le moyen de ceux, qui rétribuent les maux pour les biens reçus?</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s201"><orig>Nous pou¬<lb/>uons donc conclure; diſans auec<lb/>S. Ambroiſe, Soluamus pio Principi<lb/>ſtipendiarias lachrymas, quia ille ſoluit<lb/>nobis etiã mortis ſuæ ſtipendiũ:</orig><reg resp="#relecture-claude">Nous pouvons donc conclure; disant avec S. Ambroise, Solvamus pio Principi stipendiarias lacrimas, quia ille solvit nobis etiam mortis suæ stipendium:</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s202"><orig>Payons<lb/>à ce religieux Prince les larmes<lb/>gaigeres: car il nous a payé auſſi le<lb/>gaige de ſa mort.</orig><reg resp="#relecture-claude">Payons à ce religieux Prince les larmes gagères: car il nous a payé aussi le gage de sa mort.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s203"><orig>Que ſi Codrus<lb/>eſt loué, pour auoir poſé les mar¬<lb/>ques Imperiales, eſtre allé la teſte<lb/>baiſſee à la mort, c'eſt bien raiſon,<lb/>que nous louons celuy, qui en ceſt<lb/>acte ſi memorable &amp; celebre,</orig><reg>Que si Codrus est loué, pour avoir posé les marques Impériales, être allé la tête baissée à la mort, c'est bien raison, que nous louons celui, qui en cet acte si mémorable et célèbre,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s204"><orig>a de¬<lb/>poſé ſon ſceptre &amp; Courõne, pour<lb/>ſe rẽdre entre les bras de ſon Dieu,<lb/>&amp; habiter perpetuellement en ſon<lb/>Royaume celeſte.<fw type="quiremarks"><lb/>D</fw></orig><reg>a déposé son sceptre et Couronne, pour se rendre entre les bras de son Dieu, et habiter perpétuellement en son Royaume céleste.</reg></seg></ab>
+        <note>
+          <p><seg xml:id="bub_gb_7r1mxZewBtYC_s209"><orig><lb/>Senec.</orig><reg resp="#relecture-claude">Senec.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s210"><orig>De¬<lb/>clamat. lib.</orig><reg>Declamat. lib.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s211"><orig><lb/>8. decla.</orig><reg>8. decla.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s212"><orig>4.</orig><reg>4.</reg></seg></p>
+        </note>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0025.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$25/canvas"/>
+        <fw type="runningTitle"><lb/>SERMON FVNEBRE</fw>
+        <head>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s213">
+            <orig><lb/>ORAISON.</orig>
+            <reg>ORAISON.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bub_gb_7r1mxZewBtYC_s214"><orig><lb/><hi rend="drop-capital">V</hi>VEILLES, bon Dieu,<lb/>receuoir le payemẽt du<lb/>didragme de ce bõ Roy,<lb/>treſpaſſé en la foy de tõ<lb/>Egliſe, &amp; muny des ſacremens d'i¬<lb/>celle, comme mourant il t'a ſup¬<lb/>plié treshumblement le vouloir<lb/>mettre au nombre de tes eſleus.</orig><reg resp="#relecture-claude">VEUILLES, bon Dieu, recevoir le paiement du didrachme de ce bon Roi, trépassé en la foi de ton Église, et muni des sacrements d'icelle, comme mourant il t'a supplié très humblement le vouloir mettre au nombre de tes élus.</reg></seg><seg xml:id="bub_gb_7r1mxZewBtYC_s215"><orig><lb/>Prenne la terre en luy, ce qui luy<lb/>appartient, ſçauoir la poulſiere, &amp;<lb/>que la partie, qu'il t'a pleu marquer<lb/>de la lumiere de ta face, te ſoit ag¬<lb/>greable,</orig><reg resp="#relecture-claude">Prenne la terre en lui, ce qui lui appartient, savoir la poussière, et que la partie, qu'il t'a plu marquer de la lumière de ta face, te soit agréable,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s216"><orig>pour eſtre cõtenue au far¬<lb/>deau des viuans, attendant le iour,<lb/>auquel ſortiront de ce precieux<lb/>dortoir les ames de tous ſes prede¬<lb/>ceſſeurs &amp; anceſtres.</orig><reg>pour être contenue au fardeau des vivants, attendant le jour, auquel sortiront de ce précieux dortoir les âmes de tous ses prédécesseurs et ancêtres.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s217"><orig>Et vous, cen¬<lb/>dres de ſes peres, &amp; anciens Roys<lb/>de France, receuez à ce iour quant<lb/>&amp; vous celles de ce grand Roy,<lb/>vrayement ornees, &amp; portans les<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0026.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$26/canvas"/><milestone unit="page" n="14"/><lb/>marques de voz foy, eſperance &amp;<lb/>charité: recognoiſſez vous en luy,<lb/>cõme en celuy qui a de pres ſuyuy<lb/>le chemin de voz ſaincteté &amp; ver¬<lb/>tus.</orig><reg>Et vous, cendres de ses pères, et anciens Rois de France, recevez à ce jour quant et vous celles de ce grand Roi, vraiment ornées, et portant les marques de vos foi, espérance et charité: reconnaissez vous en lui, comme en celui qui a de près suivi le chemin de vos sainteté et vertus.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s218"><orig>Ce pendant nous iuſques à<lb/>l'heure de noſtre treſpas, eſperons<lb/>que ſon ame bien heureuſe aydera<lb/>par ſes prieres &amp; oraiſons ſa treſ¬<lb/>chere patrie l'Egliſe Gallicane, qu'il<lb/>a laiſſee ça bas, ores qu'elle eſperoit<lb/>beaucoup de luy.</orig><reg resp="#relecture-claude">Cependant nous jusques à l'heure de notre trépas, espérons que son âme bien heureuse aidera par ses prières et oraisons sa très chère patrie l'Église Gallicane, qu'il a laissée çà bas, ores qu'elle espérait beaucoup de lui.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s219"><orig>Aura cõpaſſiõ ( ſi<lb/>cõpaſſiõ peult eſtre entre les eſleus<lb/>triõphans en Paradis) de ſes poures<lb/>ſubiets tant deſolez pour ſon ino¬<lb/>piné treſpas.</orig><reg>Aura compassion ( si compassion peut être entre les élus triomphants en Paradis) de ses pauvres sujets tant désolés pour son inopiné trépas.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s220"><orig>Aura memoire &amp; ſou<lb break="no"/>uenance du Roy ſon bon frere &amp;<lb/>ſucceſſeur, qu'il aydera par ſes prie¬<lb/>res à pouuoir parfaire ce que Dieu<lb/>a cõmencé de bien &amp; de bõ heur à<lb/>la reſtitutiõ de ce Royaume.</orig><reg>Aura mémoire et souvenance du Roi son bon frère et successeur, qu'il aidera par ses prières à pouvoir parfaire ce que Dieu a commencé de bien et de bonheur à la restitution de ce Royaume.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s221"><orig>Se ſou<lb break="no"/>uiendra de la Royne ſa mere, qu'il<lb/>a tãt honoree durãt ſa vie, qu'autre<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0027.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$27/canvas"/><lb/>rendant deuoir de bon fils, ſçauroit<lb/>faire: à fin que Dieu luy face la gra¬<lb/>ce d'heureuſemẽt regir &amp; gouuer¬<lb/>ner ce poure Royaume,</orig><reg>Se souviendra de la Reine sa mère, qu'il a tant honorée durant sa vie, qu'autre rendant devoir de bon fils, saurait faire: afin que Dieu lui fasse la grâce d'heureusement régir et gouverner ce pauvre Royaume,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s222"><orig>durãt l'ab¬<lb/>ſence du Roy ſon fils, &amp; eſtãt arri¬<lb/>ué, le ſecourir de bon &amp; ſainct con¬<lb/>ſeil, perſeuerãt de plus en plus à ſe<lb/>faire paroiſtre, non ſeulemẽt mere<lb/>de noz Roys,</orig><reg resp="#relecture-claude">durant l'absence du Roi son fils, et étant arrivé, le secourir de bon et saint conseil, persévérant de plus en plus à se faire paraître, non seulement mère de nos Rois,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s223"><orig>mais encores de tous<lb/>les ſubiets de la Couronne.</orig><reg>mais encore de tous les sujets de la Couronne.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s224"><orig>Priera<lb/>pour Meſſieurs ſes freres, Meſda¬<lb/>mes ſes ſœurs, pour toꝰ les Princes<lb/>du ſãg, pour l'eſtat de l'Egliſe, pour<lb/>toute la Nobleſſe, pour l'eſtat de<lb/>Iuſtice.</orig><reg>Priera pour Messieurs ses frères, Mesdames ses sœurs, pour tous les Princes du sang, pour l'état de l'Église, pour toute la Noblesse, pour l'état de Justice.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s225"><orig>Et ce pendant nous te priõs<lb/>luy vouloir pardonner la coulpe,<lb/>&amp; alleger les peines deuës, pour les<lb/>pechez q̃ l'humaine fragilité pour¬<lb/>roit auoir ꝓduits en luy, &amp; le met¬<lb/>tre en la regiõ de paix &amp; de lumie¬<lb/>re, participant auec les Saincts, de<lb/>la beatitude celeſte.</orig><reg resp="#relecture-claude">Et cependant nous te prions lui vouloir pardonner la coulpe, et alléger les peines dues, pour les péchés que l'humaine fragilité pourrait avoir produits en lui, et le mettre en la région de paix et de lumière, participant avec les Saints, de la béatitude céleste.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s226"><orig>Amen.<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0028.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$28/canvas"/><milestone unit="page" n="15"/></orig><reg>Amen.</reg></seg></p>
+        <fw type="runningTitle"><lb/>DV ROY CHARL. IX.</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s227">
+            <orig><lb/>TOMBEAV DV TRES¬<lb/>HAVLT, TRES-PVISSANT,<lb/>&amp; Treſ-Chreſtien Roy de Fran¬<lb/>ce, CHARLES IX. le debõnai¬<lb/>re, propugnateur de la foy, &amp;<lb/>amateur des bons eſprits, enſeue¬<lb/>ly à S. Denys en France, le 13. de<lb/>Iuillet, M. D. LXXIIII.</orig>
+            <reg resp="#relecture-claude">TOMBEAU DU TRÈS HAUT, TRÈS PUISSANT, et Très Chrétien Roi de France, CHARLES IX. le débonnaire, propugnateur de la foi, et amateur des bons esprits, enseveli à S. Denis en France, le 13. de Juillet, M. D. LXXIIII.</reg>
+          </seg>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s228">
+            <orig><lb/>Par A. S. D. D. S. F.</orig>
+            <reg resp="#relecture-claude">Par A. S. D. D. S. F.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s229">
+              <orig><lb/>Arreſte icy, Paſſant, &amp; curieux contemple</orig>
+              <reg>Arrête ici, Passant, et curieux contemple</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s230">
+              <orig><lb/>Les ſepulchres des Roys, que Dieu veult eſtre<lb/>mis</orig>
+              <reg>Les sépulcres des Rois, que Dieu veut être mis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s231">
+              <orig><lb/>Pres de ſon ſeruiteur fidele ſainct Denys,</orig>
+              <reg resp="#relecture-claude">Près de son serviteur fidèle saint Denis,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s232">
+              <orig><lb/>Dans le riche vaißeau de ce glorieux temple.</orig>
+              <reg resp="#relecture-claude">Dans le riche vaisseau de ce glorieux temple.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s233">
+              <orig><lb/>Icy tu pourras voir, que les Roys ſont l'exẽple,</orig>
+              <reg>Ici tu pourras voir, que les Rois sont l'exemple,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s234">
+              <orig><lb/>Qui apprend aux moyẽs, &amp; aux petits außi,</orig>
+              <reg>Qui apprend aux moyens, et aux petits aussi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s235">
+              <orig><lb/>A ne s'amuſer tant à recercher ici</orig>
+              <reg>À ne s'amuser tant à rechercher ici</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s236">
+              <orig><lb/>Vn logis agrandy, vne puiſſance ample.</orig>
+              <reg>Un logis agrandi, une puissance ample.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s237">
+              <orig><lb/>Car ceux, qui de ça bas ont cerché les plaiſirs,</orig>
+              <reg resp="#relecture-claude">Car ceux, qui de çà bas ont cherché les plaisirs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s238">
+              <orig><lb/>Chatouillans ſans repos leurs fretillãs deſirs,</orig>
+              <reg resp="#relecture-claude">Chatouillant sans repos leurs frétillants désirs,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s239">
+              <orig><lb/>Et ont le plus attaint la vanité mondaine,</orig>
+              <reg>Et ont le plus atteint la vanité mondaine,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s240">
+              <orig><lb/>Sont contraints de loger, malgré leur appetit,</orig>
+              <reg>Sont contraints de loger, malgré leur appétit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s241">
+              <orig><lb/>En vn poure cercueil, ſi eſtroit &amp; petit,</orig>
+              <reg>En un pauvre cercueil, si étroit et petit,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s242">
+              <orig><lb/>Qu'on ne le ſçauroit voir ſans douleur &amp;<lb/>ſans peine.</orig>
+              <reg>Qu'on ne le saurait voir sans douleur et sans peine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>D iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0029.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$29/canvas"/>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s243">
+              <orig><lb/>Le plus riche logis, qu'en rapportent les Roys,</orig>
+              <reg>Le plus riche logis, qu'en rapportent les Rois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s244">
+              <orig><lb/>Soit qu'ils viuent long temps aux plaiſirs de</orig>
+              <reg>Soit qu'ils vivent longtemps aux plaisirs de</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s245">
+              <orig><lb/>la France,</orig>
+              <reg>la France,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s246">
+              <orig><lb/>Ou bien qu'ils ſoient mourans au tẽps de leur<lb/>enfance,</orig>
+              <reg resp="#relecture-claude">Ou bien qu'ils soient mourants au temps de leur enfance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s247">
+              <orig><lb/>N'eſt qu'vn cercueil de plõb, enuirõné de bois.</orig>
+              <reg>N'est qu'un cercueil de plomb, environné de bois.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s248">
+              <orig><lb/>Ils ont cela pour tout, ainſi comme tu vois:</orig>
+              <reg>Ils ont cela pour tout, ainsi comme tu vois:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s249">
+              <orig><lb/>Pour apprendr' à chacun, qu'encor que leur<lb/>haulteſſe</orig>
+              <reg resp="#relecture-claude">Pour apprendre à chacun, qu'encor que leur hautesse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s250">
+              <orig><lb/>Domte les plus petits, iamais elle n'abaiſſe</orig>
+              <reg>Dompte les plus petits, jamais elle n'abaisse</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s251">
+              <orig><lb/>La rigueur de la Mort, nõ ſuiette à leurs lois.</orig>
+              <reg>La rigueur de la Mort, non sujette à leurs lois.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s252">
+              <orig><lb/>Elle eſgaliſe tout, &amp; de ſa faulx cruelle</orig>
+              <reg>Elle égalise tout, et de sa faux cruelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s253">
+              <orig><lb/>Se rue ſur les grands, les abbat peſle-meſle</orig>
+              <reg>Se rue sur les grands, les abat pêle-mêle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s254">
+              <orig><lb/>Parmy les plus petits: &amp;, ſans comparaiſon,</orig>
+              <reg>Parmi les plus petits: et, sans comparaison,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s255">
+              <orig><lb/>Renuerſe les plus grands &amp; les petits enſemble,</orig>
+              <reg>Renverse les plus grands et les petits ensemble,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s256">
+              <orig><lb/>Et leurs os deſſeichez en vn monceau aßẽble,</orig>
+              <reg resp="#relecture-claude">Et leurs os desséchés en un monceau assemble,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s257">
+              <orig><lb/>Fait eſtre, &amp; habiter, en eſgale maiſon.</orig>
+              <reg>Fait être, et habiter, en égale maison.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s258">
+              <orig><lb/>Bien eſt vray, mon Paſſant, que ſa rage cruelle</orig>
+              <reg>Bien est vrai, mon Passant, que sa rage cruelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s259">
+              <orig><lb/>Ne peult de la Vertu rompre le fort lien</orig>
+              <reg>Ne peut de la Vertu rompre le fort lien</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s260">
+              <orig><lb/>(Cõtre lequel le Temps, rõge-tout, ne peult riẽ)</orig>
+              <reg>(Contre lequel le Temps, ronge-tout, ne peut rien)</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s261">
+              <orig><lb/>Tant la forte Vertu a de pouuoir ſur elle.</orig>
+              <reg>Tant la forte Vertu a de pouvoir sur elle.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s262">
+              <orig><lb/>Moins y a de pouuoir l'aſtuce, ou la cautele,</orig>
+              <reg>Moins y a de pouvoir l'astuce, ou la cautèle,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s263">
+              <orig><lb/>La rage, ou la rigueur, non des plus obſtinez,</orig>
+              <reg>La rage, ou la rigueur, non des plus obstinés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s264">
+              <orig><lb/>Ny de ceux, qui en vain ſe rendent mutinez,</orig>
+              <reg>Ni de ceux, qui en vain se rendent mutinés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s265">
+              <orig><lb/>Pour eſtaindre le clair de ſa riche chandelle.</orig>
+              <reg>Pour éteindre le clair de sa riche chandelle.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s266">
+              <orig><lb/>Elle touche deuant les hommes &amp; les temps,</orig>
+              <reg>Elle touche devant les hommes et les temps,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0030.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$30/canvas"/>
+        <milestone unit="page" n="16"/>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s267">
+              <orig><lb/>Et n'en a pour le pis qu'vn gaillard paſſetẽps,</orig>
+              <reg resp="#relecture-claude">Et n'en a pour le pis qu'un gaillard passe-temps,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s268">
+              <orig><lb/>Soit que de l'vniuers la lourde maſſe trẽble.</orig>
+              <reg>Soit que de l'univers la lourde masse tremble.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s269">
+              <orig><lb/>Elle prend les eſprits des vrais enfans de Dieu,</orig>
+              <reg>Elle prend les esprits des vrais enfants de Dieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s270">
+              <orig><lb/>Et, pour les colloquer en vn celeſte lieu,</orig>
+              <reg>Et, pour les colloquer en un céleste lieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s271">
+              <orig><lb/>De tous les quatre vents les r'appelle, &amp; r'aſ¬<lb/>ſemble.</orig>
+              <reg resp="#relecture-claude">De tous les quatre vents les rappelle, et rassemble.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s272">
+              <orig><lb/>C'eſt elle, qu'a rauy l'eſprit de ce grand Roy.</orig>
+              <reg resp="#relecture-claude">C'est elle, qu'a ravi l'esprit de ce grand Roi.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s273">
+              <orig><lb/>En ſa verte ſaiſon, &amp; ores que ſa vie</orig>
+              <reg>En sa verte saison, et ores que sa vie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s274">
+              <orig><lb/>Ne faiſoit qu'eſclairer, pour autãt que l'ẽuie,</orig>
+              <reg>Ne faisait qu'éclairer, pour autant que l'envie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s275">
+              <orig><lb/>Mere de tout malheur, le tenoit en eſmoy.</orig>
+              <reg resp="#relecture-claude">Mère de tout malheur, le tenait en émoi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s276">
+              <orig><lb/>Comme il eſtoit orné d'vn' excellente foy,</orig>
+              <reg resp="#relecture-claude">Comme il était orné d'une excellente foi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s277">
+              <orig><lb/>D'amour &amp; charité, &amp; de ferme eſperance,</orig>
+              <reg>D'amour et charité, et de ferme espérance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s278">
+              <orig><lb/>Ornemens de vertu, elle l'a de ſa France</orig>
+              <reg>Ornements de vertu, elle l'a de sa France</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s279">
+              <orig><lb/>Là hault rauy au Ciel, le logeant quãt &amp; ſoy.</orig>
+              <reg>Là haut ravi au Ciel, le logeant quant et soi.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s280">
+              <orig><lb/>Et n'eſt-il pas raiſon, que ceux, qui de ſa façe</orig>
+              <reg resp="#relecture-claude">Et n'est-il pas raison, que ceux, qui de sa face</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s281">
+              <orig><lb/>Portent les traicts au front, &amp; qui ſont de la<lb/>raçe</orig>
+              <reg resp="#relecture-claude">Portent les traits au front, et qui sont de la race</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s282">
+              <orig><lb/>Des ſiens, ſoient dignement d'elle fauoriſez?</orig>
+              <reg>Des siens, soient dignement d'elle favorisés?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s283">
+              <orig><lb/>Et qu'elle emmeine au Ciel, hors de ce corps im¬<lb/>munde,</orig>
+              <reg resp="#relecture-claude">Et qu'elle emmène au Ciel, hors de ce corps immonde,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s284">
+              <orig><lb/>Les eſprits vertueux, que ce malheureux mõde</orig>
+              <reg>Les esprits vertueux, que ce malheureux monde</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="bub_gb_7r1mxZewBtYC_s285">
+              <orig><lb/>N'a voulu honorer, ains les a meſpriſez?</orig>
+              <reg>N'a voulu honorer, ains les a méprisés?</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s286">
+            <orig><lb/>Plus bien que rien.</orig>
+            <reg>Plus bien que rien.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_7r1mxZewBtYC%2Fbub_gb_7r1mxZewBtYC_jp2.zip%2Fbub_gb_7r1mxZewBtYC_jp2%2Fbub_gb_7r1mxZewBtYC_0031.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/bub_gb_7r1mxZewBtYC$31/canvas"/>
+        <head>
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s287">
+            <orig><lb/>Extraict du priuilege du Roy.</orig>
+            <reg>Extrait du privilège du Roi.</reg>
+          </seg>
+        </head>
+        <p rend="styled"><seg xml:id="bub_gb_7r1mxZewBtYC_s288"><orig><lb/><hi rend="drop-capital">P</hi>AR priuilege du Roy, eſt defendu à tous Libraires, Im¬<lb/>primeurs, &amp; autres qu'il appartiendra, en quelque ſorte<lb/>ou maniere que ce ſoit, d'imprimer ou vendre aucunes des Oeu¬<lb/>ures de M. Arnauld Sorbin R. de Saincte Foy,</orig><reg resp="#relecture-claude">PAR privilège du Roi, est défendu à tous Libraires, Imprimeurs, et autres qu'il appartiendra, en quelque sorte ou manière que ce soit, d'imprimer ou vendre aucunes des Œuvres de M. Arnauld Sorbin R. de Sainte-Foy,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s289"><orig>ſoient de ſon<lb/>inuention ou traduction, ſinon au Libraire &amp; Imprimeur, au¬<lb/>quel ledict Sorbin aura donné charge &amp; puiſſance: &amp; ce iuſ¬<lb/>ques à neuf ans entiers &amp; conſecutifs,</orig><reg resp="#relecture-claude">soient de son invention ou traduction, sinon au Libraire et Imprimeur, auquel ledit Sorbin aura donné charge et puissance: et ce jusques à neuf ans entiers et consécutifs,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s290"><orig>apres la premiere impreſ¬<lb/>ſion qui ſera faicte de chacune deſdites Oeuures, inuentions ou<lb/>traductions, à peine de cõfiſcation des liures, imprimez par au¬<lb/>tres au contraire,</orig><reg resp="#relecture-claude">après la première impression qui sera faite de chacune desdites Œuvres, inventions ou traductions, à peine de confiscation des livres, imprimés par autres au contraire,</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s291"><orig>&amp; d'amende arbitraire.</orig><reg>et d'amende arbitraire.</reg></seg> <seg xml:id="bub_gb_7r1mxZewBtYC_s292"><orig>Ainſi qu'il eſt plus<lb/>amplement contenu eſdictes lettres de priuilege ſur ce donnees à<lb/>Paris, le quinzieſme iour de Decembre, 1564.</orig><reg>Ainsi qu'il est plus amplement contenu èsdites lettres de privilège sur ce données à Paris, le quinzième jour de Décembre, 1564.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="bub_gb_7r1mxZewBtYC_s293">
+            <orig><lb/>Le preſent liure eſt acheué d'imprimer<lb/>le 24. iour de Iuillet 1574.</orig>
+            <reg>Le présent livre est achevé d'imprimer le 24. jour de Juillet 1574.</reg>
+          </seg>
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

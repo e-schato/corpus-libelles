@@ -1,0 +1,515 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Epistre touchant le sacre des roys de France</title>
+        <author>
+          <persName>Ivo of Chartres</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="18">18 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-88210</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Ivo of Chartres</persName>
+          </author>
+          <title>Epistre touchant le sacre des roys de France</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>Claude Morillon</publisher>
+          <date when="1594">1594</date>
+          <idno type="USTC">88210</idno>
+          <ref target="https://www.ustc.ac.uk/editions/88210">Universal Short Title Catalogue</ref>
+        </bibl>
+        <bibl xml:id="numerisation">
+          <title>Numérisation employée pour cette édition</title>
+          <distributor>Internet Archive</distributor>
+          <idno type="scan">epistredeyvesevesquedechar</idno>
+          <idno type="ARK">ark:/13960/t6k19cz0k</idno>
+          <ref target="https://archive.org/details/epistredeyvesevesquedechar">Internet Archive</ref>
+          <ref type="IIIF" target="https://iiif.archive.org/iiif/epistredeyvesevesquedechar/manifest.json">Manifeste IIIF</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+          <category xml:id="DigitizationArtefactZone">
+            <catDesc>élément étranger au livre, dû à la numérisation</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-08">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+        <language ident="la">latin</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-88210</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0000.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0001.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0002.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$2/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>316245</stamp>
+        </note>
+        <note type="handwritten"><lb/>32</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="epistredeyvesevesquedechar_s1">
+              <orig><lb/>EPISTRE DE</orig>
+              <reg>ÉPÎTRE DE</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s2">
+              <orig><lb/>YVES, EVESQVE</orig>
+              <reg resp="#relecture-claude">YVES, ÉVÊQUE</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s3">
+              <orig><lb/>des Roys de</orig>
+              <reg>des Rois de</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s4">
+              <orig><lb/>France.</orig>
+              <reg>France.</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s5">
+              <orig><lb/>A LYON,</orig>
+              <reg>À LYON,</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s6">
+              <orig><lb/>DE CHARTRES,</orig>
+              <reg>DE CHARTRES,</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s7">
+              <orig><lb/>touchant le Sacre</orig>
+              <reg>touchant le Sacre</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s8">
+              <orig><lb/>PAR CLAVDE MORILLON,</orig>
+              <reg>PAR CLAUDE MORILLON,</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s9">
+              <orig><lb/>iouxte la Copie imprimee à Chartres.</orig>
+              <reg>jouxte la Copie imprimée à Chartres.</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s10">
+              <orig><lb/>M. D. XCIIII.</orig>
+              <reg>M. D. XCIIII.</reg>
+            </seg>
+            <seg xml:id="epistredeyvesevesquedechar_s11">
+              <orig><lb/>AVEC PERMISSION.</orig>
+              <reg>AVEC PERMISSION.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>25</note>
+        <note type="handwritten"><lb/>E</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0003.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0004.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$4/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head><seg xml:id="epistredeyvesevesquedechar_s12"><orig><lb/>EPISTRE DE YVES,<lb/>EVESQVE DE CHARTRES,<lb/>touchant le Sacre du Roy Loys le Gros,<lb/>faict à Orleans, par Daimbert Archeueſ¬<lb/>que de Sens, en l'an vnze cens neuf,</orig><reg resp="#relecture-claude">ÉPÎTRE DE YVES, ÉVÊQUE DE CHARTRES, touchant le Sacre du Roi Louis le Gros, fait à Orléans, par Daimbert Archevêque de Sens, en l'an onze cent neuf,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s13"><orig>Par<lb/>laquelle eſt monſtré que le Sacre des<lb/>Roys de France, peut eſtre fait non ſeu¬<lb/>lement à Reims, par l'Archeueſque du¬<lb/>dit lieu, mais auſſi en tous autres lieux,</orig><reg>Par laquelle est montré que le Sacre des Rois de France, peut être fait non seulement à Reims, par l'Archevêque dudit lieu, mais aussi en tous autres lieux,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s14"><orig>&amp;<lb/>par tous autres Prelats de ce Royaume.</orig><reg>et par tous autres Prélats de ce Royaume.</reg></seg></head>
+        <p><seg xml:id="epistredeyvesevesquedechar_s15"><orig><lb/><hi rend="drop-capital">S</hi>ACHE la Saincte Egliſe Ro¬<lb/>maine, &amp; les autres qui ont ouy<lb/>parler de la plaincte du Clergé de<lb/>Reims, Que au Sacre de Loys,<lb/>Roy des François, nous n'auons<lb/>rien apporté de noſtre particulier, mais auons pru¬<lb/>demment veillé pour l'vtilité de la France, &amp; de<lb/>l'Egliſe:</orig><reg>SACHE la Sainte Église Romaine, et les autres qui ont ouï parler de la plainte du Clergé de Reims, Que au Sacre de Louis, Roi des Français, nous n'avons rien apporté de notre particulier, mais avons prudemment veillé pour l'utilité de la France, et de l'Église:</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s16"><orig>Car il y auoit quelques perturbateurs<lb/>du royaume, qui s'estudioyent du tout, ou à le<lb/>trãsferer en vne autre perſonne, ou a le diminuer<fw type="quiremarks"><lb/>&amp; deſme</fw><fw type="quiremarks"><lb/>A 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0005.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$5/canvas"/><milestone unit="page" n="4"/><lb/>&amp; deſmembrer.</orig><reg resp="#relecture-claude">Car il y avait quelques perturbateurs du royaume, qui s'étudiaient du tout, ou à le transférer en une autre personne, ou à le diminuer et démembrer.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s17"><orig>Et auons empeſché de tout noſtre<lb/>pouuoir que cela n'aduint, tant pour la conſerua¬<lb/>tion du Royaume en ſon entier, que pour le repos<lb/>vniuerſel de l'Egliſe.</orig><reg resp="#relecture-claude">Et avons empêché de tout notre pouvoir que cela n'advînt, tant pour la conservation du Royaume en son entier, que pour le repos universel de l'Église.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s18"><orig>Parquoy il ſemble qu'il<lb/>faille imputer à enuie &amp; à orgueil, ſi quelqu'vn<lb/>blaſme vne action tant vtile &amp; loüable, laquelle<lb/>ne ſe peut reprendre par la raiſon, ne infirmer par<lb/>la couſtume, ne condamner par la Loy.</orig><reg>Parquoi il semble qu'il faille imputer à envie et à orgueil, si quelqu'un blâme une action tant utile et louable, laquelle ne se peut reprendre par la raison, ne infirmer par la coutume, ne condamner par la Loi.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s19"><orig>Car ſi<lb/>nous regardons la raiſon, celuy là eſt legitimement<lb/>ſacré Roy, auquel par droict hereditaire le Royau¬<lb/>me appartient, &amp; qui a eſté approuué du commun<lb/>conſentement des Eueſques &amp; des Princes.</orig><reg>Car si nous regardons la raison, celui-là est légitimement sacré Roi, auquel par droit héréditaire le Royaume appartient, et qui a été approuvé du commun consentement des Évêques et des Princes.</reg></seg><seg xml:id="epistredeyvesevesquedechar_s20"><orig><lb/>D'auantage la meſme raiſon que les Belges ont<lb/>de vouloir creer &amp; ſacrer leur Roy, ſi ainſi<lb/>ſa Majeſté le veut, &amp; l'opportunité des temps<lb/>&amp; des lieux le requiert, encores qu'il doibue außi<lb/>regner en d'autres Prouinces que la leur:</orig><reg>Davantage la même raison que les Belges ont de vouloir créer et sacrer leur Roi, si ainsi sa Majesté le veut, et l'opportunité des temps et des lieux le requiert, encore qu'il doive aussi régner en d'autres Provinces que la leur:</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s21"><orig>Ceste<lb/>meſme raiſon aſſiſte les Celtes &amp; Aquitanois (qui<lb/>ne cedent en rien aux Belges) de deſirer cognoi¬<lb/>ſtre celuy qui les doibt regir &amp; gouuerner, &amp; luy<lb/>offrir leur ſeruice, combien qu'il doibue außi re¬<lb/>gner en la Belgique.</orig><reg resp="#relecture-claude">Cette même raison assiste les Celtes et Aquitanois (qui ne cèdent en rien aux Belges) de désirer connaître celui qui les doit régir et gouverner, et lui offrir leur service, combien qu'il doive aussi régner en la Belgique.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s22"><orig>Que ſi nous recourons à<lb/>la coustume qui conſiſte principalement en exem¬<fw type="quiremarks"><lb/>ples,</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0006.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$6/canvas"/><milestone unit="page" n="5"/><lb/>ples, laquelle S. Auguſtin dit ne debuoir eſtre pre¬<lb/>feree à la raiſon, nous trouuerons que les exemples<lb/>s'y accordent.</orig><reg resp="#relecture-claude">Que si nous recourons à la coutume qui consiste principalement en exemples, laquelle S. Augustin dit ne devoir être préférée à la raison, nous trouverons que les exemples s'y accordent.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s23"><orig>Voila donc la raiſon qu'auõs don¬<lb/>nee, &amp; croyons qu'elle ne ſe trouuera ſi forte de<lb/>leur part en ceſt affaire.</orig><reg>Voilà donc la raison qu'avons donnée, et croyons qu'elle ne se trouvera si forte de leur part en cet affaire.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s24"><orig>Adiouſtons les exemples<lb/>s'accordãs à la raiſon.</orig><reg resp="#relecture-claude">Ajoutons les exemples s'accordant à la raison.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s25"><orig>On lit aux actes des Fran¬<lb/>çois, que le Royaume fut diuiſe entre les enfans de<lb/>Lothaire, qui eſtoyent petits fils de Clouis, Chari¬<lb/>bert &amp; Guntran eurent les Prouinces des Celtes<lb/>&amp; Aquitanois pour y regner,</orig><reg resp="#relecture-claude">On lit aux actes des Français, que le Royaume fut divisé entre les enfants de Lothaire, qui étaient petits-fils de Clovis, Charibert et Gontran eurent les Provinces des Celtes et Aquitanois pour y régner,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s26"><orig>l'vn d'iceux, aſſa¬<lb/>uoir Charibert eſtablit à Paris ſon ſiege Royal, &amp;<lb/>estendit ſon Royaume iuſques au fleuue de la Ga¬<lb/>ronne.</orig><reg>l'un d'iceux, à savoir Charibert établit à Paris son siège Royal, et étendit son Royaume jusques au fleuve de la Garonne.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s27"><orig>Guntran conſtitua ſon ſiege Royal à Or¬<lb/>leans, &amp; fut Roy de la Bourgongne, qui eſt vne<lb/>partie de la Celte.</orig><reg>Gontran constitua son siège Royal à Orléans, et fut Roi de la Bourgogne, qui est une partie de la Celte.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s28"><orig>Ces Roys ne reçeurent aucune<lb/>benediction ou couronnement de l'Eueſque de<lb/>Reims, mais furent eſleuez &amp; ſacrez par les Pre¬<lb/>ſtres des Prouinces ſur leſquelles ils cõmandoyent.</orig><reg resp="#relecture-claude">Ces Rois ne reçurent aucune bénédiction ou couronnement de l'Évêque de Reims, mais furent élevés et sacrés par les Prêtres des Provinces sur lesquelles ils commandaient.</reg></seg><seg xml:id="epistredeyvesevesquedechar_s29"><orig><lb/>Depuis, quand le Royaume des Gaulois fut reüny<lb/>en ſa Monarchie, la race de Clouis eſteinte, Pepin<lb/>&amp; ſes enfans Charles &amp; Carloman, ne furent<lb/>oingts ne ſacrez Roys, ny à Reims, ny par l'Eueſ¬<lb/>ueſque de Reims.</orig><reg resp="#relecture-claude">Depuis, quand le Royaume des Gaulois fut réuni en sa Monarchie, la race de Clovis éteinte, Pépin et ses enfants Charles et Carloman, ne furent oints ne sacrés Rois, ni à Reims, ni par l'Évêque de Reims.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s30"><orig>De meſme Loys le Vieil &amp; ſa<fw type="quiremarks"><lb/>femm</fw><fw type="quiremarks"><lb/>A 3</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0007.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$7/canvas"/><milestone unit="page" n="6"/><lb/>femme furent couronnez &amp; ſacrez Roys à Fer¬<lb/>rieres, qui eſt vn bourg au Dioceſe de Sens, par<lb/>quelques Eueſques, ſans eſtre aßiſtez d'aucun<lb/>Metropolitain.</orig><reg resp="#relecture-claude">De même Louis le Vieil et sa femme furent couronnés et sacrés Rois à Ferrières, qui est un bourg au Diocèse de Sens, par quelques Évêques, sans être assistés d'aucun Métropolitain.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s31"><orig>Dont il ſe lit ainſi aux actes des<lb/>François, Hugues Abbé, &amp; les autres principaux<lb/>du Royaume, qui eſtoyent a la ſuitte du feu Roy<lb/>Loys leur ſeigneur,</orig><reg resp="#relecture-claude">Dont il se lit ainsi aux actes des Français, Hugues Abbé, et les autres principaux du Royaume, qui étaient à la suite du feu Roi Louis leur seigneur,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s32"><orig>entendant que Loys ſon petit<lb/>fils auec ſa femme deuoit venir en ces quartiers<lb/>là, ils enuoyerent certains Eueſques au Monaſtere<lb/>de Ferrieres, &amp; là les firent ſacrer &amp; couronner<lb/>Roys.</orig><reg resp="#relecture-claude">entendant que Louis son petit-fils avec sa femme devait venir en ces quartiers là, ils envoyèrent certains Évêques au Monastère de Ferrières, et là les firent sacrer et couronner Rois.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s33"><orig>Et encores aux Croniques de France, il eſtoit<lb/>demeuré deux fils à Robert Comte d'Anjou, qui<lb/>eſtoit de la race des Saxons, l'aiſné d'iceux s'ap¬<lb/>pelloit Eudes,</orig><reg resp="#relecture-claude">Et encore aux Chroniques de France, il était demeuré deux fils à Robert Comte d'Anjou, qui était de la race des Saxons, l'aîné d'iceux s'appelait Eudes,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s34"><orig>&amp; l'autre Robert, les plus apparans<lb/>ſeigneurs des François, Aquitanois &amp; Bourgui¬<lb/>gnons aſſemblez, eſleurent tuteur au petit enfant<lb/>Charles, Eudes l'aiſné,</orig><reg resp="#relecture-claude">et l'autre Robert, les plus apparents seigneurs des Français, Aquitanois et Bourguignons assemblés, élurent tuteur au petit enfant Charles, Eudes l'aîné,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s35"><orig>malgré luy, &amp; gouuerneur<lb/>du Royaume, que Gaultier Archeueſque de Sens<lb/>oignit &amp; couronna.</orig><reg>malgré lui, et gouverneur du Royaume, que Gaultier Archevêque de Sens oignit et couronna.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s36"><orig>Plus Charles le Simple eſtant<lb/>en priſon, eſleua au Troſne Royal, Raoul le Noble<lb/>fils de Richard Duc de Bourgõgne, duquel il eſtoit<lb/>parrain, &amp; ce par le conſeil de Hugues le Grand,</orig><reg>Plus Charles le Simple étant en prison, éleva au Trône Royal, Raoul le Noble fils de Richard Duc de Bourgogne, duquel il était parrain, et ce par le conseil de Hugues le Grand,</reg></seg><seg xml:id="epistredeyvesevesquedechar_s37"><orig><lb/>fils dudit Robert, &amp; des grands ſeigneurs de<fw type="quiremarks"><lb/>France:</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0008.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$8/canvas"/><milestone unit="page" n="7"/><lb/>France: &amp; ledit Raoul, fut oingt Roy en la ville<lb/>de Soiſſons, le trezieſme iour de Iuillet.</orig><reg>fils dudit Robert, et des grands seigneurs de France: et ledit Raoul, fut oint Roi en la ville de Soissons, le treizième jour de Juillet.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s38"><orig>Apres la<lb/>mort du Roy Raoul, Guillaume Archeueſque fit re¬<lb/>uenir d'Angleterre en France, Loys fils de Charles<lb/>le Simple, &amp; le vingthuictieſme de Iuin fut ſacré<lb/>Roy à Laon.</orig><reg>Après la mort du Roi Raoul, Guillaume Archevêque fit revenir d'Angleterre en France, Louis fils de Charles le Simple, et le vingt-huitième de Juin fut sacré Roi à Laon.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s39"><orig>Plus, apres que le Royaume de Fran¬<lb/>ce fut transferé en la race de Hugues le Grand,<lb/>Robert le Piteux, fils du Roy Hugues, fut ſacré<lb/>&amp; couronné Roy en la ville d'Orleans, duquel<lb/>le fils, nommé Hugues le Ieune, fut oingt &amp; creé<lb/>Roy à Compiegne.</orig><reg>Plus, après que le Royaume de France fut transféré en la race de Hugues le Grand, Robert le Piteux, fils du Roi Hugues, fut sacré et couronné Roi en la ville d'Orléans, duquel le fils, nommé Hugues le Jeune, fut oint et créé Roi à Compiègne.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s40"><orig>De tels &amp; ſemblables exem¬<lb/>ples il eſt manifeſte que tous Roys de France n'ont<lb/>esté ſacrez dans le temple de Reims, ny par l'E¬<lb/>ueſque de Reims: mais pluſieurs en pluſieurs au¬<lb/>tres lieux, &amp; par pluſieurs autres perſonnes.</orig><reg>De tels et semblables exemples il est manifeste que tous Rois de France n'ont été sacrés dans le temple de Reims, ni par l'Évêque de Reims: mais plusieurs en plusieurs autres lieux, et par plusieurs autres personnes.</reg></seg></p>
+        <p><seg xml:id="epistredeyvesevesquedechar_s41"><orig><lb/>Toutes leſquelles choſes, ſi elles eſtoyent ample¬<lb/>ment deduictes, feroyent vn trop long diſcours,<lb/>qui ſeroit vne dispute ſuperfluë:</orig><reg resp="#relecture-claude">Toutes lesquelles choses, si elles étaient amplement déduites, feraient un trop long discours, qui serait une dispute superflue:</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s42"><orig>Veu qu'il ne ſe<lb/>peut prouuer par aucuns eſcripts ou exemples, que<lb/>l'Archeueſque de Reims, aye oingt ou couronné<lb/>quelque Roy outre la Prouince Belgique.</orig><reg>Vu qu'il ne se peut prouver par aucuns écrits ou exemples, que l'Archevêque de Reims, ait oint ou couronné quelque Roi outre la Province Belgique.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s43"><orig>Puis que<lb/>donc ceſte meſme puiſſance eſt außi bien attribuee<lb/>à chacun Metropolitain en ſa ville metropoli¬<fw type="quiremarks"><lb/>tain</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0009.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$9/canvas"/><milestone unit="page" n="8"/><lb/>taine.</orig><reg resp="#relecture-claude">Puisque donc cette même puissance est aussi bien attribuée à chacun Métropolitain en sa ville métropolitaine.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s44"><orig>C'eſt choſe eſtrange, qu'vn ſeul ſe vueille<lb/>approprier à vendiquer ce droict, lequel on void<lb/>estre commun à pluſieurs.</orig><reg>C'est chose étrange, qu'un seul se veuille approprier à vendiquer ce droit, lequel on voit être commun à plusieurs.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s45"><orig>Si ce n'est que quel¬<lb/>qu'vn oſe dire, que les Sacremens ont plus de pou¬<lb/>uoir chez les vns, que chez les autres, qui ſeroit<lb/>vne propoſition ſciſmatique, &amp; troubleroit l'v¬<lb/>nion de l'Egliſe.</orig><reg>Si ce n'est que quelqu'un ose dire, que les Sacrements ont plus de pouvoir chez les uns, que chez les autres, qui serait une proposition schismatique, et troublerait l'union de l'Église.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s46"><orig>Diſans ces choſes nous ne repre¬<lb/>nons l'institution Eccleſiaſtique, par laquelle la<lb/>Paix de l'Egliſe eſt plus eſtroittement liee, quand<lb/>les inferieurs reçoiuent la diſpenſe des Sacremens<lb/>par les ſuperieurs, &amp; ne preſument plus vſurper<lb/>qu'il leur eſt permis.</orig><reg>Disant ces choses nous ne reprenons l'institution Ecclésiastique, par laquelle la Paix de l'Église est plus étroitement liée, quand les inférieurs reçoivent la dispense des Sacrements par les supérieurs, et ne présument plus usurper qu'il leur est permis.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s47"><orig>Mais là où la puiſſance des<lb/>persõnes eſt eſgalle, deſquelles l'vne ne doit à l'au¬<lb/>tre rien que la charité, ſi l'vne veut oſter à l'au¬<lb/>tre ſon droict, &amp; l'attribuer à elle ſeule, cherchãt<lb/>ce qu'il luy appartiẽt, elle eſt deceuë de l'ambition<lb/>du ſiecle.</orig><reg>Mais là où la puissance des personnes est égale, desquelles l'une ne doit à l'autre rien que la charité, si l'une veut ôter à l'autre son droit, et l'attribuer à elle seule, cherchant ce qu'il lui appartient, elle est déçue de l'ambition du siècle.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s48"><orig>Quant à nous, nous ne portõs point d'en¬<lb/>uie à l'Egliſe de Reims: &amp; ſi les Roys de France<lb/>ont eu telle deuotion enuers elle, &amp; ont mieux ay¬<lb/>mé eſtre ſacrez par le Metropolitain d'icelle que<lb/>par vn autre, nous ne le debattrons point, nous<lb/>n'en ſerons point marris.</orig><reg resp="#relecture-claude">Quant à nous, nous ne portons point d'envie à l'Église de Reims: et si les Rois de France ont eu telle dévotion envers elle, et ont mieux aimé être sacrés par le Métropolitain d'icelle que par un autre, nous ne le débattrons point, nous n'en serons point marris.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s49"><orig>Au cõtraire, s'il aduenoit<lb/>que nous nous trouuaßions en lieu où l'on voul¬<fw type="quiremarks"><lb/>ſiſt</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0010.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$10/canvas"/><lb/>ſiſt augmenter ſa benediction, nous respondrons<lb/>treſ-volontiers comme le moindre du peuple,<lb/>Amen.</orig><reg resp="#relecture-claude">Au contraire, s'il advenait que nous nous trouvassions en lieu où l'on voulsît augmenter sa bénédiction, nous répondrons très volontiers comme le moindre du peuple, Amen.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s50"><orig>Par ce que nous auons dict cy deſſus, il<lb/>a eſté monstré, que au Sacre du Roy Loys nous<lb/>n'auons rien fait contre là coustume.</orig><reg resp="#relecture-claude">Par ce que nous avons dit ci-dessus, il a été montré, que au Sacre du Roi Louis nous n'avons rien fait contre la coutume.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s51"><orig>Il reste<lb/>que nous monſtrions, que n'auous rien fait contre<lb/>la Loy.</orig><reg resp="#relecture-claude">Il reste que nous montrions, que n'avons rien fait contre la Loi.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s52"><orig>Car la Loy eſt, ou vn commandement, ou<lb/>vne deffence eſcripte, qui rapporte à la commu¬<lb/>ne vtilité, tout ce qu'elle ordonne ou deffend:</orig><reg>Car la Loi est, ou un commandement, ou une défense écrite, qui rapporte à la commune utilité, tout ce qu'elle ordonne ou défend:</reg></seg><seg xml:id="epistredeyvesevesquedechar_s53"><orig><lb/>Nous n'auons donc rien fait contre icelle:</orig><reg>Nous n'avons donc rien fait contre icelle:</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s54"><orig>D'au¬<lb/>tant que n'y ayant aucune Loy, qui nous deffen¬<lb/>de de faire ce qu'auons faict, En ceste affaire<lb/>nous auons pourueu à la commune vtilité, ſelon<lb/>que la charité nous y a meuz &amp; pouſſez.</orig><reg>D'autant que n'y ayant aucune Loi, qui nous défende de faire ce qu'avons fait, En cette affaire nous avons pourvu à la commune utilité, selon que la charité nous y a mus et poussés.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s55"><orig>Que<lb/>ſi l'Egliſe de Reims ſe fonde ſur des priuileges<lb/>particuliers, ils ſont de nul effect enuers nous, par<lb/>ce qu'ils n'ont eſte leus en nos preſences aux Con¬<lb/>ceils generaux,</orig><reg resp="#relecture-claude">Que si l'Église de Reims se fonde sur des privilèges particuliers, ils sont de nul effet envers nous, parce qu'ils n'ont été lus en nos présences aux Conceils généraux,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s56"><orig>ny addreſſez à nos Eſgliſes par<lb/>mandemens meurs &amp; deliberez: &amp; pour le dire<lb/>plus clairement, ils ne ſont venuz à nostre co¬<lb/>gnoiſſance, ne par priué &amp; familier,</orig><reg resp="#relecture-claude">ni adressés à nos Églises par mandements mûrs et délibérés: et pour le dire plus clairement, ils ne sont venus à notre connaissance, ne par privé et familier,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s57"><orig>ne par public<lb/>rapport &amp; recit.</orig><reg>ne par public rapport et récit.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s58"><orig>Nous ne ſommes partant preua<lb break="no"/>ricateurs d'vne loy de la quelle nous ne fuſmes<fw type="quiremarks"><lb/>B</fw><fw type="quiremarks"><lb/>oncques</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0011.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$11/canvas"/><milestone unit="page" n="10"/><lb/>oncques auditeurs:</orig><reg resp="#relecture-claude">Nous ne sommes partant prévaricateurs d'une loi de laquelle nous ne fûmes oncques auditeurs:</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s59"><orig>Et toutesfois quand l'aurions<lb/>entendue, elle ne nous pourroit preiudicier.</orig><reg>Et toutefois quand l'aurions entendue, elle ne nous pourrait préjudicier.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s60"><orig>Car<lb/>la Loy doit estre iuste, poßible, &amp; conuenable au<lb/>lieu &amp; au temps.</orig><reg>Car la Loi doit être juste, possible, et convenable au lieu et au temps.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s61"><orig>Dieu ſçait, ſi celle ci eſt iuste.</orig><reg resp="#relecture-claude">Dieu sait, si celle-ci est juste.</reg></seg><seg xml:id="epistredeyvesevesquedechar_s62"><orig><lb/>Cependant pour nostre regard nous ne l'approu¬<lb/>uons pas comme iuste, &amp; ne la condamnons pas<lb/>comme iniuste, d'autant que nous l'ignorons en¬<lb/>cores.</orig><reg>Cependant pour notre regard nous ne l'approuvons pas comme juste, et ne la condamnons pas comme injuste, d'autant que nous l'ignorons encore.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s63"><orig>Peut eſtre qu'elle n'estoit pas poſſible<lb/>attendu que le Sacre du Roy ne ſe pouuoit faire<lb/>ſans grand trouble &amp; effuſion de ſang, à cauſe<lb/>que l'Archeueſque de Reims n'eſtoit encores in¬<lb/>troniſé.</orig><reg resp="#relecture-claude">Peut-être qu'elle n'était pas possible attendu que le Sacre du Roi ne se pouvait faire sans grand trouble et effusion de sang, à cause que l'Archevêque de Reims n'était encore intronisé.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s64"><orig>Cela ne conuenoit au lieu, car la ville<lb/>estoit excommuniee, &amp; n'estoit commode, parce<lb/>que ſi le Sacre du Roy euſt eſté differé, l'estat du<lb/>Royaume &amp; la paix de l'Egliſe euſſent couru<lb/>grand fortune.</orig><reg resp="#relecture-claude">Cela ne convenait au lieu, car la ville était excommuniée, et n'était commode, parce que si le Sacre du Roi eût été différé, l'état du Royaume et la paix de l'Église eussent couru grand fortune.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s65"><orig>Ce que donc nous auons faict,<lb/>nous l'auons faict auec meur conſeil &amp; prouiden¬<lb/>ce, ſans que nous ayons porté enuie à aucun, ou<lb/>que nous ayons eu volonté de nous attribuer la<lb/>puiſſance qui ne nous appartenoit pas:</orig><reg resp="#relecture-claude">Ce que donc nous avons fait, nous l'avons fait avec mûr conseil et providence, sans que nous ayons porté envie à aucun, ou que nous ayons eu volonté de nous attribuer la puissance qui ne nous appartenait pas:</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s66"><orig>Ains de<lb/>nous contenir en noz bornes &amp; limites d'vn œil<lb/>ſimple.</orig><reg>Ains de nous contenir en nos bornes et limites d'un œil simple.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s67"><orig>En penſe autrement qui voudra.</orig><reg>En pense autrement qui voudra.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s68"><orig>Nous<lb/>ne redoubtons le tribunal d'aucun iuge terrien,<fw type="quiremarks"><lb/>pource</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0012.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$12/canvas"/><milestone unit="page" n="11"/><lb/>pource que nostre conſcience nous rend aſſeurez<lb/>deuant le Iuge qui cognoiſt noz plus ſecrettes<lb/>pensees, &amp; ce que nous auons dans le cœur.</orig><reg resp="#relecture-claude">Nous ne redoutons le tribunal d'aucun juge terrien, pource que notre conscience nous rend assurés devant le Juge qui connaît nos plus secrètes pensées, et ce que nous avons dans le cœur.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s69"><orig>Car<lb/>nous ſçauons bien, que les hommes ſages n'ont ia¬<lb/>mais faict difficulté de ſe dispenſer en cas de ne¬<lb/>ceßité.</orig><reg>Car nous savons bien, que les hommes sages n'ont jamais fait difficulté de se dispenser en cas de nécessité.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s70"><orig>Ce que non ſeulement les Loix particulieres<lb/>eſquelles il ne s'agiſt de la verité de la Foy, ne de<lb/>l'hõnesteté de mœurs, mais außi les Loix generales<lb/>faictes cõtre les heretiques &amp; meſchans,</orig><reg resp="#relecture-claude">Ce que non seulement les Lois particulières esquelles il ne s'agit de la vérité de la Foi, ne de l'honnêteté de mœurs, mais aussi les Lois générales faites contre les hérétiques et méchants,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s71"><orig>reçoiuent<lb/>&amp; permettent d'autant que la moderatiõ de ſin¬<lb/>cere charité eſt plus propre pour obuier à de plus<lb/>grãds maux, que la rigueur d'vne indiſcrette ſe¬<lb/>uerité.</orig><reg>reçoivent et permettent d'autant que la modération de sincère charité est plus propre pour obvier à de plus grands maux, que la rigueur d'une indiscrète sévérité.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s72"><orig>Choſe qui ſe pourroit prouuer premiere¬<lb/>ment par l'autorité Euangelique, puis par les<lb/>actes des Apoſtres, en tiers lieu par les Epiſtres<lb/>Apostoliques,</orig><reg>Chose qui se pourrait prouver premièrement par l'autorité Évangélique, puis par les actes des Apôtres, en tiers lieu par les Épîtres Apostoliques,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s73"><orig>&amp; finalement par les decrets des<lb/>Papes Romains, &amp; reſolutions des anciens Peres<lb/>orthodoxes, n'estoit que la longueur excederoit<lb/>capacité d'vne Epistre.<stamp><lb/>LYON</stamp><fw type="quiremarks"><lb/>B 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0013.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$13/canvas"/><milestone unit="page" n="12"/></orig><reg resp="#relecture-claude">et finalement par les décrets des Papes Romains, et résolutions des anciens Pères orthodoxes, n'était que la longueur excéderait capacité d'une Épître.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="epistredeyvesevesquedechar_s74">
+            <orig><lb/>Extraict de Aimonius lib.5.cap.49. &amp; Andreas<lb/>lib.3.des gestes des François.</orig>
+            <reg>Extrait de Aimonius lib.5.cap.49. et Andreas lib.3.des gestes des Français.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="epistredeyvesevesquedechar_s75"><orig><lb/><hi rend="drop-capital">L</hi>'An mil cent neuf, tout auſsi toſt que les<lb/>obſeques &amp; funerailles du Roy Philip¬<lb/>pes furent faictes, les Eueſques qui aſsi¬<lb/>ſtoient à ſon enterrement ayans eu aduis,</orig><reg resp="#relecture-claude">L'An mil cent neuf, tout aussitôt que les obsèques et funérailles du Roi Philippe furent faites, les Évêques qui assistaient à son enterrement ayant eu avis,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s76"><orig>que quel<lb break="no"/>ques Princes &amp; Seigneurs vouloyent troubler l'E¬<lb/>ſtat, &amp; transferer le Royaume, s'aſſemblerẽt à Or¬<lb/>leans, &amp; prenant entre eux vne reſolution &amp; con¬<lb/>ſeil fort ſalutaire,</orig><reg resp="#relecture-claude">que quelques Princes et Seigneurs voulaient troubler l'État, et transférer le Royaume, s'assemblèrent à Orléans, et prenant entre eux une résolution et conseil fort salutaire,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s77"><orig>ſacrerẽt &amp; oignirent Loys le ieu<lb break="no"/>ne fils dudit Philippe, le propre iour de l'Inuẽtion<lb/>ſainct Eſtienne deuãt l'Hoſtel ſaincte Croix, &amp; le<lb/>couronnerent Roy de France,</orig><reg resp="#relecture-claude">sacrèrent et oignirent Louis le jeune fils dudit Philippe, le propre jour de l'Invention saint Étienne devant l'Hôtel sainte Croix, et le couronnèrent Roi de France,</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s78"><orig>ſans auoir eſgard à<lb/>pretentiõ de l'Archeueſque &amp; Clergé de Reims,<lb/>qui maintenoit le droict de ſacrer le Roy luy ap¬<lb/>partenir priuatiuement à tous autres.</orig><reg resp="#relecture-claude">sans avoir égard à prétention de l'Archevêque et Clergé de Reims, qui maintenait le droit de sacrer le Roi lui appartenir privativement à tous autres.</reg></seg> <seg xml:id="epistredeyvesevesquedechar_s79"><orig>Leſdits<lb/>Eueſques eſtoyent, Daimbert Archeueſque de<lb/>Sens, Yues Eueſque de Chartres, Iean Eueſque<lb/>d'Orleãs, Valon Eueſque de Paris, Manaſſes Eueſ¬<lb/>que de Meaux, Hugues Eueſque de Neuers, &amp;<lb/>Hymbauld Eueſque d'Auxerre.<pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0014.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$14/canvas"/><milestone unit="page" n="13"/></orig><reg resp="#relecture-claude">Lesdits Évêques étaient, Daimbert Archevêque de Sens, Yves Évêque de Chartres, Jean Évêque d'Orléans, Valon Évêque de Paris, Manasses Évêque de Meaux, Hugues Évêque de Nevers, et Hymbauld Évêque d'Auxerre.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="epistredeyvesevesquedechar_s80">
+            <orig><lb/>SONNET SVR LE SACRE<lb/>DV ROY DEFRANCE<lb/>&amp; de Nauarre.</orig>
+            <reg resp="#relecture-claude">SONNET SUR LE SACRE DU ROI DE FRANCE et de Navarre.</reg>
+          </seg>
+        </head>
+        <note type="stamp">
+          <stamp><lb/>LYON</stamp>
+        </note>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s81">
+              <orig><lb/><hi rend="drop-capital">F</hi>Rançois, c'eſt à ce coup que nous verrons esteincte</orig>
+              <reg resp="#relecture-claude">FRançais, c'est à ce coup que nous verrons éteinte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s82">
+              <orig><lb/>La Ligue, vray fuzil de nos calamitez:</orig>
+              <reg resp="#relecture-claude">La Ligue, vrai fusil de nos calamités:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s83">
+              <orig><lb/>Et bien l'Eſpagnol toſt quittera noz citez,</orig>
+              <reg>Et bien l'Espagnol tôt quittera nos cités,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s84">
+              <orig><lb/>Qu'il nous auoit raui ſoubz ſa pieté feinte.</orig>
+              <reg>Qu'il nous avait ravi sous sa piété feinte.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s85">
+              <orig><lb/>Long tẽps a qu'a le Roy de Dieu l'image empraincte</orig>
+              <reg resp="#relecture-claude">Longtemps a qu'a le Roi de Dieu l'image empreinte</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s86">
+              <orig><lb/>Pour nous regir en paix, mais les ſolemniteZ</orig>
+              <reg>Pour nous régir en paix, mais les solennités</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s87">
+              <orig><lb/>De ſon Sacre ont tardé noz partialiteZ.</orig>
+              <reg>De son Sacre ont tardé nos partialités.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s88">
+              <orig><lb/>Oindre ores l'auons de Chartres dans l'enceincte.</orig>
+              <reg>Oindre ores l'avons de Chartres dans l'enceinte.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s89">
+              <orig><lb/>Par ce Sacre diuin plus Auguste il ſera:</orig>
+              <reg>Par ce Sacre divin plus Auguste il sera:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s90">
+              <orig><lb/>Son diadeſme vn front redoutable rendra,</orig>
+              <reg resp="#relecture-claude">Son diadème un front redoutable rendra,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s91">
+              <orig><lb/>D'yuoire par la main qu'il tiendra, nous demonstre</orig>
+              <reg>D'ivoire par la main qu'il tiendra, nous démontre</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s92">
+              <orig><lb/>Qu'il ſera de Themis treſ-loyal protecteur,</orig>
+              <reg>Qu'il sera de Thémis très loyal protecteur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s93">
+              <orig><lb/>Et ſon glaiue Royal le deſigne vainqueur</orig>
+              <reg resp="#relecture-claude">Et son glaive Royal le désigne vainqueur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s94">
+              <orig><lb/>De la fiere Erynnis, de Bellone &amp; du monſtre.</orig>
+              <reg resp="#relecture-claude">De la fière Erynnis, de Bellone et du monstre.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="epistredeyvesevesquedechar_s95">
+            <orig><lb/>Carmen ad Rhemos.</orig>
+            <reg resp="#relecture-claude">Carmen ad Remos.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s96">
+              <orig><lb/><hi rend="drop-capital">Q</hi>Vis furor, ô Rhemi, clauſis cur męnia portis</orig>
+              <reg resp="#relecture-claude">QUis furor, o Remi, clausis cur mœnia portis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s97">
+              <orig><lb/>Regi cur aditus impia tela negant?</orig>
+              <reg resp="#relecture-claude">Regi cur aditus impia tela negant?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s98">
+              <orig><lb/>Antiquo de more patrum dum curat inungi,</orig>
+              <reg>Antiquo de more patrum dum curat inungi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s99">
+              <orig><lb/>Vóſque penes regni ſumere ſceptra ſui.</orig>
+              <reg resp="#relecture-claude">Vosque penes regni sumere sceptra sui.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Parc</fw>
+        <fw type="quiremarks"><lb/>B 3</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0015.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$15/canvas"/>
+        <milestone unit="page" n="14"/>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s100">
+              <orig><lb/>Parcit at ille lubens: nam funera dira ſuorum</orig>
+              <reg>Parcit at ille lubens: nam funera dira suorum</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s101">
+              <orig><lb/>Horret, &amp; excidium mens quoque læſa cauet.</orig>
+              <reg>Horret, et excidium mens quoque læsa cavet.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s102">
+              <orig><lb/>Submittunt celſis cum turribus oppida muros</orig>
+              <reg>Submittunt celsis cum turribus oppida muros</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s103">
+              <orig><lb/>Cætera, &amp; erroris pœnitet vſque ſui.</orig>
+              <reg resp="#relecture-claude">Cetera, et erroris pænitet usque sui.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s104">
+              <orig><lb/>Nunc quoque quæ dudum veſtras inſania mentes</orig>
+              <reg>Nunc quoque quæ dudum vestras insania mentes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s105">
+              <orig><lb/>Verſat, &amp; in rabiem prius errat agit.</orig>
+              <reg>Versat, et in rabiem prius errat agit.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s106">
+              <orig><lb/>rnutes regni tradent inſignia læti.</orig>
+              <reg resp="#relecture-claude">Carnutes regni tradent insignia læti.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s107">
+              <orig><lb/>Hæc vobis rupta ſint monimenta fide.</orig>
+              <reg>Hæc vobis rupta sint monimenta fide.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed>
+          <seg xml:id="epistredeyvesevesquedechar_s108">
+            <orig><lb/>H. D. B.</orig>
+            <reg>H. D. B.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="epistredeyvesevesquedechar_s109">
+            <orig><lb/>QVATRIN.</orig>
+            <reg resp="#relecture-claude">QUATRAIN.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s110">
+              <orig><lb/><hi rend="drop-capital">R</hi>EIMS iadis fut choiſi pour le Sacre des Roys,</orig>
+              <reg>REIMS jadis fut choisi pour le Sacre des Rois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s111">
+              <orig><lb/>Quand l'amour des ſubiects rauit l'œil de ſes Princes</orig>
+              <reg>Quand l'amour des sujets ravit l'œil de ses Princes</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s112">
+              <orig><lb/>Mais le glaiue qui va deſolant noz prouinces</orig>
+              <reg resp="#relecture-claude">Mais le glaive qui va désolant nos provinces</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="epistredeyvesevesquedechar_s113">
+              <orig><lb/>Fait changer auiourd'huy ce qui fut autrefois.</orig>
+              <reg>Fait changer aujourd'hui ce qui fut autrefois.</reg>
+            </seg>
+          </l>
+        </lg>
+        <signed>
+          <seg xml:id="epistredeyvesevesquedechar_s114">
+            <orig><lb/>N. F.</orig>
+            <reg>N. F.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0016.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$16/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>LYON</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/epistredeyvesevesquedechar%2Fepistredeyvesevesquedechar_jp2.zip%2Fepistredeyvesevesquedechar_jp2%2Fepistredeyvesevesquedechar_0017.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/epistredeyvesevesquedechar$17/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

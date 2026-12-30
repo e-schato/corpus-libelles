@@ -1,0 +1,727 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Articles et conditions du traicté faict et conclu entre l'Altesse du prince de Parme, Plaisance, &amp;c. lieutenant, gouuerneur &amp; capitaine general és pays de pardeça au nom de Sa Maiesté, comme duc de Brabant, &amp; marquis du sainct empire d'vne part; &amp; la ville d'Anuers, d'autre part; le xvij. iour d'aoust l'an M.D. LXXXV.</title>
+        <author>
+          <persName>Alessandro Farnese, duc de Parma (1545-1592)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="36">36 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0197</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Alessandro Farnese, duc de Parma (1545-1592)</persName>
+          </author>
+          <title>Articles et conditions du traicté faict et conclu entre l'Altesse du prince de Parme, Plaisance, &amp;c. lieutenant, gouuerneur &amp; capitaine general és pays de pardeça au nom de Sa Maiesté, comme duc de Brabant, &amp; marquis du sainct empire d'vne part; &amp; la ville d'Anuers, d'autre part; le xvij. iour d'aoust l'an M.D. LXXXV.</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>Chez I. Richer, suiuant la copie imprimee à Anuers</publisher>
+          <date when="1585">1585</date>
+          <extent>23 p. 16 cm.</extent>
+          <idno type="OCLC">65166144</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1585ne</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">articlesetcondit00neth</idno>
+                <idno type="ARK">ark:/13960/t25b5hj51</idno>
+                <ref target="https://archive.org/details/articlesetcondit00neth">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/articlesetcondit00neth/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Brit. Mus. Catalogue of printed books, v. 3, col. 2</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Item">
+            <catDesc>élément de liste : <gi>item</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-17">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-17">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-17">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0197</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$1/canvas"/>
+        <note type="handwritten"><lb/>C 83<lb/>R</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$4/canvas"/>
+        <note type="handwritten"><lb/>230</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="articlesetcondit00neth_s1">
+              <orig><lb/>ARTICLES</orig>
+              <reg>ARTICLES</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s2">
+              <orig><lb/>ET CONDITIONS DV</orig>
+              <reg>ET CONDITIONS DU</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s3">
+              <orig><lb/>TRAICTE' FAICT ET CON¬<lb/>clu entre l'Alteſſe du PRINCE DE PAR¬<lb/>ME, Plaiſance, &amp;c. Lieutenant, Gouuer¬<lb/>neur &amp; Capitaine general és pays de parde¬<lb/>ça au nom de ſa MAIESTE', comme Duc</orig>
+              <reg resp="#relecture-claude">TRAITÉ FAIT ET Conclu entre l'Altesse du PRINCE DE PARME, Plaisance, etc. Lieutenant, Gouverneur et Capitaine général ès pays de par-deçà au nom de sa MAJESTÉ, comme Duc</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s4">
+              <orig><lb/>de Brabant, &amp; Marquis du ſainct Empire</orig>
+              <reg resp="#relecture-claude">de Brabant, et Marquis du Saint-Empire</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s5">
+              <orig><lb/>d'vne part; &amp; la ville d'Anuers, d'autre part;</orig>
+              <reg>d'une part; et la ville d'Anvers, d'autre part;</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s6">
+              <orig><lb/>le xvij. iour d'Aouſt l'an M.D. LXXXV.</orig>
+              <reg resp="#relecture-claude">le xvii. jour d'Août l'an M.D. LXXXV.</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s7">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s8">
+              <orig><lb/>Chez Iean Richer, ruë ſainct Iean de Latran,</orig>
+              <reg resp="#relecture-claude">Chez Jean Richer, rue Saint-Jean-de-Latran,</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s9">
+              <orig><lb/>à l'arbre Verdoyant.</orig>
+              <reg>à l'arbre Verdoyant.</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s10">
+              <orig><lb/>Suiuant la Copie imprimee à Anuers. 1585.</orig>
+              <reg>Suivant la Copie imprimée à Anvers. 1585.</reg>
+            </seg>
+            <seg xml:id="articlesetcondit00neth_s11">
+              <orig><lb/>AVEC PRIVILEGE DV ROY.</orig>
+              <reg>AVEC PRIVILÈGE DU ROI.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <note type="handwritten"><lb/>Papier</note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$5/canvas"/>
+          <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1585ne</note>
+          <note type="stamp">
+            <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+          </note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$6/canvas"/>
+          <note type="handwritten"><lb/>231</note>
+          <note type="handwritten"><lb/>51-1802</note>
+          <milestone unit="page" n="3"/>
+          <p><seg xml:id="articlesetcondit00neth_s12"><orig><lb/><hi rend="drop-capital">C</hi>OMME les Bourgmaiſtres,<lb/>Eſcheuins, Treſoriers, Re¬<lb/>ceueur, &amp; Conſeil de la ville<lb/>d'Anuers, ayent par aduis &amp;<lb/>reſolution tant d'eux que des<lb/>autres membres du Breedẽ¬<lb/>Raedt: enſemble par aduis &amp; adueu des Col¬<lb/>leges,</orig><reg resp="#relecture-claude">COMME les Bourgmestres, Échevins, Trésoriers, Receveur, et Conseil de la ville d'Anvers, aient par avis et résolution tant d'eux que des autres membres du Breeden-Raedt: ensemble par avis et aveu des Collèges,</reg></seg> <seg xml:id="articlesetcondit00neth_s13"><orig>des Coronnels, Doyens des ſix Guldes<lb/>ou Confreries ſermẽtees, &amp; quatre vingts Ca¬<lb/>pitaines de ladite Ville, enuoyé vers ſon Alte¬<lb/>ze leurs deputez,</orig><reg resp="#relecture-claude">des Colonels, Doyens des six Guldes ou Confréries sermentées, et quatre-vingts Capitaines de ladite Ville, envoyé vers son Altesse leurs députés,</reg></seg> <seg xml:id="articlesetcondit00neth_s14"><orig>les Sieurs Philippe de Mar¬<lb/>nix, Seigneur de Saincte Aldegõde, Bourgmai<lb break="no"/>ſtre de dehors;</orig><reg resp="#relecture-claude">les Sieurs Philippe de Marnix, Seigneur de Sainte-Aldegonde, Bourgmestre de dehors;</reg></seg> <seg xml:id="articlesetcondit00neth_s15"><orig>Guillaume de Merode, ſei¬<lb/>gneur de Duffele;</orig><reg resp="#relecture-claude">Guillaume de Merode, seigneur de Duffel;</reg></seg> <seg xml:id="articlesetcondit00neth_s16"><orig>Iean de Scoonhouen Che¬<lb/>ualier, Eſcheuins;</orig><reg>Jean de Scoonhoven Chevalier, Échevins;</reg></seg> <seg xml:id="articlesetcondit00neth_s17"><orig>Maiſtre André Heſſels, Ma¬<lb/>thieu de Lannoy Eſcheuin, maiſtre Loys Me¬<lb/>ganck, Cornelis Preuenen, Philippe de Landt¬<lb/>metere vieu Eſcheuin, Adrien Bardoul Hooft¬<lb/>man de la porterie;</orig><reg resp="#relecture-claude">Maître André Hessels, Mathieu de Lannoy Échevin, maître Louis Meganck, Cornelis Preuenen, Philippe de Landtmetere vieux Échevin, Adrien Bardoul Hooftman de la porterie;</reg></seg> <seg xml:id="articlesetcondit00neth_s18"><orig>Iehan de Weerdt, Gilles<lb/>Sautin, wijckmaiſtres;</orig><reg resp="#relecture-claude">Jean de Weerdt, Gilles Sautin, wijckmaîtres;</reg></seg> <seg xml:id="articlesetcondit00neth_s19"><orig>M. Henry van Vſſele<lb/>vieu wijckmaiſtre, Arnould Boudevvijns<lb/>Doyen des Drappiers, Guillaume van Scootẽ<lb/>vieu Doyen des Merchiers, Iehan Godin vieu<lb/>Coronnel, Iehan Rademachere, Loys Mala¬<lb/>part Coronnel, Herman van Dadenborch<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$7/canvas"/><milestone unit="page" n="4"/><lb/>Doyen de la nouuelle arcbaleſtre, Henry van<lb/>Erp Doyen du vieu arc a main;</orig><reg resp="#relecture-claude">M. Henri van Ussele vieux wijckmaître, Arnould Boudewijns Doyen des Drapiers, Guillaume van Scooten vieux Doyen des Merciers, Jean Godin vieux Colonel, Jean Rademachere, Louis Malapart Colonel, Herman van Dadenborch Doyen de la nouvelle arbalète, Henri van Erp Doyen du vieux arc à main;</reg></seg> <seg xml:id="articlesetcondit00neth_s20"><orig>Iehan Garin,<lb/>Thierry van Os Capitaines de ladite Ville, ſuf¬<lb/>fiſammẽt auctoriſez pour traitter, conclure &amp;<lb/>arreſter leur reconciliation auec le Roy leur<lb/>ſouuerain Seigneur &amp; Prince naturel: leſquels<lb/>apres auoir verballement declairé leur charge<lb/>&amp; exhibé articles par eſcrit és mains de ſadite<lb/>Alteze; &amp; depuis par charge d'icelle commu¬<lb/>niqué &amp; conferé diuerſes fois auec les Preſidẽs<lb/>&amp; Cõſeillers,</orig><reg>Jean Garin, Thierry van Os Capitaines de ladite Ville, suffisamment autorisés pour traiter, conclure et arrêter leur réconciliation avec le Roi leur souverain Seigneur et Prince naturel: lesquels après avoir verbalement déclaré leur charge et exhibé articles par écrit ès mains de sadite Altesse; et depuis par charge d'icelle communiqué et conféré diverses fois avec les Présidents et Conseillers,</reg></seg> <seg xml:id="articlesetcondit00neth_s21"><orig>Pamele, d'Aſſonleuille, Richar¬<lb/>dot &amp; Vanderburcht, y preſent l'Audiencier<lb/>Verreyken, ſur ladite Recõciliation, s'y eſtans<lb/>repreſentees pluſieurs difficultez,</orig><reg resp="#relecture-claude">Pamele, d'Assonleville, Richardot et Vanderburcht, y présent l'Audiencier Verreyken, sur ladite Réconciliation, s'y étant représentées plusieurs difficultés,</reg></seg> <seg xml:id="articlesetcondit00neth_s22"><orig>d'vne part &amp;<lb/>d'autre; en fin ſe ſont leſdits Deputez au nom<lb/>que deſſus, cõtentés des poincts &amp; articles que<lb/>ſon Alteze leur a, au nom de ſa Maieſté,</orig><reg>d'une part et d'autre; enfin se sont lesdits Députés au nom que dessus, contentés des points et articles que son Altesse leur a, au nom de sa Majesté,</reg></seg> <seg xml:id="articlesetcondit00neth_s23"><orig>beni¬<lb/>gnement conſenti &amp; accordé, en la forme &amp;<lb/>maniere que ſ'enſuit.</orig><reg>bénignement consenti et accordé, en la forme et manière que s'ensuit.</reg></seg></p>
+        </div>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s24">
+            <orig><lb/>I.</orig>
+            <reg>I.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s25"><orig><lb/>PREMIEREMENT, puis que ladite Ville,<lb/>Bourgeois &amp; inhabitans d'icelle, ſe remettent<lb/>humblement ſoubs l'obeiſſance du Roy, com¬<lb/>me Duc de Brabant &amp; Marquis du S. Empire,</orig><reg>PREMIÈREMENT, puisque ladite Ville, Bourgeois et inhabitants d'icelle, se remettent humblement sous l'obéissance du Roi, comme Duc de Brabant et Marquis du S. Empire,</reg></seg><seg xml:id="articlesetcondit00neth_s26"><orig><lb/>leur ſouuerain &amp; legitime Seigneur &amp; Prince<lb/>naturel, cõme ils eſtoient du paſſé: renonceans<lb/>à toutes ligues, traittez &amp; confederations que<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$8/canvas"/><note type="handwritten"><lb/>232</note><milestone unit="page" n="5"/><lb/>durans ces troubles,</orig><reg resp="#relecture-claude">leur souverain et légitime Seigneur et Prince naturel, comme ils étaient du passé: renonçant à toutes ligues, traités et confédérations que durant ces troubles,</reg></seg> <seg xml:id="articlesetcondit00neth_s27"><orig>ils peuuent auoir faict en<lb/>preiudice de ſa Maieſté; ſon Alteze auſſi reci¬<lb/>proquement au nõ d'icelle; nonobſtant toutes<lb/>choſes paſſees, les reçoit,</orig><reg resp="#relecture-claude">ils peuvent avoir fait en préjudice de sa Majesté; son Altesse aussi réciproquement au nom d'icelle; nonobstant toutes choses passées, les reçoit,</reg></seg> <seg xml:id="articlesetcondit00neth_s28"><orig>&amp; veut traiter en tou¬<lb/>te douceur &amp; paternelle affection, cõme bons<lb/>vaſſaux &amp; ſubiects: les reioindant auec le reſte<lb/>de Brabant, pour doreſenauant viure en ami¬<lb/>tié &amp; concorde auec les autres villes &amp; prouin¬<lb/>ces de l'obeiſſance de ſa Maieſté,</orig><reg resp="#relecture-claude">et veut traiter en toute douceur et paternelle affection, comme bons vassaux et sujets: les rejoignant avec le reste de Brabant, pour dorénavant vivre en amitié et concorde avec les autres villes et provinces de l'obéissance de sa Majesté,</reg></seg> <seg xml:id="articlesetcondit00neth_s29"><orig>comme ils<lb/>faiſoyent auant ceſdits troubles:</orig><reg>comme ils faisaient avant cesdits troubles:</reg></seg> <seg xml:id="articlesetcondit00neth_s30"><orig>Declairant<lb/>ſon intention eſtre que les anciennes allian¬<lb/>ces &amp; traittez auec le Sainct Empire, Princes,<lb/>pays, &amp; villes, ſur le faict du commerce, traffic¬<lb/>que, marchandiſe &amp; autrement, ſoient pun¬<lb/>ctuellement entretenus, &amp; où beſoing ſera, re¬<lb/>nouuellez, pour le plus grand bien de la Ville.</orig><reg resp="#relecture-claude">Déclarant son intention être que les anciennes alliances et traités avec le Saint-Empire, Princes, pays, et villes, sur le fait du commerce, trafic, marchandise et autrement, soient ponctuellement entretenus, et où besoin sera, renouvelés, pour le plus grand bien de la Ville.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s31">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s32"><orig><lb/>ET pour oſter toutes occaſions de diffiden¬<lb/>ce;</orig><reg>ET pour ôter toutes occasions de diffidence;</reg></seg> <seg xml:id="articlesetcondit00neth_s33"><orig>Accorde pardon &amp; oubliance generalle &amp;<lb/>perpetuelle à tous &amp; chacun des bourgeois &amp;<lb/>inhabitans preſens &amp; abſens de ladite ville, &amp;<lb/>à tous ceux qui s'y tiennent à preſent,</orig><reg>Accorde pardon et oubliance générale et perpétuelle à tous et chacun des bourgeois et inhabitants présents et absents de ladite ville, et à tous ceux qui s'y tiennent à présent,</reg></seg> <seg xml:id="articlesetcondit00neth_s34"><orig>en gene¬<lb/>ral &amp; en particulier, ſans exception quelcon¬<lb/>que, de tous les excez, faultes, deſordres, me¬<lb/>ſuz, forfaicts, crimes de leze Maieſté &amp; autres,</orig><reg>en général et en particulier, sans exception quelconque, de tous les excès, fautes, désordres, mésus, forfaits, crimes de lèse-Majesté et autres,</reg></seg><seg xml:id="articlesetcondit00neth_s35"><orig><lb/>par eux commis durans ces troubles, pour<lb/>grands ou griefs, &amp; de quelque qualité qu'ils<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$9/canvas"/><milestone unit="page" n="6"/><lb/>ſoiẽt, ou puiſſent eſtre tenus, &amp; ſans aucũ exce¬<lb/>pter: dont la memoire demeurera eſteinte &amp;<lb/>aſſopie,</orig><reg resp="#relecture-claude">par eux commis durant ces troubles, pour grands ou griefs, et de quelque qualité qu'ils soient, ou puissent être tenus, et sans aucun excepter: dont la mémoire demeurera éteinte et assoupie,</reg></seg> <seg xml:id="articlesetcondit00neth_s36"><orig>comme de choſes non aduenues, ſans<lb/>que iamais ils puiſſent en eſtre recherchez,<lb/>inquietez ou reprochez, en façõ ou pour quel¬<lb/>que occaſion que ce ſoit,</orig><reg resp="#relecture-claude">comme de choses non advenues, sans que jamais ils puissent en être recherchés, inquiétés ou reprochés, en façon ou pour quelque occasion que ce soit,</reg></seg> <seg xml:id="articlesetcondit00neth_s37"><orig>A peine de punir &amp;<lb/>chaſtier les contreuenans, comme perturba¬<lb/>teurs du repos publicq, &amp; ce non ſeulement au<lb/>regard des viuãs, ains auſſi des morts, à l'effect<lb/>qu'à la memoire &amp; heritiers d'iceux,</orig><reg>À peine de punir et châtier les contrevenants, comme perturbateurs du repos public, et ce non seulement au regard des vivants, ains aussi des morts, à l'effet qu'à la mémoire et héritiers d'iceux,</reg></seg> <seg xml:id="articlesetcondit00neth_s38"><orig>ne ſe fera<lb/>aucune hõte, iniure ou reproche:</orig><reg>ne se fera aucune honte, injure ou reproche:</reg></seg> <seg xml:id="articlesetcondit00neth_s39"><orig>Auec defen¬<lb/>ſe &amp; interdiction à tous Fiſcaux, Procureurs<lb/>generaux, Iuſticiers, Officiers &amp; toutes autres<lb/>perſonnes publiques &amp; priuees, de quelque<lb/>qualité qu'elles puiſſent eſtre, d'en faire aucu¬<lb/>ne recherche, pourſuyte, accuſation ou autre<lb/>moleſtatiõ en façõ que ce ſoit.</orig><reg>Avec défense et interdiction à tous Fiscaux, Procureurs généraux, Justiciers, Officiers et toutes autres personnes publiques et privées, de quelque qualité qu'elles puissent être, d'en faire aucune recherche, poursuite, accusation ou autre molestation en façon que ce soit.</reg></seg> <seg xml:id="articlesetcondit00neth_s40"><orig>En quoy ſerõt<lb/>comprinſes les perſonnes intereſſees en leurs<lb/>biens ou perſonnes durãs ceſdits troubles, qui<lb/>ne pourront pretẽdre dommages ou intereſts,</orig><reg resp="#relecture-claude">En quoi seront comprises les personnes intéressées en leurs biens ou personnes durant cesdits troubles, qui ne pourront prétendre dommages ou intérêts,</reg></seg><seg xml:id="articlesetcondit00neth_s41"><orig><lb/>ny intenter action pour Ordonnances, Actes,<lb/>Reſolutions ou Iugemens contre eux ou leurs<lb/>biens decernez, ſinon à charge des particuliers<lb/>qui les auroient outragé,</orig><reg resp="#relecture-claude">ni intenter action pour Ordonnances, Actes, Résolutions ou Jugements contre eux ou leurs biens décernés, sinon à charge des particuliers qui les auraient outragé,</reg></seg> <seg xml:id="articlesetcondit00neth_s42"><orig>ou en profité de leur<lb/>auctorité priueee.</orig><reg resp="#relecture-claude">ou en profité de leur autorité privée.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s43">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s44"><orig><lb/>QVE nul deſdits Bourgeois &amp; inhabitans<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$10/canvas"/><note type="handwritten"><lb/>233</note><milestone unit="page" n="7"/><lb/>&amp; autres comprins en ce Traicté, de quelque<lb/>qualité, eſtat ou condition qu'il ſoit, ayant du¬<lb/>rans ces troubles ſeruy ou aſſiſté au Conſeil<lb/>d'Eſtat ſoubs l'Archiduc Mathias,</orig><reg>QUE nul desdits Bourgeois et inhabitants et autres compris en ce Traité, de quelque qualité, état ou condition qu'il soit, ayant durant ces troubles servi ou assisté au Conseil d'État sous l'Archiduc Mathias,</reg></seg> <seg xml:id="articlesetcondit00neth_s45"><orig>le Duc d'A¬<lb/>lençon, en l'Aſſemblee des Eſtats generaux,<lb/>Eſtats de Brabãt, leurs Deputez, ou autre Su¬<lb/>periorité, Conſeil de Brabant, Finãces, Cham¬<lb/>bres des Comptes,</orig><reg>le Duc d'Alençon, en l'Assemblée des États généraux, États de Brabant, leurs Députés, ou autre Supériorité, Conseil de Brabant, Finances, Chambres des Comptes,</reg></seg> <seg xml:id="articlesetcondit00neth_s46"><orig>des Aydes, au Magiſtrat,<lb/>Bancs ſubalternes, Chambre des Coronnels<lb/>&amp; ſeize Capitaines, &amp; en toutes autres Cham¬<lb/>bres &amp; Colleges d'icelle ville, y erigez par les<lb/>Bourgmaiſtres &amp; Eſcheuins,</orig><reg resp="#relecture-claude">des Aides, au Magistrat, Bancs subalternes, Chambre des Colonels et seize Capitaines, et en toutes autres Chambres et Collèges d'icelle ville, y érigés par les Bourgmestres et Échevins,</reg></seg> <seg xml:id="articlesetcondit00neth_s47"><orig>tant ancienne¬<lb/>ment que nouuellement, ne ſera moleſté, re¬<lb/>cherché ou tiré en cauſe, en iugement ou de¬<lb/>hors, ou autrement en aucune maniere, pour<lb/>les reſolutions,</orig><reg>tant anciennement que nouvellement, ne sera molesté, recherché ou tiré en cause, en jugement ou dehors, ou autrement en aucune manière, pour les résolutions,</reg></seg> <seg xml:id="articlesetcondit00neth_s48"><orig>ordonnances, ſignatures, para¬<lb/>phes, ou ſentences emanees deſdits Conſaulx<lb/>&amp; Colleges:</orig><reg resp="#relecture-claude">ordonnances, signatures, paraphes, ou sentences émanées desdits Consaux et Collèges:</reg></seg> <seg xml:id="articlesetcondit00neth_s49"><orig>N'y deburont reſpondre pour les<lb/>debtes, actions ou obligations d'iceux, ſinon<lb/>auſſi auant qu'ils en auroient particulierement<lb/>prouffité.</orig><reg resp="#relecture-claude">N'y devront répondre pour les dettes, actions ou obligations d'iceux, sinon aussi avant qu'ils en auraient particulièrement profité.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s50">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s51"><orig><lb/>Mais comme l'experience a fait voir que la<lb/>douceur &amp; benignité vſee enuers aucũs a eſté<lb/>de treſgrãd preiudice, pource qu'ils ont eſté de<lb/>ville en ville, y troubler l'eſtat &amp; empeſcher<lb/>leur reduction;</orig><reg resp="#relecture-claude">Mais comme l'expérience a fait voir que la douceur et bénignité usée envers aucuns a été de très grand préjudice, pource qu'ils ont été de ville en ville, y troubler l'état et empêcher leur réduction;</reg></seg> <seg xml:id="articlesetcondit00neth_s52"><orig>Son Alteze entendoit que les<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$11/canvas"/><milestone unit="page" n="8"/><lb/>bannis ou congiez d'autres villes ou prouinces<lb/>de pardeçà, ou qui pouuans eſtre comprins<lb/>és Traittez particuliers des villes où ils e¬<lb/>ſtoient du temps de la reduction, reiettans la<lb/>grace, ſe ſont rendus en Anuers, ſe retireroient<lb/>hors le pays:</orig><reg resp="#relecture-claude">Son Altesse entendait que les bannis ou congiés d'autres villes ou provinces de par-deçà, ou qui pouvant être compris ès Traités particuliers des villes où ils étaient du temps de la réduction, rejetant la grâce, se sont rendus en Anvers, se retireraient hors le pays:</reg></seg> <seg xml:id="articlesetcondit00neth_s53"><orig>Toutesfois pour gratifier leſdits<lb/>d'Anuers, qui luy en ont faict grande inſtance,<lb/>&amp; pour l'eſpoir qu'elle a que les ſuſmentiõnez<lb/>ſe conduiront modeſtement à l'aduenir:</orig><reg>Toutefois pour gratifier lesdits d'Anvers, qui lui en ont fait grande instance, et pour l'espoir qu'elle a que les susmentionnés se conduiront modestement à l'avenir:</reg></seg> <seg xml:id="articlesetcondit00neth_s54"><orig>Leur<lb/>permect, ou de continuer leur reſidence en la¬<lb/>dite ville, ou de s'en retirer auec les biens meu¬<lb/>bles qu'ils y ont, ſelõ que mieux leur ſemblera,</orig><reg>Leur permet, ou de continuer leur résidence en ladite ville, ou de s'en retirer avec les biens meubles qu'ils y ont, selon que mieux leur semblera,</reg></seg><seg xml:id="articlesetcondit00neth_s55"><orig><lb/>A charge de ne ſe plus meſler de la guerre, ny<lb/>autrement faire mauuais offices, contre le ſer¬<lb/>uice de ſa Maieſté, le bien &amp; repos des pays, ny<lb/>empeſcher directement ou indirectement que<lb/>les autres villes ou Prouinces ne ſe reconciliẽt<lb/>&amp; remettent ſoubz l'obeiſſance de ſadite Ma¬<lb/>ieſté:</orig><reg resp="#relecture-claude">À charge de ne se plus mêler de la guerre, ni autrement faire mauvais offices, contre le service de sa Majesté, le bien et repos des pays, ni empêcher directement ou indirectement que les autres villes ou Provinces ne se réconcilient et remettent sous l'obéissance de sadite Majesté:</reg></seg> <seg xml:id="articlesetcondit00neth_s56"><orig>Soubs peine d'eſtre priuez &amp; forclos de<lb/>toute grace.</orig><reg>Sous peine d'être privés et forclos de toute grâce.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s57">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s58"><orig><lb/>QVE tous leſdits Bourgeois preſens &amp; ab¬<lb/>ſens, &amp; outre iceux les inhabitans, doiz au pa¬<lb/>rauant le Traité de Recõciliation des Prouin¬<lb/>ces d'Artois,</orig><reg resp="#relecture-claude">QUE tous lesdits Bourgeois présents et absents, et outre iceux les inhabitants, dès auparavant le Traité de Réconciliation des Provinces d'Artois,</reg></seg> <seg xml:id="articlesetcondit00neth_s59"><orig>Haynault, &amp;c. rentreront plaine¬<lb/>ment &amp; paiſiblement doiz le iour de ce Trai¬<lb/>té, en la poſſeſſion &amp; iouyſſance de tous leurs<fw type="quiremarks"><lb/>biens</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$12/canvas"/><note type="handwritten"><lb/>234</note><milestone unit="page" n="9"/><lb/>biens, ſoyent feedaux,</orig><reg resp="#relecture-claude">Hainaut, etc. rentreront pleinement et paisiblement dès le jour de ce Traité, en la possession et jouissance de tous leurs biens, soient féodaux,</reg></seg> <seg xml:id="articlesetcondit00neth_s60"><orig>allodiaulx ou autres, en<lb/>quelque place ou lieu de l'obeiſſance de ſa<lb/>Maieſté qu'ils ſoyent ſitués: enſemble au capi¬<lb/>tal de leurs rentes, par lettres hypothequees ou<lb/>nõ hypothequees,</orig><reg resp="#relecture-claude">allodiaux ou autres, en quelque place ou lieu de l'obéissance de sa Majesté qu'ils soient situés: ensemble au capital de leurs rentes, par lettres hypothéquées ou non hypothéquées,</reg></seg> <seg xml:id="articlesetcondit00neth_s61"><orig>Nonobſtãt tous ſaiſiſſemẽs,<lb/>confiſcations, ventes ou alienations faites au<lb/>contraire, &amp; ſans qu'il leur ſoit beſoing obte¬<lb/>nir main leuee ou autre prouiſion que cedit<lb/>Traité:</orig><reg>Nonobstant tous saisissements, confiscations, ventes ou aliénations faites au contraire, et sans qu'il leur soit besoin obtenir mainlevée ou autre provision que cedit Traité:</reg></seg> <seg xml:id="articlesetcondit00neth_s62"><orig>Le meſme auſſi des actions &amp; credits,<lb/>qui ſeront encores en eſtre, &amp; dont ſa Maieſté<lb/>n'aura diſpoſé:</orig><reg resp="#relecture-claude">Le même aussi des actions et crédits, qui seront encore en être, et dont sa Majesté n'aura disposé:</reg></seg> <seg xml:id="articlesetcondit00neth_s63"><orig>Bien entẽdu que les abſens qui<lb/>voudront iouir du fruict d'iceluy Traité, ſor¬<lb/>tiront hors des pays ennemis deans trois mois<lb/>apres la publication.</orig><reg resp="#relecture-claude">Bien entendu que les absents qui voudront jouir du fruit d'icelui Traité, sortiront hors des pays ennemis déans trois mois après la publication.</reg></seg> <seg xml:id="articlesetcondit00neth_s64"><orig>Et en ce ſeront comprins<lb/>tous villageois de Brabãt, qui pour ceſte guer¬<lb/>re &amp; la ſeureté de leurs perſonnes, ſe ſont reti¬<lb/>rez en ladite ville.</orig><reg>Et en ce seront compris tous villageois de Brabant, qui pour cette guerre et la sûreté de leurs personnes, se sont retirés en ladite ville.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s65">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s66"><orig><lb/>ET cõme la volonté du Roy n'eſt pas de de¬<lb/>peupler ceſte ville tant principalle fondee ſur<lb/>traffique &amp; marchãdiſe, ny rigoureuſemẽt en¬<lb/>chaſſer ceux qui y ſont: tous leſdits bourgeois<lb/>&amp; inhabitans y pourront continuer leur reſi¬<lb/>dẽce l'eſpace de quatre ans entiers,</orig><reg resp="#relecture-claude">ET comme la volonté du Roi n'est pas de dépeupler cette ville tant principale fondée sur trafic et marchandise, ni rigoureusement en chasser ceux qui y sont: tous lesdits bourgeois et inhabitants y pourront continuer leur résidence l'espace de quatre ans entiers,</reg></seg> <seg xml:id="articlesetcondit00neth_s67"><orig>ſans y eſtre<lb/>recherchez ou inquietez au faict de leurs con¬<lb/>ſciẽces, ny cõtraincts à nouueaux ſermẽs pour<lb/>le faict de la Religion, y viuans paiſiblement<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$13/canvas"/><milestone unit="page" n="10"/><lb/>ſans deſordre &amp; ſcandal: pour ce pendant ad¬<lb/>uiſer &amp; ſe reſouldre,</orig><reg resp="#relecture-claude">sans y être recherchés ou inquiétés au fait de leurs consciences, ni contraints à nouveaux serments pour le fait de la Religion, y vivant paisiblement sans désordre et scandale: pour cependant aviser et se résoudre,</reg></seg> <seg xml:id="articlesetcondit00neth_s68"><orig>s'ils vouldront viure en<lb/>l'exercice de la Religiõ ancienne, Catholique,<lb/>Apoſtolique, Romaine: pour en cas que non,<lb/>ſe pouuoir lors &amp; endeans ledit temps quand<lb/>bon leur ſemblera,</orig><reg resp="#relecture-claude">s'ils voudront vivre en l'exercice de la Religion ancienne, Catholique, Apostolique, Romaine: pour en cas que non, se pouvoir lors et endéans ledit temps quand bon leur semblera,</reg></seg> <seg xml:id="articlesetcondit00neth_s69"><orig>librement retirer hors du<lb/>païs:</orig><reg>librement retirer hors du pays:</reg></seg> <seg xml:id="articlesetcondit00neth_s70"><orig>Auquel cas leur ſera permiſe la libre iouiſ¬<lb/>ſance de tous leurs biens, pour en diſpoſer, les<lb/>trãſporter, vendre ou aliener ſelon qu'ils trou¬<lb/>ueront cõuenir: ou bien les faire regir, receuoir<lb/>&amp; adminiſtrer par tels qu'ils voudrõt deputer.</orig><reg>Auquel cas leur sera permise la libre jouissance de tous leurs biens, pour en disposer, les transporter, vendre ou aliéner selon qu'ils trouveront convenir: ou bien les faire régir, recevoir et administrer par tels qu'ils voudront députer.</reg></seg><seg xml:id="articlesetcondit00neth_s71"><orig><lb/>Et venãs à mourir hors ou dedans le pays ſans<lb/>teſter, leſdits biens ſuiuront les plus proches<lb/>heritiers en ligne directe ou indirecte.</orig><reg>Et venant à mourir hors ou dedans le pays sans tester, lesdits biens suivront les plus proches héritiers en ligne directe ou indirecte.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s72">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s73"><orig><lb/>QVE reciproquement le Roy rentrera en<lb/>ſes demaines, biens, droits &amp; actions;</orig><reg resp="#relecture-claude">QUE réciproquement le Roi rentrera en ses domaines, biens, droits et actions;</reg></seg> <seg xml:id="articlesetcondit00neth_s74"><orig>Comme<lb/>auſſi feront en tous leurs biens, actions &amp; cre¬<lb/>dits, tous Prelats, Colleges, Chapitres, Mona¬<lb/>ſteres, Hoſpitaux, lieux pieux, &amp; generalemẽt<lb/>toutes perſonnes Eccleſiaſtiques ou ſeculieres,</orig><reg resp="#relecture-claude">Comme aussi feront en tous leurs biens, actions et crédits, tous Prélats, Collèges, Chapitres, Monastères, Hôpitaux, lieux pieux, et généralement toutes personnes Ecclésiastiques ou séculières,</reg></seg><seg xml:id="articlesetcondit00neth_s75"><orig><lb/>publiques ou priuees, ayans ſuiui le parti de ſa<lb/>Maieſté; ou ſe retiré en pays neutre; pour par<lb/>tout où ils les trouueront, les reprẽdre, vendic¬<lb/>quer,</orig><reg resp="#relecture-claude">publiques ou privées, ayant suivi le parti de sa Majesté; ou se retiré en pays neutre; pour partout où ils les trouveront, les reprendre, vendiquer,</reg></seg> <seg xml:id="articlesetcondit00neth_s76"><orig>&amp; en iouir plainement, libremẽt, &amp; fran¬<lb/>chement, comme parauant; ores qu'ils fuſſent<lb/>vendus ou alienez.</orig><reg>et en jouir pleinement, librement, et franchement, comme paravant; ores qu'ils fussent vendus ou aliénés.</reg></seg> <seg xml:id="articlesetcondit00neth_s77"><orig>Excepté ce qui eſt appliqué<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$14/canvas"/><note type="handwritten"><lb/>235</note><milestone unit="page" n="11"/><lb/>aux fortifications des villes, rues, marchez &amp;<lb/>autres vſages publiques:</orig><reg>Excepté ce qui est appliqué aux fortifications des villes, rues, marchés et autres usages publiques:</reg></seg> <seg xml:id="articlesetcondit00neth_s78"><orig>Sur quoy ſe depute¬<lb/>ront Commiſſaires pour recompẽſer les pro¬<lb/>prietaires, de la valeur des fonds, ou autrement<lb/>y ordonner ſelon qu'ils ſe trouuera conuenir.</orig><reg resp="#relecture-claude">Sur quoi se députeront Commissaires pour récompenser les propriétaires, de la valeur des fonds, ou autrement y ordonner selon qu'ils se trouvera convenir.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s79">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s80"><orig><lb/>ET quant aux maiſons &amp; edifices baſtis de¬<lb/>dans ladite ville ſur les fonds &amp; heritages vuy¬<lb/>des des Eccleſiaſtiques, dont leſdits d'Anuers<lb/>ont fait inſtance;</orig><reg resp="#relecture-claude">ET quant aux maisons et édifices bâtis dedans ladite ville sur les fonds et héritages vides des Ecclésiastiques, dont lesdits d'Anvers ont fait instance;</reg></seg> <seg xml:id="articlesetcondit00neth_s81"><orig>Comme c'eſt vn poinct qui<lb/>ne peult ſe decider promptement &amp; ſans co¬<lb/>gnoiſſance de cauſe:</orig><reg>Comme c'est un point qui ne peut se décider promptement et sans connaissance de cause:</reg></seg> <seg xml:id="articlesetcondit00neth_s82"><orig>Sõ Alteze en remet la de¬<lb/>ciſion iuſques à ce qu'elle ſoit en Anuers, que<lb/>lors elle deputera Commiſſaires pour inſpe¬<lb/>ction des lieux faicte, ouir les parties intereſ¬<lb/>ſees &amp; apres y ordonner equitablement ſelon<lb/>qu'en termes de droit &amp; raiſon lon trouuera<lb/>ſe debuoir faire.</orig><reg>Son Altesse en remet la décision jusques à ce qu'elle soit en Anvers, que lors elle députera Commissaires pour inspection des lieux faite, ouïr les parties intéressées et après y ordonner équitablement selon qu'en termes de droit et raison l'on trouvera se devoir faire.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s83">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s84"><orig><lb/>AVSSI iouiront des arrierages deuz, ou par<lb/>le Corps de la ville, ou par les Eſtats de Brabãt<lb/>au quartier d'Anuers:</orig><reg>AUSSI jouiront des arrérages dus, ou par le Corps de la ville, ou par les États de Brabant au quartier d'Anvers:</reg></seg> <seg xml:id="articlesetcondit00neth_s85"><orig>Mais quãt aux fruicts &amp;<lb/>reuenus des immeubles &amp; arrierages des ren¬<lb/>tes deuës par les particuliers, receus &amp; em¬<lb/>ployés par charge &amp; autorité des Eſtats ou du<lb/>Magiſtrat, ne s'en pourra pretendre reſtitutiõ,<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$15/canvas"/><milestone unit="page" n="12"/><lb/>ſinon des particuliers qui en auront fait leur<lb/>prouffit.</orig><reg>Mais quant aux fruits et revenus des immeubles et arrérages des rentes dues par les particuliers, reçus et employés par charge et autorité des États ou du Magistrat, ne s'en pourra prétendre restitution, sinon des particuliers qui en auront fait leur profit.</reg></seg> <seg xml:id="articlesetcondit00neth_s86"><orig>Et pour le regard des meubles, ils ſe<lb/>pourront d'vne part &amp; d'aultre repeter, vẽdic¬<lb/>quer &amp; reprendre quelque part qu'on les trou¬<lb/>ue en eſtre; &amp; ce par Iuſtice ordinaire, &amp; ſans<lb/>vſer de voye de faict.</orig><reg resp="#relecture-claude">Et pour le regard des meubles, ils se pourront d'une part et d'autre répéter, vendiquer et reprendre quelque part qu'on les trouve en être; et ce par Justice ordinaire, et sans user de voie de fait.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s87">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s88"><orig><lb/>QVE nuls Treſoriers, Receueurs, Officiers<lb/>&amp; aultres ayans eu maniãce des deniers d'Ay¬<lb/>des, Impoſitiõs, demaines, ou autres, ſaiſis &amp; ad¬<lb/>miniſtrez de la part des Eſtats ou Magiſtrats,</orig><reg resp="#relecture-claude">QUE nuls Trésoriers, Receveurs, Officiers et autres ayant eu maniance des deniers d'Aides, Impositions, domaines, ou autres, saisis et administrés de la part des États ou Magistrats,</reg></seg><seg xml:id="articlesetcondit00neth_s89"><orig><lb/>quels qu'ils ſoyent, ne ſeront moleſtez ou in¬<lb/>quietez pour les ſommes &amp; parties qu'ils mõ¬<lb/>ſtreront auoir fourni &amp; payé par deſcharges &amp;<lb/>ordonnances deſdits Eſtats,</orig><reg resp="#relecture-claude">quels qu'ils soient, ne seront molestés ou inquiétés pour les sommes et parties qu'ils montreront avoir fourni et payé par décharges et ordonnances desdits États,</reg></seg> <seg xml:id="articlesetcondit00neth_s90"><orig>leurs Deputez ou<lb/>Magiſtrats; ny leurs comptes ſubiects à recher¬<lb/>che ou reuiſion, ſinon à tiltre d'erreur ou frau¬<lb/>des en iceux commiſes; qui ſe vuyderont en la<lb/>maniere accouſtumée &amp; par ceux qu'il appar¬<lb/>tient.</orig><reg resp="#relecture-claude">leurs Députés ou Magistrats; ni leurs comptes sujets à recherche ou révision, sinon à titre d'erreur ou fraudes en iceux commises; qui se videront en la manière accoutumée et par ceux qu'il appartient.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s91">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s92"><orig><lb/>QVE toutes procedures encõmencées, ſen¬<lb/>tẽces, lettres de grace, de Iuſtice, &amp; autres, dõ¬<lb/>nees &amp; octroyees par ceux ayans tenu le Con¬<lb/>ſeil en Brabant,</orig><reg>QUE toutes procédures encommencées, sentences, lettres de grâce, de Justice, et autres, données et octroyées par ceux ayant tenu le Conseil en Brabant,</reg></seg> <seg xml:id="articlesetcondit00neth_s93"><orig>par le Magiſtrat &amp; aultres Col¬<lb/>leges de Iuſtice ayans eu auctorité de Iudica¬<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$16/canvas"/><note type="handwritten"><lb/>236</note><milestone unit="page" n="13"/><lb/>ture en ſemblable cas, entre ceux qui ont eſté<lb/>preſens &amp; aduoué leurs Iuriſdictions,</orig><reg>par le Magistrat et autres Collèges de Justice ayant eu autorité de Judicature en semblable cas, entre ceux qui ont été présents et avoué leurs Juridictions,</reg></seg> <seg xml:id="articlesetcondit00neth_s94"><orig>ſerõt val¬<lb/>lables, pour euiter confuſion:</orig><reg>seront valables, pour éviter confusion:</reg></seg> <seg xml:id="articlesetcondit00neth_s95"><orig>Bien entẽdu que<lb/>les parties intereſſees pourront ſe pourueoir,<lb/>ſi bon leur ſemble, par voye de reuiſion, appel¬<lb/>lation, ou reformation, ſuiuant les couſtumes<lb/>ou priuileges de Brabant:</orig><reg resp="#relecture-claude">Bien entendu que les parties intéressées pourront se pourvoir, si bon leur semble, par voie de révision, appellation, ou réformation, suivant les coutumes ou privilèges de Brabant:</reg></seg> <seg xml:id="articlesetcondit00neth_s96"><orig>Pourueu que le tẽps<lb/>ordinaire pour appeller, reformer ou reuider,<lb/>ne ſeroit expiré.</orig><reg>Pourvu que le temps ordinaire pour appeler, réformer ou revider, ne serait expiré.</reg></seg> <seg xml:id="articlesetcondit00neth_s97"><orig>Mais quant aux ſentences rẽ¬<lb/>dues par deffaults ou cõtumaces d'vne part &amp;<lb/>d'autre contre les abſens; les condamnés ſerõt<lb/>ouys &amp; reintegrez en leurs actions &amp; exce¬<lb/>ptions, du moins ſoubz benefices de reliefs.</orig><reg resp="#relecture-claude">Mais quant aux sentences rendues par défauts ou contumaces d'une part et d'autre contre les absents; les condamnés seront ouïs et réintégrés en leurs actions et exceptions, du moins sous bénéfices de reliefs.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s98">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s99"><orig><lb/>QVE toutes exheredations, donations, di¬<lb/>ſpoſitiõs d'entre vifs ou à cauſe de mort, faites<lb/>par haine de Religion, ou à cauſe de ces trou¬<lb/>bles, &amp; durans iceux d'vne part &amp; d'aultre,</orig><reg resp="#relecture-claude">QUE toutes exhérédations, donations, dispositions d'entre vifs ou à cause de mort, faites par haine de Religion, ou à cause de ces troubles, et durant iceux d'une part et d'autre,</reg></seg> <seg xml:id="articlesetcondit00neth_s100"><orig>ſe¬<lb/>ront tenues pour caſſées &amp; de nulle valeur; &amp;<lb/>toutes ſucceſſions ab inteſtato eſcheuës pendãt<lb/>ledit temps, ſuiuront les proches &amp; legitimes<lb/>heritiers.</orig><reg>seront tenues pour cassées et de nulle valeur; et toutes successions ab intestato échues pendant ledit temps, suivront les proches et légitimes héritiers.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s101">
+            <orig><lb/>XIII.</orig>
+            <reg>XIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s102"><orig><lb/>ET comme les marchans, bourgeois &amp; in¬<lb/>habitans &amp; aultres cõprins en ce Traité, pour¬<lb/>royent eſtre intereſſez, ſi auant que ceux de<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$17/canvas"/><milestone unit="page" n="14"/><lb/>Hollande, Zelande &amp; autres Prouinces &amp; vil¬<lb/>les des pays bas continuans la guerre contre ſa<lb/>Maieſté,</orig><reg>ET comme les marchands, bourgeois et inhabitants et autres compris en ce Traité, pourraient être intéressés, si avant que ceux de Hollande, Zélande et autres Provinces et villes des Pays-Bas continuant la guerre contre sa Majesté,</reg></seg> <seg xml:id="articlesetcondit00neth_s103"><orig>vouluſſent confiſquer les biens, na¬<lb/>uires, marchandiſes, deniers, actions, credits &amp;<lb/>arrierages competans auſdits d'Anuers &amp; au¬<lb/>tres que deſſus;</orig><reg resp="#relecture-claude">voulussent confisquer les biens, navires, marchandises, deniers, actions, crédits et arrérages compétents auxdits d'Anvers et autres que dessus;</reg></seg> <seg xml:id="articlesetcondit00neth_s104"><orig>Son Alteze promet que quand<lb/>elle traictera auec eux, elle procurera que ce<lb/>ſoit ſans preiudice deſdits d'Anuers, &amp; à con¬<lb/>dition qu'ils ſeront payés &amp; ſatisfaicts de tout<lb/>ce que leur ſera legitimement deu, &amp; auront<lb/>reſtitutiõ de tous leurſdits biẽs &amp; marchãdiſes.</orig><reg>Son Altesse promet que quand elle traitera avec eux, elle procurera que ce soit sans préjudice desdits d'Anvers, et à condition qu'ils seront payés et satisfaits de tout ce que leur sera légitimement dû, et auront restitution de tous leursdits biens et marchandises.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s105">
+            <orig><lb/>XIIII.</orig>
+            <reg>XIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s106"><orig><lb/>AV fait de la monnoye, cõme il eſt treſne¬<lb/>ceſſaire, pour le bien de la Ville &amp; du traffiq y<lb/>donner &amp; eſtablir quelque bon ordre, Son Al¬<lb/>teze quand lon ſera d'accord &amp; de ſeiour,</orig><reg resp="#relecture-claude">AU fait de la monnaie, comme il est très nécessaire, pour le bien de la Ville et du trafic y donner et établir quelque bon ordre, Son Altesse quand l'on sera d'accord et de séjour,</reg></seg> <seg xml:id="articlesetcondit00neth_s107"><orig>y fe¬<lb/>ra auec l'aduis des Eſtats de Brabant, &amp; parti¬<lb/>cipation du Magiſtrat, &amp; principaux marchãs,<lb/>prendre vn pied, à la moindre foulle du pays,<lb/>&amp; au plus grand prouffit &amp; ſoulagement des<lb/>ſubiects:</orig><reg>y fera avec l'avis des États de Brabant, et participation du Magistrat, et principaux marchands, prendre un pied, à la moindre foule du pays, et au plus grand profit et soulagement des sujets:</reg></seg> <seg xml:id="articlesetcondit00neth_s108"><orig>Et ce pendant auront cours en ladite<lb/>Ville, toutes ſortes de monnoye d'or &amp; d'argẽt,<lb/>ſelon qu'il eſt preſentement, ſans les pouuoir<lb/>haulſer.</orig><reg>Et cependant auront cours en ladite Ville, toutes sortes de monnaie d'or et d'argent, selon qu'il est présentement, sans les pouvoir hausser.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s109">
+            <orig><lb/>XV.</orig>
+            <reg>XV.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="articlesetcondit00neth_s110">
+            <orig><lb/>ET afin que le traffique puiſſe derechef eſtre<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$18/canvas"/><note type="handwritten"><lb/>237</note><milestone unit="page" n="15"/><lb/>remis en ſon entier, ſeront affranchis les ponts,<lb/>ports &amp; paſſages, en payant les droits &amp; ton¬<lb/>lieux deuz à ſa Maieſté, &amp; aux Vaſſaux reſpe¬<lb/>ctiuement.</orig>
+            <reg resp="#relecture-claude">ET afin que le trafic puisse derechef être remis en son entier, seront affranchis les ponts, ports et passages, en payant les droits et tonlieux dus à sa Majesté, et aux Vassaux respectivement.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s111">
+            <orig><lb/>XVI.</orig>
+            <reg>XVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s112"><orig><lb/>ET ores que ſon alteze deſireroit grande¬<lb/>ment que toutes impoſitions, gabelles &amp; aul¬<lb/>tres charges, miſes ſus durant ceſte guerre, fuſ¬<lb/>ſent eſté oſtees &amp; abolies, pour ſoulager le po¬<lb/>ure peuple, &amp; luy donner moyen de reſpirer:</orig><reg resp="#relecture-claude">ET ores que son altesse désirerait grandement que toutes impositions, gabelles et autres charges, mises sus durant cette guerre, fussent été ôtées et abolies, pour soulager le pauvre peuple, et lui donner moyen de respirer:</reg></seg><seg xml:id="articlesetcondit00neth_s113"><orig><lb/>Toutesfois elle conſent que pour payemẽt de<lb/>leurs debtes, obligations, aſſignations, rentes<lb/>&amp; penſions, leſdites impoſitions, gabelles, &amp;<lb/>charges ſoyent cõtinuees:</orig><reg resp="#relecture-claude">Toutefois elle consent que pour paiement de leurs dettes, obligations, assignations, rentes et pensions, lesdites impositions, gabelles, et charges soient continuées:</reg></seg> <seg xml:id="articlesetcondit00neth_s114"><orig>Pourueu toutesfois<lb/>que ledit payemẽt ne ſe face à ceux qui ſeront<lb/>ennemis, ou continueront la guerre contre ſa<lb/>Maieſté, &amp; les villes &amp; prouinces de ſon obeiſ¬<lb/>ſance.</orig><reg>Pourvu toutefois que ledit paiement ne se fasse à ceux qui seront ennemis, ou continueront la guerre contre sa Majesté, et les villes et provinces de son obéissance.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s115">
+            <orig><lb/>XVII.</orig>
+            <reg>XVII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="articlesetcondit00neth_s116">
+            <orig><lb/>QVE tous leurs priuileges tãt generaux que<lb/>particuliers, dont ils ont legitimement iouy<lb/>auant ces troubles, leur ſeront punctuellemẽt<lb/>maintenus &amp; gardez, pour en iouir paiſible¬<lb/>ment &amp; librement, comme auant ceſdits trou¬<lb/>bles.<fw type="quiremarks"><lb/>B iiij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$19/canvas"/><milestone unit="page" n="16"/></orig>
+            <reg resp="#relecture-claude">QUE tous leurs privilèges tant généraux que particuliers, dont ils ont légitimement joui avant ces troubles, leur seront ponctuellement maintenus et gardés, pour en jouir paisiblement et librement, comme avant cesdits troubles.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s117">
+            <orig><lb/>XVIII.</orig>
+            <reg>XVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s118"><orig><lb/>QVE tous ceux deſdits Bourgeois &amp; inha¬<lb/>bitans, ſoit qu'ils ſoyent en ſerment ou ſeruice<lb/>de ladite ville, ou non, qui apres la concluſion<lb/>de ce Traité vouldront ſe retirer pour chãger<lb/>domicile ou pour aultre reſpect,</orig><reg>QUE tous ceux desdits Bourgeois et inhabitants, soit qu'ils soient en serment ou service de ladite ville, ou non, qui après la conclusion de ce Traité voudront se retirer pour changer domicile ou pour autre respect,</reg></seg> <seg xml:id="articlesetcondit00neth_s119"><orig>le pourront en<lb/>tout tel temps que bon leur ſemblera, libre¬<lb/>mẽt faire auec leurs femmes, enfans, familles,<lb/>&amp; tous biens meubles tant marchandiſes que<lb/>aultres,</orig><reg>le pourront en tout tel temps que bon leur semblera, librement faire avec leurs femmes, enfants, familles, et tous biens meubles tant marchandises que autres,</reg></seg> <seg xml:id="articlesetcondit00neth_s120"><orig>par eaue &amp; par terre, ſans qu'il leur ſoit<lb/>donné aulcun empeſchemẽt, ou qu'il ſera be¬<lb/>ſoing d'auoir paſſeport:</orig><reg>par eau et par terre, sans qu'il leur soit donné aucun empêchement, ou qu'il sera besoin d'avoir passeport:</reg></seg> <seg xml:id="articlesetcondit00neth_s121"><orig>Et pourront ceux qui<lb/>ſe retireront en prouinces &amp; places neutrales,<lb/>ou celles qui ſeront ſoubs l'obeiſſance de ſa<lb/>Maieſté, librement &amp; franchement paſſer &amp;<lb/>repaſſer,</orig><reg>Et pourront ceux qui se retireront en provinces et places neutrales, ou celles qui seront sous l'obéissance de sa Majesté, librement et franchement passer et repasser,</reg></seg> <seg xml:id="articlesetcondit00neth_s122"><orig>marchander &amp; traffiquer eſdits pays<lb/>de l'obeiſſance de ſa Maieſté, &amp; diſpoſer de<lb/>leurs biens meubles &amp; immeubles, ainſi qu'ils<lb/>trouueront conuenir, Ou les faire regir,</orig><reg>marchander et trafiquer èsdits pays de l'obéissance de sa Majesté, et disposer de leurs biens meubles et immeubles, ainsi qu'ils trouveront convenir, Ou les faire régir,</reg></seg> <seg xml:id="articlesetcondit00neth_s123"><orig>rece¬<lb/>uoir &amp; adminiſtrer par tels qu'ils voudront de¬<lb/>puter: &amp; auſſi y retourner &amp; reprendre leur do¬<lb/>micille, ſans eſtre obligez d'impetrer aultre<lb/>prouiſion,</orig><reg>recevoir et administrer par tels qu'ils voudront députer: et aussi y retourner et reprendre leur domicile, sans être obligés d'impétrer autre provision,</reg></seg> <seg xml:id="articlesetcondit00neth_s124"><orig>que ce preſent Accord.</orig><reg>que ce présent Accord.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s125">
+            <orig><lb/>XIX.</orig>
+            <reg>XIX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="articlesetcondit00neth_s126">
+            <orig><lb/>LA meſme liberté ſe donne aux marõniers<lb/>de ladite ville, s'il en y a aucuns qui ſe vueillẽt<fw type="quiremarks"><lb/>retirer</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$20/canvas"/><note type="handwritten"><lb/>238</note><milestone unit="page" n="17"/><lb/>retirer auec leurs batteaux propres: ne fuſt que<lb/>ſon Alteze ſe vouluſt ſeruir deſdits batteaux,<lb/>comme elle pourra faire en payant le prix d'i¬<lb/>ceux, ſelon la iuſte eſtimation que s'en fera.</orig>
+            <reg>LA même liberté se donne aux maronniers de ladite ville, s'il en y a aucuns qui se veuillent retirer avec leurs bateaux propres: ne fût que son Altesse se voulût servir desdits bateaux, comme elle pourra faire en payant le prix d'iceux, selon la juste estimation que s'en fera.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s127">
+            <orig><lb/>XX.</orig>
+            <reg>XX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s128"><orig><lb/>ET quant à ceux qui voudront aller és pro¬<lb/>uinces ou villes non encores reconciliees, pour<lb/>y donner ordre à leurs affaires, pourront re¬<lb/>tourner deans le terme de ſix mois,</orig><reg resp="#relecture-claude">ET quant à ceux qui voudront aller ès provinces ou villes non encore réconciliées, pour y donner ordre à leurs affaires, pourront retourner déans le terme de six mois,</reg></seg> <seg xml:id="articlesetcondit00neth_s129"><orig>apres ce<lb/>preſent Traité, pour venir demeurer és prouin¬<lb/>ces &amp; villes de l'obeiſſance de ſa Majeſté, ou<lb/>en lieux neutraux, où ils iouïront de la ſuſdite<lb/>liberté de paſſer,</orig><reg resp="#relecture-claude">après ce présent Traité, pour venir demeurer ès provinces et villes de l'obéissance de sa Majesté, ou en lieux neutraux, où ils jouiront de la susdite liberté de passer,</reg></seg> <seg xml:id="articlesetcondit00neth_s130"><orig>repaſſer, negotier &amp; trafiquer,<lb/>&amp; de tout vlterieur effect de cedit Traité, cõ¬<lb/>me les ſuſdits, ſans autre accord ou paſſeport.</orig><reg resp="#relecture-claude">repasser, négocier et trafiquer, et de tout ultérieur effet de cedit Traité, comme les susdits, sans autre accord ou passeport.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s131">
+            <orig><lb/>XXI.</orig>
+            <reg>XXI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="articlesetcondit00neth_s132">
+            <orig><lb/>DAVANTAGE ſur la remonſtrance que<lb/>leſdits d'Anuers ont fait, qu'ils ſont ſubiets à ar¬<lb/>reſts pour les debtes &amp; charges de ladite ville:</orig>
+            <reg>DAVANTAGE sur la remontrance que lesdits d'Anvers ont fait, qu'ils sont sujets à arrêts pour les dettes et charges de ladite ville:</reg>
+          </seg>
+          <seg xml:id="articlesetcondit00neth_s133">
+            <orig><lb/>Son Alteze pour leur donner loiſir de s'acquit¬<lb/>ter, leur conſent que leurs perſonnes ou biens<lb/>ne ſerõt arreſtés, ny inquietez par l'eſpace d'vn<lb/>an entier, pour leſdites debtes &amp; charges: pour<lb/>ce pendãt aduiſer &amp; reſouldre ſur quels moyẽs<lb/>ils pourront eſtre aidés &amp; ſoulagés.<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$21/canvas"/><milestone unit="page" n="18"/></orig>
+            <reg resp="#relecture-claude">Son Altesse pour leur donner loisir de s'acquitter, leur consent que leurs personnes ou biens ne seront arrêtés, ni inquiétés par l'espace d'un an entier, pour lesdites dettes et charges: pour cependant aviser et résoudre sur quels moyens ils pourront être aidés et soulagés.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s134">
+            <orig><lb/>XXII.</orig>
+            <reg>XXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s135"><orig><lb/>ET comme il eſt treſconuenable que les<lb/>Egliſes ruinees &amp; demolies en ladite Ville, ſe<lb/>refacent, pour non demeurer ceſte perpetuel¬<lb/>le ignominie à la veuë de tout le monde: les<lb/>Magiſtrat,</orig><reg resp="#relecture-claude">ET comme il est très convenable que les Églises ruinées et démolies en ladite Ville, se refassent, pour non demeurer cette perpétuelle ignominie à la vue de tout le monde: les Magistrat,</reg></seg> <seg xml:id="articlesetcondit00neth_s136"><orig>Cõſeil &amp; membres de ladite Ville,<lb/>traitteront par enſemble, pour equitablemẽt<lb/>aduiſer le pied qui s'y debura tenir, à la moin¬<lb/>dre foulle d'icelle.</orig><reg>Conseil et membres de ladite Ville, traiteront par ensemble, pour équitablement aviser le pied qui s'y devra tenir, à la moindre foule d'icelle.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s137">
+            <orig><lb/>XXIII.</orig>
+            <reg>XXIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="articlesetcondit00neth_s138">
+            <orig><lb/>QVE ceux qui ſe voudront retirer par la ri¬<lb/>uiere, ſeront à leurs deſpens raiſonnables ac¬<lb/>commodez de batteaux pour le tranſport de<lb/>leurs perſonnes, leurs familles, &amp; meubles;</orig>
+            <reg resp="#relecture-claude">QUE ceux qui se voudront retirer par la rivière, seront à leurs dépens raisonnables accommodés de bateaux pour le transport de leurs personnes, leurs familles, et meubles;</reg>
+          </seg>
+          <seg xml:id="articlesetcondit00neth_s139">
+            <orig><lb/>Moyennant ſuffiſante caution pour le retour<lb/>des maronniers &amp; batteaux qui les conduirõt.</orig>
+            <reg>Moyennant suffisante caution pour le retour des maronniers et bateaux qui les conduiront.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s140">
+            <orig><lb/>XXIIII.</orig>
+            <reg>XXIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s141"><orig><lb/>QVE les priſonniers d'vne part &amp; d'autre,<lb/>n'ayans cõuenu de leur rançon, ſeront relaxez,<lb/>en payant leurs deſpens: horſmis le Seigneur<lb/>de Theligny; auquel ſon Alteze ne peut tou¬<lb/>cher:</orig><reg resp="#relecture-claude">QUE les prisonniers d'une part et d'autre, n'ayant convenu de leur rançon, seront relaxés, en payant leurs dépens: hormis le Seigneur de Téligny; auquel son Altesse ne peut toucher:</reg></seg> <seg xml:id="articlesetcondit00neth_s142"><orig>Bien s'employerat-elle à faire tous bons<lb/>offices pour ſa deliurance vers ſa Majeſté:</orig><reg resp="#relecture-claude">Bien s'emploiera-t-elle à faire tous bons offices pour sa délivrance vers sa Majesté:</reg></seg> <seg xml:id="articlesetcondit00neth_s143"><orig>Cõ¬<lb/>me, il eſt aſſez notoire, elle a fait pour le Sei¬<lb/>gneur de la Nouë ſon pere.<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$22/canvas"/><note type="handwritten"><lb/>239</note><milestone unit="page" n="19"/></orig><reg>Comme, il est assez notoire, elle a fait pour le Seigneur de la Noue son père.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s144">
+            <orig><lb/>XXV.</orig>
+            <reg>XXV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s145"><orig><lb/>QVE moyennant ce que deſſus, leſdits d'An¬<lb/>uers mettront promptement toute leur artil¬<lb/>lerie, munitions &amp; batteaux de guerre appa¬<lb/>tenãs à ladite ville,</orig><reg resp="#relecture-claude">QUE moyennant ce que dessus, lesdits d'Anvers mettront promptement toute leur artillerie, munitions et bateaux de guerre appartenant à ladite ville,</reg></seg> <seg xml:id="articlesetcondit00neth_s146"><orig>és mains de ſon Alteze, qui<lb/>ſe reſoult d'entrer en icelle, &amp; y mettre garde<lb/>de deux mil hommes d'Infanterie, &amp; deux<lb/>Compaignies de cheuaux, logés à la moindre<lb/>incommodité des Bourgeois que faire ſe pour¬<lb/>ra:</orig><reg>ès mains de son Altesse, qui se résout d'entrer en icelle, et y mettre garde de deux mille hommes d'Infanterie, et deux Compagnies de chevaux, logés à la moindre incommodité des Bourgeois que faire se pourra:</reg></seg> <seg xml:id="articlesetcondit00neth_s147"><orig>Promettant ſon Alteze, que ſi ceux de Hol¬<lb/>lande &amp; Zelande ſe reconcilient &amp; remettent<lb/>en l'obeiſſance de ſa Majeſté, ladite ville ne ſe¬<lb/>ra chargee ny de chaſteau, ny de garniſon.</orig><reg resp="#relecture-claude">Promettant son Altesse, que si ceux de Hollande et Zélande se réconcilient et remettent en l'obéissance de sa Majesté, ladite ville ne sera chargée ni de château, ni de garnison.</reg></seg> <seg xml:id="articlesetcondit00neth_s148"><orig>Et<lb/>en cas que non, comme elle demeureroit fron¬<lb/>tiere, ſe reſouldra lors auec la participation &amp;<lb/>adueu de ceux du Magiſtrat &amp; autres accou¬<lb/>ſtumés entreuenir en tels affaires ſur les moyẽs<lb/>de l'aſſeurer contre les forces &amp; ruſes de l'en¬<lb/>nemy.</orig><reg resp="#relecture-claude">Et en cas que non, comme elle demeurerait frontière, se résoudra lors avec la participation et aveu de ceux du Magistrat et autres accoutumés entrevenir en tels affaires sur les moyens de l'assurer contre les forces et ruses de l'ennemi.</reg></seg> <seg xml:id="articlesetcondit00neth_s149"><orig>Et pour le regard des gens de guerre<lb/>qui ſont au pays de Brabant, auſſi toſt que la<lb/>diſpoſition des affaires le permettra, leſdits<lb/>d'Anuers cognoiſtront par effect,</orig><reg>Et pour le regard des gens de guerre qui sont au pays de Brabant, aussitôt que la disposition des affaires le permettra, lesdits d'Anvers connaîtront par effet,</reg></seg> <seg xml:id="articlesetcondit00neth_s150"><orig>que ſon Al¬<lb/>teze ne les tient pour fouller &amp; trauailler les<lb/>ſubiects; mais bien pour combattre &amp; recou¬<lb/>urer le iuſte patrimoine du Roy.</orig><reg>que son Altesse ne les tient pour fouler et travailler les sujets; mais bien pour combattre et recouvrer le juste patrimoine du Roi.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s151">
+            <orig><lb/>XXVI.</orig>
+            <reg>XXVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s152"><orig><lb/>Au demeurant, ores que ſon Alteze ſoit fon¬<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$23/canvas"/><milestone unit="page" n="20"/><lb/>dee de pretendre &amp; demander bonne partie<lb/>de la deſpenſe qui s'eſt faicte durant ceſte en¬<lb/>treprinſe.</orig><reg>Au demeurant, ores que son Altesse soit fondée de prétendre et demander bonne partie de la dépense qui s'est faite durant cette entreprise.</reg></seg> <seg xml:id="articlesetcondit00neth_s153"><orig>Toutesfois pour monſtrer qu'elle ne<lb/>veut la ruine &amp; deſtruction de ceſte ville, ſe<lb/>contente qu'elle paye la ſomme de quatre cens<lb/>mille Florins, pour auec iceux dõner quelque<lb/>contentemẽt à l'armee,</orig><reg>Toutefois pour montrer qu'elle ne veut la ruine et destruction de cette ville, se contente qu'elle paye la somme de quatre cents mille Florins, pour avec iceux donner quelque contentement à l'armée,</reg></seg> <seg xml:id="articlesetcondit00neth_s154"><orig>apres auoir ſouffert vn<lb/>ſi long &amp; penible ſiege: &amp; pour le payement de<lb/>laquelle ſomme leur ſera donné terme raiſon¬<lb/>nable, &amp; à leur plus grande commodité.</orig><reg>après avoir souffert un si long et pénible siège: et pour le paiement de laquelle somme leur sera donné terme raisonnable, et à leur plus grande commodité.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s155">
+            <orig><lb/>XXVII.</orig>
+            <reg>XXVII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s156"><orig><lb/>ET quant au Seigneur de S. Aldegonde,<lb/>puis qu'il perſiſte à vouloir ſuiure le meſme<lb/>parti;</orig><reg>ET quant au Seigneur de S. Aldegonde, puisqu'il persiste à vouloir suivre le même parti;</reg></seg> <seg xml:id="articlesetcondit00neth_s157"><orig>Lon entend qu'il promettra &amp; iurera de<lb/>ne porter les armes contre le Roy l'eſpace d'vn<lb/>an entier, doiz la date de ce Traicté.</orig><reg resp="#relecture-claude">L'on entend qu'il promettra et jurera de ne porter les armes contre le Roi l'espace d'un an entier, dès la date de ce Traité.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="articlesetcondit00neth_s158">
+            <orig><lb/>XXVIII.</orig>
+            <reg>XXVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="articlesetcondit00neth_s159"><orig><lb/>TOVS leſquels points &amp; articles ont eſté<lb/>conclus, arreſtez &amp; ſignez, tant par ſon Alteze<lb/>que par leſdits Deputez:</orig><reg>TOUS lesquels points et articles ont été conclus, arrêtés et signés, tant par son Altesse que par lesdits Députés:</reg></seg> <seg xml:id="articlesetcondit00neth_s160"><orig>Promettant ſadite<lb/>Alteze les faire aduouer &amp; ratifier par lettres<lb/>patentes, ſoubs la ſignature &amp; grand ſeel de ſa<lb/>Majeſté, deans quatre mois de ce iour.<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$24/canvas"/><note type="handwritten"><lb/>240</note><milestone unit="page" n="21"/></orig><reg resp="#relecture-claude">Promettant sadite Altesse les faire avouer et ratifier par lettres patentes, sous la signature et grand sceau de sa Majesté, déans quatre mois de ce jour.</reg></seg></p>
+        <dateline><seg xml:id="articlesetcondit00neth_s161"><orig><lb/>Fait à Beures le xvij. d'Aouſt xv^c quatre<lb/>vingts &amp; cinq.</orig><reg resp="#relecture-claude">Fait à Beveren le xvii. d'Août quinze cent quatre-vingt-et-cinq.</reg></seg> <seg xml:id="articlesetcondit00neth_s162"><orig>R^t.</orig><reg>R^t.</reg></seg></dateline>
+        <signed>
+          <seg xml:id="articlesetcondit00neth_s163">
+            <orig><lb/>Deſſoubs eſtoit ſigné<lb/>Alexandre.</orig>
+            <reg>Dessous était signé Alexandre.</reg>
+          </seg>
+        </signed>
+        <signed>
+          <seg xml:id="articlesetcondit00neth_s164">
+            <orig><lb/>Et plus bas,<lb/>Par ordonnance de ſon Alteze,<lb/>Verreyken.</orig>
+            <reg>Et plus bas, Par ordonnance de son Altesse, Verreyken.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <fw type="quiremarks"><lb/>C iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$25/canvas"/>
+        <milestone unit="page" n="22"/>
+        <list>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s165">
+              <orig><lb/>Par auctoriſation, &amp; au nom de la ville<lb/>d'Anuers.</orig>
+              <reg>Par autorisation, et au nom de la ville d'Anvers.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s166">
+              <orig><lb/>Ph. de Marnix.</orig>
+              <reg>Ph. de Marnix.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s167">
+              <orig><lb/>Iean de Schoonhouen.</orig>
+              <reg>Jean de Schoonhoven.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s168">
+              <orig><lb/>Matth. van Lannoy.</orig>
+              <reg>Matth. van Lannoy.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s169">
+              <orig><lb/>Cornelis Pruenen.</orig>
+              <reg>Cornelis Pruenen.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s170">
+              <orig><lb/>Philippe de Landtmeter.</orig>
+              <reg>Philippe de Landtmeter.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s171">
+              <orig><lb/>Hans de Vveert.</orig>
+              <reg resp="#relecture-claude">Hans de Weert.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s172">
+              <orig><lb/>Aerdt Boudevvyns.</orig>
+              <reg resp="#relecture-claude">Aerdt Boudewyns.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s173">
+              <orig><lb/>Guillaume van Schooten.</orig>
+              <reg>Guillaume van Schooten.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s174">
+              <orig><lb/>Balt. de Moucheron en lieu de Loys Malapart.</orig>
+              <reg>Balt. de Moucheron en lieu de Louis Malapart.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s175">
+              <orig><lb/>Herman van Dadenborch.</orig>
+              <reg>Herman van Dadenborch.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s176">
+              <orig><lb/>Iean Garin.</orig>
+              <reg>Jean Garin.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s177">
+              <orig><lb/>Guillaume de Merode.</orig>
+              <reg>Guillaume de Merode.</reg>
+            </seg>
+          </item>
+          <item><seg xml:id="articlesetcondit00neth_s178"><orig><lb/>And.</orig><reg>And.</reg></seg> <seg xml:id="articlesetcondit00neth_s179"><orig>Heſſels.</orig><reg>Hessels.</reg></seg></item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s180">
+              <orig><lb/>Meganc.</orig>
+              <reg>Meganc.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s181">
+              <orig><lb/>Adriaen Bardoul.</orig>
+              <reg>Adriaen Bardoul.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s182">
+              <orig><lb/>Gillis Sautin.</orig>
+              <reg>Gillis Sautin.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s183">
+              <orig><lb/>Iean Godin.</orig>
+              <reg>Jean Godin.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s184">
+              <orig><lb/>Ian Radermacher.</orig>
+              <reg>Jan Radermacher.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s185">
+              <orig><lb/>Hendrichk van Erp.</orig>
+              <reg>Hendrichk van Erp.</reg>
+            </seg>
+          </item>
+          <item>
+            <seg xml:id="articlesetcondit00neth_s186">
+              <orig><lb/>Dierick van Os.</orig>
+              <reg>Dierick van Os.</reg>
+            </seg>
+          </item>
+        </list>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$26/canvas"/>
+        <note type="handwritten"><lb/>241</note>
+        <milestone unit="page" n="23"/>
+        <p><seg xml:id="articlesetcondit00neth_s187"><orig><lb/>LEV &amp; publié à la Puye de la maiſon de la<lb/>ville, en preſence de Meſſire Iehan Richardot<lb/>Preſident au Conſeil prouincial d'Artois, &amp;<lb/>Conſeiller d'eſtat de ſa Majeſté,</orig><reg resp="#relecture-claude">LU et publié à la Puie de la maison de la ville, en présence de Messire Jean Richardot Président au Conseil provincial d'Artois, et Conseiller d'état de sa Majesté,</reg></seg> <seg xml:id="articlesetcondit00neth_s188"><orig>&amp; de Meſſire<lb/>Iehan Vander Borcht Preſident au grãd Con¬<lb/>ſeil de ſa Majeſté, à l'effect dudit Traité &amp; ce<lb/>qu'en depend, ſpecialemẽt commis de par ſon<lb/>Alteze:</orig><reg>et de Messire Jean Vander Borcht Président au grand Conseil de sa Majesté, à l'effet dudit Traité et ce qu'en dépend, spécialement commis de par son Altesse:</reg></seg> <seg xml:id="articlesetcondit00neth_s189"><orig>Et des ſuſdits Deputez, enſemble Meſ¬<lb/>ſieurs les Eſcoutet, Bourgmaiſtres, Eſcheuins<lb/>&amp; Conſeil de ladite ville d'Anuers: le vingtié¬<lb/>me iour d'Aouſt l'an xv^c. quatre vingts &amp;<lb/>cinq.</orig><reg resp="#relecture-claude">Et des susdits Députés, ensemble Messieurs les Écoutète, Bourgmestres, Échevins et Conseil de ladite ville d'Anvers: le vingtième jour d'Août l'an quinze cent. quatre-vingt-et-cinq.</reg></seg></p>
+        <signed>
+          <seg xml:id="articlesetcondit00neth_s190">
+            <orig><lb/>Signé<lb/>Euerarts.</orig>
+            <reg>Signé Everarts.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$35/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

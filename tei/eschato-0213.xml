@@ -1,0 +1,620 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reglement General Povr Remedier Avx Desordres aduenuz à l'occa[s]ion des troubles pre[s]ens, attendant l'a[ss]emblee generale des E[s]tats du Royaume.</title>
+        <author>
+          <orgName>France. Parlement (Paris)</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="44">44 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0213</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>France. Parlement (Paris)</orgName>
+          </author>
+          <title>Reglement General Povr Remedier Avx Desordres aduenuz à l'occa[s]ion des troubles pre[s]ens, attendant l'a[ss]emblee generale des E[s]tats du Royaume.</title>
+          <publisher>Nivello, Nicolas</publisher>
+          <date when="1589">1589</date>
+          <extent>A Paris,Chez Nicolas Nivelle. Et Rolin Thierry. Libraire &amp; imprimeur de la faincte Vnion,M.D.LXXXIX.;40 p. 16.5 cm. (8vo.)</extent>
+          <idno type="OCLC">43721987</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589f no.37</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">reglementgeneral00fran</idno>
+                <idno type="ARK">ark:/13960/t4rj9vh8k</idno>
+                <ref target="https://archive.org/details/reglementgeneral00fran">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/reglementgeneral00fran/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. Nat. Cat. gen., v. 110, col. 831</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="medium">
+          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0213</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$0/canvas"/>
+        <note type="handwritten"><lb/>no. 37</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="reglementgeneral00fran_s1">
+              <orig><lb/>REGLEMENT</orig>
+              <reg>RÈGLEMENT</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s2">
+              <orig><lb/>GENERAL POVR</orig>
+              <reg>GÉNÉRAL POUR</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s3">
+              <orig><lb/>REMEDIER AVX DES¬<lb/>ordres aduenuz à l'occaſion</orig>
+              <reg resp="#relecture-claude">REMÉDIER AUX DÉSordres advenus à l'occasion</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s4">
+              <orig><lb/>des troubles preſens, attendant</orig>
+              <reg>des troubles présents, attendant</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s5">
+              <orig><lb/>l'aſſemblee generale des Eſtats</orig>
+              <reg>l'assemblée générale des États</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s6">
+              <orig><lb/>du Royaume.</orig>
+              <reg>du Royaume.</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s7">
+              <orig><lb/>Publié en la Cour de Parlement,</orig>
+              <reg>Publié en la Cour de Parlement,</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s8">
+              <orig><lb/>le 20. Auril, 1589.</orig>
+              <reg>le 20. Avril, 1589.</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s9">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s10">
+              <orig><lb/>Chez Nicolas NIVELLE, ruë S. Iaques,</orig>
+              <reg>Chez Nicolas NIVELLE, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s11">
+              <orig><lb/>aux deux Colonnes.</orig>
+              <reg>aux deux Colonnes.</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s12">
+              <orig><lb/>Et Rolin THIERRY, ruë des Anglois,</orig>
+              <reg>Et Rolin THIERRY, rue des Anglais,</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s13">
+              <orig><lb/>pres la place Maubert.</orig>
+              <reg>près la place Maubert.</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s14">
+              <orig><lb/>Libraire &amp; Imprimeur de la ſaincte Vnion.</orig>
+              <reg>Libraire et Imprimeur de la sainte Union.</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s15">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="reglementgeneral00fran_s16">
+              <orig><lb/>AVEC PRIVILEGE.</orig>
+              <reg>AVEC PRIVILÈGE.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$1/canvas"/>
+          <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$2/canvas"/>
+          <milestone unit="page" n="3"/>
+          <p><seg xml:id="reglementgeneral00fran_s17"><orig><lb/><hi rend="drop-capital">C</hi>HARLES DE<lb/>LORRAINE, Duc<lb/>de Mayenne, Pair<lb/>&amp; Lieutenant gene¬<lb/>ral de l Eſtat Royal &amp; Couronne<lb/>de France, &amp; le Conſeil general de<lb/>l'Vnion des Catholiques eſtably à<lb/>Paris,</orig><reg>CHARLES DE LORRAINE, Duc de Mayenne, Pair et Lieutenant général de l'État Royal et Couronne de France, et le Conseil général de l'Union des Catholiques établi à Paris,</reg></seg> <seg xml:id="reglementgeneral00fran_s18"><orig>attendant l'aſſemblee des<lb/>Eſtats du Royaume: à Meßieurs<lb/>de la Cour de Parlement, Cham¬<lb/>bre des Comptes &amp; Cour des Ay¬<lb/>des à Paris, ſalut &amp; dilection.</orig><reg>attendant l'assemblée des États du Royaume: à Messieurs de la Cour de Parlement, Chambre des Comptes et Cour des Aides à Paris, salut et dilection.</reg></seg> <seg xml:id="reglementgeneral00fran_s19"><orig>Cõ¬<lb/>ſiderans qu'il eſtoit tres-neceſſaire<lb/>pouruoir &amp; remedier aux deſor¬<lb/>dres aduenus en ce Royaume, en<lb/>attendãt l'aſſemblee generalle des<lb/>Eſtats, aßigneZ en ceſte ville, au<lb/>quinZieſme de Iuillet prochain:</orig><reg resp="#relecture-claude">Considérant qu'il était très nécessaire pourvoir et remédier aux désordres advenus en ce Royaume, en attendant l'assemblée générale des États, assignés en cette ville, au quinzième de Juillet prochain:</reg></seg><seg xml:id="reglementgeneral00fran_s20"><orig><fw type="quiremarks"><lb/>A ii</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$3/canvas"/><fw type="runningTitle"><lb/>REGLEMENT.</fw><milestone unit="page" n="4"/><lb/>Nous auons fait le Reglement cy<lb/>attaché ſoubs le contre-ſeel de la<lb/>Chancellerie, lequel nous vous<lb/>priõs faire lire, publier &amp; enregi¬<lb/>strer.</orig><reg resp="#relecture-claude">Nous avons fait le Règlement ci-attaché sous le contre-sceau de la Chancellerie, lequel nous vous prions faire lire, publier et enregistrer.</reg></seg> <seg xml:id="reglementgeneral00fran_s21"><orig>Et mandons aux Baillifs<lb/>&amp; Seneſchaux, Preuosts, ou leurs<lb/>Lieutenãs, le garder &amp; faire gar¬<lb/>der &amp; executer ſelon ſa forme &amp;<lb/>teneur.</orig><reg resp="#relecture-claude">Et mandons aux Baillis et Sénéchaux, Prévôts, ou leurs Lieutenants, le garder et faire garder et exécuter selon sa forme et teneur.</reg></seg> <seg xml:id="reglementgeneral00fran_s22"><orig>Donné à Paris, le ſeptieſ¬<lb/>me Auril, l'an de grace mil cinq<lb/>cens quatre vingts-neuf.</orig><reg resp="#relecture-claude">Donné à Paris, le septième Avril, l'an de grâce mil cinq cent quatre-vingt-neuf.</reg></seg></p>
+          <signed>
+            <seg xml:id="reglementgeneral00fran_s23">
+              <orig><lb/>PAR MONSEIGNEVR, ET LE<lb/>CONSEIL GENERAL.</orig>
+              <reg>PAR MONSEIGNEUR, ET LE CONSEIL GÉNÉRAL.</reg>
+            </seg>
+          </signed>
+          <signed>
+            <seg xml:id="reglementgeneral00fran_s24">
+              <orig><lb/>Signé, SENAVLT.</orig>
+              <reg>Signé, SENAULT.</reg>
+            </seg>
+          </signed>
+        </div>
+        <div>
+          <p rend="styled">
+            <seg xml:id="reglementgeneral00fran_s25">
+              <orig><lb/>Et ſeellee du grand ſeel en cire iaune.</orig>
+              <reg>Et scellée du grand sceau en cire jaune.</reg>
+            </seg>
+          </p>
+          <p><seg xml:id="reglementgeneral00fran_s26"><orig><lb/>Leuë publiee &amp; Regiſtree, oy &amp; conſentant le<lb/>Procureur general, &amp; ſera l'extraict enuoyé és<lb/>Bailliages, Seneſchaucees &amp; autres ſieges de ce<lb/>reſſort, pour y eſtre publié &amp; executé:</orig><reg>Lue publiée et Registrée, ouï et consentant le Procureur général, et sera l'extrait envoyé ès Bailliages, Sénéchaussées et autres sièges de ce ressort, pour y être publié et exécuté:</reg></seg> <seg xml:id="reglementgeneral00fran_s27"><orig>Et en¬<lb/>joint aux Subſtituts dudict Procureur general y<lb/>tenir la main, &amp; en certifier la Cour, à Paris en<lb/>Parlement le 20. iour d'Auril, l'an 1589.</orig><reg>Et enjoint aux Substituts dudit Procureur général y tenir la main, et en certifier la Cour, à Paris en Parlement le 20. jour d'Avril, l'an 1589.</reg></seg></p>
+          <signed>
+            <seg xml:id="reglementgeneral00fran_s28">
+              <orig><lb/>Signé, DV-TILLET.</orig>
+              <reg>Signé, DU-TILLET.</reg>
+            </seg>
+          </signed>
+          <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$4/canvas"/>
+          <milestone unit="page" n="5"/>
+        </div>
+      </div>
+      <div>
+        <head><seg xml:id="reglementgeneral00fran_s29"><orig><lb/>Reglement faict par<lb/>MONSEIGNEVR LE<lb/>DVC DE MAYENNE, PAIR<lb/>&amp; Lieutenant General de l'Eſtat<lb/>Royal &amp; Couronne de France, Et<lb/>le Conſeil General de l'Vnion des<lb/>Catholiques eſtably à Paris,</orig><reg>Règlement fait par MONSEIGNEUR LE DUC DE MAYENNE, PAIR et Lieutenant Général de l'État Royal et Couronne de France, Et le Conseil Général de l'Union des Catholiques établi à Paris,</reg></seg> <seg xml:id="reglementgeneral00fran_s30"><orig>Pour<lb/>pourueoir &amp; remedier aux deſordres<lb/>aduenus à l'occaſion des troubles pre¬<lb/>ſens, attendant qu'il ſoit plus ample¬<lb/>mẽt pourueu par l'aſſemblee generalle<lb/>des Eſtats,</orig><reg>Pour pourvoir et remédier aux désordres advenus à l'occasion des troubles présents, attendant qu'il soit plus amplement pourvu par l'assemblée générale des États,</reg></seg> <seg xml:id="reglementgeneral00fran_s31"><orig>aſſignez en la Ville de Pa¬<lb/>ris, au quinzieſme Juillet prochain.</orig><reg>assignés en la Ville de Paris, au quinzième Juillet prochain.</reg></seg></head>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s32">
+            <orig><lb/>Article I.</orig>
+            <reg>Article I.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s33"><orig><lb/><hi rend="drop-capital">P</hi>OVR CE que le com¬<lb/>mencement de toutes<lb/>bonnes &amp; loüables a¬<lb/>ctiõs, doit eſtre fait par<fw type="quiremarks"><lb/>A iii</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$5/canvas"/><milestone unit="page" n="6"/><lb/>l'inuocation de la ſouueraine puiſ¬<lb/>ſance &amp; bonté de Dieu,</orig><reg>POUR CE que le commencement de toutes bonnes et louables actions, doit être fait par l'invocation de la souveraine puissance et bonté de Dieu,</reg></seg> <seg xml:id="reglementgeneral00fran_s34"><orig>le nom du¬<lb/>quel ſert de lien aux gẽs de bien, &amp;<lb/>de terreur aux meſchans: tous ceux<lb/>qui ſont entrez ou entreront cy a¬<lb/>pres en la ſaincte Vnion des Catho¬<lb/>liques,</orig><reg>le nom duquel sert de lien aux gens de bien, et de terreur aux méchants: tous ceux qui sont entrés ou entreront ci-après en la sainte Union des Catholiques,</reg></seg> <seg xml:id="reglementgeneral00fran_s35"><orig>ſeront tenus faire &amp; preſter<lb/>le ſerment ſelon le contenu au for¬<lb/>mulaire, enregiſtré en la Cour de<lb/>Parlement de Paris; auquel ſera ad¬<lb/>iouſté le ſerment d'obeiſſance aux<lb/>Magiſtrats.</orig><reg>seront tenus faire et prêter le serment selon le contenu au formulaire, enregistré en la Cour de Parlement de Paris; auquel sera ajouté le serment d'obéissance aux Magistrats.</reg></seg> <seg xml:id="reglementgeneral00fran_s36"><orig>Et le iureront les Offi¬<lb/>ciers des Cours Souueraines, &amp; Iu¬<lb/>ſtices ordinaires en l'aſſemblee deſ¬<lb/>dites Cours &amp; ſiege de leur iuriſdi¬<lb/>ctiõ:</orig><reg>Et le jureront les Officiers des Cours Souveraines, et Justices ordinaires en l'assemblée desdites Cours et siège de leur juridiction:</reg></seg> <seg xml:id="reglementgeneral00fran_s37"><orig>Et les Maire &amp; Eſcheuins, Ca¬<lb/>pitouls, Conſuls &amp; autres Officiers<lb/>des corps des Villes, és Maiſons &amp;<lb/>Hoſtels deſdites Villes, ſi ja ne l'ont<lb/>fait, dont ils feront dreſſer regiſtre<lb/>qui ſera ſigné de chacun deſdits Of¬<lb/>ficiers.</orig><reg resp="#relecture-claude">Et les Maire et Échevins, Capitouls, Consuls et autres Officiers des corps des Villes, ès Maisons et Hôtels desdites Villes, si jà ne l'ont fait, dont ils feront dresser registre qui sera signé de chacun desdits Officiers.</reg></seg> <seg xml:id="reglementgeneral00fran_s38"><orig>Et en ſera expedié acte qu'ils<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$6/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="7"/><lb/>enuoyeront audit Conſeil general,<lb/>à fin de cognoiſtre les villes &amp; Cõ¬<lb/>munautez qui ſeront entrees en la¬<lb/>dite Vnion.</orig><reg>Et en sera expédié acte qu'ils enverront audit Conseil général, afin de connaître les villes et Communautés qui seront entrées en ladite Union.</reg></seg></p>
+        <fw type="runningTitle"><lb/>REGLEMENT</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s39">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s40"><orig><lb/>LES Archeueſques &amp; Eueſques<lb/>feront le ſerment entre les mains<lb/>du Doyen, ou de celuy qui tient la<lb/>premiere dignité de leur Egliſe, &amp;<lb/>puis le receuront des autres,</orig><reg>LES Archevêques et Évêques feront le serment entre les mains du Doyen, ou de celui qui tient la première dignité de leur Église, et puis le recevront des autres,</reg></seg> <seg xml:id="reglementgeneral00fran_s41"><orig>&amp; en<lb/>leur abſence leurs grands Vicaires,<lb/>apres l'auoir preſté entre les mains<lb/>dudit Doyen: duquel ils le receue¬<lb/>ront puis apres, enſemble des Ab¬<lb/>bez commendataires,</orig><reg resp="#relecture-claude">et en leur absence leurs grands Vicaires, après l'avoir prêté entre les mains dudit Doyen: duquel ils le recevront puis après, ensemble des Abbés commendataires,</reg></seg> <seg xml:id="reglementgeneral00fran_s42"><orig>&amp; le feront<lb/>faire à tous les Prieurs, Chanoines<lb/>&amp; Curez de leur Dioceſe.</orig><reg>et le feront faire à tous les Prieurs, Chanoines et Curés de leur Diocèse.</reg></seg> <seg xml:id="reglementgeneral00fran_s43"><orig>Et où la<lb/>ville en laquelle eſt eſtably le ſiege<lb/>Epiſcopal, ſeroit trop eſloignee, ou<lb/>ne fuſt entree en l'Vnion, les Eccle¬<lb/>ſiaſtiques deſdites villes vnies &amp; plat<lb/>pays, feront le ſerment pardeuant<lb/>les Vicaires generaux commis en<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$7/canvas"/><milestone unit="page" n="8"/><lb/>icelles, Archidiacres ou Doyens ru¬<lb/>raux.</orig><reg resp="#relecture-claude">Et où la ville en laquelle est établi le siège Épiscopal, serait trop éloignée, ou ne fût entrée en l'Union, les Ecclésiastiques desdites villes unies et plat pays, feront le serment par-devant les Vicaires généraux commis en icelles, Archidiacres ou Doyens ruraux.</reg></seg> <seg xml:id="reglementgeneral00fran_s44"><orig>Et prendrõt puis apres leſdits<lb/>Curez le ſerment de leurs Vicaires<lb/>&amp; Preſtres habituez en leur Egliſe:<lb/>&amp; pour le regard des Religieux, les<lb/>Abbez reguliers feront ledit ſermẽt<lb/>és mains des Prieurs clauſtraux,</orig><reg>Et prendront puis après lesdits Curés le serment de leurs Vicaires et Prêtres habitués en leur Église: et pour le regard des Religieux, les Abbés réguliers feront ledit serment ès mains des Prieurs claustraux,</reg></seg> <seg xml:id="reglementgeneral00fran_s45"><orig>&amp;<lb/>leſdits Prieurs clauſtraux &amp; autres<lb/>Religieux, le ferõt és mains de leurs<lb/>Abbez, ou en leur abſence, és mains<lb/>deſdits Prieurs.</orig><reg>et lesdits Prieurs claustraux et autres Religieux, le feront ès mains de leurs Abbés, ou en leur absence, ès mains desdits Prieurs.</reg></seg> <seg xml:id="reglementgeneral00fran_s46"><orig>Ce qui ſera obſerué<lb/>par les ordres des quatre Mandiens,<lb/>&amp; en feront dreſſer actes authenti¬<lb/>ques qu'ils mettront és mains des<lb/>Baillifs &amp; Seneſchaux ou leurs Lieu¬<lb/>tenans,</orig><reg resp="#relecture-claude">Ce qui sera observé par les ordres des quatre Mendiants, et en feront dresser actes authentiques qu'ils mettront ès mains des Baillis et Sénéchaux ou leurs Lieutenants,</reg></seg> <seg xml:id="reglementgeneral00fran_s47"><orig>pour cognoiſtre ceux qui<lb/>n'auront voulu obeyr au preſent re¬<lb/>glement, le tout ſans preiudice des<lb/>exemptions pretẽduës par les Cha¬<lb/>pitres &amp; communautez.</orig><reg resp="#relecture-claude">pour connaître ceux qui n'auront voulu obéir au présent règlement, le tout sans préjudice des exemptions prétendues par les Chapitres et communautés.</reg></seg></p>
+        <fw type="runningTitle"><lb/>REGLEMENT</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s48">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s49"><orig><lb/>LA Nobleſſe fera ledit ſerment<lb/>pardeuant leſdits Baillifs &amp; Seneſ¬<fw type="quiremarks"><lb/>chaux</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$8/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="9"/><lb/>chaux où leurs Lieutenans chacun<lb/>en leur reſſort, &amp; ſeront tenus ſi¬<lb/>gner l'acte dudit ſerment,</orig><reg>LA Noblesse fera ledit serment par-devant lesdits Baillis et Sénéchaux ou leurs Lieutenants chacun en leur ressort, et seront tenus signer l'acte dudit serment,</reg></seg> <seg xml:id="reglementgeneral00fran_s50"><orig>&amp; tenir<lb/>la main forte à l'entretenement &amp;<lb/>conſeruation de ce qu'ils aurõt pro¬<lb/>mis, pour ne paroiſtre moins affe¬<lb/>ctionnez à l'honneur de Dieu &amp; de<lb/>ſon ſeruice,</orig><reg>et tenir la main forte à l'entretènement et conservation de ce qu'ils auront promis, pour ne paraître moins affectionnés à l'honneur de Dieu et de son service,</reg></seg> <seg xml:id="reglementgeneral00fran_s51"><orig>que leurs predeceſſeurs<lb/>qui ſe ſont tãt de fois croiſez, &amp; ont<lb/>ſi liberalement expoſé leurs biẽs &amp;<lb/>moyens pour combattre les infide¬<lb/>les, &amp; chaſſer les heretiques des Pro¬<lb/>uinces les plus eſloignees: leſquels<lb/>ils n'ont à preſent à chercher plus<lb/>loing que dans leurs villes &amp; mai¬<lb/>ſons.</orig><reg>que leurs prédécesseurs qui se sont tant de fois croisés, et ont si libéralement exposé leurs biens et moyens pour combattre les infidèles, et chasser les hérétiques des Provinces les plus éloignées: lesquels ils n'ont à présent à chercher plus loin que dans leurs villes et maisons.</reg></seg> <seg xml:id="reglementgeneral00fran_s52"><orig>Et ce faiſant ſera ladite No¬<lb/>bleſſe maintenuë &amp; gardee és hon¬<lb/>neurs, preeminences &amp; prerogati¬<lb/>ues qui luy ſont deuës, &amp; dont elle a<lb/>de tout tẽps accouſtumé iouyr:</orig><reg>Et ce faisant sera ladite Noblesse maintenue et gardée ès honneurs, prééminences et prérogatives qui lui sont dues, et dont elle a de tout temps accoutumé jouir:</reg></seg> <seg xml:id="reglementgeneral00fran_s53"><orig>Et<lb/>ſi les villes de la demeure deſdits Gẽ¬<lb/>tils-hommes ne ſont de l'Vnion,<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$9/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="10"/><lb/>preſteront ledit ſerment en la plus<lb/>prochaine ville vnie de leur demeu¬<lb/>rance.</orig><reg>Et si les villes de la demeure desdits Gentilshommes ne sont de l'Union, prêteront ledit serment en la plus prochaine ville unie de leur demeurance.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s54">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="reglementgeneral00fran_s55">
+            <orig><lb/>SEMBLABLE ſerment preſte¬<lb/>ront eſdits lieux, &amp; en la forme que<lb/>deſſus, les veufues, chefs de maiſon<lb/>&amp; famille, de quelque qualité que<lb/>ce ſoit.</orig>
+            <reg>SEMBLABLE serment prêteront èsdits lieux, et en la forme que dessus, les veuves, chefs de maison et famille, de quelque qualité que ce soit.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s56">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s57"><orig><lb/>SI aucuns Seigneurs ou Gentils-<lb/>hõmes ont pluſieurs maiſons ſci¬<lb/>zes en diuers Bailliages, ne ſeront te¬<lb/>nus faire ledit ſermẽt qu'au Baillia¬<lb/>ge ou eſt leur domicile &amp; reſiden¬<lb/>ce ordinaire:</orig><reg resp="#relecture-claude">SI aucuns Seigneurs ou Gentilshommes ont plusieurs maisons sises en divers Bailliages, ne seront tenus faire ledit serment qu'au Bailliage où est leur domicile et résidence ordinaire:</reg></seg> <seg xml:id="reglementgeneral00fran_s58"><orig>Et ſeront excuſez és<lb/>autres Bailliages faiſans apparoir de<lb/>la preſtation dudit ſermẽt, par acte<lb/>deuëment expediee.</orig><reg resp="#relecture-claude">Et seront excusés ès autres Bailliages faisant apparoir de la prestation dudit serment, par acte dûment expédiée.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s59">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="reglementgeneral00fran_s60">
+            <orig><lb/>CEVX de la Nobleſſe &amp; autres<lb/>gens de guerre qui ſont és armees,<lb/>ſeront tenus de faire ledit ſerment<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$10/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="11"/><lb/>és mains de Monſeigneur le Duc de<lb/>Mayẽne, ou celuy qu'il commettra:</orig>
+            <reg>CEUX de la Noblesse et autres gens de guerre qui sont ès armées, seront tenus de faire ledit serment ès mains de Monseigneur le Duc de Mayenne, ou celui qu'il commettra:</reg>
+          </seg>
+          <seg xml:id="reglementgeneral00fran_s61">
+            <orig><lb/>Et enuoyant acte de la preſtatiõ du¬<lb/>dit ſerment aux Bailliages, ſeront<lb/>deſchargez d'y faire le ſerment.</orig>
+            <reg>Et envoyant acte de la prestation dudit serment aux Bailliages, seront déchargés d'y faire le serment.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s62">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s63"><orig><lb/>LES habitans, villes vnies feront<lb/>le ſerment pardeuant les Officiers<lb/>d'icelles, ou par les quartiers &amp; di¬<lb/>xaines és mains des Capitaines:</orig><reg resp="#relecture-claude">LES habitants, villes unies feront le serment par-devant les Officiers d'icelles, ou par les quartiers et dizaines ès mains des Capitaines:</reg></seg> <seg xml:id="reglementgeneral00fran_s64"><orig>Et<lb/>pour le regard des habitans du plat<lb/>pays, le feront publiquement à l'iſ¬<lb/>ſuë de Meſſe Parrochialle, és mains<lb/>de leurs Curez ou Vicaires:</orig><reg resp="#relecture-claude">Et pour le regard des habitants du plat pays, le feront publiquement à l'issue de Messe Parochiale, ès mains de leurs Curés ou Vicaires:</reg></seg> <seg xml:id="reglementgeneral00fran_s65"><orig>Auſ¬<lb/>quels ſera enuoyé par leſdits Eueſ¬<lb/>ques ou Vicaires generaux vn ex¬<lb/>traict dudit ſerment.</orig><reg>Auxquels sera envoyé par lesdits Évêques ou Vicaires généraux un extrait dudit serment.</reg></seg> <seg xml:id="reglementgeneral00fran_s66"><orig>Et ſeront tant<lb/>leſdits Officiers des villes, Capitai¬<lb/>nes que Curez ou Vicaires qui rece¬<lb/>ueront ledit ſerment, tenus en faire<lb/>procez verbal, qui contiendra les<lb/>noms &amp; qualitez de ceux qui aurõt<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$11/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="12"/><lb/>fait refuz iurer ledit ſerment, lequel<lb/>ils enuoyeront auſdits Baillifs &amp;<lb/>Seneſchaux.</orig><reg resp="#relecture-claude">Et seront tant lesdits Officiers des villes, Capitaines que Curés ou Vicaires qui recevront ledit serment, tenus en faire procès verbal, qui contiendra les noms et qualités de ceux qui auront fait refus jurer ledit serment, lequel ils enverront auxdits Baillis et Sénéchaux.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s67">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s68"><orig><lb/>POVR l'executiõ de ce que deſ¬<lb/>ſus, ſera enioinct à tous Baillifs &amp;<lb/>Seneſchaux ou leurs Lieutenans, fai¬<lb/>re publier tant en la ville capitalle<lb/>de chacun Bailliage, que villes parti¬<lb/>culieres, &amp; autres lieux &amp; endroicts<lb/>de leur reſſort accouſtumez à faire<lb/>proclamatiõs:</orig><reg>POUR l'exécution de ce que dessus, sera enjoint à tous Baillis et Sénéchaux ou leurs Lieutenants, faire publier tant en la ville capitale de chacun Bailliage, que villes particulières, et autres lieux et endroits de leur ressort accoutumés à faire proclamations:</reg></seg> <seg xml:id="reglementgeneral00fran_s69"><orig>Que tous leſdits ha¬<lb/>bitans dudit Bailliage ſoient Eccle¬<lb/>ſiaſtiques, de la Nobleſſe, ou du tiers<lb/>Eſtat, ayent dans quinzaine apres<lb/>ladite proclamatiõ venir preſter le¬<lb/>dit ſerment.</orig><reg>Que tous lesdits habitants dudit Bailliage soient Ecclésiastiques, de la Noblesse, ou du tiers État, aient dans quinzaine après ladite proclamation venir prêter ledit serment.</reg></seg> <seg xml:id="reglementgeneral00fran_s70"><orig>Et à ceſte fin ſera en¬<lb/>ioinct à tous ceux qui ſe ſont abſen¬<lb/>tez deſdites villes &amp; Bailliages, auſ¬<lb/>quels ils auoient accouſtumé faire<lb/>leur domicile &amp; reſidence ordinai¬<lb/>re, y retourner dans ledit tẽps, pour<lb/>venir preſter ledit ſermẽt:</orig><reg>Et à cette fin sera enjoint à tous ceux qui se sont absentés desdites villes et Bailliages, auxquels ils avaient accoutumé faire leur domicile et résidence ordinaire, y retourner dans ledit temps, pour venir prêter ledit serment:</reg></seg> <seg xml:id="reglementgeneral00fran_s71"><orig>Ce qu'ils<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$12/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="13"/><lb/>pourront faire en toute liberté &amp;<lb/>ſeureté de leurs perſonnes &amp; biens:</orig><reg>Ce qu'ils pourront faire en toute liberté et sûreté de leurs personnes et biens:</reg></seg><seg xml:id="reglementgeneral00fran_s72"><orig><lb/>Sauf toutesfois pour le regard de<lb/>ceux, cõtre leſquels les Magiſtrats,<lb/>corps &amp; Communautez des villes,<lb/>ont eu ou auront quelque ſoupçõ,<lb/>leſquels ne ſerõt receuz eſdites vil¬<lb/>les, qu'auec cognoiſſance de cauſe:</orig><reg resp="#relecture-claude">Sauf toutefois pour le regard de ceux, contre lesquels les Magistrats, corps et Communautés des villes, ont eu ou auront quelque soupçon, lesquels ne seront reçus èsdites villes, qu'avec connaissance de cause:</reg></seg><seg xml:id="reglementgeneral00fran_s73"><orig><lb/>Et ſe pouruoirõt par requeſte à ceſt<lb/>effect audit Conſeil general de l'V¬<lb/>nion, où aux Conſeils particuliers<lb/>eſtablis en chacune ville.</orig><reg resp="#relecture-claude">Et se pourvoiront par requête à cet effet audit Conseil général de l'Union, ou aux Conseils particuliers établis en chacune ville.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s74">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s75"><orig><lb/>APRES ladite quinzaine paſ¬<lb/>ſee, ſera procedé à la ſaiſie des biẽs,<lb/>meubles &amp; immeubles de toꝰ ceux<lb/>qui ſe trouueront refuſans ou di¬<lb/>layans faire ledit ſerment, ſoit Ec¬<lb/>cleſiaſtiques, Nobles, ou du tiers<lb/>Eſtat.</orig><reg resp="#relecture-claude">APRÈS ladite quinzaine passée, sera procédé à la saisie des biens, meubles et immeubles de tous ceux qui se trouveront refusants ou dilayants faire ledit serment, soit Ecclésiastiques, Nobles, ou du tiers État.</reg></seg> <seg xml:id="reglementgeneral00fran_s76"><orig>Et ou dans vn mois apres la¬<lb/>dicte ſaiſie ils ne le voudroiẽt faire,<lb/>ou n'auroient propoſé excuſes val¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$13/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="14"/><lb/>lables de leur abſence &amp; legitime<lb/>empeſchement,</orig><reg>Et où dans un mois après ladite saisie ils ne le voudraient faire, ou n'auraient proposé excuses valables de leur absence et légitime empêchement,</reg></seg> <seg xml:id="reglementgeneral00fran_s77"><orig>ſeront tenus &amp; re¬<lb/>putez pour ennemis de Dieu, &amp; de<lb/>l'Eſtat, &amp; paſſé outre à la vente deſ¬<lb/>dits meubles, &amp; au bail à ferme des<lb/>immeubles, pour eſtre les deniers<lb/>qui en prouiendrõt employez aux<lb/>affaires du public.</orig><reg>seront tenus et réputés pour ennemis de Dieu, et de l'État, et passé outre à la vente desdits meubles, et au bail à ferme des immeubles, pour être les deniers qui en proviendront employés aux affaires du public.</reg></seg> <seg xml:id="reglementgeneral00fran_s78"><orig>Et pareillement<lb/>ſeront leurs eſtats &amp; offices decla¬<lb/>rez vacquans &amp; du tout ſupprimez,<lb/>ſ'ils ſont ſubiects à ſuppreſſion, ſi¬<lb/>non pourueu à iceux par commiſ¬<lb/>ſion,</orig><reg>Et pareillement seront leurs états et offices déclarés vacants et du tout supprimés, s'ils sont sujets à suppression, sinon pourvu à iceux par commission,</reg></seg> <seg xml:id="reglementgeneral00fran_s79"><orig>attendant l'aſſemblee general¬<lb/>le des Eſtats, en laquelle ceux qui<lb/>aurõt obtenu leſdites Commiſſiõs<lb/>ſeront tenus les rapporter, pour en<lb/>eſtre ordonné ce qu'il appartiẽdra.</orig><reg>attendant l'assemblée générale des États, en laquelle ceux qui auront obtenu lesdites Commissions seront tenus les rapporter, pour en être ordonné ce qu'il appartiendra.</reg></seg><seg xml:id="reglementgeneral00fran_s80"><orig><lb/>Sauf toutesfois aux femmes &amp; en¬<lb/>fans deſdits abſens &amp; leurs crean¬<lb/>ciers eſtans de l'Vnion, à ſe pour¬<lb/>ueoir pour le payemẽt de leur deu,<lb/>tant ſur le pris des meubles que re¬<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$14/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="15"/><lb/>uenus &amp; fruicts des immeubles,<lb/>ainſi qu'il appartiendra pardeuant<lb/>les Commiſſaires en la Chambre<lb/>eſtablie au Threſor.</orig><reg>Sauf toutefois aux femmes et enfants desdits absents et leurs créanciers étant de l'Union, à se pourvoir pour le paiement de leur dû, tant sur le prix des meubles que revenus et fruits des immeubles, ainsi qu'il appartiendra par-devant les Commissaires en la Chambre établie au Trésor.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s81">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s82"><orig><lb/>POVR le regard des heretiques,<lb/>leurs fauteurs &amp; adherens, dont les<lb/>biens ont eſté cy deuant ſaiſis, leſ¬<lb/>dits Baillifs &amp; Seneſchaux ou leurs<lb/>Lieutenans,</orig><reg>POUR le regard des hérétiques, leurs fauteurs et adhérents, dont les biens ont été ci-devant saisis, lesdits Baillis et Sénéchaux ou leurs Lieutenants,</reg></seg> <seg xml:id="reglementgeneral00fran_s83"><orig>feront promptement<lb/>rendre compte à tous les Commiſ¬<lb/>ſaires &amp; fermiers eſtablis par Iuſti¬<lb/>ce, &amp; vuider leurs mains ſi fait ne<lb/>l'ont en celles du Receueur du Do¬<lb/>maine,</orig><reg>feront promptement rendre compte à tous les Commissaires et fermiers établis par Justice, et vider leurs mains si fait ne l'ont en celles du Receveur du Domaine,</reg></seg> <seg xml:id="reglementgeneral00fran_s84"><orig>ou de celuy qui ſera deputé,<lb/>des deniers qui ſe trouuerõt deuoir<lb/>à cauſe deſdites ſaiſies faites depuis<lb/>l'Edict de Iuillet, mil cinq cẽs qua¬<lb/>tre-vingts cinq.</orig><reg resp="#relecture-claude">ou de celui qui sera député, des deniers qui se trouveront devoir à cause desdites saisies faites depuis l'Édit de Juillet, mil cinq cent quatre-vingt-cinq.</reg></seg> <seg xml:id="reglementgeneral00fran_s85"><orig>Et ſ'il ſe trouue au¬<lb/>cuns baux mal faits &amp; à vil pris par<lb/>colluſion &amp; intelligence les feront<lb/>renouueller:</orig><reg>Et s'il se trouve aucuns baux mal faits et à vil pris par collusion et intelligence les feront renouveler:</reg></seg> <seg xml:id="reglementgeneral00fran_s86"><orig>Et outre feront proce¬<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$15/canvas"/><milestone unit="page" n="16"/><lb/>der à nouuelle ſaiſie de tous les biẽs<lb/>deſdits heretiques qu'ils trouuerõt<lb/>n'auoir encores eſté ſaiſis iuſques à<lb/>preſent, ou qui ont eu main-leuee<lb/>de tout,</orig><reg>Et outre feront procéder à nouvelle saisie de tous les biens desdits hérétiques qu'ils trouveront n'avoir encore été saisis jusques à présent, ou qui ont eu mainlevée de tout,</reg></seg> <seg xml:id="reglementgeneral00fran_s87"><orig>ou de partie de leurs biẽs en<lb/>quelque lieu qu'ils ſe ſoiẽt retirez,<lb/>&amp; quelque atteſtation qu'ils ayent<lb/>du lieu de leur retraicte.</orig><reg>ou de partie de leurs biens en quelque lieu qu'ils se soient retirés, et quelque attestation qu'ils aient du lieu de leur retraite.</reg></seg> <seg xml:id="reglementgeneral00fran_s88"><orig>Auſquelles<lb/>main-leuees ils n'auront aucun eſ¬<lb/>gard, &amp; ne laiſſeront nonobſtant<lb/>icelles à proceder à la vente de leurs<lb/>biens meubles &amp; bail à ferme des<lb/>immeubles, à peine de ſuſpenſion<lb/>de leurs eſtats.</orig><reg resp="#relecture-claude">Auxquelles mainlevées ils n'auront aucun égard, et ne laisseront nonobstant icelles à procéder à la vente de leurs biens meubles et bail à ferme des immeubles, à peine de suspension de leurs états.</reg></seg> <seg xml:id="reglementgeneral00fran_s89"><orig>En quoy toutesfois<lb/>ne ſeront compris ceux qui ont cy<lb/>deuant fait abiuration &amp; profeſſiõ<lb/>de foy, &amp; qui ont depuis continué<lb/>viure en la religion Catholique A¬<lb/>poſtolique &amp; Romaine, &amp; qui fe¬<lb/>ront le ſerment d'Vniõ, leſquels ſe¬<lb/>rõt maintenus &amp; cõſeruez en leurs<lb/>biẽs comme les autres Catholiques.</orig><reg>En quoi toutefois ne seront compris ceux qui ont ci-devant fait abjuration et profession de foi, et qui ont depuis continué vivre en la religion Catholique Apostolique et Romaine, et qui feront le serment d'Union, lesquels seront maintenus et conservés en leurs biens comme les autres Catholiques.</reg></seg><seg xml:id="reglementgeneral00fran_s90"><orig><fw type="quiremarks"><lb/>Et</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$16/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="17"/><lb/>Et deffences à toutes perſonnes leur<lb/>faire aucun tort ny deſplaiſir, &amp; à<lb/>tous gens de guerre de leur courir<lb/>ſus ny les prendre à rançon.</orig><reg>Et défenses à toutes personnes leur faire aucun tort ni déplaisir, et à tous gens de guerre de leur courir sus ni les prendre à rançon.</reg></seg></p>
+        <fw type="runningTitle"><lb/>REGLEMENT</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s91">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s92"><orig><lb/>CEVX qui auront fait ledit ſermẽt<lb/>ſeront tenus &amp; reputez du corps de<lb/>l'Vniõ, &amp; obligez aſſiſter &amp; ſecou¬<lb/>rir les vns les autres de tout leur pou<lb break="no"/>uoir.</orig><reg>CEUX qui auront fait ledit serment seront tenus et réputés du corps de l'Union, et obligés assister et secourir les uns les autres de tout leur pouvoir.</reg></seg> <seg xml:id="reglementgeneral00fran_s93"><orig>Et ſi aucuns de ladite Vnion<lb/>ont des biens ailleurs qu'au lieu de<lb/>leur principale demeure, en iouy¬<lb/>ront paiſiblement, cõme ils auoiẽt<lb/>accouſtumé, &amp; pourront aller en<lb/>toute ſeureté en toutes les autres<lb/>villes &amp; lieux de l'Vnion,</orig><reg>Et si aucuns de ladite Union ont des biens ailleurs qu'au lieu de leur principale demeure, en jouiront paisiblement, comme ils avaient accoutumé, et pourront aller en toute sûreté en toutes les autres villes et lieux de l'Union,</reg></seg> <seg xml:id="reglementgeneral00fran_s94"><orig>faiſant ap¬<lb/>paroir de l'acte dudit ſerment bien<lb/>&amp; deuẽment expediee.</orig><reg resp="#relecture-claude">faisant apparoir de l'acte dudit serment bien et dûment expédiée.</reg></seg> <seg xml:id="reglementgeneral00fran_s95"><orig>Et ſont fai¬<lb/>ctes inhibitions &amp; deffenſes à tou¬<lb/>tes perſonnes de quelque qualité &amp;<lb/>condition qu'ils ſoient, les offencer<lb/>en leurs perſonnes &amp; biens ſur pei¬<lb/>ne de la vie,</orig><reg>Et sont faites inhibitions et défenses à toutes personnes de quelque qualité et condition qu'ils soient, les offenser en leurs personnes et biens sur peine de la vie,</reg></seg> <seg xml:id="reglementgeneral00fran_s96"><orig>&amp; enioint à tous Offi¬<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$17/canvas"/><milestone unit="page" n="18"/><lb/>ciers, Gouuerneurs, Capitaines, Pre¬<lb/>uoſts des Mareſchaux &amp; autres, leur<lb/>preſter tout ayde &amp; confort.</orig><reg>et enjoint à tous Officiers, Gouverneurs, Capitaines, Prévôts des Maréchaux et autres, leur prêter tout aide et confort.</reg></seg></p>
+        <fw type="runningTitle"><lb/>REGLEMENT</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s97">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s98"><orig><lb/>SI aucuns ſ'oublient tant que<lb/>d'enfraindre ou violer ledit ſermẽt,<lb/>&amp; faire entrepriſes contre les villes<lb/>&amp; autres perſonnes de ladite Vniõ,<lb/>Seront tenus &amp; reputez pour trai¬<lb/>ſtres,</orig><reg resp="#relecture-claude">SI aucuns s'oublient tant que d'enfreindre ou violer ledit serment, et faire entreprises contre les villes et autres personnes de ladite Union, Seront tenus et réputés pour traîtres,</reg></seg> <seg xml:id="reglementgeneral00fran_s99"><orig>perfides &amp; ennemis de Dieu<lb/>&amp; de l'Eſtat, &amp; ſ'ils peuuent eſtre ap¬<lb/>prehendez ſeront rigoureuſement<lb/>punis &amp; chaſtiez, ſans eſperance de<lb/>pouuoir iamais rentrer en ladite<lb/>Vnion des Catholiques,</orig><reg>perfides et ennemis de Dieu et de l'État, et s'ils peuvent être appréhendés seront rigoureusement punis et châtiés, sans espérance de pouvoir jamais rentrer en ladite Union des Catholiques,</reg></seg> <seg xml:id="reglementgeneral00fran_s100"><orig>de laquelle<lb/>ils ſe ſeront vne fois departis.</orig><reg>de laquelle ils se seront une fois départis.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s101">
+            <orig><lb/>XIII.</orig>
+            <reg>XIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s102"><orig><lb/>ET pour ce qu'il ſe pourra trou¬<lb/>uer quelques Iuges &amp; Officiers ſi<lb/>mal affectionnez à la conſeruation<lb/>de l'honneur de Dieu, de la religiõ<lb/>Catholique,</orig><reg>ET pour ce qu'il se pourra trouver quelques Juges et Officiers si mal affectionnés à la conservation de l'honneur de Dieu, de la religion Catholique,</reg></seg> <seg xml:id="reglementgeneral00fran_s103"><orig>&amp; de l'Eſtat, qui entre¬<lb/>prendroient faire publier en leurs<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$18/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="19"/><lb/>ſieges quelques Declaratiõs faictes<lb/>par les ennemis de ladite Vnion, à<lb/>l'encontre des Princes,</orig><reg>et de l'État, qui entreprendraient faire publier en leurs sièges quelques Déclarations faites par les ennemis de ladite Union, à l'encontre des Princes,</reg></seg> <seg xml:id="reglementgeneral00fran_s104"><orig>Prelats, Sei¬<lb/>gneurs, &amp; villes qui ſont entrees en<lb/>icelle, ou accepter quelques charges<lb/>nouuellement creées par leſdits en¬<lb/>nemis, ſouz le nom de Cour de Par¬<lb/>lement,</orig><reg>Prélats, Seigneurs, et villes qui sont entrées en icelle, ou accepter quelques charges nouvellement créées par lesdits ennemis, sous le nom de Cour de Parlement,</reg></seg> <seg xml:id="reglementgeneral00fran_s105"><orig>Chãbre des Comptes, Cour<lb/>des Aydes &amp; autres Iuſtices, au pre¬<lb/>iudice des anciẽs eſtabliſſemens de<lb/>la Iuſtice de ce Royaume, &amp; en hai¬<lb/>ne de la ſaincte Vnion:</orig><reg>Chambre des Comptes, Cour des Aides et autres Justices, au préjudice des anciens établissements de la Justice de ce Royaume, et en haine de la sainte Union:</reg></seg> <seg xml:id="reglementgeneral00fran_s106"><orig>Tous ceux<lb/>qui ſigneront, ſeellerõt, ou publie¬<lb/>ront leſdites Declaratiõs des enne¬<lb/>mis, exerceront aucũs deſdits Eſtats<lb/>nouueaux, &amp; obeyront à leurs Iu¬<lb/>gemens,</orig><reg resp="#relecture-claude">Tous ceux qui signeront, scelleront, ou publieront lesdites Déclarations des ennemis, exerceront aucuns desdits États nouveaux, et obéiront à leurs Jugements,</reg></seg> <seg xml:id="reglementgeneral00fran_s107"><orig>ſeront ſemblablement de¬<lb/>clarez ennemis de Dieu, &amp; de l'Eſtat<lb/>&amp; perfides à leur patrie, &amp; ſeront<lb/>leurs biens meubles &amp; immeubles,<lb/>ſaiſis &amp; vendus, &amp; leurs eſtats decla¬<lb/>rez vacquans,</orig><reg>seront semblablement déclarés ennemis de Dieu, et de l'État et perfides à leur patrie, et seront leurs biens meubles et immeubles, saisis et vendus, et leurs états déclarés vacants,</reg></seg> <seg xml:id="reglementgeneral00fran_s108"><orig>&amp; pourueu à iceux en<fw type="quiremarks"><lb/>C ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$19/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="20"/><lb/>leur lieu &amp; place ſi faire ſe doit.</orig><reg>et pourvu à iceux en leur lieu et place si faire se doit.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s109">
+            <orig><lb/>XIIII.</orig>
+            <reg>XIIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="reglementgeneral00fran_s110">
+            <orig><lb/>SONT faictes defences à toutes<lb/>perſonnes de ladite Vnion, rece¬<lb/>uoir ſolde ou penſion deſdits enne¬<lb/>mis, ny auoir aucune intelligẽce ou<lb/>pratique auec eux, directement ou<lb/>indirectement ſur peine de la vie.</orig>
+            <reg>SONT faites défenses à toutes personnes de ladite Union, recevoir solde ou pension desdits ennemis, ni avoir aucune intelligence ou pratique avec eux, directement ou indirectement sur peine de la vie.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s111">
+            <orig><lb/>XV.</orig>
+            <reg>XV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s112"><orig><lb/>NE ſera permis à aucun de ladi¬<lb/>te Vnion de quelque qualité ou cõ¬<lb/>ditiõ qu'il ſoit, faire aucune capture<lb/>empriſonnemens ou ſaiſies &amp; priſe<lb/>de biens, tãt en la ville qu'aux chãps<lb/>ſans exprez commandement &amp; or¬<lb/>donnance par eſcrit du Magiſtrat.</orig><reg>NE sera permis à aucun de ladite Union de quelque qualité ou condition qu'il soit, faire aucune capture emprisonnements ou saisies et prise de biens, tant en la ville qu'aux champs sans exprès commandement et ordonnance par écrit du Magistrat.</reg></seg><seg xml:id="reglementgeneral00fran_s113"><orig><lb/>Ce qui ſera expreſſément inhibé &amp;<lb/>deffendu, excepté toutesfois cõtre<lb/>ceux qui portent les armes ouuerte¬<lb/>ment auec les ennemis, &amp; qui exer¬<lb/>ceront acte d'hoſtilité,</orig><reg>Ce qui sera expressément inhibé et défendu, excepté toutefois contre ceux qui portent les armes ouvertement avec les ennemis, et qui exerceront acte d'hostilité,</reg></seg> <seg xml:id="reglementgeneral00fran_s114"><orig>ou leueront<lb/>trouppes &amp; compagnies de gens<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$20/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="21"/><lb/>de guerre, ſans charge &amp; cõmiſſion<lb/>de mondit Sieur le Duc de Mayen¬<lb/>ne, &amp; Princes de ladite Vnion: à<lb/>l'encõtre deſquels ſera permis cou¬<lb/>rir ſus,</orig><reg>ou leveront troupes et compagnies de gens de guerre, sans charge et commission de mondit Sieur le Duc de Mayenne, et Princes de ladite Union: à l'encontre desquels sera permis courir sus,</reg></seg> <seg xml:id="reglementgeneral00fran_s115"><orig>&amp; ſ'ils peuuent eſtre pris ſe¬<lb/>ront declarez de bonne priſe.</orig><reg>et s'ils peuvent être pris seront déclarés de bonne prise.</reg></seg> <seg xml:id="reglementgeneral00fran_s116"><orig>Et à<lb/>fin d'euiter à l'aduenir au mal qui<lb/>eſt aduenu depuis les troubles pre¬<lb/>ſens, par l'impunité des malefices &amp;<lb/>diminution de l'authorité des Ma¬<lb/>giſtrats, tant des Iuſtices ordinaires<lb/>que des villes, qui pourroit en fin<lb/>cauſer la ruine de c'eſt Eſtat, ſ'il n'y<lb/>eſtoit promptement pourueu:</orig><reg>Et afin d'éviter à l'avenir au mal qui est advenu depuis les troubles présents, par l'impunité des maléfices et diminution de l'autorité des Magistrats, tant des Justices ordinaires que des villes, qui pourrait enfin causer la ruine de cet État, s'il n'y était promptement pourvu:</reg></seg> <seg xml:id="reglementgeneral00fran_s117"><orig>Sera<lb/>enioinct à toutes perſonnes de por¬<lb/>ter l'honneur &amp; l'obeiſſance qui eſt<lb/>deuë à tous leſdits Officiers, &amp; leur<lb/>obeyr en l'execution de ce qui de¬<lb/>pend de leurs charges, ſur peine de<lb/>punition corporelle.</orig><reg>Sera enjoint à toutes personnes de porter l'honneur et l'obéissance qui est due à tous lesdits Officiers, et leur obéir en l'exécution de ce qui dépend de leurs charges, sur peine de punition corporelle.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s118">
+            <orig><lb/>XVI.</orig>
+            <reg>XVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s119"><orig><lb/>ET pour le regard des ſaiſies de<fw type="quiremarks"><lb/>C iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$21/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="22"/><lb/>deniers &amp; biens meubles cy deuant<lb/>faictes, par vertu de mandement ou<lb/>commiſſion deſdits Iuges ou autre¬<lb/>mẽt:</orig><reg>ET pour le regard des saisies de deniers et biens meubles ci-devant faites, par vertu de mandement ou commission desdits Juges ou autrement:</reg></seg> <seg xml:id="reglementgeneral00fran_s120"><orig>Tous ceux qui ont fait leſdites<lb/>ſaiſies, ſeront tenus repreſenter les<lb/>procez verbaux d'icelles, &amp; inuen¬<lb/>taires qu'ils ont fait deſdits biens,<lb/>pardeuant ledit Conſeil general de<lb/>l'Vnion,</orig><reg>Tous ceux qui ont fait lesdites saisies, seront tenus représenter les procès verbaux d'icelles, et inventaires qu'ils ont fait desdits biens, par-devant ledit Conseil général de l'Union,</reg></seg> <seg xml:id="reglementgeneral00fran_s121"><orig>ou autres Conſeils eſtablis<lb/>és villes, pour eſtre les deniers pro¬<lb/>uenans deſdites ſaiſies employez és<lb/>affaires de l'Vnion.</orig><reg>ou autres Conseils établis ès villes, pour être les deniers provenant desdites saisies employés ès affaires de l'Union.</reg></seg> <seg xml:id="reglementgeneral00fran_s122"><orig>Et où aucuns fe¬<lb/>roient refus ou delay de repreſenter<lb/>leſdits procez verbaux, &amp; rendre<lb/>compte, de ce que ſont deuenus leſ¬<lb/>dits biẽs ou deniers prouenants de<lb/>la vente d'iceux, y ſeront contraints<lb/>par toutes voyes deuës &amp; raiſonna¬<lb/>bles, meſmes par empriſonnemens<lb/>de leurs perſonnes.</orig><reg resp="#relecture-claude">Et où aucuns feraient refus ou délai de représenter lesdits procès verbaux, et rendre compte, de ce que sont devenus lesdits biens ou deniers provenant de la vente d'iceux, y seront contraints par toutes voies dues et raisonnables, mêmes par emprisonnements de leurs personnes.</reg></seg> <seg xml:id="reglementgeneral00fran_s123"><orig>Et ſera informé<lb/>contre eux à la diligence du Procu¬<lb/>reur general, &amp; de ſes Subſtituts en<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$22/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="23"/><lb/>chacun ſiege: n'eſtant raiſonnable<lb/>de ſouffrir que les biens des particu¬<lb/>liers ſoient expoſez au pillage,</orig><reg>Et sera informé contre eux à la diligence du Procureur général, et de ses Substituts en chacun siège: n'étant raisonnable de souffrir que les biens des particuliers soient exposés au pillage,</reg></seg> <seg xml:id="reglementgeneral00fran_s124"><orig>&amp; ap¬<lb/>pliquez au profit particulier d'au¬<lb/>cuns: ains employez au ſecours des<lb/>affaires publiques, ou rendus à ceux<lb/>à qui ils appartiennent, ſ'ils ont eſté<lb/>mal &amp; iniuſtement pris.</orig><reg resp="#relecture-claude">et appliqués au profit particulier d'aucuns: ains employés au secours des affaires publiques, ou rendus à ceux à qui ils appartiennent, s'ils ont été mal et injustement pris.</reg></seg> <seg xml:id="reglementgeneral00fran_s125"><orig>Et neant¬<lb/>moins rapportant par eux tout ce<lb/>qu'ils auront pris &amp; ſaiſi, leur ſera<lb/>fait taxe &amp; ſatisfaction raiſonnable<lb/>de leur ſalaire &amp; vacation, ainſi qu'il<lb/>appartiendra.</orig><reg>Et néanmoins rapportant par eux tout ce qu'ils auront pris et saisi, leur sera fait taxe et satisfaction raisonnable de leur salaire et vacation, ainsi qu'il appartiendra.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s126">
+            <orig><lb/>XVII.</orig>
+            <reg>XVII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s127"><orig><lb/>D'AVTANT qu'il a eſté permis<lb/>depuis leſdicts troubles à pluſieurs<lb/>Seigneurs, Gẽtils-hommes &amp; autres<lb/>ſe loger en quelques maiſons deſ¬<lb/>dictes villes ou aux champs,</orig><reg>D'AUTANT qu'il a été permis depuis lesdits troubles à plusieurs Seigneurs, Gentilshommes et autres se loger en quelques maisons desdites villes ou aux champs,</reg></seg> <seg xml:id="reglementgeneral00fran_s128"><orig>appar¬<lb/>tenãs à ceux qui eſtoient abſens, leſ¬<lb/>quels ils pretendent maintenant re¬<lb/>tenir, cõme ſi la proprieté d'icelles<lb/>leur en auoit eſté donnee:</orig><reg>appartenant à ceux qui étaient absents, lesquels ils prétendent maintenant retenir, comme si la propriété d'icelles leur en avait été donnée:</reg></seg> <seg xml:id="reglementgeneral00fran_s129"><orig>Sera faict<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$23/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="24"/><lb/>cõmandement à ceux qui occupent<lb/>leſdictes maiſons en deſloger, &amp; rẽ¬<lb/>dre &amp; reſtituer ce qu'ils auront ttou¬<lb/>ué en icelles, pour eſtre faict bail à<lb/>ferme du loyer deſdictes maiſons,<lb/>&amp; les meubles venduz au profit des<lb/>affaires publiques, ſi faire ſe doit.</orig><reg>Sera fait commandement à ceux qui occupent lesdites maisons en déloger, et rendre et restituer ce qu'ils auront trouvé en icelles, pour être fait bail à ferme du loyer desdites maisons, et les meubles vendus au profit des affaires publiques, si faire se doit.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s130">
+            <orig><lb/>XVIII.</orig>
+            <reg>XVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s131"><orig><lb/>TOVS ceux qui doiuent aucune<lb/>choſe aux heretiques, leurs fauteurs<lb/>&amp; adherens, portant les armes auec<lb/>eux, &amp; aux ennemis du public, ſoit<lb/>par cedule, obligation,</orig><reg resp="#relecture-claude">TOUS ceux qui doivent aucune chose aux hérétiques, leurs fauteurs et adhérents, portant les armes avec eux, et aux ennemis du public, soit par cédule, obligation,</reg></seg> <seg xml:id="reglementgeneral00fran_s132"><orig>ou conſtitu¬<lb/>tion de rente, ſeront tenuz le decla¬<lb/>rer pardeuant leſdicts Baillifs &amp; Se¬<lb/>neſchaux, ou leurs Lieutenans, à pei¬<lb/>ne du quadruple.</orig><reg>ou constitution de rente, seront tenus le déclarer par-devant lesdits Baillis et Sénéchaux, ou leurs Lieutenants, à peine du quadruple.</reg></seg> <seg xml:id="reglementgeneral00fran_s133"><orig>Et ſeront faictes<lb/>defenſes à toutes perſonnes, receller<lb/>ou cacher les meubles, cedules, obli¬<lb/>gations, tiltres &amp; enſeignemens ap¬<lb/>partenans auſdits heretiques &amp; en¬<lb/>nemis:</orig><reg resp="#relecture-claude">Et seront faites défenses à toutes personnes, receler ou cacher les meubles, cédules, obligations, titres et enseignements appartenant auxdits hérétiques et ennemis:</reg></seg> <seg xml:id="reglementgeneral00fran_s134"><orig>Et à ceux qui viendront de¬<lb/>clarer aucuns meubles deniers &amp;<fw type="quiremarks"><lb/>biens</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$24/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="25"/><lb/>biens, tiltres appartenans à ceux de<lb/>la qualité ſuſdicte, leur ſera baillé vn<lb/>dixieſme.</orig><reg>Et à ceux qui viendront déclarer aucuns meubles deniers et biens, titres appartenant à ceux de la qualité susdite, leur sera baillé un dixième.</reg></seg> <seg xml:id="reglementgeneral00fran_s135"><orig>Et à ceſte fin ſeront pu¬<lb/>bliees par les paroiſſes monitions, à<lb/>fin de reuelation.</orig><reg resp="#relecture-claude">Et à cette fin seront publiées par les paroisses monitions, afin de révélation.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s136">
+            <orig><lb/>XIX.</orig>
+            <reg>XIX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s137"><orig><lb/>POVR executer l'ordonnance<lb/>faicte à la poſtulation des Eſtats aſ¬<lb/>ſemblez l'an mil cinq cens ſoixante<lb/>&amp; dixſept en la ville de Blois, &amp; ſup¬<lb/>primer les offices ſupernumeraires<lb/>qui ſont à la grand foulle &amp; oppreſ¬<lb/>ſion du peuple: aduenant vacation<lb/>par mort d'aucuns Eſtats de Iudica¬<lb/>ture nouuellement creez,</orig><reg resp="#relecture-claude">POUR exécuter l'ordonnance faite à la postulation des États assemblés l'an mil cinq cent soixante-et-dix-sept en la ville de Blois, et supprimer les offices supernuméraires qui sont à la grand foule et oppression du peuple: advenant vacation par mort d'aucuns États de Judicature nouvellement créés,</reg></seg> <seg xml:id="reglementgeneral00fran_s138"><orig>ou qui e¬<lb/>ſtoient ſubiets à ſuppreſſion par la¬<lb/>dicte ordonnance, n'y ſera aucune¬<lb/>ment pourueu:</orig><reg>ou qui étaient sujets à suppression par ladite ordonnance, n'y sera aucunement pourvu:</reg></seg> <seg xml:id="reglementgeneral00fran_s139"><orig>Et où il en viendra à<lb/>vaquer aucuns non ſubiets à ladicte<lb/>ſuppreſſion, eſquels il ſoit requis &amp;<lb/>neceſſaire de pouruoir, ſera tant és<lb/>Cours de Parlemẽt &amp; Cours ſouue¬<lb/>raines, que Iuſtices inferieures, pro¬<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$25/canvas"/><milestone unit="page" n="26"/><lb/>cedé à l'eſlection &amp; nomination ſe¬<lb/>lon la forme portee par les Ordon¬<lb/>nances.</orig><reg>Et où il en viendra à vaquer aucuns non sujets à ladite suppression, esquels il soit requis et nécessaire de pourvoir, sera tant ès Cours de Parlement et Cours souveraines, que Justices inférieures, procédé à l'élection et nomination selon la forme portée par les Ordonnances.</reg></seg></p>
+        <fw type="runningTitle"><lb/>REGLEMENT</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s140">
+            <orig><lb/>XX.</orig>
+            <reg>XX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="reglementgeneral00fran_s141">
+            <orig><lb/>ET à fin que leſdites nominatiõs<lb/>ſoient faictes legitimement &amp; en<lb/>toute ſyncerité &amp; ſans corruptelle:<lb/>ſeront faictes expreſſes inhibitions<lb/>&amp; deffẽces d'vſer d'aucunes brigues,</orig>
+            <reg resp="#relecture-claude">ET afin que lesdites nominations soient faites légitimement et en toute sincérité et sans corruptelle: seront faites expresses inhibitions et défenses d'user d'aucunes brigues,</reg>
+          </seg>
+          <seg xml:id="reglementgeneral00fran_s142">
+            <orig><lb/>menees &amp; pratiques, ny bailler, ou<lb/>permettre, ou faire bailler aucũs dõs<lb/>&amp; preſens pour paruenir auſdits<lb/>Eſtats, à peine d'en eſtre declarez<lb/>indignes &amp; incapables.</orig>
+            <reg>menées et pratiques, ni bailler, ou permettre, ou faire bailler aucuns dons et présents pour parvenir auxdits États, à peine d'en être déclarés indignes et incapables.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s143">
+            <orig><lb/>XXI.</orig>
+            <reg>XXI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s144"><orig><lb/>QVANT aux Eſtats de Finance,<lb/>&amp; tous autres Eſtats reputez venaux<lb/>vacquation aduenant par mort, de¬<lb/>meureront ſupprimez iuſques à ce<lb/>qu'ils ſoiẽt reduits au nombre por¬<lb/>té par ladite Ordonnance.</orig><reg resp="#relecture-claude">QUANT aux États de Finance, et tous autres États réputés vénaux vacation advenant par mort, demeureront supprimés jusques à ce qu'ils soient réduits au nombre porté par ladite Ordonnance.</reg></seg> <seg xml:id="reglementgeneral00fran_s145"><orig>Et où il<lb/>en viendra à vacquer aucuns nõ ſub¬<lb/>iects à ladite ſuppreſſion, ſeront mis<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$26/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="27"/><lb/>en taxe audit Conſeil, &amp; les quittã¬<lb/>ces deliurees incontinent s'ils ne sõt<lb/>taxez qu'à ſoixante eſcus &amp; au deſ¬<lb/>ſouz,</orig><reg resp="#relecture-claude">Et où il en viendra à vaquer aucuns non sujets à ladite suppression, seront mis en taxe audit Conseil, et les quittances délivrées incontinent s'ils ne sont taxés qu'à soixante écus et au dessous,</reg></seg> <seg xml:id="reglementgeneral00fran_s146"><orig>ſinon apres la quinzaine, à per¬<lb/>ſonnes capables, auſquelles ſeront<lb/>expediees lettres de prouiſiõ en til¬<lb/>tre d'office.</orig><reg>sinon après la quinzaine, à personnes capables, auxquelles seront expédiées lettres de provision en titre d'office.</reg></seg> <seg xml:id="reglementgeneral00fran_s147"><orig>Et pour le regard des<lb/>Eſtats des abſens, qui n'auront faict<lb/>ledit ſerment dans le temps cy deſ¬<lb/>ſus declaré, y ſera pourueu par com¬<lb/>miſſion ſeulement, &amp; non en tiltre<lb/>d'Office:</orig><reg>Et pour le regard des États des absents, qui n'auront fait ledit serment dans le temps ci-dessus déclaré, y sera pourvu par commission seulement, et non en titre d'Office:</reg></seg> <seg xml:id="reglementgeneral00fran_s148"><orig>Comme auſſi la finance<lb/>qui en ſera baillee, ne ſera que par<lb/>preſt, &amp; pour le ſecours des affaires<lb/>publiques, dont ils ſeront rembour¬<lb/>ſez auparauant qu'eſtre depoſſedez.</orig><reg>Comme aussi la finance qui en sera baillée, ne sera que par prêt, et pour le secours des affaires publiques, dont ils seront remboursés auparavant qu'être dépossédés.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s149">
+            <orig><lb/>XXII.</orig>
+            <reg>XXII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s150"><orig><lb/>TOVS Officiers qui ſeront de<lb/>ladite Vnion, pourront reſigner<lb/>leurs Eſtats à perſonnes capables, sãs<lb/>qu'ils ſoient tenuz doreſnauant pa¬<lb/>yer aucune choſe pour le marc d'or,</orig><reg>TOUS Officiers qui seront de ladite Union, pourront résigner leurs États à personnes capables, sans qu'ils soient tenus dorénavant payer aucune chose pour le marc d'or,</reg></seg><seg xml:id="reglementgeneral00fran_s151"><orig><lb/>ny pour autre cauſe que ce ſoit, ſi¬<fw type="quiremarks"><lb/>D ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$27/canvas"/><milestone unit="page" n="28"/><lb/>non deſdits Eſtats de Finance &amp; ve¬<lb/>naux, pour la reſignation deſquels<lb/>ſera payé le quart denier, tant ſeule¬<lb/>ment,</orig><reg resp="#relecture-claude">ni pour autre cause que ce soit, sinon desdits États de Finance et vénaux, pour la résignation desquels sera payé le quart denier, tant seulement,</reg></seg> <seg xml:id="reglementgeneral00fran_s152"><orig>ſelon la taxe qui en ſera faicte<lb/>audit Conſeil.</orig><reg>selon la taxe qui en sera faite audit Conseil.</reg></seg></p>
+        <fw type="runningTitle"><lb/>REGLEMENT</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s153">
+            <orig><lb/>XXIII.</orig>
+            <reg>XXIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s154"><orig><lb/>LES reſignations à condition de<lb/>ſuruiuance dont a eſté payé finance<lb/>qui eſt entree és coffres de l'eſpar¬<lb/>gne ſans fraude, ſuyuans les Edicts<lb/>veriffiez és Cours: enſemble les au¬<lb/>tres ſuruiuãces eſquelles les reſigna¬<lb/>taires ont eſté receuz:</orig><reg resp="#relecture-claude">LES résignations à condition de survivance dont a été payé finance qui est entrée ès coffres de l'épargne sans fraude, suivant les Édits vérifiés ès Cours: ensemble les autres survivances esquelles les résignataires ont été reçus:</reg></seg> <seg xml:id="reglementgeneral00fran_s155"><orig>Et pareillemẽt<lb/>celles cy deuant accordees aux Offi¬<lb/>ciers des Cours de Parlement, aurõt<lb/>lieu; pourueu qu'ils ayent fait le ſer¬<lb/>ment d'Vnion, &amp; quant aux autres<lb/>ſuruiuãces demourerõt reuoquees.</orig><reg resp="#relecture-claude">Et pareillement celles ci-devant accordées aux Officiers des Cours de Parlement, auront lieu; pourvu qu'ils aient fait le serment d'Union, et quant aux autres survivances demeureront révoquées.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s156">
+            <orig><lb/>XXIIII.</orig>
+            <reg>XXIIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s157"><orig><lb/>LE grand Conſeil ſera reſtably,<lb/>&amp; aura ſa ſeance ordinaire en ceſte<lb/>ville de Paris, &amp; la cognoiſſance de<lb/>toutes cauſes qui luy ſont attribuees<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$28/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="29"/><lb/>par les Edicts &amp; Ordonnances, à la<lb/>charge de faire &amp; iurer l'Vnion par<lb/>les Officiers d'iceluy.</orig><reg resp="#relecture-claude">LE grand Conseil sera rétabli, et aura sa séance ordinaire en cette ville de Paris, et la connaissance de toutes causes qui lui sont attribuées par les Édits et Ordonnances, à la charge de faire et jurer l'Union par les Officiers d'icelui.</reg></seg> <seg xml:id="reglementgeneral00fran_s158"><orig>Et ſeront tous<lb/>les Iugemens &amp; Arreſts, dõnez ſouz<lb/>le nom dudit Conſeil en autre lieu<lb/>qu'en ceſte ville de Paris, declarez<lb/>dés à preſent nuls, &amp; de nul effect &amp;<lb/>valeur:</orig><reg>Et seront tous les Jugements et Arrêts, donnés sous le nom dudit Conseil en autre lieu qu'en cette ville de Paris, déclarés dès à présent nuls, et de nul effet et valeur:</reg></seg> <seg xml:id="reglementgeneral00fran_s159"><orig>Et fait deffences à tous Huiſ¬<lb/>ſiers &amp; Sergens les executer, &amp; à<lb/>toutes perſonnes y obeyr, &amp; ce at¬<lb/>tendant qu'il en ſoit autrement or¬<lb/>donné par les Eſtats.</orig><reg>Et fait défenses à tous Huissiers et Sergents les exécuter, et à toutes personnes y obéir, et ce attendant qu'il en soit autrement ordonné par les États.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s160">
+            <orig><lb/>XXV.</orig>
+            <reg>XXV.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s161"><orig><lb/>LES requeſtes qui ſeront preſen¬<lb/>tees pour euoquer les procez &amp; dif¬<lb/>ferens d'entre les particuliers, fon¬<lb/>dees ſur les recuſations, &amp; autres<lb/>moyẽs permis par les Ordonnãces,</orig><reg>LES requêtes qui seront présentées pour évoquer les procès et différends d'entre les particuliers, fondées sur les récusations, et autres moyens permis par les Ordonnances,</reg></seg><seg xml:id="reglementgeneral00fran_s162"><orig><lb/>ſeront renuoyees pardeuers les M^es<lb/>des Requeſtes ordinaires de l'hoſtel<lb/>en leur auditoire du Palais à Paris,<lb/>pour en donner aduis ſuiuant ladi¬<lb/>te ordonnance de Blois:</orig><reg resp="#relecture-claude">seront renvoyées par-devers les Maîtres des Requêtes ordinaires de l'hôtel en leur auditoire du Palais à Paris, pour en donner avis suivant ladite ordonnance de Blois:</reg></seg> <seg xml:id="reglementgeneral00fran_s163"><orig>Sur leſquels<fw type="quiremarks"><lb/>D iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$29/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="30"/><lb/>aduis, ſeront expediees lettres patẽ¬<lb/>tes, ſeellees du grãd ſeau du Conſeil<lb/>general de l'Vnion.</orig><reg>Sur lesquels avis, seront expédiées lettres patentes, scellées du grand sceau du Conseil général de l'Union.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s164">
+            <orig><lb/>XXVI.</orig>
+            <reg>XXVI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s165"><orig><lb/>TOVTES lettres de prouiſions<lb/>d'Offices, &amp; autres lettres de Chan¬<lb/>cellerie concernans la Iuſtice, &amp; fait<lb/>des Finances, qui auoient cy deuant<lb/>accouſtumé eſtre expediees au grãd<lb/>Seau,</orig><reg resp="#relecture-claude">TOUTES lettres de provisions d'Offices, et autres lettres de Chancellerie concernant la Justice, et fait des Finances, qui avaient ci-devant accoutumé être expédiées au grand Sceau,</reg></seg> <seg xml:id="reglementgeneral00fran_s166"><orig>par Meſſieurs les Chancelier<lb/>&amp; garde des Seaux de France, ſeront<lb/>cy apres expediees audit Conſeil ge¬<lb/>neral de l'Vnion, ſouz le Seau eſta¬<lb/>bly audit Cõſeil.</orig><reg resp="#relecture-claude">par Messieurs les Chancelier et garde des Sceaux de France, seront ci-après expédiées audit Conseil général de l'Union, sous le Sceau établi audit Conseil.</reg></seg> <seg xml:id="reglementgeneral00fran_s167"><orig>Et deffences à tou¬<lb/>tes perſonnes d'obtenir à l'aduenir<lb/>aucunes lettres ny prouiſions d'Of¬<lb/>fices ailleurs qu'audit Seau, &amp; à tous<lb/>Iuges y auoir aucun eſgard &amp; y ren¬<lb/>dre obeiſſance.</orig><reg resp="#relecture-claude">Et défenses à toutes personnes d'obtenir à l'avenir aucunes lettres ni provisions d'Offices ailleurs qu'audit Sceau, et à tous Juges y avoir aucun égard et y rendre obéissance.</reg></seg> <seg xml:id="reglementgeneral00fran_s168"><orig>Et ſi aucuns ont eſté<lb/>pourueuz ou receuz depuis le vingt-<lb/>quatrieſme Decembre dernier, ſans<lb/>lettres, ou en vertu de lettres expe¬<lb/>diees ſouz autre Seau, ſeront tenuz<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$30/canvas"/><fw type="runningTitle"><lb/>GENERAL.</fw><milestone unit="page" n="31"/><lb/>prendre nouuelles lettres de proui¬<lb/>ſion audit Seau, ſans pour le regard<lb/>des Eſtats venaux payer aucune<lb/>finance.</orig><reg resp="#relecture-claude">Et si aucuns ont été pourvus ou reçus depuis le vingt-quatrième Décembre dernier, sans lettres, ou en vertu de lettres expédiées sous autre Sceau, seront tenus prendre nouvelles lettres de provision audit Sceau, sans pour le regard des États vénaux payer aucune finance.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s169">
+            <orig><lb/>XXVII.</orig>
+            <reg>XXVII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s170"><orig><lb/>POVR le regard des benefices cõ¬<lb/>ſiſtoriaux, qui ont vacqué depuis le¬<lb/>dit vingtquatrieſme Decembre der¬<lb/>nier, &amp; viẽdront à vacquer cy apres:</orig><reg>POUR le regard des bénéfices consistoriaux, qui ont vaqué depuis ledit vingt-quatrième Décembre dernier, et viendront à vaquer ci-après:</reg></seg><seg xml:id="reglementgeneral00fran_s171"><orig><lb/>Sera ſuppliee ſa Saincteté d'aduiſer à<lb/>la forme de la nomination deſdits<lb/>benefices, pour ſuyuãt icelles y eſtre<lb/>pourueu, attendant l'aſſemblee des<lb/>Eſtats.</orig><reg>Sera suppliée sa Sainteté d'aviser à la forme de la nomination desdits bénéfices, pour suivant icelles y être pourvu, attendant l'assemblée des États.</reg></seg> <seg xml:id="reglementgeneral00fran_s172"><orig>Et ce pendant ſeront eſtabliz<lb/>bõs &amp; ſuffiſans Oeconomes par or¬<lb/>donnance dudit Cõſeil, pour la per¬<lb/>ception des fruits deſdits benefices,<lb/>leſquels ſeront tenus acquitter les<lb/>charges ordinaires &amp; accouſtumees,</orig><reg resp="#relecture-claude">Et cependant seront établis bons et suffisants Économes par ordonnance dudit Conseil, pour la perception des fruits desdits bénéfices, lesquels seront tenus acquitter les charges ordinaires et accoutumées,</reg></seg><seg xml:id="reglementgeneral00fran_s173"><orig><lb/>rendre compte du reuenu, &amp; met¬<lb/>tre le reliqua és mains de ceux qui<lb/>ſeront deputez par ledit conſeil.</orig><reg>rendre compte du revenu, et mettre le reliqua ès mains de ceux qui seront députés par ledit conseil.</reg></seg> <seg xml:id="reglementgeneral00fran_s174"><orig>Et<lb/>ſi pendant que leſdits benefices ſe¬<pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$31/canvas"/><fw type="runningTitle"><lb/>REGLEMENT</fw><milestone unit="page" n="32"/><lb/>ront tenus par Oeconomat, ils vac¬<lb/>quent aucuns benefices ſimples ou<lb/>reguliers, eſtans à la collation, pre¬<lb/>ſentatiõ ou autre inſtitutiõ d'iceux:</orig><reg resp="#relecture-claude">Et si pendant que lesdits bénéfices seront tenus par Économat, ils vaquent aucuns bénéfices simples ou réguliers, étant à la collation, présentation ou autre institution d'iceux:</reg></seg><seg xml:id="reglementgeneral00fran_s175"><orig><lb/>Seront conferez à perſonnnes capa¬<lb/>bles &amp; dignes, ſelon la forme anciẽ¬<lb/>ne &amp; accouſtumee, pendant laquel¬<lb/>le vacation, ſera la diſcipline Eccle¬<lb/>ſiaſtique &amp; reguliere, commiſe aux<lb/>Doyens, Chapitres &amp; Prieurs Clau¬<lb/>ſtraux.</orig><reg resp="#relecture-claude">Seront conférés à personnes capables et dignes, selon la forme ancienne et accoutumée, pendant laquelle vacation, sera la discipline Ecclésiastique et régulière, commise aux Doyens, Chapitres et Prieurs Claustraux.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="reglementgeneral00fran_s176">
+            <orig><lb/>XXVIII.</orig>
+            <reg>XXVIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="reglementgeneral00fran_s177"><orig><lb/>QVANT aux prebẽdes &amp; Chap¬<lb/>pelles qui ont vaqué depuis ledit<lb/>vingt-quatrieſme Decembre der¬<lb/>nier, &amp; vacqueront cy apres, eſtans<lb/>en la plaine collation ou preſenta¬<lb/>tion Royale:</orig><reg resp="#relecture-claude">QUANT aux prébendes et Chapelles qui ont vaqué depuis ledit vingt-quatrième Décembre dernier, et vaqueront ci-après, étant en la pleine collation ou présentation Royale:</reg></seg> <seg xml:id="reglementgeneral00fran_s178"><orig>Benefices vacquans en<lb/>regalle &amp; autres: eſquels pendant le<lb/>litige &amp; contention entre les patrõs<lb/>laiz, y a droict de preſentation Ro¬<lb/>yale, y ſera pourueu de perſonne ca¬<lb/>pable par Monſeigneur le Duc de<fw type="quiremarks"><lb/>Mayenne</fw></orig><reg resp="#relecture-claude">Bénéfices vacants en régale et autres: esquels pendant le litige et contention entre les patrons lais, y a droit de présentation Royale, y sera pourvu de personne capable par Monseigneur le Duc de</reg></seg></p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$32/canvas"/>
+        <note type="handwritten"><lb/>Mayenne et ledict conſeil, reſerue<lb/>neantmoins a ceux qui auront eſté<lb/>pourueuz deſpuis et auant leſtabli<lb/>ſſement dudict Conſeil, de ſe pouruoir<lb/>En Jcelluy pour la Confirmaõn de<lb/>leurs prouiſions, en apportant a<lb/>datteſtaõn du ſerment d'vnion<lb/>xxix.<lb/>Le moyen qui a eſté aduiſé eſtre requis<lb/>neceſſaire pour pouruoir &amp; Remedier<lb/>promptem̃t a la deſcharge des tailles<lb/>ſubſides et Jmpoſitions miſes ſur<lb/>pauure peuple dont Jl a eſte<lb/>extremem̃t foulé et oppreſſe pendant<lb/>ſes dernieres annees eſt de raſſembler<lb/>au pluſtoſt les deputes de<lb/>eſtatz de toutes les prouinces<lb/>Royaulme affinque reprins p<lb/>les Erem̃t de ce q^lz auoient ꝑ<lb/>preſque conclud en la ville de blois<lb/>auparaduant le vingtroiſieſme</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$33/canvas"/>
+        <note type="handwritten"><lb/>dernier Jlz puiſſent faire reſſentir au<lb/>peuple vne deſcharge et moderation d<lb/>tailles et ſubſides extraordinaires<lb/>non neceſſaires et le faire Jouir<lb/>dung plus grand heur &amp; repos q^lz n<lb/>faict ꝑ le paſſe. Et po^r ceſt effect<lb/>et po^r pouruoir auſſy a tous les aũe<lb/>tres Jmportans affaires de ce Royaulme<lb/>ont eſte leſd^s eſtatz conuocques a<lb/>quinz^me Juill^et ꝓchain. Attendant laquelle<lb/>aſſemblee ſera le pariſis des eſpices<lb/>des apñt aboly et oſte enſemble<lb/>les offices des deux Recepueurs<lb/>Jcelles entien et alternatif et le<lb/>droict a eux attribue et pareillem^t<lb/>les eſtatz et offices de recepueurs des<lb/>conſignaõns du tout eſteinctz et ſupprim<lb/>ſauf a ceux q̃ tiennent leſdictz offices<lb/>ſe pouruoir po^r leur rembourſem^t<lb/>pardeuers le Conſeil po^r apres q^lz<lb/>auront veriffie la finance par eux<lb/>payee po^r leſd^s offices &amp; Rend</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$34/canvas"/>
+        <note type="handwritten"><lb/>des proffictz et eſmolum^t ꝑ eux<lb/>en lexercice deſd^s charges en eſtre<lb/>ce q̃ de raiſon. Et oũe ſera faic<lb/>diminuõn dung quart de ce q̃ ſe<lb/>les tailles et Crues ordonnees<lb/>leuees en la preſente annee compris<lb/>en ce la remiſe ꝯtenue es lettres<lb/>de deſcharge enuoyees aux<lb/>q̃ aura lieu ſuiuant les ꝯmiſſions<lb/>q̃ en ont eſte cy deuant expediees<lb/>les princes Catholicques vni<lb/>les trois eſtatz de ce royaulme<lb/>Et po^r le ſurplus les trois<lb/>quartz deſd^s tailles Enſemb^le<lb/>les aull^t ſubſides et Jmpoſitions<lb/>ſera enjoinct a tous les ꝯtribuables<lb/>les payer et attribuer ſans aucun<lb/>refus ou delay po^r ſatiſfaire<lb/>ſouſtenem̃t des charges pu<lb/>xxx.<lb/>Seront faictes deffẽ^s a tous ſe</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$35/canvas"/>
+        <note type="handwritten"><lb/>de q^lque q^alite q^lz ſoient retarder la leuee<lb/>deſd^s tailles et Jmpoſitions, ny les<lb/>prendre et faire leuer ou empeſcher<lb/>q̃ les deniers ne ſoient apportez et<lb/>es mains des Recepueurs gñaulx<lb/>&amp; ꝑticulliers eſtabliz es villes<lb/>lvnion ne pareillem̃t prendre les<lb/>droictz de gabelle et Jmpoſition du<lb/>ſel deſtinez po^r les paye<lb/>des rentes ꝯſtituees a la ville de<lb/>Paris ny le priz du marchan<lb/>ſans leq^l la ꝯtinuaõn du fourniſ<lb/>ne ſe peult f^re le tout ꝯforme<lb/>aux lettres patentes expediees<lb/>ceſt effect<lb/>xxxj<lb/>Les Aubeines eſpaues amendes<lb/>et ꝯfiſcations droictz ſeigneuriau<lb/>lotz &amp; ventes eſtans du domaine<lb/>de la Couronne ſeront exacte<lb/>recherches po^r eſtre les deniers</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0037.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$36/canvas"/>
+        <note type="handwritten"><lb/>affaires de lvnion Et neſt<lb/>faicte aulcune gratifficaõn<lb/>auecq cougnoiſſañ de cauſe<lb/>po^r reſcompence des ſeruices<lb/>faictz au publicq<lb/>xxxij<lb/>Et generallem̃t tous les ed<lb/>ordonnañ cy deuant faictz<lb/>bien de ceſt eſtat ſeront ga<lb/>et obſerues Et deffẽ^s a t<lb/>ꝑſonnes de les violer &amp; en<lb/>Et ſera enjoinct a tous J<lb/>Et officiers y tenir la m<lb/>Et ſacquiter ſoigneuſem̃t de<lb/>charges a lhonneur de di<lb/>repos du publicq<lb/>Faict &amp; arreſte auſ^d ꝯſeil le<lb/>dapuril lan mil v^c iiij^xx<lb/>Signe<lb/>Senault<lb/>Leuz publies et Regiſtrez oy et ſe con</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$37/canvas"/>
+        <note type="handwritten"><lb/>et aultres ſieges de ce reſſort po<lb/>y eſtre publies et executes / Et<lb/>enjoinct aux Subſtitutz dud^t proc<lb/>gñal y tenir la main Et en certiffier<lb/>la court A Paris en parlement<lb/>le 20 Jour dapuril Lan 1589<lb/>Signe Dutillet<lb/>Leuz ſemblablement publies et regiſtr<lb/>en la chambre des comptes Oy et<lb/>conſentant le procur^r gñal le<lb/>28 auril 1589 Signe Danes<lb/>Leuz ſemblablement publies et regi<lb/>en la court des aydes oy et conſentant<lb/>le procur^r gñal le 29 auril 1589<lb/>Signe Poncet<lb/>Leuz et publies a ſon de trompe<lb/>et Cry public par les carreffours<lb/>la ville et faulx bourgs de Paris<lb/>couſtumes a faire</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0039.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$38/canvas"/>
+        <note type="handwritten"><lb/>par moy Thomas lauuergnat C<lb/>Jure ordinaire en lad^e ville Pr<lb/>Vicomte de Paris accompagne<lb/>noyret trompette Jure eſd^s<lb/>et de deux aultres trompettes<lb/>Samedy 29^e Jour dauril 1589<lb/>Signe Lauuergnat</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0040.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0041.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0042.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0043.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$42/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/reglementgeneral00fran%2Freglementgeneral00fran_jp2.zip%2Freglementgeneral00fran_jp2%2Freglementgeneral00fran_0044.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/reglementgeneral00fran$43/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
