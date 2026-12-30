@@ -19,6 +19,10 @@
           <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
           <name>Claude (Anthropic)</name>
         </respStmt>
+        <respStmt xml:id="relecture-norm">
+          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
+          <name>e-schato</name>
+        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="28">28 images</measure>
@@ -26,7 +30,7 @@
       <publicationStmt>
         <publisher>e-schato</publisher>
         <idno type="e-schato">ustc-9375</idno>
-        <date when="2026-12-29">2026-12-29</date>
+        <date when="2026-12-30">2026-12-30</date>
         <availability status="free">
           <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
         </availability>
@@ -162,12 +166,12 @@
           <label>Claude (Anthropic)</label>
           <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
-        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
           <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
           <ptr target="https://github.com/gabays/LADAS2TEI"/>
         </application>
-        <application ident="FreEMnorm" version="202503" when="2026-12-29">
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
           <label>Modèles FreEMnorm (M2M100 et Marian)</label>
           <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
         </application>
@@ -186,9 +190,10 @@
       </langUsage>
     </profileDesc>
     <revisionDesc>
-      <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-29">Publication dans le corpus e-schato sous l'identifiant ustc-9375</change>
       <change when="2026-12-29">Republication dans le corpus e-schato sous l'identifiant ustc-9375</change>
+      <change when="2026-12-30">Republication dans le corpus e-schato sous l'identifiant ustc-9375</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -203,28 +208,28 @@
               <reg cert="high">DITS MAGNIFIQUES ET GAILLARDS,</reg>
             </seg>
             <seg xml:id="bsb10178181_p1-28_s2">
-              <orig><lb/>Pris &amp; tirez de la ſaincte Eſcriture, &amp; re¬<lb/>touchant les cauſes de la mort</orig>
-              <reg resp="#relecture-claude">Pris et tirés de la sainte Écriture, et touchant les causes de la mort</reg>
+              <orig><lb/>touchant les cauſes de la mort</orig>
+              <reg cert="high">touchant les causes de la mort</reg>
             </seg>
             <seg xml:id="bsb10178181_p1-28_s3">
               <orig><lb/>de l'Admiral de Colli¬<lb/>gny, &amp; ſes com¬<lb/>plices:</orig>
               <reg resp="#relecture-claude">de l'Amiral de Coligny, et ses complices:</reg>
             </seg>
             <seg xml:id="bsb10178181_p1-28_s4">
-              <orig><lb/>ſpectiuement &amp; fort à propos adaptez au</orig>
-              <reg resp="#relecture-claude">respectivement et fort à propos adaptés au</reg>
+              <orig><lb/>Pris &amp; tirez de la ſaincte Eſcriture, &amp; re¬<lb/>ſpectiuement &amp; fort à propos adaptez au</orig>
+              <reg resp="#relecture-norm">Pris et tirés de la sainte Écriture, et respectivement et fort à propos adaptés au</reg>
             </seg>
             <seg xml:id="bsb10178181_p1-28_s5">
               <orig><lb/>Roy, à la Royne mere, à la Royne de Fran¬<lb/>ce, &amp; autres ſeigneurs François, &amp; poten¬<lb/>tats estrangers.</orig>
               <reg resp="#relecture-claude">Roi, à la Reine mère, à la Reine de France, et autres seigneurs Français, et potentats étrangers.</reg>
             </seg>
             <seg xml:id="bsb10178181_p1-28_s6">
-              <orig><lb/>Par Benoiſt Rigaud.</orig>
-              <reg resp="#relecture-claude">Par Benoît Rigaud.</reg>
-            </seg>
-            <seg xml:id="bsb10178181_p1-28_s7">
               <orig><lb/>A LYON,</orig>
               <reg cert="high">À LYON,</reg>
+            </seg>
+            <seg xml:id="bsb10178181_p1-28_s7">
+              <orig><lb/>Par Benoiſt Rigaud.</orig>
+              <reg resp="#relecture-claude">Par Benoît Rigaud.</reg>
             </seg>
             <seg xml:id="bsb10178181_p1-28_s8">
               <orig><lb/>1572.</orig>
@@ -246,6 +251,8 @@
             <orig><lb/>DITS MAGNIFIQVES<lb/>&amp; gaillards, touchant les cauſes de la<lb/>mort de l'Admiral de Colligny, &amp; ſes<lb/>complices, pris &amp; tirez de la ſaincte<lb/>Eſcriture, &amp; reſpectiuement &amp; fort<lb/>à propos adaptez au Roy, à la Roy¬<lb/>ne mere, à la Royne de France, &amp;<lb/>autres ſeigneurs François, &amp; poten¬<lb/>tats estrangers.</orig>
             <reg resp="#relecture-claude">DITS MAGNIFIQUES et gaillards, touchant les causes de la mort de l'Amiral de Coligny, et ses complices, pris et tirés de la sainte Écriture, et respectivement et fort à propos adaptés au Roi, à la Reine mère, à la Reine de France, et autres seigneurs Français, et potentats étrangers.</reg>
           </seg>
+        </head>
+        <head>
           <seg xml:id="bsb10178181_p1-28_s11">
             <orig><lb/>Les Huguenots,</orig>
             <reg cert="high">Les Huguenots,</reg>
