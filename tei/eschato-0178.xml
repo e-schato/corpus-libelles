@@ -25,6 +25,10 @@
           <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
           <name>Claude (Anthropic)</name>
         </respStmt>
+        <respStmt xml:id="relecture-norm">
+          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
+          <name>e-schato</name>
+        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="68">68 images</measure>
@@ -203,6 +207,11 @@
           <label>Modèles FreEMnorm (M2M100 et Marian)</label>
           <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
         </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-30">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
       </appInfo>
     </encodingDesc>
     <profileDesc>
@@ -214,6 +223,7 @@
     <revisionDesc>
       <change when="2026-12-29">Génération automatique du TEI depuis les ALTO</change>
       <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0178</change>
+      <change when="2026-12-30">Republication dans le corpus e-schato sous l'identifiant eschato-0178</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -470,7 +480,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s46">
               <orig><lb/>Thetys s'en eſiouit, &amp; le maſt couronné</orig>
-              <reg resp="#relecture-claude">Thétys s'en éjouit, et le mât couronné</reg>
+              <reg resp="#relecture-claude">Thétis s'en éjouit, et le mât couronné</reg>
             </seg>
           </l>
           <l>
@@ -4240,7 +4250,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s639">
               <orig><lb/>Pour mourir de ſa main: Vn Lycurge autresfois</orig>
-              <reg>Pour mourir de sa main: Un Lycurge autrefois</reg>
+              <reg resp="#relecture-norm">Pour mourir de sa main: Un Lycurgue autrefois</reg>
             </seg>
           </l>
           <l>
@@ -8354,7 +8364,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1281">
               <orig><lb/>Dans le ſein de Thetys naiſſent tous les matins.</orig>
-              <reg resp="#relecture-claude">Dans le sein de Thétys naissent tous les matins.</reg>
+              <reg resp="#relecture-claude">Dans le sein de Thétis naissent tous les matins.</reg>
             </seg>
           </l>
         </lg>
