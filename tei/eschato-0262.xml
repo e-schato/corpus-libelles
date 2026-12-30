@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnances du roy, pour le reiglement et police des gens de guerre de sa majeste</title>
+        <author>
+          <orgName ref="https://isni.org/isni/0000000122075669">France</orgName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="24">24 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0262</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName ref="https://isni.org/isni/0000000122075669">France</orgName>
+          </author>
+          <title>Ordonnances du roy, pour le reiglement et police des gens de guerre de sa majeste</title>
+          <publisher>chez Iamet Mettayer imprimeur ordinaire du roy</publisher>
+          <date when="1591">1591</date>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Roma</settlement>
+            <repository>Biblioteca nazionale centrale di Roma</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <respStmt>
+                  <resp>Images</resp>
+                  <orgName>Google Books</orgName>
+                </respStmt>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">bub_gb_D8fZp6QCZagC</idno>
+                <idno type="ARK">ark:/13960/t81k4651w</idno>
+                <ref target="https://archive.org/details/bub_gb_D8fZp6QCZagC">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="high">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k9747135b">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl cert="high">
+            <ref target="https://catalogue.bnf.fr/ark:/12148/cb33813846m">Bibliothèque nationale de France, Catalogue général</ref>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Dateline">
+            <catDesc>lieu et date : <gi>dateline</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-13">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-13">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-13">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0262</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0000.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$0/canvas"/>
+        <note type="handwritten"><lb/>300</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s1">
+              <orig><lb/>ORDONNANCES</orig>
+              <reg cert="high">ORDONNANCES</reg>
+            </seg>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s2">
+              <orig><lb/>DV ROY, POVR LE REI¬<lb/>GLEMENT ET POLI¬<lb/>ce des gens de guerre de ſa</orig>
+              <reg resp="#relecture-claude">DU ROI, POUR LE RÈGLEMENT ET POLIce des gens de guerre de sa</reg>
+            </seg>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s3">
+              <orig><lb/>A</orig>
+              <reg cert="low">À</reg>
+            </seg>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s4">
+              <orig><lb/>Majeſte.</orig>
+              <reg resp="#relecture-claude">Majesté.</reg>
+            </seg>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s5">
+              <orig><lb/>TOVRS,</orig>
+              <reg resp="#relecture-claude">TOURS,</reg>
+            </seg>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s6">
+              <orig><lb/>Chez Iamet Mettayer Impri¬<lb/>meur ordinaire du Roy.</orig>
+              <reg resp="#relecture-claude">Chez Jamet Mettayer Imprimeur ordinaire du Roi.</reg>
+            </seg>
+            <seg xml:id="bub_gb_D8fZp6QCZagC_s7">
+              <orig><lb/>M. D. XCI.</orig>
+              <reg cert="low">M. D. XCI.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="stamp">
+          <stamp><lb/>BIBLIOTECA NAZ.<lb/>ROMA<lb/>VITTORIO EMANUELE</stamp>
+        </note>
+        <note type="handwritten"><lb/>15</note>
+        <note type="handwritten"><lb/>9</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0001.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0002.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$2/canvas"/>
+        <milestone unit="page" n="3"/>
+        <note type="handwritten"><lb/>301</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bub_gb_D8fZp6QCZagC_s8">
+            <orig><lb/>ORDONNANCES DV<lb/>Roy, pour le reiglement &amp; police<lb/>des gens de guerre de ſa Maieſté</orig>
+            <reg cert="low">ORDONNANCES DU Roi, pour le règlement et police des gens de guerre de sa Majesté</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s9"><orig><lb/><hi rend="drop-capital">H</hi>ENRY PAR LA GRA¬<lb/>CE DE DIEV ROY<lb/>DE FRANCE ET<lb/>DE NAVARRE.</orig><reg resp="#relecture-claude">HENRI PAR LA GRÂCE DE DIEU ROI DE FRANCE ET DE NAVARRE.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s10"><orig>A<lb/>noz amez &amp; feaulx les Gouuer¬<lb/>neurs de nos Prouinces, nos Lieu¬<lb/>tenans generaux en icelles, Capi¬<lb/>taines &amp; Gouuerneurs particu¬<lb/>liers de noz Villes &amp; Chaſteaux,<lb/>Cõducteurs de noz gens de guer¬<lb/>re, &amp; à noz Baillifs &amp; Seneſchaux,<lb/>&amp; autres noz Iuſticiers, Officiers,<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0003.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$3/canvas"/><milestone unit="page" n="4"/><lb/>&amp; ſubiets, Salut.</orig><reg resp="#relecture-claude">À nos amés et féaux les Gouverneurs de nos Provinces, nos Lieutenants généraux en icelles, Capitaines et Gouverneurs particuliers de nos Villes et Châteaux, Conducteurs de nos gens de guerre, et à nos Baillis et Sénéchaux, et autres nos Justiciers, Officiers, et sujets, Salut.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s11"><orig>Sur les plaintes &amp;<lb/>doleãces que iournellemẽt nous<lb/>receuons de diuers endroits de ce<lb/>Royaume, des excez &amp; violences<lb/>qui ſont faites à nos pauures ſub¬<lb/>iets du plat pays par nos gens de<lb/>guerre &amp; leurs mauuais deporte¬<lb/>mens,</orig><reg cert="high">Sur les plaintes et doléances que journellement nous recevons de divers endroits de ce Royaume, des excès et violences qui sont faites à nos pauvres sujets du plat pays par nos gens de guerre et leurs mauvais déportements,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s12"><orig>&amp; pour le deſir ſingulier<lb/>que nous auons de lés en pouuoir<lb/>preſeruer &amp; garantir, NOVS auõs,<lb/>auec l'aduis des Princes, Officiers<lb/>de la Couronne, &amp; autres grands<lb/>perſonnages de noſtre Conſeil<lb/>qui ſont pres de nous,</orig><reg resp="#relecture-claude">et pour le désir singulier que nous avons de les en pouvoir préserver et garantir, NOUS avons, avec l'avis des Princes, Officiers de la Couronne, et autres grands personnages de notre Conseil qui sont près de nous,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s13"><orig>fait &amp; reſo¬<lb/>lu les Ordonnances cy attachees<lb/>ſoubs le contreſeel de noſtre Chã¬<lb/>cellerie, que noſtre intention eſt<lb/>de faire ſoigneuſement obſeruer<lb/>&amp; entretenir.</orig><reg resp="#relecture-claude">fait et résolu les Ordonnances ci-attachées sous le contre-sceau de notre Chancellerie, que notre intention est de faire soigneusement observer et entretenir.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s14"><orig>Et parce que l'exe¬<lb/>cution en deppend entierement<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0004.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$4/canvas"/><milestone unit="page" n="5"/><note type="handwritten"><lb/>302</note><lb/>de vous, NOVS voulons, vous<lb/>mandons, &amp; à chacun de vous en<lb/>ce qui luy peut toucher, expreſſe¬<lb/>ment enioignons,</orig><reg resp="#relecture-claude">Et parce que l'exécution en dépend entièrement de vous, NOUS voulons, vous mandons, et à chacun de vous en ce qui lui peut toucher, expressément enjoignons,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s15"><orig>que leſdites<lb/>Ordonnances vous ayez à ſi exa¬<lb/>ctemẽt executer, que noſdits ſub¬<lb/>iets en reçoiuent le ſoulagement<lb/>que nous leur en deſirõs, &amp; nous<lb/>le contentement &amp; deſcharge de<lb/>noſtre conſcience,</orig><reg cert="high">que lesdites Ordonnances vous ayez à si exactement exécuter, que nosdits sujets en reçoivent le soulagement que nous leur en désirons, et nous le contentement et décharge de notre conscience,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s16"><orig>de les auoir<lb/>deliurez de telles oppreſſions qui<lb/>leur ſont iniuſtement faites, &amp; que<lb/>le ſoin &amp; affection que vous y ap¬<lb/>porterez de voſtre part, vous puiſ¬<lb/>ſe auſſi iuſtifier de n'eſtre aucune¬<lb/>ment coulpables de tels crimes,</orig><reg cert="low">de les avoir délivrés de telles oppressions qui leur sont injustement faites, et que le soin et affection que vous y apporterez de votre part, vous puisse aussi justifier de n'être aucunement coupables de tels crimes,</reg></seg><seg xml:id="bub_gb_D8fZp6QCZagC_s17"><orig><lb/>qui pour la tolerance ſe ſont ren¬<lb/>dus ſi communs, &amp; qu'eſtans<lb/>neãtmoins ſi deſagreables à Dieu,<lb/>qu'il faut croire que c'eſt ce qui<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0005.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$5/canvas"/><milestone unit="page" n="6"/><lb/>attire le plus ſon ire ſur ceſt Eſtat,</orig><reg cert="low">qui pour la tolérance se sont rendus si communs, et qu'étant néanmoins si désagréables à Dieu, qu'il faut croire que c'est ce qui attire le plus son ire sur cet État,</reg></seg><seg xml:id="bub_gb_D8fZp6QCZagC_s18"><orig><lb/>&amp; qu'il ne l'en deſtournera ia¬<lb/>mais, que ceux qui ont les forces<lb/>&amp; gouuernemens ne prennent en<lb/>protection les pauures habitans<lb/>dudit plat pays, qui doiuent par<lb/>raiſon eſtre les plus innocens,</orig><reg cert="high">et qu'il ne l'en détournera jamais, que ceux qui ont les forces et gouvernements ne prennent en protection les pauvres habitants dudit plat pays, qui doivent par raison être les plus innocents,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s19"><orig>&amp;<lb/>auſquels l'on a le plus d'obligatiõ,<lb/>pour eſtre apres Dieu les pre¬<lb/>miers ouuriers &amp; miniſtres des<lb/>fruicts que la terre produit, pour<lb/>l'alimẽt &amp; nourriture des autres:<lb/>&amp; partant n'y faites faute,</orig><reg cert="high">et auxquels l'on a le plus d'obligation, pour être après Dieu les premiers ouvriers et ministres des fruits que la terre produit, pour l'aliment et nourriture des autres: et partant n'y faites faute,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s20"><orig>ſur pei¬<lb/>ne de tous en reſpondre en voz<lb/>propres &amp; priuez noms.</orig><reg resp="#relecture-claude">sur peine de tous en répondre en vos propres et privés noms.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s21"><orig>Enioi¬<lb/>gnons à noſdits Baillifs &amp; Seneſ¬<lb/>chaux de faire publier &amp; enregi¬<lb/>ſtrer leſdites Ordonnances aux<lb/>ſieges de noſdits Baillages &amp; Se¬<lb/>neſchauſſees, &amp; en outre icelles<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0006.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$6/canvas"/><milestone unit="page" n="7"/><note type="handwritten"><lb/>303</note><lb/>proclamer en toutes les parroiſ¬<lb/>ſes de l'eſtendue de leurs Iuriſdi¬<lb/>ctions.</orig><reg resp="#relecture-claude">Enjoignons à nosdits Baillis et Sénéchaux de faire publier et enregistrer lesdites Ordonnances aux sièges de nosdits Bailliages et Sénéchaussées, et en outre icelles proclamer en toutes les paroisses de l'étendue de leurs Juridictions.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s22"><orig>Voulans à ceſt effect qu'au<lb/>vidimus d'icelles, &amp; de ces pre¬<lb/>ſentes deuëment collationnees,<lb/>foy ſoit adiouſtee comme au pre¬<lb/>ſent original.</orig><reg resp="#relecture-claude">Voulant à cet effet qu'au vidimus d'icelles, et de ces présentes dûment collationnées, foi soit ajoutée comme au présent original.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s23"><orig>Car tel eſt noſtre<lb/>plaiſir.</orig><reg cert="high">Car tel est notre plaisir.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s24"><orig>Donné au Camp deuant<lb/>Chartres, le huictieſme iour de<lb/>Mars, l'an de grace mil cinq cens<lb/>quatre vingts vnze: &amp; de noſtre<lb/>regne le deuxieſme.</orig><reg resp="#relecture-claude">Donné au Camp devant Chartres, le huitième jour de Mars, l'an de grâce mil cinq cent quatre-vingt-onze: et de notre règne le deuxième.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s25"><orig>Signé, HEN¬<lb/>RY.</orig><reg cert="high">Signé, HENRI.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s26"><orig>Et au deſſoubs, Par le Roy,<lb/>POTIER Et ſeellé de cire iaune<lb/>du grand ſeel de ſa Maieſté ſur<lb/>ſimple queuë.<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0007.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$7/canvas"/><milestone unit="page" n="8"/></orig><reg resp="#relecture-claude">Et au-dessous, Par le Roi, POTIER Et scellé de cire jaune du grand sceau de sa Majesté sur simple queue.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s27"><orig><lb/><hi rend="drop-capital">L</hi>E Roy, voulant pouruoir<lb/>aux plaintes qui luy ſont<lb/>ordinairement faites des<lb/>oppreſſions infinies que reçoiuẽt<lb/>ſes pauures ſubiets du plat pays,<lb/>outre les charges qu'ils portent<lb/>des leuees des Tailles,</orig><reg resp="#relecture-claude">LE Roi, voulant pourvoir aux plaintes qui lui sont ordinairement faites des oppressions infinies que reçoivent ses pauvres sujets du plat pays, outre les charges qu'ils portent des levées des Tailles,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s28"><orig>&amp; autres<lb/>impoſitions qui ſe font par les<lb/>commiſſions de ſa Maieſté, au<lb/>moyen des entrepriſes que les gẽs<lb/>de guerre font de leur authorité,<lb/>de leur faire contribuer deniers,</orig><reg cert="high">et autres impositions qui se font par les commissions de sa Majesté, au moyen des entreprises que les gens de guerre font de leur autorité, de leur faire contribuer deniers,</reg></seg><seg xml:id="bub_gb_D8fZp6QCZagC_s29"><orig><lb/>viures, &amp; munitions, encores que<lb/>la pluſpart d'eux n'ayent charge<lb/>ny commiſſion de ſa Maieſté de<lb/>faire aucune leuee de gẽs de guer¬<lb/>re, de ſorte que demeurans leſdits<lb/>pauures ſubiets ainſi expoſez à la<lb/>diſcretion de qui les veut vexer &amp;<lb/>opprimer,</orig><reg cert="low">vivres, et munitions, encore que la plupart d'eux n'aient charge ni commission de sa Majesté de faire aucune levée de gens de guerre, de sorte que demeurant lesdits pauvres sujets ainsi exposés à la discrétion de qui les veut vexer et opprimer,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s30"><orig>ils ſeront contraints<fw type="quiremarks"><lb/>abandon¬</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0008.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$8/canvas"/><milestone unit="page" n="9"/><note type="handwritten"><lb/>304</note><lb/>abandonner leurs maiſons, &amp; par<lb/>meſme moyẽ la culture de la ter¬<lb/>re, dont aduiendroit vne famine<lb/>vniuerſelle, &amp; la malediction de<lb/>Dieu ſur tout ceſt Eſtat,</orig><reg resp="#relecture-claude">ils seront contraints abandonner leurs maisons, et par même moyen la culture de la terre, dont adviendrait une famine universelle, et la malédiction de Dieu sur tout cet État,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s31"><orig>ſi telle<lb/>iniuſtice eſtoit plus longuement<lb/>toleree.</orig><reg cert="low">si telle injustice était plus longuement tolérée.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s32"><orig>Enioint, commande, &amp;<lb/>ordonne aux Gouuerneurs de ſes<lb/>Prouinces, &amp; ſes Lieutenãs gene¬<lb/>raux en icelles, de faire obſeruer<lb/>exactement le contenu aux arti¬<lb/>cles ſubſequents,</orig><reg resp="#relecture-claude">Enjoint, commande, et ordonne aux Gouverneurs de ses Provinces, et ses Lieutenants généraux en icelles, de faire observer exactement le contenu aux articles subséquents,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s33"><orig>proteſtant ſadi¬<lb/>te Maieſté qu'elle s'en prendra à<lb/>eux ſi elle reçoit plainte qu'ils n'y<lb/>ayẽt fait tout leur deuoir, ne pou¬<lb/>uant rien executer &amp; entrepren¬<lb/>dre qui ſoit plus à la deſcharge de<lb/>leur conſcience,</orig><reg cert="low">protestant sadite Majesté qu'elle s'en prendra à eux si elle reçoit plainte qu'ils n'y aient fait tout leur devoir, ne pouvant rien exécuter et entreprendre qui soit plus à la décharge de leur conscience,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s34"><orig>de leur hõneur,<lb/>&amp; de ce qu'ils doiuent à ſadicte<lb/>Maieſté &amp; au public.<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0009.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$9/canvas"/><milestone unit="page" n="10"/></orig><reg resp="#relecture-claude">de leur honneur, et de ce qu'ils doivent à sadite Majesté et au public.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s35"><orig><lb/>Suyuant les defenſes preceden¬<lb/>tes, que nul n'ait à faire ou aſſem¬<lb/>bler compagnie ou trouppe de<lb/>gens de cheual ou de pied ſans<lb/>commiſſion de ſa Maieſté,</orig><reg cert="high">Suivant les défenses précédentes, que nul n'ait à faire ou assembler compagnie ou troupe de gens de cheval ou de pied sans commission de sa Majesté,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s36"><orig>eſt en¬<lb/>ioinct auſdits Gouuerneurs &amp;<lb/>Lieutenans generaux deſdictes<lb/>Prouinces de courre ſus, &amp; tailler<lb/>en pieces tous ceux qui en vſerõt<lb/>autrement: &amp; pouuant apprehẽ¬<lb/>der les Chefs &amp; ceux qui condui¬<lb/>ſent leſdites trouppes,</orig><reg cert="low">est enjoint auxdits Gouverneurs et Lieutenants généraux desdites Provinces de courre sus, et tailler en pièces tous ceux qui en useront autrement: et pouvant appréhender les Chefs et ceux qui conduisent lesdites troupes,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s37"><orig>les faire pẽ¬<lb/>dre &amp; eſtrangler, ſans autre forme<lb/>ou figure de procez.</orig><reg cert="high">les faire pendre et étrangler, sans autre forme ou figure de procès.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s38"><orig><lb/>Si aucuns deſdits gẽs de guer¬<lb/>re s'emparent d'aucun lieu, ſoit<lb/>Ville, bourg, village, Egliſe, Cha¬<lb/>ſteau, ou maiſon priuee, pour y<lb/>tenir force ou garniſon,</orig><reg resp="#relecture-claude">Si aucuns desdits gens de guerre s'emparent d'aucun lieu, soit Ville, bourg, village, Église, Château, ou maison privée, pour y tenir force ou garnison,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s39"><orig>ſi ce n'eſt<lb/>par commiſſion de ſa Maieſté,<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0010.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$10/canvas"/><milestone unit="page" n="11"/><note type="handwritten"><lb/>305</note><lb/>dudit Gouuerneur de la Prouin¬<lb/>ce, ou du Lieutenant general en<lb/>ſon abſence, enioint pareillemẽt<lb/>auſdits Gouuerneurs &amp; Lieute¬<lb/>nans generaux de les aller prom¬<lb/>ptement aſſieger &amp; forcer,</orig><reg cert="low">si ce n'est par commission de sa Majesté, dudit Gouverneur de la Province, ou du Lieutenant général en son absence, enjoint pareillement auxdits Gouverneurs et Lieutenants généraux de les aller promptement assiéger et forcer,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s40"><orig>&amp; ce<lb/>qui ſera pris en vie, le faire pendre<lb/>&amp; eſtrangler ſans autre forme de<lb/>procez.</orig><reg cert="high">et ce qui sera pris en vie, le faire pendre et étrangler sans autre forme de procès.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s41"><orig><lb/>Qu'il ſoit publié par toutes les<lb/>parroiſſes, que ſadite Maieſté n'ẽ¬<lb/>tend que ſeſdits ſubiets puiſſent<lb/>eſtre contraints à fournir aucu¬<lb/>nes contributions de deniers,</orig><reg resp="#relecture-claude">Qu'il soit publié par toutes les paroisses, que sadite Majesté n'entend que sesdits sujets puissent être contraints à fournir aucunes contributions de deniers,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s42"><orig>vi¬<lb/>ures, foins, pailles, &amp; autres mu¬<lb/>nitiõs, s'il n'y a expreſſe commiſ¬<lb/>ſion de ſadite Maieſté par ſes let¬<lb/>tres patentes ſignees de luy &amp; de<lb/>l'vn de ſes Secretaires d'Eſtat,</orig><reg cert="high">vivres, foins, pailles, et autres munitions, s'il n'y a expresse commission de sadite Majesté par ses lettres patentes signées de lui et de l'un de ses Secrétaires d'État,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s43"><orig>ad¬<lb/>dreſſees aux Treſoriers generaux<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0011.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$11/canvas"/><milestone unit="page" n="12"/><lb/>de France, &amp; aux Eſleuz, pour en<lb/>faire le departemẽt.</orig><reg resp="#relecture-claude">adressées aux Trésoriers généraux de France, et aux Élus, pour en faire le département.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s44"><orig>Et s'ils eſtoiẽt<lb/>forcez &amp; contraints d'en fournir<lb/>par les particulieres garniſons,<lb/>leur ordonne ſadite Maieſté d'en<lb/>faire plainte au Lieutenant gene¬<lb/>ral en la Prouince,</orig><reg resp="#relecture-claude">Et s'ils étaient forcés et contraints d'en fournir par les particulières garnisons, leur ordonne sadite Majesté d'en faire plainte au Lieutenant général en la Province,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s45"><orig>auquel elle en¬<lb/>ioinct de ſe tranſporter inconti¬<lb/>nent au lieu où ſera ladite garni¬<lb/>ſon qui fera leuer ladite contribu¬<lb/>tion, ou y enuoyer force ſuffiſante<lb/>pour ſe ſaiſir du Chef qui en aura<lb/>ſigné l'ordonnance,</orig><reg cert="low">auquel elle enjoint de se transporter incontinent au lieu où sera ladite garnison qui fera lever ladite contribution, ou y envoyer force suffisante pour se saisir du Chef qui en aura signé l'ordonnance,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s46"><orig>auquel elle<lb/>veut que ſon procez luy ſoit faict<lb/>&amp; parfait, ſuyuant les Ordonnan¬<lb/>ces ſur ce faites.</orig><reg cert="high">auquel elle veut que son procès lui soit fait et parfait, suivant les Ordonnances sur ce faites.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s47"><orig>Enioinct ſur les<lb/>meſmes peines, à ceux des villa¬<lb/>ges qui auront eſté contraints au<lb/>fourniſſement deſdites contribu¬<lb/>tions, de ne faillir d'en faire leur<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0012.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$12/canvas"/><milestone unit="page" n="13"/><note type="handwritten"><lb/>306</note><lb/>plainte auſdits Gouuerneurs &amp;<lb/>Lieutenans generaux,</orig><reg resp="#relecture-claude">Enjoint sur les mêmes peines, à ceux des villages qui auront été contraints au fournissement desdites contributions, de ne faillir d'en faire leur plainte auxdits Gouverneurs et Lieutenants généraux,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s48"><orig>par reque¬<lb/>ſte qui leur ſoit par eux apportee,<lb/>à fin que ſadite Maieſté ſache à<lb/>qui elle ſe deura prendre s'il n'y<lb/>aura eſté pourueu.</orig><reg resp="#relecture-claude">par requête qui leur soit par eux apportée, afin que sadite Majesté sache à qui elle se devra prendre s'il n'y aura été pourvu.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s49"><orig><lb/>Si aucun deſdits gens de guer¬<lb/>re, contre les Ordonnances pre¬<lb/>cedentes, ſoubs pretexte d'aller<lb/>faire payer les Tailles qui leur<lb/>ont eſté ordonnees pour leur ſol¬<lb/>de &amp; entretenement,</orig><reg resp="#relecture-claude">Si aucun desdits gens de guerre, contre les Ordonnances précédentes, sous prétexte d'aller faire payer les Tailles qui leur ont été ordonnées pour leur solde et entretènement,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s50"><orig>exigent des<lb/>ſubiets de ſadite Maieſté aucune<lb/>autre choſe que ce qui ſera<lb/>contenu aux quittances deſdi¬<lb/>tes Tailles, dont ils ſeront por¬<lb/>teurs, ſi ce n'eſt ce qui ſera pour<lb/>leur viure pour le temps qu'ils ſe¬<lb/>iourneront aux villages où ils au¬<lb/>ront eſté enuoyez à l'effect du re¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0013.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$13/canvas"/><milestone unit="page" n="14"/><lb/>couurement deſdites Tailles,</orig><reg cert="low">exigent des sujets de sadite Majesté aucune autre chose que ce qui sera contenu aux quittances desdites Tailles, dont ils seront porteurs, si ce n'est ce qui sera pour leur vivre pour le temps qu'ils séjourneront aux villages où ils auront été envoyés à l'effet du recouvrement desdites Tailles,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s51"><orig>or¬<lb/>donne ſa Maieſté qu'il ſoit pendu<lb/>&amp; eſtranglé.</orig><reg cert="high">ordonne sa Majesté qu'il soit pendu et étranglé.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s52"><orig><lb/>Si pareillement il ſe trouue<lb/>que aucun d'eux ſoit de ceux des<lb/>compagnies qui ſe leuent ſans ses<lb/>commiſſions ſuſdites, ou de ceux<lb/>qui ſont des garniſons ordõnees<lb/>par ſa Maieſté,</orig><reg resp="#relecture-claude">Si pareillement il se trouve que aucun d'eux soit de ceux des compagnies qui se lèvent sans ses commissions susdites, ou de ceux qui sont des garnisons ordonnées par sa Majesté,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s53"><orig>qui ait pris auſdits<lb/>payſans aucun cheual, iument,<lb/>bœuf ou vache ſeruant au labou¬<lb/>rage, ordonne auſſi qu'il ſoit pen¬<lb/>du &amp; eſtranglé.</orig><reg resp="#relecture-claude">qui ait pris auxdits paysans aucun cheval, jument, bœuf ou vache servant au labourage, ordonne aussi qu'il soit pendu et étranglé.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s54"><orig><lb/>Declare auſſi ſa Maieſté, qu'el¬<lb/>le ne veut &amp; n'entend qu'aucuns<lb/>deſdits payſans puiſſent eſtre de¬<lb/>clarez priſonniers de guerre,<lb/>quoy qu'ils ayent payé les Tailles<lb/>&amp; contributions aux villes rebel¬<lb/>les,</orig><reg resp="#relecture-claude">Déclare aussi sa Majesté, qu'elle ne veut et n'entend qu'aucuns desdits paysans puissent être déclarés prisonniers de guerre, quoiqu'ils aient payé les Tailles et contributions aux villes rebelles,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s55"><orig>ſi ce n'eſt qu'ils fuſſent pris<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0014.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$14/canvas"/><milestone unit="page" n="15"/><note type="handwritten"><lb/>307</note><lb/>portans les armes contre le ſerui¬<lb/>ce de ſa Maieſté, qu'ils ſe trouuaſ¬<lb/>ſent dans les lieux detenuz par<lb/>leſdits rebelles,</orig><reg cert="high">si ce n'est qu'ils fussent pris portant les armes contre le service de sa Majesté, qu'ils se trouvassent dans les lieux détenus par lesdits rebelles,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s56"><orig>&amp; qui auront eſté<lb/>aſſiegez ou pris de force, ou por¬<lb/>tans lettres &amp; meſſages à ceux<lb/>deſdites Villes rebelles, ou bien y<lb/>allans porter viures, &amp; eſtans ren¬<lb/>contrez à deux lieuës deſdites vil¬<lb/>les,</orig><reg resp="#relecture-claude">et qui auront été assiégés ou pris de force, ou portant lettres et messages à ceux desdites Villes rebelles, ou bien y allant porter vivres, et étant rencontrés à deux lieues desdites villes,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s57"><orig>&amp; ſur le chemin d'icelles, &amp;<lb/>auec bonne &amp; ſuffiſante preuue.</orig><reg cert="high">et sur le chemin d'icelles, et avec bonne et suffisante preuve.</reg></seg><seg xml:id="bub_gb_D8fZp6QCZagC_s58"><orig><lb/>Defend ſadite Maieſté, à peine de<lb/>la vie, de les prendre &amp; retenir au¬<lb/>trement, les contraindre de payer<lb/>aucune rançon, ny les empeſcher<lb/>de porter aux marchez des Villes,<lb/>bourgs, &amp; villages leur beſtiail &amp;<lb/>autres denrees, pour les y vendre<lb/>ou y en acheter.</orig><reg resp="#relecture-claude">Défend sadite Majesté, à peine de la vie, de les prendre et retenir autrement, les contraindre de payer aucune rançon, ni les empêcher de porter aux marchés des Villes, bourgs, et villages leur bétail et autres denrées, pour les y vendre ou y en acheter.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s59"><orig>Comme pareille¬<lb/>ment eſt defendu, ſoubs les pei¬<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0015.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$15/canvas"/><milestone unit="page" n="16"/><lb/>nes que deſſus, de prendre priſon¬<lb/>niers les enfans au deſſoubs de<lb/>quinze ans, ny les filles &amp; fem¬<lb/>mes à quelque cauſe &amp; occaſion<lb/>que ce ſoit.</orig><reg resp="#relecture-claude">Comme pareillement est défendu, sous les peines que dessus, de prendre prisonniers les enfants au-dessous de quinze ans, ni les filles et femmes à quelque cause et occasion que ce soit.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s60"><orig><lb/>Defend auſſi, à peine de la vie,<lb/>de prendre priſonniers aucuns<lb/>Preſtres, Religieux, &amp; autres per¬<lb/>ſonnes Eccleſiaſtiques, &amp; les faire<lb/>payer rançon,</orig><reg cert="high">Défend aussi, à peine de la vie, de prendre prisonniers aucuns Prêtres, Religieux, et autres personnes Ecclésiastiques, et les faire payer rançon,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s61"><orig>s'ils ne ſont pris<lb/>portans les armes contre le ſerui¬<lb/>ce de ſa Maieſté &amp; l'ordre de leur<lb/>profeſſion, s'ils ne ſont trouuez<lb/>ſortans deſdictes Villes rebelles<lb/>ſans paſſe-port de ſa Maieſté,</orig><reg resp="#relecture-claude">s'ils ne sont pris portant les armes contre le service de sa Majesté et l'ordre de leur profession, s'ils ne sont trouvés sortant desdites Villes rebelles sans passeport de sa Majesté,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s62"><orig>ou<lb/>des Gouuerneurs &amp; Lieutenans<lb/>generaux, ou portans lettres &amp;<lb/>meſſages aux ennemis, comme<lb/>dit eſt.</orig><reg cert="low">ou des Gouverneurs et Lieutenants généraux, ou portant lettres et messages aux ennemis, comme dit est.</reg></seg></p>
+        <p>
+          <seg xml:id="bub_gb_D8fZp6QCZagC_s63">
+            <orig><lb/>Pareillement eſt defendu, ſur<fw type="quiremarks"><lb/>les</fw><pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0016.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$16/canvas"/><note type="handwritten"><lb/>308</note><milestone unit="page" n="17"/><lb/>les meſmes peines de la vie, de ne<lb/>piller les Egliſes, Monaſteres, &amp;<lb/>autres lieux dediez au ſeruice di¬<lb/>uin, en iceux loger cheuaux &amp; au¬<lb/>tre beſtiail, ny commettre aucun<lb/>acte contre la reuerence qui y eſt<lb/>deuë.</orig>
+            <reg resp="#relecture-claude">Pareillement est défendu, sur les mêmes peines de la vie, de ne piller les Églises, Monastères, et autres lieux dédiés au service divin, en iceux loger chevaux et autre bétail, ni commettre aucun acte contre la révérence qui y est due.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_D8fZp6QCZagC_s64">
+            <orig><lb/>Que les iugemens des rançons<lb/>de ceux qui auront eſté arreſtez<lb/>priſonniers ne pourront eſtre<lb/>faits que par ſa Maieſté, les Ma¬<lb/>reſchaux de Frãce, Gouuerneurs<lb/>&amp; Lieutenans generaux des Pro¬<lb/>uinces, les Mareſchaux de Camp<lb/>de ſes Armees, eſtans defendus &amp;<lb/>interdits à tous autres.</orig>
+            <reg resp="#relecture-claude">Que les jugements des rançons de ceux qui auront été arrêtés prisonniers ne pourront être faits que par sa Majesté, les Maréchaux de France, Gouverneurs et Lieutenants généraux des Provinces, les Maréchaux de Camp de ses Armées, étant défendus et interdits à tous autres.</reg>
+          </seg>
+        </p>
+        <p>
+          <seg xml:id="bub_gb_D8fZp6QCZagC_s65">
+            <orig><lb/>Eſt auſſi prohibé ſur les meſ¬<lb/>mes peines à toutes perſonnes,<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0017.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$17/canvas"/><milestone unit="page" n="18"/><lb/>Egliſes pour s'en ſeruir à faire la<lb/>guerre, leſdits lieux deuant eſtre<lb/>reſeruez pour faire prieres &amp; orai¬<lb/>ſons, &amp; exceptez de toute violen¬<lb/>ce &amp; exercice de guerre.</orig>
+            <reg resp="#relecture-claude">Est aussi prohibé sur les mêmes peines à toutes personnes, Églises pour s'en servir à faire la guerre, lesdits lieux devant être réservés pour faire prières et oraisons, et exceptés de toute violence et exercice de guerre.</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s66"><orig><lb/>Defend auſſi ſadite Maieſté à<lb/>tous Gouuerneurs, Capitaines de<lb/>ſes Villes, places &amp; Chaſteaux, de<lb/>ne conuertir en deniers le trauail<lb/>que ceux des villages doiuent aux<lb/>fortifications deſdites places,</orig><reg resp="#relecture-claude">Défend aussi sadite Majesté à tous Gouverneurs, Capitaines de ses Villes, places et Châteaux, de ne convertir en deniers le travail que ceux des villages doivent aux fortifications desdites places,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s67"><orig>dõt<lb/>elle veut que le departement ſe<lb/>face par les Eſleuz ou les Iuges<lb/>des lieux, pour y venir trauailler<lb/>chacune parroiſſe vn iour le mois<lb/>pour le plus.</orig><reg resp="#relecture-claude">dont elle veut que le département se fasse par les Élus ou les Juges des lieux, pour y venir travailler chacune paroisse un jour le mois pour le plus.</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s68"><orig>Et neantmoins que<lb/>leſdits Gouuerneurs ne les y pour¬<lb/>ront contraindre ſans permiſſion<lb/>de ſadite Maieſté ou de ſes Gou¬<lb/>uerneurs, pour le temps qui ſera<pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0018.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$18/canvas"/><note type="handwritten"><lb/>309</note><milestone unit="page" n="19"/><lb/>porté par la commiſſion qui leur<lb/>en ſera baillee.</orig><reg cert="low">Et néanmoins que lesdits Gouverneurs ne les y pourront contraindre sans permission de sadite Majesté ou de ses Gouverneurs, pour le temps qui sera porté par la commission qui leur en sera baillée.</reg></seg></p>
+        <p><seg xml:id="bub_gb_D8fZp6QCZagC_s69"><orig><lb/>Et parce que ſadite Maieſté<lb/>entend ſe ſeruir des biens de ceux<lb/>de la ligue pour ſes affaires, n'en¬<lb/>tend que aucun les puiſſe pren¬<lb/>dre, s'il n'en a don de ſa Maieſté,</orig><reg cert="high">Et parce que sadite Majesté entend se servir des biens de ceux de la ligue pour ses affaires, n'entend que aucun les puisse prendre, s'il n'en a don de sa Majesté,</reg></seg><seg xml:id="bub_gb_D8fZp6QCZagC_s70"><orig><lb/>&amp; par les mains des Officiers de la<lb/>Iuſtice, ſuyuant les expeditions<lb/>qu'il aura dudit don, ſi ce n'eſt des<lb/>meubles de ceux qui ſe trouuerõt<lb/>dans les Villes &amp; lieux detenuz<lb/>par leſdits rebelles,</orig><reg cert="high">et par les mains des Officiers de la Justice, suivant les expéditions qu'il aura dudit don, si ce n'est des meubles de ceux qui se trouveront dans les Villes et lieux détenus par lesdits rebelles,</reg></seg> <seg xml:id="bub_gb_D8fZp6QCZagC_s71"><orig>quand ils ſe¬<lb/>ront de force repris ſur eux.</orig><reg cert="high">quand ils seront de force repris sur eux.</reg></seg></p>
+        <dateline>
+          <seg xml:id="bub_gb_D8fZp6QCZagC_s72">
+            <orig><lb/>Faict au Camp de Chartres, le<lb/>huictiéme iour de Mars, mil cinq<lb/>cens quatre vingts vnze.</orig>
+            <reg resp="#relecture-claude">Fait au Camp de Chartres, le huitième jour de Mars, mil cinq cent quatre-vingt-onze.</reg>
+          </seg>
+        </dateline>
+        <signed>
+          <seg xml:id="bub_gb_D8fZp6QCZagC_s73">
+            <orig><lb/>Signé, HENRY.</orig>
+            <reg cert="high">Signé, HENRI.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0019.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0020.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$20/canvas"/>
+        <note type="handwritten"><lb/>310</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0021.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$21/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0022.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$22/canvas"/>
+        <note type="handwritten"><lb/>311.</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/bub_gb_D8fZp6QCZagC%2Fbub_gb_D8fZp6QCZagC_jp2.zip%2Fbub_gb_D8fZp6QCZagC_jp2%2Fbub_gb_D8fZp6QCZagC_0023.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/bub_gb_D8fZp6QCZagC$23/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
