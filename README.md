@@ -1,11 +1,12 @@
-# e-Schato — corpus des libelles
+# e-Schato — corpus
 
-Éditions TEI des libelles du projet [e-Schato: Eschatologie dans les textes du XVIe siècle](https://e-schato.github.io).
+Éditions TEI des textes du projet [e-Schato: Eschatologie dans les textes du XVIe siècle](https://e-schato.github.io).
 
 - `tei/` : une TEI par texte, nommée d'après son identifiant : `ustc-<n°>` (notice de l'Universal Short Title
   Catalogue) ou `eschato-<n°>` pour un texte sans numéro USTC connu au moment de sa publication ; si l'on en trouve un ensuite,
   il est ajouté dans l'en-tête, et l'identifiant ne change pas.
-- `catalogue.csv` : liste des textes, produite à partir des en-têtes TEI.
+- `catalogue.csv` : liste des textes, produite à partir des en-têtes TEI : titre, année, lieu, langues de l'imprimé (`frm` français du XVIe siècle, `la` latin,
+  `grc` grec, `es` espagnol ; une langue n'est notée que si un passage entier l'emploie), numéro USTC, exemplaire.
 
 Le texte est découpé en segments `<seg>`, chacun sous deux formes : diplomatique (`<orig>`, avec fins de ligne et
 sauts de page) et normalisée (`<reg>`). Une normalisation tranchée par une personne porte `@resp="#relecture-norm"` ; sans cet
