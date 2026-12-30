@@ -1,0 +1,294 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettre presentee au roy estant en son conseil le 6 août 1588</title>
+        <author>
+          <persName>Nevers, Louis de Gonzague, duc de (1539-1595)</persName>
+        </author>
+        <author>
+          <persName>Henri III, roi de France (1551-1589)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="20">20 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-9296</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Nevers, Louis de Gonzague, duc de (1539-1595)</persName>
+          </author>
+          <author>
+            <persName>Henri III, roi de France (1551-1589)</persName>
+          </author>
+          <title>Lettre presentee au roy estant en son conseil le 6 août 1588</title>
+          <date when="1588">1588</date>
+          <extent>12 p. 17 cm.</extent>
+          <idno type="USTC">9296</idno>
+          <idno type="OCLC">64612948</idno>
+          <ref target="https://www.ustc.ac.uk/editions/9296">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1588n</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lettredemonseign00neve</idno>
+                <idno type="ARK">ark:/13960/t5w71vw4z</idno>
+                <ref target="https://archive.org/details/lettredemonseign00neve">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lettredemonseign00neve/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="reproductions">
+          <head>Autres reproductions en ligne</head>
+          <bibl cert="medium">
+            <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k79581s">Gallica (Bibliothèque nationale de France)</ref>
+          </bibl>
+        </listBibl>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Bibl. nat. Cat. de l'histoire de France, v. 1, p. 324, no. 507</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-08">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-08">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-09">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-9296</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$2/canvas"/>
+        <note type="handwritten"><lb/>9</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="lettredemonseign00neve_s1">
+              <orig><lb/>LETTRE</orig>
+              <reg cert="high">LETTRE</reg>
+            </seg>
+            <seg xml:id="lettredemonseign00neve_s2">
+              <orig><lb/>DE MONSEIGNEVR</orig>
+              <reg cert="high">DE MONSEIGNEUR</reg>
+            </seg>
+            <seg xml:id="lettredemonseign00neve_s3">
+              <orig><lb/>DE NEVERS PRESEN¬<lb/>tee au Roy, eſtant en ſon</orig>
+              <reg resp="#relecture-claude">DE NEVERS PRÉSENtée au Roi, étant en son</reg>
+            </seg>
+            <seg xml:id="lettredemonseign00neve_s4">
+              <orig><lb/>Conſeil le 6. Aouſt,</orig>
+              <reg cert="high">Conseil le 6. Août,</reg>
+            </seg>
+            <seg xml:id="lettredemonseign00neve_s5">
+              <orig><lb/>1588.</orig>
+              <reg cert="low">1588.</reg>
+            </seg>
+            <seg xml:id="lettredemonseign00neve_s6">
+              <orig><lb/>M. D. LXXXVIII.</orig>
+              <reg cert="low">M. D. LXXXVIII.</reg>
+            </seg>
+          </ab>
+        </div>
+        <div>
+          <note type="stamp">
+            <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+          </note>
+          <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$3/canvas"/>
+          <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1588n</note>
+          <p><seg xml:id="lettredemonseign00neve_s7"><orig><lb/><hi rend="drop-capital">C</hi>ATHOLIQVE lecteur m'ayant eſté com¬<lb/>muniquée la coppie d'vne lettre que MONSEI¬<lb/>GNEVR DE NEVERS, à adreßée au Roy &amp;<lb/>à eſté leüe publiquement en ſon Conſeil à Chartres:</orig><reg resp="#relecture-claude">CATHOLIQUE lecteur m'ayant été communiquée la copie d'une lettre que MONSEIGNEUR DE NEVERS, a adressée au Roi et a été lue publiquement en son Conseil à Chartres:</reg></seg> <seg xml:id="lettredemonseign00neve_s8"><orig>Il<lb/>m'a ſemblé que ce ſeroit bien faict de la preſenter en<lb/>public, non tant pour donner à cognoiſtre, l'intention<lb/>nette &amp; entiere, la bonté, ſyncerité,</orig><reg resp="#relecture-claude">Il m'a semblé que ce serait bien fait de la présenter en public, non tant pour donner à connaître, l'intention nette et entière, la bonté, sincérité,</reg></seg> <seg xml:id="lettredemonseign00neve_s9"><orig>&amp; zele de ce<lb/>bon Prince, à noſtre religion Catholique (qui eſt aſſez<lb/>cogneuë &amp; diuulguee par toute la Chreſtienté) Comme<lb/>pluſtoſt pour inciter vn chaſcun de nous tant grands que<lb/>petits,</orig><reg resp="#relecture-claude">et zèle de ce bon Prince, à notre religion Catholique (qui est assez connue et divulguée par toute la Chrétienté) Comme plutôt pour inciter un chacun de nous tant grands que petits,</reg></seg> <seg xml:id="lettredemonseign00neve_s10"><orig>d'apporter vne pareille affection, employant nos<lb/>biens &amp; noz vies volontairement comme il faict, pour<lb/>l'auancement d'icelle, repos de la France &amp; profict du<lb/>public.<pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$4/canvas"/><note type="handwritten"><lb/>51-327</note><milestone unit="page" n="2"/></orig><reg resp="#relecture-claude">d'apporter une pareille affection, employant nos biens et nos vies volontairement comme il fait, pour l'avancement d'icelle, repos de la France et profit du public.</reg></seg></p>
+        </div>
+      </div>
+      <div>
+        <head><seg xml:id="lettredemonseign00neve_s11"><orig><lb/>LETTRE DE MONSEI¬<lb/>GNEVR DE NEVERS PRE¬<lb/>ſentee au Roy, Eſtant en ſon<lb/>Conſeil le 6. Aouſt.</orig><reg resp="#relecture-claude">LETTRE DE MONSEIGNEUR DE NEVERS PRÉsentée au Roi, Étant en son Conseil le 6. Août.</reg></seg> <seg xml:id="lettredemonseign00neve_s12"><orig>1588.</orig><reg cert="low">1588.</reg></seg></head>
+        <p>
+          <seg xml:id="lettredemonseign00neve_s13">
+            <orig><lb/><hi rend="drop-capital">S</hi>IRE,</orig>
+            <reg cert="high">SIRE,</reg>
+          </seg>
+        </p>
+        <p><seg xml:id="lettredemonseign00neve_s14"><orig><lb/>Si ie me ſuis retenu iuſques a preſent à<lb/>parler librement, &amp; a m'entremettre pour<lb/>l'acheminement de l'armee de Poictou (de<lb/>laquelle il vous auroit pleu me commander<lb/>d'en prendre la charge) ie vous ſupplie treſ-<lb/>humblement,</orig><reg resp="#relecture-claude">Si je me suis retenu jusques à présent à parler librement, et à m'entremettre pour l'acheminement de l'armée de Poitou (de laquelle il vous aurait plu me commander d'en prendre la charge) je vous supplie très humblement,</reg></seg> <seg xml:id="lettredemonseign00neve_s15"><orig>de ne trouuer mauuais, &amp; de<lb/>croire que ie l'ay faict ſeulement pour n'y<lb/>veoir les choſes bien diſpoſees.</orig><reg cert="low">de ne trouver mauvais, et de croire que je l'ai fait seulement pour n'y voir les choses bien disposées.</reg></seg> <seg xml:id="lettredemonseign00neve_s16"><orig>Et pour ne<lb/>donner occaſion de penſer que ie fuſſe plu¬<lb/>ſtoſt pouſſé d'vne ambition de la comman¬<lb/>der que l'affection de vous obeyr.</orig><reg cert="high">Et pour ne donner occasion de penser que je fusse plutôt poussé d'une ambition de la commander que l'affection de vous obéir.</reg></seg> <seg xml:id="lettredemonseign00neve_s17"><orig>Mais ayãt<lb/>veu ces iours paſſez, &amp; ſpecialement ce ma¬<lb/>tin que par faute d'argent elle a eſté retenuë<lb/>a dreſſer ceſte armee comme il appartient:<lb/>&amp; de meſmes celle pour le d'Aulphiné ſe¬<lb/>lon quelle le deſire,</orig><reg resp="#relecture-claude">Mais ayant vu ces jours passés, et spécialement ce matin que par faute d'argent elle a été retenue à dresser cette armée comme il appartient: et de mêmes celle pour le Dauphiné selon qu'elle le désire,</reg></seg> <seg xml:id="lettredemonseign00neve_s18"><orig>&amp; là promis par les Arti¬<lb/>cles ſecrets, &amp; que par telle faute Dieu eſt<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$5/canvas"/><milestone unit="page" n="3"/><lb/>offencé, vos pauures ſubiects Catholiques<lb/>pillez &amp; ruinez, &amp; voſtre reputatiõ &amp; aucto¬<lb/>rité grandemẽt intereſſee &amp; diminuee d'ail¬<lb/>leurs,</orig><reg resp="#relecture-claude">et l'a promis par les Articles secrets, et que par telle faute Dieu est offensé, vos pauvres sujets Catholiques pillés et ruinés, et votre réputation et autorité grandement intéressée et diminuée d'ailleurs,</reg></seg> <seg xml:id="lettredemonseign00neve_s19"><orig>me voyant auſſi obligé par le ſerment<lb/>ſolennel que i'ay fait &amp; ſigné d'ẽployer tous<lb/>mes moyens, &amp; ma vie pour l'extirpatiõ de<lb/>l'hereſie.</orig><reg resp="#relecture-claude">me voyant aussi obligé par le serment solennel que j'ai fait et signé d'employer tous mes moyens, et ma vie pour l'extirpation de l'hérésie.</reg></seg> <seg xml:id="lettredemonseign00neve_s20"><orig>I'ay eſtimé ne deuoir plus retarder<lb/>de dire a voſtre Majeſté ce que me ſemble<lb/>propre pour l'accompliſſement d'vne ſi grã¬<lb/>de ſaincteté &amp; tres-neceſſaire entrepriſe a¬<lb/>uec aſſeurãce qu'il luy plaira (comme ie l'en<lb/>ſupplie tres-humblement) de me deſchar¬<lb/>ger de la conduite de ladicte armee de Poi¬<lb/>tou,</orig><reg cert="low">J'ai estimé ne devoir plus retarder de dire à votre Majesté ce que me semble propre pour l'accomplissement d'une si grande sainteté et très nécessaire entreprise avec assurance qu'il lui plaira (comme je l'en supplie très humblement) de me décharger de la conduite de ladite armée de Poitou,</reg></seg> <seg xml:id="lettredemonseign00neve_s21"><orig>&amp; la bailler a quelque autre qui ſera<lb/>tres-ayſe de l'accepter, &amp; qui aura plus de<lb/>ſanté que ie n'ay pour ſ'en acquiter comme<lb/>il appartient puis que pour mon regard vo¬<lb/>ſtre ſeruice n'en ſera retardé,</orig><reg cert="low">et la bailler à quelque autre qui sera très aise de l'accepter, et qui aura plus de santé que je n'ai pour s'en acquitter comme il appartient puisque pour mon regard votre service n'en sera retardé,</reg></seg> <seg xml:id="lettredemonseign00neve_s22"><orig>eſtant voſtre<lb/>Royaume garny de tant de Princes &amp; d'au¬<lb/>tres perſonnes dignes &amp; capables de telles<lb/>charges qu'elle aura le choix ſur pluſieurs,<lb/>pour la biẽ employer,</orig><reg cert="high">étant votre Royaume garni de tant de Princes et d'autres personnes dignes et capables de telles charges qu'elle aura le choix sur plusieurs, pour la bien employer,</reg></seg> <seg xml:id="lettredemonseign00neve_s23"><orig>dont ie me veux pro¬<lb/>mettre qu'il luy plaira m'accorder ceſte Re¬<lb/>queſte:</orig><reg cert="high">dont je me veux promettre qu'il lui plaira m'accorder cette Requête:</reg></seg> <seg xml:id="lettredemonseign00neve_s24"><orig>Ainſi qu'il luy pleuſt m'accorder cel¬<lb/>le que ie luy feis aux Eſtats tenuz à Blois l'an<lb/>mil cinq cens ſeptante ſept, de ne me vou¬<lb/>loir donner charge d'Armee en la guerre<pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$6/canvas"/><milestone unit="page" n="4"/><lb/>qui ſe preparoit contre les huguenots,</orig><reg resp="#relecture-claude">Ainsi qu'il lui plût m'accorder celle que je lui fis aux États tenus à Blois l'an mil cinq cent septante-sept, de ne me vouloir donner charge d'Armée en la guerre qui se préparait contre les huguenots,</reg></seg> <seg xml:id="lettredemonseign00neve_s25"><orig>afin<lb/>d'effacer la calomnie que l'on me dõna lors<lb/>que la ſolicitation &amp; conſtante pourſuite<lb/>que ie faiſois par ſon commandement, à<lb/>l'endroit d'aucuns des trois Eſtats pour les<lb/>faire ioindre (comme ils feirent) à requerir<lb/>auec les autres l'entretenement de la ſeule<lb/>Religion Catholiques,</orig><reg resp="#relecture-claude">afin d'effacer la calomnie que l'on me donna lorsque la sollicitation et constante poursuite que je faisais par son commandement, à l'endroit d'aucuns des trois États pour les faire joindre (comme ils firent) à requérir avec les autres l'entretènement de la seule Religion Catholique,</reg></seg> <seg xml:id="lettredemonseign00neve_s26"><orig>prouenoit du deſir<lb/>que i'auois de mettre voſtre Majeſté, à la<lb/>guerre en eſperance d'auoir la charge de<lb/>quelque armee dequoy i'eſtime qu'elle ſ'en<lb/>peut reſouuenir cõme auſſi qu'il luy pleuſt<lb/>trouuer bon de reprendre (à l'occaſion de<lb/>telle Requeſte) le pouuoir qu'elle m'enuoya<lb/>à Neuers apres la priſe que feiſt feu Mon¬<lb/>ſieur de la Charité eſtant de retour pres vo¬<lb/>ſtre Majeſté.</orig><reg resp="#relecture-claude">provenait du désir que j'avais de mettre votre Majesté, à la guerre en espérance d'avoir la charge de quelque armée de quoi j'estime qu'elle s'en peut ressouvenir comme aussi qu'il lui plût trouver bon de reprendre (à l'occasion de telle Requête) le pouvoir qu'elle m'envoya à Nevers après la prise que fit feu Monsieur de la Charité étant de retour près votre Majesté.</reg></seg> <seg xml:id="lettredemonseign00neve_s27"><orig>Ie ſupplie tres humblement<lb/>voſtre Majeſté de croire que telle Requeſte<lb/>ne prouient pour vouloir eſpargner ma vie<lb/>ny rechercher le repos ny de crainte que<lb/>i'aye de ne rien faire de bon audit pays de<lb/>Poictou, à cauſe que la ſaiſon de l'eſté eſt<lb/>tantoſt paſſee:</orig><reg resp="#relecture-claude">Je supplie très humblement votre Majesté de croire que telle Requête ne provient pour vouloir épargner ma vie ni rechercher le repos ni de crainte que j'aie de ne rien faire de bon audit pays de Poitou, à cause que la saison de l'été est tantôt passée:</reg></seg> <seg xml:id="lettredemonseign00neve_s28"><orig>N'y auſſi peu pour ne deſirer<lb/>l'entiere extirpation des heretiques &amp; enco¬<lb/>res moins pour ne vouloir employer tous<lb/>mes moyens en ceſte occaſion ſi ſaincte &amp;<lb/>iuſte.</orig><reg resp="#relecture-claude">Ni aussi peu pour ne désirer l'entière extirpation des hérétiques et encore moins pour ne vouloir employer tous mes moyens en cette occasion si sainte et juste.</reg></seg> <seg xml:id="lettredemonseign00neve_s29"><orig>Mais ſeulement pour deſtourner les<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$7/canvas"/><milestone unit="page" n="5"/><lb/>meſdiſans de blaſmer ma bonne intention<lb/>&amp; de conuertir le zele que i'ay à l'accroiſſe¬<lb/>ment de l'honneur de Dieu, &amp; l'affection a<lb/>voſtre ſeruice à mon ſeul particulier inte¬<lb/>reſt.</orig><reg resp="#relecture-claude">Mais seulement pour détourner les médisants de blâmer ma bonne intention et de convertir le zèle que j'ai à l'accroissement de l'honneur de Dieu, et l'affection à votre service à mon seul particulier intérêt.</reg></seg> <seg xml:id="lettredemonseign00neve_s30"><orig>En ceſte attente donc SIRE, Ie luy di¬<lb/>ray que voyant l'obligation en laquelle vo¬<lb/>ſtre Majeſté eſt miſe par les Articles ſuſdites<lb/>d'enuoyer deux fortes Armees,</orig><reg resp="#relecture-claude">En cette attente donc SIRE, Je lui dirai que voyant l'obligation en laquelle votre Majesté est mise par les Articles susdits d'envoyer deux fortes Armées,</reg></seg> <seg xml:id="lettredemonseign00neve_s31"><orig>l'vne en<lb/>d'Aulphiné &amp; l'autre en Poictou, &amp; com¬<lb/>me iuſques à preſent elle a trauaillé pour les<lb/>dreſſer &amp; faire marcher ou il appartenoit<lb/>(mais en vain) faute de moyẽs &amp; d'eſtre ſe¬<lb/>couruë par nous tous au meſpris de la pro¬<lb/>meſſe qu'auons iuree &amp; Signee d'employer<lb/>non ſeulement nos moyens: mais auſſi nos<lb/>vies ſoubs voſtre auctorité pour l'extirpa¬<lb/>tion de l'hereſie,</orig><reg resp="#relecture-claude">l'une en Dauphiné et l'autre en Poitou, et comme jusques à présent elle a travaillé pour les dresser et faire marcher où il appartenait (mais en vain) faute de moyens et d'être secourue par nous tous au mépris de la promesse qu'avons jurée et Signée d'employer non seulement nos moyens: mais aussi nos vies sous votre autorité pour l'extirpation de l'hérésie,</reg></seg> <seg xml:id="lettredemonseign00neve_s32"><orig>&amp; que par tel manquemẽt<lb/>il fut auant hier donné aduis à voſtre Maje¬<lb/>ſté, de retrancher les forces quelle auoit de¬<lb/>ſtinees pour le Poictou:</orig><reg resp="#relecture-claude">et que par tel manquement il fut avant-hier donné avis à votre Majesté, de retrancher les forces qu'elle avait destinées pour le Poitou:</reg></seg> <seg xml:id="lettredemonseign00neve_s33"><orig>Au lieu de les aug¬<lb/>menter comme il me ſemble deuoir eſtre<lb/>fait, pourtant pluſtoſt accabler les hereti¬<lb/>ques ſes rebelles ennemis de Dieu &amp; de vo¬<lb/>ſtre Courõne &amp; d'ailleurs que par telle fau¬<lb/>te l'equipage neceſſaire pour dreſſer ladicte<lb/>armee demeuré en arriere ſans aucun com¬<lb/>mancement,</orig><reg resp="#relecture-claude">Au lieu de les augmenter comme il me semble devoir être fait, pour tant plus tôt accabler les hérétiques ses rebelles ennemis de Dieu et de votre Couronne et d'ailleurs que par telle faute l'équipage nécessaire pour dresser ladite armée demeuré en arrière sans aucun commencement,</reg></seg> <seg xml:id="lettredemonseign00neve_s34"><orig>qui fait ce pendant couler ce<pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$8/canvas"/><milestone unit="page" n="6"/><lb/>peu de belle ſaiſon qui reſte de ceſte annee<lb/>&amp; donne liberté au Roy de Nauarre, &amp; aux<lb/>huguenots de faire progrez &amp; actes d'hoſti¬<lb/>lité contre voſtre auctorité,</orig><reg resp="#relecture-claude">qui fait cependant couler ce peu de belle saison qui reste de cette année et donne liberté au Roi de Navarre, et aux huguenots de faire progrès et actes d'hostilité contre votre autorité,</reg></seg> <seg xml:id="lettredemonseign00neve_s35"><orig>&amp; au domma¬<lb/>ge de vos bons ſubiects Catholiques pour<lb/>n'y auoir perſonne qui les deffende comme<lb/>ils ſ'y attendent par les promeſſes que voſtre<lb/>Majeſté a faictes,</orig><reg cert="high">et au dommage de vos bons sujets Catholiques pour n'y avoir personne qui les défende comme ils s'y attendent par les promesses que votre Majesté a faites,</reg></seg> <seg xml:id="lettredemonseign00neve_s36"><orig>par tant d'Edicts ſi ſolen¬<lb/>nellement publiez, &amp; particulierement, par<lb/>ce dernier qui ameneroit vn tres-grãd blaſ¬<lb/>me à voſtre Majeſté, n'en voyant reuſſir les<lb/>effects.</orig><reg resp="#relecture-claude">par tant d'Édits si solennellement publiés, et particulièrement, par ce dernier qui amènerait un très grand blâme à votre Majesté, n'en voyant réussir les effets.</reg></seg> <seg xml:id="lettredemonseign00neve_s37"><orig>Me pouuant le monde croire que tel<lb/>retardement prouenuë de faute d'argent,<lb/>mais bien de ſa propre volonté, &amp; du deſir<lb/>qu'elle auroit eu deſpargner les huguenots<lb/>pour paruenir en fin à vne paix generalle.</orig><reg resp="#relecture-claude">Me pouvant le monde croire que tel retardement provenue de faute d'argent, mais bien de sa propre volonté, et du désir qu'elle aurait eu d'épargner les huguenots pour parvenir enfin à une paix générale.</reg></seg><seg xml:id="lettredemonseign00neve_s38"><orig><lb/>A quoy ils ſeroient acheminez de le dire &amp;<lb/>le croire par l'argument qu'ils feroient de<lb/>n'eſtre vray-ſemblable qu'elle ſe feuſt obli¬<lb/>gee d'enuoyer leſdictes deux fortes armees<lb/>eſdicts deux Prouinces, ſi quant &amp; quant<lb/>elle n'euſt congneu d'auoir le moyen de ce<lb/>faire.</orig><reg resp="#relecture-claude">À quoi ils seraient acheminés de le dire et le croire par l'argument qu'ils feraient de n'être vraisemblable qu'elle se fût obligée d'envoyer lesdites deux fortes armées èsdites deux Provinces, si quant et quant elle n'eût connu d'avoir le moyen de ce faire.</reg></seg> <seg xml:id="lettredemonseign00neve_s39"><orig>Tellement que du bon zele que vo¬<lb/>ſtre Majeſté a teſmoigné a toute la Chieſtiẽ¬<lb/>té, non ſeulement en ceſte Reunion:</orig><reg resp="#relecture-claude">Tellement que du bon zèle que votre Majesté a témoigné à toute la Chrétienté, non seulement en cette Réunion:</reg></seg> <seg xml:id="lettredemonseign00neve_s40"><orig>Mais<lb/>durant l'hyuer dernier par deux ſignalez<lb/>actions d'auoir a l'extirpation de l'hereſie,<pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$9/canvas"/><milestone unit="page" n="7"/><lb/>elle en ſeroit grandement blaſmee non par<lb/>ſa coulpe, mais par faute d'eſtre ſecouruë<lb/>par tous les zellez Catholiques &amp; affectiõ¬<lb/>nez ſubiects de voſtre Majeſté, comme nous<lb/>y ſommes obligez.</orig><reg resp="#relecture-claude">Mais durant l'hiver dernier par deux signalées actions d'avoir à l'extirpation de l'hérésie, elle en serait grandement blâmée non par sa coulpe, mais par faute d'être secourue par tous les zélés Catholiques et affectionnés sujets de votre Majesté, comme nous y sommes obligés.</reg></seg> <seg xml:id="lettredemonseign00neve_s41"><orig>Ce que de ma part SIRE,<lb/>ne voulant permettre qu'aduienne par ma<lb/>faute: ains deſirant que voſtre Majeſté ayt<lb/>le moyen de reſtablir l'honneur de Dieu,</orig><reg resp="#relecture-claude">Ce que de ma part SIRE, ne voulant permettre qu'advienne par ma faute: ains désirant que votre Majesté ait le moyen de rétablir l'honneur de Dieu,</reg></seg> <seg xml:id="lettredemonseign00neve_s42"><orig>&amp;<lb/>l'obeyſſance qui vous eſt deuë par tout vo¬<lb/>ſtre Royaume, &amp; quant &amp; quant de donner<lb/>le ſoulagement &amp; repos neceſſaire à tous<lb/>vos bons ſubiects Catholiques.</orig><reg cert="low">et l'obéissance qui vous est due par tout votre Royaume, et quant et quant de donner le soulagement et repos nécessaire à tous vos bons sujets Catholiques.</reg></seg> <seg xml:id="lettredemonseign00neve_s43"><orig>Ie promets<lb/>&amp; m'oblige en vertu du ſerment que i'ay fait<lb/>&amp; Signé d'aſſiſter voſtre Majeſté trois ans<lb/>continuels auec cent Gentils-hommes à<lb/>cheual armez,</orig><reg cert="high">Je promets et m'oblige en vertu du serment que j'ai fait et Signé d'assister votre Majesté trois ans continuels avec cent Gentilshommes à cheval armés,</reg></seg> <seg xml:id="lettredemonseign00neve_s44"><orig>leſquels ie payeray de mes<lb/>propres moyens, &amp; en outre de m'ẽployer<lb/>priuement &amp; ſans aucun commandement<lb/>a ſeruir voſtredicte Majeſté, pres d'elle en<lb/>ſon Camp &amp; Armee,</orig><reg resp="#relecture-claude">lesquels je paierai de mes propres moyens, et en outre de m'employer privément et sans aucun commandement à servir votredite Majesté, près d'elle en son Camp et Armée,</reg></seg> <seg xml:id="lettredemonseign00neve_s45"><orig>ou bien pres de tel au¬<lb/>tre ſon Lieutenant General, qu'il luy plaira<lb/>de me commander ſans aucune exception<lb/>de perſonne durant leſdicts trois annees &amp;<lb/>plus long temps ſ'il plaira à Dieu de me laiſ¬<lb/>ſer d'auantage en ce mõde,</orig><reg resp="#relecture-claude">ou bien près de tel autre son Lieutenant Général, qu'il lui plaira de me commander sans aucune exception de personne durant lesdites trois années et plus longtemps s'il plaira à Dieu de me laisser davantage en ce monde,</reg></seg> <seg xml:id="lettredemonseign00neve_s46"><orig>par ce que SIRE,<lb/>ie n'ay moins de zele &amp; d'affection de finir<lb/>mes iours en ceſte occaſion ſi ſaincte &amp; ſi<fw type="quiremarks"><lb/>iuſte,</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$10/canvas"/><milestone unit="page" n="8"/><lb/>iuſte, qu'ont eu les Prelats, Princes &amp; autres<lb/>qui ſe ſont ſi dignement &amp; priuément em¬<lb/>ployez en la ſaincte guerre contre les Albi¬<lb/>geois ſans aucune ambition d'eſtre chef,</orig><reg resp="#relecture-claude">parce que SIRE, je n'ai moins de zèle et d'affection de finir mes jours en cette occasion si sainte et si juste, qu'ont eu les Prélats, Princes et autres qui se sont si dignement et privément employés en la sainte guerre contre les Albigeois sans aucune ambition d'être chef,</reg></seg> <seg xml:id="lettredemonseign00neve_s47"><orig>&amp;<lb/>commander a ladicte Armee, particuliere¬<lb/>ment les Ducs de Bourgongne &amp; Comte<lb/>de NEVERS qui refuſerent le commande¬<lb/>mẽt d'icelle.</orig><reg resp="#relecture-claude">et commander à ladite Armée, particulièrement les Ducs de Bourgogne et Comte de NEVERS qui refusèrent le commandement d'icelle.</reg></seg> <seg xml:id="lettredemonseign00neve_s48"><orig>Ainſi que l'hiſtoire en fait am¬<lb/>ple foy.</orig><reg cert="high">Ainsi que l'histoire en fait ample foi.</reg></seg> <seg xml:id="lettredemonseign00neve_s49"><orig>Ie recognois bien SIRE, que tel ſe¬<lb/>cours de cent cheuaux n'eſt pas ſuffiſant en<lb/>ſoy pour ruyner tous les huguenots.</orig><reg cert="high">Je reconnais bien SIRE, que tel secours de cent chevaux n'est pas suffisant en soi pour ruiner tous les huguenots.</reg></seg> <seg xml:id="lettredemonseign00neve_s50"><orig>Mais<lb/>auſſi ie ne l'eſtime pas ſi petit que ſi à mon<lb/>exemple tant de perſonnages faiſans pro¬<lb/>feſſion d'embraſſer ce qui concerne l'hon¬<lb/>neur de Dieu &amp; voſtre ſeruice,</orig><reg resp="#relecture-claude">Mais aussi je ne l'estime pas si petit que si à mon exemple tant de personnages faisant profession d'embrasser ce qui concerne l'honneur de Dieu et votre service,</reg></seg> <seg xml:id="lettredemonseign00neve_s51"><orig>Cõme auſſi<lb/>les habitans des bonnes villes de voſtre<lb/>Royaume, qui ſont remplis de pareil zele<lb/>Catholique, &amp; d'affectiõ en voſtre endroit,<lb/>voudront donner ſecours a voſtre Majeſté,</orig><reg cert="high">Comme aussi les habitants des bonnes villes de votre Royaume, qui sont remplis de pareil zèle Catholique, et d'affection en votre endroit, voudront donner secours à votre Majesté,</reg></seg><seg xml:id="lettredemonseign00neve_s52"><orig><lb/>à legal de celuy que ie luy offre ſelon meſ¬<lb/>mes que par deuoir naturel nous y ſommes<lb/>tous tenuz, &amp; que de rechef nous nous y<lb/>ſommes obligez par ceſte Vnion que voſtre<lb/>Majeſté n'ayt bien largement le moyen de<lb/>faire deux bonnes &amp; fortes armees,</orig><reg resp="#relecture-claude">à l'égal de celui que je lui offre selon mêmes que par devoir naturel nous y sommes tous tenus, et que derechef nous nous y sommes obligés par cette Union que votre Majesté n'ait bien largement le moyen de faire deux bonnes et fortes armées,</reg></seg> <seg xml:id="lettredemonseign00neve_s53"><orig>pour<lb/>renuerſer, fouller aux pieds &amp; aneãtir ceſte<lb/>vermine heretique.</orig><reg resp="#relecture-claude">pour renverser, fouler aux pieds et anéantir cette vermine hérétique.</reg></seg> <seg xml:id="lettredemonseign00neve_s54"><orig>Et afin que voſtre Ma¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$11/canvas"/><milestone unit="page" n="9"/><lb/>jeſté ſe puiſſe aſſeurer de l'effect de ma pro¬<lb/>meſſe pour vne annee entiere.</orig><reg cert="high">Et afin que votre Majesté se puisse assurer de l'effet de ma promesse pour une année entière.</reg></seg> <seg xml:id="lettredemonseign00neve_s55"><orig>Ie luy mets<lb/>en main vne obligation du ſieur Federic<lb/>Cuzano banquier, à Milan, de la ſomme de<lb/>45497 eſcus piſtolets qu'il me doit faire<lb/>payer à Lyõ,</orig><reg resp="#relecture-claude">Je lui mets en main une obligation du sieur Frédéric Cuzano banquier, à Milan, de la somme de 45497 écus pistolets qu'il me doit faire payer à Lyon,</reg></seg> <seg xml:id="lettredemonseign00neve_s56"><orig>à ceſte foire d'Aouſt pour par¬<lb/>tie du ſupplément du partage que me doit<lb/>Mõſieur le Duc de Mãthouë mon Nepueu,<lb/>afin que ſi ie faillois dans ſix ſepmaines<lb/>apres que voſtre Majeſté m'aura donné le<lb/>rendez vous,</orig><reg resp="#relecture-claude">à cette foire d'Août pour partie du supplément du partage que me doit Monsieur le Duc de Mantoue mon Neveu, afin que si je faillais dans six semaines après que votre Majesté m'aura donné le rendez-vous,</reg></seg> <seg xml:id="lettredemonseign00neve_s57"><orig>d'y faire trouuer les ſuſdicts<lb/>cent cheuaux, qu'elle puiſſe ſe ſeruir dudit<lb/>argent pour payer autres cent cheuaux qui<lb/>ſe trouueront, qui eſt ce me ſemble SIRE,</orig><reg cert="high">d'y faire trouver les susdits cent chevaux, qu'elle puisse se servir dudit argent pour payer autres cent chevaux qui se trouveront, qui est ce me semble SIRE,</reg></seg><seg xml:id="lettredemonseign00neve_s58"><orig><lb/>le vray &amp; aſſeuré moyen que nous tous de¬<lb/>uons tenir en voſtre endroit, afin qu'elle<lb/>puiſſe faire vn fondement certain &amp; aſſeuré<lb/>pour dreſſer leſdites deux Armees &amp; auoir<lb/>dequoy les entretenir pour exterminer l'he¬<lb/>reſie &amp; ne tomber en l'inconuenient que<lb/>Symon de Mont-fort Chef de l'Armee cõ¬<lb/>tre les Albigeois ſe trouua reduit par plu¬<lb/>ſieursfois d'eſtre contraint de leuer le Siege<lb/>de deuant quelques villes par faute de ſe¬<lb/>cours,</orig><reg resp="#relecture-claude">le vrai et assuré moyen que nous tous devons tenir en votre endroit, afin qu'elle puisse faire un fondement certain et assuré pour dresser lesdites deux Armées et avoir de quoi les entretenir pour exterminer l'hérésie et ne tomber en l'inconvénient que Simon de Montfort Chef de l'Armée contre les Albigeois se trouva réduit par plusieurs fois d'être contraint de lever le Siège de devant quelques villes par faute de secours,</reg></seg> <seg xml:id="lettredemonseign00neve_s59"><orig>parce qu'il ne pouuoit faire eſtat cer¬<lb/>tain d'aucunes forces que de celles qui iour¬<lb/>nellement luy ſuruenoient par la deuotion<pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$12/canvas"/><milestone unit="page" n="10"/><lb/>des pelerins qui s'eſtoient croiſez,</orig><reg cert="high">parce qu'il ne pouvait faire état certain d'aucunes forces que de celles qui journellement lui survenaient par la dévotion des pèlerins qui s'étaient croisés,</reg></seg> <seg xml:id="lettredemonseign00neve_s60"><orig>dont<lb/>quelquefois il ſe trouueroit fort bien ac¬<lb/>cõpagné, &amp; toſt apres tout ſeul, ce qui n'eſt<lb/>pas raiſonnable ny expedient qu'aduienne,<lb/>a pas vne de vos armees comme il ne faut<lb/>douter qu'il n'aduiendra point ſi chaſcun<lb/>de nous marche auec l'ame enflammee<lb/>d'acquerir la gloire eternelle.</orig><reg resp="#relecture-claude">dont quelquefois il se trouverait fort bien accompagné, et tôt après tout seul, ce qui n'est pas raisonnable ni expédient qu'advienne, à pas une de vos armées comme il ne faut douter qu'il n'adviendra point si chacun de nous marche avec l'âme enflammée d'acquérir la gloire éternelle.</reg></seg> <seg xml:id="lettredemonseign00neve_s61"><orig>Et l'eſprit eſ¬<lb/>loigné de toute ſorte d'ambition &amp; intereſt<lb/>particulier cõme nous y ſommes tenus, &amp;<lb/>particulieremẽt en ceſte ſi honorable ſain¬<lb/>cte &amp; tres-neceſſaire entrepriſe.</orig><reg cert="high">Et l'esprit éloigné de toute sorte d'ambition et intérêt particulier comme nous y sommes tenus, et particulièrement en cette si honorable sainte et très nécessaire entreprise.</reg></seg> <seg xml:id="lettredemonseign00neve_s62"><orig>Et afin SI¬<lb/>RE, d'enflammer d'autant plus le cœur &amp; le<lb/>courage d'vn chaſcun, à mettre à effet ceſte<lb/>tant loüable vnion, ie ſerois d'aduis qu'il<lb/>pleuſt à voſtre Majeſté d'obtenir de no¬<lb/>ſtre ſainct Pere le Pape vne indulgence<lb/>en forme de croyſade pour ceux qui viue¬<lb/>ment s'employeront,</orig><reg resp="#relecture-claude">Et afin SIRE, d'enflammer d'autant plus le cœur et le courage d'un chacun, à mettre à effet cette tant louable union, je serais d'avis qu'il plût à votre Majesté d'obtenir de notre saint Père le Pape une indulgence en forme de croisade pour ceux qui vivement s'emploieront,</reg></seg> <seg xml:id="lettredemonseign00neve_s63"><orig>ſoit de leur moyens<lb/>ou de leurs perſonnes en ceſte guerre ſain¬<lb/>cte, à l'exemple de celle qui fut faitte du<lb/>tẽps deſdits Albigeois, de laquelle croyſade<lb/>&amp; entrepriſe voſtre Majeſté ſeroit le chef,</orig><reg resp="#relecture-claude">soit de leurs moyens ou de leurs personnes en cette guerre sainte, à l'exemple de celle qui fut faite du temps desdits Albigeois, de laquelle croisade et entreprise votre Majesté serait le chef,</reg></seg><seg xml:id="lettredemonseign00neve_s64"><orig><lb/>comme fut de celle la ledict Simon de<lb/>Mont-fort.</orig><reg resp="#relecture-claude">comme fut de celle-là ledit Simon de Montfort.</reg></seg> <seg xml:id="lettredemonseign00neve_s65"><orig>Choſe que i'eſtime induire tout<lb/>homme ou femme:</orig><reg cert="high">Chose que j'estime induire tout homme ou femme:</reg></seg> <seg xml:id="lettredemonseign00neve_s66"><orig>Ayant tant ſoit peu<lb/>l'honnenr de Dieu en recõmendation plus<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$13/canvas"/><milestone unit="page" n="11"/><lb/>que ſon particulier intereſt, à contribuer<lb/>bien largement aux fraiz de ceſte guerre,</orig><reg resp="#relecture-claude">Ayant tant soit peu l'honneur de Dieu en recommandation plus que son particulier intérêt, à contribuer bien largement aux frais de cette guerre,</reg></seg><seg xml:id="lettredemonseign00neve_s67"><orig><lb/>pour rendre à Dieu ce qui eſt à luy, &amp; ſe<lb/>redimer &amp; leurs enfans de ceſte peſte d'he¬<lb/>reſie, &amp; de la crainte d'eſtre tyranniſez par<lb/>aucun heretique.</orig><reg resp="#relecture-claude">pour rendre à Dieu ce qui est à lui, et se rédimer et leurs enfants de cette peste d'hérésie, et de la crainte d'être tyrannisés par aucun hérétique.</reg></seg> <seg xml:id="lettredemonseign00neve_s68"><orig>En ce faiſant, Sire, non<lb/>ſeulement voſtre Majeſté ne diminuera ſes<lb/>forces contre les huguenots, comme i'ay<lb/>craint qu'elle fuſt contrainte de faire en li¬<lb/>centiant les 4000.</orig><reg cert="low">En ce faisant, Sire, non seulement votre Majesté ne diminuera ses forces contre les huguenots, comme j'ai craint qu'elle fût contrainte de faire en licenciant les 4000.</reg></seg> <seg xml:id="lettredemonseign00neve_s69"><orig>Suyſſes qu'elle à &amp;<lb/>partie des 12.</orig><reg cert="low">Suisses qu'elle a et partie des 12.</reg></seg> <seg xml:id="lettredemonseign00neve_s70"><orig>Compagnies de gens-d'ar¬<lb/>mes qu'elle à faict eſtãt pour ledict Poitou.</orig><reg resp="#relecture-claude">Compagnies de gens d'armes qu'elle a fait étant pour ledit Poitou.</reg></seg><seg xml:id="lettredemonseign00neve_s71"><orig><lb/>Mais elle les pourra grandement augmẽter,<lb/>en ſorte que i'eſpere moyennant l'aſſiſtan¬<lb/>ce de Dieu accompagnant l'affection que<lb/>voſtre Majeſté porte à vne ſi ſaincte entre¬<lb/>priſe que dans deux ou trois ans ou pluſtard<lb/>elle aura deſniché tous les huguenots &amp; re¬<lb/>belles de ſon Royaume,</orig><reg resp="#relecture-claude">Mais elle les pourra grandement augmenter, en sorte que j'espère moyennant l'assistance de Dieu accompagnant l'affection que votre Majesté porte à une si sainte entreprise que dans deux ou trois ans ou plus tard elle aura déniché tous les huguenots et rebelles de son Royaume,</reg></seg> <seg xml:id="lettredemonseign00neve_s72"><orig>qui eſt ce que ie de¬<lb/>ſire le plus de voir en ce monde: &amp; qui me<lb/>fera mourir content.</orig><reg cert="high">qui est ce que je désire le plus de voir en ce monde: et qui me fera mourir content.</reg></seg> <seg xml:id="lettredemonseign00neve_s73"><orig>Dont ſi l'on à penſé<lb/>que ie fuſſe vn peu mary auant hier com¬<lb/>me à la verité ie l'eſtois, de voir faire vne re¬<lb/>ſolution ſi contraire à mon deſir, &amp; à la<lb/>promeſſe que voſtre Majeſté à faitte &amp; qui<lb/>portoit vn ſi grand preiudice à ſa reputa¬<lb/>tion, &amp; au bien de ſes ſubjects.</orig><reg resp="#relecture-claude">Dont si l'on a pensé que je fusse un peu marri avant-hier comme à la vérité je l'étais, de voir faire une résolution si contraire à mon désir, et à la promesse que votre Majesté a faite et qui portait un si grand préjudice à sa réputation, et au bien de ses sujets.</reg></seg> <seg xml:id="lettredemonseign00neve_s74"><orig>Ie la ſup¬<pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$14/canvas"/><milestone unit="page" n="12"/><lb/>plie tres-humblement de croire que cela ne<lb/>prouenoit de regret que i'euſſe pour mon<lb/>particulier de voir retrancher leſdictes for¬<lb/>ces pour n'auoir iamais recherché ny de¬<lb/>mandé,</orig><reg resp="#relecture-claude">Je la supplie très humblement de croire que cela ne provenait de regret que j'eusse pour mon particulier de voir retrancher lesdites forces pour n'avoir jamais recherché ni demandé,</reg></seg> <seg xml:id="lettredemonseign00neve_s75"><orig>ny faict eſtat iuſques à preſent de<lb/>la conduicte de ladicte armée, ainſi que l'on<lb/>peut facilement iuger par la tres-humble<lb/>requeſte que ie fais maintenant à voſtre<lb/>Majeſté de m'en deſcharger &amp; non pas de<lb/>m'exẽpter d'ẽployer ma perſonne iuſques<lb/>à la derniere heure de mes iours auec leſdits<lb/>cent gentils-hommes.</orig><reg resp="#relecture-claude">ni fait état jusques à présent de la conduite de ladite armée, ainsi que l'on peut facilement juger par la très humble requête que je fais maintenant à votre Majesté de m'en décharger et non pas de m'exempter d'employer ma personne jusques à la dernière heure de mes jours avec lesdits cent gentilshommes.</reg></seg> <seg xml:id="lettredemonseign00neve_s76"><orig>Si voſtre Majeſté<lb/>ne ſe contente de ladicte offre, &amp; qu'elle<lb/>deſire d'eſtre d'auantage ſecourüe de mes<lb/>moyens.</orig><reg resp="#relecture-claude">Si votre Majesté ne se contente de ladite offre, et qu'elle désire d'être davantage secourue de mes moyens.</reg></seg> <seg xml:id="lettredemonseign00neve_s77"><orig>Ie la ſupplie tres-humblement de<lb/>croire qu'en me le declarant, ie ſuis preſt<lb/>d'obeir &amp; ſeruir de tous mes biens &amp; de ma<lb/>propre vie, auſſi librement &amp; promptemẽt<lb/>que ie le vous ay promis &amp; ſigné de ma main<lb/>&amp; en ceſte volonté ie finiray la preſente en<lb/>ſuppliant le Createur vous donner,</orig><reg cert="high">Je la supplie très humblement de croire qu'en me le déclarant, je suis prêt d'obéir et servir de tous mes biens et de ma propre vie, aussi librement et promptement que je le vous ai promis et signé de ma main et en cette volonté je finirai la présente en suppliant le Créateur vous donner,</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="lettredemonseign00neve_s78">
+            <orig><lb/>SIRE tel ayde &amp; aſſiſtance qui vous<lb/>eſt neceſſaire pour l'accompliſſe¬<lb/>ment d'vne ſi bonne &amp; ſi ſaincte en¬<lb/>trepriſe, de Chartres ce 6. Aouſt.</orig>
+            <reg cert="high">SIRE tel aide et assistance qui vous est nécessaire pour l'accomplissement d'une si bonne et si sainte entreprise, de Chartres ce 6. Août.</reg>
+          </seg>
+          <seg xml:id="lettredemonseign00neve_s79">
+            <orig><lb/>1588.</orig>
+            <reg cert="low">1588.</reg>
+          </seg>
+        </p>
+        <p rend="styled">
+          <seg xml:id="lettredemonseign00neve_s80">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$15/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$16/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$17/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lettredemonseign00neve%2Flettredemonseign00neve_jp2.zip%2Flettredemonseign00neve_jp2%2Flettredemonseign00neve_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lettredemonseign00neve$19/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
