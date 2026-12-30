@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le Povvoir et Pvissance de Monseignevr le Dvc de Mayenne, Pair, &amp; Lieutenant General de l'Estat Royal &amp; Couronne de France</title>
+        <author>
+          <orgName>Sainte Ligue (1576-1593)</orgName>
+        </author>
+        <author>
+          <persName>Mayenne, Henri de Lorraine, duc de (1578-1621)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="36">36 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0265</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <orgName>Sainte Ligue (1576-1593)</orgName>
+          </author>
+          <author>
+            <persName>Mayenne, Henri de Lorraine, duc de (1578-1621)</persName>
+          </author>
+          <title>Le Povvoir et Pvissance de Monseignevr le Dvc de Mayenne, Pair, &amp; Lieutenant General de l'Estat Royal &amp; Couronne de France</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>Chez Nicholas Nivelle... et Rolin Thierry</publisher>
+          <date when="1589">1589</date>
+          <idno type="OCLC">567744181</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Boston</settlement>
+            <repository>Boston Public Library</repository>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lepovvoiretpviss00sain</idno>
+                <idno type="ARK">ark:/13960/t2m626172</idno>
+                <ref target="https://archive.org/details/lepovvoiretpviss00sain">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lepovvoiretpviss00sain/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-17">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-17">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-17">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0265</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$3/canvas"/>
+        <note type="handwritten"><lb/>6249</note>
+        <note type="handwritten"><lb/>Acc. 85-199(3-13)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$4/canvas"/>
+        <note type="handwritten"><lb/>3 — 13</note>
+        <note type="handwritten"><lb/>Réunion très rare. Certaines<lb/>pieces semblent inconnues</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$8/canvas"/>
+        <note type="handwritten"><lb/>27324</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="lepovvoiretpviss00sain_s1">
+              <orig><lb/>LE</orig>
+              <reg>LE</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s2">
+              <orig><lb/>POVVOIR</orig>
+              <reg>POUVOIR</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s3">
+              <orig><lb/>ET PVISSANCE DE</orig>
+              <reg>ET PUISSANCE DE</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s4">
+              <orig><lb/>MONSEIGNEVR LE DVC</orig>
+              <reg>MONSEIGNEUR LE DUC</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s5">
+              <orig><lb/>de Mayenne, Pair, &amp; Lieutenant</orig>
+              <reg>de Mayenne, Pair, et Lieutenant</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s6">
+              <orig><lb/>General de l'Eſtat Royal &amp; Cou¬<lb/>ronne de France.</orig>
+              <reg>Général de l'État Royal et Couronne de France.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s7">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s8">
+              <orig><lb/>Chez Nicolas NIVELLE, ruë S. Iaques,</orig>
+              <reg>Chez Nicolas NIVELLE, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s9">
+              <orig><lb/>aux deux Colonnes.</orig>
+              <reg>aux deux Colonnes.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s10">
+              <orig><lb/>Et Rolin THIERRY, ruë des Anglois,</orig>
+              <reg>Et Rolin THIERRY, rue des Anglais,</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s11">
+              <orig><lb/>pres la place Maubert.</orig>
+              <reg>près la place Maubert.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s12">
+              <orig><lb/>Libraire &amp; Imprimeur de la ſaincte Vnion.</orig>
+              <reg>Libraire et Imprimeur de la sainte Union.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s13">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="lepovvoiretpviss00sain_s14">
+              <orig><lb/>AVEC PRIVILEGE,</orig>
+              <reg>AVEC PRIVILÈGE,</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>8</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$9/canvas"/>
+        <note type="handwritten"><lb/>Acc. 85-199(8)</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$10/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lepovvoiretpviss00sain_s15">
+            <orig><lb/>LE<lb/>POVVOIR ET PVIS¬<lb/>SANCE DE MONSEIGNEVR<lb/>le Duc de Mayenne, Pair, &amp; Lieu¬<lb/>tenant General de l'Eſtat Royal &amp;<lb/>Couronne de France.</orig>
+            <reg>LE POUVOIR ET PUISSANCE DE MONSEIGNEUR le Duc de Mayenne, Pair, et Lieutenant Général de l'État Royal et Couronne de France.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lepovvoiretpviss00sain_s16"><orig><lb/><hi rend="drop-capital">L</hi>ES GENS TENANS<lb/>LE CONSEIL GE¬<lb/>NERAL DE L'V¬<lb/>NION DES PRINCES,<lb/>PRELATS, &amp; Officiers<lb/>Catholiques du Roy¬<lb/>aume; ioincts &amp; vnis auec la plus part<lb/>des bonnes Villes de Frãce, pour le bien<lb/>&amp; ſouſtenement de ceſt Eſtat:</orig><reg>LES GENS TENANT LE CONSEIL GÉNÉRAL DE L'UNION DES PRINCES, PRÉLATS, et Officiers Catholiques du Royaume; joints et unis avec la plupart des bonnes Villes de France, pour le bien et soutènement de cet État:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s17"><orig>A TOVS<lb/>CEVX qui ces preſentes lettres verront,<lb/>Salut &amp; dilection.</orig><reg>À TOUS CEUX qui ces présentes lettres verront, Salut et dilection.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s18"><orig>Chacun ſçait le deſ¬<lb/>ordre &amp; confuſion que nous auons veu<lb/>depuis pluſieurs annees, à noſtre tres-<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$11/canvas"/><milestone unit="page" n="4"/><lb/>grand regret &amp; dõmage, parmy ce Roy¬<lb/>aume, iadis tres-floriſſant,</orig><reg>Chacun sait le désordre et confusion que nous avons vu depuis plusieurs années, à notre très grand regret et dommage, parmi ce Royaume, jadis très florissant,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s19"><orig>&amp; fauoriſé de<lb/>tant de benedictions de noſtre Dieu: ſur<lb/>lequel tous les autres Rois, Princes, &amp;<lb/>Potentats du monde auoient accouſtu¬<lb/>mé ſe regler, voire y recourir és plus<lb/>grands &amp; importans affaires,</orig><reg>et favorisé de tant de bénédictions de notre Dieu: sur lequel tous les autres Rois, Princes, et Potentats du monde avaient accoutumé se régler, voire y recourir ès plus grands et importants affaires,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s20"><orig>comme au<lb/>Royaume le mieux policé, conduit, &amp;<lb/>eſtably, qui ſe pouuoit trouuer ſur la face<lb/>de la terre, &amp; auquel la iuſtice principale¬<lb/>mẽt floriſſoit,</orig><reg>comme au Royaume le mieux policé, conduit, et établi, qui se pouvait trouver sur la face de la terre, et auquel la justice principalement florissait,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s21"><orig>apres la pieté, &amp; ſaincteté,<lb/>iointe auec la valeur &amp; proüeſſe, reco¬<lb/>gneuë &amp; recommandee par tout le Roy¬<lb/>aume, &amp; preſque par tout le monde,<lb/>ſoubs la douce &amp; debonnaire domina¬<lb/>tion,</orig><reg resp="#relecture-claude">après la piété, et sainteté, jointe avec la valeur et prouesse, reconnue et recommandée par tout le Royaume, et presque par tout le monde, sous la douce et débonnaire domination,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s22"><orig>de tant de bons, vertueux, &amp; ſages<lb/>Rois, qu'il a pleu cy deuant à la diuine<lb/>bonté nous donner, outre le tiltre de<lb/>tres-Chreſtien, &amp; fils aiſné de l'Egliſe,</orig><reg>de tant de bons, vertueux, et sages Rois, qu'il a plu ci-devant à la divine bonté nous donner, outre le titre de très Chrétien, et fils aîné de l'Église,</reg></seg><seg xml:id="lepovvoiretpviss00sain_s23"><orig><lb/>qu'ils ſ'eſtoient par leurs merites acquis:</orig><reg>qu'ils s'étaient par leurs mérites acquis:</reg></seg><seg xml:id="lepovvoiretpviss00sain_s24"><orig><lb/>Auſquels, noz predeceſſeurs &amp; nous,<lb/>auons touſiours promptemẽt &amp; volon¬<lb/>tairement rendu telle obeiſſance &amp; ſub¬<lb/>miſſion à tous leurs Commandemens,<lb/>Loix,</orig><reg>Auxquels, nos prédécesseurs et nous, avons toujours promptement et volontairement rendu telle obéissance et soumission à tous leurs Commandements, Lois,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s25"><orig>Edicts, &amp; Ordonnances, qu'il n'eſt<lb/>memoire d'autre nation ſoubs le Ciel,<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$12/canvas"/><milestone unit="page" n="5"/><lb/>meſmement depuis l'eſtabliſſement de<lb/>la Religion Chreſtienne, plus fidele &amp;<lb/>obeïſſante,</orig><reg resp="#relecture-claude">Édits, et Ordonnances, qu'il n'est mémoire d'autre nation sous le Ciel, mêmement depuis l'établissement de la Religion Chrétienne, plus fidèle et obéissante,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s26"><orig>que la noſtre, comme les<lb/>eſtrangers meſmes, en ont rendu bon &amp;<lb/>fidel teſmoignage.</orig><reg>que la nôtre, comme les étrangers mêmes, en ont rendu bon et fidèle témoignage.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s27"><orig>Auſſi eſtoient ces bõs<lb/>Princes conſeruateurs, protecteurs &amp;<lb/>deffenſeurs de la ſaincte Egliſe Catholi¬<lb/>que, Apoſtolique &amp; Romaine, en la foy<lb/>de laquelle eſtans fermes &amp; conſtans,</orig><reg>Aussi étaient ces bons Princes conservateurs, protecteurs et défenseurs de la sainte Église Catholique, Apostolique et Romaine, en la foi de laquelle étant fermes et constants,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s28"><orig>ils<lb/>gardoient les franchiſes, libertez, &amp; im¬<lb/>munitez d'icelle, faiſoient regner la iu¬<lb/>ſtice, ſans laquelle toute domination<lb/>n'eſt que pure vollerie &amp; brigãdage,</orig><reg>ils gardaient les franchises, libertés, et immunités d'icelle, faisaient régner la justice, sans laquelle toute domination n'est que pure volerie et brigandage,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s29"><orig>ho¬<lb/>noroient la Nobleſſe, la maintenoient<lb/>en ſes droicts &amp; prerogatiues, plus grãds<lb/>qu'en nul autre Royaume: gardoiẽt leurs<lb/>ſubiects de foule &amp; oppreſſiõ,</orig><reg>honoraient la Noblesse, la maintenaient en ses droits et prérogatives, plus grands qu'en nul autre Royaume: gardaient leurs sujets de foule et oppression,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s30"><orig>&amp; ne met¬<lb/>toient aucune charge ou ſubſides nou¬<lb/>ueaux ſur le pauure peuple, ſans le gré &amp;<lb/>conſentemẽt des Eſtats.</orig><reg>et ne mettaient aucune charge ou subsides nouveaux sur le pauvre peuple, sans le gré et consentement des États.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s31"><orig>La cõuocation<lb/>deſquels, comme elle a touſiours eſté iu¬<lb/>gee vtile &amp; neceſſaire, auſſi ont-ils eſté<lb/>cõuoquez &amp; aſſemblez de tout temps, a¬<lb/>uec ſeureté,</orig><reg>La convocation desquels, comme elle a toujours été jugée utile et nécessaire, aussi ont-ils été convoqués et assemblés de tout temps, avec sûreté,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s32"><orig>fidelité &amp; ſincerité, &amp; ce qui<lb/>auoit eſté arreſté en iceux, inuiolable¬<lb/>ment gardé, &amp; obſerué, &amp; entretenu par<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$13/canvas"/><milestone unit="page" n="6"/><lb/>ces bons Rois, ſans qu'ils ſ'en ſoient ia¬<lb/>mais departis,</orig><reg>fidélité et sincérité, et ce qui avait été arrêté en iceux, inviolablement gardé, et observé, et entretenu par ces bons Rois, sans qu'ils s'en soient jamais départis,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s33"><orig>preuoyãs bien que faiſans<lb/>autrement, ils mettroient leur Eſtat &amp;<lb/>Couronne en brãle, &amp; donneroient iu¬<lb/>ſte occaſion à leurs ſubiects, de ſe retirer<lb/>de leur obeïſſance,</orig><reg resp="#relecture-claude">prévoyant bien que faisant autrement, ils mettraient leur État et Couronne en branle, et donneraient juste occasion à leurs sujets, de se retirer de leur obéissance,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s34"><orig>ſans pour ce encou¬<lb/>rir aucun crime de felõnie ou rebellion,<lb/>qui ne peut eſtre dite, quãd de la part des<lb/>Rois, y a meſpris des Loix diuines &amp; hu¬<lb/>maines:</orig><reg>sans pour ce encourir aucun crime de félonie ou rébellion, qui ne peut être dite, quand de la part des Rois, y a mépris des Lois divines et humaines:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s35"><orig>A l'obſeruation deſquelles tous<lb/>Rois, Princes, &amp; Potentats de la terre,<lb/>ſont ſubiects de droict diuin, dont il n'y<lb/>a puiſſance en ce monde qui les puiſſe<lb/>diſpenſer: &amp; quand ils y contreuiennẽt,</orig><reg>À l'observation desquelles tous Rois, Princes, et Potentats de la terre, sont sujets de droit divin, dont il n'y a puissance en ce monde qui les puisse dispenser: et quand ils y contreviennent,</reg></seg><seg xml:id="lepovvoiretpviss00sain_s36"><orig><lb/>ſe declarẽt eux-meſmes indignes de l'o¬<lb/>beïſſance &amp; fidelité de leurs ſubiects,<lb/>pour la dureté de leur cœur &amp; obſtina¬<lb/>tion en leur malice, qui leur faict meſco¬<lb/>gnoiſtre les grands dons,</orig><reg>se déclarent eux-mêmes indignes de l'obéissance et fidélité de leurs sujets, pour la dureté de leur cœur et obstination en leur malice, qui leur fait méconnaître les grands dons,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s37"><orig>graces &amp; pre¬<lb/>rogatiues qu'ils ont receu liberalement<lb/>de Dieu, duquel depend toute leur gran¬<lb/>deur, puiſſance &amp; authorité, &amp; ſi terniſ¬<lb/>ſent &amp; effacent ceſte image diuine qui<lb/>reluiſoit en eux,</orig><reg>grâces et prérogatives qu'ils ont reçu libéralement de Dieu, duquel dépend toute leur grandeur, puissance et autorité, et si ternissent et effacent cette image divine qui reluisait en eux,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s38"><orig>&amp; qui les faiſoit tant ho¬<lb/>norer des peuples qui leur eſtoiẽt ſouz¬<lb/>mis.</orig><reg>et qui les faisait tant honorer des peuples qui leur étaient soumis.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s39"><orig>Choſe qui les rend d'autãt plus ab¬<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$14/canvas"/><milestone unit="page" n="7"/><lb/>iects &amp; contemptibles, que par la diuine<lb/>bonté ils auoient eſté eſleuez (par deſſus<lb/>leur merite) en ſi grãd degré d'honneur,<lb/>pour eſtre tant aymez &amp; reuerez de leurs<lb/>ſubiects, comme nous auons veu.</orig><reg>Chose qui les rend d'autant plus abjects et contemptibles, que par la divine bonté ils avaient été élevés (par-dessus leur mérite) en si grand degré d'honneur, pour être tant aimés et révérés de leurs sujets, comme nous avons vu.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s40"><orig>Car<lb/>c'eſtoit auec condition, qu'ils recognoi¬<lb/>ſtroient vne plus grande puiſſance que la<lb/>leur, à laquelle ils deuoient incompara¬<lb/>blement plus de ſubmiſſion &amp; obeïſſan¬<lb/>ce, qu'il ne leur en eſt deu par leurs ſub¬<lb/>iects, quelque droict qu'ils puiſſent pre¬<lb/>tendre ſur eux:</orig><reg resp="#relecture-claude">Car c'était avec condition, qu'ils reconnaîtraient une plus grande puissance que la leur, à laquelle ils devaient incomparablement plus de soumission et obéissance, qu'il ne leur en est dû par leurs sujets, quelque droit qu'ils puissent prétendre sur eux:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s41"><orig>Conſideré qu'ils ont eſté<lb/>premierement nommez, choiſis &amp; eſta¬<lb/>blis par eux pour leur commander, non<lb/>purement &amp; ſimplement, mais en gar¬<lb/>dant ſincerement &amp; inuiolablemẽt tout<lb/>ce qui concerne la vraye religion,</orig><reg>Considéré qu'ils ont été premièrement nommés, choisis et établis par eux pour leur commander, non purement et simplement, mais en gardant sincèrement et inviolablement tout ce qui concerne la vraie religion,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s42"><orig>foy &amp;<lb/>pieté enuers Dieu, auec toutes les Loix<lb/>principales &amp; fondamentales du Roy¬<lb/>aume.</orig><reg>foi et piété envers Dieu, avec toutes les Lois principales et fondamentales du Royaume.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s43"><orig>A l'obſeruation deſquelles ils ſont<lb/>tellement aſtraincts (quelque choſe que<lb/>ayent oſé cy deuant dire ou eſcrire cer¬<lb/>tains flatteurs de Court) que deſlors que<lb/>ils ſ'en retirent,</orig><reg resp="#relecture-claude">À l'observation desquelles ils sont tellement astreints (quelque chose que aient osé ci-devant dire ou écrire certains flatteurs de Cour) que dès lors que ils s'en retirent,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s44"><orig>&amp; monſtrent les auoir en<lb/>meſpris, tout ouuertement &amp; à deſcou¬<lb/>uert, les ſubiects dés l'heure &amp; ſans at¬<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$15/canvas"/><milestone unit="page" n="8"/><lb/>tendre autre iugement, ont iuſte occa¬<lb/>ſion d'auoir recours aux remedes vtiles<lb/>&amp; neceſſaires,</orig><reg>et montrent les avoir en mépris, tout ouvertement et à découvert, les sujets dès l'heure et sans attendre autre jugement, ont juste occasion d'avoir recours aux remèdes utiles et nécessaires,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s45"><orig>&amp; aux anciennes façons<lb/>&amp; accouſtumees, dõt nos predeceſſeurs,<lb/>ſages &amp; bien conſeillez, ſe ſont heureuſe¬<lb/>ment aydez en pareilles &amp; ſemblables<lb/>neceſſitez.</orig><reg>et aux anciennes façons et accoutumées, dont nos prédécesseurs, sages et bien conseillés, se sont heureusement aidés en pareilles et semblables nécessités.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s46"><orig>OR EST-IL, que les em¬<lb/>priſonnemens iniuſtes &amp; tortionnaires,<lb/>&amp; les maſſacres les plus cruels, barbares<lb/>&amp; inhumains, dõt on ait iamais ouy par¬<lb/>ler,</orig><reg>OR EST-IL, que les emprisonnements injustes et tortionnaires, et les massacres les plus cruels, barbares et inhumains, dont on ait jamais ouï parler,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s47"><orig>commis en la ville de Blois, le vingt¬<lb/>trois &amp; vingt-quatrieſme Decembre<lb/>dernier, &amp; ce à la veuë &amp; face de tous les<lb/>Eſtats du Royaume, ont faict voir à cha¬<lb/>cun,</orig><reg resp="#relecture-claude">commis en la ville de Blois, le vingt-trois et vingt-quatrième Décembre dernier, et ce à la vue et face de tous les États du Royaume, ont fait voir à chacun,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s48"><orig>que celuy que nous auons tant ho¬<lb/>noré pour le merite de ſes predeceſſeurs,<lb/>qui nous ont bien, heureuſement, &amp; ſa¬<lb/>gement gouuerné, &amp; qui à leur exem¬<lb/>ple deuoit la ſeureté,</orig><reg>que celui que nous avons tant honoré pour le mérite de ses prédécesseurs, qui nous ont bien, heureusement, et sagement gouverné, et qui à leur exemple devait la sûreté,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s49"><orig>deffenſe &amp; conſer¬<lb/>uation à ſes bõs &amp; loyaux ſubiects, vrais<lb/>Catholiques &amp; bien zelez, &amp; meſme¬<lb/>ment aux Princes Seigneurs &amp; Officiers<lb/>de ceſte Couronne,</orig><reg>défense et conservation à ses bons et loyaux sujets, vrais Catholiques et bien zélés, et mêmement aux Princes Seigneurs et Officiers de cette Couronne,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s50"><orig>qui ont tant merité<lb/>du public, que ceux qui iugent ſainemẽt<lb/>de leurs actions, ſçauent qu'apres Dieu,<lb/>la conſeruatiõ de noſtre ſaincte religion<fw type="quiremarks"><lb/>&amp; de</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$16/canvas"/><milestone unit="page" n="9"/><lb/>&amp; de ceſt Eſtat,</orig><reg>qui ont tant mérité du public, que ceux qui jugent sainement de leurs actions, savent qu'après Dieu, la conservation de notre sainte religion et de cet État,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s51"><orig>eſt deuë pour la plus grã¬<lb/>de part à leur valleur, proüeſſe, dexterité<lb/>&amp; exploicts de guerre de leurs predeceſ¬<lb/>ſeurs, auoit neantmoins ſoubs vn faux<lb/>ſemblant &amp; bien-veillance ſimulee,</orig><reg>est due pour la plus grande part à leur valeur, prouesse, dextérité et exploits de guerre de leurs prédécesseurs, avait néanmoins sous un faux semblant et bienveillance simulée,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s52"><orig>en¬<lb/>treprins, reſolu, &amp; arreſté de lõgue-main,<lb/>&amp; long temps au parauant la conuoca¬<lb/>tion deſdicts Eſtatz, leur entiere ruine,<lb/>perte &amp; deſtruction.</orig><reg>entrepris, résolu, et arrêté de longue-main, et longtemps auparavant la convocation desdits États, leur entière ruine, perte et destruction.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s53"><orig>Duquel au parauãt<lb/>les vices &amp; deportemens du tout con¬<lb/>traires au naturel des Frãçois, auoiẽt eſté<lb/>doucement &amp; fauorablemẽt ſupportez,<lb/>&amp; deſquels il penſoit oſter la cognoiſſan¬<lb/>ce par diſſimulation,</orig><reg>Duquel auparavant les vices et déportements du tout contraires au naturel des Français, avaient été doucement et favorablement supportés, et desquels il pensait ôter la connaissance par dissimulation,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s54"><orig>perfidie &amp; hypo¬<lb/>criſie, continuee depuis le premier iour<lb/>qu'il entra (à noſtre tres-grand mal'heur)<lb/>en la poſſeſſion &amp; iouyſſance de ceſte<lb/>Couronne,</orig><reg>perfidie et hypocrisie, continuée depuis le premier jour qu'il entra (à notre très grand malheur) en la possession et jouissance de cette Couronne,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s55"><orig>lors qu'il eſtoit encores en<lb/>Pologne, Royaume que le feu Roy<lb/>Charles ſon frere (que Dieu abſolue)<lb/>Prince de tres-heureuſe memoire, luy<lb/>auoit à grands fraiz,</orig><reg>lorsqu'il était encore en Pologne, Royaume que le feu Roi Charles son frère (que Dieu absolve) Prince de très heureuse mémoire, lui avait à grands frais,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s56"><orig>peine &amp; trauail pro¬<lb/>curé, ne pouuant plus endurer de ſes cõ¬<lb/>plexions, leſquelles luy eſtoient plus no¬<lb/>toires qu'à nul autre de ſon Royaume, &amp;<lb/>des vertus duquel ioinctes à ſa grande<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$17/canvas"/><milestone unit="page" n="10"/><lb/>valleur,</orig><reg>peine et travail procuré, ne pouvant plus endurer de ses complexions, lesquelles lui étaient plus notoires qu'à nul autre de son Royaume, et des vertus duquel jointes à sa grande valeur,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s57"><orig>reuerence enuers le Clergé, reſ¬<lb/>pect enuers ſa Nobleſſe, biẽ-veillãce en¬<lb/>uers ſon pauure peuple, il auroit deſdai¬<lb/>gné depuis ſeize ans en ça,</orig><reg resp="#relecture-claude">révérence envers le Clergé, respect envers sa Noblesse, bienveillance envers son pauvre peuple, il aurait dédaigné depuis seize ans en çà,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s58"><orig>ſe rendre imi¬<lb/>tateur.</orig><reg>se rendre imitateur.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s59"><orig>Tellement qu'il ſe ſeroit licentié,<lb/>ſans autre auctorité, que de la ſiẽne pro¬<lb/>pre, manier ceſt Eſtat tout au contraire<lb/>de ſes predeceſſeurs, contre les Loix an¬<lb/>ciennes &amp; fondamentales,</orig><reg>Tellement qu'il se serait licencié, sans autre autorité, que de la sienne propre, manier cet État tout au contraire de ses prédécesseurs, contre les Lois anciennes et fondamentales,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s60"><orig>&amp; bonnes<lb/>mœurs de ce royaume, &amp; violé toutes les<lb/>Ordonnãces des Rois ſes predeceſſeurs,<lb/>dont il auroit des-honoré la memoire.</orig><reg resp="#relecture-claude">et bonnes mœurs de ce royaume, et violé toutes les Ordonnances des Rois ses prédécesseurs, dont il aurait déshonoré la mémoire.</reg></seg><seg xml:id="lepovvoiretpviss00sain_s61"><orig><lb/>Et ſe ſeroit ceſte licence des-bordee ſi<lb/>auant, qu'il ne reſtoit plus aux pauures<lb/>François, pour loyer &amp; recompenſe de<lb/>leur fidelité, prompte obeyſſance,</orig><reg resp="#relecture-claude">Et se serait cette licence débordée si avant, qu'il ne restait plus aux pauvres Français, pour loyer et récompense de leur fidélité, prompte obéissance,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s62"><orig>&amp; lõ¬<lb/>gue patience, ſinon vn peril eminent, &amp;<lb/>danger tout certain, de perdre entiere¬<lb/>ment auec l'Eſtat, leur religion, laquelle<lb/>nous doit eſtre plus chere que nos pro¬<lb/>pres enfans,</orig><reg>et longue patience, sinon un péril éminent, et danger tout certain, de perdre entièrement avec l'État, leur religion, laquelle nous doit être plus chère que nos propres enfants,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s63"><orig>voire que noſtre propre vie,<lb/>iuſques à perdre toute eſperance de pou¬<lb/>uoir reſpirer à l'aduenir: &amp; partant de vi¬<lb/>ure miſerablement ſoubs le ioug inſup¬<lb/>portable d'vne nouuelle tyrannie,</orig><reg>voire que notre propre vie, jusques à perdre toute espérance de pouvoir respirer à l'avenir: et partant de vivre misérablement sous le joug insupportable d'une nouvelle tyrannie,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s64"><orig>&amp; de<lb/>tomber en fin ſoubs la domination des<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$18/canvas"/><milestone unit="page" n="11"/><lb/>heretiques, leurs adherans &amp; complices,<lb/>ſi lon ne ſ'oppoſoit promptemẽt &amp; cou¬<lb/>rageuſement à la rage, fureur,</orig><reg>et de tomber enfin sous la domination des hérétiques, leurs adhérents et complices, si l'on ne s'opposait promptement et courageusement à la rage, fureur,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s65"><orig>&amp; deteſta¬<lb/>ble conſpiration de leurs ennemis:</orig><reg>et détestable conspiration de leurs ennemis:</reg></seg></p>
+        <p><seg xml:id="lepovvoiretpviss00sain_s66"><orig><lb/>A CESTE CAVSE, les Princes, Prelats,<lb/>Seigneurs, Officiers, Villes, Cõmunau¬<lb/>tez, &amp; generalemẽt tous les bõs &amp; zelez<lb/>Catholiques, les premiers aduertis de<lb/>ces enormes maſſacres &amp; empriſonne¬<lb/>mens,</orig><reg>À CETTE CAUSE, les Princes, Prélats, Seigneurs, Officiers, Villes, Communautés, et généralement tous les bons et zélés Catholiques, les premiers avertis de ces énormes massacres et emprisonnements,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s67"><orig>ſe voyans en danger d'eſtre enue¬<lb/>lopez dans les toilles de ceſte coniura¬<lb/>tion, comme on y auoit deſia failly en<lb/>ceſte ville de Paris, le douzieſme de May<lb/>1588. où les preparatifs ſ'en veirent<lb/>plus grands que lon ne vouloit: vn peu¬<lb/>ple ſi doux,</orig><reg>se voyant en danger d'être enveloppés dans les toiles de cette conjuration, comme on y avait déjà failli en cette ville de Paris, le douzième de Mai 1588. où les préparatifs s'en virent plus grands que l'on ne voulait: un peuple si doux,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s68"><orig>ſi reſpectueux, ſi obeïſſant<lb/>que celuy de Paris, n'ayant merité de ſon<lb/>Prince vn tel &amp; ſi rigoureux traictemẽt,<lb/>dont l'eſmotion populaire qui aduint,</orig><reg>si respectueux, si obéissant que celui de Paris, n'ayant mérité de son Prince un tel et si rigoureux traitement, dont l'émotion populaire qui advint,</reg></seg><seg xml:id="lepovvoiretpviss00sain_s69"><orig><lb/>telle que chacun ſçait, ſe ſeroit enſuiuie<lb/>(appellee communement la iournee des<lb/>Barricades) en laquelle Dieu preſerua<lb/>miraculeuſement ladicte Ville de ſac &amp;<lb/>pillerie,</orig><reg>telle que chacun sait, se serait ensuivie (appelée communément la journée des Barricades) en laquelle Dieu préserva miraculeusement ladite Ville de sac et pillerie,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s70"><orig>&amp; peut eſtre de l'entiere ruine<lb/>de l'Eſtat, laquelle ceſte grande Ville<lb/>pouuoit tirer apres elle.</orig><reg resp="#relecture-claude">et peut-être de l'entière ruine de l'État, laquelle cette grande Ville pouvait tirer après elle.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s71"><orig>Eux donques<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$19/canvas"/><milestone unit="page" n="12"/><lb/>par neceſſité, &amp; pour la deffenſe de leur<lb/>Religion, de leurs biens, femmes &amp; en¬<lb/>fans &amp; de leurs propres vies, auroient eu<lb/>recours aux armes,</orig><reg>Eux donc par nécessité, et pour la défense de leur Religion, de leurs biens, femmes et enfants et de leurs propres vies, auraient eu recours aux armes,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s72"><orig>&amp; à la force publi¬<lb/>que, permiſe de tout droict en tel cas, &amp;<lb/>tenuë par conſentement vniuerſel de<lb/>tous peuples &amp; nations, pour iuſte &amp; le¬<lb/>gitime, quand il n'y a autre moyen de ſe<lb/>conſeruer,</orig><reg>et à la force publique, permise de tout droit en tel cas, et tenue par consentement universel de tous peuples et nations, pour juste et légitime, quand il n'y a autre moyen de se conserver,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s73"><orig>dont ſeroit enſuiuy qu'apres<lb/>eux, tout auſſi toſt par vn mouuement<lb/>ſoudain ( &amp; comme on ne peut douter<lb/>par la volonté &amp; Ordonnance de ce<lb/>grand Dieu) les meilleures villes de ce<lb/>Royaume,</orig><reg>dont serait ensuivi qu'après eux, tout aussitôt par un mouvement soudain ( et comme on ne peut douter par la volonté et Ordonnance de ce grand Dieu) les meilleures villes de ce Royaume,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s74"><orig>voire les Prouinces entieres,<lb/>&amp; quaſi toutes, auec vn nombre preſ¬<lb/>que infiny de tous les ordres de la Fran¬<lb/>ce, tant du Clergé, de la Nobleſſe, que<lb/>du tiers Eſtat,</orig><reg>voire les Provinces entières, et quasi toutes, avec un nombre presque infini de tous les ordres de la France, tant du Clergé, de la Noblesse, que du tiers État,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s75"><orig>ſe ſeroit rencõtré en meſ¬<lb/>me deſir &amp; intention, de ſe ioindre, vnir,<lb/>&amp; rallier enſemble, pour le grand zele &amp;<lb/>affection tres-ardente, de ſeruir à la cau¬<lb/>ſe &amp; deffenſe de Dieu,</orig><reg>se serait rencontré en même désir et intention, de se joindre, unir, et rallier ensemble, pour le grand zèle et affection très ardente, de servir à la cause et défense de Dieu,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s76"><orig>de la gloire de ſon<lb/>ſainct nom, &amp; reſtabliſſement de la Cou¬<lb/>ronne.</orig><reg>de la gloire de son saint nom, et rétablissement de la Couronne.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s77"><orig>Et pour reſtaurer ſ'il eſtoit poſſi¬<lb/>ble par remedes humains, ceſt ancien,<lb/>noble &amp; floriſſant Royaume, lequel ſ'en<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$20/canvas"/><milestone unit="page" n="13"/><lb/>va en ruine, par les vices desbordez de<lb/>ceux,</orig><reg>Et pour restaurer s'il était possible par remèdes humains, cet ancien, noble et florissant Royaume, lequel s'en va en ruine, par les vices débordés de ceux,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s78"><orig>qui y deuoient faire regner la ver¬<lb/>tu, par le meſpris trop congneu de Dieu,<lb/>par la profanation de ſa ſaincte parole &amp;<lb/>des Sacremens, qu'il nous a laiſſé inſti¬<lb/>tuez par ſa ſaincte Majeſté &amp; Ordonnan¬<lb/>ce de ſes Apoſtres,</orig><reg>qui y devaient faire régner la vertu, par le mépris trop connu de Dieu, par la profanation de sa sainte parole et des Sacrements, qu'il nous a laissé institués par sa sainte Majesté et Ordonnance de ses Apôtres,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s79"><orig>&amp; par les pernicieux<lb/>conſeils de certains flatteurs &amp; hereti¬<lb/>ques, &amp; qui tiennent ouuertement leur<lb/>party.</orig><reg>et par les pernicieux conseils de certains flatteurs et hérétiques, et qui tiennent ouvertement leur parti.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s80"><orig>A quoy il eſt tres-neceſſaire de<lb/>pouruoir promptement, par les reme¬<lb/>des les plus propres &amp; cõuenables à ceſt<lb/>effect, &amp; dont par-cy deuant en moin¬<lb/>dre occurrence lon a vſé.</orig><reg>À quoi il est très nécessaire de pourvoir promptement, par les remèdes les plus propres et convenables à cet effet, et dont par ci-devant en moindre occurrence l'on a usé.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s81"><orig>Et pour y par¬<lb/>uenir par bonnes &amp; meures delibera¬<lb/>tions (autant que la ſoudaineté &amp; im¬<lb/>portance de l'affaire l'a peu permettre)<lb/>lon a eſtably vn Conſeil General,</orig><reg>Et pour y parvenir par bonnes et mûres délibérations (autant que la soudaineté et importance de l'affaire l'a pu permettre) l'on a établi un Conseil Général,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s82"><orig>com¬<lb/>poſé de tous les ordres, qui ſceuſt auec<lb/>prudence &amp; diſcretion en toute dou¬<lb/>ceur, auec bon &amp; ſainct iugement, par<lb/>l'aduis des Parlemens &amp; Cours ſouue¬<lb/>raines de ce Royaume,</orig><reg>composé de tous les ordres, qui sût avec prudence et discrétion en toute douceur, avec bon et saint jugement, par l'avis des Parlements et Cours souveraines de ce Royaume,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s83"><orig>pouruoir aux<lb/>affaires &amp; ſeuretez de ceſt Eſtat, en at¬<lb/>tendant la conuocation &amp; aſſemblee<lb/>generale des Eſtatz dudict Royaume<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$21/canvas"/><milestone unit="page" n="14"/><lb/>iugee tres-vtile, voire neceſſaire pour<lb/>tous les gens de bien,</orig><reg>pourvoir aux affaires et sûretés de cet État, en attendant la convocation et assemblée générale des États dudit Royaume jugée très utile, voire nécessaire pour tous les gens de bien,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s84"><orig>&amp; pour ceux qui<lb/>ſont vrays &amp; naturels François, ennemis<lb/>de la tyrannie, &amp; du ioug de ſeruitude<lb/>inſuportable aux humeurs de la nation<lb/>la plus libre, la plus noble,</orig><reg>et pour ceux qui sont vrais et naturels Français, ennemis de la tyrannie, et du joug de servitude insupportable aux humeurs de la nation la plus libre, la plus noble,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s85"><orig>&amp; la plus frã¬<lb/>che qui ait iamais eſté.</orig><reg>et la plus franche qui ait jamais été.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s86"><orig>Lequel Con¬<lb/>ſeil ſ'eſtant par pluſieurs fois aſſemblé en<lb/>ceſte ville de Paris, auec les Princes Ca¬<lb/>tholiques, vnis &amp; ioincts enſemble, pour<lb/>la deffenſe &amp; manutention de la religion<lb/>Catholique, Apoſtolique &amp; Romaine,<lb/>&amp; conſeruation de ceſte Couronne:</orig><reg>Lequel Conseil s'étant par plusieurs fois assemblé en cette ville de Paris, avec les Princes Catholiques, unis et joints ensemble, pour la défense et manutention de la religion Catholique, Apostolique et Romaine, et conservation de cette Couronne:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s87"><orig>Et<lb/>apres auoir mis en conſideration les ar¬<lb/>mees &amp; forces qui ſe leuoient en diuers<lb/>endroits de ce Royaume, l'ordre qu'il<lb/>eſtoit beſoing y donner, tant pour la<lb/>ſeureté des places,</orig><reg>Et après avoir mis en considération les armées et forces qui se levaient en divers endroits de ce Royaume, l'ordre qu'il était besoin y donner, tant pour la sûreté des places,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s88"><orig>ponts, paſſages, que<lb/>pour la conduicte &amp; direction des plus<lb/>grands &amp; importãs affaires de ceſt Eſtat,<lb/>qui a touſiours eſté Royal, comme do¬<lb/>mination la plus ſeure,</orig><reg>ponts, passages, que pour la conduite et direction des plus grands et importants affaires de cet État, qui a toujours été Royal, comme domination la plus sûre,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s89"><orig>plus ſtable, &amp; de<lb/>plus longue duree, que nulle autre, &amp;<lb/>ſoubs laquelle noz predeceſſeurs ſe ſont<lb/>heureuſement &amp; ſagement maintenus,<lb/>&amp; en laquelle nous deuons &amp; deſirons<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$22/canvas"/><milestone unit="page" n="15"/><lb/>perſiſter,</orig><reg>plus stable, et de plus longue durée, que nulle autre, et sous laquelle nos prédécesseurs se sont heureusement et sagement maintenus, et en laquelle nous devons et désirons persister,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s90"><orig>à fin auſſi d'euiter toute confu¬<lb/>ſion, &amp; obuier aux inconueniens &amp; deſ¬<lb/>ordre qui en pourroit aduenir, ſ'il n'y<lb/>eſtoit promptement pourueu.</orig><reg>afin aussi d'éviter toute confusion, et obvier aux inconvénients et désordre qui en pourrait advenir, s'il n'y était promptement pourvu.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s91"><orig>Toutes<lb/>ces conſiderations requeroient neceſ¬<lb/>ſairement l'authorité de quelque bon<lb/>Chef &amp; Conducteur, qui euſt ceſte qua¬<lb/>lité de Prince, accompagné de grande<lb/>valeur &amp; experience au faict des armes<lb/>&amp; de la guerre,</orig><reg>Toutes ces considérations requéraient nécessairement l'autorité de quelque bon Chef et Conducteur, qui eût cette qualité de Prince, accompagné de grande valeur et expérience au fait des armes et de la guerre,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s92"><orig>remply des dons &amp; gra¬<lb/>ces ſpecialles de Dieu, tant de corps<lb/>que d'eſprit, &amp; de qui les merites, proü¬<lb/>eſſes &amp; ſcience militaire, grands &amp; nota¬<lb/>bles exploicts de guerre,</orig><reg resp="#relecture-claude">rempli des dons et grâces spéciales de Dieu, tant de corps que d'esprit, et de qui les mérites, prouesses et science militaire, grands et notables exploits de guerre,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s93"><orig>ſuffiſance &amp; in¬<lb/>tegrité feuſſent recogneuz, auec le zele<lb/>à la deffenſe de noſtre Religion Catho¬<lb/>lique, Apoſtolique &amp; Romaine, que lon<lb/>nous veut tout ouuertement oſter:</orig><reg>suffisance et intégrité fussent reconnus, avec le zèle à la défense de notre Religion Catholique, Apostolique et Romaine, que l'on nous veut tout ouvertement ôter:</reg></seg></p>
+        <p><seg xml:id="lepovvoiretpviss00sain_s94"><orig><lb/>SÇAVOIR FAISONS, Que nous<lb/>bien &amp; deuëment informez &amp; entiere¬<lb/>ment ſatisfaicts, de la parfaicte &amp; tres-<lb/>grande creance que Monſieur le Duc de<lb/>Mayenne,</orig><reg>SAVOIR FAISONS, Que nous bien et dûment informés et entièrement satisfaits, de la parfaite et très grande créance que Monsieur le Duc de Mayenne,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s95"><orig>Pair &amp; grand Chambellan de<lb/>France, ſ'eſt acquiſe de longue-main,<lb/>tant dedans que dehors le Royaume, par<lb/>pluſieurs grands &amp; notables exploicts<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0024.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$23/canvas"/><milestone unit="page" n="16"/><lb/>de guerre,</orig><reg>Pair et grand Chambellan de France, s'est acquise de longue-main, tant dedans que dehors le Royaume, par plusieurs grands et notables exploits de guerre,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s96"><orig>conduictes d'armees Royal¬<lb/>les, &amp; par pluſieurs actes belliqueux &amp;<lb/>memorables, qui rendent ſes merites<lb/>&amp; vertus en tres-grande &amp; tres-ſingu¬<lb/>liere recommandation enuers tous les<lb/>Eſtatz de ce Royaume: ioinct les meri¬<lb/>tes de ſes predeceſſeurs de tres-heureu¬<lb/>ſe &amp; tres-recommandable memoire.</orig><reg>conduites d'armées Royales, et par plusieurs actes belliqueux et mémorables, qui rendent ses mérites et vertus en très grande et très singulière recommandation envers tous les États de ce Royaume: joint les mérites de ses prédécesseurs de très heureuse et très recommandable mémoire.</reg></seg><seg xml:id="lepovvoiretpviss00sain_s97"><orig><lb/>Outre que nous voyons qu'il a par vne<lb/>faueur &amp; benediction de Dieu, toutes<lb/>les qualitez requiſes en vn grand Prince,<lb/>pour gouuerner vn grand Eſtat, com¬<lb/>me eſt celuy de la Couronne de France:</orig><reg>Outre que nous voyons qu'il a par une faveur et bénédiction de Dieu, toutes les qualités requises en un grand Prince, pour gouverner un grand État, comme est celui de la Couronne de France:</reg></seg><seg xml:id="lepovvoiretpviss00sain_s98"><orig><lb/>NOVS auec l'authorité, aduis &amp; con¬<lb/>ſentement des Princes, Prelatz, Sei¬<lb/>gneurs &amp; Officiers de ceſte ſaincte Vniõ,<lb/>qui ſe ſont trouuez aſſemblez audict<lb/>Conſeil,</orig><reg>NOUS avec l'autorité, avis et consentement des Princes, Prélats, Seigneurs et Officiers de cette sainte Union, qui se sont trouvés assemblés audit Conseil,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s99"><orig>AVONS deliberé, ſtatué, &amp;<lb/>ordonné, deliberons, ſtatuons &amp; or¬<lb/>donnons, Que d'oreſnauant, &amp; iuſques<lb/>à vne bonne, &amp; entiere reſolution des<lb/>Eſtatz generaux de ce Royaume,</orig><reg resp="#relecture-claude">AVONS délibéré, statué, et ordonné, délibérons, statuons et ordonnons, Que dorénavant, et jusques à une bonne, et entière résolution des États généraux de ce Royaume,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s100"><orig>leſ¬<lb/>quels ſe pourront, au plaiſir de Dieu, dãs<lb/>peu de temps aſſembler, &amp; par eux ad¬<lb/>uiſé de ce qu'il faudra arreſter:</orig><reg>lesquels se pourront, au plaisir de Dieu, dans peu de temps assembler, et par eux avisé de ce qu'il faudra arrêter:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s101"><orig>Ledict<lb/>Sieur de Mayenne CHARLES DE<fw type="quiremarks"><lb/>LORRAINE</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$24/canvas"/><milestone unit="page" n="17"/><lb/>LORRAINE, Pair &amp; grand Chambel¬<lb/>lan de France; comme eſtant auiour¬<lb/>d'huy le premier Officier de la Couron¬<lb/>ne,</orig><reg>Ledit Sieur de Mayenne CHARLES DE LORRAINE, Pair et grand Chambellan de France; comme étant aujourd'hui le premier Officier de la Couronne,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s102"><orig>aura le nom, tiltre qualité &amp; pou¬<lb/>uoir de Lieutenant General de l'Eſtat<lb/>Royal &amp; Couronne de France, &amp; qu'en<lb/>toutes Lettres patentes, Actes &amp; Expe¬<lb/>ditions concernans tant le faict de la Iu¬<lb/>ſtice,</orig><reg>aura le nom, titre qualité et pouvoir de Lieutenant Général de l'État Royal et Couronne de France, et qu'en toutes Lettres patentes, Actes et Expéditions concernant tant le fait de la Justice,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s103"><orig>que de la guerre &amp; des Finances, &amp;<lb/>de tous autres, ſon nom y ſera mis &amp; ap¬<lb/>poſé auec ledict Tiltre &amp; qualité, ſelon<lb/>la forme ſuſdicte.</orig><reg>que de la guerre et des Finances, et de tous autres, son nom y sera mis et apposé avec ledit Titre et qualité, selon la forme susdite.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s104"><orig>Auſſi qu'il y aura deux<lb/>Seels aux armes de Frãce, differends en<lb/>grandeur.</orig><reg resp="#relecture-claude">Aussi qu'il y aura deux Sceaux aux armes de France, différents en grandeur.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s105"><orig>Le grand pour le Conſeil, &amp;<lb/>le petit pour les Parlemens &amp; Chancel¬<lb/>leries, ainſi qu'il eſt accouſtumé:</orig><reg>Le grand pour le Conseil, et le petit pour les Parlements et Chancelleries, ainsi qu'il est accoutumé:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s106"><orig>L'In¬<lb/>ſcription deſquels Seels ſera, LE SEEL<lb/>DV ROYAVME DE FRANCE.</orig><reg resp="#relecture-claude">L'Inscription desquels Sceaux sera, LE SCEAU DU ROYAUME DE FRANCE.</reg></seg></p>
+        <p><seg xml:id="lepovvoiretpviss00sain_s107"><orig><lb/>SI PRIONS ET requerõs Meſſieurs les<lb/>gens tenans les Cours de Parlement de<lb/>Paris, Thoulouze, Rouen, Dijon, Aix,<lb/>Grenoble, Rennes, eſtãs de ceſte ſaincte<lb/>Vniõ,</orig><reg>SI PRIONS ET requérons Messieurs les gens tenant les Cours de Parlement de Paris, Toulouse, Rouen, Dijon, Aix, Grenoble, Rennes, étant de cette sainte Union,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s108"><orig>Chãbres des Comptes, Generaux<lb/>de la Iuſtice, Gouuerneurs, Lieutenans<lb/>generaux des Prouinces, Capitaines,<lb/>Baillifs, Seneſchaux, Preuoſts, ou leurs<fw type="quiremarks"><lb/>C</fw><pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0026.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$25/canvas"/><milestone unit="page" n="18"/><lb/>Lieutenans,</orig><reg>Chambres des Comptes, Généraux de la Justice, Gouverneurs, Lieutenants généraux des Provinces, Capitaines, Baillis, Sénéchaux, Prévôts, ou leurs Lieutenants,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s109"><orig>&amp; tous autres Iuſticiers, &amp;<lb/>Officiers, Maires, Conſuls, Capitoux,<lb/>Iuratz, Eſcheuins des bonnes villes, &amp;<lb/>tous autres Officiers, Iuges, Magiſtratz,<lb/>Gouuerneurs des villes,</orig><reg>et tous autres Justiciers, et Officiers, Maires, Consuls, Capitoux, Jurats, Échevins des bonnes villes, et tous autres Officiers, Juges, Magistrats, Gouverneurs des villes,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s110"><orig>places, &amp; lieux<lb/>forts de ce Royaume, &amp; generalement<lb/>tous les ſubiects d'iceluy chacun en ſon<lb/>reſſort &amp; endroict ſoy, &amp; autant que fai¬<lb/>re pouuons, &amp; ſur tant qu'ils ſont deſi¬<lb/>reux du bien public &amp; conſeruation de<lb/>ceſte ſaincte Vnion,</orig><reg>places, et lieux forts de ce Royaume, et généralement tous les sujets d'icelui chacun en son ressort et endroit soi, et autant que faire pouvons, et sur tant qu'ils sont désireux du bien public et conservation de cette sainte Union,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s111"><orig>en laquelle giſt tou¬<lb/>te l'eſperance de noſtre ſalut &amp; reſtaura¬<lb/>tion de ceſt Eſtat (apres Dieu) executer,<lb/>embraſſer, accomplir, &amp; effectuer ce qui<lb/>ſera ordonné par ledict Sieur Duc de<lb/>Mayenne en ladicte qualité de Lieute¬<lb/>nant General,</orig><reg>en laquelle gît toute l'espérance de notre salut et restauration de cet État (après Dieu) exécuter, embrasser, accomplir, et effectuer ce qui sera ordonné par ledit Sieur Duc de Mayenne en ladite qualité de Lieutenant Général,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s112"><orig>pour la manutention de<lb/>noſtre Religion, la ſeureté de ceſt Eſtat,<lb/>le ſoulagement du peuple, la conſerua¬<lb/>tion de ceſte Couronne à celuy à qui de<lb/>droict elle ſe trouuera appartenir.</orig><reg>pour la manutention de notre Religion, la sûreté de cet État, le soulagement du peuple, la conservation de cette Couronne à celui à qui de droit elle se trouvera appartenir.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s113"><orig>Et<lb/>pour ſ'oppoſer qu'elle ne tõbe és mains<lb/>des heretiques, en attendant ladicte aſ¬<lb/>ſemblee &amp; conuocation generalle des<lb/>Eſtatz.</orig><reg>Et pour s'opposer qu'elle ne tombe ès mains des hérétiques, en attendant ladite assemblée et convocation générale des États.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s114"><orig>EN TESMOIN dequoy nous<lb/>auons faict mettre à ces preſentes le Seel<pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$26/canvas"/><milestone unit="page" n="19"/><lb/>de ce Royaume.</orig><reg resp="#relecture-claude">EN TÉMOIN de quoi nous avons fait mettre à ces présentes le Sceau de ce Royaume.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s115"><orig>Donné à Paris le qua¬<lb/>trieſme Mars, l'an de grace mil cinq cens<lb/>quatre vingts-neuf.</orig><reg resp="#relecture-claude">Donné à Paris le quatrième Mars, l'an de grâce mil cinq cent quatre-vingt-neuf.</reg></seg></p>
+        <signed>
+          <seg xml:id="lepovvoiretpviss00sain_s116">
+            <orig><lb/>PAR LE CONSEIL GENERAL,</orig>
+            <reg>PAR LE CONSEIL GÉNÉRAL,</reg>
+          </seg>
+        </signed>
+        <signed>
+          <seg xml:id="lepovvoiretpviss00sain_s117">
+            <orig><lb/>Signé,<lb/>SENAVLT.</orig>
+            <reg>Signé, SENAULT.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p rend="styled"><seg xml:id="lepovvoiretpviss00sain_s118"><orig><lb/>Regiſtré, ouy le Procureur general, comme il<lb/>eſt contenu és regiſtres des ſept &amp; neufieſme de<lb/>ce moys.</orig><reg>Registré, ouï le Procureur général, comme il est contenu ès registres des sept et neuvième de ce mois.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s119"><orig>A Paris en Parlement le neufieſme<lb/>iour de Mars l'an mil cinq cens quatre vingts<lb/>neuf.</orig><reg resp="#relecture-claude">À Paris en Parlement le neuvième jour de Mars l'an mil cinq cent quatre-vingt-neuf.</reg></seg></p>
+        <signed>
+          <seg xml:id="lepovvoiretpviss00sain_s120">
+            <orig><lb/>Signé,<lb/>DV-TILLET.</orig>
+            <reg>Signé, DU-TILLET.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <p rend="styled">
+          <seg xml:id="lepovvoiretpviss00sain_s121">
+            <orig><lb/>Regiſtré, ſemblablement en la Chambre des<lb/>Comptes, Ouy le Procureur general, le vingt<lb/>huictieſme iour d'Auril l'an mil cinq cens<lb/>quatre vingts neuf.</orig>
+            <reg resp="#relecture-claude">Registré, semblablement en la Chambre des Comptes, Ouï le Procureur général, le vingt-huitième jour d'Avril l'an mil cinq cent quatre-vingt-neuf.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="lepovvoiretpviss00sain_s122">
+            <orig><lb/>Signé,<lb/>DANES.</orig>
+            <reg>Signé, DANES.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0028.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$27/canvas"/>
+        <p rend="styled">
+          <seg xml:id="lepovvoiretpviss00sain_s123">
+            <orig><lb/>Regiſtré, en la Cour des Aydes, Ouy le Pro¬<lb/>cureur general, le quatrieſme iour de May l'an<lb/>mil cinq cens quatre vingts &amp; neuf.</orig>
+            <reg resp="#relecture-claude">Registré, en la Cour des Aides, Ouï le Procureur général, le quatrième jour de Mai l'an mil cinq cent quatre-vingt-et-neuf.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="lepovvoiretpviss00sain_s124">
+            <orig><lb/>Signé,<lb/>PONCET.</orig>
+            <reg>Signé, PONCET.</reg>
+          </seg>
+        </signed>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0029.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$28/canvas"/>
+        <head>
+          <seg xml:id="lepovvoiretpviss00sain_s125">
+            <orig><lb/>Extraict du priuilege.</orig>
+            <reg>Extrait du privilège.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lepovvoiretpviss00sain_s126"><orig><lb/><hi rend="drop-capital">P</hi>AR priuilege donné &amp; octroyé, par<lb/>Meſſieurs du Conſeil general de la<lb/>ſaincte Vniõ des Catholiques: à Ni¬<lb/>colas Niuelle, &amp; Rolin Thierry, Li¬<lb/>braire &amp; Imprimeur:</orig><reg>PAR privilège donné et octroyé, par Messieurs du Conseil général de la sainte Union des Catholiques: à Nicolas Nivelle, et Rolin Thierry, Libraire et Imprimeur:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s127"><orig>Il leur eſt permis d'im¬<lb/>primer:</orig><reg>Il leur est permis d'imprimer:</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s128"><orig>Le pouuoir &amp; puißance, &amp;c.</orig><reg resp="#relecture-claude">Le pouvoir et puissance, etc.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s129"><orig>Et tout ce<lb/>qui ſera ordonné &amp; procedera d'iceluy.</orig><reg>Et tout ce qui sera ordonné et procédera d'icelui.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s130"><orig>Et<lb/>ſont faictes deffences à tous autres Libraires<lb/>&amp; Imprimeurs, d'imprimer ou faire impri¬<lb/>mer, ny expoſer en vente ledit Pouuoir, ou<lb/>ce qui ſera fait &amp; arreſté doreſ-enauant audit<lb/>Conſeil,</orig><reg resp="#relecture-claude">Et sont faites défenses à tous autres Libraires et Imprimeurs, d'imprimer ou faire imprimer, ni exposer en vente ledit Pouvoir, ou ce qui sera fait et arrêté dorénavant audit Conseil,</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s131"><orig>ſur peine de confiſcatiõ des exemplai¬<lb/>res, &amp; d'amende extraordinaire, ainſi que plus<lb/>à plein eſt contenu par ledict Priuilege.</orig><reg>sur peine de confiscation des exemplaires, et d'amende extraordinaire, ainsi que plus à plein est contenu par ledit Privilège.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s132"><orig>Donné<lb/>à Paris le 18.</orig><reg>Donné à Paris le 18.</reg></seg> <seg xml:id="lepovvoiretpviss00sain_s133"><orig>Auril, 1589.</orig><reg>Avril, 1589.</reg></seg></p>
+        <signed>
+          <seg xml:id="lepovvoiretpviss00sain_s134">
+            <orig><lb/>Signé,<lb/>SENAVLT.</orig>
+            <reg>Signé, SENAULT.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lepovvoiretpviss00sain%2Flepovvoiretpviss00sain_jp2.zip%2Flepovvoiretpviss00sain_jp2%2Flepovvoiretpviss00sain_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/lepovvoiretpviss00sain$35/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

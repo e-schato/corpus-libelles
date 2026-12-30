@@ -1,0 +1,896 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Les dovze reigles dv Seignevr Iean Pic de la Mirandole: lesquelles adressent l'homme au combat spirituel, pour s'acheminer à la vertu, &amp; resister aux tentations du monde. Traduites de latin en francois,</title>
+        <author>
+          <persName>Pico della Mirandola, Giovanni (1463-1494)</persName>
+        </author>
+        <author>
+          <persName>Coras, Jean de</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="22">22 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0266</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Pico della Mirandola, Giovanni (1463-1494)</persName>
+          </author>
+          <author>
+            <persName>Coras, Jean de</persName>
+          </author>
+          <title>Les dovze reigles dv Seignevr Iean Pic de la Mirandole: lesquelles adressent l'homme au combat spirituel, pour s'acheminer à la vertu, &amp; resister aux tentations du monde. Traduites de latin en francois,</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>A. Vincent</publisher>
+          <date when="1565">1565</date>
+          <extent>[179]-192 p. 16 cm.</extent>
+          <idno type="OCLC">66274029</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1565p</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">lesdovzereiglesd00pico</idno>
+                <idno type="ARK">ark:/13960/t14n4kn5b</idno>
+                <ref target="https://archive.org/details/lesdovzereiglesd00pico">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/lesdovzereiglesd00pico/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Brit. Mus. French books, 1470-1600 p. 424</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="RunningTitleZone">
+            <catDesc>titre courant</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-09">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-09">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-09">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0266</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$1/canvas"/>
+        <note type="handwritten"><lb/>ecpt</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$4/canvas"/>
+        <note type="handwritten"><lb/>48^e Cart m 12.</note>
+        <note type="handwritten"><lb/>1565</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="lesdovzereiglesd00pico_s1">
+              <orig><lb/>LES</orig>
+              <reg>LES</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s2">
+              <orig><lb/>DOVZE REI¬<lb/>GLES, DV SEIGNEVR</orig>
+              <reg>DOUZE RÈGLES, DU SEIGNEUR</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s3">
+              <orig><lb/>Iean Pic de la Mirandole: leſquel¬<lb/>les adreſſent l'homme au combat</orig>
+              <reg>Jean Pic de La Mirandole: lesquelles adressent l'homme au combat</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s4">
+              <orig><lb/>ſpirituel, pour s'acheminer à la</orig>
+              <reg>spirituel, pour s'acheminer à la</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s5">
+              <orig><lb/>vertu, &amp; reſiſter aux tentations</orig>
+              <reg>vertu, et résister aux tentations</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s6">
+              <orig><lb/>du monde.</orig>
+              <reg>du monde.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s7">
+              <orig><lb/>Traduites de Latin en Francois, par Mon¬<lb/>ſieur M. Jean de Coras, Docteur és droicts, &amp;</orig>
+              <reg>Traduites de Latin en Français, par Monsieur M. Jean de Coras, Docteur ès droits, et</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s8">
+              <orig><lb/>Conſeiller du Roy, au Parlement de Toloſe.</orig>
+              <reg>Conseiller du Roi, au Parlement de Toulouse.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s9">
+              <orig><lb/>A LYON.</orig>
+              <reg>À LYON.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s10">
+              <orig><lb/>PARANTOINE VINCENT.</orig>
+              <reg resp="#relecture-claude">PAR ANTOINE VINCENT.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s11">
+              <orig><lb/>M. D. LXV.</orig>
+              <reg>M. D. LXV.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s12">
+              <orig><lb/>Auec priuilege du Roy.<pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$5/canvas"/><milestone unit="page" n="180"/></orig>
+              <reg>Avec privilège du Roi.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>+</note>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1565p</note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s13">
+            <orig><lb/>A IEANNE DE CORAS<lb/>ma fille.</orig>
+            <reg>À JEANNE DE CORAS ma fille.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s14"><orig><lb/><hi rend="drop-capital">B</hi>IEN que les forces de nature, (ma fil¬<lb/>le) vous puiſſent, &amp; doyuent ſuffiſammẽt<lb/>inciter à vous ſouuenir de moy, durãt ces<lb/>deux mois de mon voyage: ay-ie neantmoins vou¬<lb/>lu,</orig><reg>BIEN que les forces de nature, (ma fille) vous puissent, et doivent suffisamment inciter à vous souvenir de moi, durant ces deux mois de mon voyage: ai-je néanmoins voulu,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s15"><orig>comme par vn memorial vous laiſſer ce petit<lb/>œuure(que i'ay rendu pour voſtre inſtruction, de<lb/>Latin en Francois) contenant les douze enſeigne¬<lb/>mens, qu'vne perſonne telle que vous,</orig><reg resp="#relecture-claude">comme par un mémorial vous laisser ce petit œuvre (que j'ai rendu pour votre instruction, de Latin en Français) contenant les douze enseignements, qu'une personne telle que vous,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s16"><orig>à qui l'aage<lb/>ne peut encore auoir apporté grande doctrine, ou<lb/>experience, doit diligemmẽt apprendre, &amp; engra¬<lb/>uer ſoigneuſement dans ſon cœur, pour s'en ſeruir<lb/>d'armes,</orig><reg>à qui l'âge ne peut encore avoir apporté grande doctrine, ou expérience, doit diligemment apprendre, et engraver soigneusement dans son cœur, pour s'en servir d'armes,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s17"><orig>&amp; de defenſe, en temps &amp; lieu contre les<lb/>tentations du monde.</orig><reg>et de défense, en temps et lieu contre les tentations du monde.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s18"><orig>Lequel œuure ie vous donne,<lb/>à la charge d'y ietter les yeux ſi ſouuent, qu'il de¬<lb/>meure perpetuellement empreint en voſtre memoi¬<lb/>re.</orig><reg>Lequel œuvre je vous donne, à la charge d'y jeter les yeux si souvent, qu'il demeure perpétuellement empreint en votre mémoire.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s19"><orig>En quoy ie cognoiſtray, (ma fille) quelle affection<lb/>vous auez à ſeruir, &amp; honnorer Dieu, à ſuyure la<lb/>vertu, &amp; à obeir à voſtre pere, qui le vous cõman¬<lb/>de: &amp; prie Ieſus Chriſt, dreſſer en tout vos inten¬<lb/>tions. de Toloſe, ce 18.</orig><reg>En quoi je connaîtrai, (ma fille) quelle affection vous avez à servir, et honorer Dieu, à suivre la vertu, et à obéir à votre père, qui le vous commande: et prie Jésus Christ, dresser en tout vos intentions. de Toulouse, ce 18.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s20"><orig>Septembre 1559.<fw type="quiremarks"><lb/>LES</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$6/canvas"/><note type="handwritten"><lb/>48-1127</note><milestone unit="page" n="181"/></orig><reg>Septembre 1559.</reg></seg></p>
+      </div>
+      <div>
+        <head><seg xml:id="lesdovzereiglesd00pico_s21"><orig><lb/>LES DOVZE REIGLES,<lb/>de Iean Pic de la Mirandole:</orig><reg>LES DOUZE RÈGLES, de Jean Pic de La Mirandole:</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s22"><orig>Leſ¬<lb/>quelles adreſſent, &amp; incitẽt l'hõ¬<lb/>me au combat ſpirituel, pour s'a¬<lb/>cheminer à la vertu, &amp; reſiſter aux<lb/>tentations du monde.</orig><reg>Lesquelles adressent, et incitent l'homme au combat spirituel, pour s'acheminer à la vertu, et résister aux tentations du monde.</reg></seg></head>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s23">
+            <orig><lb/>Premiere Reigle,</orig>
+            <reg>Première Règle,</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s24"><orig><lb/><hi rend="drop-capital">S</hi>I LA voye de vertu, ſemble à<lb/>l'hõme dure, ou par trop mal¬<lb/>aiſee, par ce qu'il luy cõuiẽt ba¬<lb/>tailler continuellement contre<lb/>la chair, le diable, &amp; le monde:</orig><reg resp="#relecture-claude">SI LA voie de vertu, semble à l'homme dure, ou par trop malaisée, parce qu'il lui convient batailler continuellement contre la chair, le diable, et le monde:</reg></seg><seg xml:id="lesdovzereiglesd00pico_s25"><orig><lb/>Il ſe doit ſouuenir auſsi, que le chemin de vo¬<lb/>lupté eſt plus faſcheux &amp; penible.</orig><reg>Il se doit souvenir aussi, que le chemin de volupté est plus fâcheux et pénible.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s26"><orig>Et par ain¬<lb/>ſi, que quelle voye que l'hõme ſache choiſir<lb/>&amp; eſlire, encore ſelon le mõde, il luy faut ſans<lb/>doute ſouffrir beaucoup de choſes plus aſ¬<lb/>pres, contraires, &amp; incommodes.</orig><reg>Et par ainsi, que quelle voie que l'homme sache choisir et élire, encore selon le monde, il lui faut sans doute souffrir beaucoup de choses plus âpres, contraires, et incommodes.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s27">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s28">
+            <orig><lb/>L'homme doit ramenteuoir auſsi, qu'aux<lb/>affaires du monde, on pratique &amp; cõbat, non<lb/>ſeulement auec plus grãd' peine: mais encore<lb/>plus longuemẽt, &amp; ſans profit aucun, auſquel¬<lb/>les le trauail eſt fin de trauail, la peine fin de<fw type="quiremarks"><lb/>M.iii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$7/canvas"/><milestone unit="page" n="182"/><lb/>peine. &amp; la recompenſe finale, vn tourment<lb/>eternel.</orig>
+            <reg>L'homme doit ramentevoir aussi, qu'aux affaires du monde, on pratique et combat, non seulement avec plus grand' peine: mais encore plus longuement, et sans profit aucun, auxquelles le travail est fin de travail, la peine fin de peine. et la récompense finale, un tourment éternel.</reg>
+          </seg>
+        </p>
+        <fw type="runningTitle"><lb/>LES DOVZE REIGLES</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s29">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s30"><orig><lb/>Dauantage faut que l'homme ſe reduiſe<lb/>en memoire, eſtre vne trop grand folie, de<lb/>croire qu'on puiſſe paruenir au ciel, &amp; en l'e¬<lb/>ternelle beatitude, ſi ce n'eſt par ce cõbat: cõ¬<lb/>me auſsi Ieſus Chriſt noſtre chef^a, ne voulut<lb/>point mõter aux cieux que par la croix^b.</orig><reg>Davantage faut que l'homme se réduise en mémoire, être une trop grand folie, de croire qu'on puisse parvenir au ciel, et en l'éternelle béatitude, si ce n'est par ce combat: comme aussi Jésus Christ notre chef^a, ne voulut point monter aux cieux que par la croix^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s31"><orig>Car<lb/>il faloit (dit l'Eſcriture) qu'il ſouffriſt beau¬<lb/>coup de choſes, qu'il fuſt reprouué des anciẽs,<lb/>&amp; mis à mort, &amp; ainſi entraſt en ſa gloire^c.</orig><reg resp="#relecture-claude">Car il fallait (dit l'Écriture) qu'il souffrît beaucoup de choses, qu'il fût réprouvé des anciens, et mis à mort, et ainsi entrât en sa gloire^c.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s32"><orig>Or<lb/>le ſeruiteur n'eſt point plus grand, ni de meil¬<lb/>leure cõdition, que ſon ſeigneur &amp; maiſtre^d.</orig><reg>Or le serviteur n'est point plus grand, ni de meilleure condition, que son seigneur et maître^d.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s33">
+              <orig><lb/>a j. Corin.xj.</orig>
+              <reg resp="#relecture-claude">a i. Corin.xi.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s34">
+              <orig><lb/>Epheſiens v.<lb/>Coloſsiens j.</orig>
+              <reg>Éphésiens v. Colossiens i.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s35">
+              <orig><lb/>b Luc xxiiij.</orig>
+              <reg>b Luc xxiiii.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s36">
+              <orig><lb/>c Marc viij.</orig>
+              <reg>c Marc viii.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s37">
+              <orig><lb/>Luc xxiiij.</orig>
+              <reg>Luc xxiiii.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s38">
+              <orig><lb/>d Iean xiij.<lb/>&amp;.xv.</orig>
+              <reg resp="#relecture-claude">d Jean xiii. et .xv.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s39">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s40"><orig><lb/>En outre ne faut prendre à regret ce com¬<lb/>bat. ains pluſtoſt le deſirer, quand bien nous<lb/>n'en deurions rapporter autre loyer, ou guer¬<lb/>don, que d'obeir au cõmandemẽt du ſeigneur<lb/>Dieu, &amp; nous cõformer à la volonté de Ieſus<lb/>Chriſt ſon fils.</orig><reg>En outre ne faut prendre à regret ce combat. ains plutôt le désirer, quand bien nous n'en devrions rapporter autre loyer, ou guerdon, que d'obéir au commandement du seigneur Dieu, et nous conformer à la volonté de Jésus Christ son fils.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s41"><orig>Et toutes fois &amp; quantes, reſi¬<lb/>ſtant à quelque tentation, tu fais violence à<lb/>l'vn de tes ſens, il te conuient penſer, à quelle<lb/>partie de la croix tu te cõformes. comme par<lb/>exemple: lors que reſiſtant à la gourmandiſe,</orig><reg resp="#relecture-claude">Et toutes fois et quantes, résistant à quelque tentation, tu fais violence à l'un de tes sens, il te convient penser, à quelle partie de la croix tu te conformes. comme par exemple: lorsque résistant à la gourmandise,</reg></seg><seg xml:id="lesdovzereiglesd00pico_s42"><orig><lb/>tu affliges ton gouſt, ſouuiẽne-toy que Ieſus<lb/>Chriſt tõ ſauueur fut abreuué ſur la croix, de<lb/>fiel &amp; de vinaigre^e.</orig><reg resp="#relecture-claude">tu affliges ton goût, souvienne-toi que Jésus Christ ton sauveur fut abreuvé sur la croix, de fiel et de vinaigre^e.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s43"><orig>Et quand tu retireras ta<lb/>main de prendre quelque choſe d'autruy, qui<lb/>toutesfois te plaiſt, &amp; t'agree: conſidere auſsi,<lb/>les mains de Ieſus Chriſt auoir eſté fichees,</orig><reg resp="#relecture-claude">Et quand tu retireras ta main de prendre quelque chose d'autrui, qui toutefois te plaît, et t'agrée: considère aussi, les mains de Jésus Christ avoir été fichées,</reg></seg><note><p><seg xml:id="lesdovzereiglesd00pico_s50"><orig><lb/>e Mat.xxvij.</orig><reg resp="#relecture-claude">e Mat.xxvii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s51"><orig><lb/>Marc xv.</orig><reg>Marc xv.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s52"><orig><lb/>Luc xxiij.</orig><reg>Luc xxiii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s53"><orig><lb/>Iean xix.</orig><reg>Jean xix.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s44"><orig><fw type="quiremarks"><lb/>&amp; eſtendues</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$8/canvas"/><fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw><milestone unit="column" n="1"/><lb/>&amp; eſtendues pour toy ſur l'arbre de la croix.<lb/>&amp; ſi tu reſiſtes à orgueil, ſouuienne-toy, que<lb/>Ieſus Chriſt ton redempteur eſtant en forme<lb/>de Dieu,</orig><reg>et étendues pour toi sur l'arbre de la croix. et si tu résistes à orgueil, souvienne-toi, que Jésus Christ ton rédempteur étant en forme de Dieu,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s45"><orig>s'eſt humilié ſoy-meſmes, &amp; aneanti<lb/>pour toy, prenant forme d'vn ſeruiteur, &amp; a<lb/>eſté obeiſſãt, iuſques à la mort, voire à la mort<lb/>de la croix^a.</orig><reg resp="#relecture-claude">s'est humilié soi-même, et anéanti pour toi, prenant forme d'un serviteur, et a été obéissant, jusques à la mort, voire à la mort de la croix^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s46"><orig>Et quãd par quelque tẽtatiõ tu es<lb/>eſmeu à ire &amp; courroux, tu dois rememorer,<lb/>que Ieſus Chriſt eſtant Dieu, &amp; de tous les<lb/>hommes le plus iuſte, s'eſt veu prins,</orig><reg>Et quand par quelque tentation tu es ému à ire et courroux, tu dois remémorer, que Jésus Christ étant Dieu, et de tous les hommes le plus juste, s'est vu pris,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s47"><orig>&amp; mené<lb/>comme vn larron, outragé de toutes eſpeces<lb/>d'opprobres: iuſques à luy cracher au viſage,<lb/>flagellé, coronné d'eſpines poignantes, nauré<lb/>en toutes les parties de ſon precieux corps: &amp;<lb/>en fin crucifié au milieu de deux brigans,</orig><reg>et mené comme un larron, outragé de toutes espèces d'opprobres: jusques à lui cracher au visage, flagellé, couronné d'épines poignantes, navré en toutes les parties de son précieux corps: et enfin crucifié au milieu de deux brigands,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s48"><orig>re¬<lb/>puté auec les iniques^b.</orig><reg>réputé avec les iniques^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s49"><orig>Toutesfois ne monſtra<lb/>il oncques le moindre ſigne de courroux, ou<lb/>d'indignation. ains au contraire ſouffroit tou¬<lb/>tes choſes patiemment, &amp; reſpondoit à tous,<lb/>auec grande douleur, &amp; manſuetude^c.</orig><reg>Toutefois ne montra il oncques le moindre signe de courroux, ou d'indignation. ains au contraire souffrait toutes choses patiemment, et répondait à tous, avec grande douleur, et mansuétude^c.</reg></seg></p>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s54">
+            <orig><lb/>Ainſi diſcourant par le menu ces choſes, tu<lb/>trouueras, qu'il n'y a paſsiõ, ni tormẽt, lequel<lb/>patiemment ſouffert, &amp; enduré, ne te donne<lb/>conſolatiõ, te rendãt en quelque partie ſem¬<lb/>blable &amp; conforme à Ieſus Chriſt, Sauueur de<lb/>tout le monde.</orig>
+            <reg resp="#relecture-claude">Ainsi discourant par le menu ces choses, tu trouveras, qu'il n'y a passion, ni tourment, lequel patiemment souffert, et enduré, ne te donne consolation, te rendant en quelque partie semblable et conforme à Jésus Christ, Sauveur de tout le monde.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s55">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s56"><orig><lb/>Il eſt treſ-neceſſaire rememorer auſsi, qu'il<lb/>ne conuient pas s'endormir, ne fier en ceſte<lb/>patience, ou en autre quelconques humain re<lb break="no"/>mede:</orig><reg>Il est très nécessaire remémorer aussi, qu'il ne convient pas s'endormir, ne fier en cette patience, ou en autre quelconques humain remède:</reg></seg> <note><p><seg xml:id="lesdovzereiglesd00pico_s61"><orig><lb/>a Philip.ij.</orig><reg resp="#relecture-claude">a Philip.ii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s62"><orig><lb/>b Marc xv.</orig><reg>b Marc xv.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s63"><orig><lb/>c Luc xxij.</orig><reg>c Luc xxii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s64"><orig><lb/>Marc xv.</orig><reg>Marc xv.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s57"><orig>Mais ſ'appuyer ſeulement aux merites<milestone unit="page" n="183"/><fw type="quiremarks"><lb/>M.iiii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$9/canvas"/><milestone unit="page" n="184"/><fw type="runningTitle"><lb/>LES DOVZE REIGLES</fw><lb/>de la paſsion &amp; incomprehenſible vertu de<lb/>Ieſus Chriſt, qui dit à ſes diſciples, Vous endu¬<lb/>rez des afflictions au mõde: mais fiez-vous en<lb/>moy,</orig><reg resp="#relecture-claude">Mais s'appuyer seulement aux mérites de la passion et incompréhensible vertu de Jésus Christ, qui dit à ses disciples, Vous endurez des afflictions au monde: mais fiez-vous en moi,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s58"><orig>&amp; ayez bon courage. car i'ay vaincu le<lb/>monde^a. &amp; ailleurs, Maintenãt le prince de ce<lb/>mõde ſera ietté dehors. &amp; moy, ſi ie ſuis eſle¬<lb/>ué de la terre,</orig><reg>et ayez bon courage. car j'ai vaincu le monde^a. et ailleurs, Maintenant le prince de ce monde sera jeté dehors. et moi, si je suis élevé de la terre,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s59"><orig>(c'eſt à dire pendu pour mourir<lb/>en croix) ie tireray tout à moy-meſme^b.</orig><reg>(c'est à dire pendu pour mourir en croix) je tirerai tout à moi-même^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s60"><orig>De¬<lb/>mãdons dõcques ſon aide, par cõtinuelle orai<lb break="no"/>ſon: &amp; ayons fiãce, &amp; colloquõs toute noſtre<lb/>eſperãce en la ſeule vertu de Ieſus Chriſt. par<lb/>laquelle nous-nous pouuõs aſſeurer de vain¬<lb/>cre le monde, &amp; ſurmonter noſtre aduerſaire<lb/>le diable.</orig><reg>Demandons donc son aide, par continuelle oraison: et ayons fiance, et colloquons toute notre espérance en la seule vertu de Jésus Christ. par laquelle nous nous pouvons assurer de vaincre le monde, et surmonter notre adversaire le diable.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s65">
+              <orig><lb/>a Iean xvij.</orig>
+              <reg>a Jean xvii.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s66">
+              <orig><lb/>b Iean xiij.</orig>
+              <reg>b Jean xiii.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s67">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s68">
+            <orig><lb/>L'homme n'aura pas vaincue vne tẽtation,<lb/>que ſoudain l'autre ne ſe preſente. parce que<lb/>Satan commun ennemi des hõmes, nous en¬<lb/>uironne iour &amp; nuict, cõme vn lion bruyãt à<lb/>l'entour, cerchãt quelqu'vn pour le deuorer^c.</orig>
+            <reg resp="#relecture-claude">L'homme n'aura pas vaincue une tentation, que soudain l'autre ne se présente. parce que Satan commun ennemi des hommes, nous environne jour et nuit, comme un lion bruyant à l'entour, cherchant quelqu'un pour le dévorer^c.</reg>
+          </seg>
+          <seg xml:id="lesdovzereiglesd00pico_s69">
+            <orig><lb/>Par ainſi faut, que l'hõme penſe luy reſiſter,<lb/>veillant en oraiſon fort &amp; ferme en la foy. &amp;<lb/>dire auec le Prophete, Ie me tiendray ſur ma<lb/>garde, &amp; me colloqueray ſur la fortereſſe,<lb/>eſpiant pour voir, qu'eſt ce qu'on me dira, &amp;<lb/>ce que ie doy reſpondre^d.</orig>
+            <reg>Par ainsi faut, que l'homme pense lui résister, veillant en oraison fort et ferme en la foi. et dire avec le Prophète, Je me tiendrai sur ma garde, et me colloquerai sur la forteresse, épiant pour voir, qu'est ce qu'on me dira, et ce que je dois répondre^d.</reg>
+          </seg>
+        </p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s70">
+              <orig><lb/>c j. de S. Pier¬<lb/>re v.</orig>
+              <reg>c i. de S. Pierre v.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s71">
+              <orig><lb/>d Abacuc.ij.</orig>
+              <reg resp="#relecture-claude">d Habacuc.ii.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s72">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s73"><orig><lb/>Il faut encore que l'hõme taſche nõ ſeule¬<lb/>mẽt de n'eſtre point vaincu de ſon aduerſaire<lb/>Satan, quand il le tẽte: mais encore de vaincre<lb/>ce cruel ennemi. c'eſt à dire,</orig><reg>Il faut encore que l'homme tâche non seulement de n'être point vaincu de son adversaire Satan, quand il le tente: mais encore de vaincre ce cruel ennemi. c'est à dire,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s74"><orig>nõ ſeulemẽt n'o¬<fw type="quiremarks"><lb/>beir</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$10/canvas"/><milestone unit="page" n="185"/><lb/>beir, ni t'abãdonner à la tẽtation qu'il te pre¬<lb/>ſente: mais encore faire tõ profit de la choſe<lb/>d'où il t'auoit tẽté, &amp; de laquelle il te penſoit<lb/>attirer à ſoy. cõme par exẽple:</orig><reg>non seulement n'obéir, ni t'abandonner à la tentation qu'il te présente: mais encore faire ton profit de la chose d'où il t'avait tenté, et de laquelle il te pensait attirer à soi. comme par exemple:</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s75"><orig>S'il te preſen¬<lb/>toit quelque tienne œuure bonne à fin de te<lb/>faire enorgueillir, &amp; tresbucher en la foſſe de<lb/>vaine gloire, il te faut promptement reietter<lb/>de toy ceſte bõne œuure,</orig><reg>S'il te présentait quelque tienne œuvre bonne afin de te faire enorgueillir, et trébucher en la fosse de vaine gloire, il te faut promptement rejeter de toi cette bonne œuvre,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s76"><orig>ne l'aduouant, ni re¬<lb/>cognoiſſant pour tiẽne, &amp; l'attribuer au ſeul<lb/>Dieu, duquel toute bonne choſe procede^a. &amp;<lb/>pẽſer auec Dauid, Que tous les hõmes decli¬<lb/>nent,</orig><reg resp="#relecture-claude">ne l'avouant, ni reconnaissant pour tienne, et l'attribuer au seul Dieu, duquel toute bonne chose procède^a. et penser avec David, Que tous les hommes déclinent,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s77"><orig>&amp; ſont faits abominables deuãt Dieu.<lb/>deſquels n'en y a pas vn ſeul qui face biẽ^b Et<lb/>par ainſi, que ceſte bõne œuure que le diable<lb/>pour te circonuenir te preſente cõme tienne,</orig><reg>et sont faits abominables devant Dieu. desquels n'en y a pas un seul qui fasse bien^b Et par ainsi, que cette bonne œuvre que le diable pour te circonvenir te présente comme tienne,</reg></seg><seg xml:id="lesdovzereiglesd00pico_s78"><orig><lb/>n'eſt d'autre q̃ de Dieu, lequel en t'humiliãt,<lb/>tu dois humblemẽt remercier, de ce qu'il luy<lb/>a pleu te deſpartir ſes benefices.</orig><reg resp="#relecture-claude">n'est d'autre que de Dieu, lequel en t'humiliant, tu dois humblement remercier, de ce qu'il lui a plu te départir ses bénéfices.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s79">
+              <orig><lb/>a Iaques j.</orig>
+              <reg>a Jacques i.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s80">
+              <orig><lb/>b Pſeau.liiij</orig>
+              <reg resp="#relecture-claude">b Pseau.liiii</reg>
+            </seg>
+          </p>
+        </note>
+        <fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s81">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s82"><orig><lb/>Quand tu cõbas contre le diable, faut que<lb/>ce ſoit à telle intention, que tu gaigneras à ce<lb/>coup ſur luy la victoire, &amp; par là vne paix per<lb break="no"/>petuelle: eſperant q̃ le bon Dieu te fera ceſte<lb/>grace,</orig><reg resp="#relecture-claude">Quand tu combats contre le diable, faut que ce soit à telle intention, que tu gagneras à ce coup sur lui la victoire, et par là une paix perpétuelle: espérant que le bon Dieu te fera cette grâce,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s83"><orig>que le diable ſurmonté de toy, &amp; cõfus<lb/>de ta victoire, ne reuiẽdra plus deſormais par<lb/>tentation t'aſſaillir.</orig><reg>que le diable surmonté de toi, et confus de ta victoire, ne reviendra plus désormais par tentation t'assaillir.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s84"><orig>Toutesfois quãd tu auras<lb/>vaincu, il te faut neãtmoins tenir ſur ta garde,<lb/>cõme ſi derechef, &amp; biẽ toſt tu deuois rẽtrer<lb/>au cõbat cõtre luy. de maniere que au cõbat,<lb/>tu ſois touſiours ſouuenãt de la victoire. &amp; de<lb/>meſmes en la victoire, te ſouuenãt du cõbat.<pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$11/canvas"/><milestone unit="page" n="186"/></orig><reg>Toutefois quand tu auras vaincu, il te faut néanmoins tenir sur ta garde, comme si derechef, et bientôt tu devais rentrer au combat contre lui. de manière que au combat, tu sois toujours souvenant de la victoire. et de mêmes en la victoire, te souvenant du combat.</reg></seg></p>
+        <fw type="runningTitle"><lb/>LES DOVZE REIGLES</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s85">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s86"><orig><lb/>Bien que par la grace de Dieu, tu te ſentes<lb/>bien muni &amp; fortifié de toutes pars, pour re¬<lb/>ſiſter à l'ennemi, ne dois-tu pourtant moins<lb/>fuir, pour cela, les occaſiõs de pecher.</orig><reg>Bien que par la grâce de Dieu, tu te sentes bien muni et fortifié de toutes parts, pour résister à l'ennemi, ne dois-tu pourtant moins fuir, pour cela, les occasions de pécher.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s87"><orig>Car cõ¬<lb/>me le ſage a laiſſé eſcrit, Celuy qui aime le pe¬<lb/>ril, perira en iceluy^a.</orig><reg>Car comme le sage a laissé écrit, Celui qui aime le péril, périra en icelui^a.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s88">
+              <orig><lb/>a Eccleſiaſti¬<lb/>que iij.</orig>
+              <reg>a Ecclésiastique iii.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s89">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s90"><orig><lb/>Il eſt de beſoin d'obuier du cõmencemẽt,<lb/>tant qu'il eſt poſsible, aux tentations, &amp; froiſ¬<lb/>ſer les enfans de Babylon à la pierre^b. c'eſt à<lb/>dire, à Ieſus Chriſt, qui eſt la vraye pierre^c, ſur<lb/>laquelle eſt baſtie l'Egliſe chreſtienne^d.</orig><reg>Il est de besoin d'obvier du commencement, tant qu'il est possible, aux tentations, et froisser les enfants de Babylone à la pierre^b. c'est à dire, à Jésus Christ, qui est la vraie pierre^c, sur laquelle est bâtie l'Église chrétienne^d.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s91"><orig>Car<lb/>quand la maladie eſt auancee, &amp; a trainé lon¬<lb/>guement ſur la perſonne, la medecine le plus<lb/>ſouuent vient trop tard.</orig><reg>Car quand la maladie est avancée, et a traîné longuement sur la personne, la médecine le plus souvent vient trop tard.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s92">
+              <orig><lb/>b Pſeaume.<lb/>cxxxvij.<lb/>c j.Corin. x.<lb/>d Matth.xvj.</orig>
+              <reg resp="#relecture-claude">b Psaume. cxxxvii. c i.Corin. x. d Matth.xvi.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s93">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s94"><orig><lb/>Iaçoit qu'au conflit de la tẽtation, le cõbat<lb/>ſemble eſtre dur, &amp; fort amer.</orig><reg>Jaçoit qu'au conflit de la tentation, le combat semble être dur, et fort amer.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s95"><orig>Toutesfois de<lb/>vaincre la tentation, eſt vne choſe ſans cõpa¬<lb/>raiſon plus douce, plaiſante, &amp; agreable, que<lb/>de ſuyure le peché, auquel la tentation nous<lb/>appelle incline.</orig><reg>Toutefois de vaincre la tentation, est une chose sans comparaison plus douce, plaisante, et agréable, que de suivre le péché, auquel la tentation nous appelle incline.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s96"><orig>En quoy certes pluſieurs ſont<lb/>grandemẽt deceus, qui ne parangonnẽt point<lb/>la douleur de la victoire, au plaiſir du peché.</orig><reg>En quoi certes plusieurs sont grandement déçus, qui ne parangonnent point la douleur de la victoire, au plaisir du péché.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s97"><orig><lb/>Mais au rebours, accomparẽt le cõbat, à l'af¬<lb/>fection deſordonnee de la volupté: &amp; touteſ¬<lb/>fois l'hõme, ꝗ a mille fois experimenté qu'eſt<lb/>ce que donner lieu, &amp; s'abandonner à la ten¬<lb/>tatation, deuroit eſſayer vne fois pour le<lb/>moins, qu'eſt-ce que vaincre la tentation.<fw type="quiremarks"><lb/>XII.</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$12/canvas"/><fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw></orig><reg resp="#relecture-claude">Mais au rebours, accomparent le combat, à l'affection désordonnée de la volupté: et toutefois l'homme, qui a mille fois expérimenté qu'est ce que donner lieu, et s'abandonner à la tentation, devrait essayer une fois pour le moins, qu'est-ce que vaincre la tentation.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s98">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s99"><orig><lb/>Par ce que tu es ſouuẽtesfois tẽté, ne penſe<lb/>point eſtre quitte, ni delaiſſé de Dieu, ou bien<lb/>luy eſtre peu agreable.</orig><reg resp="#relecture-claude">Parce que tu es souventefois tenté, ne pense point être quitte, ni délaissé de Dieu, ou bien lui être peu agréable.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s100"><orig>Mais ſois records que<lb/>ſainct Paul, apres auoir veu l'eſſence diuine,<lb/>ſouffroit la tentation de la chair, par laquelle<lb/>Dieu permettoit qu'il fuſt tenté, à fin qu'il ne<lb/>ſ'enorgueilliſt.</orig><reg resp="#relecture-claude">Mais sois records que saint Paul, après avoir vu l'essence divine, souffrait la tentation de la chair, par laquelle Dieu permettait qu'il fût tenté, afin qu'il ne s'enorgueillît.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s101"><orig>Ie voy (diſoit-il) vne loy en<lb/>mes mẽbres, bataillant contre la loy de mon<lb/>ame, &amp; me rendãt captif à la loy de peché, qui<lb/>eſt en mes membres^a.</orig><reg>Je vois (disait-il) une loi en mes membres, bataillant contre la loi de mon âme, et me rendant captif à la loi de péché, qui est en mes membres^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s102"><orig>En quoy faut bien que<lb/>l'homme ſoit aduiſé: d'autant que ſainct Paul<lb/>vaiſſeau eſleu pour teſmoigner le nom du ſei¬<lb/>gneur deuant les Gentils, &amp; les Rois^b: ayant<lb/>eſté raui iuſques au tiers ciel^c: eſtoit-il neant¬<lb/>moins en danger s'enorgueillir de ſes vertus:<lb/>cõme en quelque lieu il eſcriuoit de ſoy-meſ¬<lb/>mes: à fin (dit-il) que ie ne fuſſe eſleué outre<lb/>meſure par la grandeur &amp; excellence des re¬<lb/>uelations,</orig><reg>En quoi faut bien que l'homme soit avisé: d'autant que saint Paul vaisseau élu pour témoigner le nom du seigneur devant les Gentils, et les Rois^b: ayant été ravi jusques au tiers ciel^c: était-il néanmoins en danger s'enorgueillir de ses vertus: comme en quelque lieu il écrivait de soi-même: afin (dit-il) que je ne fusse élevé outre mesure par la grandeur et excellence des révélations,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s103"><orig>il m'a eſté dõné vn aiguillon en la<lb/>chair, &amp; l'ange de ſatan, qui me ſouffletaſt^d.</orig><reg resp="#relecture-claude">il m'a été donné un aiguillon en la chair, et l'ange de satan, qui me souffletât^d.</reg></seg></p>
+        <p><seg xml:id="lesdovzereiglesd00pico_s104"><orig><lb/>Sur toutes les tentations dõcques le chre¬<lb/>ſtien ſe doit aſſortir &amp; fortifier contre la ten¬<lb/>tation d'orgueil, &amp; de vaine gloire: parce que<lb/>la racine de tous maux eſt ſuperbe,</orig><reg>Sur toutes les tentations donc le chrétien se doit assortir et fortifier contre la tentation d'orgueil, et de vaine gloire: parce que la racine de tous maux est superbe,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s105"><orig>vice hay<lb/>deuãt Dieu &amp; les hõmes^e: &amp; qui dés le com¬<lb/>mencemẽt, a ſur tous les autres deſpleu au ſei¬<lb/>gneur Dieu^f, qui touſiours leur reſiſte, &amp; dõ¬<lb/>ne grace aux humbles^g. &amp; pour faire fin,</orig><reg>vice haï devant Dieu et les hommes^e: et qui dès le commencement, a sur tous les autres déplu au seigneur Dieu^f, qui toujours leur résiste, et donne grâce aux humbles^g. et pour faire fin,</reg></seg> <note><p><seg xml:id="lesdovzereiglesd00pico_s109"><orig><lb/>a Rom.vij.</orig><reg resp="#relecture-claude">a Rom.vii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s110"><orig><lb/>b Actes ix.<lb/>c ij.</orig><reg>b Actes ix. c ii.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s111"><orig>Cor.xij</orig><reg resp="#relecture-claude">Cor.xii</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s112"><orig><lb/>d ij.</orig><reg>d ii.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s113"><orig>Cor.xij.</orig><reg resp="#relecture-claude">Cor.xii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s114"><orig><lb/>e Eccleſiaſti¬<lb/>que x.<lb/>f Iudith.ij.<lb/>g j.Pierre.v.</orig><reg resp="#relecture-claude">e Ecclésiastique x. f Judith.ii. g i.Pierre.v.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s106"><orig>cha¬<lb/>cun de nous doit remettre en memoire le<lb/>ſouuerain remede contre l'orgueil, eſtre de<milestone unit="page" n="187"/><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$13/canvas"/><milestone unit="page" n="188"/><fw type="runningTitle"><lb/>LES DOVZE CONSID.</fw><lb/>penſer q̃ Ieſus Chriſt s'eſt humilié pour nous<lb/>iuſques à la croix^a.</orig><reg resp="#relecture-claude">chacun de nous doit remettre en mémoire le souverain remède contre l'orgueil, être de penser que Jésus Christ s'est humilié pour nous jusques à la croix^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s107"><orig>Et que la mort nous humi<lb break="no"/>liera iuſques à faire de noſtre corps, viande &amp;<lb/>mãgeaille des vers de terre.</orig><reg resp="#relecture-claude">Et que la mort nous humiliera jusques à faire de notre corps, viande et mangeaille des vers de terre.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s108"><orig>Car quãd l'hom¬<lb/>me mourra(dit le Sage, &amp; auec luy le Prophe<lb break="no"/>te) il aura pour heritage, ſerpens, beſtes, &amp;<lb/>vers^b.</orig><reg resp="#relecture-claude">Car quand l'homme mourra (dit le Sage, et avec lui le Prophète) il aura pour héritage, serpents, bêtes, et vers^b.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s115">
+              <orig><lb/>a Philipi.ij.</orig>
+              <reg resp="#relecture-claude">a Philipi.ii.</reg>
+            </seg>
+          </p>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s116">
+              <orig><lb/>b Eſaye xiiij.</orig>
+              <reg>b Ésaïe xiiii.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s117">
+              <orig><lb/>Eccleſiaſtique<lb/>x.</orig>
+              <reg>Ecclésiastique x.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s118">
+            <orig><lb/>SENSVYVENT LES<lb/>douze conſiderations, &amp; armes ſpirituelles, que<lb/>l'homme doit auoir touſiours preſentes en ſon<lb/>eſprit, quand il eſt tenté de quelque affection<lb/>deſordonnee, qui l'aiguillonne &amp; qui le preſſe. ti¬<lb/>re du meſme autheur.</orig>
+            <reg resp="#relecture-claude">S'ENSUIVENT LES douze considérations, et armes spirituelles, que l'homme doit avoir toujours présentes en son esprit, quand il est tenté de quelque affection désordonnée, qui l'aiguillonne et qui le presse. tiré du même auteur.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s119">
+            <orig><lb/>Premiere.</orig>
+            <reg>Première.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s120">
+            <orig><lb/>Que la volupté eſt vn bien petit plaiſir, &amp;<lb/>qui ne dure gueres.</orig>
+            <reg>Que la volupté est un bien petit plaisir, et qui ne dure guère.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s121">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s122">
+            <orig><lb/>Que la volupté eſt touſiours accõpagnee<lb/>de ſouci, faſcherie, chagrin, &amp; angoiſſe.</orig>
+            <reg>Que la volupté est toujours accompagnée de souci, fâcherie, chagrin, et angoisse.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s123">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s124">
+            <orig><lb/>Que la volupté eſt la perte d'vn bien infi¬<lb/>niement grand.</orig>
+            <reg>Que la volupté est la perte d'un bien infiniment grand.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s125">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s126"><orig><lb/>Que noſtre vie eſt vn ſommeil, ou pluſtoſt<lb/>vne ombre: c'eſt à dire, vne apparence ſeule¬<lb/>ment de viure.</orig><reg>Que notre vie est un sommeil, ou plutôt une ombre: c'est à dire, une apparence seulement de vivre.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s127"><orig>Car la vraye vie eſt en la mort<lb/>des bons.</orig><reg>Car la vraie vie est en la mort des bons.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s128">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s129">
+            <orig><lb/>Que la mort eſt fort prochaine, venant<lb/>touſiours à l'impourueu<fw type="quiremarks"><lb/>VI.</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$14/canvas"/><fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw><milestone unit="page" n="189"/></orig>
+            <reg>Que la mort est fort prochaine, venant toujours à l'impourvu</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s130">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s131"><orig><lb/>Qu'il eſt à craindre, que volupté ne nous<lb/>endurciſſe, &amp; conduiſe à impenitence: nous<lb/>abyſmant aux vains plaiſirs de ce mõde.</orig><reg resp="#relecture-claude">Qu'il est à craindre, que volupté ne nous endurcisse, et conduise à impénitence: nous abîmant aux vains plaisirs de ce monde.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s132"><orig>Tel¬<lb/>lemẽt que n'ayons apres ni pouuoir, ni vou¬<lb/>loir de nous repentir.</orig><reg>Tellement que n'ayons après ni pouvoir, ni vouloir de nous repentir.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s133">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s134">
+            <orig><lb/>Que l'eternelle felicité eſt propoſee aux<lb/>bons, &amp; la peine eternelle preparee aux mau<lb break="no"/>uais.</orig>
+            <reg>Que l'éternelle félicité est proposée aux bons, et la peine éternelle préparée aux mauvais.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s135">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s136"><orig><lb/>Que la dignité &amp; nature de l'homme, eſt<lb/>la plus noble de toutes les creatures. voire ſi<lb/>excellẽte, que nos corps ſont appelez mem¬<lb/>bres de Ieſus Chriſt.</orig><reg>Que la dignité et nature de l'homme, est la plus noble de toutes les créatures. voire si excellente, que nos corps sont appelés membres de Jésus Christ.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s137"><orig>Leſquels à ceſte cauſe,<lb/>doyuent eſtre par nous ſoigneuſement gar¬<lb/>dez de toute pollutiõ, &amp; ſouillure, &amp; l'eſprit<lb/>d'eſtre prophané^a, ou cõtaminé d'aucune fol¬<lb/>le concupiſcence.</orig><reg>Lesquels à cette cause, doivent être par nous soigneusement gardés de toute pollution, et souillure, et l'esprit d'être profané^a, ou contaminé d'aucune folle concupiscence.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s138">
+              <orig><lb/>a j.Cor.vj.</orig>
+              <reg resp="#relecture-claude">a i.Cor.vi.</reg>
+            </seg>
+          </p>
+        </note>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s139">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s140">
+            <orig><lb/>Que celuy qui reſiſte aux tentations, a<lb/>paix en ſon eſprit, &amp; repos en ſa cõſcience, ſe<lb/>ſentant reconcilié auec Dieu: ou il eſt autre¬<lb/>ment en continuelle peine, &amp; inquietude.</orig>
+            <reg>Que celui qui résiste aux tentations, a paix en son esprit, et repos en sa conscience, se sentant réconcilié avec Dieu: ou il est autrement en continuelle peine, et inquiétude.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s141">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s142">
+            <orig><lb/>Que les benefices de Dieu enuers nous<lb/>ſont ſinguliers, &amp; grãs: deſquels abuſer, ſeroit<lb/>ſe ſeparer volontairement de ſon createur, &amp;<lb/>tomber à ſon eſcient en vice d'inexcuſable<lb/>ingratitude.</orig>
+            <reg>Que les bénéfices de Dieu envers nous sont singuliers, et grands: desquels abuser, serait se séparer volontairement de son créateur, et tomber à son escient en vice d'inexcusable ingratitude.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s143">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s144"><orig><lb/>Que ſi aucun veut ſuyure Ieſus Chriſt, faut<pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$15/canvas"/><milestone unit="page" n="190"/><lb/>qu'il renonce ſoy-meſmes, &amp; porte ſa croix.<lb/>voire qu'il perde la vie pour l'amour de luy:<lb/>attendant apres ineſtimable recompenſe.</orig><reg>Que si aucun veut suivre Jésus Christ, faut qu'il renonce soi-même, et porte sa croix. voire qu'il perde la vie pour l'amour de lui: attendant après inestimable récompense.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s145"><orig>Car<lb/>qui perdra ſa vie pour moy, (dit-il) &amp; pour<lb/>l'Euangile, il la ſauuera^a.</orig><reg>Car qui perdra sa vie pour moi, (dit-il) et pour l'Évangile, il la sauvera^a.</reg></seg></p>
+        <note>
+          <p>
+            <seg xml:id="lesdovzereiglesd00pico_s146">
+              <orig><lb/>a Mat.xvj.</orig>
+              <reg resp="#relecture-claude">a Mat.xvi.</reg>
+            </seg>
+            <seg xml:id="lesdovzereiglesd00pico_s147">
+              <orig><lb/>Marc viij.</orig>
+              <reg>Marc viii.</reg>
+            </seg>
+          </p>
+        </note>
+        <fw type="runningTitle"><lb/>LES DOVZE CONDITIONS</fw>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s148">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s149">
+            <orig><lb/>Pour la fin conuient, que l'homme ſe pro¬<lb/>poſe continuellement la vie des Apoſtres, les<lb/>teſmoignages des martyrs, &amp; exemples des<lb/>ſaincts.</orig>
+            <reg>Pour la fin convient, que l'homme se propose continuellement la vie des Apôtres, les témoignages des martyrs, et exemples des saints.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s150">
+            <orig><lb/>LES DOUZE CONDI¬<lb/>tions, du vray amour que le Chreſtiẽ doit auoir<lb/>en aimant ſon Dieu, de toutes ſes forces: comme<lb/>il luy eſt commandé.</orig>
+            <reg resp="#relecture-claude">LES DOUZE CONDItions, du vrai amour que le Chrétien doit avoir en aimant son Dieu, de toutes ses forces: comme il lui est commandé.</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s151">
+            <orig><lb/>Premier.</orig>
+            <reg>Premier.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s152">
+            <orig><lb/>Aimer vn ſeulement, &amp; contemner les au¬<lb/>tres, &amp; toutes choſes pour luy.</orig>
+            <reg>Aimer un seulement, et contemner les autres, et toutes choses pour lui.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s153">
+            <orig><lb/>II.</orig>
+            <reg>II.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s154">
+            <orig><lb/>Eſtimer malheureux, tous ceux qui ne l'ai¬<lb/>ment, &amp; ne ſont auecques luy.</orig>
+            <reg>Estimer malheureux, tous ceux qui ne l'aiment, et ne sont avec lui.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s155">
+            <orig><lb/>III.</orig>
+            <reg>III.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s156">
+            <orig><lb/>Souffrir toutes les aduerſitez du monde.<lb/>voire la mort, pour eſtre auecques luy.</orig>
+            <reg>Souffrir toutes les adversités du monde. voire la mort, pour être avec lui.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s157">
+            <orig><lb/>IIII.</orig>
+            <reg>IIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s158">
+            <orig><lb/>S'armer des accouſtremẽs qu'on iugera luy<lb/>eſtre agreables pour luy plaire.</orig>
+            <reg>S'armer des accoutrements qu'on jugera lui être agréables pour lui plaire.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s159">
+            <orig><lb/>V.</orig>
+            <reg>V.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s160">
+            <orig><lb/>Eſtre auecques luy, cõme que ce ſoit, pour<lb/>le moins de penſee, s'il ne peut de faict.</orig>
+            <reg>Être avec lui, comme que ce soit, pour le moins de pensée, s'il ne peut de fait.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s161">
+            <orig><lb/>VI.</orig>
+            <reg>VI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s162">
+            <orig><lb/>Non ſeulement l'aimer, mais encores tou¬<fw type="quiremarks"><lb/>tes</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$16/canvas"/><fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw><milestone unit="page" n="191"/><lb/>tes choſes qui luy appartiennent.</orig>
+            <reg>Non seulement l'aimer, mais encore toutes choses qui lui appartiennent.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s163">
+            <orig><lb/>VII.</orig>
+            <reg>VII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s164">
+            <orig><lb/>Deſirer ſa grandeur, ſa gloire, ſes louanges,<lb/>&amp; ne pouuoir endurer qu'on detracte de luy<lb/>en maniere quelconques.</orig>
+            <reg resp="#relecture-claude">Désirer sa grandeur, sa gloire, ses louanges, et ne pouvoir endurer qu'on détracte de lui en manière quelconques.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s165">
+            <orig><lb/>VIII.</orig>
+            <reg>VIII.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s166">
+            <orig><lb/>Croire de luy toutes choſes grãdes, &amp; de¬<lb/>ſirer que les autres facent ainſi.</orig>
+            <reg>Croire de lui toutes choses grandes, et désirer que les autres fassent ainsi.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s167">
+            <orig><lb/>IX.</orig>
+            <reg>IX.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s168">
+            <orig><lb/>Souhaiter encores d'endurer pour luy quel<lb/>que faſcherie, &amp; ennuy: ou ſouffrir quelque<lb/>dommage. &amp; neantmoins trouuer telles pei¬<lb/>nes &amp; pertes douces.</orig>
+            <reg>Souhaiter encore d'endurer pour lui quelque fâcherie, et ennui: ou souffrir quelque dommage. et néanmoins trouver telles peines et pertes douces.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s169">
+            <orig><lb/>X.</orig>
+            <reg>X.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s170">
+            <orig><lb/>Pleurer auec luy ſouuent d'ennuy, &amp; de<lb/>douleur, en ſon abſence: de plaiſir &amp; de ioye,<lb/>en ſa preſence.</orig>
+            <reg>Pleurer avec lui souvent d'ennui, et de douleur, en son absence: de plaisir et de joie, en sa présence.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s171">
+            <orig><lb/>XI.</orig>
+            <reg>XI.</reg>
+          </seg>
+        </head>
+        <p>
+          <seg xml:id="lesdovzereiglesd00pico_s172">
+            <orig><lb/>Languir inceſſammẽt, &amp; bruſler touſiours<lb/>d'eſtre auecques luy.</orig>
+            <reg>Languir incessamment, et brûler toujours d'être avec lui.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="lesdovzereiglesd00pico_s173">
+            <orig><lb/>XII.</orig>
+            <reg>XII.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="lesdovzereiglesd00pico_s174"><orig><lb/>Le ſeruir de tout ſon cueur, de grande affe¬<lb/>ction, ſans attendre loyer ni recompenſe.</orig><reg>Le servir de tout son cœur, de grande affection, sans attendre loyer ni récompense.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s175"><orig><lb/>A quoy nous ſommes induits, ſingulieremẽt<lb/>pour trois raiſons.</orig><reg>À quoi nous sommes induits, singulièrement pour trois raisons.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s176"><orig>La premiere, quand le ſer¬<lb/>uice de ſoy-meſmes, eſt deſirable.</orig><reg>La première, quand le service de soi-même, est désirable.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s177"><orig>La ſecõde,<lb/>quand celuy que nous ſeruons, eſt en ſoy fort<lb/>bon, &amp; aimable: tout ainſi que communemẽt<lb/>on dit, Nous ſeruons vn tel homme, pour ſes<lb/>vertus.</orig><reg>La seconde, quand celui que nous servons, est en soi fort bon, et aimable: tout ainsi que communément on dit, Nous servons un tel homme, pour ses vertus.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s178"><orig>La troiſieme, quand celuy-la que tu<lb/>ſers, deuant que tu commençaſſes le ſeruir,<lb/>t'auoit fait de grans biens.</orig><reg>La troisième, quand celui-là que tu sers, devant que tu commençasses le servir, t'avait fait de grands biens.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s179"><orig>Et ces trois choſes<pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$17/canvas"/><fw type="runningTitle"><lb/>LES XII. COND. DE IEAN PIC.</fw><milestone unit="page" n="192"/><lb/>ſont abondammẽt, &amp; auec toute plenitude,<lb/>en Dieu.</orig><reg>Et ces trois choses sont abondamment, et avec toute plénitude, en Dieu.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s180"><orig>D'autant qu'en le ſeruant, nous re¬<lb/>ceuons toutes choſes bonnes &amp; ſalutaires, &amp;<lb/>pour l'ame &amp; pour le corps.</orig><reg>D'autant qu'en le servant, nous recevons toutes choses bonnes et salutaires, et pour l'âme et pour le corps.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s181"><orig>Car ſeruir à luy,<lb/>n'eſt autre choſe que taſcher &amp; pretendre à<lb/>luy.</orig><reg>Car servir à lui, n'est autre chose que tâcher et prétendre à lui.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s182"><orig>C'eſt à dire au ſouuerain bien.</orig><reg>C'est à dire au souverain bien.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s183"><orig>Pareille¬<lb/>ment il eſt tresbõ, tresbeau, &amp; treſſaige, ayãt<lb/>toutes les conditions qui nous peuuent in¬<lb/>duire à aimer quelqu'vn, &amp; le ſeruir gratuite¬<lb/>ment.</orig><reg resp="#relecture-claude">Pareillement il est très bon, très beau, et très sage, ayant toutes les conditions qui nous peuvent induire à aimer quelqu'un, et le servir gratuitement.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s184"><orig>Et en outre il nous a donné des biens<lb/>excellens, ſinguliers &amp; ſouuerains, nous ayãt<lb/>faits, &amp; creez de neãt.</orig><reg>Et en outre il nous a donné des biens excellents, singuliers et souverains, nous ayant faits, et créés de néant.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s185"><orig>Et apres d'enfans d'ire<lb/>&amp; de malediction, faits enfans de Dieu: ra¬<lb/>chetez d'enfer, &amp; de la main de Satan, par<lb/>le precieux ſang de ſon fils Ieſus Chriſt.</orig><reg>Et après d'enfants d'ire et de malédiction, faits enfants de Dieu: rachetés d'enfer, et de la main de Satan, par le précieux sang de son fils Jésus Christ.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="lesdovzereiglesd00pico_s186">
+            <orig><lb/>FIN.</orig>
+            <reg>FIN.</reg>
+          </seg>
+        </p>
+        <signed>
+          <seg xml:id="lesdovzereiglesd00pico_s187">
+            <orig><lb/>A raiſon cede.</orig>
+            <reg>À raison cède.</reg>
+          </seg>
+        </signed>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$18/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$19/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$20/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$21/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>

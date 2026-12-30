@@ -1,0 +1,370 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Figure et exposition des pourtraictz et dictons contenuz es medailles de la conspiration des rebelles en France</title>
+        <author>
+          <persName ref="https://d-nb.info/gnd/123601975">Favier, Nicolas (1538-1590)</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="36">36 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-5144</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName ref="https://d-nb.info/gnd/123601975">Favier, Nicolas (1538-1590)</persName>
+          </author>
+          <title>Figure et exposition des pourtraictz et dictons contenuz es medailles de la conspiration des rebelles en France</title>
+          <pubPlace ref="https://www.geonames.org/2996944">Lyon</pubPlace>
+          <publisher>Rigaud</publisher>
+          <date when="1573">1573</date>
+          <extent>[6] Bl.</extent>
+          <idno type="USTC">5144</idno>
+          <idno type="OCLC">165865363</idno>
+          <ref target="https://www.ustc.ac.uk/editions/5144">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>München</settlement>
+            <repository>Bayerische Staatsbibliothek</repository>
+            <idno type="cote">Gall.sp. 56 m#Beibd.37</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Münchener Digitalisierungszentrum</distributor>
+                <idno type="scan">bsb10178202_p1-36</idno>
+                <idno type="URN">urn:nbn:de:bvb:12-bsb10178202-9</idno>
+                <ref target="https://www.digitale-sammlungen.de/details/bsb10178202">Münchener Digitalisierungszentrum</ref>
+                <ref type="IIIF" target="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/manifest">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-17">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-17">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-17">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-5144</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00001/full/full/0/default.jpg" n="1" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/1"/>
+        <note type="handwritten"><lb/>38.</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="bsb10178202_p1-36_s1">
+              <orig><lb/>FIGVRE</orig>
+              <reg>FIGURE</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s2">
+              <orig><lb/>ET</orig>
+              <reg>ET</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s3">
+              <orig><lb/>EXPOSITION DES</orig>
+              <reg>EXPOSITION DES</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s4">
+              <orig><lb/>POVRTRAICTZ ET DICTONS</orig>
+              <reg resp="#relecture-claude">PORTRAITS ET DICTONS</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s5">
+              <orig><lb/>contenuz es medailles de la conſpi¬<lb/>ration des rebelles en France,</orig>
+              <reg>contenus ès médailles de la conspiration des rebelles en France,</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s6">
+              <orig><lb/>opprimee &amp; eſtaincte par le</orig>
+              <reg>opprimée et éteinte par le</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s7">
+              <orig><lb/>Roy Treſ-Chreſtien,</orig>
+              <reg>Roi Très Chrétien,</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s8">
+              <orig><lb/>Charles IX. le 24.</orig>
+              <reg>Charles IX. le 24.</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s9">
+              <orig><lb/>iour d'Aouſt</orig>
+              <reg>jour d'Août</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s10">
+              <orig><lb/>1572.</orig>
+              <reg>1572.</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s11">
+              <orig><lb/>Par Nic. Fauyer, conſeiller dudit ſieur, &amp; general</orig>
+              <reg resp="#relecture-claude">Par Nic. Favyer, conseiller dudit sieur, et général</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s12">
+              <orig><lb/>de ſes monnoyes.</orig>
+              <reg>de ses monnaies.</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s13">
+              <orig><lb/>A LYON,</orig>
+              <reg>À LYON,</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s14">
+              <orig><lb/>Par Benoiſt Rigaud.</orig>
+              <reg>Par Benoît Rigaud.</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s15">
+              <orig><lb/>1573.</orig>
+              <reg>1573.</reg>
+            </seg>
+            <seg xml:id="bsb10178202_p1-36_s16">
+              <orig><lb/>Auec Permißion.</orig>
+              <reg>Avec Permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <note type="handwritten"><lb/>37</note>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00002/full/full/0/default.jpg" n="2" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/2"/>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00003/full/full/0/default.jpg" n="3" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/3"/>
+        <head>
+          <seg xml:id="bsb10178202_p1-36_s17">
+            <orig><lb/>EXPOSITION DES<lb/>DEVX SORTES DE<lb/>medailles forgees par<lb/>commandement<lb/>du Roy.</orig>
+            <reg>EXPOSITION DES DEUX SORTES DE médailles forgées par commandement du Roi.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bsb10178202_p1-36_s18"><orig><lb/><hi rend="drop-capital">A</hi>PRES, Sire, que voſtre ma¬<lb/>ieſté a eu agreable l'inuention,<lb/>que ie luy ay preſentee de deux<lb/>ſortes de medailles à forger<lb/>tant en or qu'en argent, pour perpetuelle me¬<lb/>moire de la conſpiration de voz ſubiectz re¬<lb/>belles à la maiesté diuine &amp; à la vostre<lb/>Royalle,</orig><reg resp="#relecture-claude">APRÈS, Sire, que votre majesté a eu agréable l'invention, que je lui ai présentée de deux sortes de médailles à forger tant en or qu'en argent, pour perpétuelle mémoire de la conspiration de vos sujets rebelles à la majesté divine et à la vôtre Royale,</reg></seg> <seg xml:id="bsb10178202_p1-36_s19"><orig>laquelle Dieu protecteur de ceste cou<lb break="no"/>ronne vous a deſcouuerte par ſa grace, &amp;<lb/>donné moyen d'estaindre en vostre ville de<lb/>Paris, le vingtquatrieme iour d'Aouſt der¬<lb/>nier,</orig><reg resp="#relecture-claude">laquelle Dieu protecteur de cette couronne vous a découverte par sa grâce, et donné moyen d'éteindre en votre ville de Paris, le vingt-quatrième jour d'Août dernier,</reg></seg> <seg xml:id="bsb10178202_p1-36_s20"><orig>en vingtquatre heures, comme de ſa<lb/>main.</orig><reg>en vingt-quatre heures, comme de sa main.</reg></seg> <seg xml:id="bsb10178202_p1-36_s21"><orig>Ce que n'auoit esté poßible aux forces<fw type="quiremarks"><lb/>A 2</fw><fw type="quiremarks"><lb/>humai</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00004/full/full/0/default.jpg" n="4" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/4"/><lb/>humaines en dix ans, &amp; meſme par quatre<lb/>batailles rengees, l'occaſion treſiuſte a esté<lb/>ſur ce que Gaſpard de Colligny,</orig><reg resp="#relecture-claude">Ce que n'avait été possible aux forces humaines en dix ans, et même par quatre batailles rangées, l'occasion très juste a été sur ce que Gaspard de Coligny,</reg></seg> <seg xml:id="bsb10178202_p1-36_s22"><orig>n'agueres<lb/>Admiral de France, deux iours precedans<lb/>ayant esté bleßé d'vne harquebuſade és<lb/>mains, &amp; en vn bras, par vn ſoldat qu'il<lb/>auoit autrefois offenſé,</orig><reg resp="#relecture-claude">naguères Amiral de France, deux jours précédents ayant été blessé d'une arquebusade ès mains, et en un bras, par un soldat qu'il avait autrefois offensé,</reg></seg> <seg xml:id="bsb10178202_p1-36_s23"><orig>il ne ſe contenta de<lb/>vostre humaine viſitation, ny de la ſatiſ¬<lb/>faction de iustice que luy promittes, ains<lb/>vſa de menaces de s'en faire luy meſme la<lb/>vengeãce: diſant que ſi le bras estoit bleßé,</orig><reg resp="#relecture-claude">il ne se contenta de votre humaine visitation, ni de la satisfaction de justice que lui promîtes, ains usa de menaces de s'en faire lui-même la vengeance: disant que si le bras était blessé,</reg></seg> <seg xml:id="bsb10178202_p1-36_s24"><orig>la<lb/>teste ne l'estoit pas.</orig><reg>la tête ne l'était pas.</reg></seg> <seg xml:id="bsb10178202_p1-36_s25"><orig>Tellement que le lende¬<lb/>main il en teint vn conſeil ſecret cõtre vous<lb/>la Royne vostre mere, meßieurs vos freres,<lb/>&amp; autres Princes contraires à ſa ligue: le¬<lb/>quel eſtant deſcouuert, fut preuenu le Dimen<lb break="no"/>che à l'aube du iour par prompte execution<lb/>d'iceluy chef &amp; de ces principaux complices.</orig><reg resp="#relecture-claude">Tellement que le lendemain il en tint un conseil secret contre vous la Reine votre mère, messieurs vos frères, et autres Princes contraires à sa ligue: lequel étant découvert, fut prévenu le Dimanche à l'aube du jour par prompte exécution d'icelui chef et de ses principaux complices.</reg></seg></p>
+        <p><seg xml:id="bsb10178202_p1-36_s26"><orig><lb/>I'ay conſideré, Sire, que d'autant que ce<lb/>nombre de pieces ne peut eſtre departy qu'en<fw type="quiremarks"><lb/>peu</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/5"/><lb/>peu de mains de Princes &amp; potentats tant<lb/>estrangiers que de vostre Royaume,</orig><reg>J'ai considéré, Sire, que d'autant que ce nombre de pièces ne peut être départi qu'en peu de mains de Princes et potentats tant étrangers que de votre Royaume,</reg></seg> <seg xml:id="bsb10178202_p1-36_s27"><orig>qu'il<lb/>estoit conuenable, ſoit pour en faire entendre<lb/>à eux la ſignifiance, que pour außi estandre<lb/>à tous peuples &amp; ſiecles enſuyuans la con¬<lb/>gnoiſſance d'vn acte ſi memorable de le re¬<lb/>diger par eſcript &amp; s'il vous plaiſt le met¬<lb/>tre en lumiere publicque.<fw type="quiremarks"><lb/>A 3</fw><fw type="quiremarks"><lb/>DESC</fw></orig><reg resp="#relecture-claude">qu'il était convenable, soit pour en faire entendre à eux la signifiance, que pour aussi étendre à tous peuples et siècles ensuivants la connaissance d'un acte si mémorable de le rédiger par écrit et s'il vous plaît le mettre en lumière publique.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00006/full/full/0/default.jpg" n="6" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/6"/>
+        <head>
+          <seg xml:id="bsb10178202_p1-36_s28">
+            <orig><lb/>DESCRIPTION DES<lb/>DEVX SORTES DE<lb/>medailles.</orig>
+            <reg>DESCRIPTION DES DEUX SORTES DE médailles.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="bsb10178202_p1-36_s29"><orig><lb/><hi rend="drop-capital">P</hi>OVR doncques remar<lb break="no"/>quer, à l'exemple des an¬<lb/>ciens Monarques en me¬<lb/>dailles, l'oppreßion dudit<lb/>de Colligny n'agueres Admiral de<lb/>France &amp; de ſes complices,</orig><reg>POUR donc remarquer, à l'exemple des anciens Monarques en médailles, l'oppression dudit de Coligny naguères Amiral de France et de ses complices,</reg></seg> <seg xml:id="bsb10178202_p1-36_s30"><orig>&amp; en laiſ¬<lb/>ſer teſmoignage à la posterité, la me¬<lb/>daille populaire contient la figure du<lb/>Roy Charles neufieme, ſeant en ſon<lb/>troſne Royal, tenãt ſon ſeptre en vne<lb/>main,</orig><reg>et en laisser témoignage à la postérité, la médaille populaire contient la figure du Roi Charles neuvième, séant en son trône Royal, tenant son sceptre en une main,</reg></seg> <seg xml:id="bsb10178202_p1-36_s31"><orig>&amp; l'eſpee nue en l'autre: à l'en¬<lb/>tour de laquelle eſt la branche de pal¬<lb/>me, denotant la victoire, auec couron<lb break="no"/>ne clauſe en ſon chef, ayant ſoubz les<fw type="quiremarks"><lb/>piedz</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00007/full/full/0/default.jpg" n="7" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/7"/><lb/>piedz les corps morts de ſes rebelles.</orig><reg resp="#relecture-claude">et l'épée nue en l'autre: à l'entour de laquelle est la branche de palme, dénotant la victoire, avec couronne close en son chef, ayant sous les pieds les corps morts de ses rebelles.</reg></seg><seg xml:id="bsb10178202_p1-36_s32"><orig><lb/>Le dicton en la legende ou circonfe¬<lb/>rence porte, VIRTVS IN REBELLES,<lb/>ſeu perduelles, coniuratos hoſtes, aut<lb/>nefariæ ſeditionis authores.</orig><reg resp="#relecture-claude">Le dicton en la légende ou circonférence porte, VIRTUS IN REBELLES, seu perduelles, conjuratos hostes, aut nefariæ seditionis auctores.</reg></seg></p>
+        <p><seg xml:id="bsb10178202_p1-36_s33"><orig><lb/>Au reuers d'icelle ſont les armoi¬<lb/>ries de France, auec les deux coulon¬<lb/>nes de la deuiſe ia long temps prinſé<lb/>par le Roy, accommodee au faict,<lb/>PIETAS EXCITAVIT IVSTITIAM.</orig><reg resp="#relecture-claude">Au revers d'icelle sont les armoiries de France, avec les deux colonnes de la devise jà longtemps prise par le Roi, accommodée au fait, PIETAS EXCITAVIT JUSTITIAM.</reg></seg><seg xml:id="bsb10178202_p1-36_s34"><orig><lb/>C'eſt à dire que la pieté enuers Dieu<lb/>&amp; la vraye religion a eſmeu le glaiue<lb/>de la iustice Royalle contre les rebel¬<lb/>les.</orig><reg resp="#relecture-claude">C'est-à-dire que la piété envers Dieu et la vraie religion a ému le glaive de la justice Royale contre les rebelles.</reg></seg> <seg xml:id="bsb10178202_p1-36_s35"><orig>Sur leſquelles coulonnes y a deux<lb/>chappeaux d'oliuier, ſignifiant la<lb/>paix, obtenue par la ſubiugation des<lb/>rebelles &amp; aupres, deux branches de<fw type="quiremarks"><lb/>l'au</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00008/full/full/0/default.jpg" n="8" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/8"/><lb/>l'aurier, pour triomphe de victoire.</orig><reg resp="#relecture-claude">Sur lesquelles colonnes y a deux chapeaux d'olivier, signifiant la paix, obtenue par la subjugation des rebelles et auprès, deux branches de laurier, pour triomphe de victoire.</reg></seg><seg xml:id="bsb10178202_p1-36_s36"><orig><lb/>Outre s'eſt rencontré par iuste com¬<lb/>paſſement la lettre, T. droictement<lb/>ſur la couronne, ſigne ſalutaire, repre¬<lb/>ſentant la croix de nostre Seigneur<lb/>Ieſus-Chriſt.</orig><reg>Outre s'est rencontré par juste compassement la lettre, T. droitement sur la couronne, signe salutaire, représentant la croix de notre Seigneur Jésus-Christ.</reg></seg> <seg xml:id="bsb10178202_p1-36_s37"><orig>Et aux Hebrieux con¬<lb/>ſummation, comme leur lettre finale,<lb/>telle que nous eſperons à ce coup de la<lb/>ſecte nouuelle.</orig><reg resp="#relecture-claude">Et aux Hébreux consommation, comme leur lettre finale, telle que nous espérons à ce coup de la secte nouvelle.</reg></seg> <seg xml:id="bsb10178202_p1-36_s38"><orig>Außi fut cõme vraye<lb/>enſeigne des militans en l'Egliſe chre¬<lb/>ſtienne, portee touſiours depuis ce<lb/>vingtquatrieme iour, pour ſignalés<lb/>chappeaux des bons Catholiques &amp;<lb/>vrais ſubiects du Roy, comme EZe¬<lb/>chiel la veid marquer par l'Ange és<lb/>frons des fidelles.<fw type="quiremarks"><lb/>MED</fw></orig><reg resp="#relecture-claude">Aussi fut comme vraie enseigne des militants en l'Église chrétienne, portée toujours depuis ce vingt-quatrième jour, pour signalés chapeaux des bons Catholiques et vrais sujets du Roi, comme Ézéchiel la vit marquer par l'Ange ès fronts des fidèles.</reg></seg></p>
+      </div>
+      <div>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00009/full/full/0/default.jpg" n="9" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/9"/>
+        <head>
+          <seg xml:id="bsb10178202_p1-36_s39">
+            <orig><lb/>MEDAILLE PO¬<lb/>PVLAIRE.</orig>
+            <reg>MÉDAILLE POPULAIRE.</reg>
+          </seg>
+        </head>
+        <figure>
+          <head>
+            <seg xml:id="bsb10178202_p1-36_s40">
+              <orig><lb/>Endroict</orig>
+              <reg>Endroit</reg>
+            </seg>
+          </head>
+        </figure>
+        <figure>
+          <head>
+            <seg xml:id="bsb10178202_p1-36_s41">
+              <orig><lb/>Reuers</orig>
+              <reg>Revers</reg>
+            </seg>
+          </head>
+        </figure>
+        <p><seg xml:id="bsb10178202_p1-36_s42"><orig><lb/>L'autre medaille à l'antique con¬<lb/>tient l'effigie du Roy, exprimee pres<lb/>du naturel, auec ſes armes &amp; dicton<lb/>François, Char.</orig><reg>L'autre médaille à l'antique contient l'effigie du Roi, exprimée près du naturel, avec ses armes et dicton Français, Char.</reg></seg> <seg xml:id="bsb10178202_p1-36_s43"><orig>IX.</orig><reg>IX.</reg></seg> <seg xml:id="bsb10178202_p1-36_s44"><orig>R. D. F. Dom¬<lb/>pteur des rebelles le vingtquatrieme<lb/>Aouſt, 1572.</orig><reg>R. D. F. Dompteur des rebelles le vingt-quatrième Août, 1572.</reg></seg> <seg xml:id="bsb10178202_p1-36_s45"><orig>Au reuers de laquel¬<lb/>le eſt figuré Hercules couuert de la<fw type="quiremarks"><lb/>deſpo</fw><fw type="quiremarks"><lb/>B</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00010/full/full/0/default.jpg" n="10" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/10"/><lb/>deſpouille de Lyon, ſa maſſue ferree en<lb/>vne main &amp; le flambeau ardent en<lb/>l'autre, par le moyen deſquels il de¬<lb/>faict l'hydre à pluſieurs testes: de la¬<lb/>quelle pour autant de testes abbatus<lb/>il en renaiſſoit d'autres,</orig><reg resp="#relecture-claude">Au revers de laquelle est figuré Hercule couvert de la dépouille de Lion, sa massue ferrée en une main et le flambeau ardent en l'autre, par le moyen desquels il défait l'hydre à plusieurs têtes: de laquelle pour autant de têtes abattus il en renaissait d'autres,</reg></seg> <seg xml:id="bsb10178202_p1-36_s46"><orig>repreſentant<lb/>la faction d'iceux rebelles, laquelle<lb/>pour pluſieurs de leurs chefs occis n'a<lb/>laißé de ſoy refaire &amp; trois fois re¬<lb/>nouueller la guerre ouuerte,</orig><reg>représentant la faction d'iceux rebelles, laquelle pour plusieurs de leurs chefs occis n'a laissé de soi refaire et trois fois renouveler la guerre ouverte,</reg></seg> <seg xml:id="bsb10178202_p1-36_s47"><orig>&amp; atten¬<lb/>ter ceste clandestine pour la quatrie¬<lb/>me.</orig><reg>et attenter cette clandestine pour la quatrième.</reg></seg> <seg xml:id="bsb10178202_p1-36_s48"><orig>Mais à l'exterminer outre le fer<lb/>&amp; le feu, l'eau außi &amp; le cordeau y<lb/>ont ſeruy d'inſtrumens, qui ſont ad¬<lb/>ioustez au bord de ladicte piece.</orig><reg resp="#relecture-claude">Mais à l'exterminer outre le fer et le feu, l'eau aussi et le cordeau y ont servi d'instruments, qui sont ajoutés au bord de ladite pièce.</reg></seg> <seg xml:id="bsb10178202_p1-36_s49"><orig>Par<lb/>ceste voye a esté ſatisfaict à Dieu,<lb/>au Roy, &amp; à ſon peuple, voire à tous<lb/>les principaux monarques &amp; poten¬<fw type="quiremarks"><lb/>tats</fw><pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00011/full/full/0/default.jpg" n="11" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/11"/><lb/>tats de la Chrestienté, comme il en<lb/>ont faict demonstrances par proceſ¬<lb/>ſions publiques, feux de ioye, &amp; au¬<lb/>tres ſignes d'allaigreſſe.</orig><reg resp="#relecture-claude">Par cette voie a été satisfait à Dieu, au Roi, et à son peuple, voire à tous les principaux monarques et potentats de la Chrétienté, comme ils en ont fait démonstrances par processions publiques, feux de joie, et autres signes d'allégresse.</reg></seg></p>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="bsb10178202_p1-36_s50">
+            <orig><lb/>MEDAILLE A<lb/>L'ENTIQVE.</orig>
+            <reg resp="#relecture-claude">MÉDAILLE À L'ANTIQUE.</reg>
+          </seg>
+        </head>
+        <figure>
+          <head>
+            <seg xml:id="bsb10178202_p1-36_s51">
+              <orig><lb/>Endroict</orig>
+              <reg>Endroit</reg>
+            </seg>
+          </head>
+        </figure>
+        <figure>
+          <head>
+            <seg xml:id="bsb10178202_p1-36_s52">
+              <orig><lb/>Reuers</orig>
+              <reg>Revers</reg>
+            </seg>
+          </head>
+        </figure>
+        <p>
+          <seg xml:id="bsb10178202_p1-36_s53">
+            <orig><lb/>Le mercredy troiſieme iour de Se¬<lb/>ptembre preſenté à la maieſté du Roy<lb/>par ledict Fauyer inuenteur d'icelles,<lb/>mil cinq cens ſeptante deux.</orig>
+            <reg resp="#relecture-claude">Le mercredi troisième jour de Septembre présenté à la majesté du Roi par ledit Favyer inventeur d'icelles, mil cinq cent septante-deux.</reg>
+          </seg>
+        </p>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00012/full/full/0/default.jpg" n="12" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/12"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00013/full/full/0/default.jpg" n="13" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/13"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00014/full/full/0/default.jpg" n="14" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/14"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00015/full/full/0/default.jpg" n="15" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/15"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00016/full/full/0/default.jpg" n="16" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/16"/>
+        <figure/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00017/full/full/0/default.jpg" n="17" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/17"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00018/full/full/0/default.jpg" n="18" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/18"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00019/full/full/0/default.jpg" n="19" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/19"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00020/full/full/0/default.jpg" n="20" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/20"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00021/full/full/0/default.jpg" n="21" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/21"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00022/full/full/0/default.jpg" n="22" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/22"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00023/full/full/0/default.jpg" n="23" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/23"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00024/full/full/0/default.jpg" n="24" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/24"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00025/full/full/0/default.jpg" n="25" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/25"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00026/full/full/0/default.jpg" n="26" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/26"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00027/full/full/0/default.jpg" n="27" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/27"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00028/full/full/0/default.jpg" n="28" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/28"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00029/full/full/0/default.jpg" n="29" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/29"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00030/full/full/0/default.jpg" n="30" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/30"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00031/full/full/0/default.jpg" n="31" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/31"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00032/full/full/0/default.jpg" n="32" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/32"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00033/full/full/0/default.jpg" n="33" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/33"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00034/full/full/0/default.jpg" n="34" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/34"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00035/full/full/0/default.jpg" n="35" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/35"/>
+        <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178202_00036/full/full/0/default.jpg" n="36" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178202/canvas/36"/>
+      </div>
+    </body>
+  </text>
+</TEI>

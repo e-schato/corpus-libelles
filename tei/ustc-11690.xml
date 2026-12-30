@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discours de deux belles deffaictes des ennemis executees en Champagne et Bourgongne</title>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="16">16 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">ustc-11690</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <title>Discours de deux belles deffaictes des ennemis executees en Champagne et Bourgongne</title>
+          <pubPlace ref="https://www.geonames.org/2988507">Paris</pubPlace>
+          <publisher>N. Nivelle et R. Thierry</publisher>
+          <date when="1589">1589</date>
+          <extent>15 p. 16 cm.</extent>
+          <idno type="USTC">11690</idno>
+          <idno type="OCLC">59669342</idno>
+          <ref target="https://www.ustc.ac.uk/editions/11690">Universal Short Title Catalogue</ref>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589f no.8</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discovrsdedevxbe00nive</idno>
+                <idno type="ARK">ark:/13960/t9m387b66</idno>
+                <ref target="https://archive.org/details/discovrsdedevxbe00nive">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discovrsdedevxbe00nive/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Brit. Mus. French books, 1470-1600, p. 184</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.P">
+            <catDesc>paragraphe de prose : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Continued">
+            <catDesc>suite d'un texte coupé par la page ou par une autre zone</catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Signed">
+            <catDesc>signature : <gi>signed</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-07">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-07">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-28">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-28">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant ustc-11690</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$0/canvas"/>
+        <note type="handwritten"><lb/>no. 8</note>
+        <div type="titlePage">
+          <ab>
+            <seg xml:id="discovrsdedevxbe00nive_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg resp="#relecture-claude">DISCOURS</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s2">
+              <orig><lb/>DE DEVX BELLES</orig>
+              <reg resp="#relecture-claude">DE DEUX BELLES</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s3">
+              <orig><lb/>DEFFAICTES DES EN¬<lb/>nemis executees en Cham¬<lb/>pagne &amp; Bourgongne.</orig>
+              <reg resp="#relecture-claude">DÉFAITES DES ENnemis exécutées en Champagne et Bourgogne.</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s4">
+              <orig><lb/>Par les Sieurs de Hautefort, de Ferua¬<lb/>ques, de Gionuelle, &amp; autres Capi¬<lb/>taines, le 23. iour d'Auril, 1589.</orig>
+              <reg resp="#relecture-claude">Par les Sieurs de Hautefort, de Fervaques, de Gionvelle, et autres Capitaines, le 23. jour d'Avril, 1589.</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s5">
+              <orig><lb/>A PARIS,</orig>
+              <reg cert="high">À PARIS,</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s6">
+              <orig><lb/>Chez Nicolas NIVELLE, ruë S. Iaques,</orig>
+              <reg resp="#relecture-claude">Chez Nicolas NIVELLE, rue S. Jacques,</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s7">
+              <orig><lb/>aux deux Colonnes.</orig>
+              <reg cert="high">aux deux Colonnes.</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s8">
+              <orig><lb/>Et Rolin THIERRY, ruë des Anglois,</orig>
+              <reg cert="high">Et Rolin THIERRY, rue des Anglais,</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s9">
+              <orig><lb/>pres la place Maubert.</orig>
+              <reg cert="high">près la place Maubert.</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s10">
+              <orig><lb/>Libraire &amp; Imprimeur de la ſaincte Vnion.</orig>
+              <reg cert="high">Libraire et Imprimeur de la sainte Union.</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s11">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg cert="low">M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="discovrsdedevxbe00nive_s12">
+              <orig><lb/>AVEC PRIVILEGE.</orig>
+              <reg cert="low">AVEC PRIVILÈGE.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$1/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$2/canvas"/>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsdedevxbe00nive_s13">
+            <orig><lb/>DISCOVRS DE DEVX<lb/>BELLES DEFFAICTES DES<lb/>ennemis, executees en Champagne &amp;<lb/>Bourgongne par les Sieurs de Haute¬<lb/>fort, de Feruaque, de Gionuelle &amp; au¬<lb/>tres Capitaines de la ſaincte Vnion,<lb/>le vingtroiſieſme iour d'Auril.</orig>
+            <reg resp="#relecture-claude">DISCOURS DE DEUX BELLES DÉFAITES DES ennemis, exécutées en Champagne et Bourgogne par les Sieurs de Hautefort, de Fervaque, de Gionvelle et autres Capitaines de la sainte Union, le vingt-troisième jour d'Avril.</reg>
+          </seg>
+        </head>
+        <p><seg xml:id="discovrsdedevxbe00nive_s14"><orig><lb/><hi rend="drop-capital">L</hi>E Royal Prophete pour<lb/>nous encourager au milieu<lb/>de tant de difficultez que<lb/>nous auons à vaincre, &amp; de<lb/>tant furieux combats, deſ¬<lb/>quels noz affaires ſont chacun iour tra¬<lb/>uerſees,</orig><reg cert="high">LE Royal Prophète pour nous encourager au milieu de tant de difficultés que nous avons à vaincre, et de tant furieux combats, desquels nos affaires sont chacun jour traversées,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s15"><orig>Pour en empeſcher le bõ &amp; heu¬<lb/>reux ſuccez, nous dit, que ce n'eſt point<lb/>à touſiours que Dieu laiſſe la verge des<lb/>meſchans ſur le ſort des iuſtes, &amp; que ſi le<lb/>Soleil reconçant nous laiſſe occaſion de<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$3/canvas"/><milestone unit="page" n="4"/><lb/>deuil,</orig><reg cert="low">Pour en empêcher le bon et heureux succès, nous dit, que ce n'est point à toujours que Dieu laisse la verge des méchants sur le sort des justes, et que si le Soleil reconçant nous laisse occasion de deuil,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s16"><orig>ſi toſt qu'ayant fait ſon cours ordi¬<lb/>naire il ſe monſtre le matin, il nous fait<lb/>rencontrer matiere de ioye.</orig><reg cert="high">sitôt qu'ayant fait son cours ordinaire il se montre le matin, il nous fait rencontrer matière de joie.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s17"><orig>Car outre ce<lb/>que les affaires du monde ſuiuent perpe¬<lb/>tuellement la varieté d'iceluy Dieu, qui<lb/>fait toutes ſes œuures pour ſa gloire,<lb/>pour le bien, inſtruction &amp; conſolation<lb/>de ſon peuple,</orig><reg cert="high">Car outre ce que les affaires du monde suivent perpétuellement la variété d'icelui Dieu, qui fait toutes ses œuvres pour sa gloire, pour le bien, instruction et consolation de son peuple,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s18"><orig>traicte ſouuent les affaires<lb/>d'iceluy auec telle diuerſité, ſoit pour<lb/>nous humilier, ſoit pour nous reueiller<lb/>quand nous trauaillons trop lachement<lb/>en ſon œuure,</orig><reg cert="low">traite souvent les affaires d'icelui avec telle diversité, soit pour nous humilier, soit pour nous réveiller quand nous travaillons trop lâchement en son œuvre,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s19"><orig>ſoit pour nous conſoler<lb/>contre les faſcheux euenemens.</orig><reg cert="high">soit pour nous consoler contre les fâcheux événements.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s20"><orig>Pour<lb/>nous humilier, d'autant que ſelon noz<lb/>inclinations naturelles, les grandes<lb/>proſperitez nous enorgueilliſſent, &amp; les<lb/>frequens ſuccez heureux de noz entre¬<lb/>priſes, nous rendent inſolens.</orig><reg cert="high">Pour nous humilier, d'autant que selon nos inclinations naturelles, les grandes prospérités nous enorgueillissent, et les fréquents succès heureux de nos entreprises, nous rendent insolents.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s21"><orig>Pour<lb/>nous reueiller, d'autant que ſi toſt que<lb/>quelque ombre fauorable nous cou¬<lb/>ure, &amp; que nous imaginons le mal n'eſtre<lb/>proche de nous, nous nous relaſchons de<lb/>noſtre deuoir, nous nous endormõs, ne¬<lb/>gligeons noz affaires, &amp; retardons trop<lb/>ce que promptemẽt nous deurions exe¬<lb/>cuter.</orig><reg cert="low">Pour nous réveiller, d'autant que sitôt que quelque ombre favorable nous couvre, et que nous imaginons le mal n'être proche de nous, nous nous relâchons de notre devoir, nous nous endormons, négligeons nos affaires, et retardons trop ce que promptement nous devrions exécuter.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s22"><orig>Pour nous conſoler, d'autant que ſi<lb/>l'heur de noz affaires eſt ſincopé de quel¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$4/canvas"/><milestone unit="page" n="5"/><lb/>que petit deſaſtre &amp; faſcheux euenemẽt,<lb/>nous ſommes eſtonnez, noz cœurs ſe<lb/>rabbaiſſent,</orig><reg resp="#relecture-claude">Pour nous consoler, d'autant que si l'heur de nos affaires est syncopé de quelque petit désastre et fâcheux événement, nous sommes étonnés, nos cœurs se rabaissent,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s23"><orig>le courage nous defaut, &amp;<lb/>ſommes quelques fois comme atterrez<lb/>pour tõber en deſeſpoir, ſi nous n'eſtions<lb/>releuez par quelques meilleurs ſuccez,<lb/>qui nous cõſolent entre les Eclipſes de la<lb/>proſperité.</orig><reg resp="#relecture-claude">le courage nous défaut, et sommes quelquefois comme atterrés pour tomber en désespoir, si nous n'étions relevés par quelques meilleurs succès, qui nous consolent entre les Éclipses de la prospérité.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s24"><orig>Pour donc nous contenir en¬<lb/>tre les bornes de la modeſtie, brider no¬<lb/>ſtre audace entre les proſperitez, nous ſe¬<lb/>mondre en nous éguillonnant à l'execu¬<lb/>tion diligente de noſtre deuoir,</orig><reg resp="#relecture-claude">Pour donc nous contenir entre les bornes de la modestie, brider notre audace entre les prospérités, nous semondre en nous aiguillonnant à l'exécution diligente de notre devoir,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s25"><orig>&amp; nous<lb/>tenir le courage ferme entre les aduerſi¬<lb/>tez, Dieu meſle ſouuent l'aigreur auec la<lb/>douceur, la triſteſſe auec le plaiſir aux<lb/>maniemens &amp; ſuccez de noz affaires.</orig><reg resp="#relecture-claude">et nous tenir le courage ferme entre les adversités, Dieu mêle souvent l'aigreur avec la douceur, la tristesse avec le plaisir aux maniements et succès de nos affaires.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s26"><orig><lb/>DEPVIS que ceſt hypocrite Henry,<lb/>n'agueres Roy des François, eut par l'ad¬<lb/>uis des ennemis de l'Egliſe de Dieu en¬<lb/>trepris ſoubs le voile de pieté,</orig><reg resp="#relecture-claude">DEPUIS que cet hypocrite Henri, naguères Roi des Français, eut par l'avis des ennemis de l'Église de Dieu entrepris sous le voile de piété,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s27"><orig>de deuo¬<lb/>tion, &amp; de reformation de ſes vilaines<lb/>mœurs &amp; beſtiale vie, de ruïner la religiõ<lb/>Catholique Apoſtolique &amp; Romaine,<lb/>pour planter en ce Royaume,</orig><reg resp="#relecture-claude">de dévotion, et de réformation de ses vilaines mœurs et bestiale vie, de ruiner la religion Catholique Apostolique et Romaine, pour planter en ce Royaume,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s28"><orig>au lieu d'i¬<lb/>celle, l'hereſie, ou pluſtoſt l'Atheiſme, car<lb/>il ſuit ceſte derniere voye, combien, &amp;<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$5/canvas"/><milestone unit="page" n="6"/><lb/>quelles allarmes nous ont faict fremir?</orig><reg cert="high">au lieu d'icelle, l'hérésie, ou plutôt l'Athéisme, car il suit cette dernière voie, combien, et quelles alarmes nous ont fait frémir?</reg></seg><seg xml:id="discovrsdedevxbe00nive_s29"><orig><lb/>Combiẽ de pernicieuſes entrepriſes ont<lb/>eſté dreſſees cõtre la trouppe ſaincte des<lb/>eſleuz de Dieu, qui n'ont craint d'expo¬<lb/>ſer leurs vies en ſacrifices pour ſa gloire?</orig><reg resp="#relecture-claude">Combien de pernicieuses entreprises ont été dressées contre la troupe sainte des élus de Dieu, qui n'ont craint d'exposer leurs vies en sacrifices pour sa gloire?</reg></seg><seg xml:id="discovrsdedevxbe00nive_s30"><orig><lb/>Quels ſuccez ont eu les menees des ma¬<lb/>lings, ſinon confuſion ſur leurs teſtes?</orig><reg resp="#relecture-claude">Quels succès ont eu les menées des malins, sinon confusion sur leurs têtes?</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s31"><orig>Et<lb/>quels euenemens a receu ſans armes cor¬<lb/>porelles la iuſte defenſe des gens de bien.</orig><reg cert="high">Et quels événements a reçu sans armes corporelles la juste défense des gens de bien.</reg></seg><seg xml:id="discovrsdedevxbe00nive_s32"><orig><lb/>Les effects qui durent encores, nous le<lb/>preſchent viſiblement, &amp; toute l'Europe<lb/>ne le peut ignorer, veu que deſia le bruit<lb/>en paruient iuſques aux dernieres fins de<lb/>la terre.</orig><reg cert="high">Les effets qui durent encore, nous le prêchent visiblement, et toute l'Europe ne le peut ignorer, vu que déjà le bruit en parvient jusques aux dernières fins de la terre.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s33"><orig>Dieu donc pour ne nous laiſſer<lb/>eſchapper les limites de l'humilité, mere<lb/>&amp; nourrice des autres vertus, &amp; qui les<lb/>embellit de plus viues couleurs, nous ab¬<lb/>bat quelquefois ſi bas,</orig><reg cert="high">Dieu donc pour ne nous laisser échapper les limites de l'humilité, mère et nourrice des autres vertus, et qui les embellit de plus vives couleurs, nous abat quelquefois si bas,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s34"><orig>qu'il ne reſte ap¬<lb/>parence de remede entre les humains de<lb/>pouuoir nous releuer, mais pour nous re¬<lb/>tirer du danger de deſeſpoir, il nous re¬<lb/>leue auſſi toſt au haut degré d'heur &amp;<lb/>proſperité,</orig><reg cert="high">qu'il ne reste apparence de remède entre les humains de pouvoir nous relever, mais pour nous retirer du danger de désespoir, il nous relève aussitôt au haut degré d'heur et prospérité,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s35"><orig>contre l'eſperãce de ceux qui<lb/>employẽt toutes leurs induſtries, moyẽs<lb/>&amp; efforts pour nous ruiner.</orig><reg resp="#relecture-claude">contre l'espérance de ceux qui emploient toutes leurs industries, moyens et efforts pour nous ruiner.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s36"><orig><lb/>De meſme train, maintenant il pour¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$6/canvas"/><milestone unit="page" n="7"/><lb/>ſuit ſon œuure.</orig><reg cert="high">De même train, maintenant il poursuit son œuvre.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s37"><orig>Il ſembloit qu'il nous euſt<lb/>abiſmez au profond des malheurs, quãd<lb/>il laſcha la main &amp; permiſt desborder la<lb/>perfidie &amp; plus que barbare cruauté de<lb/>ce monſtre hideux ennemy de Dieu &amp;<lb/>de la nature,</orig><reg resp="#relecture-claude">Il semblait qu'il nous eût abîmés au profond des malheurs, quand il lâcha la main et permit déborder la perfidie et plus que barbare cruauté de ce monstre hideux ennemi de Dieu et de la nature,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s38"><orig>cõtre noz Princes tres-chre¬<lb/>ſtiens, tres-valeureux &amp; innocens, afin<lb/>que par ces meurtres tant deteſtables, &amp;<lb/>par l'effuſion de ce ſang tres-illuſtre,</orig><reg cert="low">contre nos Princes très chrétiens, très valeureux et innocents, afin que par ces meurtres tant détestables, et par l'effusion de ce sang très illustre,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s39"><orig>il<lb/>comblaſt la meſure de ſes forfaits abomi¬<lb/>nables, &amp; plus que brutales inhumani¬<lb/>tez.</orig><reg cert="high">il comblât la mesure de ses forfaits abominables, et plus que brutales inhumanités.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s40"><orig>Mais pour nous releuer en eſperance<lb/>contre eſperance, il a pris noſtre deffenſe<lb/>en main, a monſtré que c'eſt ſa cauſe, ſ'eſt<lb/>par la conduicte de noz affaires declaré<lb/>noſtre chef,</orig><reg cert="low">Mais pour nous relever en espérance contre espérance, il a pris notre défense en main, a montré que c'est sa cause, s'est par la conduite de nos affaires déclaré notre chef,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s41"><orig>&amp; pour nous inſtruire à de¬<lb/>pendre du tout de luy, nous employans<lb/>fidelement à l'œuure, auquel il nous con¬<lb/>uie, nous n'auons encores veu en l'ache¬<lb/>minement de noz affaires que proſperi¬<lb/>té.</orig><reg cert="low">et pour nous instruire à dépendre du tout de lui, nous employant fidèlement à l'œuvre, auquel il nous convie, nous n'avons encore vu en l'acheminement de nos affaires que prospérité.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s42"><orig>Ce qui euſt continué, n'euſt eſté la<lb/>perfidie des Atheiſtes de Senlis, du Sieur<lb/>de Thoré &amp; autres traiſtres à la religion<lb/>Chreſtienne &amp; à leur patrie,</orig><reg resp="#relecture-claude">Ce qui eût continué, n'eût été la perfidie des Athéistes de Senlis, du Sieur de Thoré et autres traîtres à la religion Chrétienne et à leur patrie,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s43"><orig>leſquels<lb/>comme gens ſans Dieu, ennemis de tou¬<lb/>te pieté, n'ont faict difficulté de violer le<lb/>ſerment qu'ils ont faict tant ſolemnelle¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$7/canvas"/><milestone unit="page" n="8"/><lb/>ment, par lequel ils ont obligé leurs ames<lb/>au iugement de Dieu en eternelle perdi¬<lb/>tion,</orig><reg cert="high">lesquels comme gens sans Dieu, ennemis de toute piété, n'ont fait difficulté de violer le serment qu'ils ont fait tant solennellement, par lequel ils ont obligé leurs âmes au jugement de Dieu en éternelle perdition,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s44"><orig>&amp; leurs corps &amp; leurs biens au iuge¬<lb/>ment des hommes en totale ruine &amp; de¬<lb/>ſtruction.</orig><reg resp="#relecture-claude">et leurs corps et leurs biens au jugement des hommes en totale ruine et destruction.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s45"><orig>Ceux de Senlis, par leurs Pro¬<lb/>cureurs enuoyez expres en ceſte ville de<lb/>Paris au Conſeil general de l'Vnion des<lb/>Catholiques, ont iuré fort ſolemnelle¬<lb/>ment,</orig><reg resp="#relecture-claude">Ceux de Senlis, par leurs Procureurs envoyés exprès en cette ville de Paris au Conseil général de l'Union des Catholiques, ont juré fort solennellement,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s46"><orig>&amp; en leur ville au parauant, com¬<lb/>me il nous ont faict apparoiſtre par in¬<lb/>ſtrument authẽtique demeuré au Greffe<lb/>du Conſeil, de perſiſter conſtamment en<lb/>ladite Vnion des Catholiques,</orig><reg resp="#relecture-claude">et en leur ville auparavant, comme ils nous ont fait apparaître par instrument authentique demeuré au Greffe du Conseil, de persister constamment en ladite Union des Catholiques,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s47"><orig>&amp; em¬<lb/>ployer leurs vies &amp; leurs biens pour ſ'op¬<lb/>poſer aux ennemis d'icelle.</orig><reg cert="high">et employer leurs vies et leurs biens pour s'opposer aux ennemis d'icelle.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s48"><orig>Quant à<lb/>Thoré, il a iuré és mains de ce grãd, tres-<lb/>chreſtien &amp; illuſtre Prince le Duc de<lb/>Mayenne Pair &amp; Lieutenant General de<lb/>l'Eſtat Royal &amp; Couronne de France, de<lb/>demeurer paiſible en ſa maiſon, ſans rien<lb/>entreprendre, qui ſoit au preiudice de la¬<lb/>dite ſaincte Vnion.</orig><reg resp="#relecture-claude">Quant à Thoré, il a juré ès mains de ce grand, très chrétien et illustre Prince le Duc de Mayenne Pair et Lieutenant Général de l'État Royal et Couronne de France, de demeurer paisible en sa maison, sans rien entreprendre, qui soit au préjudice de ladite sainte Union.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s49"><orig><lb/>Mais quoy?</orig><reg cert="high">Mais quoi?</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s50"><orig>Comme l'Eſcriture dit,<lb/>qu'il n'y a aucun accord de Ieſus Chriſt<lb/>auec Belial, aucune conuenãce du Tem¬<lb/>ple de Dieu auec les idoles, auſſi n'ont les<lb/>fideles Catholiques aucune portiõ auec<fw type="quiremarks"><lb/>tels</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$8/canvas"/><milestone unit="page" n="9"/><lb/>tels infideles, dedans les cœurs deſquels<lb/>l'hypocriſie, la perfidie, les impietez<lb/>&amp; apoſtaſie ont pris lieu.</orig><reg resp="#relecture-claude">Comme l'Écriture dit, qu'il n'y a aucun accord de Jésus Christ avec Bélial, aucune convenance du Temple de Dieu avec les idoles, aussi n'ont les fidèles Catholiques aucune portion avec tels infidèles, dedans les cœurs desquels l'hypocrisie, la perfidie, les impiétés et apostasie ont pris lieu.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s51"><orig>Voire commẽt<lb/>eſtimeriõs nous q̃ tels meſchãs nous tinſ¬<lb/>ſẽt la foy iuree, veu qu'ils n'en ont point?</orig><reg resp="#relecture-claude">Voire comment estimerions-nous que tels méchants nous tinssent la foi jurée, vu qu'ils n'en ont point?</reg></seg><seg xml:id="discovrsdedevxbe00nive_s52"><orig><lb/>Comment pourrions nous continuer en<lb/>paix auec eux, veu qu'ils ſont, dit le Pro¬<lb/>phete, comme la Mer boüillãte, laquelle<lb/>ne peut ſ'appaiſer. &amp; de laquelle les ondes<lb/>ne iettent que fange &amp; ordure?</orig><reg resp="#relecture-claude">Comment pourrions-nous continuer en paix avec eux, vu qu'ils sont, dit le Prophète, comme la Mer bouillante, laquelle ne peut s'apaiser. et de laquelle les ondes ne jettent que fange et ordure?</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s53"><orig>Il n'y a<lb/>point de paix aux meſchans, dit le Sei¬<lb/>gneur noſtre Dieu, &amp; pourtant ne nous<lb/>confions en leurs promeſſes, par quel¬<lb/>ques ſermens qu'ils les nous ayent con¬<lb/>firmees,</orig><reg cert="high">Il n'y a point de paix aux méchants, dit le Seigneur notre Dieu, et pourtant ne nous confions en leurs promesses, par quelques serments qu'ils les nous aient confirmées,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s54"><orig>mais que le courage ne nous de¬<lb/>chee pour telle trahiſon, le mal n'eſt ſi<lb/>grand de noſtre part, que bien toſt on ne<lb/>le puiſſe guerir.</orig><reg resp="#relecture-claude">mais que le courage ne nous déchoie pour telle trahison, le mal n'est si grand de notre part, que bientôt on ne le puisse guérir.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s55"><orig><lb/>Que ſi pour vn ſeul iour nous auons re¬<lb/>ceu matiere de triſteſſe, conſiderons cõ¬<lb/>bien de iours au parauant nous ont ap¬<lb/>porté occaſions de lieſſe,</orig><reg resp="#relecture-claude">Que si pour un seul jour nous avons reçu matière de tristesse, considérons combien de jours auparavant nous ont apporté occasions de liesse,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s56"><orig>meſmes le len¬<lb/>demain à la meſme heure que nous auiõs<lb/>le iour precedent receu ceſte faſcheuſe<lb/>nouuelle, nous en receuſmes de plus grã¬<lb/>de importance,</orig><reg cert="high">mêmes le lendemain à la même heure que nous avions le jour précédent reçu cette fâcheuse nouvelle, nous en reçûmes de plus grande importance,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s57"><orig>qui nous ont apporté<lb/>plus de matiere de ioye, que la precedẽte<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$9/canvas"/><milestone unit="page" n="10"/><lb/>ne nous a peu donner d'ennuy.</orig><reg cert="low">qui nous ont apporté plus de matière de joie, que la précédente ne nous a pu donner d'ennui.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s58"><orig>Nous re¬<lb/>ceuſmes lettres de Meſſieurs de Haute¬<lb/>fort, d'Artigorty, de la Berquerie, &amp;<lb/>des Maires &amp; Eſcheuins de Troyes, que<lb/>le Samedy vingtdeuxieſme Auril que le¬<lb/>dit Sieur de Hautefort accompagné des<lb/>ſuſdits Capitaines ayant pris le Chaſteau<lb/>de Marzac en Chãpaigne tenoit aſſiegé<lb/>le Chaſteau de Chappes appartenant au<lb/>Marechal d'Aumont,</orig><reg resp="#relecture-claude">Nous reçûmes lettres de Messieurs de Hautefort, d'Artigorty, de la Berquerie, et des Maires et Échevins de Troyes, que le Samedi vingt-deuxième Avril que ledit Sieur de Hautefort accompagné des susdits Capitaines ayant pris le Château de Marzac en Champagne tenait assiégé le Château de Chappes appartenant au Maréchal d'Aumont,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s59"><orig>lequel il eut em¬<lb/>porté le iour meſme, n'euſt eſté qu'il re¬<lb/>ceut aduis que Sautour eſtant ſorty de<lb/>Chalons auec ſept cens harquebuſiers,<lb/>deux cens cheuaux,</orig><reg resp="#relecture-claude">lequel il eût emporté le jour même, n'eût été qu'il reçut avis que Sautour étant sorti de Châlons avec sept cents arquebusiers, deux cents chevaux,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s60"><orig>&amp; deux pieces d'ar¬<lb/>tillerie, eſtoit allé battre Mery, place aſ¬<lb/>ſez proche de Troyes, &amp; qui luy impor¬<lb/>te.</orig><reg resp="#relecture-claude">et deux pièces d'artillerie, était allé battre Méry, place assez proche de Troyes, et qui lui importe.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s61"><orig>Sur ceſt aduertiſſement il delibera &amp;<lb/>prit reſolutiõ auec ſes Capitaines d'aller<lb/>ſecourir ceſte place, &amp; differer le ſiege de<lb/>ce Chaſteau iuſques à ſon retour.</orig><reg cert="high">Sur cet avertissement il délibéra et prit résolution avec ses Capitaines d'aller secourir cette place, et différer le siège de ce Château jusques à son retour.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s62"><orig>Apres<lb/>dõc auoir mis ſon infanterie, &amp; quelques<lb/>pieces baſtardes qu'il auoit tirees de<lb/>Troyes, en lieu ſeur, il monte à cheual<lb/>auec ſes trouppes de cauallerie,</orig><reg cert="low">Après donc avoir mis son infanterie, et quelques pièces bâtardes qu'il avait tirées de Troyes, en lieu sûr, il monte à cheval avec ses troupes de cavalerie,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s63"><orig>&amp; firent<lb/>vne caualcade de dix à douze lieuës tant<lb/>à propos, que ſur la diane le Dimanche<lb/>23. ils ſurprindrent l'ennemy, qui ne ſe<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$10/canvas"/><milestone unit="page" n="11"/><lb/>donnoit garde de ſi ſoudaine execution,</orig><reg resp="#relecture-claude">et firent une cavalcade de dix à douze lieues tant à propos, que sur la diane le Dimanche 23. ils surprirent l'ennemi, qui ne se donnait garde de si soudaine exécution,</reg></seg><seg xml:id="discovrsdedevxbe00nive_s64"><orig><lb/>&amp; le chargerent de telle furie, que ſon in¬<lb/>fanterie fut rompue, &amp; que morts, &amp; pris<lb/>&amp; deualiſez il en demeura quatre cens, le<lb/>reſte ſe ſauua, qui deça,</orig><reg resp="#relecture-claude">et le chargèrent de telle furie, que son infanterie fut rompue, et que morts, et pris et dévalisés il en demeura quatre cents, le reste se sauva, qui deçà,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s65"><orig>qui delà à force<lb/>de courir.</orig><reg cert="low">qui delà à force de courir.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s66"><orig>Quant à la cauallerie, les coups<lb/>d'eſperons n'y furẽt eſpargnez pour faire<lb/>trouuer les iãbes à leurs cheuaux.</orig><reg resp="#relecture-claude">Quant à la cavalerie, les coups d'éperons n'y furent épargnés pour faire trouver les jambes à leurs chevaux.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s67"><orig>Il n'en<lb/>fut peut eſtre pas demeuré vn ſãs vn Ma¬<lb/>rez, dans lequel Sautour ayant laiſſé ſon<lb/>caſque &amp; ſa caſaque au logis, ſe ietta y<lb/>ſçachãt le chemin,</orig><reg resp="#relecture-claude">Il n'en fût peut-être pas demeuré un sans un Marais, dans lequel Sautour ayant laissé son casque et sa casaque au logis, se jeta y sachant le chemin,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s68"><orig>&amp; ſa troupe qui eſtoit<lb/>ſa compagnie de genſd'armes, quelques<lb/>harquebuſiers à cheual &amp; quelque autre<lb/>compagnie le ſuiuit, mais auant qu'y en¬<lb/>trer ils perdirent trẽte hommes d'armes<lb/>&amp; cinquante harquebuſiers à cheual,</orig><reg resp="#relecture-claude">et sa troupe qui était sa compagnie de gens d'armes, quelques arquebusiers à cheval et quelque autre compagnie le suivit, mais avant qu'y entrer ils perdirent trente hommes d'armes et cinquante arquebusiers à cheval,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s69"><orig>qui<lb/>demeurerẽt ſur le bord du Marez, &amp; fut<lb/>l'eſpouuante telle entre ces caualliers<lb/>ennemis, qu'ils ſe pouſſoient l'vn l'autre<lb/>dans les bourbes, d'où à peine ſe pou¬<lb/>uoient-ils retirer.</orig><reg resp="#relecture-claude">qui demeurèrent sur le bord du Marais, et fut l'épouvante telle entre ces cavaliers ennemis, qu'ils se poussaient l'un l'autre dans les bourbes, d'où à peine se pouvaient-ils retirer.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s70"><orig>Autres, auſquels le põt<lb/>d'vne riuiere qui borne &amp; trauerſe ce<lb/>Marez ſembloit trop longue, ſe iettoiẽt<lb/>en icelle riuiere non gueable, &amp; demeu¬<lb/>rerent là dedans auec leurs cheuaux, viã¬<lb/>de aux Eſcreuiſſes.</orig><reg resp="#relecture-claude">Autres, auxquels le pont d'une rivière qui borne et traverse ce Marais semblait trop longue, se jetaient en icelle rivière non guéable, et demeurèrent là-dedans avec leurs chevaux, viande aux Écrevisses.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s71"><orig>Le Sieur de Haute¬<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$11/canvas"/><milestone unit="page" n="12"/><lb/>fort &amp; ceux qui l'accompagnoient de¬<lb/>meurez ſagement ſur le bord du Marez,<lb/>duquel ils ne cognoiſſoient les addreſſes<lb/>conſideroient ceſte route, &amp; Dieu batail¬<lb/>ler contre noz ennemis par ſes creatures<lb/>inſenſibles.</orig><reg resp="#relecture-claude">Le Sieur de Hautefort et ceux qui l'accompagnaient demeurés sagement sur le bord du Marais, duquel ils ne connaissaient les adresses considéraient cette route, et Dieu batailler contre nos ennemis par ses créatures insensibles.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s72"><orig>Retournez au logis de l'enne¬<lb/>my, ils trouuerent cent cheuaux y reſtez,<lb/>l'artillerie, l'attirail &amp; tout le bagage, que<lb/>ils amenerent à Troyes auec vne des pie¬<lb/>ces,</orig><reg resp="#relecture-claude">Retournés au logis de l'ennemi, ils trouvèrent cent chevaux y restés, l'artillerie, l'attirail et tout le bagage, que ils amenèrent à Troyes avec une des pièces,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s73"><orig>&amp; laiſſerent l'autre à Mery, qu'ils a¬<lb/>uoient ce matin deſſiegee, emmenerent<lb/>pluſieurs priſonniers, entre leſquels eſtoit<lb/>le Mareſchal de la compagnie de Sau¬<lb/>tour.</orig><reg resp="#relecture-claude">et laissèrent l'autre à Méry, qu'ils avaient ce matin dessiégée, emmenèrent plusieurs prisonniers, entre lesquels était le Maréchal de la compagnie de Sautour.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s74"><orig><lb/>En meſme tẽps les Sieurs de Ladrecey,<lb/>Lãte, Vanes, Chatollet &amp; autres ennemis<lb/>tenoiẽt aſſiegé Douleuãt en Bourgõgne<lb/>ne l'ayant peu emporter d'emblee: ce que<lb/>entendu par les Sieurs de Feruaques,</orig><reg resp="#relecture-claude">En même temps les Sieurs de Ladrecey, Lante, Vanes, Chatollet et autres ennemis tenaient assiégé Doulevant en Bourgogne ne l'ayant pu emporter d'emblée: ce que entendu par les Sieurs de Fervaques,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s75"><orig>de<lb/>Gionuelle, Belleguiſe &amp; Montigny auec<lb/>le regiment du Baron de Viteaux ſe ioi¬<lb/>gnirẽt &amp; donnerent ſecours à ceſte pla¬<lb/>ce ſi à propos, qu'à leur arriuee ils deſirẽt<lb/>toute l'infanterie ennemie,</orig><reg resp="#relecture-claude">de Gionvelle, Belleguise et Montigny avec le régiment du Baron de Viteaux se joignirent et donnèrent secours à cette place si à propos, qu'à leur arrivée ils défirent toute l'infanterie ennemie,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s76"><orig>de laquelle il<lb/>demeura huict cens hommes morts ſur<lb/>la place, la cauallerie tourna le dos n'o¬<lb/>fant attẽdre l'effort des noſtres.</orig><reg resp="#relecture-claude">de laquelle il demeura huit cents hommes morts sur la place, la cavalerie tourna le dos n'osant attendre l'effort des nôtres.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s77"><orig>Pluſieurs<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$12/canvas"/><milestone unit="page" n="13"/><lb/>demeurerent morts, beaucoup de pri¬<lb/>ſonniers, le reſte ſe ſauua à Brienne &amp; à<lb/>Pangy fort eſtonnez de telles rẽcontres.</orig><reg cert="low">Plusieurs demeurèrent morts, beaucoup de prisonniers, le reste se sauva à Brienne et à Pangy fort étonnés de telles rencontres.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s78"><orig><lb/>De ces deux belles deffaites, les no¬<lb/>ſtres ont rapporté pluſieurs enſeignes,<lb/>leſquelles pour teſmoignage des faits de<lb/>Dieu executez par leurs mains, ils deſirẽt<lb/>nous enuoyer, ſi la difficulté des chemins<lb/>mal aſſeurez ne les empeſche.</orig><reg cert="high">De ces deux belles défaites, les nôtres ont rapporté plusieurs enseignes, lesquelles pour témoignage des faits de Dieu exécutés par leurs mains, ils désirent nous envoyer, si la difficulté des chemins mal assurés ne les empêche.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s79"><orig>Mais voyãs<lb/>leurs Prouinces à peu pres nettoyees de<lb/>ces brigands &amp; de leurs brigãdages, par¬<lb/>tie d'eux ſe diſpoſe de nous venir ſecou¬<lb/>rir, &amp; nous apporteront eux-meſmes les<lb/>teſmoignages de leurs victoires.</orig><reg resp="#relecture-claude">Mais voyant leurs Provinces à peu près nettoyées de ces brigands et de leurs brigandages, partie d'eux se dispose de nous venir secourir, et nous apporteront eux-mêmes les témoignages de leurs victoires.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s80"><orig><lb/>Quant à ces traiſtres &amp; periures qui ſe<lb/>des-vniſſent d'auec nous, Dieu par ſes iu¬<lb/>gemens qui nous ſont incognus, les at¬<lb/>trainera en la recompenſe de leurs deme¬<lb/>rites, voire lors qu'ils ſ'eſtimeront en la<lb/>plus grande ſeureté.</orig><reg resp="#relecture-claude">Quant à ces traîtres et parjures qui se désunissent d'avec nous, Dieu par ses jugements qui nous sont inconnus, les attraînera en la récompense de leurs démérites, voire lorsqu'ils s'estimeront en la plus grande sûreté.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s81"><orig>Iadis Saül Roy d'Iſ¬<lb/>raël viola par vn zele inconſideré la foy<lb/>iuree par Ioſué aux Gabaonnites: long<lb/>temps apres le peuple en fut affligé d'ex¬<lb/>treme famine,</orig><reg resp="#relecture-claude">Jadis Saül Roi d'Israël viola par un zèle inconsidéré la foi jurée par Josué aux Gabaonnites: longtemps après le peuple en fut affligé d'extrême famine,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s82"><orig>&amp; fut par le iuſte iugemẽt<lb/>de Dieu la maiſon de Saül frappee d'vne<lb/>cruelle playe, car il fallut que ſept fils d'i¬<lb/>celuy fuſſent executez à mort pour ap¬<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$13/canvas"/><milestone unit="page" n="14"/><lb/>paiſer l'ire de Dieu,</orig><reg cert="low">et fut par le juste jugement de Dieu la maison de Saül frappée d'une cruelle plaie, car il fallut que sept fils d'icelui fussent exécutés à mort pour apaiser l'ire de Dieu,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s83"><orig>&amp; deliurer le peuple<lb/>de la famine.</orig><reg cert="high">et délivrer le peuple de la famine.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s84"><orig>Sedecias Roy de Iuda viola<lb/>le ſerment qu'il auoit iuré au Roy de Ba¬<lb/>bilonné, il en fut cruellement puny auec<lb/>le peuple: car le païs ruiné, la ville de Ieru¬<lb/>ſalem qui participoit à la coulpe de ce<lb/>periure, fut priſe, partie du peuple tomba<lb/>par l'eſpee.</orig><reg resp="#relecture-claude">Sédécias Roi de Juda viola le serment qu'il avait juré au Roi de Babylone, il en fut cruellement puni avec le peuple: car le pays ruiné, la ville de Jérusalem qui participait à la coulpe de ce parjure, fut prise, partie du peuple tomba par l'épée.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s85"><orig>Sedecias Roy fut pris, ſes en¬<lb/>fans tuez en ſa preſence, les yeux luy fu¬<lb/>rent creuez, &amp; lié de chaines fut mené<lb/>captif auec ſes Princes &amp; ſon peuple en<lb/>Babilone, où il fut cõſommé de miſeres.</orig><reg resp="#relecture-claude">Sédécias Roi fut pris, ses enfants tués en sa présence, les yeux lui furent crevés, et lié de chaînes fut mené captif avec ses Princes et son peuple en Babylone, où il fut consommé de misères.</reg></seg></p>
+        <p><seg xml:id="discovrsdedevxbe00nive_s86"><orig><lb/>Que ſ'il a ſi griefuement puny les Roys<lb/>de ſon peuple, leurs maiſons &amp; ſon peu¬<lb/>ple qui luy eſtoit peculier pour auoir vio¬<lb/>lé la foy iuree, voire aux Ethniques &amp;<lb/>Payens eſtrangers de ſa ſaincte alliance,</orig><reg resp="#relecture-claude">Que s'il a si grièvement puni les Rois de son peuple, leurs maisons et son peuple qui lui était péculier pour avoir violé la foi jurée, voire aux Ethniques et Païens étrangers de sa sainte alliance,</reg></seg><seg xml:id="discovrsdedevxbe00nive_s87"><orig><lb/>qu'eſtimons nous qu'il fera des periures<lb/>de ce temps, leſquels violent la foy pro¬<lb/>miſe &amp; iuree à Dieu, à ſon Egliſe &amp; aux<lb/>chefs de ſon peuple contre ſes ennemis?</orig><reg resp="#relecture-claude">qu'estimons-nous qu'il fera des parjures de ce temps, lesquels violent la foi promise et jurée à Dieu, à son Église et aux chefs de son peuple contre ses ennemis?</reg></seg><seg xml:id="discovrsdedevxbe00nive_s88"><orig><lb/>Il a dit que quiconque prẽdra ſon Sainct<lb/>Nom en vain ne demeurera point impu¬<lb/>ny: il eſt le Iuge &amp; la meſme verité, vn<lb/>ſeul petit point de ſes paroles ne paſſera<lb/>qu'il ne ſoit accomply: car ſes promeſſes<lb/>&amp; ſes menaces ont leurs executions tou¬<pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$14/canvas"/><milestone unit="page" n="15"/><lb/>tes aſſeurees.</orig><reg cert="high">Il a dit que quiconque prendra son Saint Nom en vain ne demeurera point impuni: il est le Juge et la même vérité, un seul petit point de ses paroles ne passera qu'il ne soit accompli: car ses promesses et ses menaces ont leurs exécutions toutes assurées.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s89"><orig>Demeurons donc entre les<lb/>bornes du ſerment que nous luy auons<lb/>faict, expoſons pluſtoſt noſtre vie à vne<lb/>infinité de tourmens &amp; de morts, que de<lb/>violer la foy que nous luy auons promiſe<lb/>&amp; iuree,</orig><reg cert="low">Demeurons donc entre les bornes du serment que nous lui avons fait, exposons plutôt notre vie à une infinité de tourments et de morts, que de violer la foi que nous lui avons promise et jurée,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s90"><orig>afin que dés ceſte vie &amp; en l'im¬<lb/>mortalité nous receuions les fruicts tant<lb/>ſauoureux de ſes diuines promeſſes, laiſ¬<lb/>ſans aux deſloyaux &amp; perfides obſtinez<lb/>l'amertume eternelle,</orig><reg resp="#relecture-claude">afin que dès cette vie et en l'immortalité nous recevions les fruits tant savoureux de ses divines promesses, laissant aux déloyaux et perfides obstinés l'amertume éternelle,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s91"><orig>qui iamais ne ſ'a¬<lb/>doucit de ſes terribles menaces.</orig><reg cert="high">qui jamais ne s'adoucit de ses terribles menaces.</reg></seg></p>
+        <p rend="styled">
+          <seg xml:id="discovrsdedevxbe00nive_s92">
+            <orig><lb/>FIN.</orig>
+            <reg cert="high">FIN.</reg>
+          </seg>
+        </p>
+      </div>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsdedevxbe00nive%2Fdiscovrsdedevxbe00nive_jp2.zip%2Fdiscovrsdedevxbe00nive_jp2%2Fdiscovrsdedevxbe00nive_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discovrsdedevxbe00nive$15/canvas"/>
+        <head>
+          <seg xml:id="discovrsdedevxbe00nive_s93">
+            <orig><lb/>Extraict du priuilege.</orig>
+            <reg cert="high">Extrait du privilège.</reg>
+          </seg>
+        </head>
+        <p rend="styled"><seg xml:id="discovrsdedevxbe00nive_s94"><orig><lb/><hi rend="drop-capital">P</hi>AR priuilege donné &amp; octroyé, par<lb/>Meſſieurs du Conſeil general de la<lb/>ſaincte Vniõ des Catholiques: à Ni¬<lb/>colas Niuelle, &amp; Rolin Thierry, Li¬<lb/>braire &amp; Imprimeur:</orig><reg resp="#relecture-claude">PAR privilège donné et octroyé, par Messieurs du Conseil général de la sainte Union des Catholiques: à Nicolas Nivelle, et Rolin Thierry, Libraire et Imprimeur:</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s95"><orig>Il leur eſt permis d'impri¬<lb/>mer:</orig><reg cert="high">Il leur est permis d'imprimer:</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s96"><orig>Le Diſcours de deux belles deffaictes, &amp;c.</orig><reg cert="high">Le Discours de deux belles défaites, etc.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s97"><orig>Et<lb/>tout ce qui ſera ordonné &amp; procedera d'iceluy.</orig><reg cert="low">Et tout ce qui sera ordonné et procédera d'icelui.</reg></seg><seg xml:id="discovrsdedevxbe00nive_s98"><orig><lb/>Et ſont faictes deffences à tous autres Libraires<lb/>&amp; Imprimeurs, d'imprimer ou faire impri¬<lb/>mer, ny expoſer en vente ledit Diſcours, ou<lb/>ce qui ſera fait &amp; arreſté doreſenauant audit<lb/>Conſeil,</orig><reg cert="low">Et sont faites défenses à tous autres Libraires et Imprimeurs, d'imprimer ou faire imprimer, ni exposer en vente ledit Discours, ou ce qui sera fait et arrêté dorénavant audit Conseil,</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s99"><orig>ſur peine de confiſcatiõ des exemplai¬<lb/>res, &amp; d'amende extraordinaire, ainſi que plus<lb/>à plein eſt contenu par ledict Priuilege.</orig><reg cert="high">sur peine de confiscation des exemplaires, et d'amende extraordinaire, ainsi que plus à plein est contenu par ledit Privilège.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s100"><orig>Donné<lb/>à Paris le 18.</orig><reg cert="high">Donné à Paris le 18.</reg></seg> <seg xml:id="discovrsdedevxbe00nive_s101"><orig>Auril, 1589.</orig><reg cert="high">Avril, 1589.</reg></seg></p>
+        <signed>
+          <seg xml:id="discovrsdedevxbe00nive_s102">
+            <orig><lb/>Signé,<lb/>SENAVLT.</orig>
+            <reg resp="#relecture-claude">Signé, SENAULT.</reg>
+          </seg>
+        </signed>
+      </div>
+    </body>
+  </text>
+</TEI>

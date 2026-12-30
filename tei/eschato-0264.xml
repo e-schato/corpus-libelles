@@ -1,0 +1,2335 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Discovrs veritable de la deffaicte obtenuë sur les trouppes des politiques &amp; heretiques du pays &amp; Duché de Berry, ce present mois d'Aoust. Ensemble le nõble des morts &amp; prisonniers,</title>
+        <author>
+          <persName>Moreau, Jean</persName>
+        </author>
+        <respStmt>
+          <resp>Édition numérique</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
+          <persName ref="https://orcid.org/0000-0003-1602-4042">
+            <forename>Lorenzo</forename>
+            <surname>Comensoli Antonini</surname>
+          </persName>
+        </respStmt>
+        <respStmt xml:id="relecture-claude">
+          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
+          <name>Claude (Anthropic)</name>
+        </respStmt>
+      </titleStmt>
+      <extent>
+        <measure unit="image" quantity="44">44 images</measure>
+      </extent>
+      <publicationStmt>
+        <publisher>e-schato</publisher>
+        <idno type="e-schato">eschato-0264</idno>
+        <date when="2026-12-30">2026-12-30</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+        <ref target="https://github.com/e-schato/corpus-libelles">Corpus des libelles (e-schato)</ref>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="edition">
+          <author>
+            <persName>Moreau, Jean</persName>
+          </author>
+          <title>Discovrs veritable de la deffaicte obtenuë sur les trouppes des politiques &amp; heretiques du pays &amp; Duché de Berry, ce present mois d'Aoust. Ensemble le nõble des morts &amp; prisonniers,</title>
+          <pubPlace ref="https://www.geonames.org/2971549">Troyes</pubPlace>
+          <publisher>I. Moreau</publisher>
+          <date when="1589">1589</date>
+          <extent>11, [2] p. 17 cm.</extent>
+          <idno type="OCLC">59667518</idno>
+        </bibl>
+        <msDesc type="exemplaire">
+          <msIdentifier>
+            <settlement>Chicago</settlement>
+            <repository>The Newberry Library</repository>
+            <idno type="cote">Case F 39 .326 1589di</idno>
+          </msIdentifier>
+          <additional>
+            <surrogates>
+              <bibl xml:id="numerisation">
+                <title>Numérisation employée pour cette édition</title>
+                <distributor>Internet Archive</distributor>
+                <idno type="scan">discovrsveritabl00more</idno>
+                <idno type="ARK">ark:/13960/t2b90p127</idno>
+                <ref target="https://archive.org/details/discovrsveritabl00more">Internet Archive</ref>
+                <ref type="IIIF" target="https://iiif.archive.org/iiif/discovrsveritabl00more/manifest.json">Manifeste IIIF</ref>
+              </bibl>
+            </surrogates>
+          </additional>
+        </msDesc>
+        <listBibl type="repertoires">
+          <head>Catalogues et répertoires</head>
+          <bibl>Hauser, Les sources de l'histoire de France, part II, v. 4, p. 144, no. 2939</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>e-schato : eschatologie et présence de l'Apocalypse dans les textes du XVIe siècle.</p>
+      </projectDesc>
+      <editorialDecl>
+        <correction status="high">
+          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
+        </correction>
+        <normalization method="markup">
+          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        </normalization>
+        <hyphenation eol="all">
+          <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
+        </hyphenation>
+        <segmentation>
+          <p>Le texte est découpé en segments à la ponctuation forte, puis aux virgules si le segment est trop long.</p>
+        </segmentation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="SegmOnto">
+          <bibl>
+            <title>SegmOnto</title>
+            <ptr target="https://github.com/segmonto"/>
+          </bibl>
+          <category xml:id="MainZone">
+            <catDesc>texte principal</catDesc>
+          </category>
+          <category xml:id="MarginTextZone">
+            <catDesc>texte placé dans les marges</catDesc>
+          </category>
+          <category xml:id="TitlePageZone">
+            <catDesc>page de titre, entière</catDesc>
+          </category>
+          <category xml:id="GraphicZone">
+            <catDesc>image, avec sa légende</catDesc>
+          </category>
+          <category xml:id="NumberingZone">
+            <catDesc>numéro de page ou de feuillet</catDesc>
+          </category>
+          <category xml:id="QuireMarksZone">
+            <catDesc>signature et réclame</catDesc>
+          </category>
+          <category xml:id="StampZone">
+            <catDesc>tampon, ex-libris ou étiquette</catDesc>
+          </category>
+        </taxonomy>
+        <taxonomy xml:id="LADaS">
+          <bibl>
+            <title>LADaS Annotation Guidelines</title>
+            <edition>v1.1</edition>
+            <ptr target="https://inria.hal.science/hal-05252327v2"/>
+          </bibl>
+          <category xml:id="LADaS.PStyled">
+            <catDesc>paragraphe distingué par sa typographie : <gi>p</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Head">
+            <catDesc>titre : <gi>head</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Lg">
+            <catDesc>groupe de vers : <gi>lg</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.DropCapital">
+            <catDesc>lettrine : <gi>hi</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.ManuscriptAddendum">
+            <catDesc>ajout manuscrit : <gi>note</gi>
+            </catDesc>
+          </category>
+          <category xml:id="LADaS.Decoration">
+            <catDesc>ornement : <gi>graphic</gi>
+            </catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+      <appInfo>
+        <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
+          <label>D-FINE, modèle LADaS</label>
+          <desc>Détection des zones de la page.</desc>
+          <ptr target="https://github.com/DEFI-COLaF/LADaS"/>
+        </application>
+        <application ident="kraken" version="7.2" when="2026-12-19">
+          <label>Kraken, modèle CATMuS-Print</label>
+          <desc>Détection des lignes (blla) et reconnaissance du texte (catmus_s_long).</desc>
+          <ptr target="https://kraken.re"/>
+        </application>
+        <application ident="Qwen" version="3.5" when="2026-12-19">
+          <label>Qwen3.5-9B</label>
+          <desc>Lecture des lettrines et propositions de correction des lignes.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="Claude" version="5" when="2026-12-29">
+          <label>Claude (Anthropic)</label>
+          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+        </application>
+        <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
+          <label>LADAS2TEI</label>
+          <desc>Conversion en TEI des pages ALTO et de leurs zones.</desc>
+          <ptr target="https://github.com/gabays/LADAS2TEI"/>
+        </application>
+        <application ident="FreEMnorm" version="202503" when="2026-12-30">
+          <label>Modèles FreEMnorm (M2M100 et Marian)</label>
+          <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">français du XVIe siècle (transcription)</language>
+        <language ident="fr">français modernisé (normalisation)</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-30">Génération automatique du TEI depuis les ALTO</change>
+      <change when="2026-12-30">Publication dans le corpus e-schato sous l'identifiant eschato-0264</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0001.jp2/full/max/0/default.jpg" n="1" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$0/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0002.jp2/full/max/0/default.jpg" n="2" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$1/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>DODE·REL</stamp>
+        </note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0003.jp2/full/max/0/default.jpg" n="3" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$2/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$3/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$4/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$5/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$6/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$7/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$8/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$9/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$10/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$11/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$12/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$13/canvas"/>
+        <div type="titlePage">
+          <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$14/canvas"/>
+          <ab>
+            <seg xml:id="discovrsveritabl00more_s1">
+              <orig><lb/>DISCOVRS</orig>
+              <reg>DISCOURS</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s2">
+              <orig><lb/>SVR LES PLAINTES,</orig>
+              <reg>SUR LES PLAINTES,</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s3">
+              <orig><lb/>ET DOLEANCES DES MISE¬<lb/>res &amp; calamitez de ce temps:</orig>
+              <reg resp="#relecture-claude">ET DOLÉANCES DES MISÈres et calamités de ce temps:</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s4">
+              <orig><lb/>Auec vn pourparler tant de la France</orig>
+              <reg>Avec un pourparler tant de la France</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s5">
+              <orig><lb/>que de l'Eſpagne.</orig>
+              <reg>que de l'Espagne.</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s6">
+              <orig><lb/>A PARIS,</orig>
+              <reg>À PARIS,</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s7">
+              <orig><lb/>Pour Iacques Varangues.</orig>
+              <reg>Pour Jacques Varangues.</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s8">
+              <orig><lb/>M. D. LXXXIX.</orig>
+              <reg>M. D. LXXXIX.</reg>
+            </seg>
+            <seg xml:id="discovrsveritabl00more_s9">
+              <orig><lb/>Auec permiſsion.</orig>
+              <reg>Avec permission.</reg>
+            </seg>
+          </ab>
+        </div>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$15/canvas"/>
+        <note type="stamp">
+          <stamp><lb/>THE NEWBERRY<lb/>LIBRARY</stamp>
+        </note>
+        <note type="handwritten"><lb/>Case<lb/>F<lb/>39<lb/>.326<lb/>1589di</note>
+        <note type="handwritten"><lb/>no. 1</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$16/canvas"/>
+        <note type="handwritten"><lb/>60-235<lb/>OE</note>
+        <milestone unit="page" n="3"/>
+      </div>
+      <div>
+        <head><seg xml:id="discovrsveritabl00more_s10"><orig><lb/>DISCOVRS SVR LES<lb/>COMPLAINTES ET DOLEAN<lb break="no"/>ce des miſeres &amp; calamitez de<lb/>ce temps:</orig><reg resp="#relecture-claude">DISCOURS SUR LES COMPLAINTES ET DOLÉANce des misères et calamités de ce temps:</reg></seg> <seg xml:id="discovrsveritabl00more_s11"><orig>Auecque vn pour par¬<lb/>ler tant de la France que d'Eſ¬<lb/>pagne.</orig><reg resp="#relecture-claude">Avec un pourparler tant de la France que d'Espagne.</reg></seg></head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s12">
+              <orig><lb/><hi rend="drop-capital">O</hi>Mes enfans qui aymeZ mon honneur,</orig>
+              <reg resp="#relecture-claude">Ô Mes enfants qui aimez mon honneur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s13">
+              <orig><lb/>PloreZ ploreZ, d'vn l'amentable cœur</orig>
+              <reg resp="#relecture-claude">Pleurez pleurez, d'un lamentable cœur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s14">
+              <orig><lb/>auecques moy, les forfaits tyranniques,</orig>
+              <reg resp="#relecture-claude">avecques moi, les forfaits tyranniques,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s15">
+              <orig><lb/>Qui ont eſté dans mon pays Gaullois</orig>
+              <reg>Qui ont été dans mon pays Gaulois</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s16">
+              <orig><lb/>ExecuteZ par Henry de Valois,</orig>
+              <reg>Exécutés par Henri de Valois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s17">
+              <orig><lb/>Cruellement ſur mes bons Catholiques.</orig>
+              <reg>Cruellement sur mes bons Catholiques.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s18">
+              <orig><lb/>Qui a iamais oüy parler d'vn faict</orig>
+              <reg>Qui a jamais ouï parler d'un fait</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s19">
+              <orig><lb/>Le plus ſanglant, deteſtable &amp; infaict,</orig>
+              <reg>Le plus sanglant, détestable et infect,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s20">
+              <orig><lb/>Depuis la mort cruelle &amp; execrable</orig>
+              <reg>Depuis la mort cruelle et exécrable</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s21">
+              <orig><lb/>Qu'a faict ſouffrir Cain au ſainct Abel,</orig>
+              <reg>Qu'a fait souffrir Caïn au saint Abel,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s22">
+              <orig><lb/>En reſpandant ſon ſang treſ-pur &amp; bel,</orig>
+              <reg>En répandant son sang très pur et bel,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s23">
+              <orig><lb/>Que noſtre Dieu a eu tres-aggreable.</orig>
+              <reg>Que notre Dieu a eu très agréable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s24">
+              <orig><lb/>Autre depuis par pluſieurs lieux diuers</orig>
+              <reg>Autre depuis par plusieurs lieux divers</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s25">
+              <orig><lb/>Qui ont ſouffert par des tyrans peruers,</orig>
+              <reg>Qui ont souffert par des tyrans pervers,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s26">
+              <orig><lb/>En ſouſtenant la loy de Dieu treſſaincte,</orig>
+              <reg>En soutenant la loi de Dieu très sainte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s27">
+              <orig><lb/>Ont enduré mille maux &amp; tourmens,</orig>
+              <reg>Ont enduré mille maux et tourments,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s28">
+              <orig><lb/>En obſeruans les ſaincts Commandemens</orig>
+              <reg>En observant les saints Commandements</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s29">
+              <orig><lb/>De noſtre Dieu ſans aucune contraincte.</orig>
+              <reg>De notre Dieu sans aucune contrainte.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$17/canvas"/>
+        <milestone unit="page" n="4"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s30">
+              <orig><lb/>Helas! enfans qui donnera confort</orig>
+              <reg>Hélas! enfants qui donnera confort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s31">
+              <orig><lb/>A voſtre mere eſtant en deſconfort:</orig>
+              <reg>À votre mère étant en déconfort:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s32">
+              <orig><lb/>Ie perds, enfans, mes biens &amp; ma cheuance,</orig>
+              <reg>Je perds, enfants, mes biens et ma chevance,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s33">
+              <orig><lb/>Et qui pis eſt les mieux aymeZ ſont morts</orig>
+              <reg>Et qui pis est les mieux aimés sont morts</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s34">
+              <orig><lb/>Par des peruers qui n'ont aucuns remords,</orig>
+              <reg>Par des pervers qui n'ont aucuns remords,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s35">
+              <orig><lb/>D'auoir commis vn fait de telle outrance.</orig>
+              <reg>D'avoir commis un fait de telle outrance.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s36">
+              <orig><lb/>Las ie crains bien que Dieu pour ſe venger</orig>
+              <reg>Las je crains bien que Dieu pour se venger</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s37">
+              <orig><lb/>N'enuoye en moy quelque peuple eſtranger,</orig>
+              <reg>N'envoie en moi quelque peuple étranger,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s38">
+              <orig><lb/>Pour diſsiper mes belles Republiques</orig>
+              <reg>Pour dissiper mes belles Républiques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s39">
+              <orig><lb/>Car en ma court y a des gens de fer</orig>
+              <reg>Car en ma cour y a des gens de fer</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s40">
+              <orig><lb/>Qui ſont ſortis hors des manoirs d'enfer</orig>
+              <reg>Qui sont sortis hors des manoirs d'enfer</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s41">
+              <orig><lb/>Qu'on va nommant des monſtres politiques,</orig>
+              <reg>Qu'on va nommant des monstres politiques,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s42">
+              <orig><lb/>AcompagneZ d'heretiques diuers</orig>
+              <reg resp="#relecture-claude">Accompagnés d'hérétiques divers</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s43">
+              <orig><lb/>Qui ont rendus de mes gens ſi peruers,</orig>
+              <reg>Qui ont rendus de mes gens si pervers,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s44">
+              <orig><lb/>Ne craignans point de perdre ma prouince</orig>
+              <reg>Ne craignant point de perdre ma province</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s45">
+              <orig><lb/>Ils ont ſi bien de leurs chants blaſonné,</orig>
+              <reg>Ils ont si bien de leurs chants blasonné,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s46">
+              <orig><lb/>Et de la trompe à l'aureille ſonné</orig>
+              <reg>Et de la trompe à l'oreille sonné</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s47">
+              <orig><lb/>De ce Valoys, le rendant cruel Prince.</orig>
+              <reg>De ce Valois, le rendant cruel Prince.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s48">
+              <orig><lb/>Qui d'vn vouloir, cruel &amp; furieux</orig>
+              <reg>Qui d'un vouloir, cruel et furieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s49">
+              <orig><lb/>D'vn cueur ſanglant, ialoux &amp; enuieux</orig>
+              <reg>D'un cœur sanglant, jaloux et envieux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s50">
+              <orig><lb/>A maſſacrer mes protecteurs fideles</orig>
+              <reg resp="#relecture-claude">A massacré mes protecteurs fidèles</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s51">
+              <orig><lb/>Et ceux qui ſont encore vifs reſteZ</orig>
+              <reg>Et ceux qui sont encore vifs restés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s52">
+              <orig><lb/>Dans les priſons ont eſté arreſteZ</orig>
+              <reg>Dans les prisons ont été arrêtés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s53">
+              <orig><lb/>De ce tiran &amp; ſes gens infideles.</orig>
+              <reg>De ce tyran et ses gens infidèles.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s54">
+              <orig><lb/>Qui plorera maintenant quand &amp; moy</orig>
+              <reg>Qui pleurera maintenant quand et moi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s55">
+              <orig><lb/>Ce grand forfait dont ie ſuis en eſmoy,</orig>
+              <reg>Ce grand forfait dont je suis en émoi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s56">
+              <orig><lb/>Ce ne ſera l'adultere Albionne,</orig>
+              <reg>Ce ne sera l'adultère Albionne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s57">
+              <orig><lb/>Car par ſon chant elle a monſtré comment</orig>
+              <reg>Car par son chant elle a montré comment</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s58">
+              <orig><lb/>Son cœur eſt gay de mon cruel tourment,</orig>
+              <reg>Son cœur est gai de mon cruel tourment,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s59">
+              <orig><lb/>D'autant qu'elle eſt treſcruelle &amp; felonne.</orig>
+              <reg>D'autant qu'elle est très cruelle et félonne.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s60">
+              <orig><lb/>Qui eſt-ce donc qui par compaßion,</orig>
+              <reg resp="#relecture-claude">Qui est-ce donc qui par compassion,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$18/canvas"/>
+        <milestone unit="page" n="5"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s61">
+              <orig><lb/>Me repaiſtra de conſolation?</orig>
+              <reg resp="#relecture-claude">Me repaîtra de consolation?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s62">
+              <orig><lb/>Qui me ſera pour ſœur &amp; pour compagne.</orig>
+              <reg>Qui me sera pour sœur et pour compagne.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s63">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s64">
+              <orig><lb/>C'eſt moy ma ſœur qui vous aſsiſtera:</orig>
+              <reg>C'est moi ma sœur qui vous assistera:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s65">
+              <orig><lb/>C'eſt moy, c'eſt moy, qui vous conſolera.</orig>
+              <reg>C'est moi, c'est moi, qui vous consolera.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s66">
+              <orig><lb/>C'eſt moy mon cœur qui ſuis nommee Eſpagne,</orig>
+              <reg>C'est moi mon cœur qui suis nommée Espagne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s67">
+              <orig><lb/>Mais dites-moy par grace &amp; par amour,</orig>
+              <reg>Mais dites-moi par grâce et par amour,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s68">
+              <orig><lb/>Qui eſtes vous qui ploreZ nuict &amp; iour,</orig>
+              <reg>Qui êtes vous qui pleurez nuit et jour,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s69">
+              <orig><lb/>Qui à vos yeux ne donneZ point relaſche,</orig>
+              <reg resp="#relecture-claude">Qui à vos yeux ne donnez point relâche,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s70">
+              <orig><lb/>Ie ne ſçay point comment nom vous aueZ,</orig>
+              <reg>Je ne sais point comment nom vous avez,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s71">
+              <orig><lb/>Ny les tirans qui ſont tant depraueZ</orig>
+              <reg>Ni les tyrans qui sont tant dépravés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s72">
+              <orig><lb/>Dont vous plaigneZ qui grandement me fache.</orig>
+              <reg resp="#relecture-claude">Dont vous plaignez qui grandement me fâche.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s73">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s74">
+              <orig><lb/>Comment ma ſœur, ceſte robbe aZuree</orig>
+              <reg>Comment ma sœur, cette robe azurée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s75">
+              <orig><lb/>Et les fieurons dont ie ſuis decoree</orig>
+              <reg resp="#relecture-claude">Et les fleurons dont je suis décorée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s76">
+              <orig><lb/>N'eſt-ce point la qu'on me doit nommer France?</orig>
+              <reg resp="#relecture-claude">N'est-ce point là qu'on me doit nommer France?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s77">
+              <orig><lb/>Mais ie croy bien que moy mere affligee,</orig>
+              <reg>Mais je crois bien que moi mère affligée,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s78">
+              <orig><lb/>D'enfans mauuais qui m'ont tant laidangee</orig>
+              <reg resp="#relecture-claude">D'enfants mauvais qui m'ont tant laidangée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s79">
+              <orig><lb/>Ie perds mon tain en douleur &amp; ſouffrance.</orig>
+              <reg resp="#relecture-claude">Je perds mon teint en douleur et souffrance.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s80">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s81">
+              <orig><lb/>Helas ma ſœur, voſtre face deſtainte,</orig>
+              <reg resp="#relecture-claude">Hélas ma sœur, votre face déteinte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s82">
+              <orig><lb/>Et voſtre robbe en couleur de ſang tainte,</orig>
+              <reg resp="#relecture-claude">Et votre robe en couleur de sang teinte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s83">
+              <orig><lb/>Tout fraichement ſigne de grand tourment,</orig>
+              <reg>Tout fraîchement signe de grand tourment,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s84">
+              <orig><lb/>Les grands ſanglots &amp; ſouſpirs corrompus,</orig>
+              <reg>Les grands sanglots et soupirs corrompus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s85">
+              <orig><lb/>Et membre auſsi que vous aueZ rompus,</orig>
+              <reg>Et membre aussi que vous avez rompus,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s86">
+              <orig><lb/>De voſtre nom m'oſtoit l'enſeignement.</orig>
+              <reg>De votre nom m'ôtait l'enseignement.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s87">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s88">
+              <orig><lb/>Las! ô mon Dieu i'ay bien occaſion,</orig>
+              <reg>Las! ô mon Dieu j'ai bien occasion,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s89">
+              <orig><lb/>D'eſtre changee pour ceſte occiſion,</orig>
+              <reg>D'être changée pour cette occision,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s90">
+              <orig><lb/>De mes enfans en vertu floriſſants,</orig>
+              <reg>De mes enfants en vertu florissants,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s91">
+              <orig><lb/>Par des baſtards qui ſont en ma maiſon,</orig>
+              <reg>Par des bâtards qui sont en ma maison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s92">
+              <orig><lb/>Que ie ne veux par droict &amp; par raiſon,</orig>
+              <reg>Que je ne veux par droit et par raison,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>A iij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$19/canvas"/>
+        <milestone unit="page" n="6"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s93">
+              <orig><lb/>Nommer enfans mais deſobeiſſants.</orig>
+              <reg>Nommer enfants mais désobéissants.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s94">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s95">
+              <orig><lb/>Las! dites moy quels tirans ſi peruers,</orig>
+              <reg resp="#relecture-claude">Las! dites moi quels tyrans si pervers,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s96">
+              <orig><lb/>Ont terraſſeZ vos enfans à l'enuers,</orig>
+              <reg>Ont terrassés vos enfants à l'envers,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s97">
+              <orig><lb/>Le nom des bons de voſtre territoire</orig>
+              <reg>Le nom des bons de votre territoire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s98">
+              <orig><lb/>Ceux qui ſont morts d'vne mort ſi ſanglante</orig>
+              <reg>Ceux qui sont morts d'une mort si sanglante</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s99">
+              <orig><lb/>Et ceux qui ſont en priſon violente</orig>
+              <reg>Et ceux qui sont en prison violente</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s100">
+              <orig><lb/>Ceux là qui ſont en liberté encore.</orig>
+              <reg>Ceux-là qui sont en liberté encore.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s101">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s102">
+              <orig><lb/>Ma chere ſœur ces tirans inhumains,</orig>
+              <reg resp="#relecture-claude">Ma chère sœur ces tyrans inhumains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s103">
+              <orig><lb/>Qui ont meurtry ecs Princes tant humains</orig>
+              <reg resp="#relecture-claude">Qui ont meurtri ces Princes tant humains</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s104">
+              <orig><lb/>Qui deffendoient mes enfans Catholiques.</orig>
+              <reg>Qui défendaient mes enfants Catholiques.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s105">
+              <orig><lb/>C'eſt ce Henry ſurnommé de Valloys,</orig>
+              <reg>C'est ce Henri surnommé de Valois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s106">
+              <orig><lb/>Iadis grand Roy ſur mon pais Gaulloys,</orig>
+              <reg resp="#relecture-claude">Jadis grand Roi sur mon pays Gaulois,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s107">
+              <orig><lb/>Accompagné de peruers &amp; iniques.</orig>
+              <reg>Accompagné de pervers et iniques.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s108">
+              <orig><lb/>Ces bons Princes qui ont à Dieu offert,</orig>
+              <reg>Ces bons Princes qui ont à Dieu offert,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s109">
+              <orig><lb/>Ames &amp; corps &amp; ont la mort ſouffert,</orig>
+              <reg>Âmes et corps et ont la mort souffert,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s110">
+              <orig><lb/>C'eſt mon Seigneur le Cardinal de Guiſe.</orig>
+              <reg>C'est mon Seigneur le Cardinal de Guise.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s111">
+              <orig><lb/>Il a monſtre d'vn cœur conſtant &amp; fort</orig>
+              <reg resp="#relecture-claude">Il a montré d'un cœur constant et fort</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s112">
+              <orig><lb/>Qu'il ne craignoit ceſte cruelle mort,</orig>
+              <reg>Qu'il ne craignait cette cruelle mort,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s113">
+              <orig><lb/>En ſe monſtrant vray piller de l'Egliſe.</orig>
+              <reg resp="#relecture-claude">En se montrant vrai pilier de l'Église.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s114">
+              <orig><lb/>Son frere auſsi ce miroir de vertu,</orig>
+              <reg>Son frère aussi ce miroir de vertu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s115">
+              <orig><lb/>Ce Prince fort de tout honneur veſtu,</orig>
+              <reg>Ce Prince fort de tout honneur vêtu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s116">
+              <orig><lb/>Vray Gedeon, c'eſt Henry de Lorraine</orig>
+              <reg>Vrai Gédéon, c'est Henri de Lorraine</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s117">
+              <orig><lb/>Qui enſuiuant ſes bons predeceſſeurs</orig>
+              <reg>Qui ensuivant ses bons prédécesseurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s118">
+              <orig><lb/>Il s'eſt monſtré le chef des deffenſeurs</orig>
+              <reg>Il s'est montré le chef des défenseurs</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s119">
+              <orig><lb/>De noſtre foy Catholique &amp; Romaine.</orig>
+              <reg>De notre foi Catholique et Romaine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s120">
+              <orig><lb/>Et ceux qui ſont ſans cauſe ny raiſon,</orig>
+              <reg>Et ceux qui sont sans cause ni raison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s121">
+              <orig><lb/>Rendus captifs dans la forte priſon</orig>
+              <reg>Rendus captifs dans la forte prison</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s122">
+              <orig><lb/>Sont les Seigneurs, dont les noms cy enſuiuent,</orig>
+              <reg>Sont les Seigneurs, dont les noms ci ensuivent,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s123">
+              <orig><lb/>Les reuerends Cardinal de Bourbon,</orig>
+              <reg resp="#relecture-claude">Les révérends Cardinal de Bourbon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s124">
+              <orig><lb/>Et des François le Primat de Lyon,</orig>
+              <reg>Et des Français le Primat de Lyon,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$20/canvas"/>
+        <milestone unit="page" n="7"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s125">
+              <orig><lb/>En chartre ſont, qui en grand tourment viuent.</orig>
+              <reg resp="#relecture-claude">En chartre sont, qui en grand tourment vivent.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s126">
+              <orig><lb/>Plus là y eſt d'Elebœuf le Seigneur,</orig>
+              <reg resp="#relecture-claude">Plus là y est d'Elebeuf le Seigneur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s127">
+              <orig><lb/>Ioinuille auſsi Prince de grand honneur,</orig>
+              <reg>Joinville aussi Prince de grand honneur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s128">
+              <orig><lb/>Qui iour &amp; nuict eſt lamentant ſon pere,</orig>
+              <reg>Qui jour et nuit est lamentant son père,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s129">
+              <orig><lb/>Autres Seigneurs qui ſont la arreſteZ,</orig>
+              <reg resp="#relecture-claude">Autres Seigneurs qui sont là arrêtés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s130">
+              <orig><lb/>Contre la foy &amp; ſerments atteſteZ,</orig>
+              <reg resp="#relecture-claude">Contre la foi et serments attestés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s131">
+              <orig><lb/>De ce tiran dont c'eſt grand vitupere.</orig>
+              <reg>De ce tyran dont c'est grand vitupère.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s132">
+              <orig><lb/>Ceux qui de Dieu ont eſté preſerueZ,</orig>
+              <reg>Ceux qui de Dieu ont été préservés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s133">
+              <orig><lb/>De loyſelleur &amp; lacqs ſont reſerueZ,</orig>
+              <reg resp="#relecture-claude">De l'oiseleur et lacs sont réservés,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s134">
+              <orig><lb/>Pour conſeruer la ſaincte Egliſe ſienne,</orig>
+              <reg>Pour conserver la sainte Église sienne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s135">
+              <orig><lb/>Vn preux Hector, vn hardy Achilles,</orig>
+              <reg resp="#relecture-claude">Un preux Hector, un hardi Achilles,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s136">
+              <orig><lb/>Vn Scipion, vn puiſſant Herculles,</orig>
+              <reg>Un Scipion, un puissant Hercules,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s137">
+              <orig><lb/>Sont mes enfans ſont les Ducs de Mayenne,</orig>
+              <reg>Sont mes enfants sont les Ducs de Mayenne,</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s138">
+              <orig><lb/>Et de Nemours, d'Aumalle, &amp; de Mercœur</orig>
+              <reg>Et de Nemours, d'Aumalle, et de Mercœur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s139">
+              <orig><lb/>De Challigny qui tous d'vn Zelé cœur</orig>
+              <reg>De Challigny qui tous d'un Zélé cœur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s140">
+              <orig><lb/>Eſtants vnis auec les eſtats,</orig>
+              <reg>Étant unis avec les états,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s141">
+              <orig><lb/>Ont tous iuré enſemble &amp; reſolu,</orig>
+              <reg>Ont tous juré ensemble et résolu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s142">
+              <orig><lb/>Viure &amp; mourir ou à fer emolu</orig>
+              <reg resp="#relecture-claude">Vivre et mourir ou à fer émoulu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s143">
+              <orig><lb/>Vanger ce ſang reſpandu aux eſtats.</orig>
+              <reg>Venger ce sang répandu aux états.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s144">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s145">
+              <orig><lb/>Helas! ma ſeur helas! que dites vous,</orig>
+              <reg resp="#relecture-claude">Hélas! ma sœur hélas! que dites vous,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s146">
+              <orig><lb/>Vn tel meſchef eſt il venu ſur nous,</orig>
+              <reg>Un tel méchef est il venu sur nous,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s147">
+              <orig><lb/>Las eſt-il mort ce vaillant Duc de Guiſe!</orig>
+              <reg>Las est-il mort ce vaillant Duc de Guise!</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s148">
+              <orig><lb/>Comment helas! a c'eſté en champ clos,</orig>
+              <reg>Comment hélas! a c'été en champ clos,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s149">
+              <orig><lb/>Ou eſcadron dont ſon renom &amp; los,</orig>
+              <reg>Ou escadron dont son renom et los,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s150">
+              <orig><lb/>Dure touſiours ſans aucune faintiſe?</orig>
+              <reg>Dure toujours sans aucune feintise?</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s151">
+              <orig><lb/>Las ie ne puis que ne plore &amp; lamente,</orig>
+              <reg resp="#relecture-claude">Las je ne puis que ne pleure et lamente,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s152">
+              <orig><lb/>Quand me ſouuient du goulphe de Lepante</orig>
+              <reg resp="#relecture-claude">Quand me souvient du golfe de Lépante</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s153">
+              <orig><lb/>Où ce Seigneur dés ſa tendre ieuneſſe,</orig>
+              <reg>Où ce Seigneur dès sa tendre jeunesse,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s154">
+              <orig><lb/>Il combattoit d'vn bras guerrier &amp; fort,</orig>
+              <reg>Il combattait d'un bras guerrier et fort,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s155">
+              <orig><lb/>Contre le Turc ne craignant point la mort,</orig>
+              <reg>Contre le Turc ne craignant point la mort,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s156">
+              <orig><lb/>Eſtant remply d'inuincible prouëſſe.</orig>
+              <reg>Étant rempli d'invincible prouesse.</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0022.jp2/full/max/0/default.jpg" n="22" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$21/canvas"/>
+        <milestone unit="page" n="8"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s157">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s158">
+              <orig><lb/>Las il eſt mort en ſuiuant ſes ayeulx,</orig>
+              <reg>Las il est mort en suivant ses aïeux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s159">
+              <orig><lb/>En trauaillant touſiours de mieux en mieux,</orig>
+              <reg>En travaillant toujours de mieux en mieux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s160">
+              <orig><lb/>Pour ma maiſon rendre du tout paiſible</orig>
+              <reg>Pour ma maison rendre du tout paisible</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s161">
+              <orig><lb/>Pour conſeruer la vigne du hault Dieu,</orig>
+              <reg>Pour conserver la vigne du haut Dieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s162">
+              <orig><lb/>Contre les dents des Regnards de ce lieu,</orig>
+              <reg>Contre les dents des Renards de ce lieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s163">
+              <orig><lb/>Loups rauiſſants &amp; la beſte terrible.</orig>
+              <reg>Loups ravissants et la bête terrible.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s164">
+              <orig><lb/>Il combattoit contre Lutheriens,</orig>
+              <reg>Il combattait contre Luthériens,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s165">
+              <orig><lb/>Reiſtres, Alemants &amp; pendards faineans,</orig>
+              <reg resp="#relecture-claude">Reîtres, Allemands et pendards fainéants,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s166">
+              <orig><lb/>Tous leurs conſors &amp; gloutons heretiques</orig>
+              <reg>Tous leurs consorts et gloutons hérétiques</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s167">
+              <orig><lb/>Pour arracher ce chancre d'Eſpernon,</orig>
+              <reg>Pour arracher ce chancre d'Épernon,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s168">
+              <orig><lb/>De mon pays vueille Henry ou non,</orig>
+              <reg>De mon pays veuille Henri ou non,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s169">
+              <orig><lb/>Et le conſeil de tous ſes Politiques.</orig>
+              <reg>Et le conseil de tous ses Politiques.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s170">
+              <orig><lb/>Dernierement auec vn petit nombre,</orig>
+              <reg>Dernièrement avec un petit nombre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s171">
+              <orig><lb/>Conduict de Dieu deliura d'vn encombre,</orig>
+              <reg>Conduit de Dieu délivra d'un encombre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s172">
+              <orig><lb/>La Foy, la Loy, l'Egliſe Catholique,</orig>
+              <reg>La Foi, la Loi, l'Église Catholique,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s173">
+              <orig><lb/>Rompant l'effort du grand camp des Germains,</orig>
+              <reg>Rompant l'effort du grand camp des Germains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s174">
+              <orig><lb/>ArmeZ, monteZ, ayant piſtoles aux mains,</orig>
+              <reg>Armés, montés, ayant pistoles aux mains,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s175">
+              <orig><lb/>Pour les deſſeins de ce Roy Heretique.</orig>
+              <reg>Pour les desseins de ce Roi Hérétique.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s176">
+              <orig><lb/>Ce Roy voyant qu'il ne pouuoit auoir,</orig>
+              <reg>Ce Roi voyant qu'il ne pouvait avoir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s177">
+              <orig><lb/>La fin de luy par moyens ny pouuoir</orig>
+              <reg>La fin de lui par moyens ni pouvoir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s178">
+              <orig><lb/>Il a penſé vne fin plus cruelle.</orig>
+              <reg>Il a pensé une fin plus cruelle.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s179">
+              <orig><lb/>Que n'a iamais entré aux cueurs peruers,</orig>
+              <reg>Que n'a jamais entré aux cœurs pervers,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s180">
+              <orig><lb/>Tant fut meſchant par le monde vniuers,</orig>
+              <reg>Tant fut méchant par le monde univers,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s181">
+              <orig><lb/>Pour maſſacrer ce Protecteur fidele.</orig>
+              <reg>Pour massacrer ce Protecteur fidèle.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s182">
+              <orig><lb/>Pour commencer l'hiſtoire &amp; tragedie</orig>
+              <reg>Pour commencer l'histoire et tragédie</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s183">
+              <orig><lb/>Diſsimulant ſa traiſtre perfidie,</orig>
+              <reg>Dissimulant sa traître perfidie,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s184">
+              <orig><lb/>Que de long temps il auoit pourpenſée</orig>
+              <reg>Que de longtemps il avait pourpensée</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s185">
+              <orig><lb/>Des trois eſtats il en fait vn colloque,</orig>
+              <reg>Des trois états il en fait un colloque,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s186">
+              <orig><lb/>Et vn chacun dedans Bloys il conuoque,</orig>
+              <reg>Et un chacun dedans Blois il convoque,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s187">
+              <orig><lb/>Pour mieux couurir ſa ſanglante penſee,</orig>
+              <reg>Pour mieux couvrir sa sanglante pensée,</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>Par</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$22/canvas"/>
+        <milestone unit="page" n="9"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s188">
+              <orig><lb/>Puis pour ioüer encore mieux ſon roole</orig>
+              <reg>Puis pour jouer encore mieux son rôle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s189">
+              <orig><lb/>Par ſermens fains il couuroit ſa parole</orig>
+              <reg resp="#relecture-claude">Par serments feints il couvrait sa parole</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s190">
+              <orig><lb/>Et en ſon cœur plus ſanglant qu'vn Tartare,</orig>
+              <reg>Et en son cœur plus sanglant qu'un Tartare,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s191">
+              <orig><lb/>Il machinoit vn traict plus inhumain,</orig>
+              <reg>Il machinait un trait plus inhumain,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s192">
+              <orig><lb/>Qui ne fuſt onc tiré d'aucune main,</orig>
+              <reg>Qui ne fut onc tiré d'aucune main,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s193">
+              <orig><lb/>Voire d'vn Scithe ou d'vn cruel Barbare.</orig>
+              <reg>Voire d'un Scythe ou d'un cruel Barbare.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s194">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s195">
+              <orig><lb/>Helas, helas! quel reſcompenſement</orig>
+              <reg resp="#relecture-claude">Hélas, hélas! quel récompensement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s196">
+              <orig><lb/>D'auoir ſeruy ſon Roy fidellement</orig>
+              <reg>D'avoir servi son Roi fidèlement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s197">
+              <orig><lb/>En Receuoir de ſi cruelle peine.</orig>
+              <reg>En Recevoir de si cruelle peine.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s198">
+              <orig><lb/>O Dieu helas quels eſtats aſſembleZ</orig>
+              <reg>Ô Dieu hélas quels états assemblés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s199">
+              <orig><lb/>Où tant d'amis ont eſté accableZ</orig>
+              <reg>Où tant d'amis ont été accablés</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s200">
+              <orig><lb/>En meurtriſſant les Princes de Lorraine.</orig>
+              <reg>En meurtrissant les Princes de Lorraine.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s201">
+              <orig><lb/>Que fera tu plus a tes ennemis</orig>
+              <reg>Que fera tu plus à tes ennemis</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s202">
+              <orig><lb/>Puis que tu traitte ainſi tes bons amis?</orig>
+              <reg>Puisque tu traite ainsi tes bons amis?</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s203">
+              <orig><lb/>Cruel tyran par-iure &amp; infidelle</orig>
+              <reg resp="#relecture-claude">Cruel tyran parjure et infidèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s204">
+              <orig><lb/>Qui ſe fira plus in ta faincte foy,</orig>
+              <reg resp="#relecture-claude">Qui se fiera plus en ta feinte foi,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s205">
+              <orig><lb/>Puis que tu as mal-gré Dieu &amp; la Loy</orig>
+              <reg>Puisque tu as malgré Dieu et la Loi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s206">
+              <orig><lb/>Rompu le pact meurtriſſant le fidelle.</orig>
+              <reg>Rompu le pact meurtrissant le fidèle.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s207">
+              <orig><lb/>Las ô ma ſœur quelle douleur mon Roy</orig>
+              <reg>Las ô ma sœur quelle douleur mon Roi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s208">
+              <orig><lb/>Aura au cœur du cruel deſarroy</orig>
+              <reg>Aura au cœur du cruel désarroi</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s209">
+              <orig><lb/>De ſes amis auoir faict telle perte,</orig>
+              <reg>De ses amis avoir fait telle perte,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s210">
+              <orig><lb/>Encore ainſi d'vne telle façon</orig>
+              <reg>Encore ainsi d'une telle façon</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s211">
+              <orig><lb/>Dont il aura cruelle marriſſon,</orig>
+              <reg>Dont il aura cruelle marrisson,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s212">
+              <orig><lb/>Mais ceſte perte eſt au ciel recouuerte.</orig>
+              <reg>Mais cette perte est au ciel recouverte.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s213">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s214">
+              <orig><lb/>Vous dites vray, mais ces afflictions</orig>
+              <reg>Vous dites vrai, mais ces afflictions</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s215">
+              <orig><lb/>Dieu nous tranſ-met pour les punitions</orig>
+              <reg resp="#relecture-claude">Dieu nous transmet pour les punitions</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s216">
+              <orig><lb/>Des grands exceZ commis dedans ma terre,</orig>
+              <reg>Des grands excès commis dedans ma terre,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s217">
+              <orig><lb/>Mais pour garder que plus grand mal n'aduienne</orig>
+              <reg>Mais pour garder que plus grand mal n'advienne</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s218">
+              <orig><lb/>Me faut tourner deuers la bonté ſienne,</orig>
+              <reg>Me faut tourner devers la bonté sienne,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s219">
+              <orig><lb/>Me deſpouillant de tous pecheZ grand erre.</orig>
+              <reg>Me dépouillant de tous péchés grand erre.</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0026.jp2/full/max/0/default.jpg" n="24" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$23/canvas"/>
+        <milestone unit="page" n="10"/>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s220">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s221">
+              <orig><lb/>Sus donc, ma ſœur, tournons nos cœurs à Dieu,</orig>
+              <reg>Sus donc, ma sœur, tournons nos cœurs à Dieu,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s222">
+              <orig><lb/>Et que dans nous n'y ait place ny lieu</orig>
+              <reg>Et que dans nous n'y ait place ni lieu</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s223">
+              <orig><lb/>Qui ne ſoit plein de tres-dignes louanges</orig>
+              <reg>Qui ne soit plein de très dignes louanges</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s224">
+              <orig><lb/>Et reſpandons larmes d'vn profond cœur</orig>
+              <reg>Et répandons larmes d'un profond cœur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s225">
+              <orig><lb/>A noſtre Dieu pour ſa iuſte rigueur</orig>
+              <reg>À notre Dieu pour sa juste rigueur</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s226">
+              <orig><lb/>A moderer malgré la gent eſtrange.</orig>
+              <reg>À modérer malgré la gent étrange.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s227">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s228">
+              <orig><lb/>Voyre ma ſœur vos propos ſont tres ſaincts,</orig>
+              <reg>Voire ma sœur vos propos sont très saints,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s229">
+              <orig><lb/>Mais i'ay en moy des ſimulleZ &amp; faincts</orig>
+              <reg resp="#relecture-claude">Mais j'ai en moi des simulés et feints</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s230">
+              <orig><lb/>Qui ſont eſpars parmy toute ma terre</orig>
+              <reg>Qui sont épars parmi toute ma terre</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s231">
+              <orig><lb/>Si gros Chreſtiens, ſi caphars &amp; bigots</orig>
+              <reg resp="#relecture-claude">Si gros Chrétiens, si cafards et bigots</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s232">
+              <orig><lb/>Tous enſouffreZ, reſſentants leurs fagots</orig>
+              <reg resp="#relecture-claude">Tous ensoufrés, ressentant leurs fagots</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s233">
+              <orig><lb/>Que ie crains plus que tous ceux d'Angleterre.</orig>
+              <reg>Que je crains plus que tous ceux d'Angleterre.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s234">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s235">
+              <orig><lb/>Mais à propos m'en vient à ſouuenir,</orig>
+              <reg>Mais à propos m'en vient à souvenir,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s236">
+              <orig><lb/>Voy-la vn pour luy faire venir</orig>
+              <reg>Voilà un pour lui faire venir</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s237">
+              <orig><lb/>La corne à elle &amp; à ſes inſullaires</orig>
+              <reg>La corne à elle et à ses insulaires</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s238">
+              <orig><lb/>Mais Dieu aydant quelques iours aduiendront</orig>
+              <reg>Mais Dieu aidant quelques jours adviendront</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s239">
+              <orig><lb/>Que ſur les ſiens victoire obtiendrons</orig>
+              <reg>Que sur les siens victoire obtiendrons</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s240">
+              <orig><lb/>Sur elle außi &amp; ſur tous ſes corſaires.</orig>
+              <reg>Sur elle aussi et sur tous ses corsaires.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s241">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s242">
+              <orig><lb/>Ie crois de vray que ſi eſtoient cheZ vous</orig>
+              <reg>Je crois de vrai que si étaient chez vous</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s243">
+              <orig><lb/>Ses huguenots &amp; ceux qui ſont en nous</orig>
+              <reg>Ses huguenots et ceux qui sont en nous</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s244">
+              <orig><lb/>Et tous ceux-là qui ſont hors de nos metes.</orig>
+              <reg>Et tous ceux-là qui sont hors de nos metes.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s245">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s246">
+              <orig><lb/>Noſtre pays il eſt ſi chaleureux</orig>
+              <reg>Notre pays il est si chaleureux</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s247">
+              <orig><lb/>Qu'incontinent n'y auroit rien ſur eux,</orig>
+              <reg>Qu'incontinent n'y aurait rien sur eux,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s248">
+              <orig><lb/>Qui ne brulaſt ainſi comme allumettes.</orig>
+              <reg resp="#relecture-claude">Qui ne brûlât ainsi comme allumettes.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s249">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s250">
+              <orig><lb/>Que pleuſt à Dieu que tous Lutheriens</orig>
+              <reg>Que plût à Dieu que tous Luthériens</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s251">
+              <orig><lb/>Tous huguenots &amp; Epicuriens,</orig>
+              <reg>Tous huguenots et Épicuriens,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s252">
+              <orig><lb/>Enſemble außi tout genre d'heretiques</orig>
+              <reg>Ensemble aussi tout genre d'hérétiques</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0027.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$24/canvas"/>
+        <milestone unit="page" n="11"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s253">
+              <orig><lb/>Fuſſent bruſleZ, car ainſi comme glace</orig>
+              <reg>Fussent brûlés, car ainsi comme glace</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s254">
+              <orig><lb/>Leurs cœurs ſont froids &amp; remplis de falace,</orig>
+              <reg resp="#relecture-claude">Leurs cœurs sont froids et remplis de fallace,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s255">
+              <orig><lb/>Pour maſſacrer les pauures Catholiques.</orig>
+              <reg>Pour massacrer les pauvres Catholiques.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s256">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s257">
+              <orig><lb/>Ne vous troubleZ ne faſcheZ nullement,</orig>
+              <reg resp="#relecture-claude">Ne vous troublez ne fâchez nullement,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s258">
+              <orig><lb/>Car ſi Dieu plaiſt ils auront le payement.</orig>
+              <reg>Car si Dieu plaît ils auront le paiement.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s259">
+              <orig><lb/>Qu'ils ont gaigné par leur ruſe &amp; malice.</orig>
+              <reg>Qu'ils ont gagné par leur ruse et malice.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s260">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s261">
+              <orig><lb/>Que vos propos me font ioyeuſement</orig>
+              <reg>Que vos propos me font joyeusement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s262">
+              <orig><lb/>Vers noſtre Dieu retourner humblement,</orig>
+              <reg>Vers notre Dieu retourner humblement,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s263">
+              <orig><lb/>Son plaiſir ſoit de nous oſter ce vice.</orig>
+              <reg>Son plaisir soit de nous ôter ce vice.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s264">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s265">
+              <orig><lb/>Si quelque iour ceſte grande poyſon</orig>
+              <reg>Si quelque jour cette grande poison</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s266">
+              <orig><lb/>Sortye eſtoit hors de voſtre maiſon,</orig>
+              <reg>Sortie était hors de votre maison,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s267">
+              <orig><lb/>Ma chere ſœur, que vous ſerieZ ioyeuſe.</orig>
+              <reg>Ma chère sœur, que vous seriez joyeuse.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s268">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s269">
+              <orig><lb/>Grand'ioye aurois en mon cœur voyrement</orig>
+              <reg>Grand'joie aurais en mon cœur voirement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s270">
+              <orig><lb/>D'auoir paßé vn ſi cruel tourment,</orig>
+              <reg>D'avoir passé un si cruel tourment,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s271">
+              <orig><lb/>Et vne vie à moy tant ennuieuſe.</orig>
+              <reg>Et une vie à moi tant ennuyeuse.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s272">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s273">
+              <orig><lb/>Or il nous faut tous ioindre enſemblement</orig>
+              <reg>Or il nous faut tous joindre ensemblement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s274">
+              <orig><lb/>Et employer force &amp; entendement</orig>
+              <reg>Et employer force et entendement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s275">
+              <orig><lb/>A conſeruer noſtre Egliſe fidelle</orig>
+              <reg>À conserver notre Église fidèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s276">
+              <orig><lb/>Et pour venger le ſang de l'innocent</orig>
+              <reg>Et pour venger le sang de l'innocent</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s277">
+              <orig><lb/>Qui de nouueau tout bouillant &amp; reſſent</orig>
+              <reg resp="#relecture-claude">Qui de nouveau tout bouillant et récent</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s278">
+              <orig><lb/>Eſt reſpandu par ceſt homme infidelle.</orig>
+              <reg>Est répandu par cet homme infidèle.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s279">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s280">
+              <orig><lb/>D'vn profond cœur nous prirons humblement</orig>
+              <reg>D'un profond cœur nous prierons humblement</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s281">
+              <orig><lb/>Qu'il plaiſe à Dieu nous oſter de tourment</orig>
+              <reg>Qu'il plaise à Dieu nous ôter de tourment</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s282">
+              <orig><lb/>Que nous auons parmy ces miſerables</orig>
+              <reg>Que nous avons parmi ces misérables</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s283">
+              <orig><lb/>Qui n'ont ne Dieu, ne loy, ny foy aucune:</orig>
+              <reg>Qui n'ont ne Dieu, ne loi, ni foi aucune:</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s284">
+              <orig><lb/>Mais tout ainſi que la mer ou la Lune</orig>
+              <reg>Mais tout ainsi que la mer ou la Lune</reg>
+            </seg>
+          </l>
+        </lg>
+        <fw type="quiremarks"><lb/>B ij</fw>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0028.jp2/full/max/0/default.jpg" n="26" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$25/canvas"/>
+        <milestone unit="page" n="12"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s285">
+              <orig><lb/>Ils ſont touſiours inconſtants &amp; muables.</orig>
+              <reg>Ils sont toujours inconstants et muables.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s286">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s287">
+              <orig><lb/>Proſternons nous par bonne affection.</orig>
+              <reg>Prosternons nous par bonne affection.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s288">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s289">
+              <orig><lb/>Et prions Dieu en grand deuotion</orig>
+              <reg>Et prions Dieu en grand dévotion</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s290">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s291">
+              <orig><lb/>Qu'en doux repos puiſſent eſtre ces ames</orig>
+              <reg>Qu'en doux repos puissent être ces âmes</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s292">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s293">
+              <orig><lb/>Et puis apres employons tous nos biens.</orig>
+              <reg>Et puis après employons tous nos biens.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s294">
+            <orig><lb/>Eſpagne.</orig>
+            <reg>Espagne.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s295">
+              <orig><lb/>Et n'oublions ne force ne moyens.</orig>
+              <reg>Et n'oublions ne force ne moyens.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s296">
+            <orig><lb/>France.</orig>
+            <reg>France.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s297">
+              <orig><lb/>NoZ boucliers, noZ cuiraſſes &amp; larmes.</orig>
+              <reg>Nos boucliers, nos cuirasses et larmes.</reg>
+            </seg>
+          </l>
+        </lg>
+      </div>
+      <div>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s298">
+            <orig><lb/>France &amp; Eſpagne,</orig>
+            <reg>France et Espagne,</reg>
+          </seg>
+        </head>
+        <head>
+          <seg xml:id="discovrsveritabl00more_s299">
+            <orig><lb/>Oraiſon.</orig>
+            <reg>Oraison.</reg>
+          </seg>
+        </head>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s300">
+              <orig><lb/><hi rend="drop-capital">H</hi>Elas mon Dieu n'ayeZ en vous record</orig>
+              <reg resp="#relecture-claude">HÉlas mon Dieu n'ayez en vous record</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s301">
+              <orig><lb/>De nos pecheZ, ſoyeZ miſericord</orig>
+              <reg resp="#relecture-claude">De nos péchés, soyez miséricord</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s302">
+              <orig><lb/>Vers vos enfans qui ſont bons catholiques.</orig>
+              <reg>Vers vos enfants qui sont bons catholiques.</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s303">
+              <orig><lb/>Helas mon Dieu ayeZ pitié de nous</orig>
+              <reg>Hélas mon Dieu ayez pitié de nous</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s304">
+              <orig><lb/>Nous ſçauons bien que bonté eſt en vous</orig>
+              <reg>Nous savons bien que bonté est en vous</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s305">
+              <orig><lb/>Ne nous dampneZ comme gens heretiques:</orig>
+              <reg resp="#relecture-claude">Ne nous damnez comme gens hérétiques:</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s306">
+              <orig><lb/>Ne permetteZ que la gente infidelle</orig>
+              <reg>Ne permettez que la gente infidèle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s307">
+              <orig><lb/>Sur nos autels leur rage ſi cruelle</orig>
+              <reg>Sur nos autels leur rage si cruelle</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s308">
+              <orig><lb/>Voiſe exerçant en leur fureur terrible,</orig>
+              <reg>Voise exerçant en leur fureur terrible,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s309">
+              <orig><lb/>D'autant helas que i'auons offenſé,</orig>
+              <reg>D'autant hélas que j'avons offensé,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s310">
+              <orig><lb/>Encontre vous quand nous n'auons penſé</orig>
+              <reg>Encontre vous quand nous n'avons pensé</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s311">
+              <orig><lb/>Au iugement qui eſt ſi tres horrible.</orig>
+              <reg>Au jugement qui est si très horrible.</reg>
+            </seg>
+          </l>
+        </lg>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s312">
+              <orig><lb/>AdouciſſeZ voſtre iuſte rigueur,</orig>
+              <reg>Adoucissez votre juste rigueur,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s313">
+              <orig><lb/>Et nous donneZ vu courage &amp; vigueur,</orig>
+              <reg resp="#relecture-claude">Et nous donnez un courage et vigueur,</reg>
+            </seg>
+          </l>
+        </lg>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0029.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$26/canvas"/>
+        <milestone unit="page" n="23"/>
+        <lg>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s314">
+              <orig><lb/>Pour reſiſter à la gente execrable,</orig>
+              <reg>Pour résister à la gente exécrable,</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s315">
+              <orig><lb/>Pour puis apres vne belle victoire</orig>
+              <reg>Pour puis après une belle victoire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s316">
+              <orig><lb/>Eſtre logeZ en l'eternelle gloire</orig>
+              <reg>Être logés en l'éternelle gloire</reg>
+            </seg>
+          </l>
+          <l>
+            <seg xml:id="discovrsveritabl00more_s317">
+              <orig><lb/>Là haut au ciel en la vie perdurable.</orig>
+              <reg>Là haut au ciel en la vie perdurable.</reg>
+            </seg>
+          </l>
+        </lg>
+        <p rend="styled">
+          <seg xml:id="discovrsveritabl00more_s318">
+            <orig><lb/>FIN.</orig>
+            <reg>FIN.</reg>
+          </seg>
+        </p>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0030.jp2/full/max/0/default.jpg" n="28" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$27/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0031.jp2/full/max/0/default.jpg" n="29" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$28/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0032.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$29/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0033.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$30/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0034.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$31/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0035.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$32/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0036.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$33/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0037.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$34/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0038.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$35/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0039.jp2/full/max/0/default.jpg" n="37" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$36/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0040.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$37/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0041.jp2/full/max/0/default.jpg" n="39" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$38/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0042.jp2/full/max/0/default.jpg" n="40" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$39/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0043.jp2/full/max/0/default.jpg" n="41" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$40/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0044.jp2/full/max/0/default.jpg" n="42" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$41/canvas"/>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0045.jp2/full/max/0/default.jpg" n="43" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$42/canvas"/>
+        <note type="handwritten"><lb/>156</note>
+        <pb facs="https://iiif.archive.org/image/iiif/3/discovrsveritabl00more%2Fdiscovrsveritabl00more_jp2.zip%2Fdiscovrsveritabl00more_jp2%2Fdiscovrsveritabl00more_0046.jp2/full/max/0/default.jpg" n="44" corresp="https://iiif.archive.org/iiif/discovrsveritabl00more$43/canvas"/>
+      </div>
+    </body>
+  </text>
+</TEI>
