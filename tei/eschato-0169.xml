@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="58">58 images</measure>
@@ -76,12 +68,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -175,7 +167,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
           <label>LADAS2TEI</label>
@@ -216,7 +208,7 @@
           <ab>
             <seg xml:id="egloguepresentea00vala_s1">
               <orig><lb/>Eglogue, preſentee au Roy,</orig>
-              <reg resp="#relecture-claude">Églogue, présentée au Roi,</reg>
+              <reg>Églogue, présentée au Roi,</reg>
             </seg>
             <seg xml:id="egloguepresentea00vala_s2">
               <orig><lb/>&amp; à la Royne, pour</orig>
@@ -224,11 +216,11 @@
             </seg>
             <seg xml:id="egloguepresentea00vala_s3">
               <orig><lb/>Eſtrenes.</orig>
-              <reg resp="#relecture-claude">Étrennes.</reg>
+              <reg>Étrennes.</reg>
             </seg>
             <seg xml:id="egloguepresentea00vala_s4">
               <orig><lb/>Laquelle contient vne Deploration des Miſeres de la</orig>
-              <reg resp="#relecture-claude">Laquelle contient une Déploration des Misères de la</reg>
+              <reg>Laquelle contient une Déploration des Misères de la</reg>
             </seg>
             <seg xml:id="egloguepresentea00vala_s5">
               <orig><lb/>France, enſemble vne Exhortation à leurs Maieſtez,</orig>
@@ -260,7 +252,7 @@
             </seg>
             <seg xml:id="egloguepresentea00vala_s12">
               <orig><lb/>Par ESTIENNE VALANCIER, Foreſien.</orig>
-              <reg resp="#relecture-norm">Par ÉTIENNE VALANCIER, Forézien.</reg>
+              <reg>Par ÉTIENNE VALANCIER, Forézien.</reg>
             </seg>
             <seg xml:id="egloguepresentea00vala_s13">
               <orig><lb/>A PARIS.</orig>
@@ -268,7 +260,7 @@
             </seg>
             <seg xml:id="egloguepresentea00vala_s14">
               <orig><lb/>De l'Imprimerie de FEDERIC MOREL</orig>
-              <reg resp="#relecture-claude">De l'Imprimerie de FRÉDÉRIC MOREL</reg>
+              <reg>De l'Imprimerie de FRÉDÉRIC MOREL</reg>
             </seg>
             <seg xml:id="egloguepresentea00vala_s15">
               <orig><lb/>Imprimeur ordinaire du Roy.</orig>
@@ -321,7 +313,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s23">
               <orig><lb/>Qui amené t'ont ceſte Aage Ferree.</orig>
-              <reg resp="#relecture-claude">Qui amené t'ont cette Âge Ferrée.</reg>
+              <reg>Qui amené t'ont cette Âge Ferrée.</reg>
             </seg>
           </l>
         </lg>
@@ -347,7 +339,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s27">
               <orig><lb/>Elle ne ſoit iamais deshonnoree.</orig>
-              <reg resp="#relecture-claude">Elle ne soit jamais déshonorée.</reg>
+              <reg>Elle ne soit jamais déshonorée.</reg>
             </seg>
           </l>
         </lg>
@@ -367,7 +359,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s30">
               <orig><lb/>De ton Torment, ton Deuil, &amp; ta Ruïne.</orig>
-              <reg resp="#relecture-claude">De ton Tourment, ton Deuil, et ta Ruine.</reg>
+              <reg>De ton Tourment, ton Deuil, et ta Ruine.</reg>
             </seg>
           </l>
         </lg>
@@ -375,7 +367,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s31">
               <orig><lb/>Puis prosperer, &amp; eſtre fleuriſſant,</orig>
-              <reg resp="#relecture-claude">Puis prospérer, et être fleurissant,</reg>
+              <reg>Puis prospérer, et être fleurissant,</reg>
             </seg>
           </l>
           <l>
@@ -396,12 +388,12 @@
         <fw type="runningTitle"><lb/>EPISTRE.</fw>
       </div>
       <div>
-        <head><seg xml:id="egloguepresentea00vala_s34"><orig><lb/>AV TRES-PVISSANT, TRES¬<lb/>MAGNANIME, ET TRES CHRESTIEN<lb/>PRINCE, HENRY DE VALOYS III.</orig><reg resp="#relecture-claude">AU TRÈS PUISSANT, TRÈS MAGNANIME, ET TRÈS CHRÉTIEN PRINCE, HENRI DE VALOIS III.</reg></seg><seg xml:id="egloguepresentea00vala_s35"><orig><lb/>DE CE NOM, ROY DE FRANCE, ET DE<lb/>POLOGNE:</orig><reg>DE CE NOM, ROI DE FRANCE, ET DE POLOGNE:</reg></seg> <seg xml:id="egloguepresentea00vala_s36"><orig>ET,<lb/>A TRESEXCELLENTE, TRES¬<lb/>VERTVEVSE, ET TRES CHRESTIENNE<lb/>PRINCESSE, LOYSE DE LORRAINE,<lb/>INFANTE DE VAVDEMONT, ROYNE<lb/>DE FRANCE, ET DE POLOGNE:</orig><reg resp="#relecture-claude">ET, À TRÈS EXCELLENTE, TRÈS VERTUEUSE, ET TRÈS CHRÉTIENNE PRINCESSE, LOUISE DE LORRAINE, INFANTE DE VAUDÉMONT, REINE DE FRANCE, ET DE POLOGNE:</reg></seg><seg xml:id="egloguepresentea00vala_s37"><orig><lb/>Eſtienne Valancier, leur treshumble, treſobeïſſant,<lb/>&amp; treſaffectionné Seruiteur, &amp; Subiect,<lb/>deſire tout comble d'heur, &amp;<lb/>proſperité.</orig><reg resp="#relecture-norm">Étienne Valancier, leur très humble, très obéissant, et très affectionné Serviteur, et Sujet, désire tout comble d'heur, et prospérité.</reg></seg></head>
+        <head><seg xml:id="egloguepresentea00vala_s34"><orig><lb/>AV TRES-PVISSANT, TRES¬<lb/>MAGNANIME, ET TRES CHRESTIEN<lb/>PRINCE, HENRY DE VALOYS III.</orig><reg>AU TRÈS PUISSANT, TRÈS MAGNANIME, ET TRÈS CHRÉTIEN PRINCE, HENRI DE VALOIS III.</reg></seg><seg xml:id="egloguepresentea00vala_s35"><orig><lb/>DE CE NOM, ROY DE FRANCE, ET DE<lb/>POLOGNE:</orig><reg>DE CE NOM, ROI DE FRANCE, ET DE POLOGNE:</reg></seg> <seg xml:id="egloguepresentea00vala_s36"><orig>ET,<lb/>A TRESEXCELLENTE, TRES¬<lb/>VERTVEVSE, ET TRES CHRESTIENNE<lb/>PRINCESSE, LOYSE DE LORRAINE,<lb/>INFANTE DE VAVDEMONT, ROYNE<lb/>DE FRANCE, ET DE POLOGNE:</orig><reg>ET, À TRÈS EXCELLENTE, TRÈS VERTUEUSE, ET TRÈS CHRÉTIENNE PRINCESSE, LOUISE DE LORRAINE, INFANTE DE VAUDÉMONT, REINE DE FRANCE, ET DE POLOGNE:</reg></seg><seg xml:id="egloguepresentea00vala_s37"><orig><lb/>Eſtienne Valancier, leur treshumble, treſobeïſſant,<lb/>&amp; treſaffectionné Seruiteur, &amp; Subiect,<lb/>deſire tout comble d'heur, &amp;<lb/>proſperité.</orig><reg>Étienne Valancier, leur très humble, très obéissant, et très affectionné Serviteur, et Sujet, désire tout comble d'heur, et prospérité.</reg></seg></head>
         <lg>
           <l>
             <seg xml:id="egloguepresentea00vala_s38">
               <orig><lb/><hi rend="drop-capital">P</hi>VIS Que Ianus, auec ſon dou¬<lb/>ble Front,</orig>
-              <reg resp="#relecture-claude">PUIS Que Janus, avec son double Front,</reg>
+              <reg>PUIS Que Janus, avec son double Front,</reg>
             </seg>
           </l>
           <l>
@@ -413,7 +405,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s40">
               <orig><lb/>Va deſignant ceſte Saiſon nou¬<lb/>uelle,</orig>
-              <reg resp="#relecture-claude">Va désignant cette Saison nouvelle,</reg>
+              <reg>Va désignant cette Saison nouvelle,</reg>
             </seg>
           </l>
           <l>
@@ -425,7 +417,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s42">
               <orig><lb/>Et que, ſelon la Loy des Anciëns,</orig>
-              <reg resp="#relecture-claude">Et que, selon la Loi des Anciens,</reg>
+              <reg>Et que, selon la Loi des Anciens,</reg>
             </seg>
           </l>
         </lg>
@@ -436,7 +428,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s43">
               <orig><lb/>Louable il eſt de ſ'entre offrir ſes Biens,</orig>
-              <reg resp="#relecture-claude">Louable il est de s'entre offrir ses Biens,</reg>
+              <reg>Louable il est de s'entre offrir ses Biens,</reg>
             </seg>
           </l>
           <l>
@@ -448,7 +440,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s45">
               <orig><lb/>S'eſiouyſſant que le Ciel ià ſ'appreſte</orig>
-              <reg resp="#relecture-claude">S'éjouissant que le Ciel jà s'apprête</reg>
+              <reg>S'éjouissant que le Ciel jà s'apprête</reg>
             </seg>
           </l>
           <l>
@@ -478,7 +470,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s50">
               <orig><lb/>Suyuant cela, i'oſe, ô Treſchrestien Roy,</orig>
-              <reg resp="#relecture-claude">Suivant cela, j'ose, ô Très chrétien Roi,</reg>
+              <reg>Suivant cela, j'ose, ô Très chrétien Roi,</reg>
             </seg>
           </l>
           <l>
@@ -496,7 +488,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s53">
               <orig><lb/>Or' eſtrener: combien que ma puiſſance</orig>
-              <reg resp="#relecture-claude">Or' étrenner: combien que ma puissance</reg>
+              <reg>Or' étrenner: combien que ma puissance</reg>
             </seg>
           </l>
           <l>
@@ -526,13 +518,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s58">
               <orig><lb/>Qui poſſedeZ les Biens plus preciëux,</orig>
-              <reg resp="#relecture-claude">Qui possédez les Biens plus précieux,</reg>
+              <reg>Qui possédez les Biens plus précieux,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s59">
               <orig><lb/>Qu'on puiſſe voir ſouZ la Voulte des Cieux.</orig>
-              <reg resp="#relecture-claude">Qu'on puisse voir sous la Voûte des Cieux.</reg>
+              <reg>Qu'on puisse voir sous la Voûte des Cieux.</reg>
             </seg>
           </l>
           <l>
@@ -606,7 +598,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s70">
               <orig><lb/>Toute ma vie, en ſeruant loyaument</orig>
-              <reg resp="#relecture-claude">Toute ma vie, en servant loyaument</reg>
+              <reg>Toute ma vie, en servant loyaument</reg>
             </seg>
           </l>
           <l>
@@ -642,7 +634,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s76">
               <orig><lb/>Comme entendrez aux chants de ceſte Eglogue,</orig>
-              <reg resp="#relecture-claude">Comme entendrez aux chants de cette Églogue,</reg>
+              <reg>Comme entendrez aux chants de cette Églogue,</reg>
             </seg>
           </l>
           <l>
@@ -654,7 +646,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s78">
               <orig><lb/>Qu'elle vous offre, en toute humilité:</orig>
-              <reg resp="#relecture-claude">Qu'elle vous offre, en toute humilité:</reg>
+              <reg>Qu'elle vous offre, en toute humilité:</reg>
             </seg>
           </l>
           <l>
@@ -666,13 +658,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s80">
               <orig><lb/>De voz Grandeurs, que ſa petite Estrene</orig>
-              <reg resp="#relecture-claude">De vos Grandeurs, que sa petite Étrenne</reg>
+              <reg>De vos Grandeurs, que sa petite Étrenne</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s81">
               <orig><lb/>Tant leur plaira, que feroit vne chayne</orig>
-              <reg resp="#relecture-claude">Tant leur plaira, que ferait une chaîne</reg>
+              <reg>Tant leur plaira, que ferait une chaîne</reg>
             </seg>
           </l>
           <l>
@@ -684,13 +676,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s83">
               <orig><lb/>Veu que c'eſt tout ce qu'elle peult finer</orig>
-              <reg resp="#relecture-claude">Vu que c'est tout ce qu'elle peut finer</reg>
+              <reg>Vu que c'est tout ce qu'elle peut finer</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s84">
               <orig><lb/>De ſon pouuoir, de ſon bien, &amp; ſa rante,</orig>
-              <reg resp="#relecture-claude">De son pouvoir, de son bien, et sa rente,</reg>
+              <reg>De son pouvoir, de son bien, et sa rente,</reg>
             </seg>
           </l>
           <l>
@@ -702,7 +694,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s86">
               <orig><lb/>Pour estrener (dy ie) voz Royautez:</orig>
-              <reg resp="#relecture-claude">Pour étrenner (dis je) vos Royautés:</reg>
+              <reg>Pour étrenner (dis je) vos Royautés:</reg>
             </seg>
           </l>
           <l>
@@ -714,7 +706,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s88">
               <orig><lb/>Et plus grands pris estoient dedans ſon coffre,</orig>
-              <reg resp="#relecture-claude">Et plus grands prix étaient dedans son coffre,</reg>
+              <reg>Et plus grands prix étaient dedans son coffre,</reg>
             </seg>
           </l>
           <l>
@@ -726,7 +718,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s90">
               <orig><lb/>Et vn Preſent, comme de cestui cy,</orig>
-              <reg resp="#relecture-claude">Et un Présent, comme de cestui-ci,</reg>
+              <reg>Et un Présent, comme de cestui-ci,</reg>
             </seg>
           </l>
           <l>
@@ -740,19 +732,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s92">
               <orig><lb/>Jl vous plaira doncques, de vostre grace,</orig>
-              <reg resp="#relecture-claude">Il vous plaira doncques, de votre grâce,</reg>
+              <reg>Il vous plaira doncques, de votre grâce,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s93">
               <orig><lb/>Ouyr ſes chants, auec allaigre face,</orig>
-              <reg resp="#relecture-claude">Ouïr ses chants, avec allègre face,</reg>
+              <reg>Ouïr ses chants, avec allègre face,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s94">
               <orig><lb/>Encor' qu'ilz ſoyent chantez ruſtiquement,</orig>
-              <reg resp="#relecture-claude">Encor' qu'ils soient chantés rustiquement,</reg>
+              <reg>Encor' qu'ils soient chantés rustiquement,</reg>
             </seg>
           </l>
         </lg>
@@ -805,7 +797,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s102">
               <orig><lb/>A voz Grandeurs, premierement prouoir</orig>
-              <reg resp="#relecture-claude">À vos Grandeurs, premièrement pourvoir</reg>
+              <reg>À vos Grandeurs, premièrement pourvoir</reg>
             </seg>
           </l>
           <l>
@@ -853,19 +845,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s110">
               <orig><lb/>Secondement tous autres leurs Subiets</orig>
-              <reg resp="#relecture-claude">Secondement tous autres leurs Sujets</reg>
+              <reg>Secondement tous autres leurs Sujets</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s111">
               <orig><lb/>Sont exhortez par pluſieurs bons ſugets,</orig>
-              <reg resp="#relecture-claude">Sont exhortés par plusieurs bons sujets,</reg>
+              <reg>Sont exhortés par plusieurs bons sujets,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s112">
               <orig><lb/>Qu'on leur remonstre, &amp; que ſouuent on chante,</orig>
-              <reg resp="#relecture-claude">Qu'on leur remontre, et que souvent on chante,</reg>
+              <reg>Qu'on leur remontre, et que souvent on chante,</reg>
             </seg>
           </l>
           <l>
@@ -925,7 +917,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s121">
               <orig><lb/>Qui voudroiẽt fort ceſte Guerre eſtre eſteincte:</orig>
-              <reg resp="#relecture-claude">Qui voudraient fort cette Guerre être éteinte:</reg>
+              <reg>Qui voudraient fort cette Guerre être éteinte:</reg>
             </seg>
           </l>
           <l>
@@ -937,7 +929,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s123">
               <orig><lb/>Bref, qui vous ſont Subiets bons, &amp; loyaulx,</orig>
-              <reg resp="#relecture-claude">Bref, qui vous sont Sujets bons, et loyaux,</reg>
+              <reg>Bref, qui vous sont Sujets bons, et loyaux,</reg>
             </seg>
           </l>
           <l>
@@ -949,13 +941,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s125">
               <orig><lb/>Fort regrettans la voir ainſi fleſtrie,</orig>
-              <reg resp="#relecture-claude">Fort regrettant la voir ainsi flétrie,</reg>
+              <reg>Fort regrettant la voir ainsi flétrie,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s126">
               <orig><lb/>Et ruïnee, helas! par noZ diſcords,</orig>
-              <reg resp="#relecture-claude">Et ruinée, hélas! par nos discords,</reg>
+              <reg>Et ruinée, hélas! par nos discords,</reg>
             </seg>
           </l>
           <l>
@@ -967,7 +959,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s128">
               <orig><lb/>Cruellement, ne laiſſent, fin de conte,</orig>
-              <reg resp="#relecture-claude">Cruellement, ne laissent, fin de compte,</reg>
+              <reg>Cruellement, ne laissent, fin de compte,</reg>
             </seg>
           </l>
           <l>
@@ -993,7 +985,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s132">
               <orig><lb/>En bref chanter l'heureuſe bien. venuë</orig>
-              <reg resp="#relecture-claude">En bref chanter l'heureuse bienvenue</reg>
+              <reg>En bref chanter l'heureuse bienvenue</reg>
             </seg>
           </l>
           <l>
@@ -1071,7 +1063,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s145">
               <orig><lb/>Clorre puißiez, en ce temps la proſpere,</orig>
-              <reg resp="#relecture-claude">Clore puissiez, en ce temps-là prospère,</reg>
+              <reg>Clore puissiez, en ce temps-là prospère,</reg>
             </seg>
           </l>
           <l>
@@ -1159,7 +1151,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s159">
               <orig><lb/>Pour leur laiſſer ce qu'aurez peu acquerre</orig>
-              <reg resp="#relecture-claude">Pour leur laisser ce qu'aurez pu acquerre</reg>
+              <reg>Pour leur laisser ce qu'aurez pu acquerre</reg>
             </seg>
           </l>
           <l>
@@ -1219,10 +1211,10 @@
         <head>
           <seg xml:id="egloguepresentea00vala_s168">
             <orig><lb/>EGLOGVE, PRESENTEE<lb/>AV ROY, ET A LA ROYNE,<lb/>pour Eſtrenes.</orig>
-            <reg resp="#relecture-claude">ÉGLOGUE, PRÉSENTÉE AU ROI, ET À LA REINE, pour Étrennes.</reg>
+            <reg>ÉGLOGUE, PRÉSENTÉE AU ROI, ET À LA REINE, pour Étrennes.</reg>
           </seg>
         </head>
-        <p rend="styled"><seg xml:id="egloguepresentea00vala_s169"><orig><lb/>Laquelle contient vne Deploration des Miſeres de la<lb/>France, enſemble vne Exhortation à leurs MaieſteZ,<lb/>Princes, Seigneurs, &amp; autres leurs Subiects, pour,</orig><reg resp="#relecture-claude">Laquelle contient une Déploration des Misères de la France, ensemble une Exhortation à leurs Majestés, Princes, Seigneurs, et autres leurs Sujets, pour,</reg></seg><seg xml:id="egloguepresentea00vala_s170"><orig><lb/>de tout leur pouuoir, ſ'employer à la pacification des<lb/>Troubles &amp; guerres ciuiles de leur Royaume, &amp; y<lb/>eſtablir vne bonne &amp; ſaincte Paix, pour le commun<lb/>bien,</orig><reg>de tout leur pouvoir, s'employer à la pacification des Troubles et guerres civiles de leur Royaume, et y établir une bonne et sainte Paix, pour le commun bien,</reg></seg> <seg xml:id="egloguepresentea00vala_s171"><orig>&amp; ſalut de tous.</orig><reg>et salut de tous.</reg></seg></p>
+        <p rend="styled"><seg xml:id="egloguepresentea00vala_s169"><orig><lb/>Laquelle contient vne Deploration des Miſeres de la<lb/>France, enſemble vne Exhortation à leurs MaieſteZ,<lb/>Princes, Seigneurs, &amp; autres leurs Subiects, pour,</orig><reg>Laquelle contient une Déploration des Misères de la France, ensemble une Exhortation à leurs Majestés, Princes, Seigneurs, et autres leurs Sujets, pour,</reg></seg><seg xml:id="egloguepresentea00vala_s170"><orig><lb/>de tout leur pouuoir, ſ'employer à la pacification des<lb/>Troubles &amp; guerres ciuiles de leur Royaume, &amp; y<lb/>eſtablir vne bonne &amp; ſaincte Paix, pour le commun<lb/>bien,</orig><reg>de tout leur pouvoir, s'employer à la pacification des Troubles et guerres civiles de leur Royaume, et y établir une bonne et sainte Paix, pour le commun bien,</reg></seg> <seg xml:id="egloguepresentea00vala_s171"><orig>&amp; ſalut de tous.</orig><reg>et salut de tous.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -1241,13 +1233,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s174">
               <orig><lb/><hi rend="drop-capital">L</hi>E beau Soleil eſt ia mõté bien hault,</orig>
-              <reg resp="#relecture-claude">LE beau Soleil est jà monté bien haut,</reg>
+              <reg>LE beau Soleil est jà monté bien haut,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s175">
               <orig><lb/>Il fault ſortir mon Troupeau: ça,</orig>
-              <reg resp="#relecture-claude">Il faut sortir mon Troupeau: çà,</reg>
+              <reg>Il faut sortir mon Troupeau: çà,</reg>
             </seg>
           </l>
           <l>
@@ -1271,7 +1263,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s179">
               <orig><lb/>baaille.</orig>
-              <reg resp="#relecture-claude">bâille.</reg>
+              <reg>bâille.</reg>
             </seg>
           </l>
           <l>
@@ -1294,7 +1286,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s182">
               <orig><lb/>Ce grand Couſtaut, où ne court point la Biſe:</orig>
-              <reg resp="#relecture-claude">Ce grand Coteau, où ne court point la Bise:</reg>
+              <reg>Ce grand Coteau, où ne court point la Bise:</reg>
             </seg>
           </l>
           <l>
@@ -1380,7 +1372,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s196">
               <orig><lb/>Que i'en deuien tout ſec de deſplaiſir,</orig>
-              <reg resp="#relecture-claude">Que j'en deviens tout sec de déplaisir,</reg>
+              <reg>Que j'en deviens tout sec de déplaisir,</reg>
             </seg>
           </l>
           <l>
@@ -1392,7 +1384,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s198">
               <orig><lb/>Ny de ſonner auecques ma Muſette</orig>
-              <reg resp="#relecture-claude">Ni de sonner avecques ma Musette</reg>
+              <reg>Ni de sonner avecques ma Musette</reg>
             </seg>
           </l>
           <l>
@@ -1404,7 +1396,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s200">
               <orig><lb/>Comme autrefois ie faiſoy' par les champs.</orig>
-              <reg resp="#relecture-claude">Comme autrefois je faisais par les champs.</reg>
+              <reg>Comme autrefois je faisais par les champs.</reg>
             </seg>
           </l>
         </lg>
@@ -1412,7 +1404,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s201">
               <orig><lb/>Qu'eſt-ce que i'oy, ne ſont-ce pas les chants</orig>
-              <reg resp="#relecture-claude">Qu'est-ce que j'ois, ne sont-ce pas les chants</reg>
+              <reg>Qu'est-ce que j'ois, ne sont-ce pas les chants</reg>
             </seg>
           </l>
           <l>
@@ -1448,7 +1440,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s207">
               <orig><lb/>Ce Couſtaut cy, &amp; le long la riuiere.</orig>
-              <reg resp="#relecture-claude">Ce Coteau-ci, et le long la rivière.</reg>
+              <reg>Ce Coteau-ci, et le long la rivière.</reg>
             </seg>
           </l>
         </lg>
@@ -1486,7 +1478,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s212">
               <orig><lb/>Pour bien chanter des chants melodieux:</orig>
-              <reg resp="#relecture-claude">Pour bien chanter des chants mélodieux:</reg>
+              <reg>Pour bien chanter des chants mélodieux:</reg>
             </seg>
           </l>
           <l>
@@ -1498,7 +1490,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s214">
               <orig><lb/>Quoy que lon diſt, qu'il euſt diuine bouche.</orig>
-              <reg resp="#relecture-claude">Quoique l'on dît, qu'il eût divine bouche.</reg>
+              <reg>Quoique l'on dît, qu'il eût divine bouche.</reg>
             </seg>
           </l>
         </lg>
@@ -1518,13 +1510,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s217">
               <orig><lb/>Vne harmonie, &amp; qui va reſonnant</orig>
-              <reg resp="#relecture-claude">Une harmonie, et qui va résonnant</reg>
+              <reg>Une harmonie, et qui va résonnant</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s218">
               <orig><lb/>Aux prez, aux boys, aux rochers, aux montagnes,</orig>
-              <reg resp="#relecture-claude">Aux prés, aux bois, aux rochers, aux montagnes,</reg>
+              <reg>Aux prés, aux bois, aux rochers, aux montagnes,</reg>
             </seg>
           </l>
           <l>
@@ -1536,7 +1528,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s220">
               <orig><lb/>Bref, qui des Cieux paruient iuſques au bord,</orig>
-              <reg resp="#relecture-claude">Bref, qui des Cieux parvient jusques au bord,</reg>
+              <reg>Bref, qui des Cieux parvient jusques au bord,</reg>
             </seg>
           </l>
           <l>
@@ -1574,13 +1566,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s226">
               <orig><lb/>Ie m'en voy donc mon petit troupeau ioindre</orig>
-              <reg resp="#relecture-claude">Je m'en vais donc mon petit troupeau joindre</reg>
+              <reg>Je m'en vais donc mon petit troupeau joindre</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s227">
               <orig><lb/>Auec le ſien, &amp; ie ſçauray qui plaindre</orig>
-              <reg resp="#relecture-claude">Avec le sien, et je saurai qui plaindre</reg>
+              <reg>Avec le sien, et je saurai qui plaindre</reg>
             </seg>
           </l>
           <l>
@@ -1636,7 +1628,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s236">
               <orig><lb/>De ce Couſtaut, où menee l'auois.</orig>
-              <reg resp="#relecture-claude">De ce Coteau, où menée l'avais.</reg>
+              <reg>De ce Coteau, où menée l'avais.</reg>
             </seg>
           </l>
         </lg>
@@ -1675,7 +1667,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s241">
               <orig><lb/>Hà, mon Tenot, &amp; Dieu te gard' auſſi.</orig>
-              <reg resp="#relecture-claude">Ha, mon Tenot, et Dieu te gard' aussi.</reg>
+              <reg>Ha, mon Tenot, et Dieu te gard' aussi.</reg>
             </seg>
           </l>
           <l>
@@ -1743,7 +1735,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s251">
               <orig><lb/>Au tour de nous, par toute ceſte terre,</orig>
-              <reg resp="#relecture-claude">Autour de nous, par toute cette terre,</reg>
+              <reg>Autour de nous, par toute cette terre,</reg>
             </seg>
           </l>
           <l>
@@ -1761,7 +1753,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s254">
               <orig><lb/>Nous ruïnant, &amp; eulx auecques nous.</orig>
-              <reg resp="#relecture-claude">Nous ruinant, et eux avecques nous.</reg>
+              <reg>Nous ruinant, et eux avecques nous.</reg>
             </seg>
           </l>
         </lg>
@@ -1813,7 +1805,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s262">
               <orig><lb/>De nous Bergers, &amp; chetifs paſtoureaux,</orig>
-              <reg resp="#relecture-claude">De nous Bergers, et chétifs pastoureaux,</reg>
+              <reg>De nous Bergers, et chétifs pastoureaux,</reg>
             </seg>
           </l>
           <l>
@@ -1825,7 +1817,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s264">
               <orig><lb/>Car des plus grands Bergers de la prouince,</orig>
-              <reg resp="#relecture-claude">Car des plus grands Bergers de la province,</reg>
+              <reg>Car des plus grands Bergers de la province,</reg>
             </seg>
           </l>
         </lg>
@@ -1837,7 +1829,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s265">
               <orig><lb/>Au pris de nous, tout le mal eſt fort mince,</orig>
-              <reg resp="#relecture-claude">Au prix de nous, tout le mal est fort mince,</reg>
+              <reg>Au prix de nous, tout le mal est fort mince,</reg>
             </seg>
           </l>
           <l>
@@ -1855,13 +1847,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s268">
               <orig><lb/>Car ſ'ilz auoient ſus leur dos noſtre charge,</orig>
-              <reg resp="#relecture-claude">Car s'ils avaient sus leur dos notre charge,</reg>
+              <reg>Car s'ils avaient sus leur dos notre charge,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s269">
               <orig><lb/>Quoy qu'vn chacun ayt l'eſpaule bien large,</orig>
-              <reg resp="#relecture-claude">Quoiqu'un chacun ait l'épaule bien large,</reg>
+              <reg>Quoiqu'un chacun ait l'épaule bien large,</reg>
             </seg>
           </l>
           <l>
@@ -1897,7 +1889,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s275">
               <orig><lb/>Voire en voyant regner ça bas la Paix.</orig>
-              <reg resp="#relecture-claude">Voire en voyant régner çà bas la Paix.</reg>
+              <reg>Voire en voyant régner çà bas la Paix.</reg>
             </seg>
           </l>
         </lg>
@@ -1925,7 +1917,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s279">
               <orig><lb/>De marriſſon, ſi treſprofondement,</orig>
-              <reg resp="#relecture-claude">De marrisson, si très profondément,</reg>
+              <reg>De marrisson, si très profondément,</reg>
             </seg>
           </l>
           <l>
@@ -1943,7 +1935,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s282">
               <orig><lb/>Et ma Muſette autre-fois amiable,</orig>
-              <reg resp="#relecture-claude">Et ma Musette autrefois amiable,</reg>
+              <reg>Et ma Musette autrefois amiable,</reg>
             </seg>
           </l>
           <l>
@@ -1955,13 +1947,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s284">
               <orig><lb/>Ie laiſſe là ſecher, tant ie ſuis las</orig>
-              <reg resp="#relecture-claude">Je laisse là sécher, tant je suis las</reg>
+              <reg>Je laisse là sécher, tant je suis las</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s285">
               <orig><lb/>De ce temps cy, qui tant de maulx enfante:</orig>
-              <reg resp="#relecture-claude">De ce temps-ci, qui tant de maux enfante:</reg>
+              <reg>De ce temps-ci, qui tant de maux enfante:</reg>
             </seg>
           </l>
           <l>
@@ -1973,7 +1965,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s287">
               <orig><lb/>Las! ceſte guerre, où ces meſchans diſcords,</orig>
-              <reg resp="#relecture-claude">Las! cette guerre, ou ces méchants discords,</reg>
+              <reg>Las! cette guerre, ou ces méchants discords,</reg>
             </seg>
           </l>
           <l>
@@ -2005,7 +1997,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s292">
               <orig><lb/>De noz malheurs, par piteux beellement,</orig>
-              <reg resp="#relecture-claude">De nos malheurs, par piteux bêlement,</reg>
+              <reg>De nos malheurs, par piteux bêlement,</reg>
             </seg>
           </l>
         </lg>
@@ -2028,13 +2020,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s295">
               <orig><lb/>Comme autre-fois, ſon brouté ruminant,</orig>
-              <reg resp="#relecture-claude">Comme autrefois, son brouté ruminant,</reg>
+              <reg>Comme autrefois, son brouté ruminant,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s296">
               <orig><lb/>Sans point beeller d'vn ſon, en ſe plaignant.</orig>
-              <reg resp="#relecture-claude">Sans point bêler d'un son, en se plaignant.</reg>
+              <reg>Sans point bêler d'un son, en se plaignant.</reg>
             </seg>
           </l>
           <l>
@@ -2088,7 +2080,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s305">
               <orig><lb/>Las! maugré nous, ſa poure peau deſchirent,</orig>
-              <reg resp="#relecture-claude">Las! malgré nous, sa pauvre peau déchirent,</reg>
+              <reg>Las! malgré nous, sa pauvre peau déchirent,</reg>
             </seg>
           </l>
           <l>
@@ -2100,7 +2092,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s307">
               <orig><lb/>Hors du troupeau, toute la deuorant,</orig>
-              <reg resp="#relecture-claude">Hors du troupeau, toute la dévorant,</reg>
+              <reg>Hors du troupeau, toute la dévorant,</reg>
             </seg>
           </l>
           <l>
@@ -2152,13 +2144,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s315">
               <orig><lb/>Que noz malheurs ( teſmoignages de l'ire</orig>
-              <reg resp="#relecture-claude">Que nos malheurs (témoignages de l'ire</reg>
+              <reg>Que nos malheurs (témoignages de l'ire</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s316">
               <orig><lb/>Du Tout-puiſſant, enflambee ſur nous</orig>
-              <reg resp="#relecture-claude">Du Tout-puissant, enflammée sur nous</reg>
+              <reg>Du Tout-puissant, enflammée sur nous</reg>
             </seg>
           </l>
           <l>
@@ -2286,7 +2278,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s336">
               <orig><lb/>Et qui creée eſt au ſoulagement</orig>
-              <reg resp="#relecture-claude">Et qui créée est au soulagement</reg>
+              <reg>Et qui créée est au soulagement</reg>
             </seg>
           </l>
           <l>
@@ -2318,7 +2310,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s341">
               <orig><lb/>Pour eſpargner les hommes deſloyaulx,</orig>
-              <reg resp="#relecture-claude">Pour épargner les hommes déloyaux,</reg>
+              <reg>Pour épargner les hommes déloyaux,</reg>
             </seg>
           </l>
           <l>
@@ -2342,7 +2334,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s345">
               <orig><lb/>Que ce bon Dieu ne veult point leurs meffaits,</orig>
-              <reg resp="#relecture-claude">Que ce bon Dieu ne veut point leurs méfaits,</reg>
+              <reg>Que ce bon Dieu ne veut point leurs méfaits,</reg>
             </seg>
           </l>
           <l>
@@ -2428,7 +2420,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s358">
               <orig><lb/>Mais ie vouldroy' que tous ces cruelz Loups,</orig>
-              <reg resp="#relecture-claude">Mais je voudrais que tous ces cruels Loups,</reg>
+              <reg>Mais je voudrais que tous ces cruels Loups,</reg>
             </seg>
           </l>
           <l>
@@ -2446,7 +2438,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s361">
               <orig><lb/>Et nuyſent tant à noz poures troupeaux,</orig>
-              <reg resp="#relecture-claude">Et nuisent tant à nos pauvres troupeaux,</reg>
+              <reg>Et nuisent tant à nos pauvres troupeaux,</reg>
             </seg>
           </l>
           <l>
@@ -2476,13 +2468,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s366">
               <orig><lb/>Et les bergers guerroyans en ces iours,</orig>
-              <reg resp="#relecture-claude">Et les bergers guerroyant en ces jours,</reg>
+              <reg>Et les bergers guerroyant en ces jours,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s367">
               <orig><lb/>(Pource que bien entre eulx ilz ne ſ'entendent,</orig>
-              <reg resp="#relecture-claude">(Pource que bien entre eux ils ne s'entendent,</reg>
+              <reg>(Pource que bien entre eux ils ne s'entendent,</reg>
             </seg>
           </l>
           <l>
@@ -2494,7 +2486,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s369">
               <orig><lb/>Ie vouldroy' bien auſſi voir ſi contens,</orig>
-              <reg resp="#relecture-claude">Je voudrais bien aussi voir si contents,</reg>
+              <reg>Je voudrais bien aussi voir si contents,</reg>
             </seg>
           </l>
           <l>
@@ -2568,7 +2560,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s379">
               <orig><lb/>Si fauldra-il qu'elle deſloge vn iour</orig>
-              <reg resp="#relecture-claude">Si faudra-t-il qu'elle déloge un jour</reg>
+              <reg>Si faudra-t-il qu'elle déloge un jour</reg>
             </seg>
           </l>
           <l>
@@ -2592,19 +2584,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s383">
               <orig><lb/>Mais ie crain fort que ce ſera aprés</orig>
-              <reg resp="#relecture-claude">Mais je crains fort que ce sera après</reg>
+              <reg>Mais je crains fort que ce sera après</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s384">
               <orig><lb/>Que lon verra les Citez comme prez,</orig>
-              <reg resp="#relecture-claude">Que l'on verra les Cités comme prés,</reg>
+              <reg>Que l'on verra les Cités comme prés,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s385">
               <orig><lb/>L'herbe y croiſſant, &amp; bien haulte, &amp; bien druë,</orig>
-              <reg resp="#relecture-claude">L'herbe y croissant, et bien haute, et bien drue,</reg>
+              <reg>L'herbe y croissant, et bien haute, et bien drue,</reg>
             </seg>
           </l>
           <l>
@@ -2680,13 +2672,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s397">
               <orig><lb/>Fay donc, ô Dieu, qui as ſur tout Empire,</orig>
-              <reg resp="#relecture-claude">Fais donc, ô Dieu, qui as sur tout Empire,</reg>
+              <reg>Fais donc, ô Dieu, qui as sur tout Empire,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s398">
               <orig><lb/>Que ce Temps-cy tant mauuais ne ſ'empire,</orig>
-              <reg resp="#relecture-claude">Que ce Temps-ci tant mauvais ne s'empire,</reg>
+              <reg>Que ce Temps-ci tant mauvais ne s'empire,</reg>
             </seg>
           </l>
           <l>
@@ -2722,7 +2714,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s404">
               <orig><lb/>Reçeuſt de toy, comme ton plus aymé,</orig>
-              <reg resp="#relecture-claude">Reçut de toi, comme ton plus aimé,</reg>
+              <reg>Reçut de toi, comme ton plus aimé,</reg>
             </seg>
           </l>
         </lg>
@@ -2745,7 +2737,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s407">
               <orig><lb/>Tu feis ſortir hors de captiuité,</orig>
-              <reg resp="#relecture-claude">Tu fis sortir hors de captivité,</reg>
+              <reg>Tu fis sortir hors de captivité,</reg>
             </seg>
           </l>
           <l>
@@ -2777,7 +2769,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s412">
               <orig><lb/>Deſengouffré de ce dangereux mal,</orig>
-              <reg resp="#relecture-claude">Désengouffré de ce dangereux mal,</reg>
+              <reg>Désengouffré de ce dangereux mal,</reg>
             </seg>
           </l>
           <l>
@@ -2837,7 +2829,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s422">
               <orig><lb/>Les Champions, voyre d'elle felonne</orig>
-              <reg resp="#relecture-claude">Les Champions, voire d'elle félonne</reg>
+              <reg>Les Champions, voire d'elle félonne</reg>
             </seg>
           </l>
           <l>
@@ -2861,7 +2853,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s426">
               <orig><lb/>Bien chers lon tient, eſtans leur geniture,</orig>
-              <reg resp="#relecture-claude">Bien chers l'on tient, étant leur géniture,</reg>
+              <reg>Bien chers l'on tient, étant leur géniture,</reg>
             </seg>
           </l>
           <l>
@@ -2899,7 +2891,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s432">
               <orig><lb/>Tant grand, de tous, eſt le deſbordement,</orig>
-              <reg resp="#relecture-claude">Tant grand, de tous, est le débordement,</reg>
+              <reg>Tant grand, de tous, est le débordement,</reg>
             </seg>
           </l>
         </lg>
@@ -2917,7 +2909,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s434">
               <orig><lb/>De ſa douceur, l'embrazant d'vne flamme</orig>
-              <reg resp="#relecture-claude">De sa douceur, l'embrasant d'une flamme</reg>
+              <reg>De sa douceur, l'embrasant d'une flamme</reg>
             </seg>
           </l>
           <l>
@@ -2957,7 +2949,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s440">
               <orig><lb/>O mon Perot, pourſuy d'vn fil ton chant,</orig>
-              <reg resp="#relecture-claude">Ô mon Perot, poursuis d'un fil ton chant,</reg>
+              <reg>Ô mon Perot, poursuis d'un fil ton chant,</reg>
             </seg>
           </l>
           <l>
@@ -2989,19 +2981,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s445">
               <orig><lb/>Nul ne ſçauroit ſ'ennuyer, quand il t'oyt</orig>
-              <reg resp="#relecture-claude">Nul ne saurait s'ennuyer, quand il t'oit</reg>
+              <reg>Nul ne saurait s'ennuyer, quand il t'oit</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s446">
               <orig><lb/>Si bien chanter, encores que la choſe</orig>
-              <reg resp="#relecture-claude">Si bien chanter, encores que la chose</reg>
+              <reg>Si bien chanter, encores que la chose</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s447">
               <orig><lb/>A ſ'eſiouyr l'homme point ne diſpoſe:</orig>
-              <reg resp="#relecture-claude">À s'éjouir l'homme point ne dispose:</reg>
+              <reg>À s'éjouir l'homme point ne dispose:</reg>
             </seg>
           </l>
           <l>
@@ -3037,13 +3029,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s453">
               <orig><lb/>Car ie ne puis chanter ſi haultement,</orig>
-              <reg resp="#relecture-claude">Car je ne puis chanter si hautement,</reg>
+              <reg>Car je ne puis chanter si hautement,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s454">
               <orig><lb/>Comme tu fais, quelque ſuget qui ſ'offre,</orig>
-              <reg resp="#relecture-claude">Comme tu fais, quelque sujet qui s'offre,</reg>
+              <reg>Comme tu fais, quelque sujet qui s'offre,</reg>
             </seg>
           </l>
           <l>
@@ -3075,7 +3067,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s459">
               <orig><lb/>Car peu ſouuent le temps auec moy paſſes,</orig>
-              <reg resp="#relecture-claude">Car peu souvent le temps avec moi passes,</reg>
+              <reg>Car peu souvent le temps avec moi passes,</reg>
             </seg>
           </l>
           <l>
@@ -3114,7 +3106,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s464">
               <orig><lb/>Comme voudroy', en chantant vn affaire</orig>
-              <reg resp="#relecture-claude">Comme voudrais, en chantant un affaire</reg>
+              <reg>Comme voudrais, en chantant un affaire</reg>
             </seg>
           </l>
           <l>
@@ -3126,7 +3118,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s466">
               <orig><lb/>Et par ainſi ne ſois point ſouhaittant</orig>
-              <reg resp="#relecture-claude">Et par ainsi ne sois point souhaitant</reg>
+              <reg>Et par ainsi ne sois point souhaitant</reg>
             </seg>
           </l>
           <l>
@@ -3138,7 +3130,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s468">
               <orig><lb/>Mais ſi oncq' fut douce, &amp; melodieuſe,</orig>
-              <reg resp="#relecture-claude">Mais si onc fut douce, et mélodieuse,</reg>
+              <reg>Mais si onc fut douce, et mélodieuse,</reg>
             </seg>
           </l>
           <l>
@@ -3202,7 +3194,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s478">
               <orig><lb/>Ouy que voir triomphante ça bas</orig>
-              <reg resp="#relecture-claude">Oui que voir triomphante çà bas</reg>
+              <reg>Oui que voir triomphante çà bas</reg>
             </seg>
           </l>
           <l>
@@ -3276,13 +3268,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s489">
               <orig><lb/>Si ie n'auoy dans moy ceſte eſperance,</orig>
-              <reg resp="#relecture-claude">Si je n'avais dans moi cette espérance,</reg>
+              <reg>Si je n'avais dans moi cette espérance,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s490">
               <orig><lb/>Que ceſte Paix ne feiſt ſa demeurance</orig>
-              <reg resp="#relecture-claude">Que cette Paix ne fît sa demeurance</reg>
+              <reg>Que cette Paix ne fît sa demeurance</reg>
             </seg>
           </l>
           <l>
@@ -3294,7 +3286,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s492">
               <orig><lb/>I'aimeroy' mieux eſtre ià treſpaſſé,</orig>
-              <reg resp="#relecture-claude">J'aimerais mieux être jà trépassé,</reg>
+              <reg>J'aimerais mieux être jà trépassé,</reg>
             </seg>
           </l>
           <l>
@@ -3318,7 +3310,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s496">
               <orig><lb/>Quand l'eſprit eſt affligé d'vn torment</orig>
-              <reg resp="#relecture-claude">Quand l'esprit est affligé d'un tourment</reg>
+              <reg>Quand l'esprit est affligé d'un tourment</reg>
             </seg>
           </l>
           <l>
@@ -3348,7 +3340,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s501">
               <orig><lb/>Du ſang humain, &amp; meſme (ô grand' diſgrace!)</orig>
-              <reg resp="#relecture-claude">Du sang humain, et même (ô grand' disgrâce!)</reg>
+              <reg>Du sang humain, et même (ô grand' disgrâce!)</reg>
             </seg>
           </l>
           <l>
@@ -3416,13 +3408,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s512">
               <orig><lb/>Que par la Paix ſeray hors ceſt eſmoy</orig>
-              <reg resp="#relecture-claude">Que par la Paix serai hors cet émoi</reg>
+              <reg>Que par la Paix serai hors cet émoi</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s513">
               <orig><lb/>Dans peu de temps, Dieu beniſſant la choſe,</orig>
-              <reg resp="#relecture-claude">Dans peu de temps, Dieu bénissant la chose,</reg>
+              <reg>Dans peu de temps, Dieu bénissant la chose,</reg>
             </seg>
           </l>
           <l>
@@ -3469,7 +3461,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s520">
               <orig><lb/>Qu'il fault que Paix tienne les premiers rancs</orig>
-              <reg resp="#relecture-claude">Qu'il faut que Paix tienne les premiers rangs</reg>
+              <reg>Qu'il faut que Paix tienne les premiers rangs</reg>
             </seg>
           </l>
           <l>
@@ -3493,19 +3485,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s524">
               <orig><lb/>La ruïnant, &amp; priuant des eſbats</orig>
-              <reg resp="#relecture-claude">La ruinant, et privant des ébats</reg>
+              <reg>La ruinant, et privant des ébats</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s525">
               <orig><lb/>Tous les Bergers, &amp; toutes les Bergeres</orig>
-              <reg resp="#relecture-claude">Tous les Bergers, et toutes les Bergères</reg>
+              <reg>Tous les Bergers, et toutes les Bergères</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s526">
               <orig><lb/>Qui viuent là, ou autour ſes frontieres:</orig>
-              <reg resp="#relecture-claude">Qui vivent là, ou autour ses frontières:</reg>
+              <reg>Qui vivent là, ou autour ses frontières:</reg>
             </seg>
           </l>
           <l>
@@ -3595,7 +3587,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s541">
               <orig><lb/>Sans eſpargner, de ſa dent aguyſee,</orig>
-              <reg resp="#relecture-claude">Sans épargner, de sa dent aiguisée,</reg>
+              <reg>Sans épargner, de sa dent aiguisée,</reg>
             </seg>
           </l>
           <l>
@@ -3631,7 +3623,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s546">
               <orig><lb/>Pour eſtre exempt, las! de ſon mal-encontre.</orig>
-              <reg resp="#relecture-claude">Pour être exempt, las! de son malencontre.</reg>
+              <reg>Pour être exempt, las! de son malencontre.</reg>
             </seg>
           </l>
         </lg>
@@ -3677,13 +3669,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s553">
               <orig><lb/>Et quant à moy ie donneroy' le tiers</orig>
-              <reg resp="#relecture-claude">Et quant à moi je donnerais le tiers</reg>
+              <reg>Et quant à moi je donnerais le tiers</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s554">
               <orig><lb/>De mon vaillant, quoy que pouret ie ſoye,</orig>
-              <reg resp="#relecture-claude">De mon vaillant, quoique pauvret je sois,</reg>
+              <reg>De mon vaillant, quoique pauvret je sois,</reg>
             </seg>
           </l>
           <l>
@@ -3701,7 +3693,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s557">
               <orig><lb/>Auecques nous: voyre voudroy' tuer</orig>
-              <reg resp="#relecture-claude">Avecques nous: voire voudrais tuer</reg>
+              <reg>Avecques nous: voire voudrais tuer</reg>
             </seg>
           </l>
           <l>
@@ -3777,19 +3769,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s569">
               <orig><lb/>Mais ie voudroy' que ce fuſt du iourd'huy,</orig>
-              <reg resp="#relecture-claude">Mais je voudrais que ce fût du jourd'hui,</reg>
+              <reg>Mais je voudrais que ce fût du jourd'hui,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s570">
               <orig><lb/>Que ceſte Paix fuſt deſia à mon huy:</orig>
-              <reg resp="#relecture-claude">Que cette Paix fût déjà à mon huis:</reg>
+              <reg>Que cette Paix fût déjà à mon huis:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s571">
               <orig><lb/>Car, de bon cœur, ie diroy' qu'on luy baille</orig>
-              <reg resp="#relecture-claude">Car, de bon cœur, je dirais qu'on lui baille</reg>
+              <reg>Car, de bon cœur, je dirais qu'on lui baille</reg>
             </seg>
           </l>
         </lg>
@@ -3847,7 +3839,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s580">
               <orig><lb/>Pour la traitter, en toute eſiouyſſance.</orig>
-              <reg resp="#relecture-claude">Pour la traiter, en toute éjouissance.</reg>
+              <reg>Pour la traiter, en toute éjouissance.</reg>
             </seg>
           </l>
         </lg>
@@ -3905,13 +3897,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s589">
               <orig><lb/>Ouy encor' que fuſt ceſte ſeree,</orig>
-              <reg resp="#relecture-claude">Oui encor' que fût cette serée,</reg>
+              <reg>Oui encor' que fût cette serée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s590">
               <orig><lb/>Et qu'on me diſt, la voicy elle vient,</orig>
-              <reg resp="#relecture-claude">Et qu'on me dît, la voici elle vient,</reg>
+              <reg>Et qu'on me dît, la voici elle vient,</reg>
             </seg>
           </l>
           <l>
@@ -3929,7 +3921,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s593">
               <orig><lb/>Deuant ſon huy, luy faiſant feuz de ioye,</orig>
-              <reg resp="#relecture-claude">Devant son huis, lui faisant feux de joie,</reg>
+              <reg>Devant son huis, lui faisant feux de joie,</reg>
             </seg>
           </l>
           <l>
@@ -3959,13 +3951,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s598">
               <orig><lb/>Bref, qu'on ouyſt icy aux enuirons</orig>
-              <reg resp="#relecture-claude">Bref, qu'on ouït ici aux environs</reg>
+              <reg>Bref, qu'on ouït ici aux environs</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s599">
               <orig><lb/>Sons eſclattans de haultboys, &amp; clairons,</orig>
-              <reg resp="#relecture-claude">Sons éclatants de hautbois, et clairons,</reg>
+              <reg>Sons éclatants de hautbois, et clairons,</reg>
             </seg>
           </l>
         </lg>
@@ -3989,7 +3981,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s602">
               <orig><lb/>Et auſſi bien de ces faſcheux Tabours,</orig>
-              <reg resp="#relecture-claude">Et aussi bien de ces fâcheux Tambours,</reg>
+              <reg>Et aussi bien de ces fâcheux Tambours,</reg>
             </seg>
           </l>
           <l>
@@ -4059,7 +4051,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s613">
               <orig><lb/>Auecques crainte) au marché, pour là vendre</orig>
-              <reg resp="#relecture-claude">Avecques crainte) au marché, pour là vendre</reg>
+              <reg>Avecques crainte) au marché, pour là vendre</reg>
             </seg>
           </l>
           <l>
@@ -4127,7 +4119,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s624">
               <orig><lb/>Qui à preſent a par tout ſeigneurie:</orig>
-              <reg resp="#relecture-claude">Qui à présent a partout seigneurie:</reg>
+              <reg>Qui à présent a partout seigneurie:</reg>
             </seg>
           </l>
           <l>
@@ -4206,7 +4198,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s636">
               <orig><lb/>Le Tout-puiſſant te face bien voir paiſtre,</orig>
-              <reg resp="#relecture-claude">Le Tout-puissant te face bien voir paître,</reg>
+              <reg>Le Tout-puissant te face bien voir paître,</reg>
             </seg>
           </l>
           <l>
@@ -4224,13 +4216,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s639">
               <orig><lb/>Tant que viuras auecques LOYSETTE</orig>
-              <reg resp="#relecture-claude">Tant que vivras avecques LOUISETTE</reg>
+              <reg>Tant que vivras avecques LOUISETTE</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s640">
               <orig><lb/>Ta chere Eſpouſe, &amp; bergere doucette,</orig>
-              <reg resp="#relecture-claude">Ta chère Épouse, et bergère doucette,</reg>
+              <reg>Ta chère Épouse, et bergère doucette,</reg>
             </seg>
           </l>
           <l>
@@ -4242,7 +4234,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s642">
               <orig><lb/>Et auſſi ceux qui viendront loyaument</orig>
-              <reg resp="#relecture-claude">Et aussi ceux qui viendront loyaument</reg>
+              <reg>Et aussi ceux qui viendront loyaument</reg>
             </seg>
           </l>
           <l>
@@ -4272,13 +4264,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s647">
               <orig><lb/>Où triomphant tu ſeras plus encore,</orig>
-              <reg resp="#relecture-claude">Où triomphant tu seras plus encore,</reg>
+              <reg>Où triomphant tu seras plus encore,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s648">
               <orig><lb/>Que n'es ça bas, bien que fort on t'honnore.</orig>
-              <reg resp="#relecture-claude">Que n'es çà bas, bien que fort on t'honore.</reg>
+              <reg>Que n'es çà bas, bien que fort on t'honore.</reg>
             </seg>
           </l>
         </lg>
@@ -4306,7 +4298,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s652">
               <orig><lb/>(Comme elle doit, puis qu'icelle eſt ſa Mere)</orig>
-              <reg resp="#relecture-claude">(Comme elle doit, puisqu'icelle est sa Mère)</reg>
+              <reg>(Comme elle doit, puisqu'icelle est sa Mère)</reg>
             </seg>
           </l>
           <l>
@@ -4318,7 +4310,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s654">
               <orig><lb/>Puiſſent ſi bien, ainſi qu'il fault, prouoir</orig>
-              <reg resp="#relecture-claude">Puissent si bien, ainsi qu'il faut, pourvoir</reg>
+              <reg>Puissent si bien, ainsi qu'il faut, pourvoir</reg>
             </seg>
           </l>
           <l>
@@ -4354,13 +4346,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s659">
               <orig><lb/>Aller tant mieux le ſainct nom beniſſant</orig>
-              <reg resp="#relecture-claude">Aller tant mieux le saint nom bénissant</reg>
+              <reg>Aller tant mieux le saint nom bénissant</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s660">
               <orig><lb/>De noſtre Dieu, treſdoux, &amp; debonnaire,</orig>
-              <reg resp="#relecture-claude">De notre Dieu, très doux, et débonnaire,</reg>
+              <reg>De notre Dieu, très doux, et débonnaire,</reg>
             </seg>
           </l>
           <l>
@@ -4378,7 +4370,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s663">
               <orig><lb/>Conſequemment, qu'auecques gayeté,</orig>
-              <reg resp="#relecture-claude">Conséquemment, qu'avecques gaieté,</reg>
+              <reg>Conséquemment, qu'avecques gaieté,</reg>
             </seg>
           </l>
           <l>
@@ -4408,7 +4400,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s668">
               <orig><lb/>Les tant briefs iours de la mortelle vie,</orig>
-              <reg resp="#relecture-claude">Les tant brefs jours de la mortelle vie,</reg>
+              <reg>Les tant brefs jours de la mortelle vie,</reg>
             </seg>
           </l>
           <l>
@@ -4466,7 +4458,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s677">
               <orig><lb/>Non point pour là aller la freſcheur prendre,</orig>
-              <reg resp="#relecture-claude">Non point pour là aller la fraîcheur prendre,</reg>
+              <reg>Non point pour là aller la fraîcheur prendre,</reg>
             </seg>
           </l>
           <l>
@@ -4492,7 +4484,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s681">
               <orig><lb/>Qui eſt Echo (ie croy) la reſonnante</orig>
-              <reg resp="#relecture-claude">Qui est Écho (je crois) la résonnante</reg>
+              <reg>Qui est Écho (je crois) la résonnante</reg>
             </seg>
           </l>
           <l>
@@ -4527,7 +4519,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s686">
               <orig><lb/>Plus qu'en nul lieu, autour ie me promeine,</orig>
-              <reg resp="#relecture-claude">Plus qu'en nul lieu, autour je me promène,</reg>
+              <reg>Plus qu'en nul lieu, autour je me promène,</reg>
             </seg>
           </l>
           <l>
@@ -4601,7 +4593,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s698">
               <orig><lb/>Qui reſiouyr peult de ioye ſeraine</orig>
-              <reg resp="#relecture-claude">Qui réjouir peut de joie sereine</reg>
+              <reg>Qui réjouir peut de joie sereine</reg>
             </seg>
           </l>
           <l>
@@ -4665,7 +4657,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s708">
               <orig><lb/>Et encor' plus, ſi plus faire le puis:</orig>
-              <reg resp="#relecture-claude">Et encor' plus, si plus faire le puis:</reg>
+              <reg>Et encor' plus, si plus faire le puis:</reg>
             </seg>
           </l>
           <l>
@@ -4695,7 +4687,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s712">
               <orig><lb/>Touſiours d'ennuy, de triſteſſe, &amp; torment,</orig>
-              <reg resp="#relecture-claude">Toujours d'ennui, de tristesse, et tourment,</reg>
+              <reg>Toujours d'ennui, de tristesse, et tourment,</reg>
             </seg>
           </l>
           <l>
@@ -4747,7 +4739,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s720">
               <orig><lb/>Pourtant la Nymphe y ſeiourne, &amp; y cueille,</orig>
-              <reg resp="#relecture-claude">Pourtant la Nymphe y séjourne, et y cueille,</reg>
+              <reg>Pourtant la Nymphe y séjourne, et y cueille,</reg>
             </seg>
           </l>
           <l>
@@ -4759,7 +4751,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s722">
               <orig><lb/>Ou prés d'icy eſt ſon lieu plus frequent:</orig>
-              <reg resp="#relecture-claude">Ou près d'ici est son lieu plus fréquent:</reg>
+              <reg>Ou près d'ici est son lieu plus fréquent:</reg>
             </seg>
           </l>
           <l>
@@ -4771,7 +4763,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s724">
               <orig><lb/>De ceſt endroit, quand de voix eſclattante</orig>
-              <reg resp="#relecture-claude">De cet endroit, quand de voix éclatante</reg>
+              <reg>De cet endroit, quand de voix éclatante</reg>
             </seg>
           </l>
           <l>
@@ -4827,7 +4819,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s732">
               <orig><lb/>O Nymphe Echo, oy, pour bien rechanter</orig>
-              <reg resp="#relecture-claude">Ô Nymphe Écho, ois, pour bien rechanter</reg>
+              <reg>Ô Nymphe Écho, ois, pour bien rechanter</reg>
             </seg>
           </l>
           <l>
@@ -4886,7 +4878,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s741">
               <orig><lb/>Bref, ſi Subiets ilz ſont, telz qu'ilz ſe diſent,</orig>
-              <reg resp="#relecture-claude">Bref, si Sujets ils sont, tels qu'ils se disent,</reg>
+              <reg>Bref, si Sujets ils sont, tels qu'ils se disent,</reg>
             </seg>
           </l>
           <l>
@@ -4898,7 +4890,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s743">
               <orig><lb/>Que (dy-ie) il fault maintenant ſ'efforcer</orig>
-              <reg resp="#relecture-claude">Que (dis-je) il faut maintenant s'efforcer</reg>
+              <reg>Que (dis-je) il faut maintenant s'efforcer</reg>
             </seg>
           </l>
           <l>
@@ -4910,7 +4902,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s745">
               <orig><lb/>Et au deſſouz l'autre Pole Antartique,</orig>
-              <reg resp="#relecture-claude">Et au dessous l'autre Pôle Antarctique,</reg>
+              <reg>Et au dessous l'autre Pôle Antarctique,</reg>
             </seg>
           </l>
           <l>
@@ -4954,7 +4946,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s752">
               <orig><lb/>A l'aſſaillir, eſtre bons bataillans,</orig>
-              <reg resp="#relecture-claude">À l'assaillir, être bons bataillants,</reg>
+              <reg>À l'assaillir, être bons bataillants,</reg>
             </seg>
           </l>
           <l>
@@ -5014,7 +5006,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s762">
               <orig><lb/>Bien garotter tous ces Diſcords qu'auez,</orig>
-              <reg resp="#relecture-claude">Bien garrotter tous ces Discords qu'avez,</reg>
+              <reg>Bien garrotter tous ces Discords qu'avez,</reg>
             </seg>
           </l>
           <l>
@@ -5026,7 +5018,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s764">
               <orig><lb/>Auec la Hayne, Enuie, &amp; leur ſequelle:</orig>
-              <reg resp="#relecture-claude">Avec la Haine, Envie, et leur séquelle:</reg>
+              <reg>Avec la Haine, Envie, et leur séquelle:</reg>
             </seg>
           </l>
           <l>
@@ -5074,13 +5066,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s771">
               <orig><lb/>Pour l'amener en terre temperee</orig>
-              <reg resp="#relecture-claude">Pour l'amener en terre tempérée</reg>
+              <reg>Pour l'amener en terre tempérée</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s772">
               <orig><lb/>Reprendre vie, en ayant odoree</orig>
-              <reg resp="#relecture-claude">Reprendre vie, en ayant odorée</reg>
+              <reg>Reprendre vie, en ayant odorée</reg>
             </seg>
           </l>
           <l>
@@ -5124,25 +5116,25 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s779">
               <orig><lb/>Deſſus tes Mers, ne puiſſe iuſqu'icy,</orig>
-              <reg resp="#relecture-claude">Dessus tes Mers, ne puisse jusqu'ici,</reg>
+              <reg>Dessus tes Mers, ne puisse jusqu'ici,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s780">
               <orig><lb/>Si, ô bon Dieu, tu as quelque mercy</orig>
-              <reg resp="#relecture-claude">Si, ô bon Dieu, tu as quelque merci</reg>
+              <reg>Si, ô bon Dieu, tu as quelque merci</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s781">
               <orig><lb/>De nous pourets, chetifs, &amp; miſerables,</orig>
-              <reg resp="#relecture-claude">De nous pauvrets, chétifs, et misérables,</reg>
+              <reg>De nous pauvrets, chétifs, et misérables,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s782">
               <orig><lb/>N'eſtans en rien, pourtant, conſiderables,</orig>
-              <reg resp="#relecture-claude">N'étant en rien, pourtant, considérables,</reg>
+              <reg>N'étant en rien, pourtant, considérables,</reg>
             </seg>
           </l>
           <l>
@@ -5166,7 +5158,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s786">
               <orig><lb/>Et de leurs maulx gemiſſent, &amp; ſouſpirent,</orig>
-              <reg resp="#relecture-claude">Et de leurs maux gémissent, et soupirent,</reg>
+              <reg>Et de leurs maux gémissent, et soupirent,</reg>
             </seg>
           </l>
           <l>
@@ -5186,7 +5178,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s789">
               <orig><lb/>Te ſupplians que tu ſois fauorable</orig>
-              <reg resp="#relecture-claude">Te suppliant que tu sois favorable</reg>
+              <reg>Te suppliant que tu sois favorable</reg>
             </seg>
           </l>
           <l>
@@ -5204,7 +5196,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s792">
               <orig><lb/>Vont ſ'emploiant, pour en eſtre eſtimez</orig>
-              <reg resp="#relecture-claude">Vont s'employant, pour en être estimés</reg>
+              <reg>Vont s'employant, pour en être estimés</reg>
             </seg>
           </l>
           <l>
@@ -5216,7 +5208,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s794">
               <orig><lb/>Puis qu'vn bien-faict eſt viuant en tout aage,</orig>
-              <reg resp="#relecture-claude">Puisqu'un bienfait est vivant en tout âge,</reg>
+              <reg>Puisqu'un bienfait est vivant en tout âge,</reg>
             </seg>
           </l>
           <l>
@@ -5254,7 +5246,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s799">
               <orig><lb/>Auecques toy, Perot, d'affection,</orig>
-              <reg resp="#relecture-claude">Avecques toi, Perot, d'affection,</reg>
+              <reg>Avecques toi, Perot, d'affection,</reg>
             </seg>
           </l>
           <l>
@@ -5290,7 +5282,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s805">
               <orig><lb/>Ny que cueillions deſſus ce paſturage</orig>
-              <reg resp="#relecture-claude">Ni que cueillions dessus ce pâturage</reg>
+              <reg>Ni que cueillions dessus ce pâturage</reg>
             </seg>
           </l>
           <l>
@@ -5362,7 +5354,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s817">
               <orig><lb/>Et qui ſera d'vn chacun feſtoyee,</orig>
-              <reg resp="#relecture-claude">Et qui sera d'un chacun festoyée,</reg>
+              <reg>Et qui sera d'un chacun festoyée,</reg>
             </seg>
           </l>
           <l>
@@ -5374,7 +5366,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s819">
               <orig><lb/>Auecques ſons de flageols, &amp; haultboys,</orig>
-              <reg resp="#relecture-claude">Avecques sons de flageols, et hautbois,</reg>
+              <reg>Avecques sons de flageols, et hautbois,</reg>
             </seg>
           </l>
           <l>
@@ -5386,7 +5378,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s821">
               <orig><lb/>Auec noz Chants, auecques noz Muſettes,</orig>
-              <reg resp="#relecture-claude">Avec nos Chants, avecques nos Musettes,</reg>
+              <reg>Avec nos Chants, avecques nos Musettes,</reg>
             </seg>
           </l>
           <l>
@@ -5416,7 +5408,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s825">
               <orig><lb/>Sa LOYSETTE, &amp; FRANCIN ſon cher Frere,</orig>
-              <reg resp="#relecture-claude">Sa LOUISETTE, et FRANCIN son cher Frère,</reg>
+              <reg>Sa LOUISETTE, et FRANCIN son cher Frère,</reg>
             </seg>
           </l>
           <l>
@@ -5476,7 +5468,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s835">
               <orig><lb/>Par ſon moyen, en ſeurté, &amp; ſaulter</orig>
-              <reg resp="#relecture-claude">Par son moyen, en sûreté, et sauter</reg>
+              <reg>Par son moyen, en sûreté, et sauter</reg>
             </seg>
           </l>
           <l>
@@ -5560,7 +5552,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s849">
               <orig><lb/>Luy euſt ça bas peu enuoyer, au reſte:</orig>
-              <reg resp="#relecture-claude">Lui eût çà bas pu envoyer, au reste:</reg>
+              <reg>Lui eût çà bas pu envoyer, au reste:</reg>
             </seg>
           </l>
           <l>
@@ -5641,13 +5633,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s861">
               <orig><lb/>Et ie te pry' (ſi la choſe t'aggree)</orig>
-              <reg resp="#relecture-claude">Et je te pri' (si la chose t'agrée)</reg>
+              <reg>Et je te pri' (si la chose t'agrée)</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s862">
               <orig><lb/>Que bien ſouuent viennes en ceſte pree,</orig>
-              <reg resp="#relecture-claude">Que bien souvent viennes en cette prée,</reg>
+              <reg>Que bien souvent viennes en cette prée,</reg>
             </seg>
           </l>
           <l>
@@ -5677,7 +5669,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s867">
               <orig><lb/>Des doux plaiſirs, qu'autre-fois nous prenions,</orig>
-              <reg resp="#relecture-claude">Des doux plaisirs, qu'autrefois nous prenions,</reg>
+              <reg>Des doux plaisirs, qu'autrefois nous prenions,</reg>
             </seg>
           </l>
           <l>
@@ -5729,7 +5721,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s875">
               <orig><lb/>Gentil Perot, puis qu'aymes la Concorde,</orig>
-              <reg resp="#relecture-claude">Gentil Perot, puisqu'aimes la Concorde,</reg>
+              <reg>Gentil Perot, puisqu'aimes la Concorde,</reg>
             </seg>
           </l>
           <l>
@@ -5753,7 +5745,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s879">
               <orig><lb/>Et que lon doit, en quelque façon, faire,</orig>
-              <reg resp="#relecture-claude">Et que l'on doit, en quelque façon, faire,</reg>
+              <reg>Et que l'on doit, en quelque façon, faire,</reg>
             </seg>
           </l>
         </lg>
@@ -5777,7 +5769,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s882">
               <orig><lb/>Vault plus, qu'vn an, qu'auecques Guerre on paſſe.</orig>
-              <reg resp="#relecture-claude">Vaut plus, qu'un an, qu'avecques Guerre on passe.</reg>
+              <reg>Vaut plus, qu'un an, qu'avecques Guerre on passe.</reg>
             </seg>
           </l>
         </lg>
@@ -5877,7 +5869,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s897">
               <orig><lb/>Et tous tes Chants à ſa Gloire reduiſe.</orig>
-              <reg resp="#relecture-claude">Et tous tes Chants à sa Gloire réduise.</reg>
+              <reg>Et tous tes Chants à sa Gloire réduise.</reg>
             </seg>
           </l>
         </lg>
@@ -5918,7 +5910,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s903">
               <orig><lb/>Ie te pry' deſgoyſe vn chant,</orig>
-              <reg resp="#relecture-claude">Je te pri' dégoise un chant,</reg>
+              <reg>Je te pri' dégoise un chant,</reg>
             </seg>
           </l>
           <l>
@@ -5976,7 +5968,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s912">
               <orig><lb/>Ne les louës doncques point,</orig>
-              <reg resp="#relecture-claude">Ne les loues doncques point,</reg>
+              <reg>Ne les loues doncques point,</reg>
             </seg>
           </l>
           <l>
@@ -6094,7 +6086,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s930">
               <orig><lb/>On ne craint lors les pillars</orig>
-              <reg resp="#relecture-claude">On ne craint lors les pillards</reg>
+              <reg>On ne craint lors les pillards</reg>
             </seg>
           </l>
           <l>
@@ -6191,13 +6183,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s945">
               <orig><lb/>Oſtans tous mauuais ſugets</orig>
-              <reg resp="#relecture-claude">Ôtant tous mauvais sujets</reg>
+              <reg>Ôtant tous mauvais sujets</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s946">
               <orig><lb/>Aux Subiets</orig>
-              <reg resp="#relecture-claude">Aux Sujets</reg>
+              <reg>Aux Sujets</reg>
             </seg>
           </l>
           <l>
@@ -6223,7 +6215,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s950">
               <orig><lb/>Et crains, ſans auoir armee:</orig>
-              <reg resp="#relecture-claude">Et craints, sans avoir armée:</reg>
+              <reg>Et craints, sans avoir armée:</reg>
             </seg>
           </l>
           <l>
@@ -6261,7 +6253,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s956">
               <orig><lb/>Vit lors coy de ſon ouurage:</orig>
-              <reg resp="#relecture-claude">Vit lors coi de son ouvrage:</reg>
+              <reg>Vit lors coi de son ouvrage:</reg>
             </seg>
           </l>
           <l>
@@ -6359,7 +6351,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s971">
               <orig><lb/>Touſiours au tour de ſoy ceincte.</orig>
-              <reg resp="#relecture-claude">Toujours autour de soi ceinte.</reg>
+              <reg>Toujours autour de soi ceinte.</reg>
             </seg>
           </l>
         </lg>
@@ -6379,7 +6371,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s974">
               <orig><lb/>Choſe qui plus fort m'aggree,</orig>
-              <reg resp="#relecture-claude">Chose qui plus fort m'agrée,</reg>
+              <reg>Chose qui plus fort m'agrée,</reg>
             </seg>
           </l>
           <l>
@@ -6405,7 +6397,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s978">
               <orig><lb/>O grand Dieu, doncques, qui peux,</orig>
-              <reg resp="#relecture-claude">Ô grand Dieu, doncques, qui peux,</reg>
+              <reg>Ô grand Dieu, doncques, qui peux,</reg>
             </seg>
           </l>
           <l>
@@ -6417,7 +6409,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s980">
               <orig><lb/>Faire voir ſa belle face</orig>
-              <reg resp="#relecture-claude">Faire voir sa belle face</reg>
+              <reg>Faire voir sa belle face</reg>
             </seg>
           </l>
           <l>
@@ -6466,7 +6458,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s987">
               <orig><lb/><hi rend="drop-capital">I</hi>E ſuis des Dieux la fille aiſnée</orig>
-              <reg resp="#relecture-claude">JE suis des Dieux la fille aînée</reg>
+              <reg>JE suis des Dieux la fille aînée</reg>
             </seg>
           </l>
           <l>
@@ -6608,7 +6600,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1009">
               <orig><lb/>Qui ma d'vne longue miſere</orig>
-              <reg resp="#relecture-claude">Qui m'a d'une longue misère</reg>
+              <reg>Qui m'a d'une longue misère</reg>
             </seg>
           </l>
           <l>
@@ -6652,7 +6644,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1016">
               <orig><lb/>A conduit ma Nef à bon port.</orig>
-              <reg resp="#relecture-claude">A conduit ma Nef à bon port.</reg>
+              <reg>A conduit ma Nef à bon port.</reg>
             </seg>
           </l>
         </lg>
@@ -6698,7 +6690,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1023">
               <orig><lb/>C'eſt moy qui n'a gueres fit naiſtre</orig>
-              <reg resp="#relecture-claude">C'est moi qui naguères fit naître</reg>
+              <reg>C'est moi qui naguères fit naître</reg>
             </seg>
           </l>
           <l>
@@ -6790,7 +6782,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1037">
               <orig><lb/>A nourrie entre les dangers,</orig>
-              <reg resp="#relecture-claude">A nourrie entre les dangers,</reg>
+              <reg>A nourrie entre les dangers,</reg>
             </seg>
           </l>
           <l>
@@ -6866,7 +6858,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1049">
               <orig><lb/>L'heur qu'autre Prince n'auoit-eu,</orig>
-              <reg resp="#relecture-claude">L'heur qu'autre Prince n'avait eu,</reg>
+              <reg>L'heur qu'autre Prince n'avait eu,</reg>
             </seg>
           </l>
           <l>
@@ -6892,7 +6884,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1053">
               <orig><lb/>A fin que l'vn ſa force eſtande</orig>
-              <reg resp="#relecture-claude">Afin que l'un sa force étende</reg>
+              <reg>Afin que l'un sa force étende</reg>
             </seg>
           </l>
           <l>
@@ -6904,7 +6896,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1055">
               <orig><lb/>Aux peuples ſous l'ourſe eſcartez,</orig>
-              <reg resp="#relecture-claude">Aux peuples sous l'ourse écartés,</reg>
+              <reg>Aux peuples sous l'ourse écartés,</reg>
             </seg>
           </l>
           <l>
@@ -6922,7 +6914,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1058">
               <orig><lb/>Deux grands Monarques indontez.</orig>
-              <reg resp="#relecture-claude">Deux grands Monarques indomptés.</reg>
+              <reg>Deux grands Monarques indomptés.</reg>
             </seg>
           </l>
         </lg>
@@ -6994,7 +6986,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1069">
               <orig><lb/>Et peu ſ'en faut que ie ne meure,</orig>
-              <reg resp="#relecture-claude">Et peu s'en faut que je ne meure,</reg>
+              <reg>Et peu s'en faut que je ne meure,</reg>
             </seg>
           </l>
           <l>
@@ -7026,7 +7018,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1074">
               <orig><lb/>Sa vertu des Cieux aprouuée,</orig>
-              <reg resp="#relecture-claude">Sa vertu des Cieux approuvée,</reg>
+              <reg>Sa vertu des Cieux approuvée,</reg>
             </seg>
           </l>
           <l>
@@ -7052,7 +7044,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1078">
               <orig><lb/>Deſtournez vos faces royales</orig>
-              <reg resp="#relecture-claude">Détournez vos faces royales</reg>
+              <reg>Détournez vos faces royales</reg>
             </seg>
           </l>
           <l>
@@ -7084,13 +7076,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1083">
               <orig><lb/>Su' doncq que chacune ſ'auance</orig>
-              <reg resp="#relecture-claude">Sus donc que chacune s'avance</reg>
+              <reg>Sus donc que chacune s'avance</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s1084">
               <orig><lb/>Par ſignes, par dons, &amp; par dance,</orig>
-              <reg resp="#relecture-claude">Par signes, par dons, et par danse,</reg>
+              <reg>Par signes, par dons, et par danse,</reg>
             </seg>
           </l>
           <l>
@@ -7215,7 +7207,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1103">
               <orig><lb/>Ie reconnois (fortunee)</orig>
-              <reg resp="#relecture-claude">Je reconnais (fortunée)</reg>
+              <reg>Je reconnais (fortunée)</reg>
             </seg>
           </l>
           <l>
@@ -7267,7 +7259,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1111">
               <orig><lb/>Vn LOYS de meſme race</orig>
-              <reg resp="#relecture-claude">Un LOUIS de même race</reg>
+              <reg>Un LOUIS de même race</reg>
             </seg>
           </l>
         </lg>
@@ -7297,7 +7289,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1115">
               <orig><lb/>L'iſle au triple Promontoire,</orig>
-              <reg resp="#relecture-claude">L'île au triple Promontoire,</reg>
+              <reg>L'île au triple Promontoire,</reg>
             </seg>
           </l>
           <l>
@@ -7309,13 +7301,13 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1117">
               <orig><lb/>Qui eſchelerent les cieux,</orig>
-              <reg resp="#relecture-claude">Qui échelèrent les cieux,</reg>
+              <reg>Qui échelèrent les cieux,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s1118">
               <orig><lb/>Sçait la ſplendeur de ma gloire.</orig>
-              <reg resp="#relecture-claude">Sait la splendeur de ma gloire.</reg>
+              <reg>Sait la splendeur de ma gloire.</reg>
             </seg>
           </l>
         </lg>
@@ -7393,7 +7385,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1130">
               <orig><lb/>Deſſus les voutes celeſtes:</orig>
-              <reg resp="#relecture-claude">Dessus les voûtes célestes:</reg>
+              <reg>Dessus les voûtes célestes:</reg>
             </seg>
           </l>
         </lg>
@@ -7433,19 +7425,19 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1136">
               <orig><lb/>De France, floriſt d'enfans,</orig>
-              <reg resp="#relecture-claude">De France, fleurit d'enfants,</reg>
+              <reg>De France, fleurit d'enfants,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s1137">
               <orig><lb/>Qui de vertu triomfans</orig>
-              <reg resp="#relecture-claude">Qui de vertu triomphants</reg>
+              <reg>Qui de vertu triomphants</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="egloguepresentea00vala_s1138">
               <orig><lb/>Commandent par tout le monde.</orig>
-              <reg resp="#relecture-claude">Commandent par tout le monde.</reg>
+              <reg>Commandent par tout le monde.</reg>
             </seg>
           </l>
         </lg>
@@ -7507,7 +7499,7 @@
           <l>
             <seg xml:id="egloguepresentea00vala_s1147">
               <orig><lb/>Et comme des ſon ieune age</orig>
-              <reg resp="#relecture-claude">Et comme dès son jeune âge</reg>
+              <reg>Et comme dès son jeune âge</reg>
             </seg>
           </l>
           <l>

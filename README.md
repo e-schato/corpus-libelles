@@ -8,8 +8,8 @@
 - `catalogue.csv` : liste des textes, produite à partir des en-têtes TEI.
 
 Le texte est découpé en segments `<seg>`, chacun sous deux formes : diplomatique (`<orig>`, avec fins de ligne et
-sauts de page) et normalisée (`<reg>`). Une normalisation relue par une personne porte `@resp="#relecture-norm"`, une normalisation relue par Claude
-`@resp="#relecture-claude"` ;
+sauts de page) et normalisée (`<reg>`). Une normalisation tranchée par une personne porte `@resp="#relecture-norm"` ; sans cet
+attribut, elle vient des outils décrits dans l'en-tête (`<appInfo>`).
 `@cert="low"` signale une normalisation automatique incertaine. Les sauts de page (`<pb>`) renvoient aux images
 IIIF de la bibliothèque qui conserve l'exemplaire.
 

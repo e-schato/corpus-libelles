@@ -19,8 +19,11 @@
           </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
+          <resp>Relecture de la normalisation</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
         </respStmt>
       </titleStmt>
       <extent>
@@ -86,12 +89,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
-        <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude) ; une personne a tranché ses doutes.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        <normalization method="markup" resp="#relecture-norm">
+          <p>Normalisation relue : les corrections proposées par les outils ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -181,7 +184,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-28">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
           <label>LADAS2TEI</label>
@@ -290,7 +293,7 @@
         <p>
           <seg xml:id="remerciementfaic00bauf_s16">
             <orig><lb/>Où de noſtre part (SIRE) nous prote¬<lb/>ſtons tous d'y apporter la fidelité, zele, affe¬<lb/>ction &amp; generoſité, qui touſiours a eſté na¬<lb/>turelle aux Gentils hommes François en<lb/>l'endroit de leurs Roys &amp; Princes ſouue¬<lb/>rains.</orig>
-            <reg cert="low">Où de notre part (SIRE) nous protestons tous d'y apporter la fidélité, zèle, affection et générosité, qui toujours a été naturelle aux Gentilshommes Français en l'endroit de leurs Rois et Princes souverains.</reg>
+            <reg resp="#relecture-norm">Où de notre part (SIRE) nous protestons tous d'y apporter la fidélité, zèle, affection et générosité, qui toujours a été naturelle aux Gentilshommes Français en l'endroit de leurs Rois et Princes souverains.</reg>
           </seg>
         </p>
         <p><seg xml:id="remerciementfaic00bauf_s17"><orig><lb/>Et en ceſte meſme deuotion (SIRE) nous<lb/>offrons à voſtre Majeſté le tres humble &amp;<lb/>tres fidele ſeruice de noz armes, vies, &amp; per¬<lb/>ſonnes, pour icelle faire obeir,</orig><reg cert="high">Et en cette même dévotion (SIRE) nous offrons à votre Majesté le très humble et très fidèle service de nos armes, vies, et personnes, pour icelle faire obéir,</reg></seg> <seg xml:id="remerciementfaic00bauf_s18"><orig>honorer, re¬<lb/>douter, reſpecter, &amp; recognoiſtre par tous,<lb/>ainſi que les droicts diuins &amp; humains l'or¬<lb/>dõnent, &amp; pour remettre &amp; r'eſtablir voſtre<lb/>Royaume purgé d'hereſie,</orig><reg resp="#relecture-norm">honorer, redouter, respecter, et reconnaître par tous, ainsi que les droits divins et humains l'ordonnent, et pour remettre et rétablir votre Royaume purgé d'hérésie,</reg></seg> <seg xml:id="remerciementfaic00bauf_s19"><orig>ſource des diui¬<lb/>ſions, en ſa premiere dignité &amp; ſplendeur.</orig><reg cert="high">source des divisions, en sa première dignité et splendeur.</reg></seg></p>
@@ -315,7 +318,7 @@
             <reg cert="high">Sommaire du Privilège.</reg>
           </seg>
         </head>
-        <p><seg xml:id="remerciementfaic00bauf_s23"><orig><lb/><hi rend="drop-capital">P</hi>AR Priuilege ſpecial du Roy donné à Bloys<lb/>le xxj. iour d'Octobre, ſigné, par le Roy eſtãt<lb/>en ſon Conſeil, Habert: &amp; ſeellé du grand ſeel<lb/>dudit Seigneur en cire iaune ſur ſimple queuë,</orig><reg resp="#relecture-norm">PAR Privilège spécial du Roi donné à Blois le xxi. jour d'Octobre, signé, par le Roi étant en son Conseil, Habert: et scellé du grand sceau dudit Seigneur en cire jaune sur simple queue,</reg></seg> <seg xml:id="remerciementfaic00bauf_s24"><orig>il<lb/>eſt permis à Federic Morel ſon Imprimeur ordi¬<lb/>naire, &amp; à Iamet Mettayer, auſſi Imprimeur dudit<lb/>Sieur, d'imprimer, ou faire imprimer, vendre &amp;<lb/>debiter les Ordonnances qui ſeront par ſa Maje¬<lb/>ſté faictes,</orig><reg resp="#relecture-norm">il est permis à Frédéric Morel son Imprimeur ordinaire, et à Jamet Mettayer, aussi Imprimeur dudit Sieur, d'imprimer, ou faire imprimer, vendre et débiter les Ordonnances qui seront par sa Majesté faites,</reg></seg> <seg xml:id="remerciementfaic00bauf_s25"><orig>reſolues &amp; arreſtées en l'aſſemblée des<lb/>Eſtats generaux tenus à Bloys, auecques les harã¬<lb/>gues, oraiſons, remonſtrances &amp; Cayers, qui au¬<lb/>ront eſté ſur ce faicts: ſans qu'autres Libraires,</orig><reg resp="#relecture-norm">résolues et arrêtées en l'assemblée des États généraux tenus à Blois, avec les harangues, oraisons, remontrances et Cahiers, qui auront été sur ce faits: sans qu'autres Libraires,</reg></seg> <seg xml:id="remerciementfaic00bauf_s26"><orig>&amp;<lb/>Imprimeurs, les puiſſent imprimer, ne faire im¬<lb/>primer, ſur les peines y contenues.</orig><reg resp="#relecture-norm">et Imprimeurs, les puissent imprimer, ne faire imprimer, sur les peines y contenues.</reg></seg></p>
+        <p><seg xml:id="remerciementfaic00bauf_s23"><orig><lb/><hi rend="drop-capital">P</hi>AR Priuilege ſpecial du Roy donné à Bloys<lb/>le xxj. iour d'Octobre, ſigné, par le Roy eſtãt<lb/>en ſon Conſeil, Habert: &amp; ſeellé du grand ſeel<lb/>dudit Seigneur en cire iaune ſur ſimple queuë,</orig><reg resp="#relecture-norm">PAR Privilège spécial du Roi donné à Blois le xxi. jour d'Octobre, signé, par le Roi étant en son Conseil, Habert: et scellé du grand sceau dudit Seigneur en cire jaune sur simple queue,</reg></seg> <seg xml:id="remerciementfaic00bauf_s24"><orig>il<lb/>eſt permis à Federic Morel ſon Imprimeur ordi¬<lb/>naire, &amp; à Iamet Mettayer, auſſi Imprimeur dudit<lb/>Sieur, d'imprimer, ou faire imprimer, vendre &amp;<lb/>debiter les Ordonnances qui ſeront par ſa Maje¬<lb/>ſté faictes,</orig><reg resp="#relecture-norm">il est permis à Frédéric Morel son Imprimeur ordinaire, et à Jamet Mettayer, aussi Imprimeur dudit Sieur, d'imprimer, ou faire imprimer, vendre et débiter les Ordonnances qui seront par sa Majesté faites,</reg></seg> <seg xml:id="remerciementfaic00bauf_s25"><orig>reſolues &amp; arreſtées en l'aſſemblée des<lb/>Eſtats generaux tenus à Bloys, auecques les harã¬<lb/>gues, oraiſons, remonſtrances &amp; Cayers, qui au¬<lb/>ront eſté ſur ce faicts: ſans qu'autres Libraires,</orig><reg resp="#relecture-norm">résolues et arrêtées en l'assemblée des États généraux tenus à Blois, avec les harangues, oraisons, remontrances et Cahiers, qui auront été sur ce faits: sans qu'autres Libraires,</reg></seg> <seg xml:id="remerciementfaic00bauf_s26"><orig>&amp;<lb/>Imprimeurs, les puiſſent imprimer, ne faire im¬<lb/>primer, ſur les peines y contenues.</orig><reg>et Imprimeurs, les puissent imprimer, ne faire imprimer, sur les peines y contenues.</reg></seg></p>
         <pb facs="https://iiif.archive.org/image/iiif/3/remerciementfaic00bauf%2Fremerciementfaic00bauf_jp2.zip%2Fremerciementfaic00bauf_jp2%2Fremerciementfaic00bauf_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/remerciementfaic00bauf$9/canvas"/>
         <pb facs="https://iiif.archive.org/image/iiif/3/remerciementfaic00bauf%2Fremerciementfaic00bauf_jp2.zip%2Fremerciementfaic00bauf_jp2%2Fremerciementfaic00bauf_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/remerciementfaic00bauf$10/canvas"/>
         <pb facs="https://iiif.archive.org/image/iiif/3/remerciementfaic00bauf%2Fremerciementfaic00bauf_jp2.zip%2Fremerciementfaic00bauf_jp2%2Fremerciementfaic00bauf_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/remerciementfaic00bauf$11/canvas"/>

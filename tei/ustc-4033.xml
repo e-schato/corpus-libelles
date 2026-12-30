@@ -15,14 +15,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="16">16 images</measure>
@@ -71,12 +63,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -160,7 +152,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-28">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-28">
           <label>LADAS2TEI</label>
@@ -203,7 +195,7 @@
           <ab>
             <seg xml:id="bsb10482431_p1-16_s1">
               <orig><lb/>TESTAMENT de Paſquil impotent &amp; vieil homme</orig>
-              <reg resp="#relecture-claude">TESTAMENT de Pasquil impotent et vieil homme</reg>
+              <reg>TESTAMENT de Pasquil impotent et vieil homme</reg>
             </seg>
             <seg xml:id="bsb10482431_p1-16_s2">
               <orig><lb/>Par le Pape aduoué, &amp; imprimé à Rome,</orig>
@@ -235,13 +227,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s7">
               <orig><lb/><hi rend="drop-capital">P</hi>ASQVIL bon compagnon de nation Italicque,</orig>
-              <reg resp="#relecture-claude">PASQUIL bon compagnon de nation Italique,</reg>
+              <reg>PASQUIL bon compagnon de nation Italique,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s8">
               <orig><lb/>Salue les Eſtats de la Gaule Belgicque:</orig>
-              <reg resp="#relecture-claude">Salue les États de la Gaule Belgique:</reg>
+              <reg>Salue les États de la Gaule Belgique:</reg>
             </seg>
           </l>
           <l>
@@ -269,7 +261,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s12">
               <orig><lb/><hi rend="drop-capital">R</hi>OY d'Eſpaigne treſgrand &amp; magnific¬<lb/>que Prince,</orig>
-              <reg resp="#relecture-claude">ROI d'Espagne très grand et magnifique Prince,</reg>
+              <reg>ROI d'Espagne très grand et magnifique Prince,</reg>
             </seg>
           </l>
           <l>
@@ -281,7 +273,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s14">
               <orig><lb/>Tu ſouffres, et à tort, d'eſtre ainſi dißipee</orig>
-              <reg resp="#relecture-claude">Tu souffres, et à tort, d'être ainsi dissipée</reg>
+              <reg>Tu souffres, et à tort, d'être ainsi dissipée</reg>
             </seg>
           </l>
           <l>
@@ -329,7 +321,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s22">
               <orig><lb/>Et ſi aultres auſſy euſſent faict ainſy qu'eulx,</orig>
-              <reg resp="#relecture-claude">Et si autres aussi eussent fait ainsi qu'eux,</reg>
+              <reg>Et si autres aussi eussent fait ainsi qu'eux,</reg>
             </seg>
           </l>
           <l>
@@ -341,7 +333,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s24">
               <orig><lb/>Craingant fort ſi de bref tu ny mets ordre Roy,</orig>
-              <reg resp="#relecture-claude">Craignant fort si de bref tu n'y mets ordre Roi,</reg>
+              <reg>Craignant fort si de bref tu n'y mets ordre Roi,</reg>
             </seg>
           </l>
           <l>
@@ -359,13 +351,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s27">
               <orig><lb/>De l'Inquiſition, fins &amp; faulx Sorcelliers;</orig>
-              <reg resp="#relecture-claude">De l'Inquisition, fins et faux Sorcelliers;</reg>
+              <reg>De l'Inquisition, fins et faux Sorcelliers;</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s28">
               <orig><lb/>Et leur chef que cognois aultant qu'aulcun aultre hõme,</orig>
-              <reg resp="#relecture-claude">Et leur chef que connais autant qu'aucun autre homme,</reg>
+              <reg>Et leur chef que connais autant qu'aucun autre homme,</reg>
             </seg>
           </l>
           <l>
@@ -377,7 +369,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s30">
               <orig><lb/>Icelluy, comme toy, ſi ta Belge est deſtruicte,</orig>
-              <reg resp="#relecture-claude">Icelui, comme toi, si ta Belge est détruite,</reg>
+              <reg>Icelui, comme toi, si ta Belge est détruite,</reg>
             </seg>
           </l>
         </lg>
@@ -388,13 +380,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s31">
               <orig><lb/>Ses annates perdra, par faulte de conduicte.</orig>
-              <reg resp="#relecture-claude">Ses annates perdra, par faute de conduite.</reg>
+              <reg>Ses annates perdra, par faute de conduite.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s32">
               <orig><lb/>Prens doncques garde en temps à redreſſer la faulte,</orig>
-              <reg resp="#relecture-claude">Prends donc garde en temps à redresser la faute,</reg>
+              <reg>Prends donc garde en temps à redresser la faute,</reg>
             </seg>
           </l>
           <l>
@@ -418,13 +410,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s36">
               <orig><lb/>Fay doncq toſt retirer tes gens &amp; leur complices</orig>
-              <reg resp="#relecture-claude">Fais donc tôt retirer tes gens et leurs complices</reg>
+              <reg>Fais donc tôt retirer tes gens et leurs complices</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s37">
               <orig><lb/>Marrans, meurtriers, larrõs, pendars remply de vices,</orig>
-              <reg resp="#relecture-claude">Marrans, meurtriers, larrons, pendards rempli de vices,</reg>
+              <reg>Marrans, meurtriers, larrons, pendards rempli de vices,</reg>
             </seg>
           </l>
           <l>
@@ -442,13 +434,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s40">
               <orig><lb/>Aultre remede n'as pour ta Belge appaiſer,</orig>
-              <reg resp="#relecture-claude">Autre remède n'as pour ta Belge apaiser,</reg>
+              <reg>Autre remède n'as pour ta Belge apaiser,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s41">
               <orig><lb/>Et pour touts tes abus &amp; faultes redreſſer;</orig>
-              <reg resp="#relecture-claude">Et pour tous tes abus et fautes redresser;</reg>
+              <reg>Et pour tous tes abus et fautes redresser;</reg>
             </seg>
           </l>
           <l>
@@ -472,31 +464,31 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s45">
               <orig><lb/>Reſiſtence au grand Turcq qui te couue la guerre.</orig>
-              <reg resp="#relecture-claude">Résistance au grand Turc qui te couve la guerre.</reg>
+              <reg>Résistance au grand Turc qui te couve la guerre.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s46">
               <orig><lb/>Et cauſeras en fin qu'aultres peuples plus chaults</orig>
-              <reg resp="#relecture-claude">Et causeras enfin qu'autres peuples plus chauds</reg>
+              <reg>Et causeras enfin qu'autres peuples plus chauds</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s47">
               <orig><lb/>Que les Belgeois ne ſont, te donneront aſſaults,</orig>
-              <reg resp="#relecture-claude">Que les Belgeois ne sont, te donneront assauts,</reg>
+              <reg>Que les Belgeois ne sont, te donneront assauts,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s48">
               <orig><lb/>Pour s'affranchir comme eulx, de la grand' tyrannie</orig>
-              <reg resp="#relecture-claude">Pour s'affranchir comme eux, de la grand' tyrannie</reg>
+              <reg>Pour s'affranchir comme eux, de la grand' tyrannie</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s49">
               <orig><lb/>De l'Inquiſition, tienne, &amp; leur ennemye.</orig>
-              <reg resp="#relecture-claude">De l'Inquisition, tienne, et leur ennemie.</reg>
+              <reg>De l'Inquisition, tienne, et leur ennemie.</reg>
             </seg>
           </l>
         </lg>
@@ -518,7 +510,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s52">
               <orig><lb/>Cõme dictes de Christ, ſuyuez doncq ſans faintiſe</orig>
-              <reg resp="#relecture-claude">Comme dites de Christ, suivez donc sans faintise</reg>
+              <reg>Comme dites de Christ, suivez donc sans faintise</reg>
             </seg>
           </l>
           <l>
@@ -546,13 +538,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s56">
               <orig><lb/>Lors pour vray vn chaſcun vouldra eſtre des voſtres.</orig>
-              <reg resp="#relecture-claude">Lors pour vrai un chacun voudra être des vôtres.</reg>
+              <reg>Lors pour vrai un chacun voudra être des vôtres.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s57">
               <orig><lb/>Faictes que la clerté de voſtre œuure &amp; lumiere</orig>
-              <reg resp="#relecture-claude">Faites que la clarté de votre œuvre et lumière</reg>
+              <reg>Faites que la clarté de votre œuvre et lumière</reg>
             </seg>
           </l>
           <l>
@@ -606,7 +598,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s66">
               <orig><lb/>Et au champs ſenſe auoir de cincq &amp; ſis charues,</orig>
-              <reg resp="#relecture-claude">Et au champs sans avoir de cinq et six charrues,</reg>
+              <reg>Et au champs sans avoir de cinq et six charrues,</reg>
             </seg>
           </l>
           <l>
@@ -618,7 +610,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s68">
               <orig><lb/>Que vous aultres Meſſieurs gens d'Eſgliſe &amp; Prelats?</orig>
-              <reg resp="#relecture-claude">Que vous autres Messieurs gens d'Église et Prélats?</reg>
+              <reg>Que vous autres Messieurs gens d'Église et Prélats?</reg>
             </seg>
           </l>
           <l>
@@ -630,7 +622,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s70">
               <orig><lb/>Exemple de bien faicts, &amp; les poures repaistre,</orig>
-              <reg resp="#relecture-claude">Exemple de bien faits, et les pauvres repaître,</reg>
+              <reg>Exemple de bien faits, et les pauvres repaître,</reg>
             </seg>
           </l>
           <l>
@@ -642,25 +634,25 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s72">
               <orig><lb/>Vous ont eſté donnez bien gratuitement,</orig>
-              <reg resp="#relecture-claude">Vous ont été donnés bien gratuitement,</reg>
+              <reg>Vous ont été donnés bien gratuitement,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s73">
               <orig><lb/>La plus part du commun, non pour en meſuſer;</orig>
-              <reg resp="#relecture-claude">La plus part du commun, non pour en mésuser;</reg>
+              <reg>La plus part du commun, non pour en mésuser;</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s74">
               <orig><lb/>Ains pour benignement aux poures diſpenſer.</orig>
-              <reg resp="#relecture-claude">Ains pour bénignement aux pauvres dispenser.</reg>
+              <reg>Ains pour bénignement aux pauvres dispenser.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s75">
               <orig><lb/>Corrigez doncq pour Dieu voz abus &amp; voſtre ire</orig>
-              <reg resp="#relecture-claude">Corrigez donc pour Dieu vos abus et votre ire</reg>
+              <reg>Corrigez donc pour Dieu vos abus et votre ire</reg>
             </seg>
           </l>
           <l>
@@ -696,7 +688,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s81">
               <orig><lb/>Et cauſera en fin, par ce que trop brauez,</orig>
-              <reg resp="#relecture-claude">Et causera enfin, par ce que trop bravez,</reg>
+              <reg>Et causera enfin, par ce que trop bravez,</reg>
             </seg>
           </l>
           <l>
@@ -708,13 +700,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s83">
               <orig><lb/>Penſez vous qu'oublié ilz ayent les tormens,</orig>
-              <reg resp="#relecture-claude">Pensez-vous qu'oublié ils aient les tourments,</reg>
+              <reg>Pensez-vous qu'oublié ils aient les tourments,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s84">
               <orig><lb/>Helas, que pluſieurs ont ſouffert de leur parens?</orig>
-              <reg resp="#relecture-claude">Hélas, que plusieurs ont souffert de leurs parents?</reg>
+              <reg>Hélas, que plusieurs ont souffert de leurs parents?</reg>
             </seg>
           </l>
         </lg>
@@ -740,7 +732,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s89">
               <orig><lb/>Parquoy ſi redreßer vous voulez voſtre affaire,</orig>
-              <reg resp="#relecture-claude">Par quoi si redresser vous voulez votre affaire,</reg>
+              <reg>Par quoi si redresser vous voulez votre affaire,</reg>
             </seg>
           </l>
           <l>
@@ -752,7 +744,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s91">
               <orig><lb/>Monſtrez leur par effect ſans faintiſe ou enuye,</orig>
-              <reg resp="#relecture-claude">Montrez leur par effet sans feintise ou envie,</reg>
+              <reg>Montrez leur par effet sans feintise ou envie,</reg>
             </seg>
           </l>
           <l>
@@ -764,7 +756,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s93">
               <orig><lb/>Et garde vous ſur tout de blaſphemer en chaire</orig>
-              <reg resp="#relecture-claude">Et garde vous surtout de blasphémer en chaire</reg>
+              <reg>Et garde vous surtout de blasphémer en chaire</reg>
             </seg>
           </l>
           <l>
@@ -776,7 +768,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s95">
               <orig><lb/>Amendez voz meſuz auant que la tempeste,</orig>
-              <reg resp="#relecture-claude">Amendez vos mésus avant que la tempête,</reg>
+              <reg>Amendez vos mésus avant que la tempête,</reg>
             </seg>
           </l>
           <l>
@@ -788,7 +780,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s97">
               <orig><lb/>Contentez vous qu'ainſi vous demourez en eſtre,</orig>
-              <reg resp="#relecture-claude">Contentez-vous qu'ainsi vous demeurez en être,</reg>
+              <reg>Contentez-vous qu'ainsi vous demeurez en être,</reg>
             </seg>
           </l>
           <l>
@@ -812,7 +804,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s101">
               <orig><lb/>Or pour concluſion ie vous dicts en amy,</orig>
-              <reg resp="#relecture-claude">Or pour conclusion je vous dis en ami,</reg>
+              <reg>Or pour conclusion je vous dis en ami,</reg>
             </seg>
           </l>
           <l>
@@ -854,7 +846,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s108">
               <orig><lb/>Que plus ne chanterez Meſſes ny letanyes.</orig>
-              <reg resp="#relecture-claude">Que plus ne chanterez Messes ni litanies.</reg>
+              <reg>Que plus ne chanterez Messes ni litanies.</reg>
             </seg>
           </l>
         </lg>
@@ -904,7 +896,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s115">
               <orig><lb/>Hornes &amp; Egh'mont ont eſſayé leur verges;</orig>
-              <reg resp="#relecture-claude">Hornes et Egh'mont ont essayé leurs verges;</reg>
+              <reg>Hornes et Egh'mont ont essayé leurs verges;</reg>
             </seg>
           </l>
           <l>
@@ -922,7 +914,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s118">
               <orig><lb/>Oncques n'euſtes moyen tel qu'à ceste heure auez</orig>
-              <reg resp="#relecture-claude">Oncques n'eûtes moyen tel qu'à cette heure avez</reg>
+              <reg>Oncques n'eûtes moyen tel qu'à cette heure avez</reg>
             </seg>
           </l>
           <l>
@@ -958,7 +950,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s124">
               <orig><lb/>Car ceulx la ennemis ſont du peuple &amp; de vous,</orig>
-              <reg resp="#relecture-claude">Car ceux-là ennemis sont du peuple et de vous,</reg>
+              <reg>Car ceux-là ennemis sont du peuple et de vous,</reg>
             </seg>
           </l>
           <l>
@@ -970,19 +962,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s126">
               <orig><lb/>Ayes doncq l'oeil au guet &amp; poinct ne vous fiez,</orig>
-              <reg resp="#relecture-claude">Ayez donc l'œil au guet et point ne vous fiez,</reg>
+              <reg>Ayez donc l'œil au guet et point ne vous fiez,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s127">
               <orig><lb/>En ceulx qui vous vouldriont touts veoir mortifiez</orig>
-              <reg resp="#relecture-claude">En ceux qui vous voudraient tous voir mortifiés</reg>
+              <reg>En ceux qui vous voudraient tous voir mortifiés</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s128">
               <orig><lb/>Deſquels en voz conſeilz (helas) &amp; compagnie</orig>
-              <reg resp="#relecture-claude">Desquels en vos conseils (hélas) et compagnie</reg>
+              <reg>Desquels en vos conseils (hélas) et compagnie</reg>
             </seg>
           </l>
           <l>
@@ -994,7 +986,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s130">
               <orig><lb/>Leſquels quand cognoiſſez deburiez loger ſoubs terre,</orig>
-              <reg resp="#relecture-claude">Lesquels quand connaissez devriez loger sous terre,</reg>
+              <reg>Lesquels quand connaissez devriez loger sous terre,</reg>
             </seg>
           </l>
           <l>
@@ -1012,13 +1004,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s133">
               <orig><lb/>Touts traistres exploicterõt contre vous ce que penſent.</orig>
-              <reg resp="#relecture-claude">Tous traîtres exploiteront contre vous ce que pensent.</reg>
+              <reg>Tous traîtres exploiteront contre vous ce que pensent.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s134">
               <orig><lb/>Poulſez auant poulſez ce qu'auez commencé,</orig>
-              <reg resp="#relecture-claude">Poussez avant poussez ce qu'avez commencé,</reg>
+              <reg>Poussez avant poussez ce qu'avez commencé,</reg>
             </seg>
           </l>
           <l>
@@ -1048,19 +1040,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s139">
               <orig><lb/>Aultrement deuiendrez des Eſpaignolez eſclaues:</orig>
-              <reg resp="#relecture-claude">Autrement deviendrez des Espagnols esclaves:</reg>
+              <reg>Autrement deviendrez des Espagnols esclaves:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s140">
               <orig><lb/>Chaſſez d'auecque vous, &amp; à nulz ne viſez,</orig>
-              <reg resp="#relecture-claude">Chassez d'avec vous, et à nuls ne visez,</reg>
+              <reg>Chassez d'avec vous, et à nuls ne visez,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s141">
               <orig><lb/>Touts ceulx que cognoiſſez eſtre Eſpagnoliſez</orig>
-              <reg resp="#relecture-claude">Tous ceux que connaissez être Espagnolisés</reg>
+              <reg>Tous ceux que connaissez être Espagnolisés</reg>
             </seg>
           </l>
         </lg>
@@ -1076,7 +1068,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s143">
               <orig><lb/>Et qu'il veult contre touts maintenir voſtre droict,</orig>
-              <reg resp="#relecture-claude">Et qu'il veut contre tous maintenir votre droit,</reg>
+              <reg>Et qu'il veut contre tous maintenir votre droit,</reg>
             </seg>
           </l>
           <l>
@@ -1088,7 +1080,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s145">
               <orig><lb/>D'Anuers, par vn moyen ſi vaillant &amp; habile:</orig>
-              <reg resp="#relecture-claude">D'Anvers, par un moyen si vaillant et habile:</reg>
+              <reg>D'Anvers, par un moyen si vaillant et habile:</reg>
             </seg>
           </l>
           <l>
@@ -1112,7 +1104,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s149">
               <orig><lb/>Et la mort de Don Iehan ſont enſeignes apertes,</orig>
-              <reg resp="#relecture-claude">Et la mort de Don Jehan sont enseignes apertes,</reg>
+              <reg>Et la mort de Don Jehan sont enseignes apertes,</reg>
             </seg>
           </l>
           <l>
@@ -1124,7 +1116,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s151">
               <orig><lb/>Deſquelz ya vous fußiez ſans luy deuorez touts,</orig>
-              <reg resp="#relecture-claude">Desquels ja vous fussiez sans lui dévorés tous,</reg>
+              <reg>Desquels ja vous fussiez sans lui dévorés tous,</reg>
             </seg>
           </l>
           <l>
@@ -1166,13 +1158,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s158">
               <orig><lb/>Ceulx qui vers l'ennemy ſe ſeront retirez:</orig>
-              <reg resp="#relecture-claude">Ceux qui vers l'ennemi se seront retirés:</reg>
+              <reg>Ceux qui vers l'ennemi se seront retirés:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s159">
               <orig><lb/>Faictes que voz Edicts ſoyent obtemperez</orig>
-              <reg resp="#relecture-claude">Faites que vos Édits soient obtempérés</reg>
+              <reg>Faites que vos Édits soient obtempérés</reg>
             </seg>
           </l>
           <l>
@@ -1184,13 +1176,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s161">
               <orig><lb/>Hors des villes poulſez toute maligne engence</orig>
-              <reg resp="#relecture-claude">Hors des villes poussez toute maligne engeance,</reg>
+              <reg>Hors des villes poussez toute maligne engeance,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s162">
               <orig><lb/>De quelque estat que ſoit, car telz ſont ennemys</orig>
-              <reg resp="#relecture-claude">De quelque état que soit, car tels sont ennemis</reg>
+              <reg>De quelque état que soit, car tels sont ennemis</reg>
             </seg>
           </l>
           <l>
@@ -1208,7 +1200,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s165">
               <orig><lb/>Et prier, que trestouts y vueillez bien viſer,</orig>
-              <reg resp="#relecture-claude">Et prier, que trestous y veuillez bien viser,</reg>
+              <reg>Et prier, que trestous y veuillez bien viser,</reg>
             </seg>
           </l>
           <l>
@@ -1254,7 +1246,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s172">
               <orig><lb/>Point ne dicts que les bons Prelatz &amp; gens d'Egliſe,</orig>
-              <reg resp="#relecture-claude">Point ne dis que les bons Prélats et gens d'Église,</reg>
+              <reg>Point ne dis que les bons Prélats et gens d'Église,</reg>
             </seg>
           </l>
           <l>
@@ -1266,25 +1258,25 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s174">
               <orig><lb/>L'on doibue reietter: mais ie dis que permettre</orig>
-              <reg resp="#relecture-claude">L'on doive rejeter: mais je dis que permettre</reg>
+              <reg>L'on doive rejeter: mais je dis que permettre</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s175">
               <orig><lb/>Ne deburiez qu'entre vous feiſſent ainſy le maiſtre,</orig>
-              <reg resp="#relecture-claude">Ne devriez qu'entre vous fissent ainsi le maître,</reg>
+              <reg>Ne devriez qu'entre vous fissent ainsi le maître,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s176">
               <orig><lb/>Et touts ceulx qui marans cherchent de reuenger</orig>
-              <reg resp="#relecture-claude">Et tous ceux qui marans cherchent de revenger</reg>
+              <reg>Et tous ceux qui marans cherchent de revenger</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s177">
               <orig><lb/>Ie dicts que les deuriez ſans reſpect corriger.</orig>
-              <reg resp="#relecture-claude">Je dis que les devriez sans respect corriger.</reg>
+              <reg>Je dis que les devriez sans respect corriger.</reg>
             </seg>
           </l>
           <l>
@@ -1296,7 +1288,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s179">
               <orig><lb/>Qui ſi bien vous penſoit touts attraper au piege,</orig>
-              <reg resp="#relecture-claude">Qui si bien vous pensait tous attraper au piège</reg>
+              <reg>Qui si bien vous pensait tous attraper au piège</reg>
             </seg>
           </l>
           <l>
@@ -1314,7 +1306,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s182">
               <orig><lb/>Dieu vous a ordonnez pour manier les armes,</orig>
-              <reg resp="#relecture-claude">Dieu vous a ordonnés pour manier les armes,</reg>
+              <reg>Dieu vous a ordonnés pour manier les armes,</reg>
             </seg>
           </l>
           <l>
@@ -1332,13 +1324,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s185">
               <orig><lb/>Contre tout faulx Tyran qu'icelluy contrarie,</orig>
-              <reg resp="#relecture-claude">Contre tout faux Tyran qu'icelui contrarie,</reg>
+              <reg>Contre tout faux Tyran qu'icelui contrarie,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s186">
               <orig><lb/>Bien commencé auez, &amp; mieulx acheuerez</orig>
-              <reg resp="#relecture-claude">Bien commencé avez, et mieux achèverez</reg>
+              <reg>Bien commencé avez, et mieux achèverez</reg>
             </seg>
           </l>
           <l>
@@ -1356,7 +1348,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s189">
               <orig><lb/>N'attire aulcun de vous en ſes lacqs malheureulx</orig>
-              <reg resp="#relecture-claude">N'attire aucun de vous en ses lacs malheureux</reg>
+              <reg>N'attire aucun de vous en ses lacs malheureux</reg>
             </seg>
           </l>
           <l>
@@ -1368,7 +1360,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s191">
               <orig><lb/>Que touts les dons du Roy, voire plus que la vie.</orig>
-              <reg resp="#relecture-claude">Que tous les dons du Roi, voire plus que la vie,</reg>
+              <reg>Que tous les dons du Roi, voire plus que la vie,</reg>
             </seg>
           </l>
           <l>
@@ -1386,7 +1378,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s194">
               <orig><lb/>Reformez touts Estats en bien, abhorrez vice</orig>
-              <reg resp="#relecture-claude">Réformez tous États en bien, abhorrez vice</reg>
+              <reg>Réformez tous États en bien, abhorrez vice</reg>
             </seg>
           </l>
           <l>
@@ -1423,13 +1415,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s199">
               <orig><lb/>Ains bien ſoingneuſement il vous fault rendre payne</orig>
-              <reg resp="#relecture-claude">Ains bien soigneusement il vous faut rendre peine</reg>
+              <reg>Ains bien soigneusement il vous faut rendre peine</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s200">
               <orig><lb/>Qu'entre vous il n'y a ayſt diſſention ny hayne,</orig>
-              <reg resp="#relecture-claude">Qu'entre vous il n'y ait dissention ni haine,</reg>
+              <reg>Qu'entre vous il n'y ait dissention ni haine,</reg>
             </seg>
           </l>
           <l>
@@ -1459,7 +1451,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s205">
               <orig><lb/>Faictes de voſtre part auſſy tout le debuoir,</orig>
-              <reg resp="#relecture-claude">Faites de votre part aussi tout le devoir,</reg>
+              <reg>Faites de votre part aussi tout le devoir,</reg>
             </seg>
           </l>
           <l>
@@ -1477,7 +1469,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s208">
               <orig><lb/>Si ſera le pays &amp; vous touts ſoulagez;</orig>
-              <reg resp="#relecture-claude">Si sera le pays et vous tous soulagez;</reg>
+              <reg>Si sera le pays et vous tous soulagez;</reg>
             </seg>
           </l>
           <l>
@@ -1489,7 +1481,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s210">
               <orig><lb/>Et pis que l'Eſpaignol ilz vous trauailleront,</orig>
-              <reg resp="#relecture-claude">Et pis que l'Espagnol ils vous travailleront,</reg>
+              <reg>Et pis que l'Espagnol ils vous travailleront,</reg>
             </seg>
           </l>
           <l>
@@ -1501,7 +1493,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s212">
               <orig><lb/>Se faiſant n'ayez peur qu'aulcun vous face tort.</orig>
-              <reg resp="#relecture-claude">Se faisant n'ayez peur qu'aucun vous face tort.</reg>
+              <reg>Se faisant n'ayez peur qu'aucun vous face tort.</reg>
             </seg>
           </l>
           <l>
@@ -1513,7 +1505,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s214">
               <orig><lb/>De ceulx qui ont le cœur fouré à l'Eſpaignolle,</orig>
-              <reg resp="#relecture-claude">De ceux qui ont le cœur fouré à l'Espagnole,</reg>
+              <reg>De ceux qui ont le cœur fourré à l'Espagnole,</reg>
             </seg>
           </l>
           <l>
@@ -1537,19 +1529,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s218">
               <orig><lb/>Qui payent les ſoldats ſans faillir touts les moys,</orig>
-              <reg resp="#relecture-claude">Qui paient les soldats sans faillir tous les mois,</reg>
+              <reg>Qui paient les soldats sans faillir tous les mois,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s219">
               <orig><lb/>Ce faiſant trouuerez des vaillants Capitaynes,</orig>
-              <reg resp="#relecture-claude">Ce faisant trouverez des vaillants Capitaines,</reg>
+              <reg>Ce faisant trouverez des vaillants Capitaines,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s220">
               <orig><lb/>Qui pour l'heur du pays n'eſpargenront leur paynes,</orig>
-              <reg resp="#relecture-claude">Qui pour l'heur du pays n'épargneront leur peines,</reg>
+              <reg>Qui pour l'heur du pays n'épargneront leur peines,</reg>
             </seg>
           </l>
           <l>
@@ -1577,7 +1569,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s224">
               <orig><lb/>Par tyrans Eſpaignolz à Narden &amp; Anvers:</orig>
-              <reg resp="#relecture-norm">Par tyrans Espagnols à Naarden et Anvers:</reg>
+              <reg>Par tyrans Espagnols à Naarden et Anvers:</reg>
             </seg>
           </l>
           <l>
@@ -1589,7 +1581,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s226">
               <orig><lb/>Aux enfans de Ianus fault qu'abaißiez l'audace,</orig>
-              <reg resp="#relecture-norm">Aux enfants de Janus faut qu'abaissiez l'audace,</reg>
+              <reg>Aux enfants de Janus faut qu'abaissiez l'audace,</reg>
             </seg>
           </l>
           <l>
@@ -1601,7 +1593,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s228">
               <orig><lb/>Sans reſpect, aultrement c'eſt ieu &amp; non pas guerre:</orig>
-              <reg resp="#relecture-claude">Sans respect, autrement c'est jeu et non pas guerre:</reg>
+              <reg>Sans respect, autrement c'est jeu et non pas guerre:</reg>
             </seg>
           </l>
           <l>
@@ -1613,19 +1605,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s230">
               <orig><lb/>Tellement entre vous, que les bons maistririont.</orig>
-              <reg resp="#relecture-claude">Tellement entre vous, que les bons maîtriront.</reg>
+              <reg>Tellement entre vous, que les bons maîtriront.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s231">
               <orig><lb/>Ie ſuis viel &amp; caducque, &amp; quaſi tout erne</orig>
-              <reg resp="#relecture-claude">Je suis vieil et caduque, et quasi tout erné</reg>
+              <reg>Je suis vieil et caduque, et quasi tout erné</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s232">
               <orig><lb/>Mais encoire vouldroy ie auoir perdu le né,</orig>
-              <reg resp="#relecture-claude">Mais encore voudrais-je avoir perdu le né,</reg>
+              <reg>Mais encore voudrais-je avoir perdu le né,</reg>
             </seg>
           </l>
           <l>
@@ -1637,19 +1629,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s234">
               <orig><lb/>Tant i'ay peur que trahy ſoyez de voz Papiſtes.</orig>
-              <reg resp="#relecture-claude">Tant j'ai peur que trahi soyez de vos Papistes.</reg>
+              <reg>Tant j'ai peur que trahi soyez de vos Papistes.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s235">
               <orig><lb/>Ayez doncq l'oeil au guet iour &amp; nuict comme Argus,</orig>
-              <reg resp="#relecture-claude">Ayez donc l'œil au guet jour et nuit comme Argus,</reg>
+              <reg>Ayez donc l'œil au guet jour et nuit comme Argus,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s236">
               <orig><lb/>Et monſtrez que d'eſprit estes fins &amp; agus:</orig>
-              <reg resp="#relecture-claude">Et montrez que d'esprit êtes fins et aigus:</reg>
+              <reg>Et montrez que d'esprit êtes fins et aigus:</reg>
             </seg>
           </l>
           <l>
@@ -1661,7 +1653,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s238">
               <orig><lb/>Ceulx qui pour la patrie affranchir ne s'employent,</orig>
-              <reg cert="low">Ceux qui pour la patrie affranchir ne s'employent,</reg>
+              <reg>Ceux qui pour la patrie affranchir ne s'emploient,</reg>
             </seg>
           </l>
           <l>
@@ -1673,7 +1665,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s240">
               <orig><lb/>Tous vous vrays ennemys chaſſez les de bon heure,</orig>
-              <reg resp="#relecture-claude">Tous vos vrais ennemis chassez les de bon heure,</reg>
+              <reg>Tous vos vrais ennemis chassez les de bon heure,</reg>
             </seg>
           </l>
           <l>
@@ -1709,7 +1701,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s246">
               <orig><lb/>Qu'eſtre vous cognoiſtrez voz ennemis mortels,</orig>
-              <reg resp="#relecture-claude">Qu'être vous connaîtrez vos ennemis mortels,</reg>
+              <reg>Qu'être vous connaîtrez vos ennemis mortels,</reg>
             </seg>
           </l>
           <l>
@@ -1721,7 +1713,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s248">
               <orig><lb/>Que trop de leur Leuain meſlez en voſtre paſte.</orig>
-              <reg resp="#relecture-claude">Que trop de leur Levain mêlez en votre pâte.</reg>
+              <reg>Que trop de leur Levain mêlez en votre pâte.</reg>
             </seg>
           </l>
           <l>
@@ -1733,13 +1725,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s250">
               <orig><lb/>Et qui ſoubz faulx ſemblant ledict conſeil infecte,</orig>
-              <reg resp="#relecture-claude">Et qui sous faux semblant ledit conseil infecte,</reg>
+              <reg>Et qui sous faux semblant ledit conseil infecte,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s251">
               <orig><lb/>Ie vous dicts (qui qu'il ſoit) vous le deuez demectre</orig>
-              <reg resp="#relecture-claude">Je vous dis (qui qu'il soit) vous le devez démettre</reg>
+              <reg>Je vous dis (qui qu'il soit) vous le devez démettre</reg>
             </seg>
           </l>
         </lg>
@@ -1753,7 +1745,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s254">
               <orig><lb/>Et vn vray Patriot fidele en ſon lieu mectre,</orig>
-              <reg resp="#relecture-claude">Et un vrai Patriot fidèle en son lieu mettre,</reg>
+              <reg>Et un vrai Patriot fidèle en son lieu mettre,</reg>
             </seg>
           </l>
           <l>
@@ -1777,7 +1769,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s258">
               <orig><lb/>Car cela vous &amp; eulx plus que ne penſez bleſſe,</orig>
-              <reg resp="#relecture-claude">Car cela vous et eux plus que ne pensez blesse,</reg>
+              <reg>Car cela vous et eux plus que ne pensez blesse,</reg>
             </seg>
           </l>
           <l>
@@ -1795,7 +1787,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s261">
               <orig><lb/>Aydez voz Coronelz loyaulx &amp; Capitaynes,</orig>
-              <reg resp="#relecture-claude">Aidez vos Coronels loyaux et Capitaines,</reg>
+              <reg>Aidez vos Coronels loyaux et Capitaines,</reg>
             </seg>
           </l>
           <l>
@@ -1813,7 +1805,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s264">
               <orig><lb/>Mais quoy que vous faſſiez ne quites pas les armes:</orig>
-              <reg resp="#relecture-claude">Mais quoi que vous fassiez ne quittez pas les armes:</reg>
+              <reg>Mais quoi que vous fassiez ne quittez pas les armes:</reg>
             </seg>
           </l>
           <l>
@@ -1825,13 +1817,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s266">
               <orig><lb/>Celluy qui le vouldroit, &amp; fuſſe voſtre pere:</orig>
-              <reg resp="#relecture-claude">Celui qui le voudrait, et fusse votre père:</reg>
+              <reg>Celui qui le voudrait, et fusse votre père:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s267">
               <orig><lb/>Tenez les en la main pour le droict maintenir,</orig>
-              <reg resp="#relecture-claude">Tenez les en la main pour le droit maintenir,</reg>
+              <reg>Tenez les en la main pour le droit maintenir,</reg>
             </seg>
           </l>
           <l>
@@ -1843,7 +1835,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s269">
               <orig><lb/>Aultre moyen n'auez pour auoir quietude,</orig>
-              <reg resp="#relecture-claude">Autre moyen n'avez pour avoir quiétude,</reg>
+              <reg>Autre moyen n'avez pour avoir quiétude,</reg>
             </seg>
           </l>
           <l>
@@ -1858,26 +1850,26 @@
         <head>
           <seg xml:id="bsb10482431_p1-16_s271">
             <orig><lb/>Aux Coronels &amp; Capitaynes<lb/>Bourgeois.</orig>
-            <reg resp="#relecture-claude">Aux Coronels et Capitaines Bourgeois.</reg>
+            <reg>Aux Coronels et Capitaines Bourgeois.</reg>
           </seg>
         </head>
         <lg>
           <l>
             <seg xml:id="bsb10482431_p1-16_s272">
               <orig><lb/><hi rend="drop-capital">M</hi> Eßieurs les Coronels, &amp; vaillants Capitaynes</orig>
-              <reg resp="#relecture-norm">MEssieurs les Coronels, et vaillants Capitaines</reg>
+              <reg>MEssieurs les Coronels, et vaillants Capitaines</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s273">
               <orig><lb/>Sargeants &amp; Corporals, et gentil port' Enſeignes,</orig>
-              <reg resp="#relecture-claude">Sergents et Corporals, et gentil port Enseignes,</reg>
+              <reg>Sergents et Corporals, et gentil port Enseignes,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s274">
               <orig><lb/>Et touts bons Patriots, monſtrez que poinct en vain,</orig>
-              <reg resp="#relecture-claude">Et tous bons Patriots, montrez que point en vain,</reg>
+              <reg>Et tous bons Patriots, montrez que point en vain,</reg>
             </seg>
           </l>
           <l>
@@ -1889,7 +1881,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s276">
               <orig><lb/>Les portes &amp; les clefs gardez bien de voz villes,</orig>
-              <reg resp="#relecture-claude">Les portes et les clés gardez bien de vos villes,</reg>
+              <reg>Les portes et les clés gardez bien de vos villes,</reg>
             </seg>
           </l>
           <l>
@@ -1911,13 +1903,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s279">
               <orig><lb/>Car en vous amuſant ils eſguyſent leur traicts:</orig>
-              <reg resp="#relecture-claude">Car en vous amusant ils aiguisent leur traits:</reg>
+              <reg>Car en vous amusant ils aiguisent leur traits:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s280">
               <orig><lb/>La paix que l'Eſpaignol vous preſente eſt la mort,</orig>
-              <reg resp="#relecture-claude">La paix que l'Espagnol vous présente est la mort,</reg>
+              <reg>La paix que l'Espagnol vous présente est la mort,</reg>
             </seg>
           </l>
           <l>
@@ -1935,25 +1927,25 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s283">
               <orig><lb/>Tenez les en honneurs, caßant les infideles:</orig>
-              <reg resp="#relecture-claude">Tenez-les en honneurs, chassant les infidèles:</reg>
+              <reg>Tenez-les en honneurs, chassant les infidèles:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s284">
               <orig><lb/>Et prenez bon regard ſur ces faulx penſionaires,</orig>
-              <reg resp="#relecture-claude">Et prenez bon regard sur ces faux pensionaires,</reg>
+              <reg>Et prenez bon regard sur ces faux pensionnaires,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s285">
               <orig><lb/>Qui rongent le commun, car telz ſont mercenaires,</orig>
-              <reg resp="#relecture-claude">Qui rongent le commun, car tels sont mercenaires,</reg>
+              <reg>Qui rongent le commun, car tels sont mercenaires,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s286">
               <orig><lb/>Eſtimans plus leur gaing que l'heur de la patrie,</orig>
-              <reg resp="#relecture-claude">Estimant plus leur gain que l'heur de la patrie,</reg>
+              <reg>Estimant plus leur gain que l'heur de la patrie,</reg>
             </seg>
           </l>
           <l>
@@ -1971,7 +1963,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s289">
               <orig><lb/>L'eſpreuue en auez veu en Anuers dont maint pleure,</orig>
-              <reg resp="#relecture-claude">L'épreuve en avez vu en Anvers dont maint pleure,</reg>
+              <reg>L'épreuve en avez vu en Anvers dont maint pleure,</reg>
             </seg>
           </l>
           <l>
@@ -1983,25 +1975,25 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s291">
               <orig><lb/>Aultrement deuiendrez eſclaues malcontents,</orig>
-              <reg resp="#relecture-claude">Autrement deviendrez esclaves malcontents,</reg>
+              <reg>Autrement deviendrez esclaves malcontents,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s292">
               <orig><lb/>Soyez tous d'un accord, &amp; parlez ſans faintiſe,</orig>
-              <reg resp="#relecture-claude">Soyez tous d'un accord, et parlez sans feintise,</reg>
+              <reg>Soyez tous d'un accord, et parlez sans feintise,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s293">
               <orig><lb/>Sans qu'aulcun d'entre vous Ambition formaliſe,</orig>
-              <reg resp="#relecture-claude">Sans qu'aucun d'entre vous Ambition formalise,</reg>
+              <reg>Sans qu'aucun d'entre vous Ambition formalise,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s294">
               <orig><lb/>Monſtrez que n'estes point des enfans de Ianus</orig>
-              <reg resp="#relecture-claude">Montrez que n'êtes point des enfants de Janus</reg>
+              <reg>Montrez que n'êtes point des enfants de Janus</reg>
             </seg>
           </l>
           <l>
@@ -2019,19 +2011,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s297">
               <orig><lb/>Veu que l'ennemy quiert voſtre perdition.</orig>
-              <reg cert="high">Veu que l'ennemi quiert votre perdition.</reg>
+              <reg>Vu que l'ennemi quiert votre perdition.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s298">
               <orig><lb/>Pour vray ſi ne tirez trestous à vne corde</orig>
-              <reg resp="#relecture-claude">Pour vrai si ne tirez trestous à une corde</reg>
+              <reg>Pour vrai si ne tirez trestous à une corde</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s299">
               <orig><lb/>Chaſtiez vous ſerez des premiers par diſcorde.</orig>
-              <reg resp="#relecture-claude">Châtiés vous serez des premiers par discorde.</reg>
+              <reg>Châtiés vous serez des premiers par discorde.</reg>
             </seg>
           </l>
           <l>
@@ -2088,7 +2080,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s307">
               <orig><lb/>Belliſaire oncq ne fiſt par ſa vaillante main,</orig>
-              <reg resp="#relecture-claude">Bélisaire oncq ne fit par sa vaillante main,</reg>
+              <reg>Bélisaire oncq ne fit par sa vaillante main,</reg>
             </seg>
           </l>
           <l>
@@ -2112,7 +2104,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s311">
               <orig><lb/>C'eſt toy qui as eſté &amp; es la ſauuegarde</orig>
-              <reg resp="#relecture-claude">C'est toi qui as été et es la sauvegarde</reg>
+              <reg>C'est toi qui as été et es la sauvegarde</reg>
             </seg>
           </l>
           <l>
@@ -2124,7 +2116,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s313">
               <orig><lb/>Et te doint aultant d'heur, que Satan a d'enuie</orig>
-              <reg resp="#relecture-claude">Et te doint autant d'heur, que Satan a d'envie</reg>
+              <reg>Et te doint autant d'heur, que Satan a d'envie</reg>
             </seg>
           </l>
           <l>
@@ -2152,19 +2144,19 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s317">
               <orig><lb/>Dieu vous a ordonnez du peuple chef &amp; maiſtres,</orig>
-              <reg resp="#relecture-claude">Dieu vous a ordonnés du peuple chef et maîtres,</reg>
+              <reg>Dieu vous a ordonnés du peuple chef et maîtres,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s318">
               <orig><lb/>Affin que ſans faueur, exerciez voſtre office,</orig>
-              <reg resp="#relecture-claude">Afin que sans faveur, exerciez votre office,</reg>
+              <reg>Afin que sans faveur, exerciez votre office,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s319">
               <orig><lb/>Et que ſincerement à tous faßiez iuſtice:</orig>
-              <reg resp="#relecture-claude">Et que sincèrement à tous fassiez justice:</reg>
+              <reg>Et que sincèrement à tous fassiez justice:</reg>
             </seg>
           </l>
           <l>
@@ -2200,13 +2192,13 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s325">
               <orig><lb/>Qu'à ſes membres n'aduienne, ou corps mal' auenture;</orig>
-              <reg resp="#relecture-claude">Qu'à ses membres n'avienne, ou corps mal' aventure;</reg>
+              <reg>Qu'à ses membres n'avienne, ou corps mal' aventure;</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10482431_p1-16_s326">
               <orig><lb/>Et le mal qui le corps par trop griefue &amp; oppreſſe</orig>
-              <reg resp="#relecture-claude">Et le mal qui le corps par trop grève et oppresse</reg>
+              <reg>Et le mal qui le corps par trop grève et oppresse</reg>
             </seg>
           </l>
           <l>
@@ -2276,7 +2268,7 @@
           <l>
             <seg xml:id="bsb10482431_p1-16_s337">
               <orig><lb/>L'vn à l'aultre au beſoin ſerue d'ayde &amp; confort;</orig>
-              <reg resp="#relecture-claude">L'un à l'autre au besoin serve d'aide et confort;</reg>
+              <reg>L'un à l'autre au besoin serve d'aide et confort;</reg>
             </seg>
           </l>
           <l>

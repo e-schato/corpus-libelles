@@ -21,14 +21,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="68">68 images</measure>
@@ -100,12 +92,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -196,7 +188,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
           <label>LADAS2TEI</label>
@@ -256,7 +248,7 @@
             </seg>
             <seg xml:id="lesdestineesdela00bine_s4">
               <orig><lb/>Enſemble, le fragment du Poëme DE LA LOY, de</orig>
-              <reg resp="#relecture-claude">Ensemble, le fragment du Poème DE LA LOI, de</reg>
+              <reg>Ensemble, le fragment du Poème DE LA LOI, de</reg>
             </seg>
             <seg xml:id="lesdestineesdela00bine_s5">
               <orig><lb/>PIERRE DE RONSARD, deſtiné pour</orig>
@@ -272,7 +264,7 @@
             </seg>
             <seg xml:id="lesdestineesdela00bine_s8">
               <orig><lb/>Chez IAMET METTAYER, &amp; PIERRE L'HVILLIER</orig>
-              <reg resp="#relecture-claude">Chez JAMET METTAYER, et PIERRE L'HUILLIER</reg>
+              <reg>Chez JAMET METTAYER, et PIERRE L'HUILLIER</reg>
             </seg>
             <seg xml:id="lesdestineesdela00bine_s9">
               <orig><lb/>Imprimeurs &amp; Libraires ordinaires du Roy.</orig>
@@ -311,12 +303,12 @@
             <reg>ARGUMENT.</reg>
           </seg>
         </head>
-        <p><seg xml:id="lesdestineesdela00bine_s15"><orig><lb/><hi rend="drop-capital">L</hi>'AVTHEVR en cet ouurage Poëtique, bien à propos a pris ſon<lb/>fondement de l'Aſtrologie, &amp; s'eſt ſeruy de cette grande conion¬<lb/>ction des Planetes de Iupiter &amp; de Saturne,</orig><reg resp="#relecture-claude">L'AUTEUR en cet ouvrage Poétique, bien à propos a pris son fondement de l'Astrologie, et s'est servi de cette grande conjonction des Planètes de Jupiter et de Saturne,</reg></seg> <seg xml:id="lesdestineesdela00bine_s16"><orig>qui ſe fit l'an 1583. le 12. de<lb/>May au 22. degré des Poiſſons Maiſon de Iupiter, eſtant Mars Sei¬<lb/>gneur dominant de ceſte annee en ſa triplicité, &amp; en l'horoſcope de<lb/>la figure d'Eſté 23. degré du Lyon.</orig><reg resp="#relecture-claude">qui se fit l'an 1583. le 12. de Mai au 22. degré des Poissons Maison de Jupiter, étant Mars Seigneur dominant de cette année en sa triplicité, et en l'horoscope de la figure d'Été 23. degré du Lion.</reg></seg> <seg xml:id="lesdestineesdela00bine_s17"><orig>Et cette conionction qui n'aduient<lb/>que de 796. ans en 796.ans, ſans doute auec les apparitions des Come¬<lb/>tes, &amp; les grandes &amp; frequentes Eclipſes du Soleil &amp; de la Lune qui<lb/>l'ont deuancé &amp; ſuiuy,</orig><reg resp="#relecture-claude">Et cette conjonction qui n'advient que de 796. ans en 796. ans, sans doute avec les apparitions des Comètes, et les grandes et fréquentes Éclipses du Soleil et de la Lune qui l'ont devancé et suivi,</reg></seg> <seg xml:id="lesdestineesdela00bine_s18"><orig>ont cauſé les eſtranges mouuements dont la<lb/>France s'eſt veue preſque au periode de ſa ruine, n'euſt eſté la grace de<lb/>la prouidence diuine qui a choiſi &amp; reſerué noſtre tres-heroique Roy<lb/>pour expier les crimes qui auoient irrité le Ciel,</orig><reg>ont causé les étranges mouvements dont la France s'est vue presque au période de sa ruine, n'eût été la grâce de la providence divine qui a choisi et réservé notre très héroïque Roi pour expier les crimes qui avaient irrité le Ciel,</reg></seg> <seg xml:id="lesdestineesdela00bine_s19"><orig>&amp; pour remettre la<lb/>Ftance au luſtre de ſa premiere ſplendeur.</orig><reg resp="#relecture-claude">et pour remettre la France au lustre de sa première splendeur.</reg></seg></p>
+        <p><seg xml:id="lesdestineesdela00bine_s15"><orig><lb/><hi rend="drop-capital">L</hi>'AVTHEVR en cet ouurage Poëtique, bien à propos a pris ſon<lb/>fondement de l'Aſtrologie, &amp; s'eſt ſeruy de cette grande conion¬<lb/>ction des Planetes de Iupiter &amp; de Saturne,</orig><reg>L'AUTEUR en cet ouvrage Poétique, bien à propos a pris son fondement de l'Astrologie, et s'est servi de cette grande conjonction des Planètes de Jupiter et de Saturne,</reg></seg> <seg xml:id="lesdestineesdela00bine_s16"><orig>qui ſe fit l'an 1583. le 12. de<lb/>May au 22. degré des Poiſſons Maiſon de Iupiter, eſtant Mars Sei¬<lb/>gneur dominant de ceſte annee en ſa triplicité, &amp; en l'horoſcope de<lb/>la figure d'Eſté 23. degré du Lyon.</orig><reg>qui se fit l'an 1583. le 12. de Mai au 22. degré des Poissons Maison de Jupiter, étant Mars Seigneur dominant de cette année en sa triplicité, et en l'horoscope de la figure d'Été 23. degré du Lion.</reg></seg> <seg xml:id="lesdestineesdela00bine_s17"><orig>Et cette conionction qui n'aduient<lb/>que de 796. ans en 796.ans, ſans doute auec les apparitions des Come¬<lb/>tes, &amp; les grandes &amp; frequentes Eclipſes du Soleil &amp; de la Lune qui<lb/>l'ont deuancé &amp; ſuiuy,</orig><reg>Et cette conjonction qui n'advient que de 796. ans en 796. ans, sans doute avec les apparitions des Comètes, et les grandes et fréquentes Éclipses du Soleil et de la Lune qui l'ont devancé et suivi,</reg></seg> <seg xml:id="lesdestineesdela00bine_s18"><orig>ont cauſé les eſtranges mouuements dont la<lb/>France s'eſt veue preſque au periode de ſa ruine, n'euſt eſté la grace de<lb/>la prouidence diuine qui a choiſi &amp; reſerué noſtre tres-heroique Roy<lb/>pour expier les crimes qui auoient irrité le Ciel,</orig><reg>ont causé les étranges mouvements dont la France s'est vue presque au période de sa ruine, n'eût été la grâce de la providence divine qui a choisi et réservé notre très héroïque Roi pour expier les crimes qui avaient irrité le Ciel,</reg></seg> <seg xml:id="lesdestineesdela00bine_s19"><orig>&amp; pour remettre la<lb/>Ftance au luſtre de ſa premiere ſplendeur.</orig><reg>et pour remettre la France au lustre de sa première splendeur.</reg></seg></p>
         <lg>
           <l>
             <seg xml:id="lesdestineesdela00bine_s20">
               <orig><lb/><hi rend="drop-capital">I</hi>E ſens de viue ardeur eſchaufer ma poitrine,</orig>
-              <reg resp="#relecture-claude">JE sens de vive ardeur échauffer ma poitrine,</reg>
+              <reg>JE sens de vive ardeur échauffer ma poitrine,</reg>
             </seg>
           </l>
           <l>
@@ -340,7 +332,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s24">
               <orig><lb/>M'esblouiſſans la veue, &amp; qui font aßez croire (mes yeux</orig>
-              <reg resp="#relecture-claude">M'éblouissant la vue, et qui font assez croire (mes yeux</reg>
+              <reg>M'éblouissant la vue, et qui font assez croire (mes yeux</reg>
             </seg>
           </l>
           <l>
@@ -357,7 +349,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s26">
               <orig><lb/>SIRE, fauoriſez, nourriſſez mon ardeur,</orig>
-              <reg resp="#relecture-claude">SIRE, favorisez, nourrissez mon ardeur,</reg>
+              <reg>SIRE, favorisez, nourrissez mon ardeur,</reg>
             </seg>
           </l>
           <l>
@@ -381,7 +373,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s30">
               <orig><lb/>Mais de cet œil plus doux duquel vous attirez</orig>
-              <reg resp="#relecture-claude">Mais de cet œil plus doux duquel vous attirez</reg>
+              <reg>Mais de cet œil plus doux duquel vous attirez</reg>
             </seg>
           </l>
           <l>
@@ -449,7 +441,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s41">
               <orig><lb/>D'vne nuë eſpeſſie en brille d'auantage,</orig>
-              <reg resp="#relecture-claude">D'une nue épaissie en brille davantage,</reg>
+              <reg>D'une nue épaissie en brille davantage,</reg>
             </seg>
           </l>
           <l>
@@ -461,7 +453,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s43">
               <orig><lb/>Nageans entre la mort, &amp; l'eſpoir ſur les flots,</orig>
-              <reg resp="#relecture-claude">Nageant entre la mort, et l'espoir sur les flots,</reg>
+              <reg>Nageant entre la mort, et l'espoir sur les flots,</reg>
             </seg>
           </l>
           <l>
@@ -473,13 +465,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s45">
               <orig><lb/>Ils ſont guidez au port à la tranquille enceinte,</orig>
-              <reg resp="#relecture-claude">Ils sont guidés au port à la tranquille enceinte,</reg>
+              <reg>Ils sont guidés au port à la tranquille enceinte,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s46">
               <orig><lb/>Thetys s'en eſiouit, &amp; le maſt couronné</orig>
-              <reg resp="#relecture-norm">Thétys s'en éjouit, et le mât couronné</reg>
+              <reg>Thétys s'en éjouit, et le mât couronné</reg>
             </seg>
           </l>
           <l>
@@ -493,31 +485,31 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s48">
               <orig><lb/>Et toy Poſterité qui des cendres de France</orig>
-              <reg resp="#relecture-claude">Et toi Postérité qui des cendres de France</reg>
+              <reg>Et toi Postérité qui des cendres de France</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s49">
               <orig><lb/>Comme d'vn vieil Phœnix dois reprendre naiſſance,</orig>
-              <reg resp="#relecture-claude">Comme d'un vieil Phénix dois reprendre naissance,</reg>
+              <reg>Comme d'un vieil Phénix dois reprendre naissance,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s50">
               <orig><lb/>Si ce papier mouillé des larmes que i'eſpans</orig>
-              <reg resp="#relecture-claude">Si ce papier mouillé des larmes que j'épands</reg>
+              <reg>Si ce papier mouillé des larmes que j'épands</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s51">
               <orig><lb/>Peut euiter l'ardeur des feux de noſtre tans,</orig>
-              <reg resp="#relecture-claude">Peut éviter l'ardeur des feux de notre temps,</reg>
+              <reg>Peut éviter l'ardeur des feux de notre temps,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s52">
               <orig><lb/>Toy ſeule ly ces vers, &amp; non celuy qui baigne</orig>
-              <reg resp="#relecture-claude">Toi seule lis ces vers, et non celui qui baigne</reg>
+              <reg>Toi seule lis ces vers, et non celui qui baigne</reg>
             </seg>
           </l>
           <l>
@@ -545,7 +537,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s56">
               <orig><lb/>Qui priué de ſes ſens &amp; de ſang, ne digere</orig>
-              <reg resp="#relecture-claude">Qui privé de ses sens et de sang, ne digère</reg>
+              <reg>Qui privé de ses sens et de sang, ne digère</reg>
             </seg>
           </l>
           <l>
@@ -565,7 +557,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s59">
               <orig><lb/>Et ſage par les maux qu'a fait ta nation,</orig>
-              <reg resp="#relecture-claude">Et sage par les maux qu'a fait ta nation,</reg>
+              <reg>Et sage par les maux qu'a fait ta nation,</reg>
             </seg>
           </l>
           <l>
@@ -577,7 +569,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s61">
               <orig><lb/>Des coleres du Ciel la trop iuste tempeſte:</orig>
-              <reg resp="#relecture-claude">Des colères du Ciel la trop juste tempête:</reg>
+              <reg>Des colères du Ciel la trop juste tempête:</reg>
             </seg>
           </l>
           <l>
@@ -597,25 +589,25 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s64">
               <orig><lb/>DANS le large deſtour de la plaine aërée</orig>
-              <reg resp="#relecture-claude">DANS le large détour de la plaine aérée</reg>
+              <reg>DANS le large détour de la plaine aérée</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s65">
               <orig><lb/>Qui ne ſe voit iamais du Soleil eſclairee,</orig>
-              <reg resp="#relecture-claude">Qui ne se voit jamais du Soleil éclairée,</reg>
+              <reg>Qui ne se voit jamais du Soleil éclairée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s66">
               <orig><lb/>Ou le Sommeil habite, &amp; cultiue en repos</orig>
-              <reg resp="#relecture-claude">Où le Sommeil habite, et cultive en repos</reg>
+              <reg>Où le Sommeil habite, et cultive en repos</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s67">
               <orig><lb/>L'oublieuſe moiſſon des Letheans pauots,</orig>
-              <reg resp="#relecture-claude">L'oublieuse moisson des Léthéens pavots,</reg>
+              <reg>L'oublieuse moisson des Léthéens pavots,</reg>
             </seg>
           </l>
           <l>
@@ -663,13 +655,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s75">
               <orig><lb/>Des catherres coulans, &amp; l'Hetique langueur,</orig>
-              <reg resp="#relecture-claude">Des catarrhes coulants, et l'Étique langueur,</reg>
+              <reg>Des catarrhes coulants, et l'Étique langueur,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s76">
               <orig><lb/>Auec la Pleureſie actiue, &amp; qui ſoudaine</orig>
-              <reg resp="#relecture-claude">Avec la Pleurésie active, et qui soudaine</reg>
+              <reg>Avec la Pleurésie active, et qui soudaine</reg>
             </seg>
           </l>
           <l>
@@ -683,7 +675,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s78">
               <orig><lb/>Au pied dort vn marais tout relant &amp; fangeux,</orig>
-              <reg resp="#relecture-claude">Au pied dort un marais tout relent et fangeux,</reg>
+              <reg>Au pied dort un marais tout relent et fangeux,</reg>
             </seg>
           </l>
           <l>
@@ -726,13 +718,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s84">
               <orig><lb/>Alenez d'vn Zephire, &amp; dont les bras reſonnent</orig>
-              <reg resp="#relecture-claude">Halenés d'un Zéphire, et dont les bras résonnent</reg>
+              <reg>Halenés d'un Zéphire, et dont les bras résonnent</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s85">
               <orig><lb/>Par les diſcors mignars que les oiſeaux fredonnent.</orig>
-              <reg resp="#relecture-claude">Par les discords mignards que les oiseaux fredonnent.</reg>
+              <reg>Par les discords mignards que les oiseaux fredonnent.</reg>
             </seg>
           </l>
         </lg>
@@ -758,13 +750,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s89">
               <orig><lb/>Et là vient de ſon gré la gelante cigue,</orig>
-              <reg resp="#relecture-claude">Et là vient de son gré la gelante ciguë,</reg>
+              <reg>Et là vient de son gré la gelante ciguë,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s90">
               <orig><lb/>Et le Cypres funeſte, &amp; ce qui croiſt au bord</orig>
-              <reg resp="#relecture-claude">Et le Cyprès funeste, et ce qui croît au bord</reg>
+              <reg>Et le Cyprès funeste, et ce qui croît au bord</reg>
             </seg>
           </l>
           <l>
@@ -790,7 +782,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s94">
               <orig><lb/>La nature du lieu, l'Enuie aux yeux ardans</orig>
-              <reg resp="#relecture-claude">La nature du lieu, l'Envie aux yeux ardents</reg>
+              <reg>La nature du lieu, l'Envie aux yeux ardents</reg>
             </seg>
           </l>
           <l>
@@ -814,7 +806,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s98">
               <orig><lb/>Ses os de nerfs ſechez de laſche peau couuers,</orig>
-              <reg resp="#relecture-claude">Ses os de nerfs séchés de lâche peau couverts,</reg>
+              <reg>Ses os de nerfs séchés de lâche peau couverts,</reg>
             </seg>
           </l>
           <l>
@@ -844,13 +836,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s103">
               <orig><lb/>Ore aux arbres afreux, &amp; ores par les bors</orig>
-              <reg resp="#relecture-claude">Or aux arbres affreux, et ores par les bords</reg>
+              <reg>Or aux arbres affreux, et ores par les bords</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s104">
               <orig><lb/>Des couſtaux mariniers, quand faſché de plus viure</orig>
-              <reg resp="#relecture-claude">Des coteaux mariniers, quand fâché de plus vivre</reg>
+              <reg>Des coteaux mariniers, quand fâché de plus vivre</reg>
             </seg>
           </l>
           <l>
@@ -904,13 +896,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s112">
               <orig><lb/>Quand ce ſeroit Genie, &amp; le Dieu Bachus meſme</orig>
-              <reg resp="#relecture-claude">Quand ce serait Génie, et le Dieu Bacchus même</reg>
+              <reg>Quand ce serait Génie, et le Dieu Bacchus même</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s113">
               <orig><lb/>Il changeroit ſon teint en vn viſage bleſme,</orig>
-              <reg resp="#relecture-claude">Il changerait son teint en un visage blême,</reg>
+              <reg>Il changerait son teint en un visage blême,</reg>
             </seg>
           </l>
           <l>
@@ -922,31 +914,31 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s115">
               <orig><lb/>Y deuiendroit tout morne, &amp; haue &amp; langoureux,</orig>
-              <reg resp="#relecture-claude">Y deviendrait tout morne, et hâve et langoureux,</reg>
+              <reg>Y deviendrait tout morne, et hâve et langoureux,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s116">
               <orig><lb/>Comme on voit aux fourneaux du Feure de Sicile,</orig>
-              <reg resp="#relecture-claude">Comme on voit aux fourneaux du Fèvre de Sicile,</reg>
+              <reg>Comme on voit aux fourneaux du Fèvre de Sicile,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s117">
               <orig><lb/>Où le metal rougy par les canaux distille</orig>
-              <reg resp="#relecture-claude">Où le métal rougi par les canaux distille</reg>
+              <reg>Où le métal rougi par les canaux distille</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s118">
               <orig><lb/>Des fontaines de feu, les Cyclopes ardans</orig>
-              <reg resp="#relecture-claude">Des fontaines de feu, les Cyclopes ardents</reg>
+              <reg>Des fontaines de feu, les Cyclopes ardents</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s119">
               <orig><lb/>D'vn bleu-paſle effroyer les yeux des regardans.</orig>
-              <reg resp="#relecture-claude">D'un bleu-pâle effrayer les yeux des regardants.</reg>
+              <reg>D'un bleu-pâle effrayer les yeux des regardants.</reg>
             </seg>
           </l>
         </lg>
@@ -992,7 +984,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s126">
               <orig><lb/>Iupiter d'autre-part le grand maiſtre des Dieux</orig>
-              <reg resp="#relecture-claude">Jupiter d'autre part le grand maître des Dieux</reg>
+              <reg>Jupiter d'autre part le grand maître des Dieux</reg>
             </seg>
           </l>
           <l>
@@ -1004,43 +996,43 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s128">
               <orig><lb/>Conduit par le Deſtin dans la voute ætheree,</orig>
-              <reg resp="#relecture-claude">Conduit par le Destin dans la voûte éthérée,</reg>
+              <reg>Conduit par le Destin dans la voûte éthérée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s129">
               <orig><lb/>Viſitoit ſa maiſon ou pour marque à l'entree</orig>
-              <reg resp="#relecture-claude">Visitait sa maison où pour marque à l'entrée</reg>
+              <reg>Visitait sa maison où pour marque à l'entrée</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s130">
               <orig><lb/>On voit les deux Daufins qui dés ſes premiers ans,</orig>
-              <reg resp="#relecture-claude">On voit les deux Dauphins qui dès ses premiers ans,</reg>
+              <reg>On voit les deux Dauphins qui dès ses premiers ans,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s131">
               <orig><lb/>Lors qu'il vint de luiter des ſablons Piſæans,</orig>
-              <reg resp="#relecture-claude">Lorsqu'il vint de lutter des sablons Piséans,</reg>
+              <reg>Lorsqu'il vint de lutter des sablons Piséans,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s132">
               <orig><lb/>Le guiderent vainqueur compagnon de Cyprine,</orig>
-              <reg resp="#relecture-claude">Le guidèrent vainqueur compagnon de Cyprine,</reg>
+              <reg>Le guidèrent vainqueur compagnon de Cyprine,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s133">
               <orig><lb/>Qui de ſes yeux rians accoiſoit la marine:</orig>
-              <reg resp="#relecture-claude">Qui de ses yeux riants accoisait la marine:</reg>
+              <reg>Qui de ses yeux riants accoisait la marine:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s134">
               <orig><lb/>Poiſſons que pour loyer des eaux il rappella,</orig>
-              <reg resp="#relecture-claude">Poissons que pour loyer des eaux il rappela,</reg>
+              <reg>Poissons que pour loyer des eaux il rappela,</reg>
             </seg>
           </l>
           <l>
@@ -1068,7 +1060,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s138">
               <orig><lb/>Lors Saturne appellé en ſurſault s'eſtonna,</orig>
-              <reg resp="#relecture-claude">Lors Saturne appelé en sursaut s'étonna,</reg>
+              <reg>Lors Saturne appelé en sursaut s'étonna,</reg>
             </seg>
           </l>
           <l>
@@ -1086,7 +1078,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s141">
               <orig><lb/>Et au monde vn eſſain de fieures continues,</orig>
-              <reg resp="#relecture-claude">Et au monde un essaim de fièvres continues,</reg>
+              <reg>Et au monde un essaim de fièvres continues,</reg>
             </seg>
           </l>
           <l>
@@ -1110,7 +1102,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s145">
               <orig><lb/>Ja ſes calleuſes mains viroient ſa faux meurtriere</orig>
-              <reg resp="#relecture-claude">Jà ses calleuses mains viraient sa faux meurtrière</reg>
+              <reg>Jà ses calleuses mains viraient sa faux meurtrière</reg>
             </seg>
           </l>
           <l>
@@ -1134,7 +1126,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s149">
               <orig><lb/>Lent &amp; tardif pourtant, dans la celeſte voute,</orig>
-              <reg resp="#relecture-claude">Lent et tardif pourtant, dans la céleste voûte,</reg>
+              <reg>Lent et tardif pourtant, dans la céleste voûte,</reg>
             </seg>
           </l>
           <l>
@@ -1146,7 +1138,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s151">
               <orig><lb/>Seigneuriant au ciel ne reſchauffoit ſa peur,</orig>
-              <reg resp="#relecture-claude">Seigneuriant au ciel ne réchauffait sa peur,</reg>
+              <reg>Seigneuriant au ciel ne réchauffait sa peur,</reg>
             </seg>
           </l>
           <l>
@@ -1204,7 +1196,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s160">
               <orig><lb/>De tes fils eſtouffez dans tes bourrelles mains,</orig>
-              <reg resp="#relecture-claude">De tes fils étouffés dans tes bourrelles mains,</reg>
+              <reg>De tes fils étouffés dans tes bourrelles mains,</reg>
             </seg>
           </l>
           <l>
@@ -1216,7 +1208,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s162">
               <orig><lb/>Leurs veines tu ſucçois chaudement decoulantes?</orig>
-              <reg resp="#relecture-claude">Leurs veines tu suçais chaudement découlantes?</reg>
+              <reg>Leurs veines tu suçais chaudement découlantes?</reg>
             </seg>
           </l>
           <l>
@@ -1239,7 +1231,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s165">
               <orig><lb/>N'es-tu point aſſez ſoul quand ta vigueur gloutonne</orig>
-              <reg resp="#relecture-claude">N'es-tu point assez soûl quand ta vigueur gloutonne</reg>
+              <reg>N'es-tu point assez soûl quand ta vigueur gloutonne</reg>
             </seg>
           </l>
           <l>
@@ -1269,13 +1261,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s170">
               <orig><lb/>S'il aduient que la vigne entre en ſeue &amp; ja pouſſe</orig>
-              <reg resp="#relecture-claude">S'il advient que la vigne entre en sève et jà pousse</reg>
+              <reg>S'il advient que la vigne entre en sève et jà pousse</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s171">
               <orig><lb/>Ses tendrons esbourrez, vn Boree glacé</orig>
-              <reg resp="#relecture-claude">Ses tendrons ébourrés, un Borée glacé</reg>
+              <reg>Ses tendrons ébourrés, un Borée glacé</reg>
             </seg>
           </l>
           <l>
@@ -1313,7 +1305,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s177">
               <orig><lb/>D vn repos ſoucieux, nous contemplons paiſibles</orig>
-              <reg resp="#relecture-claude">D'un repos soucieux, nous contemplons paisibles</reg>
+              <reg>D'un repos soucieux, nous contemplons paisibles</reg>
             </seg>
           </l>
           <l>
@@ -1327,19 +1319,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s179">
               <orig><lb/>„ Quoy eſt-il ordonné? L'on ne peut pas franchir</orig>
-              <reg resp="#relecture-claude">Quoi est-il ordonné? L'on ne peut pas franchir</reg>
+              <reg>Quoi est-il ordonné? L'on ne peut pas franchir</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s180">
               <orig><lb/>, Les loix des durs deſtins, mais on les peut fleſchir,</orig>
-              <reg resp="#relecture-claude">Les lois des durs destins, mais on les peut fléchir,</reg>
+              <reg>Les lois des durs destins, mais on les peut fléchir,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s181">
               <orig><lb/>„ Et encor que le ciel ſoit l'arreſt des deſaſtres,</orig>
-              <reg resp="#relecture-claude">Et encor que le ciel soit l'arrêt des désastres,</reg>
+              <reg>Et encor que le ciel soit l'arrêt des désastres,</reg>
             </seg>
           </l>
           <l>
@@ -1377,7 +1369,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s187">
               <orig><lb/>N'oſteront de mon cœur le triſte ſouuenir</orig>
-              <reg resp="#relecture-claude">N'ôteront de mon cœur le triste souvenir</reg>
+              <reg>N'ôteront de mon cœur le triste souvenir</reg>
             </seg>
           </l>
           <l>
@@ -1424,13 +1416,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s194">
               <orig><lb/>Du printemps touſiours vert eſtoit lors perennelle,</orig>
-              <reg resp="#relecture-claude">Du printemps toujours vert était lors pérennelle,</reg>
+              <reg>Du printemps toujours vert était lors pérennelle,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s195">
               <orig><lb/>Et les vents tous Zephirs ne ceſſoient d'animer</orig>
-              <reg resp="#relecture-claude">Et les vents tous Zéphirs ne cessaient d'animer</reg>
+              <reg>Et les vents tous Zéphirs ne cessaient d'animer</reg>
             </seg>
           </l>
           <l>
@@ -1442,19 +1434,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s197">
               <orig><lb/>Les bleds grenoient ſans ſoin ſur la terre innocente</orig>
-              <reg resp="#relecture-claude">Les blés grenaient sans soin sur la terre innocente</reg>
+              <reg>Les blés grenaient sans soin sur la terre innocente</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s198">
               <orig><lb/>Non violee encor par la hoüe trenchante:</orig>
-              <reg resp="#relecture-claude">Non violée encor par la houe tranchante:</reg>
+              <reg>Non violée encor par la houe tranchante:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s199">
               <orig><lb/>Les fruicts pendoient tous meurs aux rains des arbriſſeaux,</orig>
-              <reg resp="#relecture-claude">Les fruits pendaient tous mûrs aux rains des arbrisseaux,</reg>
+              <reg>Les fruits pendaient tous mûrs aux rains des arbrisseaux,</reg>
             </seg>
           </l>
           <l>
@@ -1554,37 +1546,37 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s215">
               <orig><lb/>Lors la ſimplicité qui les meurs blanchiſſoit,</orig>
-              <reg resp="#relecture-claude">Lors la simplicité qui les mœurs blanchissait,</reg>
+              <reg>Lors la simplicité qui les mœurs blanchissait,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s216">
               <orig><lb/>Et la religion qui les Dieux anonçoit</orig>
-              <reg resp="#relecture-claude">Et la religion qui les Dieux annonçait</reg>
+              <reg>Et la religion qui les Dieux annonçait</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s217">
               <orig><lb/>Cederent à la fraude, &amp; au meſpris impie</orig>
-              <reg resp="#relecture-claude">Cédèrent à la fraude, et au mépris impie</reg>
+              <reg>Cédèrent à la fraude, et au mépris impie</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s218">
               <orig><lb/>De noz noms immortels, la nature aſſopie</orig>
-              <reg resp="#relecture-claude">De nos noms immortels, la nature assoupie</reg>
+              <reg>De nos noms immortels, la nature assoupie</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s219">
               <orig><lb/>Ne s'eſueilloit qu'au mal, quand les ingrats Geans</orig>
-              <reg resp="#relecture-claude">Ne s'éveillait qu'au mal, quand les ingrats Géants</reg>
+              <reg>Ne s'éveillait qu'au mal, quand les ingrats Géants</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s220">
               <orig><lb/>Bouffis d'ambition, deſpiteux, meſcreans,</orig>
-              <reg resp="#relecture-claude">Bouffis d'ambition, dépiteux, mécréants,</reg>
+              <reg>Bouffis d'ambition, dépiteux, mécréants,</reg>
             </seg>
           </l>
         </lg>
@@ -1656,7 +1648,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s231">
               <orig><lb/>Monde que ie gardois à la ſimplicité</orig>
-              <reg resp="#relecture-claude">Monde que je gardais à la simplicité</reg>
+              <reg>Monde que je gardais à la simplicité</reg>
             </seg>
           </l>
           <l>
@@ -1742,7 +1734,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s245">
               <orig><lb/>Ou les purger au feu, s'il eſt plus propre aux flames</orig>
-              <reg resp="#relecture-claude">Ou les purger au feu, s'il est plus propre aux flammes</reg>
+              <reg>Ou les purger au feu, s'il est plus propre aux flammes</reg>
             </seg>
           </l>
           <l>
@@ -1849,7 +1841,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s261">
               <orig><lb/>Qui vainquit l'Orient, qui la plage Gregeoiſe</orig>
-              <reg resp="#relecture-claude">Qui vainquit l'Orient, qui la plage Grégeoise</reg>
+              <reg>Qui vainquit l'Orient, qui la plage Grégeoise</reg>
             </seg>
           </l>
           <l>
@@ -1861,7 +1853,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s263">
               <orig><lb/>A perdu ſa vigueur, ce ne ſont plus François,</orig>
-              <reg resp="#relecture-claude">A perdu sa vigueur, ce ne sont plus Français,</reg>
+              <reg>A perdu sa vigueur, ce ne sont plus Français,</reg>
             </seg>
           </l>
           <l>
@@ -1905,19 +1897,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s270">
               <orig><lb/>Chargeants d'appreſts couſteux leurs tables meſnageres,</orig>
-              <reg resp="#relecture-claude">Chargeant d'apprêts coûteux leurs tables ménagères,</reg>
+              <reg>Chargeant d'apprêts coûteux leurs tables ménagères,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s271">
               <orig><lb/>Quand les mets deſirez de leurs communs repas</orig>
-              <reg resp="#relecture-claude">Quand les mets désirés de leurs communs repas</reg>
+              <reg>Quand les mets désirés de leurs communs repas</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s272">
               <orig><lb/>Sont ceux que ſans peril trouuer on ne peut pas,</orig>
-              <reg resp="#relecture-claude">Sont ceux que sans péril trouver on ne peut pas,</reg>
+              <reg>Sont ceux que sans péril trouver on ne peut pas,</reg>
             </seg>
           </l>
           <l>
@@ -1951,19 +1943,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s277">
               <orig><lb/>Des accords Lydiens aux trop molles cadances</orig>
-              <reg resp="#relecture-claude">Des accords Lydiens aux trop molles cadences</reg>
+              <reg>Des accords Lydiens aux trop molles cadences</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s278">
               <orig><lb/>Ils ont briſe leurs chants, &amp; ont leurs maſles danſes</orig>
-              <reg resp="#relecture-claude">Ils ont brisé leurs chants, et ont leurs mâles danses</reg>
+              <reg>Ils ont brisé leurs chants, et ont leurs mâles danses</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s279">
               <orig><lb/>A leurs femmes quitté, Menades en fureur,</orig>
-              <reg resp="#relecture-claude">À leurs femmes quitté, Ménades en fureur,</reg>
+              <reg>À leurs femmes quitté, Ménades en fureur,</reg>
             </seg>
           </l>
           <l>
@@ -1989,13 +1981,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s283">
               <orig><lb/>Et par affetterie en meriter le prix,</orig>
-              <reg resp="#relecture-claude">Et par afféterie en mériter le prix,</reg>
+              <reg>Et par afféterie en mériter le prix,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s284">
               <orig><lb/>Ils l'ont des Grecs languars ſur toute choſe appris.</orig>
-              <reg resp="#relecture-claude">Ils l'ont des Grecs langards sur toute chose appris.</reg>
+              <reg>Ils l'ont des Grecs langards sur toute chose appris.</reg>
             </seg>
           </l>
         </lg>
@@ -2017,13 +2009,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s287">
               <orig><lb/>Entreprendre trop toſt, eſtre ſages trop tart,</orig>
-              <reg resp="#relecture-claude">Entreprendre trop tôt, être sages trop tard,</reg>
+              <reg>Entreprendre trop tôt, être sages trop tard,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s288">
               <orig><lb/>Et les Prophetes voix n'oyr de bonne part,</orig>
-              <reg resp="#relecture-claude">Et les Prophètes voix n'ouïr de bonne part,</reg>
+              <reg>Et les Prophètes voix n'ouïr de bonne part,</reg>
             </seg>
           </l>
           <l>
@@ -2055,13 +2047,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s293">
               <orig><lb/>Et en voyant flotter leurs perruques friſees,</orig>
-              <reg resp="#relecture-claude">Et en voyant flotter leurs perruques frisées,</reg>
+              <reg>Et en voyant flotter leurs perruques frisées,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s294">
               <orig><lb/>Vn Caton les prendroit pour quelques eſpouſees.</orig>
-              <reg resp="#relecture-claude">Un Caton les prendrait pour quelques épousées.</reg>
+              <reg>Un Caton les prendrait pour quelques épousées.</reg>
             </seg>
           </l>
         </lg>
@@ -2069,37 +2061,37 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s295">
               <orig><lb/>Ie laiſſe les parfuns, vapeur des voluptez,</orig>
-              <reg resp="#relecture-claude">Je laisse les parfums, vapeur des voluptés,</reg>
+              <reg>Je laisse les parfums, vapeur des voluptés,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s296">
               <orig><lb/>Rapportez du Leuant, &amp; les fards empruntez</orig>
-              <reg resp="#relecture-claude">Rapportés du Levant, et les fards empruntés</reg>
+              <reg>Rapportés du Levant, et les fards empruntés</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s297">
               <orig><lb/>Du peintre Iberien, deuz aux mortes images,</orig>
-              <reg resp="#relecture-claude">Du peintre Ibérien, dus aux mortes images,</reg>
+              <reg>Du peintre Ibérien, dus aux mortes images,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s298">
               <orig><lb/>Dont les filles de Flore emplaſtrent leurs viſages,</orig>
-              <reg resp="#relecture-claude">Dont les filles de Flore emplâtrent leurs visages,</reg>
+              <reg>Dont les filles de Flore emplâtrent leurs visages,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s299">
               <orig><lb/>Et dementent nature, incapables du teint</orig>
-              <reg resp="#relecture-claude">Et démentent nature, incapables du teint</reg>
+              <reg>Et démentent nature, incapables du teint</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s300">
               <orig><lb/>Dont la crainte ou pudeur les chaſtes fronts depeint.</orig>
-              <reg resp="#relecture-claude">Dont la crainte ou pudeur les chastes fronts dépeint.</reg>
+              <reg>Dont la crainte ou pudeur les chastes fronts dépeint.</reg>
             </seg>
           </l>
         </lg>
@@ -2119,7 +2111,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s303">
               <orig><lb/>Corinthe &amp; l'Ionie, en leurs marbres grauez,</orig>
-              <reg resp="#relecture-claude">Corinthe et l'Ionie, en leurs marbres gravés,</reg>
+              <reg>Corinthe et l'Ionie, en leurs marbres gravés,</reg>
             </seg>
           </l>
           <l>
@@ -2142,7 +2134,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s306">
               <orig><lb/>En paraſt des Banquiers le ſuperbe edifice,</orig>
-              <reg resp="#relecture-claude">En parât des Banquiers le superbe édifice,</reg>
+              <reg>En parât des Banquiers le superbe édifice,</reg>
             </seg>
           </l>
           <l>
@@ -2172,13 +2164,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s311">
               <orig><lb/>Ou d'vne galerie, ou l'or au plus cher pris</orig>
-              <reg resp="#relecture-claude">Ou d'une galerie, où l'or au plus cher prix</reg>
+              <reg>Ou d'une galerie, où l'or au plus cher prix</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s312">
               <orig><lb/>Eſt ſurmonté par l'art des modernes eſpris.</orig>
-              <reg resp="#relecture-claude">Est surmonté par l'art des modernes esprits.</reg>
+              <reg>Est surmonté par l'art des modernes esprits.</reg>
             </seg>
           </l>
         </lg>
@@ -2186,13 +2178,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s313">
               <orig><lb/>Diray-ie les miroirs de Iaſpe aux cheminees,</orig>
-              <reg resp="#relecture-claude">Dirai-je les miroirs de Jaspe aux cheminées,</reg>
+              <reg>Dirai-je les miroirs de Jaspe aux cheminées,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s314">
               <orig><lb/>Et les riches parois au luxe effeminees</orig>
-              <reg resp="#relecture-claude">Et les riches parois au luxe efféminées</reg>
+              <reg>Et les riches parois au luxe efféminées</reg>
             </seg>
           </l>
           <l>
@@ -2210,7 +2202,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s317">
               <orig><lb/>Qui prenent par les yeux de muettes harangues,</orig>
-              <reg resp="#relecture-claude">Qui prennent par les yeux de muettes harangues,</reg>
+              <reg>Qui prennent par les yeux de muettes harangues,</reg>
             </seg>
           </l>
           <l>
@@ -2236,13 +2228,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s321">
               <orig><lb/>Maint venin amaßé pour l'eſpandre en ſes villes,</orig>
-              <reg resp="#relecture-claude">Maint venin amassé pour l'épandre en ses villes,</reg>
+              <reg>Maint venin amassé pour l'épandre en ses villes,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s322">
               <orig><lb/>Comme vn eſſain hydeux de rampantes chenilles</orig>
-              <reg resp="#relecture-claude">Comme un essaim hideux de rampantes chenilles</reg>
+              <reg>Comme un essaim hideux de rampantes chenilles</reg>
             </seg>
           </l>
           <l>
@@ -2254,7 +2246,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s324">
               <orig><lb/>Sera des feux de Mars fourrier preſagieux</orig>
-              <reg resp="#relecture-claude">Sera des feux de Mars fourrier présagieux</reg>
+              <reg>Sera des feux de Mars fourrier présagieux</reg>
             </seg>
           </l>
           <l>
@@ -2266,31 +2258,31 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s326">
               <orig><lb/>Ne laiße vn ſeul foyer qui ne luy ſoit funeſte,</orig>
-              <reg resp="#relecture-claude">Ne laisse un seul foyer qui ne lui soit funeste,</reg>
+              <reg>Ne laisse un seul foyer qui ne lui soit funeste,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s327">
               <orig><lb/>Que meſmes les Demons, les Lares des maiſons</orig>
-              <reg resp="#relecture-claude">Que mêmes les Démons, les Lares des maisons</reg>
+              <reg>Que mêmes les Démons, les Lares des maisons</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s328">
               <orig><lb/>Craintifs fuyent l'horreur de ces bruſlans tiſons,</orig>
-              <reg resp="#relecture-claude">Craintifs fuient l'horreur de ces brûlants tisons,</reg>
+              <reg>Craintifs fuient l'horreur de ces brûlants tisons,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s329">
               <orig><lb/>Comme celuy fatal dont la cruelle Althee</orig>
-              <reg resp="#relecture-claude">Comme celui fatal dont la cruelle Althée</reg>
+              <reg>Comme celui fatal dont la cruelle Althée</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s330">
               <orig><lb/>Employa la fureur, pour ſa rage indontee</orig>
-              <reg resp="#relecture-claude">Employa la fureur, pour sa rage indomptée</reg>
+              <reg>Employa la fureur, pour sa rage indomptée</reg>
             </seg>
           </l>
           <l>
@@ -2360,7 +2352,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s341">
               <orig><lb/>Et qui fouillants au fonds de ſes tiedes entrailles</orig>
-              <reg resp="#relecture-claude">Et qui fouillant au fond de ses tièdes entrailles</reg>
+              <reg>Et qui fouillant au fond de ses tièdes entrailles</reg>
             </seg>
           </l>
           <l>
@@ -2428,7 +2420,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s352">
               <orig><lb/>S'eſtonnent en voyant ſeicher les arbriſſeaux,</orig>
-              <reg resp="#relecture-claude">S'étonnent en voyant sécher les arbrisseaux,</reg>
+              <reg>S'étonnent en voyant sécher les arbrisseaux,</reg>
             </seg>
           </l>
           <l>
@@ -2440,7 +2432,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s354">
               <orig><lb/>De ſerpens &amp; crapaux de venins toute verte,</orig>
-              <reg resp="#relecture-claude">De serpents et crapauds de venins toute verte,</reg>
+              <reg>De serpents et crapauds de venins toute verte,</reg>
             </seg>
           </l>
           <l>
@@ -2466,19 +2458,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s358">
               <orig><lb/>De la chaſſe euiter ce plus prompt venefice,</orig>
-              <reg resp="#relecture-claude">De la chasse éviter ce plus prompt vénéfice,</reg>
+              <reg>De la chasse éviter ce plus prompt vénéfice,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s359">
               <orig><lb/>Voit ſes chiens arreſtez, trouuants au long des bords</orig>
-              <reg resp="#relecture-claude">Voit ses chiens arrêtés, trouvant au long des bords</reg>
+              <reg>Voit ses chiens arrêtés, trouvant au long des bords</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s360">
               <orig><lb/>Des foreſts, les Sangliers, &amp; les Cerfs roides morts,</orig>
-              <reg resp="#relecture-claude">Des forêts, les Sangliers, et les Cerfs raides morts,</reg>
+              <reg>Des forêts, les Sangliers, et les Cerfs raides morts,</reg>
             </seg>
           </l>
         </lg>
@@ -2494,7 +2486,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s362">
               <orig><lb/>Auſſi toſt le veneur enionche la campagne</orig>
-              <reg resp="#relecture-claude">Aussitôt le veneur enjonche la campagne</reg>
+              <reg>Aussitôt le veneur enjonche la campagne</reg>
             </seg>
           </l>
           <l>
@@ -2582,7 +2574,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s376">
               <orig><lb/>De leur crainte eſtouffans leurs belles actions,</orig>
-              <reg resp="#relecture-claude">De leur crainte étouffant leurs belles actions,</reg>
+              <reg>De leur crainte étouffant leurs belles actions,</reg>
             </seg>
           </l>
           <l>
@@ -2594,13 +2586,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s378">
               <orig><lb/>Et negligeans les bons aux armes eſprouuees</orig>
-              <reg resp="#relecture-claude">Et négligeant les bons aux armes éprouvées</reg>
+              <reg>Et négligeant les bons aux armes éprouvées</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s379">
               <orig><lb/>Qu'vn meſme lys couronne, &amp; qui pourrroient donner</orig>
-              <reg resp="#relecture-claude">Qu'un même lis couronne, et qui pourraient donner</reg>
+              <reg>Qu'un même lis couronne, et qui pourraient donner</reg>
             </seg>
           </l>
           <l>
@@ -2697,7 +2689,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s394">
               <orig><lb/>En vain fera ſes vœux à Glauque &amp; Melicerte.</orig>
-              <reg resp="#relecture-claude">En vain fera ses vœux à Glauque et Mélicerte.</reg>
+              <reg>En vain fera ses vœux à Glauque et Mélicerte.</reg>
             </seg>
           </l>
         </lg>
@@ -2729,7 +2721,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s399">
               <orig><lb/>Ains par l'or ſeulement: Le ſeul pris eſt priſé,</orig>
-              <reg resp="#relecture-claude">Ains par l'or seulement: Le seul prix est prisé,</reg>
+              <reg>Ains par l'or seulement: Le seul prix est prisé,</reg>
             </seg>
           </l>
           <l>
@@ -2747,7 +2739,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s402">
               <orig><lb/>La couronne à vn taux, ſi l'argent ne leur manque</orig>
-              <reg resp="#relecture-claude">La couronne à un taux, si l'argent ne leur manque</reg>
+              <reg>La couronne à un taux, si l'argent ne leur manque</reg>
             </seg>
           </l>
           <l>
@@ -2803,19 +2795,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s411">
               <orig><lb/>Ce ſont auant-coureurs qui les lys floriſſans</orig>
-              <reg resp="#relecture-claude">Ce sont avant-coureurs qui les lis florissants</reg>
+              <reg>Ce sont avant-coureurs qui les lis florissants</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s412">
               <orig><lb/>Doiuent rendre bien tost ſans honneur fleſtriſſans,</orig>
-              <reg resp="#relecture-claude">Doivent rendre bientôt sans honneur flétrissants,</reg>
+              <reg>Doivent rendre bientôt sans honneur flétrissants,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s413">
               <orig><lb/>Symptomes aſſeurez de ceſte maladie,</orig>
-              <reg resp="#relecture-claude">Symptômes assurés de cette maladie,</reg>
+              <reg>Symptômes assurés de cette maladie,</reg>
             </seg>
           </l>
           <l>
@@ -2835,7 +2827,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s416">
               <orig><lb/>Que Diſcorde conceut dans les bouillants cerueaux</orig>
-              <reg resp="#relecture-claude">Que Discorde conçut dans les bouillants cerveaux</reg>
+              <reg>Que Discorde conçut dans les bouillants cerveaux</reg>
             </seg>
           </l>
         </lg>
@@ -2876,7 +2868,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s422">
               <orig><lb/>Des malcontens veſtus du reluiſant pretexte</orig>
-              <reg resp="#relecture-claude">Des malcontents vêtus du reluisant prétexte</reg>
+              <reg>Des malcontents vêtus du reluisant prétexte</reg>
             </seg>
           </l>
           <l>
@@ -2888,7 +2880,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s424">
               <orig><lb/>Sceurent long temps couurir leurs ſiniſtres deſſeins,</orig>
-              <reg resp="#relecture-claude">Surent longtemps couvrir leurs sinistres desseins,</reg>
+              <reg>Surent longtemps couvrir leurs sinistres desseins,</reg>
             </seg>
           </l>
           <l>
@@ -2900,7 +2892,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s426">
               <orig><lb/>Mais ſe vengeants à tort ſur leurs propres prouinces;</orig>
-              <reg resp="#relecture-claude">Mais se vengeant à tort sur leurs propres provinces;</reg>
+              <reg>Mais se vengeant à tort sur leurs propres provinces;</reg>
             </seg>
           </l>
           <l>
@@ -2930,19 +2922,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s431">
               <orig><lb/>Attiſans la vengeance, &amp; allongeans le cours</orig>
-              <reg resp="#relecture-claude">Attisant la vengeance, et allongeant le cours</reg>
+              <reg>Attisant la vengeance, et allongeant le cours</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s432">
               <orig><lb/>Des paſſetemps de Mars qui leur ſembloient trop cours,</orig>
-              <reg resp="#relecture-claude">Des passe-temps de Mars qui leur semblaient trop courts,</reg>
+              <reg>Des passe-temps de Mars qui leur semblaient trop courts,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s433">
               <orig><lb/>Dont l'eſtranger mocqueur, pour la France dontee,</orig>
-              <reg resp="#relecture-claude">Dont l'étranger moqueur, pour la France domptée,</reg>
+              <reg>Dont l'étranger moqueur, pour la France domptée,</reg>
             </seg>
           </l>
           <l>
@@ -2956,7 +2948,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s435">
               <orig><lb/>Mais deſia ce ſubiest eſtoit mis en oubly,</orig>
-              <reg resp="#relecture-claude">Mais déjà ce sujet était mis en oubli,</reg>
+              <reg>Mais déjà ce sujet était mis en oubli,</reg>
             </seg>
           </l>
           <l>
@@ -2968,13 +2960,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s437">
               <orig><lb/>Si Diſcorde veillant, la teſte eſcheuelee,</orig>
-              <reg resp="#relecture-claude">Si Discorde veillant, la tête échevelée,</reg>
+              <reg>Si Discorde veillant, la tête échevelée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s438">
               <orig><lb/>N'euſt de ſes feux ciuils la flamme reſueillee</orig>
-              <reg resp="#relecture-claude">N'eût de ses feux civils la flamme réveillée</reg>
+              <reg>N'eût de ses feux civils la flamme réveillée</reg>
             </seg>
           </l>
           <l>
@@ -3032,7 +3024,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s447">
               <orig><lb/>Propre à la Tragedie, ou la pretenſion</orig>
-              <reg resp="#relecture-claude">Propre à la Tragédie, où la prétention</reg>
+              <reg>Propre à la Tragédie, où la prétention</reg>
             </seg>
           </l>
           <l>
@@ -3058,7 +3050,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s451">
               <orig><lb/>Des peuples eſgorgez: donc faut-il que le feu</orig>
-              <reg resp="#relecture-claude">Des peuples égorgés: donc faut-il que le feu</reg>
+              <reg>Des peuples égorgés: donc faut-il que le feu</reg>
             </seg>
           </l>
           <l>
@@ -3088,7 +3080,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s456">
               <orig><lb/>Delie reparant l'honneur de chacun mois,</orig>
-              <reg resp="#relecture-claude">Délie réparant l'honneur de chacun mois,</reg>
+              <reg>Délie réparant l'honneur de chacun mois,</reg>
             </seg>
           </l>
           <l>
@@ -3106,13 +3098,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s459">
               <orig><lb/>Aux crins enſanglantez: Il faut, il faut en fin</orig>
-              <reg resp="#relecture-claude">Aux crins ensanglantés: Il faut, il faut enfin</reg>
+              <reg>Aux crins ensanglantés: Il faut, il faut enfin</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s460">
               <orig><lb/>Que l'Empire François eſpreuue le deſtin,</orig>
-              <reg resp="#relecture-claude">Que l'Empire Français éprouve le destin,</reg>
+              <reg>Que l'Empire Français éprouve le destin,</reg>
             </seg>
           </l>
           <l>
@@ -3138,7 +3130,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s464">
               <orig><lb/>Par ſes propres ſubiects ſe doit voir abatu,</orig>
-              <reg resp="#relecture-claude">Par ses propres sujets se doit voir abattu,</reg>
+              <reg>Par ses propres sujets se doit voir abattu,</reg>
             </seg>
           </l>
           <l>
@@ -3150,19 +3142,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s466">
               <orig><lb/>Le ciel l'auertira du cours de ſes coleres,</orig>
-              <reg resp="#relecture-claude">Le ciel l'avertira du cours de ses colères,</reg>
+              <reg>Le ciel l'avertira du cours de ses colères,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s467">
               <orig><lb/>Dardant deuant ſes pieds la foudre auec les lys,</orig>
-              <reg resp="#relecture-claude">Dardant devant ses pieds la foudre avec les lis,</reg>
+              <reg>Dardant devant ses pieds la foudre avec les lis,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s468">
               <orig><lb/>Arrachez d'vne Arcade, ou les marbres polis</orig>
-              <reg resp="#relecture-claude">Arrachés d'une Arcade, où les marbres polis</reg>
+              <reg>Arrachés d'une Arcade, où les marbres polis</reg>
             </seg>
           </l>
           <l>
@@ -3203,13 +3195,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s474">
               <orig><lb/>Maint ſonge auantcoureur d'vne ruine horrible,</orig>
-              <reg resp="#relecture-claude">Maint songe avant-coureur d'une ruine horrible,</reg>
+              <reg>Maint songe avant-coureur d'une ruine horrible,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s475">
               <orig><lb/>Se ioura de ſes ſens: Ie luy feray venir</orig>
-              <reg resp="#relecture-claude">Se jouera de ses sens: Je lui ferai venir</reg>
+              <reg>Se jouera de ses sens: Je lui ferai venir</reg>
             </seg>
           </l>
           <l>
@@ -3221,31 +3213,31 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s477">
               <orig><lb/>Pour les combats au Louure, a l'aide de Morfee,</orig>
-              <reg resp="#relecture-claude">Pour les combats au Louvre, à l'aide de Morphée,</reg>
+              <reg>Pour les combats au Louvre, à l'aide de Morphée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s478">
               <orig><lb/>Qui feindra preſque au vif leur colere eſchauffee,</orig>
-              <reg resp="#relecture-claude">Qui feindra presque au vif leur colère échauffée,</reg>
+              <reg>Qui feindra presque au vif leur colère échauffée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s479">
               <orig><lb/>Heriſſera leur Iube, enflera leurs fanons,</orig>
-              <reg resp="#relecture-claude">Hérissera leur Jube, enflera leurs fanons,</reg>
+              <reg>Hérissera leur Jube, enflera leurs fanons,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s480">
               <orig><lb/>Si qu'ils rompront &amp; garde, &amp; liens, &amp; chainons,</orig>
-              <reg resp="#relecture-claude">Si qu'ils rompront et garde, et liens, et chaînons,</reg>
+              <reg>Si qu'ils rompront et garde, et liens, et chaînons,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s481">
               <orig><lb/>Puis faiſans flamboyer dans leur gueule beante</orig>
-              <reg resp="#relecture-claude">Puis faisant flamboyer dans leur gueule béante</reg>
+              <reg>Puis faisant flamboyer dans leur gueule béante</reg>
             </seg>
           </l>
           <l>
@@ -3287,7 +3279,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s488">
               <orig><lb/>Le Roy lors en ſurſault my-mort s'eſueillera,</orig>
-              <reg resp="#relecture-claude">Le Roi lors en sursaut mi-mort s'éveillera,</reg>
+              <reg>Le Roi lors en sursaut mi-mort s'éveillera,</reg>
             </seg>
           </l>
           <l>
@@ -3343,7 +3335,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s497">
               <orig><lb/>Seront les fiers lyons qui armans la furie</orig>
-              <reg resp="#relecture-claude">Seront les fiers lions qui armant la furie</reg>
+              <reg>Seront les fiers lions qui armant la furie</reg>
             </seg>
           </l>
           <l>
@@ -3423,7 +3415,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s509">
               <orig><lb/>Et la neceſſité qui ſuit fole deſpence,</orig>
-              <reg resp="#relecture-claude">Et la nécessité qui suit folle dépense,</reg>
+              <reg>Et la nécessité qui suit folle dépense,</reg>
             </seg>
           </l>
           <l>
@@ -3465,7 +3457,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s516">
               <orig><lb/>Qui s'enrollent au camp de ces neceſſiteux.</orig>
-              <reg resp="#relecture-claude">Qui s'enrôlent au camp de ces nécessiteux.</reg>
+              <reg>Qui s'enrôlent au camp de ces nécessiteux.</reg>
             </seg>
           </l>
         </lg>
@@ -3503,7 +3495,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s522">
               <orig><lb/>Que Diſcorde accompagne, &amp; vient bien oportune.</orig>
-              <reg resp="#relecture-claude">Que Discorde accompagne, et vient bien opportune.</reg>
+              <reg>Que Discorde accompagne, et vient bien opportune.</reg>
             </seg>
           </l>
         </lg>
@@ -3541,7 +3533,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s528">
               <orig><lb/>Que par la fermeté ton nom ſoit abatu?</orig>
-              <reg resp="#relecture-claude">Que par la fermeté ton nom soit abattu?</reg>
+              <reg>Que par la fermeté ton nom soit abattu?</reg>
             </seg>
           </l>
         </lg>
@@ -3552,7 +3544,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s529">
               <orig><lb/>Ne te cognois-tu point par la France vaincue,</orig>
-              <reg resp="#relecture-claude">Ne te connais-tu point par la France vaincue,</reg>
+              <reg>Ne te connais-tu point par la France vaincue,</reg>
             </seg>
           </l>
           <l>
@@ -3626,13 +3618,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s541">
               <orig><lb/>Meſcognoiſſant ſa force, &amp; rouillant ſa ieuneſſe</orig>
-              <reg resp="#relecture-claude">Méconnaissant sa force, et rouillant sa jeunesse</reg>
+              <reg>Méconnaissant sa force, et rouillant sa jeunesse</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s542">
               <orig><lb/>Au ſein d'oiſiueté ſa Cyrce charmereſſe,</orig>
-              <reg resp="#relecture-claude">Au sein d'oisiveté sa Circé charmeresse,</reg>
+              <reg>Au sein d'oisiveté sa Circé charmeresse,</reg>
             </seg>
           </l>
           <l>
@@ -3682,13 +3674,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s550">
               <orig><lb/>Qu'il n'y ait vn ſeul coin ou ta fureur ne porte,</orig>
-              <reg resp="#relecture-claude">Qu'il n'y ait un seul coin où ta fureur ne porte,</reg>
+              <reg>Qu'il n'y ait un seul coin où ta fureur ne porte,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s551">
               <orig><lb/>Tes flambeaux meſſagers, qui du ſoufle animez</orig>
-              <reg resp="#relecture-claude">Tes flambeaux messagers, qui du souffle animés</reg>
+              <reg>Tes flambeaux messagers, qui du souffle animés</reg>
             </seg>
           </l>
           <l>
@@ -3706,13 +3698,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s554">
               <orig><lb/>Qui meſpriſe l'auis de plus d'vne Caßandre,</orig>
-              <reg resp="#relecture-claude">Qui méprise l'avis de plus d'une Cassandre,</reg>
+              <reg>Qui méprise l'avis de plus d'une Cassandre,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s555">
               <orig><lb/>De plus d'vn Laocon, &amp; ne peut euiter</orig>
-              <reg resp="#relecture-claude">De plus d'un Laocon, et ne peut éviter</reg>
+              <reg>De plus d'un Laocon, et ne peut éviter</reg>
             </seg>
           </l>
           <l>
@@ -3734,13 +3726,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s558">
               <orig><lb/>Pour remplir de mortels les gouffres Tænarides,</orig>
-              <reg resp="#relecture-claude">Pour remplir de mortels les gouffres Ténarides,</reg>
+              <reg>Pour remplir de mortels les gouffres Ténarides,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s559">
               <orig><lb/>Ils ont par trop chommé ſans voir aucun treſpas,</orig>
-              <reg resp="#relecture-claude">Ils ont par trop chômé sans voir aucun trépas,</reg>
+              <reg>Ils ont par trop chômé sans voir aucun trépas,</reg>
             </seg>
           </l>
           <l>
@@ -3754,7 +3746,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s561">
               <orig><lb/>Tyſiphone eſt à ieun, &amp; là bas ſe lamente</orig>
-              <reg resp="#relecture-claude">Tisiphone est à jeun, et là-bas se lamente</reg>
+              <reg>Tisiphone est à jeun, et là-bas se lamente</reg>
             </seg>
           </l>
           <l>
@@ -3830,13 +3822,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s573">
               <orig><lb/>Au front religieux, qui de ieuſner ſe tue,</orig>
-              <reg resp="#relecture-claude">Au front religieux, qui de jeûner se tue,</reg>
+              <reg>Au front religieux, qui de jeûner se tue,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s574">
               <orig><lb/>D'vn habit fort modeſte elle ſe voit veſtue,</orig>
-              <reg resp="#relecture-claude">D'un habit fort modeste elle se voit vêtue,</reg>
+              <reg>D'un habit fort modeste elle se voit vêtue,</reg>
             </seg>
           </l>
           <l>
@@ -3854,7 +3846,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s577">
               <orig><lb/>A ſon bruſlant eſprit, viuant de deffiance,</orig>
-              <reg resp="#relecture-claude">À son brûlant esprit, vivant de défiance,</reg>
+              <reg>À son brûlant esprit, vivant de défiance,</reg>
             </seg>
           </l>
           <l>
@@ -3874,19 +3866,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s580">
               <orig><lb/>Ou bien pour ſa compagne, &amp; ſon corps abatu,</orig>
-              <reg resp="#relecture-claude">Ou bien pour sa compagne, et son corps abattu,</reg>
+              <reg>Ou bien pour sa compagne, et son corps abattu,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s581">
               <orig><lb/>Maigre &amp; desfiguré, &amp; ſon viſage paſle,</orig>
-              <reg resp="#relecture-claude">Maigre et défiguré, et son visage pâle,</reg>
+              <reg>Maigre et défiguré, et son visage pâle,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s582">
               <orig><lb/>Et ſon pas meſuré d'vn peſant interuale,</orig>
-              <reg resp="#relecture-claude">Et son pas mesuré d'un pesant intervalle,</reg>
+              <reg>Et son pas mesuré d'un pesant intervalle,</reg>
             </seg>
           </l>
           <l>
@@ -3926,7 +3918,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s588">
               <orig><lb/>Rien d'honneſte plus qu'elle, elle ſe courbe à tous</orig>
-              <reg resp="#relecture-claude">Rien d'honnête plus qu'elle, elle se courbe à tous</reg>
+              <reg>Rien d'honnête plus qu'elle, elle se courbe à tous</reg>
             </seg>
           </l>
           <l>
@@ -3958,13 +3950,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s593">
               <orig><lb/>Car ſon particulier est le ſeul but ou viſe</orig>
-              <reg resp="#relecture-claude">Car son particulier est le seul but où vise</reg>
+              <reg>Car son particulier est le seul but où vise</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s594">
               <orig><lb/>Cet œil ambitieux que Pieté deſguiſe.</orig>
-              <reg resp="#relecture-claude">Cet œil ambitieux que Piété déguise.</reg>
+              <reg>Cet œil ambitieux que Piété déguise.</reg>
             </seg>
           </l>
           <l>
@@ -4012,7 +4004,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s602">
               <orig><lb/>Qu'elle veut vn Royaume, &amp; en fin vn Empire.</orig>
-              <reg resp="#relecture-claude">Qu'elle veut un Royaume, et enfin un Empire.</reg>
+              <reg>Qu'elle veut un Royaume, et enfin un Empire.</reg>
             </seg>
           </l>
         </lg>
@@ -4068,13 +4060,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s611">
               <orig><lb/>Qui le ſceptre Perſan mit aux Gregeoiſes mains,</orig>
-              <reg resp="#relecture-claude">Qui le sceptre Persan mit aux Grégeoises mains,</reg>
+              <reg>Qui le sceptre Persan mit aux Grégeoises mains,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s612">
               <orig><lb/>Puis le monde en prouince aßeruit aux Romains.</orig>
-              <reg resp="#relecture-claude">Puis le monde en province asservit aux Romains.</reg>
+              <reg>Puis le monde en province asservit aux Romains.</reg>
             </seg>
           </l>
         </lg>
@@ -4103,7 +4095,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s616">
               <orig><lb/>Les champs fertils de Crete à vn bord eſtranger,</orig>
-              <reg resp="#relecture-claude">Les champs fertils de Crète à un bord étranger,</reg>
+              <reg>Les champs fertils de Crète à un bord étranger,</reg>
             </seg>
           </l>
           <l>
@@ -4147,7 +4139,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s623">
               <orig><lb/>Sedition la ſuit, pratique des meſchans,</orig>
-              <reg resp="#relecture-claude">Sédition la suit, pratique des méchants,</reg>
+              <reg>Sédition la suit, pratique des méchants,</reg>
             </seg>
           </l>
           <l>
@@ -4205,7 +4197,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s632">
               <orig><lb/>Qui aſſeuroit l'acqueſt de ſes ciuils combats.</orig>
-              <reg resp="#relecture-claude">Qui assurait l'acquêt de ses civils combats.</reg>
+              <reg>Qui assurait l'acquêt de ses civils combats.</reg>
             </seg>
           </l>
           <l>
@@ -4249,13 +4241,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s639">
               <orig><lb/>Pour mourir de ſa main: Vn Lycurge autresfois</orig>
-              <reg resp="#relecture-norm">Pour mourir de sa main: Un Lycurgue autrefois</reg>
+              <reg>Pour mourir de sa main: Un Lycurgue autrefois</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s640">
               <orig><lb/>Penſant du Dieu Bachus couper le vineux bois,</orig>
-              <reg resp="#relecture-claude">Pensant du Dieu Bacchus couper le vineux bois,</reg>
+              <reg>Pensant du Dieu Bacchus couper le vineux bois,</reg>
             </seg>
           </l>
         </lg>
@@ -4266,7 +4258,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s641">
               <orig><lb/>Couppa ſa cuiſſe ainſi: les Preſtres de Cybele,</orig>
-              <reg resp="#relecture-claude">Coupa sa cuisse ainsi: les Prêtres de Cybèle,</reg>
+              <reg>Coupa sa cuisse ainsi: les Prêtres de Cybèle,</reg>
             </seg>
           </l>
           <l>
@@ -4290,13 +4282,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s645">
               <orig><lb/>Pendant que ſouz le buis des fluſtes Doriennes</orig>
-              <reg resp="#relecture-claude">Pendant que sous le buis des flûtes Doriennes</reg>
+              <reg>Pendant que sous le buis des flûtes Doriennes</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s646">
               <orig><lb/>Le fluſteur animoit les fureurs Martiennes.</orig>
-              <reg resp="#relecture-claude">Le flûteur animait les fureurs Martiennes.</reg>
+              <reg>Le flûteur animait les fureurs Martiennes.</reg>
             </seg>
           </l>
         </lg>
@@ -4316,7 +4308,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s649">
               <orig><lb/>Par le conſeil d'vn iour, mais la playe ſeigneuſe,</orig>
-              <reg resp="#relecture-claude">Par le conseil d'un jour, mais la plaie saigneuse,</reg>
+              <reg>Par le conseil d'un jour, mais la plaie saigneuse,</reg>
             </seg>
           </l>
           <l>
@@ -4328,7 +4320,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s651">
               <orig><lb/>Mais las! au mal naiſſant on ne veut ſe roidir,</orig>
-              <reg resp="#relecture-claude">Mais las! au mal naissant on ne veut se raidir,</reg>
+              <reg>Mais las! au mal naissant on ne veut se raidir,</reg>
             </seg>
           </l>
           <l>
@@ -4366,13 +4358,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s657">
               <orig><lb/>Tournera vers ſon Roy ſa Barriquade armee,</orig>
-              <reg resp="#relecture-claude">Tournera vers son Roi sa Barricade armée,</reg>
+              <reg>Tournera vers son Roi sa Barricade armée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s658">
               <orig><lb/>Et luy fera quitter ſa ville tant aymee,</orig>
-              <reg resp="#relecture-claude">Et lui fera quitter sa ville tant aimée,</reg>
+              <reg>Et lui fera quitter sa ville tant aimée,</reg>
             </seg>
           </l>
           <l>
@@ -4384,7 +4376,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s660">
               <orig><lb/>Tout à coup creu ſans riue, abbat, rompt, &amp; deſtruict,</orig>
-              <reg resp="#relecture-claude">Tout à coup crû sans rive, abat, rompt, et détruit,</reg>
+              <reg>Tout à coup crû sans rive, abat, rompt, et détruit,</reg>
             </seg>
           </l>
           <l>
@@ -4402,7 +4394,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s663">
               <orig><lb/>Lors que Seize Tirans membres mutins ſans chef,</orig>
-              <reg resp="#relecture-claude">Lorsque Seize Tyrans membres mutins sans chef,</reg>
+              <reg>Lorsque Seize Tyrans membres mutins sans chef,</reg>
             </seg>
           </l>
           <l>
@@ -4426,7 +4418,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s667">
               <orig><lb/>O grand meſpris des Dieux! grand opprobre des Roys!</orig>
-              <reg resp="#relecture-claude">Ô grand mépris des Dieux! grand opprobre des Rois!</reg>
+              <reg>Ô grand mépris des Dieux! grand opprobre des Rois!</reg>
             </seg>
           </l>
           <l>
@@ -4466,7 +4458,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s673">
               <orig><lb/>Effroyé, renuerſé &amp; ſouillé par les rues,</orig>
-              <reg resp="#relecture-claude">Effrayé, renversé et souillé par les rues,</reg>
+              <reg>Effrayé, renversé et souillé par les rues,</reg>
             </seg>
           </l>
           <l>
@@ -4484,7 +4476,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s676">
               <orig><lb/>De leur honte honorans cil qui les a domté.</orig>
-              <reg resp="#relecture-claude">De leur honte honorant cil qui les a dompté.</reg>
+              <reg>De leur honte honorant cil qui les a dompté.</reg>
             </seg>
           </l>
         </lg>
@@ -4492,13 +4484,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s677">
               <orig><lb/>Iamais les troys bourreaux qui l'eſtat partagerent,</orig>
-              <reg resp="#relecture-claude">Jamais les trois bourreaux qui l'état partagèrent,</reg>
+              <reg>Jamais les trois bourreaux qui l'état partagèrent,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s678">
               <orig><lb/>Tant de bourgeois Romains de Rome n'eſtrangerent,</orig>
-              <reg resp="#relecture-claude">Tant de bourgeois Romains de Rome n'étrangèrent,</reg>
+              <reg>Tant de bourgeois Romains de Rome n'étrangèrent,</reg>
             </seg>
           </l>
           <l>
@@ -4536,7 +4528,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s684">
               <orig><lb/>Du vulgaire inſenſe par la vague emporté,</orig>
-              <reg resp="#relecture-claude">Du vulgaire insensé par la vague emporté,</reg>
+              <reg>Du vulgaire insensé par la vague emporté,</reg>
             </seg>
           </l>
           <l>
@@ -4548,7 +4540,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s686">
               <orig><lb/>Les langues des Tribuns dans leurs chaires venales:</orig>
-              <reg resp="#relecture-claude">Les langues des Tribuns dans leurs chaires vénales:</reg>
+              <reg>Les langues des Tribuns dans leurs chaires vénales:</reg>
             </seg>
           </l>
         </lg>
@@ -4683,7 +4675,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s706">
               <orig><lb/>Ouuriere de menſonge, aguetteront la vie</orig>
-              <reg resp="#relecture-claude">Ouvrière de mensonge, aguetteront la vie</reg>
+              <reg>Ouvrière de mensonge, aguetteront la vie</reg>
             </seg>
           </l>
           <l>
@@ -4733,7 +4725,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s714">
               <orig><lb/>Iamais Amour ne loge auec ceſte Megere.</orig>
-              <reg resp="#relecture-claude">Jamais Amour ne loge avec cette Mégère.</reg>
+              <reg>Jamais Amour ne loge avec cette Mégère.</reg>
             </seg>
           </l>
         </lg>
@@ -4747,7 +4739,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s716">
               <orig><lb/>Ceux qui ſemblent outrez d'vn triſte ſouuenir,</orig>
-              <reg resp="#relecture-claude">Ceux qui semblent outrés d'un triste souvenir,</reg>
+              <reg>Ceux qui semblent outrés d'un triste souvenir,</reg>
             </seg>
           </l>
           <l>
@@ -4771,7 +4763,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s720">
               <orig><lb/>Et ne ſçauras d'où vient ce ſourd conſentement,</orig>
-              <reg resp="#relecture-claude">Et ne sauras d'où vient ce sourd consentement,</reg>
+              <reg>Et ne sauras d'où vient ce sourd consentement,</reg>
             </seg>
           </l>
           <l>
@@ -4813,13 +4805,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s726">
               <orig><lb/>Des peuples eſchauffez, auec ſa main armee</orig>
-              <reg resp="#relecture-claude">Des peuples échauffés, avec sa main armée</reg>
+              <reg>Des peuples échauffés, avec sa main armée</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s727">
               <orig><lb/>Razera les ſaincts noms des Rois enfans des Dieux,</orig>
-              <reg resp="#relecture-claude">Rasera les saints noms des Rois enfants des Dieux,</reg>
+              <reg>Rasera les saints noms des Rois enfants des Dieux,</reg>
             </seg>
           </l>
           <l>
@@ -4831,13 +4823,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s729">
               <orig><lb/>Gouſpillera leurs lys, &amp; pauera les rues</orig>
-              <reg resp="#relecture-claude">Gouspillera leurs lis, et pavera les rues</reg>
+              <reg>Gouspillera leurs lis, et pavera les rues</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s730">
               <orig><lb/>Des tronçons deſmembrez de leurs ſainctes ſtatues.</orig>
-              <reg resp="#relecture-claude">Des tronçons démembrés de leurs saintes statues.</reg>
+              <reg>Des tronçons démembrés de leurs saintes statues.</reg>
             </seg>
           </l>
         </lg>
@@ -4925,13 +4917,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s744">
               <orig><lb/>Ce mal doit enuahir le cerne ſpatieux</orig>
-              <reg resp="#relecture-claude">Ce mal doit envahir le cerne spacieux</reg>
+              <reg>Ce mal doit envahir le cerne spacieux</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s745">
               <orig><lb/>De la France malade, &amp; qui ſa mort preiuge,</orig>
-              <reg resp="#relecture-claude">De la France malade, et qui sa mort préjuge,</reg>
+              <reg>De la France malade, et qui sa mort préjuge,</reg>
             </seg>
           </l>
           <l>
@@ -4961,7 +4953,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s750">
               <orig><lb/>Qui auecques la paix la coucha dans la biere.</orig>
-              <reg resp="#relecture-claude">Qui avec la paix la coucha dans la bière.</reg>
+              <reg>Qui avec la paix la coucha dans la bière.</reg>
             </seg>
           </l>
         </lg>
@@ -4992,7 +4984,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s754">
               <orig><lb/>Le chaſſer de l'enclos de ſa ville inſenſee:</orig>
-              <reg resp="#relecture-claude">Le chasser de l'enclos de sa ville insensée:</reg>
+              <reg>Le chasser de l'enclos de sa ville insensée:</reg>
             </seg>
           </l>
           <l>
@@ -5010,7 +5002,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s757">
               <orig><lb/>De la France aſſeruie, ou l'Eſpagne on contemple,</orig>
-              <reg resp="#relecture-claude">De la France asservie, où l'Espagne on contemple,</reg>
+              <reg>De la France asservie, où l'Espagne on contemple,</reg>
             </seg>
           </l>
           <l>
@@ -5042,13 +5034,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s762">
               <orig><lb/>De mettre tes beaux murs a rez de terre en poudre,</orig>
-              <reg resp="#relecture-claude">De mettre tes beaux murs à rez de terre en poudre,</reg>
+              <reg>De mettre tes beaux murs à rez de terre en poudre,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s763">
               <orig><lb/>Miſerable cité, ſi ton Demon plus fort</orig>
-              <reg resp="#relecture-claude">Misérable cité, si ton Démon plus fort</reg>
+              <reg>Misérable cité, si ton Démon plus fort</reg>
             </seg>
           </l>
           <l>
@@ -5068,7 +5060,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s766">
               <orig><lb/>A d'vn double deſtour contournoyé la plaine</orig>
-              <reg resp="#relecture-claude">A d'un double détour contournoyé la plaine</reg>
+              <reg>A d'un double détour contournoyé la plaine</reg>
             </seg>
           </l>
           <l>
@@ -5080,13 +5072,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s768">
               <orig><lb/>Que Bachus a rendu de ſes preſens fecond,</orig>
-              <reg resp="#relecture-claude">Que Bacchus a rendu de ses présents fécond,</reg>
+              <reg>Que Bacchus a rendu de ses présents fécond,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s769">
               <orig><lb/>Ou vn Prince choiſit, pour fuir ton iniure</orig>
-              <reg resp="#relecture-claude">Où un Prince choisit, pour fuir ton injure</reg>
+              <reg>Où un Prince choisit, pour fuir ton injure</reg>
             </seg>
           </l>
           <l>
@@ -5110,7 +5102,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s773">
               <orig><lb/>Maint &amp; maint eſcadron heriſſe la campagne,</orig>
-              <reg resp="#relecture-claude">Maint et maint escadron hérisse la campagne,</reg>
+              <reg>Maint et maint escadron hérisse la campagne,</reg>
             </seg>
           </l>
           <l>
@@ -5148,7 +5140,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s779">
               <orig><lb/>Mais le mauuais Demon qu'Alecton engendra</orig>
-              <reg resp="#relecture-claude">Mais le mauvais Démon qu'Alecton engendra</reg>
+              <reg>Mais le mauvais Démon qu'Alecton engendra</reg>
             </seg>
           </l>
           <l>
@@ -5190,7 +5182,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s785">
               <orig><lb/>Quel deſordre inſenſé? la où ia la Victoire</orig>
-              <reg resp="#relecture-claude">Quel désordre insensé? là où jà la Victoire</reg>
+              <reg>Quel désordre insensé? là où jà la Victoire</reg>
             </seg>
           </l>
           <l>
@@ -5202,7 +5194,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s787">
               <orig><lb/>Et là ou les lauriers s'appreſtoient verdiſſants</orig>
-              <reg resp="#relecture-claude">Et là où les lauriers s'apprêtaient verdissants</reg>
+              <reg>Et là où les lauriers s'apprêtaient verdissants</reg>
             </seg>
           </l>
           <l>
@@ -5252,7 +5244,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s795">
               <orig><lb/>Lors qu'vn Boree eſmeu le ſentant reſiſter</orig>
-              <reg resp="#relecture-claude">Lorsqu'un Borée ému le sentant résister</reg>
+              <reg>Lorsqu'un Borée ému le sentant résister</reg>
             </seg>
           </l>
           <l>
@@ -5264,13 +5256,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s797">
               <orig><lb/>Ou comme vn hault rocher piramide des ondes,</orig>
-              <reg resp="#relecture-claude">Ou comme un haut rocher pyramide des ondes,</reg>
+              <reg>Ou comme un haut rocher pyramide des ondes,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s798">
               <orig><lb/>Qui regnoit au milieu des cauernes profondes</orig>
-              <reg resp="#relecture-claude">Qui régnait au milieu des cavernes profondes</reg>
+              <reg>Qui régnait au milieu des cavernes profondes</reg>
             </seg>
           </l>
           <l>
@@ -5288,7 +5280,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s801">
               <orig><lb/>Et du ſon redoublé reſonne mainte riue:</orig>
-              <reg resp="#relecture-claude">Et du son redoublé résonne mainte rive:</reg>
+              <reg>Et du son redoublé résonne mainte rive:</reg>
             </seg>
           </l>
           <l>
@@ -5306,7 +5298,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s804">
               <orig><lb/>Et le paſle nocher craint vn plus grand danger.</orig>
-              <reg resp="#relecture-claude">Et le pâle nocher craint un plus grand danger.</reg>
+              <reg>Et le pâle nocher craint un plus grand danger.</reg>
             </seg>
           </l>
         </lg>
@@ -5366,7 +5358,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s813">
               <orig><lb/>Tantoſt çá, tantoſt là, comme on voit que ſe vire</orig>
-              <reg resp="#relecture-claude">Tantôt çà, tantôt là, comme on voit que se vire</reg>
+              <reg>Tantôt çà, tantôt là, comme on voit que se vire</reg>
             </seg>
           </l>
           <l>
@@ -5478,7 +5470,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s831">
               <orig><lb/>Qui ſouuent repaiſtront les viuans affamez</orig>
-              <reg resp="#relecture-claude">Qui souvent repaîtront les vivants affamés</reg>
+              <reg>Qui souvent repaîtront les vivants affamés</reg>
             </seg>
           </l>
           <l>
@@ -5498,7 +5490,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s834">
               <orig><lb/>Se voudra lors ſouler du ſang &amp; du carnage</orig>
-              <reg resp="#relecture-claude">Se voudra lors soûler du sang et du carnage</reg>
+              <reg>Se voudra lors soûler du sang et du carnage</reg>
             </seg>
           </l>
           <l>
@@ -5575,7 +5567,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s846">
               <orig><lb/>Bastir la tyrannie auec ſes Cytadelles.</orig>
-              <reg resp="#relecture-claude">Bâtir la tyrannie avec ses Citadelles.</reg>
+              <reg>Bâtir la tyrannie avec ses Citadelles.</reg>
             </seg>
           </l>
         </lg>
@@ -5627,7 +5619,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s854">
               <orig><lb/>De tant de vents eſmeuz n'enflerent leur furie:</orig>
-              <reg resp="#relecture-claude">De tant de vents émus n'enflèrent leur furie:</reg>
+              <reg>De tant de vents émus n'enflèrent leur furie:</reg>
             </seg>
           </l>
           <l>
@@ -5639,13 +5631,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s856">
               <orig><lb/>Loy virile &amp; Françoiſe, effeminant vn Roy,</orig>
-              <reg resp="#relecture-claude">Loi virile et Française, efféminant un Roi,</reg>
+              <reg>Loi virile et Française, efféminant un Roi,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s857">
               <orig><lb/>Et ceux-cy voudront l'eſtre, arrestans de main forte,</orig>
-              <reg resp="#relecture-claude">Et ceux-ci voudront l'être, arrêtant de main forte,</reg>
+              <reg>Et ceux-ci voudront l'être, arrêtant de main forte,</reg>
             </seg>
           </l>
           <l>
@@ -5683,7 +5675,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s863">
               <orig><lb/>„ Son humeur s'enuieillit, ſes ardans mouuements</orig>
-              <reg resp="#relecture-claude">Son humeur s'envieillit, ses ardents mouvements</reg>
+              <reg>Son humeur s'envieillit, ses ardents mouvements</reg>
             </seg>
           </l>
           <l>
@@ -5700,7 +5692,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s865">
               <orig><lb/>„ D'vn extreme à vn autre, à ceſte lourde maße</orig>
-              <reg resp="#relecture-claude">D'un extrême à un autre, à cette lourde masse</reg>
+              <reg>D'un extrême à un autre, à cette lourde masse</reg>
             </seg>
           </l>
           <l>
@@ -5718,7 +5710,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s868">
               <orig><lb/>D'vn baſtiment rompu en rebaſtir le ſien.</orig>
-              <reg resp="#relecture-claude">D'un bâtiment rompu en rebâtir le sien.</reg>
+              <reg>D'un bâtiment rompu en rebâtir le sien.</reg>
             </seg>
           </l>
         </lg>
@@ -5726,7 +5718,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s869">
               <orig><lb/>Qu'elle face d'horreur, quel orage de guerre,</orig>
-              <reg resp="#relecture-claude">Quelle face d'horreur, quel orage de guerre,</reg>
+              <reg>Quelle face d'horreur, quel orage de guerre,</reg>
             </seg>
           </l>
           <l>
@@ -5738,7 +5730,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s871">
               <orig><lb/>C'eſt là ou de ſouler mon eſtomach i'attens,</orig>
-              <reg resp="#relecture-claude">C'est là où de soûler mon estomac j'attends,</reg>
+              <reg>C'est là où de soûler mon estomac j'attends,</reg>
             </seg>
           </l>
           <l>
@@ -5774,7 +5766,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s876">
               <orig><lb/><hi rend="drop-capital">A</hi>Tant parla Saturne, &amp; de ſa courbe faux</orig>
-              <reg resp="#relecture-claude">ATant parla Saturne, et de sa courbe faux</reg>
+              <reg>ATant parla Saturne, et de sa courbe faux</reg>
             </seg>
           </l>
           <l>
@@ -5792,7 +5784,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s879">
               <orig><lb/>Et les flambeaux fumeux que portent les Megeres,</orig>
-              <reg resp="#relecture-claude">Et les flambeaux fumeux que portent les Mégères,</reg>
+              <reg>Et les flambeaux fumeux que portent les Mégères,</reg>
             </seg>
           </l>
           <l>
@@ -5898,7 +5890,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s896">
               <orig><lb/>Punis, pere, punis au fil de tes trenchants</orig>
-              <reg resp="#relecture-claude">Punis, père, punis au fil de tes tranchants</reg>
+              <reg>Punis, père, punis au fil de tes tranchants</reg>
             </seg>
           </l>
           <l>
@@ -5910,13 +5902,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s898">
               <orig><lb/>Et ceux qui ſe veſtans des robes empruntees</orig>
-              <reg resp="#relecture-claude">Et ceux qui se vêtant des robes empruntées</reg>
+              <reg>Et ceux qui se vêtant des robes empruntées</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s899">
               <orig><lb/>De la Religion, en faces eshontees,</orig>
-              <reg resp="#relecture-claude">De la Religion, en faces éhontées,</reg>
+              <reg>De la Religion, en faces éhontées,</reg>
             </seg>
           </l>
           <l>
@@ -5945,7 +5937,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s903">
               <orig><lb/>Trempees trop ſouuent dans ſon ſang &amp; ſes larmes.</orig>
-              <reg resp="#relecture-claude">Trempées trop souvent dans son sang et ses larmes.</reg>
+              <reg>Trempées trop souvent dans son sang et ses larmes.</reg>
             </seg>
           </l>
         </lg>
@@ -5965,7 +5957,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s906">
               <orig><lb/>Que Cybele a chaſtré, qui ſans foy, ſans courage,</orig>
-              <reg resp="#relecture-claude">Que Cybèle a châtré, qui sans foi, sans courage,</reg>
+              <reg>Que Cybèle a châtré, qui sans foi, sans courage,</reg>
             </seg>
           </l>
           <l>
@@ -5977,7 +5969,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s908">
               <orig><lb/>Du temple de Themys, auctoriſé des loix</orig>
-              <reg resp="#relecture-claude">Du temple de Thémis, autorisé des lois</reg>
+              <reg>Du temple de Thémis, autorisé des lois</reg>
             </seg>
           </l>
           <l>
@@ -6003,7 +5995,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s912">
               <orig><lb/>Et pour mieux arreſter leur vol ambicieux</orig>
-              <reg resp="#relecture-claude">Et pour mieux arrêter leur vol ambitieux</reg>
+              <reg>Et pour mieux arrêter leur vol ambitieux</reg>
             </seg>
           </l>
           <l>
@@ -6021,13 +6013,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s915">
               <orig><lb/>Mes aigles affamez d'vne gloutte ſecouſſe</orig>
-              <reg resp="#relecture-claude">Mes aigles affamés d'une gloute secousse</reg>
+              <reg>Mes aigles affamés d'une gloute secousse</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s916">
               <orig><lb/>Fondants deſſus leur corps, deſchirent rauiſſants</orig>
-              <reg resp="#relecture-claude">Fondant dessus leur corps, déchirent ravissants</reg>
+              <reg>Fondant dessus leur corps, déchirent ravissants</reg>
             </seg>
           </l>
           <l>
@@ -6039,7 +6031,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s918">
               <orig><lb/>„ Au lieu de Promethee: Aux offences nouuelles</orig>
-              <reg resp="#relecture-claude">Au lieu de Prométhée: Aux offenses nouvelles</reg>
+              <reg>Au lieu de Prométhée: Aux offenses nouvelles</reg>
             </seg>
           </l>
           <l>
@@ -6123,7 +6115,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s931">
               <orig><lb/>„ La peine du peché qu'a commis le pariure,</orig>
-              <reg resp="#relecture-claude">La peine du péché qu'a commis le parjure,</reg>
+              <reg>La peine du péché qu'a commis le parjure,</reg>
             </seg>
           </l>
           <l>
@@ -6173,7 +6165,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s939">
               <orig><lb/>Et qui les chargera de dons &amp; de premices?</orig>
-              <reg resp="#relecture-claude">Et qui les chargera de dons et de prémices?</reg>
+              <reg>Et qui les chargera de dons et de prémices?</reg>
             </seg>
           </l>
           <l>
@@ -6223,7 +6215,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s947">
               <orig><lb/>Et le vieillart Nocher, qui vit gemir ſa barque</orig>
-              <reg resp="#relecture-claude">Et le vieillard Nocher, qui vit gémir sa barque</reg>
+              <reg>Et le vieillard Nocher, qui vit gémir sa barque</reg>
             </seg>
           </l>
           <l>
@@ -6255,7 +6247,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s952">
               <orig><lb/>Aux riues d'Albion, au riuage Eſcoſſois,</orig>
-              <reg resp="#relecture-claude">Aux rives d'Albion, au rivage Écossais,</reg>
+              <reg>Aux rives d'Albion, au rivage Écossais,</reg>
             </seg>
           </l>
           <l>
@@ -6275,13 +6267,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s955">
               <orig><lb/>Qu'au moins par vne fin elle ſoit terminee,</orig>
-              <reg resp="#relecture-claude">Qu'au moins par une fin elle soit terminée,</reg>
+              <reg>Qu'au moins par une fin elle soit terminée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s956">
               <orig><lb/>„ Nemeſis ſe contente ayant faict reſſentir</orig>
-              <reg resp="#relecture-claude">Némésis se contente ayant fait ressentir</reg>
+              <reg>Némésis se contente ayant fait ressentir</reg>
             </seg>
           </l>
           <l>
@@ -6394,7 +6386,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s973">
               <orig><lb/>Le lys qui eſt du ciel iuſque à luy deſcendu?</orig>
-              <reg resp="#relecture-claude">Le lis qui est du ciel jusqu'à lui descendu?</reg>
+              <reg>Le lis qui est du ciel jusqu'à lui descendu?</reg>
             </seg>
           </l>
           <l>
@@ -6406,13 +6398,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s975">
               <orig><lb/>La candeur des François ſur la royale face,</orig>
-              <reg resp="#relecture-claude">La candeur des Français sur la royale face,</reg>
+              <reg>La candeur des Français sur la royale face,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s976">
               <orig><lb/>Que le Gete eſpargna, &amp; le Scyte endurcy</orig>
-              <reg resp="#relecture-claude">Que le Gète épargna, et le Scythe endurci</reg>
+              <reg>Que le Gète épargna, et le Scythe endurci</reg>
             </seg>
           </l>
           <l>
@@ -6464,13 +6456,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s984">
               <orig><lb/>Quoy donc? ſera-t'il dit, ou que les cieux ſont ſours</orig>
-              <reg resp="#relecture-claude">Quoi donc? sera-t-il dit, ou que les cieux sont sourds</reg>
+              <reg>Quoi donc? sera-t-il dit, ou que les cieux sont sourds</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s985">
               <orig><lb/>Aux veux que ce grand Roy nous voue tous les iours,</orig>
-              <reg resp="#relecture-claude">Aux vœux que ce grand Roi nous voue tous les jours,</reg>
+              <reg>Aux vœux que ce grand Roi nous voue tous les jours,</reg>
             </seg>
           </l>
         </lg>
@@ -6492,13 +6484,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s988">
               <orig><lb/>Dans les temples panché, &amp; humhle deuant nous,</orig>
-              <reg resp="#relecture-claude">Dans les temples penché, et humble devant nous,</reg>
+              <reg>Dans les temples penché, et humble devant nous,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s989">
               <orig><lb/>En vain pour nous fleſchir il fleſchist les genoux?</orig>
-              <reg resp="#relecture-claude">En vain pour nous fléchir il fléchit les genoux?</reg>
+              <reg>En vain pour nous fléchir il fléchit les genoux?</reg>
             </seg>
           </l>
         </lg>
@@ -6544,7 +6536,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s996">
               <orig><lb/>Et ſi pour tant de ſoin, cruel, tu ne t'eſmeus,</orig>
-              <reg resp="#relecture-claude">Et si pour tant de soin, cruel, tu ne t'émeus,</reg>
+              <reg>Et si pour tant de soin, cruel, tu ne t'émeus,</reg>
             </seg>
           </l>
           <l>
@@ -6568,7 +6560,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1000">
               <orig><lb/>Auec ſes pleurs eſteints les feux que tu reſpans</orig>
-              <reg resp="#relecture-claude">Avec ses pleurs éteints les feux que tu répands</reg>
+              <reg>Avec ses pleurs éteints les feux que tu répands</reg>
             </seg>
           </l>
           <l>
@@ -6600,7 +6592,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1005">
               <orig><lb/>De la ville vaincue, ou l'honneur du Senàt</orig>
-              <reg resp="#relecture-claude">De la ville vaincue, où l'honneur du Sénat</reg>
+              <reg>De la ville vaincue, où l'honneur du Sénat</reg>
             </seg>
           </l>
           <l>
@@ -6618,7 +6610,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1008">
               <orig><lb/>Et deffens ſon corps mort que la faim a rauy</orig>
-              <reg resp="#relecture-claude">Et défends son corps mort que la faim a ravi</reg>
+              <reg>Et défends son corps mort que la faim a ravi</reg>
             </seg>
           </l>
           <l>
@@ -6630,13 +6622,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1010">
               <orig><lb/>Conſerue luy la pierre, honneur de ſet murailles,</orig>
-              <reg resp="#relecture-claude">Conserve lui la pierre, honneur de ses murailles,</reg>
+              <reg>Conserve lui la pierre, honneur de ses murailles,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1011">
               <orig><lb/>Pour orner de tombeau ſes triſtes funerailles:</orig>
-              <reg resp="#relecture-claude">Pour orner de tombeau ses tristes funérailles:</reg>
+              <reg>Pour orner de tombeau ses tristes funérailles:</reg>
             </seg>
           </l>
           <l>
@@ -6702,7 +6694,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1021">
               <orig><lb/>Puis ſes peuples liguez ſouz ſon nom rengera:</orig>
-              <reg resp="#relecture-claude">Puis ses peuples ligués sous son nom rangera:</reg>
+              <reg>Puis ses peuples ligués sous son nom rangera:</reg>
             </seg>
           </l>
           <l>
@@ -6746,13 +6738,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1028">
               <orig><lb/>C'eſt luy que i'ay choiſi és feux plus eſpurez</orig>
-              <reg resp="#relecture-claude">C'est lui que j'ai choisi ès feux plus épurés</reg>
+              <reg>C'est lui que j'ai choisi ès feux plus épurés</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1029">
               <orig><lb/>Des eſprits eternels dans le ciel preparez,</orig>
-              <reg resp="#relecture-claude">Des esprits éternels dans le ciel préparés,</reg>
+              <reg>Des esprits éternels dans le ciel préparés,</reg>
             </seg>
           </l>
           <l>
@@ -6778,7 +6770,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1033">
               <orig><lb/>Paur apprendre à regner, pour apres de rechef</orig>
-              <reg resp="#relecture-claude">Pour apprendre à régner, pour après derechef</reg>
+              <reg>Pour apprendre à régner, pour après derechef</reg>
             </seg>
           </l>
           <l>
@@ -6889,13 +6881,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1050">
               <orig><lb/>Secouru de ſoy ſeul, &amp; des Dieux tutelaires,</orig>
-              <reg resp="#relecture-claude">Secouru de soi seul, et des Dieux tutélaires,</reg>
+              <reg>Secouru de soi seul, et des Dieux tutélaires,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1051">
               <orig><lb/>Et le ſeul argument des brocars populaires,</orig>
-              <reg resp="#relecture-claude">Et le seul argument des brocards populaires,</reg>
+              <reg>Et le seul argument des brocards populaires,</reg>
             </seg>
           </l>
           <l>
@@ -6939,19 +6931,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1058">
               <orig><lb/>Penetrant dans les cœurs de la France esblouie,</orig>
-              <reg resp="#relecture-claude">Pénétrant dans les cœurs de la France éblouie,</reg>
+              <reg>Pénétrant dans les cœurs de la France éblouie,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1059">
               <orig><lb/>Et qui a tout à coup ſa face reſiouie:</orig>
-              <reg resp="#relecture-claude">Et qui a tout à coup sa face réjouie:</reg>
+              <reg>Et qui a tout à coup sa face réjouie:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1060">
               <orig><lb/>Comme quand Apollon viſitant ſa Delos</orig>
-              <reg resp="#relecture-claude">Comme quand Apollon visitant sa Délos</reg>
+              <reg>Comme quand Apollon visitant sa Délos</reg>
             </seg>
           </l>
           <l>
@@ -6963,7 +6955,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1062">
               <orig><lb/>De la mer d'alentour, l'iſle par les prairies</orig>
-              <reg resp="#relecture-claude">De la mer d'alentour, l'île par les prairies</reg>
+              <reg>De la mer d'alentour, l'île par les prairies</reg>
             </seg>
           </l>
           <l>
@@ -7007,7 +6999,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1069">
               <orig><lb/>Tempere la rigueur de ſes bouillants eſpris,</orig>
-              <reg resp="#relecture-claude">Tempère la rigueur de ses bouillants esprits,</reg>
+              <reg>Tempère la rigueur de ses bouillants esprits,</reg>
             </seg>
           </l>
         </lg>
@@ -7076,7 +7068,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1079">
               <orig><lb/>D'Eury, rangeant ſon camp que Fortune accompagne,</orig>
-              <reg resp="#relecture-claude">D'Ivry, rangeant son camp que Fortune accompagne,</reg>
+              <reg>D'Ivry, rangeant son camp que Fortune accompagne,</reg>
             </seg>
           </l>
           <l>
@@ -7120,13 +7112,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1086">
               <orig><lb/>Ja les deux eſcadrons en bataille rengee</orig>
-              <reg resp="#relecture-claude">Jà les deux escadrons en bataille rangée</reg>
+              <reg>Jà les deux escadrons en bataille rangée</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1087">
               <orig><lb/>Seront preſts de choquer de force encouragee,</orig>
-              <reg resp="#relecture-claude">Seront prêts de choquer de force encouragée,</reg>
+              <reg>Seront prêts de choquer de force encouragée,</reg>
             </seg>
           </l>
           <l>
@@ -7162,7 +7154,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1093">
               <orig><lb/>Lors qu'ayant ia du ciel ceſte victoire en don</orig>
-              <reg resp="#relecture-claude">Lorsqu'ayant jà du ciel cette victoire en don</reg>
+              <reg>Lorsqu'ayant jà du ciel cette victoire en don</reg>
             </seg>
           </l>
           <l>
@@ -7198,7 +7190,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1098">
               <orig><lb/>O, qu'elle viue ardeur ſes vertus eſpoinçonne,</orig>
-              <reg resp="#relecture-claude">Ô, quelle vive ardeur ses vertus époinçonne,</reg>
+              <reg>Ô, quelle vive ardeur ses vertus époinçonne,</reg>
             </seg>
           </l>
           <l>
@@ -7248,7 +7240,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1106">
               <orig><lb/>Noblement acheptee, ô que maint chef d'eſlite</orig>
-              <reg resp="#relecture-claude">Noblement achetée, ô que maint chef d'élite</reg>
+              <reg>Noblement achetée, ô que maint chef d'élite</reg>
             </seg>
           </l>
           <l>
@@ -7260,13 +7252,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1108">
               <orig><lb/>Et luy plus acharné qu'vn lyon Getulois,</orig>
-              <reg resp="#relecture-claude">Et lui plus acharné qu'un lion Gétulois,</reg>
+              <reg>Et lui plus acharné qu'un lion Gétulois,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1109">
               <orig><lb/>Receuant &amp; donnant, &amp; vaincueur toutesfois,</orig>
-              <reg resp="#relecture-claude">Recevant et donnant, et vainqueur toutefois,</reg>
+              <reg>Recevant et donnant, et vainqueur toutefois,</reg>
             </seg>
           </l>
           <l>
@@ -7278,7 +7270,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1111">
               <orig><lb/>Qu'on le meſcognoiſtra tout couuert de pouſſiere,</orig>
-              <reg resp="#relecture-claude">Qu'on le méconnaîtra tout couvert de poussière,</reg>
+              <reg>Qu'on le méconnaîtra tout couvert de poussière,</reg>
             </seg>
           </l>
           <l>
@@ -7302,7 +7294,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1115">
               <orig><lb/>De l'Eſpagnol fuyart, de noz guerres la ſource.</orig>
-              <reg resp="#relecture-claude">De l'Espagnol fuyard, de nos guerres la source.</reg>
+              <reg>De l'Espagnol fuyard, de nos guerres la source.</reg>
             </seg>
           </l>
         </lg>
@@ -7316,7 +7308,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1117">
               <orig><lb/>Qui ſont à la conduitte &amp; au conſeil duiſans,</orig>
-              <reg resp="#relecture-claude">Qui sont à la conduite et au conseil duisants,</reg>
+              <reg>Qui sont à la conduite et au conseil duisants,</reg>
             </seg>
           </l>
           <l>
@@ -7328,7 +7320,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1119">
               <orig><lb/>Soit de vaillant ſoudart, ſoit de grand capitaine,</orig>
-              <reg resp="#relecture-claude">Soit de vaillant soudard, soit de grand capitaine,</reg>
+              <reg>Soit de vaillant soudard, soit de grand capitaine,</reg>
             </seg>
           </l>
           <l>
@@ -7377,7 +7369,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1126">
               <orig><lb/>Et ſa vie fuitiue, vne autre part preſſee</orig>
-              <reg resp="#relecture-claude">Et sa vie fuitive, une autre part pressée</reg>
+              <reg>Et sa vie fuitive, une autre part pressée</reg>
             </seg>
           </l>
           <l>
@@ -7389,7 +7381,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1128">
               <orig><lb/>Fondra deſſouz ſon œil, &amp; le rendra donté</orig>
-              <reg resp="#relecture-claude">Fondra dessous son œil, et le rendra dompté</reg>
+              <reg>Fondra dessous son œil, et le rendra dompté</reg>
             </seg>
           </l>
           <l>
@@ -7403,7 +7395,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1130">
               <orig><lb/>C'eſt lors que ce grand Prince aura pleine victoire</orig>
-              <reg resp="#relecture-claude">C'est lors que ce grand Prince aura pleine victoire</reg>
+              <reg>C'est lors que ce grand Prince aura pleine victoire</reg>
             </seg>
           </l>
           <l>
@@ -7433,7 +7425,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1135">
               <orig><lb/>Ie rendray d'vn ſainct feu ſa teſte couronnee,</orig>
-              <reg resp="#relecture-claude">Je rendrai d'un saint feu sa tête couronnée,</reg>
+              <reg>Je rendrai d'un saint feu sa tête couronnée,</reg>
             </seg>
           </l>
           <l>
@@ -7457,7 +7449,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1139">
               <orig><lb/>Il monſtrera qu'aux Dieux ne pleut onc la contrainte.</orig>
-              <reg resp="#relecture-claude">Il montrera qu'aux Dieux ne plut onc la contrainte.</reg>
+              <reg>Il montrera qu'aux Dieux ne plut onc la contrainte.</reg>
             </seg>
           </l>
           <l>
@@ -7475,7 +7467,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1142">
               <orig><lb/>Rare preſent des cieux: Ton bon Demon à l'heure</orig>
-              <reg resp="#relecture-claude">Rare présent des cieux: Ton bon Démon à l'heure</reg>
+              <reg>Rare présent des cieux: Ton bon Démon à l'heure</reg>
             </seg>
           </l>
           <l>
@@ -7501,7 +7493,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1146">
               <orig><lb/>Pour gage ie donray ſa bonté non voilee,</orig>
-              <reg resp="#relecture-claude">Pour gage je donrai sa bonté non voilée,</reg>
+              <reg>Pour gage je donrai sa bonté non voilée,</reg>
             </seg>
           </l>
           <l>
@@ -7527,7 +7519,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1150">
               <orig><lb/>Lors ſon peuple appaiſé &amp; ſes villes laſſees</orig>
-              <reg resp="#relecture-claude">Lors son peuple apaisé et ses villes lassées</reg>
+              <reg>Lors son peuple apaisé et ses villes lassées</reg>
             </seg>
           </l>
           <l>
@@ -7575,7 +7567,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1157">
               <orig><lb/>Sur les monts Pyrenez, mainte &amp; mainte toiſon</orig>
-              <reg resp="#relecture-claude">Sur les monts Pyrénées, mainte et mainte toison</reg>
+              <reg>Sur les monts Pyrénées, mainte et mainte toison</reg>
             </seg>
           </l>
           <l>
@@ -7611,7 +7603,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1163">
               <orig><lb/>Les fleuues en la mer auancent leurs carrieres,</orig>
-              <reg resp="#relecture-claude">Les fleuves en la mer avancent leurs carrières,</reg>
+              <reg>Les fleuves en la mer avancent leurs carrières,</reg>
             </seg>
           </l>
           <l>
@@ -7655,7 +7647,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1170">
               <orig><lb/>Mais Lutece ſur tout, ceſte Roine du monde,</orig>
-              <reg resp="#relecture-claude">Mais Lutèce surtout, cette Reine du monde,</reg>
+              <reg>Mais Lutèce surtout, cette Reine du monde,</reg>
             </seg>
           </l>
           <l>
@@ -7667,7 +7659,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1172">
               <orig><lb/>Qu'elle n'a fait ſemblant de feinte auparauant,</orig>
-              <reg resp="#relecture-claude">Qu'elle n'a fait semblant de feinte auparavant,</reg>
+              <reg>Qu'elle n'a fait semblant de feinte auparavant,</reg>
             </seg>
           </l>
           <l>
@@ -7679,7 +7671,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1174">
               <orig><lb/>Pour receuoir ſon cœur: Ainſi qu'vne bergere</orig>
-              <reg resp="#relecture-claude">Pour recevoir son cœur: Ainsi qu'une bergère</reg>
+              <reg>Pour recevoir son cœur: Ainsi qu'une bergère</reg>
             </seg>
           </l>
           <l>
@@ -7758,7 +7750,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1186">
               <orig><lb/>Courtiſant ſon aimee, aſſeuroit l'eſperance</orig>
-              <reg resp="#relecture-claude">Courtisant son aimée, assurait l'espérance</reg>
+              <reg>Courtisant son aimée, assurait l'espérance</reg>
             </seg>
           </l>
           <l>
@@ -7806,7 +7798,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1194">
               <orig><lb/>Voyant ſans bruit &amp; ſang plus vraye qu'eſperee,</orig>
-              <reg resp="#relecture-claude">Voyant sans bruit et sang plus vraie qu'espérée,</reg>
+              <reg>Voyant sans bruit et sang plus vraie qu'espérée,</reg>
             </seg>
           </l>
           <l>
@@ -7850,7 +7842,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1201">
               <orig><lb/>Qui cerclera l'Eſpagne aux chainons de ſes loix.</orig>
-              <reg resp="#relecture-claude">Qui cerclera l'Espagne aux chaînons de ses lois.</reg>
+              <reg>Qui cerclera l'Espagne aux chaînons de ses lois.</reg>
             </seg>
           </l>
         </lg>
@@ -7894,13 +7886,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1208">
               <orig><lb/>Reformé de ſes mœurs. Retirez vous meſchans,</orig>
-              <reg resp="#relecture-claude">Réformé de ses mœurs. Retirez vous méchants,</reg>
+              <reg>Réformé de ses mœurs. Retirez vous méchants,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1209">
               <orig><lb/>Qui de pretextes ſaincts voilez voz nuz trenchans,</orig>
-              <reg resp="#relecture-claude">Qui de prétextes saints voilez vos nus tranchants,</reg>
+              <reg>Qui de prétextes saints voilez vos nus tranchants,</reg>
             </seg>
           </l>
         </lg>
@@ -7924,13 +7916,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1212">
               <orig><lb/>Les plus beaux ornemens qui reparoient les lys</orig>
-              <reg resp="#relecture-claude">Les plus beaux ornements qui réparaient les lis</reg>
+              <reg>Les plus beaux ornements qui réparaient les lis</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1213">
               <orig><lb/>Seront ornez par luy de nouueau restablis,</orig>
-              <reg resp="#relecture-claude">Seront ornés par lui de nouveau rétablis,</reg>
+              <reg>Seront ornés par lui de nouveau rétablis,</reg>
             </seg>
           </l>
           <l>
@@ -8016,7 +8008,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1227">
               <orig><lb/>Qui deployent ſouz luy leur valeur confirmee</orig>
-              <reg resp="#relecture-claude">Qui déploient sous lui leur valeur confirmée</reg>
+              <reg>Qui déploient sous lui leur valeur confirmée</reg>
             </seg>
           </l>
           <l>
@@ -8054,7 +8046,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1233">
               <orig><lb/>Qui vous laiſſez rauir aux philtres meſurez</orig>
-              <reg resp="#relecture-claude">Qui vous laissez ravir aux philtres mesurés</reg>
+              <reg>Qui vous laissez ravir aux philtres mesurés</reg>
             </seg>
           </l>
           <l>
@@ -8078,7 +8070,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1237">
               <orig><lb/>Voz deſtins ſont liez auec ceux des Henrys,</orig>
-              <reg resp="#relecture-claude">Vos destins sont liés avec ceux des Henris,</reg>
+              <reg>Vos destins sont liés avec ceux des Henris,</reg>
             </seg>
           </l>
         </lg>
@@ -8088,7 +8080,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1238">
               <orig><lb/>De leurs viues vertus les ſeuls herauts vous eſtes,</orig>
-              <reg resp="#relecture-claude">De leurs vives vertus les seuls hérauts vous êtes,</reg>
+              <reg>De leurs vives vertus les seuls hérauts vous êtes,</reg>
             </seg>
           </l>
           <l>
@@ -8138,13 +8130,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1246">
               <orig><lb/>Des lauriers entaſſez, comme vne foreſt grande,</orig>
-              <reg resp="#relecture-claude">Des lauriers entassés, comme une forêt grande,</reg>
+              <reg>Des lauriers entassés, comme une forêt grande,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1247">
               <orig><lb/>Qui plus d'vn bucheron pour la couper demande,</orig>
-              <reg resp="#relecture-claude">Qui plus d'un bûcheron pour la couper demande,</reg>
+              <reg>Qui plus d'un bûcheron pour la couper demande,</reg>
             </seg>
           </l>
           <l>
@@ -8170,7 +8162,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1251">
               <orig><lb/>Ses honneurs triomphans par tout le monde porte?</orig>
-              <reg resp="#relecture-claude">Ses honneurs triomphants par tout le monde porte?</reg>
+              <reg>Ses honneurs triomphants par tout le monde porte?</reg>
             </seg>
           </l>
           <l>
@@ -8214,7 +8206,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1258">
               <orig><lb/>Eſpargnant ſa rigueur &amp; ſes forces guerrieres,</orig>
-              <reg resp="#relecture-claude">Épargnant sa rigueur et ses forces guerrières,</reg>
+              <reg>Épargnant sa rigueur et ses forces guerrières,</reg>
             </seg>
           </l>
           <l>
@@ -8258,7 +8250,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1265">
               <orig><lb/>Des meſtiers, des traffics, aſſeurez des hazars</orig>
-              <reg resp="#relecture-claude">Des métiers, des trafics, assurés des hasards</reg>
+              <reg>Des métiers, des trafics, assurés des hasards</reg>
             </seg>
           </l>
         </lg>
@@ -8301,31 +8293,31 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1271">
               <orig><lb/>Trop mis à non-chaloir: Aux riues oportunes</orig>
-              <reg resp="#relecture-claude">Trop mis à non-chaloir: Aux rives opportunes</reg>
+              <reg>Trop mis à non-chaloir: Aux rives opportunes</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1272">
               <orig><lb/>Baſtira des autels, reſtablira les vœux,</orig>
-              <reg resp="#relecture-claude">Bâtira des autels, rétablira les vœux,</reg>
+              <reg>Bâtira des autels, rétablira les vœux,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1273">
               <orig><lb/>Et aux Phares eſteints ralumera les feux,</orig>
-              <reg resp="#relecture-claude">Et aux Phares éteints rallumera les feux,</reg>
+              <reg>Et aux Phares éteints rallumera les feux,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1274">
               <orig><lb/>Les vens rendra François, françoiſes les eſtoiles,</orig>
-              <reg resp="#relecture-claude">Les vents rendra Français, françaises les étoiles,</reg>
+              <reg>Les vents rendra Français, françaises les étoiles,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1275">
               <orig><lb/>Et les ports deſertez fera blanchir de voiles,</orig>
-              <reg resp="#relecture-claude">Et les ports désertés fera blanchir de voiles,</reg>
+              <reg>Et les ports désertés fera blanchir de voiles,</reg>
             </seg>
           </l>
         </lg>
@@ -8351,19 +8343,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1279">
               <orig><lb/>Pour reprendre les forts de ſa France Antartique,</orig>
-              <reg resp="#relecture-claude">Pour reprendre les forts de sa France Antarctique,</reg>
+              <reg>Pour reprendre les forts de sa France Antarctique,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1280">
               <orig><lb/>Et pour paſſer plus outre, ou les riches butins</orig>
-              <reg resp="#relecture-claude">Et pour passer plus outre, où les riches butins</reg>
+              <reg>Et pour passer plus outre, où les riches butins</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1281">
               <orig><lb/>Dans le ſein de Thetys naiſſent tous les matins.</orig>
-              <reg resp="#relecture-norm">Dans le sein de Thétys naissent tous les matins.</reg>
+              <reg>Dans le sein de Thétys naissent tous les matins.</reg>
             </seg>
           </l>
         </lg>
@@ -8395,7 +8387,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1286">
               <orig><lb/>Auec les Rois ſacrez, chef de leur ſaincte trope,</orig>
-              <reg resp="#relecture-claude">Avec les Rois sacrés, chef de leur sainte troupe,</reg>
+              <reg>Avec les Rois sacrés, chef de leur sainte troupe,</reg>
             </seg>
           </l>
           <l>
@@ -8470,7 +8462,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1297">
               <orig><lb/>Enfans de mon Hercule, eſſayeZ les moyens</orig>
-              <reg resp="#relecture-claude">Enfants de mon Hercule, essayez les moyens</reg>
+              <reg>Enfants de mon Hercule, essayez les moyens</reg>
             </seg>
           </l>
           <l>
@@ -8482,7 +8474,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1299">
               <orig><lb/>Reparez de rechef les ruines de Troye.</orig>
-              <reg resp="#relecture-claude">Réparez derechef les ruines de Troie.</reg>
+              <reg>Réparez derechef les ruines de Troie.</reg>
             </seg>
           </l>
         </lg>
@@ -8502,7 +8494,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1302">
               <orig><lb/>A la charge, à l'aſſaut, &amp; animez voz armes</orig>
-              <reg resp="#relecture-claude">À la charge, à l'assaut, et animez vos armes</reg>
+              <reg>À la charge, à l'assaut, et animez vos armes</reg>
             </seg>
           </l>
           <l>
@@ -8520,7 +8512,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1305">
               <orig><lb/>La poincte des diſcors qui vous ſouloient nourrir,</orig>
-              <reg resp="#relecture-claude">La pointe des discords qui vous soulaient nourrir,</reg>
+              <reg>La pointe des discords qui vous soulaient nourrir,</reg>
             </seg>
           </l>
           <l>
@@ -8564,13 +8556,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1312">
               <orig><lb/>Venant, voyant, vainquant: que la Proſperité</orig>
-              <reg resp="#relecture-claude">Venant, voyant, vainquant: que la Prospérité</reg>
+              <reg>Venant, voyant, vainquant: que la Prospérité</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1313">
               <orig><lb/>Præuienne ſa Fortune, &amp; ſa Celerité.</orig>
-              <reg resp="#relecture-claude">Prévienne sa Fortune, et sa Célérité.</reg>
+              <reg>Prévienne sa Fortune, et sa Célérité.</reg>
             </seg>
           </l>
         </lg>
@@ -8584,13 +8576,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1315">
               <orig><lb/>D'vn front ambicieux qui les Nues menace,</orig>
-              <reg resp="#relecture-claude">D'un front ambitieux qui les Nues menace,</reg>
+              <reg>D'un front ambitieux qui les Nues menace,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1316">
               <orig><lb/>Il l'aſsiege, &amp; la prene, afin que ſon bon-heur</orig>
-              <reg resp="#relecture-claude">Il l'assiège, et la prenne, afin que son bonheur</reg>
+              <reg>Il l'assiège, et la prenne, afin que son bonheur</reg>
             </seg>
           </l>
           <l>
@@ -8604,19 +8596,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1318">
               <orig><lb/>Qui voudra l'aſſaillir combate des Trofees,</orig>
-              <reg resp="#relecture-claude">Qui voudra l'assaillir combatte des Trophées,</reg>
+              <reg>Qui voudra l'assaillir combatte des Trophées,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1319">
               <orig><lb/>Combate les Vertus pour ſa gloire eſchauffees:</orig>
-              <reg resp="#relecture-claude">Combatte les Vertus pour sa gloire échauffées:</reg>
+              <reg>Combatte les Vertus pour sa gloire échauffées:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1320">
               <orig><lb/>Que ſes lauriere conquis ſoient nombrez de ſes pas,</orig>
-              <reg resp="#relecture-claude">Que ses lauriers conquis soient nombrés de ses pas,</reg>
+              <reg>Que ses lauriers conquis soient nombrés de ses pas,</reg>
             </seg>
           </l>
           <l>
@@ -8632,7 +8624,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1322">
               <orig><lb/>Qu'en fin l'Alme Victoire ayant rongné ſon aiſle,</orig>
-              <reg resp="#relecture-claude">Qu'enfin l'Alme Victoire ayant rogné son aile,</reg>
+              <reg>Qu'enfin l'Alme Victoire ayant rogné son aile,</reg>
             </seg>
           </l>
           <l>
@@ -8674,7 +8666,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1329">
               <orig><lb/>L'enuoira publier noz honneurs immortels,</orig>
-              <reg resp="#relecture-claude">L'enverra publier nos honneurs immortels,</reg>
+              <reg>L'enverra publier nos honneurs immortels,</reg>
             </seg>
           </l>
           <l>
@@ -8712,7 +8704,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1335">
               <orig><lb/>Eſpargne tes rigueurs, &amp; rappellant la grace,</orig>
-              <reg resp="#relecture-claude">Épargne tes rigueurs, et rappelant la grâce,</reg>
+              <reg>Épargne tes rigueurs, et rappelant la grâce,</reg>
             </seg>
           </l>
           <l>
@@ -8736,13 +8728,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1339">
               <orig><lb/>Souz le cercle dernier, qui tes forces n'eſpreuue,</orig>
-              <reg resp="#relecture-claude">Sous le cercle dernier, qui tes forces n'éprouve,</reg>
+              <reg>Sous le cercle dernier, qui tes forces n'éprouve,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1340">
               <orig><lb/>Et Rhee tous les ans puiſſe à toy reuenir,</orig>
-              <reg resp="#relecture-claude">Et Rhée tous les ans puisse à toi revenir,</reg>
+              <reg>Et Rhée tous les ans puisse à toi revenir,</reg>
             </seg>
           </l>
           <l>
@@ -8774,13 +8766,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1345">
               <orig><lb/>Deſpeſcha le Diſcort de rages enflammé,</orig>
-              <reg resp="#relecture-claude">Dépêcha le Discord de rages enflammé,</reg>
+              <reg>Dépêcha le Discord de rages enflammé,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1346">
               <orig><lb/>Mars mit France en fureur, &amp; chez elle il l'employe,</orig>
-              <reg resp="#relecture-claude">Mars mit France en fureur, et chez elle il l'emploie,</reg>
+              <reg>Mars mit France en fureur, et chez elle il l'emploie,</reg>
             </seg>
           </l>
           <l>
@@ -8825,14 +8817,14 @@
             <reg>FIN.</reg>
           </seg>
         </p>
-        <p><seg xml:id="lesdestineesdela00bine_s1353"><orig><lb/><hi rend="drop-capital">R</hi>ONSARD apres ſa mort, laiſſa ce fragment du Poëme de<lb/>la Loy, qu'il eſperoit acheuer à l'honneur du Roy, lors<lb/>ſeulement Roy de Nauarre: lequel, pour auoir eſté com¬<lb/>me vn oracle de ſon aduenue à la Couronne de France,</orig><reg resp="#relecture-claude">RONSARD après sa mort, laissa ce fragment du Poème de la Loi, qu'il espérait achever à l'honneur du Roi, lors seulement Roi de Navarre: lequel, pour avoir été comme un oracle de son advenue à la Couronne de France,</reg></seg><seg xml:id="lesdestineesdela00bine_s1354"><orig><lb/>nous n'auons voulu cacher plus longuement, n'ayant eſté loi¬<lb/>ſible de le publier en l'impreſſion de ſes œuures, du viuant du<lb/>feu Roy, la raiſon du temps,</orig><reg>nous n'avons voulu cacher plus longuement, n'ayant été loisible de le publier en l'impression de ses œuvres, du vivant du feu Roi, la raison du temps,</reg></seg> <seg xml:id="lesdestineesdela00bine_s1355"><orig>&amp; l'eſtat des affaires y contre¬<lb/>diſants lors.</orig><reg resp="#relecture-claude">et l'état des affaires y contredisant lors.</reg></seg></p>
+        <p><seg xml:id="lesdestineesdela00bine_s1353"><orig><lb/><hi rend="drop-capital">R</hi>ONSARD apres ſa mort, laiſſa ce fragment du Poëme de<lb/>la Loy, qu'il eſperoit acheuer à l'honneur du Roy, lors<lb/>ſeulement Roy de Nauarre: lequel, pour auoir eſté com¬<lb/>me vn oracle de ſon aduenue à la Couronne de France,</orig><reg>RONSARD après sa mort, laissa ce fragment du Poème de la Loi, qu'il espérait achever à l'honneur du Roi, lors seulement Roi de Navarre: lequel, pour avoir été comme un oracle de son advenue à la Couronne de France,</reg></seg><seg xml:id="lesdestineesdela00bine_s1354"><orig><lb/>nous n'auons voulu cacher plus longuement, n'ayant eſté loi¬<lb/>ſible de le publier en l'impreſſion de ſes œuures, du viuant du<lb/>feu Roy, la raiſon du temps,</orig><reg>nous n'avons voulu cacher plus longuement, n'ayant été loisible de le publier en l'impression de ses œuvres, du vivant du feu Roi, la raison du temps,</reg></seg> <seg xml:id="lesdestineesdela00bine_s1355"><orig>&amp; l'eſtat des affaires y contre¬<lb/>diſants lors.</orig><reg>et l'état des affaires y contredisant lors.</reg></seg></p>
       </div>
       <div>
         <pb facs="https://iiif.archive.org/image/iiif/3/lesdestineesdela00bine%2Flesdestineesdela00bine_jp2.zip%2Flesdestineesdela00bine_jp2%2Flesdestineesdela00bine_0059.jp2/full/max/0/default.jpg" n="59" corresp="https://iiif.archive.org/iiif/lesdestineesdela00bine$58/canvas"/>
         <head>
           <seg xml:id="lesdestineesdela00bine_s1356">
             <orig><lb/>LE FRAGMENT<lb/>DV POEME DE LA LOY,<lb/>DE P. DE RONSARD,<lb/>Gentil-homme Vandômois.</orig>
-            <reg resp="#relecture-claude">LE FRAGMENT DU POÈME DE LA LOI, DE P. DE RONSARD, Gentilhomme Vendômois.</reg>
+            <reg>LE FRAGMENT DU POÈME DE LA LOI, DE P. DE RONSARD, Gentilhomme Vendômois.</reg>
           </seg>
         </head>
         <head>
@@ -8899,25 +8891,25 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1367">
               <orig><lb/>Tu ne liras icy les amours inſenſees</orig>
-              <reg resp="#relecture-claude">Tu ne liras ici les amours insensées</reg>
+              <reg>Tu ne liras ici les amours insensées</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1368">
               <orig><lb/>Des mondains tourmentez de friuoles penſees,</orig>
-              <reg resp="#relecture-claude">Des mondains tourmentés de frivoles pensées,</reg>
+              <reg>Des mondains tourmentés de frivoles pensées,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1369">
               <orig><lb/>Mais d'vn peuple qui tremble effroyé de la Loy,</orig>
-              <reg resp="#relecture-claude">Mais d'un peuple qui tremble effrayé de la Loi,</reg>
+              <reg>Mais d'un peuple qui tremble effrayé de la Loi,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1370">
               <orig><lb/>Que Dieu pere eternel eſcriuit de ſon doy.</orig>
-              <reg resp="#relecture-claude">Que Dieu père éternel écrivit de son doigt.</reg>
+              <reg>Que Dieu père éternel écrivit de son doigt.</reg>
             </seg>
           </l>
         </lg>
@@ -8928,19 +8920,19 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1371">
               <orig><lb/>Vn rocher s'ſleuoit au milieu d'vne plaine,</orig>
-              <reg resp="#relecture-claude">Un rocher s'élevait au milieu d'une plaine,</reg>
+              <reg>Un rocher s'élevait au milieu d'une plaine,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1372">
               <orig><lb/>Effroyable d'horreur, &amp; d'vne vaſte areine,</orig>
-              <reg resp="#relecture-claude">Effroyable d'horreur, et d'une vaste arène,</reg>
+              <reg>Effroyable d'horreur, et d'une vaste arène,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1373">
               <orig><lb/>Haut rocher deſerté, dont le ſommet pointu</orig>
-              <reg resp="#relecture-claude">Haut rocher déserté, dont le sommet pointu</reg>
+              <reg>Haut rocher déserté, dont le sommet pointu</reg>
             </seg>
           </l>
           <l>
@@ -8966,7 +8958,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1377">
               <orig><lb/>Bouillonnant, eſtonnoit les voiſins d'alentour,</orig>
-              <reg resp="#relecture-claude">Bouillonnant, étonnait les voisins d'alentour,</reg>
+              <reg>Bouillonnant, étonnait les voisins d'alentour,</reg>
             </seg>
           </l>
           <l>
@@ -8980,7 +8972,7 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1379">
               <orig><lb/>Le Ciel pour ce iour-là ſerenoit la montagne,</orig>
-              <reg resp="#relecture-claude">Le Ciel pour ce jour-là sérénait la montagne,</reg>
+              <reg>Le Ciel pour ce jour-là sérénait la montagne,</reg>
             </seg>
           </l>
           <l>
@@ -9022,13 +9014,13 @@
           <l>
             <seg xml:id="lesdestineesdela00bine_s1386">
               <orig><lb/>Luy reſueillant l'eſprit: Marche mon cher ſoucy,</orig>
-              <reg resp="#relecture-claude">Lui réveillant l'esprit: Marche mon cher souci,</reg>
+              <reg>Lui réveillant l'esprit: Marche mon cher souci,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="lesdestineesdela00bine_s1387">
               <orig><lb/>Grimpe au ſommet du mont, &amp; attẽs que ie viẽne.</orig>
-              <reg resp="#relecture-claude">Grimpe au sommet du mont, et attends que je vienne.</reg>
+              <reg>Grimpe au sommet du mont, et attends que je vienne.</reg>
             </seg>
           </l>
         </lg>
@@ -9078,14 +9070,14 @@
         <head>
           <seg xml:id="lesdestineesdela00bine_s1394">
             <orig><lb/>LE IVSTE<lb/>BANNISSEMENT<lb/>DES IESVITES HORS DV<lb/>ROYAVME DE FRANCE.</orig>
-            <reg resp="#relecture-claude">LE JUSTE BANNISSEMENT DES JÉSUITES HORS DU ROYAUME DE FRANCE.</reg>
+            <reg>LE JUSTE BANNISSEMENT DES JÉSUITES HORS DU ROYAUME DE FRANCE.</reg>
           </seg>
         </head>
         <figure/>
         <p rend="styled">
           <seg xml:id="lesdestineesdela00bine_s1395">
             <orig><lb/>A PARIS,<lb/>Chez IAMET METTAYER, &amp; PIERRE<lb/>L'HVILLIER, Imprimeurs &amp; Libraires<lb/>ordinaires du Roy.</orig>
-            <reg resp="#relecture-claude">À PARIS, Chez JAMET METTAYER, et PIERRE L'HUILLIER, Imprimeurs et Libraires ordinaires du Roi.</reg>
+            <reg>À PARIS, Chez JAMET METTAYER, et PIERRE L'HUILLIER, Imprimeurs et Libraires ordinaires du Roi.</reg>
           </seg>
           <seg xml:id="lesdestineesdela00bine_s1396">
             <orig><lb/>M. D. XCV.</orig>

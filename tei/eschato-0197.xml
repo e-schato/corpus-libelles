@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="36">36 images</measure>
@@ -82,12 +74,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -185,7 +177,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -231,11 +223,11 @@
             </seg>
             <seg xml:id="articlesetcondit00neth_s3">
               <orig><lb/>TRAICTE' FAICT ET CON¬<lb/>clu entre l'Alteſſe du PRINCE DE PAR¬<lb/>ME, Plaiſance, &amp;c. Lieutenant, Gouuer¬<lb/>neur &amp; Capitaine general és pays de parde¬<lb/>ça au nom de ſa MAIESTE', comme Duc</orig>
-              <reg resp="#relecture-norm">TRAITÉ FAIT ET CONclu entre l'Altesse du PRINCE DE PARME, Plaisance, etc. Lieutenant, Gouverneur et Capitaine général ès pays de par-deçà au nom de sa MAJESTÉ, comme Duc</reg>
+              <reg>TRAITÉ FAIT ET CONclu entre l'Altesse du PRINCE DE PARME, Plaisance, etc. Lieutenant, Gouverneur et Capitaine général ès pays de par-deçà au nom de sa MAJESTÉ, comme Duc</reg>
             </seg>
             <seg xml:id="articlesetcondit00neth_s4">
               <orig><lb/>de Brabant, &amp; Marquis du ſainct Empire</orig>
-              <reg resp="#relecture-claude">de Brabant, et Marquis du Saint-Empire</reg>
+              <reg>de Brabant, et Marquis du Saint-Empire</reg>
             </seg>
             <seg xml:id="articlesetcondit00neth_s5">
               <orig><lb/>d'vne part; &amp; la ville d'Anuers, d'autre part;</orig>
@@ -251,7 +243,7 @@
             </seg>
             <seg xml:id="articlesetcondit00neth_s8">
               <orig><lb/>Chez Iean Richer, ruë ſainct Iean de Latran,</orig>
-              <reg resp="#relecture-claude">Chez Jean Richer, rue Saint-Jean-de-Latran,</reg>
+              <reg>Chez Jean Richer, rue Saint-Jean-de-Latran,</reg>
             </seg>
             <seg xml:id="articlesetcondit00neth_s9">
               <orig><lb/>à l'arbre Verdoyant.</orig>
@@ -333,7 +325,7 @@
             <reg>VI.</reg>
           </seg>
         </head>
-        <p><seg xml:id="articlesetcondit00neth_s66"><orig><lb/>ET cõme la volonté du Roy n'eſt pas de de¬<lb/>peupler ceſte ville tant principalle fondee ſur<lb/>traffique &amp; marchãdiſe, ny rigoureuſemẽt en¬<lb/>chaſſer ceux qui y ſont: tous leſdits bourgeois<lb/>&amp; inhabitans y pourront continuer leur reſi¬<lb/>dẽce l'eſpace de quatre ans entiers,</orig><reg resp="#relecture-claude">ET comme la volonté du Roi n'est pas de dépeupler cette ville tant principale fondée sur trafic et marchandise, ni rigoureusement en chasser ceux qui y sont: tous lesdits bourgeois et inhabitants y pourront continuer leur résidence l'espace de quatre ans entiers,</reg></seg> <seg xml:id="articlesetcondit00neth_s67"><orig>ſans y eſtre<lb/>recherchez ou inquietez au faict de leurs con¬<lb/>ſciẽces, ny cõtraincts à nouueaux ſermẽs pour<lb/>le faict de la Religion, y viuans paiſiblement<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$13/canvas"/><milestone unit="page" n="10"/><lb/>ſans deſordre &amp; ſcandal: pour ce pendant ad¬<lb/>uiſer &amp; ſe reſouldre,</orig><reg>sans y être recherchés ou inquiétés au fait de leurs consciences, ni contraints à nouveaux serments pour le fait de la Religion, y vivant paisiblement sans désordre et scandale: pour cependant aviser et se résoudre,</reg></seg> <seg xml:id="articlesetcondit00neth_s68"><orig>s'ils vouldront viure en<lb/>l'exercice de la Religiõ ancienne, Catholique,<lb/>Apoſtolique, Romaine: pour en cas que non,<lb/>ſe pouuoir lors &amp; endeans ledit temps quand<lb/>bon leur ſemblera,</orig><reg>s'ils voudront vivre en l'exercice de la Religion ancienne, Catholique, Apostolique, Romaine: pour en cas que non, se pouvoir lors et endéans ledit temps quand bon leur semblera,</reg></seg> <seg xml:id="articlesetcondit00neth_s69"><orig>librement retirer hors du<lb/>païs:</orig><reg>librement retirer hors du pays:</reg></seg> <seg xml:id="articlesetcondit00neth_s70"><orig>Auquel cas leur ſera permiſe la libre iouiſ¬<lb/>ſance de tous leurs biens, pour en diſpoſer, les<lb/>trãſporter, vendre ou aliener ſelon qu'ils trou¬<lb/>ueront cõuenir: ou bien les faire regir, receuoir<lb/>&amp; adminiſtrer par tels qu'ils voudrõt deputer.</orig><reg>Auquel cas leur sera permise la libre jouissance de tous leurs biens, pour en disposer, les transporter, vendre ou aliéner selon qu'ils trouveront convenir: ou bien les faire régir, recevoir et administrer par tels qu'ils voudront députer.</reg></seg><seg xml:id="articlesetcondit00neth_s71"><orig><lb/>Et venãs à mourir hors ou dedans le pays ſans<lb/>teſter, leſdits biens ſuiuront les plus proches<lb/>heritiers en ligne directe ou indirecte.</orig><reg>Et venant à mourir hors ou dedans le pays sans tester, lesdits biens suivront les plus proches héritiers en ligne directe ou indirecte.</reg></seg></p>
+        <p><seg xml:id="articlesetcondit00neth_s66"><orig><lb/>ET cõme la volonté du Roy n'eſt pas de de¬<lb/>peupler ceſte ville tant principalle fondee ſur<lb/>traffique &amp; marchãdiſe, ny rigoureuſemẽt en¬<lb/>chaſſer ceux qui y ſont: tous leſdits bourgeois<lb/>&amp; inhabitans y pourront continuer leur reſi¬<lb/>dẽce l'eſpace de quatre ans entiers,</orig><reg>ET comme la volonté du Roi n'est pas de dépeupler cette ville tant principale fondée sur trafic et marchandise, ni rigoureusement en chasser ceux qui y sont: tous lesdits bourgeois et inhabitants y pourront continuer leur résidence l'espace de quatre ans entiers,</reg></seg> <seg xml:id="articlesetcondit00neth_s67"><orig>ſans y eſtre<lb/>recherchez ou inquietez au faict de leurs con¬<lb/>ſciẽces, ny cõtraincts à nouueaux ſermẽs pour<lb/>le faict de la Religion, y viuans paiſiblement<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$13/canvas"/><milestone unit="page" n="10"/><lb/>ſans deſordre &amp; ſcandal: pour ce pendant ad¬<lb/>uiſer &amp; ſe reſouldre,</orig><reg>sans y être recherchés ou inquiétés au fait de leurs consciences, ni contraints à nouveaux serments pour le fait de la Religion, y vivant paisiblement sans désordre et scandale: pour cependant aviser et se résoudre,</reg></seg> <seg xml:id="articlesetcondit00neth_s68"><orig>s'ils vouldront viure en<lb/>l'exercice de la Religiõ ancienne, Catholique,<lb/>Apoſtolique, Romaine: pour en cas que non,<lb/>ſe pouuoir lors &amp; endeans ledit temps quand<lb/>bon leur ſemblera,</orig><reg>s'ils voudront vivre en l'exercice de la Religion ancienne, Catholique, Apostolique, Romaine: pour en cas que non, se pouvoir lors et endéans ledit temps quand bon leur semblera,</reg></seg> <seg xml:id="articlesetcondit00neth_s69"><orig>librement retirer hors du<lb/>païs:</orig><reg>librement retirer hors du pays:</reg></seg> <seg xml:id="articlesetcondit00neth_s70"><orig>Auquel cas leur ſera permiſe la libre iouiſ¬<lb/>ſance de tous leurs biens, pour en diſpoſer, les<lb/>trãſporter, vendre ou aliener ſelon qu'ils trou¬<lb/>ueront cõuenir: ou bien les faire regir, receuoir<lb/>&amp; adminiſtrer par tels qu'ils voudrõt deputer.</orig><reg>Auquel cas leur sera permise la libre jouissance de tous leurs biens, pour en disposer, les transporter, vendre ou aliéner selon qu'ils trouveront convenir: ou bien les faire régir, recevoir et administrer par tels qu'ils voudront députer.</reg></seg><seg xml:id="articlesetcondit00neth_s71"><orig><lb/>Et venãs à mourir hors ou dedans le pays ſans<lb/>teſter, leſdits biens ſuiuront les plus proches<lb/>heritiers en ligne directe ou indirecte.</orig><reg>Et venant à mourir hors ou dedans le pays sans tester, lesdits biens suivront les plus proches héritiers en ligne directe ou indirecte.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -565,7 +557,7 @@
           </seg>
         </head>
         <p><seg xml:id="articlesetcondit00neth_s159"><orig><lb/>TOVS leſquels points &amp; articles ont eſté<lb/>conclus, arreſtez &amp; ſignez, tant par ſon Alteze<lb/>que par leſdits Deputez:</orig><reg>TOUS lesquels points et articles ont été conclus, arrêtés et signés, tant par son Altesse que par lesdits Députés:</reg></seg> <seg xml:id="articlesetcondit00neth_s160"><orig>Promettant ſadite<lb/>Alteze les faire aduouer &amp; ratifier par lettres<lb/>patentes, ſoubs la ſignature &amp; grand ſeel de ſa<lb/>Majeſté, deans quatre mois de ce iour.<pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0025.jp2/full/max/0/default.jpg" n="25" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$24/canvas"/><note type="handwritten"><lb/>240</note><milestone unit="page" n="21"/></orig><reg>Promettant sadite Altesse les faire avouer et ratifier par lettres patentes, sous la signature et grand sceau de sa Majesté, déans quatre mois de ce jour.</reg></seg></p>
-        <dateline><seg xml:id="articlesetcondit00neth_s161"><orig><lb/>Fait à Beures le xvij. d'Aouſt xv^c quatre<lb/>vingts &amp; cinq.</orig><reg resp="#relecture-claude">Fait à Beveren le xvii. d'Août quinze cent quatre-vingt-et-cinq.</reg></seg> <seg xml:id="articlesetcondit00neth_s162"><orig>R^t.</orig><reg>R^t.</reg></seg></dateline>
+        <dateline><seg xml:id="articlesetcondit00neth_s161"><orig><lb/>Fait à Beures le xvij. d'Aouſt xv^c quatre<lb/>vingts &amp; cinq.</orig><reg>Fait à Beveren le xvii. d'Août quinze cent quatre-vingt-et-cinq.</reg></seg> <seg xml:id="articlesetcondit00neth_s162"><orig>R^t.</orig><reg>R^t.</reg></seg></dateline>
         <signed>
           <seg xml:id="articlesetcondit00neth_s163">
             <orig><lb/>Deſſoubs eſtoit ſigné<lb/>Alexandre.</orig>
@@ -709,7 +701,7 @@
         <pb facs="https://iiif.archive.org/image/iiif/3/articlesetcondit00neth%2Farticlesetcondit00neth_jp2.zip%2Farticlesetcondit00neth_jp2%2Farticlesetcondit00neth_0027.jp2/full/max/0/default.jpg" n="27" corresp="https://iiif.archive.org/iiif/articlesetcondit00neth$26/canvas"/>
         <note type="handwritten"><lb/>241</note>
         <milestone unit="page" n="23"/>
-        <p><seg xml:id="articlesetcondit00neth_s187"><orig><lb/>LEV &amp; publié à la Puye de la maiſon de la<lb/>ville, en preſence de Meſſire Iehan Richardot<lb/>Preſident au Conſeil prouincial d'Artois, &amp;<lb/>Conſeiller d'eſtat de ſa Majeſté,</orig><reg>LU et publié à la Puie de la maison de la ville, en présence de Messire Jean Richardot Président au Conseil provincial d'Artois, et Conseiller d'état de sa Majesté,</reg></seg> <seg xml:id="articlesetcondit00neth_s188"><orig>&amp; de Meſſire<lb/>Iehan Vander Borcht Preſident au grãd Con¬<lb/>ſeil de ſa Majeſté, à l'effect dudit Traité &amp; ce<lb/>qu'en depend, ſpecialemẽt commis de par ſon<lb/>Alteze:</orig><reg>et de Messire Jean Vander Borcht Président au grand Conseil de sa Majesté, à l'effet dudit Traité et ce qu'en dépend, spécialement commis de par son Altesse:</reg></seg> <seg xml:id="articlesetcondit00neth_s189"><orig>Et des ſuſdits Deputez, enſemble Meſ¬<lb/>ſieurs les Eſcoutet, Bourgmaiſtres, Eſcheuins<lb/>&amp; Conſeil de ladite ville d'Anuers: le vingtié¬<lb/>me iour d'Aouſt l'an xv^c. quatre vingts &amp;<lb/>cinq.</orig><reg resp="#relecture-claude">Et des susdits Députés, ensemble Messieurs les Écoutète, Bourgmestres, Échevins et Conseil de ladite ville d'Anvers: le vingtième jour d'Août l'an quinze cent. quatre-vingt-et-cinq.</reg></seg></p>
+        <p><seg xml:id="articlesetcondit00neth_s187"><orig><lb/>LEV &amp; publié à la Puye de la maiſon de la<lb/>ville, en preſence de Meſſire Iehan Richardot<lb/>Preſident au Conſeil prouincial d'Artois, &amp;<lb/>Conſeiller d'eſtat de ſa Majeſté,</orig><reg>LU et publié à la Puie de la maison de la ville, en présence de Messire Jean Richardot Président au Conseil provincial d'Artois, et Conseiller d'état de sa Majesté,</reg></seg> <seg xml:id="articlesetcondit00neth_s188"><orig>&amp; de Meſſire<lb/>Iehan Vander Borcht Preſident au grãd Con¬<lb/>ſeil de ſa Majeſté, à l'effect dudit Traité &amp; ce<lb/>qu'en depend, ſpecialemẽt commis de par ſon<lb/>Alteze:</orig><reg>et de Messire Jean Vander Borcht Président au grand Conseil de sa Majesté, à l'effet dudit Traité et ce qu'en dépend, spécialement commis de par son Altesse:</reg></seg> <seg xml:id="articlesetcondit00neth_s189"><orig>Et des ſuſdits Deputez, enſemble Meſ¬<lb/>ſieurs les Eſcoutet, Bourgmaiſtres, Eſcheuins<lb/>&amp; Conſeil de ladite ville d'Anuers: le vingtié¬<lb/>me iour d'Aouſt l'an xv^c. quatre vingts &amp;<lb/>cinq.</orig><reg>Et des susdits Députés, ensemble Messieurs les Écoutète, Bourgmestres, Échevins et Conseil de ladite ville d'Anvers: le vingtième jour d'Août l'an quinze cent. quatre-vingt-et-cinq.</reg></seg></p>
         <signed>
           <seg xml:id="articlesetcondit00neth_s190">
             <orig><lb/>Signé<lb/>Euerarts.</orig>

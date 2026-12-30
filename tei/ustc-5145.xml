@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="36">36 images</measure>
@@ -83,12 +75,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -169,7 +161,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -400,7 +392,7 @@
           <l>
             <seg xml:id="bsb10178197_p1-36_s36">
               <orig><lb/>Dont l'Admiral de Chaſtillon</orig>
-              <reg resp="#relecture-claude">Dont l'Amiral de Châtillon</reg>
+              <reg>Dont l'Amiral de Châtillon</reg>
             </seg>
           </l>
           <l>
@@ -602,7 +594,7 @@
           <l>
             <seg xml:id="bsb10178197_p1-36_s69">
               <orig><lb/>Et Mortemar, qui tua Saincte Colombe,</orig>
-              <reg resp="#relecture-norm">Et Mortemar, qui tua Sainte Colombe,</reg>
+              <reg>Et Mortemar, qui tua Sainte Colombe,</reg>
             </seg>
           </l>
           <l>
@@ -1681,7 +1673,7 @@
           <l>
             <seg xml:id="bsb10178197_p1-36_s244">
               <orig><lb/>Aſſauoir tous les anges, &amp; les glorieux ſaincts,</orig>
-              <reg resp="#relecture-claude">À savoir tous les anges, et les glorieux saints,</reg>
+              <reg>À savoir tous les anges, et les glorieux saints,</reg>
             </seg>
           </l>
           <l>

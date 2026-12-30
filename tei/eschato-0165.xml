@@ -21,14 +21,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="32">32 images</measure>
@@ -84,12 +76,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -176,7 +168,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -214,7 +206,7 @@
           <ab>
             <seg xml:id="declarationfaict00fran_s1">
               <orig><lb/>Declatarion fai¬<lb/>CTE PAR LE ROY SVR</orig>
-              <reg resp="#relecture-claude">Déclaration faiTE PAR LE ROI SUR</reg>
+              <reg>Déclaration faiTE PAR LE ROI SUR</reg>
             </seg>
             <seg xml:id="declarationfaict00fran_s2">
               <orig><lb/>L'EDICT DE L'ABBRE¬<lb/>uiation des proces.</orig>
@@ -238,7 +230,7 @@
             </seg>
             <seg xml:id="declarationfaict00fran_s7">
               <orig><lb/>Chez Martin le Meſgiſsier libraire, &amp; Impri¬<lb/>meur du Roy, tenant ſa bouticque au hault</orig>
-              <reg resp="#relecture-norm">Chez Martin le Mégissier libraire, et Imprimeur du Roi, tenant sa boutique au haut</reg>
+              <reg>Chez Martin le Mégissier libraire, et Imprimeur du Roi, tenant sa boutique au haut</reg>
             </seg>
             <seg xml:id="declarationfaict00fran_s8">
               <orig><lb/>des degrez du Palais.</orig>
@@ -278,7 +270,7 @@
         <p><seg xml:id="declarationfaict00fran_s18"><orig><lb/>Lequel Edict ordonnns auoir lieu<lb/>en toutes actions, proces &amp; inſtances<lb/>qui auroyent eſté auparauant ladicte<lb/>publication intentees, &amp; qui n'eſtoyẽt<pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$8/canvas"/><lb/>conteſtees lors de ladicte publication<lb/>&amp; preſentation d'iceluy Edict.</orig><reg>Lequel Édit ordonnons avoir lieu en toutes actions, procès et instances qui auraient été auparavant ladite publication intentées, et qui n'étaient contestées lors de ladite publication et présentation d'icelui Édit.</reg></seg> <seg xml:id="declarationfaict00fran_s19"><orig>Et le<lb/>ſemblable voulons &amp; nous plaiſt eſtre<lb/>faict &amp; gardé par tous les reſſorts &amp; iu<lb break="no"/>riſdictions reſpectiuement de toutes<lb/>nos autres Cours ſouueraines.</orig><reg>Et le semblable voulons et nous plaît être fait et gardé par tous les ressorts et juridictions respectivement de toutes nos autres Cours souveraines.</reg></seg></p>
         <p><seg xml:id="declarationfaict00fran_s20"><orig><lb/>Et pource que par noſtredict Edict<lb/>eſt faicte mention des actions mixtes,<lb/>Nous auons entendu &amp; entendons<lb/>ſoubs leſdits termes &amp; noms d'icelles,<lb/>eſtre compriſes les cauſes &amp; inſtances<lb/>des complainctes &amp; poſſeſſoires inten<lb break="no"/>tees par deuant nos Iuges Royaulx,</orig><reg>Et pource que par notredit Édit est faite mention des actions mixtes, Nous avons entendu et entendons sous lesdits termes et noms d'icelles, être comprises les causes et instances des complaintes et possessoires intentées par devant nos Juges Royaux,</reg></seg><seg xml:id="declarationfaict00fran_s21"><orig><lb/>pour raiſon du poſſeſſoire de tous be¬<lb/>nefices &amp; de diſmes demãdees par per<lb break="no"/>ſonnes Eccleſiaſtiques, &amp; autres, de<lb/>quelque qualité qu'ils ſoyẽt:</orig><reg>pour raison du possessoire de tous bénéfices et de dîmes demandées par personnes Ecclésiastiques, et autres, de quelque qualité qu'ils soient:</reg></seg> <seg xml:id="declarationfaict00fran_s22"><orig>Et pareil¬<lb/>lemẽt des cauſes qui auront eſté ciuil¬<lb/>liſees, eſquelles les parties ſont receues<lb/>en proces ordinaire, &amp; ou les parties<lb/>auront pris concluſions ciuiles.<fw type="quiremarks"><lb/>A.iii.</fw></orig><reg>Et pareillement des causes qui auront été civilisées, esquelles les parties sont reçues en procès ordinaire, et où les parties auront pris conclusions civiles.</reg></seg></p>
         <pb facs="https://iiif.archive.org/image/iiif/3/declarationfaict00fran%2Fdeclarationfaict00fran_jp2.zip%2Fdeclarationfaict00fran_jp2%2Fdeclarationfaict00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/declarationfaict00fran$9/canvas"/>
-        <p><seg xml:id="declarationfaict00fran_s23"><orig><lb/>Et à fin de ſçauoir au vray quelle<lb/>ſomme lon ſera tenu de conſigner à la<lb/>cõteſtation &amp; premiere cõtradiction,<lb/>Nous auons defendu à tous Huiſſiers,</orig><reg>Et afin de savoir au vrai quelle somme l'on sera tenu de consigner à la contestation et première contradiction, Nous avons défendu à tous Huissiers,</reg></seg><seg xml:id="declarationfaict00fran_s24"><orig><lb/>ſergens &amp; appariteurs, de faire aucuns<lb/>exploicts ou adiournemens qu'ils ne<lb/>ſoyent libellez, &amp; qu'il ne cõtiennent<lb/>les ſommes demandees, ſi c'eſt pour<lb/>ſommes certaines &amp; liquides: ou bien<lb/>eualuation &amp; eſtimation,</orig><reg resp="#relecture-claude">sergents et appariteurs, de faire aucuns exploits ou ajournements qu'ils ne soient libellés, et qu'ils ne contiennent les sommes demandées, si c'est pour sommes certaines et liquides: ou bien évaluation et estimation,</reg></seg> <seg xml:id="declarationfaict00fran_s25"><orig>ſi c'eſt en a¬<lb/>ctions reelles ou mixtes, comme dict<lb/>eſt, auec les demeurances des parties.</orig><reg>si c'est en actions réelles ou mixtes, comme dit est, avec les demeurances des parties.</reg></seg></p>
+        <p><seg xml:id="declarationfaict00fran_s23"><orig><lb/>Et à fin de ſçauoir au vray quelle<lb/>ſomme lon ſera tenu de conſigner à la<lb/>cõteſtation &amp; premiere cõtradiction,<lb/>Nous auons defendu à tous Huiſſiers,</orig><reg>Et afin de savoir au vrai quelle somme l'on sera tenu de consigner à la contestation et première contradiction, Nous avons défendu à tous Huissiers,</reg></seg><seg xml:id="declarationfaict00fran_s24"><orig><lb/>ſergens &amp; appariteurs, de faire aucuns<lb/>exploicts ou adiournemens qu'ils ne<lb/>ſoyent libellez, &amp; qu'il ne cõtiennent<lb/>les ſommes demandees, ſi c'eſt pour<lb/>ſommes certaines &amp; liquides: ou bien<lb/>eualuation &amp; eſtimation,</orig><reg>sergents et appariteurs, de faire aucuns exploits ou ajournements qu'ils ne soient libellés, et qu'ils ne contiennent les sommes demandées, si c'est pour sommes certaines et liquides: ou bien évaluation et estimation,</reg></seg> <seg xml:id="declarationfaict00fran_s25"><orig>ſi c'eſt en a¬<lb/>ctions reelles ou mixtes, comme dict<lb/>eſt, auec les demeurances des parties.</orig><reg>si c'est en actions réelles ou mixtes, comme dit est, avec les demeurances des parties.</reg></seg></p>
         <p>
           <seg xml:id="declarationfaict00fran_s26">
             <orig><lb/>Et ou auſdictes actions reelles ou<lb/>mixtes n'y aura aucune eſtimation ou<lb/>eualluation, le demandeur ſera tenu<lb/>payer &amp; conſigner la ſomme de cent<lb/>ſols tournois.</orig>

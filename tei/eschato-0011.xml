@@ -19,8 +19,11 @@
           </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
+          <resp>Relecture de la normalisation</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
         </respStmt>
       </titleStmt>
       <extent>
@@ -73,12 +76,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
-        <normalization method="markup">
-          <p>Normalisation relue : les corrections proposées par les modèles ont été tranchées par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        <normalization method="markup" resp="#relecture-norm">
+          <p>Normalisation relue : les corrections proposées par les outils ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -213,7 +216,7 @@
             </seg>
             <seg xml:id="arrestdelacovrtd00poit_s6">
               <orig><lb/>Septembre. 1579.</orig>
-              <reg cert="high">Septembre. 1579.</reg>
+              <reg resp="#relecture-norm">Septembre. 1579.</reg>
             </seg>
             <seg xml:id="arrestdelacovrtd00poit_s7">
               <orig><lb/>A Poictiers.</orig>

@@ -18,10 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="20">20 images</measure>
@@ -70,12 +66,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -165,7 +161,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-28">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -209,7 +205,7 @@
           <ab>
             <seg xml:id="extraictdvregist00fran_s1">
               <orig><lb/>EXTRAICT DV RE¬<lb/>GISTRE DE L'ASSEM¬<lb/>blee tenuë à Paris ſous le</orig>
-              <reg resp="#relecture-claude">EXTRAIT DU REGISTRE DE L'ASSEMblée tenue à Paris sous le</reg>
+              <reg>EXTRAIT DU REGISTRE DE L'ASSEMblée tenue à Paris sous le</reg>
             </seg>
             <seg xml:id="extraictdvregist00fran_s2">
               <orig><lb/>nom d'Eſtats en l'an</orig>
@@ -237,14 +233,14 @@
             <reg cert="low">Extrait du registre de l'assemblée tenue à Paris sous le nom d'États en l'an 1593.</reg>
           </seg>
         </head>
-        <head><seg xml:id="extraictdvregist00fran_s6"><orig><lb/>Du Vendredy neufieſme iour<lb/>d'Auril.</orig><reg resp="#relecture-claude">Du Vendredi neuvième jour d'Avril.</reg></seg> <seg xml:id="extraictdvregist00fran_s7"><orig>1593.</orig><reg cert="high">1593.</reg></seg></head>
-        <p><seg xml:id="extraictdvregist00fran_s8"><orig><lb/><hi rend="drop-capital">M.</hi> L'Abbé d'Orbais a apporté de<lb/>la part de Monſieur le Cardinal<lb/>de Pelleué la copie de la reſponſe faicte<lb/>par ledit ſieur Cardinal à la harangue<lb/>de monſieur le Duc de Ferie en l'aſ¬<lb/>ſemblee generale,</orig><reg resp="#relecture-claude">M. L'Abbé d'Orbais a apporté de la part de Monsieur le Cardinal de Pellevé la copie de la réponse faite par ledit sieur Cardinal à la harangue de monsieur le Duc de Feria en l'assemblée générale,</reg></seg> <seg xml:id="extraictdvregist00fran_s9"><orig>laquelle à eſté leuë,<lb/>enſemble les articles dreſſez ſur le Cõ¬<lb/>cile de Trente, qui ont eſté mis és<lb/>mains de M. Venot, &amp; reſolu qu'ils ſe¬<lb/>roient enregiſtrez,</orig><reg resp="#relecture-claude">laquelle a été lue, ensemble les articles dressés sur le Concile de Trente, qui ont été mis ès mains de M. Venot, et résolu qu'ils seraient enregistrés,</reg></seg> <seg xml:id="extraictdvregist00fran_s10"><orig>&amp; copie d'iceux<lb/>baillee à chacun de meſſieurs les depu¬<lb/>tez qui en demanderont, par les mains<lb/>du Secretaire.</orig><reg cert="low">et copie d'iceux baillée à chacun de messieurs les députés qui en demanderont, par les mains du Secrétaire.</reg></seg></p>
+        <head><seg xml:id="extraictdvregist00fran_s6"><orig><lb/>Du Vendredy neufieſme iour<lb/>d'Auril.</orig><reg>Du Vendredi neuvième jour d'Avril.</reg></seg> <seg xml:id="extraictdvregist00fran_s7"><orig>1593.</orig><reg cert="high">1593.</reg></seg></head>
+        <p><seg xml:id="extraictdvregist00fran_s8"><orig><lb/><hi rend="drop-capital">M.</hi> L'Abbé d'Orbais a apporté de<lb/>la part de Monſieur le Cardinal<lb/>de Pelleué la copie de la reſponſe faicte<lb/>par ledit ſieur Cardinal à la harangue<lb/>de monſieur le Duc de Ferie en l'aſ¬<lb/>ſemblee generale,</orig><reg>M. L'Abbé d'Orbais a apporté de la part de Monsieur le Cardinal de Pellevé la copie de la réponse faite par ledit sieur Cardinal à la harangue de monsieur le Duc de Feria en l'assemblée générale,</reg></seg> <seg xml:id="extraictdvregist00fran_s9"><orig>laquelle à eſté leuë,<lb/>enſemble les articles dreſſez ſur le Cõ¬<lb/>cile de Trente, qui ont eſté mis és<lb/>mains de M. Venot, &amp; reſolu qu'ils ſe¬<lb/>roient enregiſtrez,</orig><reg>laquelle a été lue, ensemble les articles dressés sur le Concile de Trente, qui ont été mis ès mains de M. Venot, et résolu qu'ils seraient enregistrés,</reg></seg> <seg xml:id="extraictdvregist00fran_s10"><orig>&amp; copie d'iceux<lb/>baillee à chacun de meſſieurs les depu¬<lb/>tez qui en demanderont, par les mains<lb/>du Secretaire.</orig><reg cert="low">et copie d'iceux baillée à chacun de messieurs les députés qui en demanderont, par les mains du Secrétaire.</reg></seg></p>
       </div>
       <div>
         <head>
           <seg xml:id="extraictdvregist00fran_s11">
             <orig><lb/>Extraict d'aucuns articles du Cõ¬<lb/>cile de Trente, qui sẽblent eſtre<lb/>contre &amp; au preiudice de la iu¬<lb/>ſtice Royalle &amp; liberté de l'E¬<lb/>gliſe Gallicane.</orig>
-            <reg resp="#relecture-claude">Extrait d'aucuns articles du Concile de Trente, qui semblent être contre et au préjudice de la justice Royale et liberté de l'Église Gallicane.</reg>
+            <reg>Extrait d'aucuns articles du Concile de Trente, qui semblent être contre et au préjudice de la justice Royale et liberté de l'Église Gallicane.</reg>
           </seg>
         </head>
         <fw type="quiremarks"><lb/>ã ij</fw>
@@ -267,13 +263,13 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s14">
             <orig><lb/>Ceſt article eſt contre les Edicts du<lb/>Roy Henry ſecond l'vn donné à Fon¬<lb/>taine-bleau en l'an 1547 l'autre donné<lb/>à Chaſteau-briant en l'an 1551. &amp; ceux<lb/>du Roy Charles I X. faits à la poſtula¬<lb/>tion des Eſtats à Orleans en l'an 1560.<lb/>&amp; à Moulins en l'an 1566 par leſquels<lb/>telle punition appartient aux iuges<lb/>Royaux.</orig>
-            <reg resp="#relecture-claude">Cet article est contre les Édits du Roi Henri second l'un donné à Fontainebleau en l'an 1547 l'autre donné à Châteaubriant en l'an 1551. et ceux du Roi Charles IX. faits à la postulation des États à Orléans en l'an 1560. et à Moulins en l'an 1566 par lesquels telle punition appartient aux juges Royaux.</reg>
+            <reg>Cet article est contre les Édits du Roi Henri second l'un donné à Fontainebleau en l'an 1547 l'autre donné à Châteaubriant en l'an 1551. et ceux du Roi Charles IX. faits à la postulation des États à Orléans en l'an 1560. et à Moulins en l'an 1566 par lesquels telle punition appartient aux juges Royaux.</reg>
           </seg>
         </p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s15">
             <orig><lb/>Le Concile baille au ſainct Pere la<lb/>puiſſance de pouruoir aux Eueſchez,<lb/>in locum Epiſcoporum non reſidentiũ.</orig>
-            <reg resp="#relecture-claude">Le Concile baille au saint Père la puissance de pourvoir aux Évêchés, in locum Episcoporum non residentium.</reg>
+            <reg>Le Concile baille au saint Père la puissance de pourvoir aux Évêchés, in locum Episcoporum non residentium.</reg>
           </seg>
         </p>
         <note>
@@ -290,8 +286,8 @@
             <reg cert="low">Cet article est contre le droit de nomination du Roi.</reg>
           </seg>
         </p>
-        <p rend="styled"><seg xml:id="extraictdvregist00fran_s18"><orig><lb/>Le Concile fait les Eueſques comme<lb/>delegueZ du ſainct Siege, executeurs des<lb/>dernieres volonteZ, viſiteurs des hoſ¬<lb/>pitaux, des colleges, des fabriques et<lb/>des confrairies des laiZ: leur baille la<lb/>congnoiſſance d'iceux,</orig><reg resp="#relecture-claude">Le Concile fait les Évêques comme délégués du saint Siège, exécuteurs des dernières volontés, visiteurs des hôpitaux, des collèges, des fabriques et des confréries des lais: leur baille la connaissance d'iceux,</reg></seg> <note><p><seg xml:id="extraictdvregist00fran_s21"><orig><lb/>Seſſ.7.c.15.</orig><reg cert="low">Sess.7.c.15.</reg></seg><seg xml:id="extraictdvregist00fran_s22"><orig><lb/>Seſſ.22.c.8.<lb/>&amp; 9.<lb/>Seſſ.25.c.8.</orig><reg cert="high">Sess.22.c.8. et 9. Sess.25.c.8.</reg></seg></p></note><seg xml:id="extraictdvregist00fran_s19"><orig>la diſpoſition<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$6/canvas"/><milestone unit="page" n="5"/><lb/>des fruits, et la reddition des com¬<lb/>ptes: auec puiſſance aux Eueſques de<lb/>chaſſer les adminiſtrateurs lais deſdits<lb/>hoſpitaux ne faiſans leur deuoir,</orig><reg resp="#relecture-claude">la disposition des fruits, et la reddition des comptes: avec puissance aux Évêques de chasser les administrateurs lais desdits hôpitaux ne faisant leur devoir,</reg></seg> <seg xml:id="extraictdvregist00fran_s20"><orig>&amp;<lb/>au lieu d'iceux en ſubſtituer d'autres.</orig><reg cert="high">et au lieu d'iceux en substituer d'autres.</reg></seg></p>
-        <p><seg xml:id="extraictdvregist00fran_s23"><orig><lb/>Ces articles ſont contre les ordon¬<lb/>nances &amp; Edicts Royaux de l'an, 1544.</orig><reg cert="low">Ces articles sont contre les ordonnances et Édits Royaux de l'an, 1544.</reg></seg><seg xml:id="extraictdvregist00fran_s24"><orig><lb/>1545.1560. &amp; 1561. par leſquels la<lb/>cognoiſſance de toutes ces choſes, &amp;<lb/>redditions de comptes appartiennent<lb/>aux iuges Royaux: &amp; contre la ſouue¬<lb/>raineté du Roy auquel ſeul &amp; à ſes offi¬<lb/>ciers ſous ſon authorité,</orig><reg resp="#relecture-claude">1545. 1560. et 1561. par lesquels la connaissance de toutes ces choses, et redditions de comptes appartiennent aux juges Royaux: et contre la souveraineté du Roi auquel seul et à ses officiers sous son autorité,</reg></seg> <seg xml:id="extraictdvregist00fran_s25"><orig>il appartient<lb/>cognoiſtre des choſes temporelles de<lb/>ſon Royaume, comme ſont les biens<lb/>des hoſpitaux, fabriques, colleges, &amp;<lb/>confrairies.</orig><reg resp="#relecture-claude">il appartient connaître des choses temporelles de son Royaume, comme sont les biens des hôpitaux, fabriques, collèges, et confréries.</reg></seg></p>
+        <p rend="styled"><seg xml:id="extraictdvregist00fran_s18"><orig><lb/>Le Concile fait les Eueſques comme<lb/>delegueZ du ſainct Siege, executeurs des<lb/>dernieres volonteZ, viſiteurs des hoſ¬<lb/>pitaux, des colleges, des fabriques et<lb/>des confrairies des laiZ: leur baille la<lb/>congnoiſſance d'iceux,</orig><reg>Le Concile fait les Évêques comme délégués du saint Siège, exécuteurs des dernières volontés, visiteurs des hôpitaux, des collèges, des fabriques et des confréries des lais: leur baille la connaissance d'iceux,</reg></seg> <note><p><seg xml:id="extraictdvregist00fran_s21"><orig><lb/>Seſſ.7.c.15.</orig><reg cert="low">Sess.7.c.15.</reg></seg><seg xml:id="extraictdvregist00fran_s22"><orig><lb/>Seſſ.22.c.8.<lb/>&amp; 9.<lb/>Seſſ.25.c.8.</orig><reg cert="high">Sess.22.c.8. et 9. Sess.25.c.8.</reg></seg></p></note><seg xml:id="extraictdvregist00fran_s19"><orig>la diſpoſition<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$6/canvas"/><milestone unit="page" n="5"/><lb/>des fruits, et la reddition des com¬<lb/>ptes: auec puiſſance aux Eueſques de<lb/>chaſſer les adminiſtrateurs lais deſdits<lb/>hoſpitaux ne faiſans leur deuoir,</orig><reg>la disposition des fruits, et la reddition des comptes: avec puissance aux Évêques de chasser les administrateurs lais desdits hôpitaux ne faisant leur devoir,</reg></seg> <seg xml:id="extraictdvregist00fran_s20"><orig>&amp;<lb/>au lieu d'iceux en ſubſtituer d'autres.</orig><reg cert="high">et au lieu d'iceux en substituer d'autres.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s23"><orig><lb/>Ces articles ſont contre les ordon¬<lb/>nances &amp; Edicts Royaux de l'an, 1544.</orig><reg cert="low">Ces articles sont contre les ordonnances et Édits Royaux de l'an, 1544.</reg></seg><seg xml:id="extraictdvregist00fran_s24"><orig><lb/>1545.1560. &amp; 1561. par leſquels la<lb/>cognoiſſance de toutes ces choſes, &amp;<lb/>redditions de comptes appartiennent<lb/>aux iuges Royaux: &amp; contre la ſouue¬<lb/>raineté du Roy auquel ſeul &amp; à ſes offi¬<lb/>ciers ſous ſon authorité,</orig><reg>1545. 1560. et 1561. par lesquels la connaissance de toutes ces choses, et redditions de comptes appartiennent aux juges Royaux: et contre la souveraineté du Roi auquel seul et à ses officiers sous son autorité,</reg></seg> <seg xml:id="extraictdvregist00fran_s25"><orig>il appartient<lb/>cognoiſtre des choſes temporelles de<lb/>ſon Royaume, comme ſont les biens<lb/>des hoſpitaux, fabriques, colleges, &amp;<lb/>confrairies.</orig><reg>il appartient connaître des choses temporelles de son Royaume, comme sont les biens des hôpitaux, fabriques, collèges, et confréries.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s26">
@@ -324,13 +320,13 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s33">
             <orig><lb/>Ceſt article en ce qu'il n'excepte point<lb/>les Royaux, eſt cõtre l'authorité du Roi:<lb/>&amp; en ce qui concerne les Conſerua¬<lb/>teurs Eccleſiaſtiques, contre les arreſts<lb/>des Parlemens, par leſquels la iuriſdi¬<lb/>ction des Conſeruateurs Eccleſiaſti¬<lb/>ques a eſté approuuee.</orig>
-            <reg resp="#relecture-claude">Cet article en ce qu'il n'excepte point les Royaux, est contre l'autorité du Roi: et en ce qui concerne les Conservateurs Ecclésiastiques, contre les arrêts des Parlements, par lesquels la juridiction des Conservateurs Ecclésiastiques a été approuvée.</reg>
+            <reg>Cet article en ce qu'il n'excepte point les Royaux, est contre l'autorité du Roi: et en ce qui concerne les Conservateurs Ecclésiastiques, contre les arrêts des Parlements, par lesquels la juridiction des Conservateurs Ecclésiastiques a été approuvée.</reg>
           </seg>
         </p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s34">
             <orig><lb/>Le Concile baille aux Eueſques la<lb/>cognoiſſance indifferemment de tous<lb/>droits de patronages tant laiz qu'Ec¬<lb/>cleſiaſtiques.</orig>
-            <reg resp="#relecture-claude">Le Concile baille aux Évêques la connaissance indifféremment de tous droits de patronages tant lais qu'Ecclésiastiques.</reg>
+            <reg>Le Concile baille aux Évêques la connaissance indifféremment de tous droits de patronages tant lais qu'Ecclésiastiques.</reg>
           </seg>
         </p>
         <note>
@@ -341,11 +337,11 @@
             </seg>
           </p>
         </note>
-        <p><seg xml:id="extraictdvregist00fran_s36"><orig><lb/>Ceſt article eſt contre la maxime re¬<lb/>ceuë en France, &amp; authoriſee par infi¬<lb/>nis arreſts des Parlemens: par leſquels<lb/>la congnoiſſance du droit du patrona¬<lb/>ge lay appartient au iuge Royal,</orig><reg resp="#relecture-claude">Cet article est contre la maxime reçue en France, et autorisée par infinis arrêts des Parlements: par lesquels la connaissance du droit du patronage lai appartient au juge Royal,</reg></seg> <seg xml:id="extraictdvregist00fran_s37"><orig>tant<lb/>pour le poſſeſſoire que pour le petitoi¬<lb/>re: &amp; pour le regard de l'Eccleſiaſti¬<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$8/canvas"/><milestone unit="page" n="7"/><lb/>que, poſé ores que la cognoiſſance du<lb/>petitoire ſoit delaiſſee à l'Eueſque la<lb/>cognoiſſance du poſſeſſoire appartiẽt<lb/>au iuge Royal.</orig><reg cert="low">tant pour le possessoire que pour le pétitoire: et pour le regard de l'Ecclésiastique, posé ores que la connaissance du pétitoire soit délaissée à l'Évêque la connaissance du possessoire appartient au juge Royal.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s36"><orig><lb/>Ceſt article eſt contre la maxime re¬<lb/>ceuë en France, &amp; authoriſee par infi¬<lb/>nis arreſts des Parlemens: par leſquels<lb/>la congnoiſſance du droit du patrona¬<lb/>ge lay appartient au iuge Royal,</orig><reg>Cet article est contre la maxime reçue en France, et autorisée par infinis arrêts des Parlements: par lesquels la connaissance du droit du patronage lai appartient au juge Royal,</reg></seg> <seg xml:id="extraictdvregist00fran_s37"><orig>tant<lb/>pour le poſſeſſoire que pour le petitoi¬<lb/>re: &amp; pour le regard de l'Eccleſiaſti¬<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$8/canvas"/><milestone unit="page" n="7"/><lb/>que, poſé ores que la cognoiſſance du<lb/>petitoire ſoit delaiſſee à l'Eueſque la<lb/>cognoiſſance du poſſeſſoire appartiẽt<lb/>au iuge Royal.</orig><reg cert="low">tant pour le possessoire que pour le pétitoire: et pour le regard de l'Ecclésiastique, posé ores que la connaissance du pétitoire soit délaissée à l'Évêque la connaissance du possessoire appartient au juge Royal.</reg></seg></p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s38">
             <orig><lb/>Le Concile donne puiſſance &amp; iu¬<lb/>riſdiction aux Eueſques pour cõtrain¬<lb/>dre les habitãs d'vne parroiſſe admi¬<lb/>niſtrer viures à leurs Preſtres parro¬<lb/>chiaux.</orig>
-            <reg resp="#relecture-claude">Le Concile donne puissance et juridiction aux Évêques pour contraindre les habitants d'une paroisse administrer vivres à leurs Prêtres parochiaux.</reg>
+            <reg>Le Concile donne puissance et juridiction aux Évêques pour contraindre les habitants d'une paroisse administrer vivres à leurs Prêtres parochiaux.</reg>
           </seg>
         </p>
         <note>
@@ -359,13 +355,13 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s40">
             <orig><lb/>Ceſt article eſt cõtre la couſtume de<lb/>France par laquelle l'Eueſque n'a iu¬<lb/>riſdiction ſur les laiz, que pour les ſa¬<lb/>cremens &amp; choſes ſpirituelles, &amp; non<lb/>pour les temporelles, comme ſont les<lb/>alimens.</orig>
-            <reg resp="#relecture-claude">Cet article est contre la coutume de France par laquelle l'Évêque n'a juridiction sur les lais, que pour les sacrements et choses spirituelles, et non pour les temporelles, comme sont les aliments.</reg>
+            <reg>Cet article est contre la coutume de France par laquelle l'Évêque n'a juridiction sur les lais, que pour les sacrements et choses spirituelles, et non pour les temporelles, comme sont les aliments.</reg>
           </seg>
         </p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s41">
             <orig><lb/>Le Concile attribue aux Eueſques<lb/>non ſeulement la viſitation de tous be¬<lb/>nefices tãt reguliers, que ſeculiers, mais<lb/>auſſi la cognoiſſance des reparations<lb/>eſtans à faire es edifices d'iceux, auec<lb/>pouuoir de ſequeſtrer les fruicts deſdits<lb/>benefices.</orig>
-            <reg resp="#relecture-claude">Le Concile attribue aux Évêques non seulement la visitation de tous bénéfices tant réguliers, que séculiers, mais aussi la connaissance des réparations étant à faire ès édifices d'iceux, avec pouvoir de séquestrer les fruits desdits bénéfices.</reg>
+            <reg>Le Concile attribue aux Évêques non seulement la visitation de tous bénéfices tant réguliers, que séculiers, mais aussi la connaissance des réparations étant à faire ès édifices d'iceux, avec pouvoir de séquestrer les fruits desdits bénéfices.</reg>
           </seg>
         </p>
         <note>
@@ -376,7 +372,7 @@
             </seg>
           </p>
         </note>
-        <p><seg xml:id="extraictdvregist00fran_s43"><orig><lb/>Ceſt article eſt contre les arreſts des<lb/>Parlemẽs, par leſquels a eſté touſiours<lb/>iugé que la viſitation des edifices des<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$9/canvas"/><milestone unit="page" n="8"/><lb/>benefices pour la reparation d'iceux,</orig><reg resp="#relecture-claude">Cet article est contre les arrêts des Parlements, par lesquels a été toujours jugé que la visitation des édifices des bénéfices pour la réparation d'iceux,</reg></seg><seg xml:id="extraictdvregist00fran_s44"><orig><lb/>appartient comme choſe temporelle<lb/>aux iuges Royaux ſeulement: &amp; contre<lb/>l'vſage de France qui denie la ſaiſie &amp;<lb/>ſequeſtration des fruits au iuge Eccle¬<lb/>ſiaſtique,</orig><reg resp="#relecture-claude">appartient comme chose temporelle aux juges Royaux seulement: et contre l'usage de France qui dénie la saisie et séquestration des fruits au juge Ecclésiastique,</reg></seg> <seg xml:id="extraictdvregist00fran_s45"><orig>&amp; la permet ſeulement au<lb/>iuge Royal, ou autre iuge lay.</orig><reg resp="#relecture-claude">et la permet seulement au juge Royal, ou autre juge lai.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s43"><orig><lb/>Ceſt article eſt contre les arreſts des<lb/>Parlemẽs, par leſquels a eſté touſiours<lb/>iugé que la viſitation des edifices des<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$9/canvas"/><milestone unit="page" n="8"/><lb/>benefices pour la reparation d'iceux,</orig><reg>Cet article est contre les arrêts des Parlements, par lesquels a été toujours jugé que la visitation des édifices des bénéfices pour la réparation d'iceux,</reg></seg><seg xml:id="extraictdvregist00fran_s44"><orig><lb/>appartient comme choſe temporelle<lb/>aux iuges Royaux ſeulement: &amp; contre<lb/>l'vſage de France qui denie la ſaiſie &amp;<lb/>ſequeſtration des fruits au iuge Eccle¬<lb/>ſiaſtique,</orig><reg>appartient comme chose temporelle aux juges Royaux seulement: et contre l'usage de France qui dénie la saisie et séquestration des fruits au juge Ecclésiastique,</reg></seg> <seg xml:id="extraictdvregist00fran_s45"><orig>&amp; la permet ſeulement au<lb/>iuge Royal, ou autre iuge lay.</orig><reg>et la permet seulement au juge Royal, ou autre juge lai.</reg></seg></p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s46">
             <orig><lb/>Le Concile baille puiſſance aux E¬<lb/>ueſques d'examiner les Notaires Ro¬<lb/>yaux, et, de les ſuſpendre ou priuer.</orig>
@@ -400,7 +396,7 @@
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s49">
             <orig><lb/>Le Concile veut que les gens ma¬<lb/>rieZ non bigames ayans tonſure, ſoiẽt<lb/>iuſticiables des Eueſques en toutes<lb/>cauſes &amp; ciuiles, &amp; criminelles, ſui¬<lb/>uant la conſtitution du Pape Bonifa¬<lb/>ce 8. de cler. coniug. in 6.</orig>
-            <reg resp="#relecture-claude">Le Concile veut que les gens mariés non bigames ayant tonsure, soient justiciables des Évêques en toutes causes et civiles, et criminelles, suivant la constitution du Pape Boniface 8. de cler. conjug. in 6.</reg>
+            <reg>Le Concile veut que les gens mariés non bigames ayant tonsure, soient justiciables des Évêques en toutes causes et civiles, et criminelles, suivant la constitution du Pape Boniface 8. de cler. conjug. in 6.</reg>
           </seg>
         </p>
         <note>
@@ -414,19 +410,19 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s51">
             <orig><lb/>Ceſt article eſt contre l'authorité du<lb/>Roy &amp; de ſa iuſtice, &amp; contre la maxi¬<lb/>me de France, par laquelle les gens laiz<lb/>mariez ou non, quoy qu'ils ayent ton¬<lb/>ſure, ne ſont point iuſticiables de l'E¬<fw type="quiremarks"><lb/>ueſque</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$10/canvas"/><milestone unit="page" n="9"/><milestone unit="column" n="1"/><lb/>ueſque, ſinon en matiere de ſacremẽt,<lb/>&amp; autre cure ſpirituelle.</orig>
-            <reg resp="#relecture-claude">Cet article est contre l'autorité du Roi et de sa justice, et contre la maxime de France, par laquelle les gens lais mariés ou non, quoiqu'ils aient tonsure, ne sont point justiciables de l'Évêque, sinon en matière de sacrement, et autre cure spirituelle.</reg>
+            <reg>Cet article est contre l'autorité du Roi et de sa justice, et contre la maxime de France, par laquelle les gens lais mariés ou non, quoiqu'ils aient tonsure, ne sont point justiciables de l'Évêque, sinon en matière de sacrement, et autre cure spirituelle.</reg>
           </seg>
         </p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s52">
             <orig><lb/>Le Concile donne aux Eueſques la<lb/>cognoiſſance des concubinages et a¬<lb/>dulteres, tant contre les hommes laiZ,<lb/>que contre les femmes.</orig>
-            <reg resp="#relecture-claude">Le Concile donne aux Évêques la connaissance des concubinages et adultères, tant contre les hommes lais, que contre les femmes.</reg>
+            <reg>Le Concile donne aux Évêques la connaissance des concubinages et adultères, tant contre les hommes lais, que contre les femmes.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="extraictdvregist00fran_s53">
             <orig><lb/>Ceſt article eſt contre l'authorité<lb/>du Roy &amp; de ſes officiers, auſquels ſeuls<lb/>priuatiuement aux Eccleſiaſtiques, ap¬<lb/>partient de cognoiſtre de l'adultere<lb/>entre gens laiz leurs iuſticiables.</orig>
-            <reg resp="#relecture-claude">Cet article est contre l'autorité du Roi et de ses officiers, auxquels seuls privativement aux Ecclésiastiques, appartient de connaître de l'adultère entre gens lais leurs justiciables.</reg>
+            <reg>Cet article est contre l'autorité du Roi et de ses officiers, auxquels seuls privativement aux Ecclésiastiques, appartient de connaître de l'adultère entre gens lais leurs justiciables.</reg>
           </seg>
         </p>
         <p rend="styled">
@@ -450,10 +446,10 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s57">
             <orig><lb/>Ceſt article eſt contre leur fondatiõ,<lb/>authoriſee par pluſieurs arreſts des<lb/>Parlemens, de laquelle pour le regard<lb/>du temporel comme eſt l'immeuble,<lb/>ils ne peuueut eſtre diſpenſez, qu'auec<lb/>l'authorité du Roy, &amp; lettres dudit<lb/>ſieur verifiees en Parlement.</orig>
-            <reg resp="#relecture-claude">Cet article est contre leur fondation, autorisée par plusieurs arrêts des Parlements, de laquelle pour le regard du temporel comme est l'immeuble, ils ne peuvent être dispensés, qu'avec l'autorité du Roi, et lettres dudit sieur vérifiées en Parlement.</reg>
+            <reg>Cet article est contre leur fondation, autorisée par plusieurs arrêts des Parlements, de laquelle pour le regard du temporel comme est l'immeuble, ils ne peuvent être dispensés, qu'avec l'autorité du Roi, et lettres dudit sieur vérifiées en Parlement.</reg>
           </seg>
         </p>
-        <p rend="styled"><note><p><seg xml:id="extraictdvregist00fran_s60"><orig><lb/>Seſſ.24.c.8.</orig><reg cert="low">Sess.24.c.8.</reg></seg></p><p><seg xml:id="extraictdvregist00fran_s61"><orig><lb/>Seſſ.14.c.19</orig><reg cert="low">Sess.14.c.19</reg></seg></p><p><seg xml:id="extraictdvregist00fran_s62"><orig><lb/>Seſſ.25.c.3.</orig><reg cert="low">Sess.25.c.3.</reg></seg></p></note><seg xml:id="extraictdvregist00fran_s58"><orig><lb/>Le Concile permet aux Eueſques<lb/>&amp; leurs Officiaux de proceder és cau¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$11/canvas"/><milestone unit="page" n="10"/><lb/>ſes qui ſont de leur iuriſdiction, contra<lb/>laicos non ſeulement par amendes pe¬<lb/>cuniaires applicables pijs locis,</orig><reg resp="#relecture-claude">Le Concile permet aux Évêques et leurs Officiaux de procéder ès causes qui sont de leur juridiction, contra laicos non seulement par amendes pécuniaires applicables piis locis,</reg></seg> <seg xml:id="extraictdvregist00fran_s59"><orig>mais<lb/>auſſi per captionem pignorum, qui eſt<lb/>la ſaiſie des biens, &amp; diſtrictionem<lb/>perſonarum, qui eſt la prinſe de corps.</orig><reg resp="#relecture-claude">mais aussi per captionem pignorum, qui est la saisie des biens, et districtionem personarum, qui est la prise de corps.</reg></seg></p>
+        <p rend="styled"><note><p><seg xml:id="extraictdvregist00fran_s60"><orig><lb/>Seſſ.24.c.8.</orig><reg cert="low">Sess.24.c.8.</reg></seg></p><p><seg xml:id="extraictdvregist00fran_s61"><orig><lb/>Seſſ.14.c.19</orig><reg cert="low">Sess.14.c.19</reg></seg></p><p><seg xml:id="extraictdvregist00fran_s62"><orig><lb/>Seſſ.25.c.3.</orig><reg cert="low">Sess.25.c.3.</reg></seg></p></note><seg xml:id="extraictdvregist00fran_s58"><orig><lb/>Le Concile permet aux Eueſques<lb/>&amp; leurs Officiaux de proceder és cau¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$11/canvas"/><milestone unit="page" n="10"/><lb/>ſes qui ſont de leur iuriſdiction, contra<lb/>laicos non ſeulement par amendes pe¬<lb/>cuniaires applicables pijs locis,</orig><reg>Le Concile permet aux Évêques et leurs Officiaux de procéder ès causes qui sont de leur juridiction, contra laicos non seulement par amendes pécuniaires applicables piis locis,</reg></seg> <seg xml:id="extraictdvregist00fran_s59"><orig>mais<lb/>auſſi per captionem pignorum, qui eſt<lb/>la ſaiſie des biens, &amp; diſtrictionem<lb/>perſonarum, qui eſt la prinſe de corps.</orig><reg>mais aussi per captionem pignorum, qui est la saisie des biens, et districtionem personarum, qui est la prise de corps.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s63">
@@ -465,14 +461,14 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s64">
             <orig><lb/>Ceſt article eſt notoirement contre<lb/>l'vſage de France, authoriſé par infi¬<lb/>nis arreſts: qui denie aux iuges d'Egli¬<lb/>ſe, comme n'ayans aucun territoire,<lb/>l'execution de leurs ſentences &amp; iuge¬<lb/>mens par ſaiſie de biens ou empriſon¬<lb/>nement de la perſonne du condamné.</orig>
-            <reg resp="#relecture-claude">Cet article est notoirement contre l'usage de France, autorisé par infinis arrêts: qui dénie aux juges d'Église, comme n'ayant aucun territoire, l'exécution de leurs sentences et jugements par saisie de biens ou emprisonnement de la personne du condamné.</reg>
+            <reg>Cet article est notoirement contre l'usage de France, autorisé par infinis arrêts: qui dénie aux juges d'Église, comme n'ayant aucun territoire, l'exécution de leurs sentences et jugements par saisie de biens ou emprisonnement de la personne du condamné.</reg>
           </seg>
           <seg xml:id="extraictdvregist00fran_s65">
             <orig><lb/>Et quand ils veulent venir à ces voyes,<lb/>il faut qu'ils implorent le bras ſeculier.</orig>
             <reg cert="high">Et quand ils veulent venir à ces voies, il faut qu'ils implorent le bras séculier.</reg>
           </seg>
         </p>
-        <p rend="styled"><seg xml:id="extraictdvregist00fran_s66"><orig><lb/>Le Concile veut que quand le Par¬<lb/>lement, ou autre iuge Royal aura don¬<lb/>né permiſsion à vne partie de proceder<lb/>par cenſures Eccleſiaſtiques, et obte¬<lb/>nir monition ad fines reuelationis,</orig><reg resp="#relecture-claude">Le Concile veut que quand le Parlement, ou autre juge Royal aura donné permission à une partie de procéder par censures Ecclésiastiques, et obtenir monition ad fines revelationis,</reg></seg> <seg xml:id="extraictdvregist00fran_s67"><orig>que<lb/>le iuge d'Egliſe la puiſſe refuſer, et que<lb/>le Parlement ne puiſſe mandare iudici<lb/>eccleſiaſtico, vt latam excommunica¬<lb/>tionem reuocet.</orig><reg resp="#relecture-claude">que le juge d'Église la puisse refuser, et que le Parlement ne puisse mandare judici ecclesiastico, ut latam excommunicationem revocet.</reg></seg></p>
+        <p rend="styled"><seg xml:id="extraictdvregist00fran_s66"><orig><lb/>Le Concile veut que quand le Par¬<lb/>lement, ou autre iuge Royal aura don¬<lb/>né permiſsion à vne partie de proceder<lb/>par cenſures Eccleſiaſtiques, et obte¬<lb/>nir monition ad fines reuelationis,</orig><reg>Le Concile veut que quand le Parlement, ou autre juge Royal aura donné permission à une partie de procéder par censures Ecclésiastiques, et obtenir monition ad fines revelationis,</reg></seg> <seg xml:id="extraictdvregist00fran_s67"><orig>que<lb/>le iuge d'Egliſe la puiſſe refuſer, et que<lb/>le Parlement ne puiſſe mandare iudici<lb/>eccleſiaſtico, vt latam excommunica¬<lb/>tionem reuocet.</orig><reg>que le juge d'Église la puisse refuser, et que le Parlement ne puisse mandare judici ecclesiastico, ut latam excommunicationem revocet.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s68">
@@ -481,7 +477,7 @@
             </seg>
           </p>
         </note>
-        <p><seg xml:id="extraictdvregist00fran_s69"><orig><lb/>Ceſt article eſt contre l'authorité<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$12/canvas"/><milestone unit="page" n="11"/><lb/>des Parlemens, qui ſont en poſſeſſion,<lb/>&amp; peuuent, quand il y a appel, comme<lb/>d'abus d'vne excommunicatiõ decer¬<lb/>nee par le iuge d'Egliſe,</orig><reg cert="high">Cet article est contre l'autorité des Parlements, qui sont en possession, et peuvent, quand il y a appel, comme d'abus d'une excommunication décernée par le juge d'Église,</reg></seg> <seg xml:id="extraictdvregist00fran_s70"><orig>ordonner que<lb/>pendant l'appel, l'appellant ſera abſous<lb/>à cautele: &amp; qu'à ce faire &amp; impartir le<lb/>benefice d'abſolution, l'Eueſque, ou<lb/>ſon Official, ſera contraint par ſaiſie de<lb/>ſon temporel: le iugement deſquels<lb/>ne doit,</orig><reg resp="#relecture-claude">ordonner que pendant l'appel, l'appelant sera absous à cautèle: et qu'à ce faire et impartir le bénéfice d'absolution, l'Évêque, ou son Official, sera contraint par saisie de son temporel: le jugement desquels ne doit,</reg></seg> <seg xml:id="extraictdvregist00fran_s71"><orig>ſous correction, eſtre contre¬<lb/>rollé par les iuges d'Egliſe, ny en cela,<lb/>ny quand ils ont iugé la permiſſion de<lb/>proceder par cenſures eſtre raiſonna¬<lb/>ble.</orig><reg resp="#relecture-claude">sous correction, être contrôlé par les juges d'Église, ni en cela, ni quand ils ont jugé la permission de procéder par censures être raisonnable.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s69"><orig><lb/>Ceſt article eſt contre l'authorité<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$12/canvas"/><milestone unit="page" n="11"/><lb/>des Parlemens, qui ſont en poſſeſſion,<lb/>&amp; peuuent, quand il y a appel, comme<lb/>d'abus d'vne excommunicatiõ decer¬<lb/>nee par le iuge d'Egliſe,</orig><reg cert="high">Cet article est contre l'autorité des Parlements, qui sont en possession, et peuvent, quand il y a appel, comme d'abus d'une excommunication décernée par le juge d'Église,</reg></seg> <seg xml:id="extraictdvregist00fran_s70"><orig>ordonner que<lb/>pendant l'appel, l'appellant ſera abſous<lb/>à cautele: &amp; qu'à ce faire &amp; impartir le<lb/>benefice d'abſolution, l'Eueſque, ou<lb/>ſon Official, ſera contraint par ſaiſie de<lb/>ſon temporel: le iugement deſquels<lb/>ne doit,</orig><reg>ordonner que pendant l'appel, l'appelant sera absous à cautèle: et qu'à ce faire et impartir le bénéfice d'absolution, l'Évêque, ou son Official, sera contraint par saisie de son temporel: le jugement desquels ne doit,</reg></seg> <seg xml:id="extraictdvregist00fran_s71"><orig>ſous correction, eſtre contre¬<lb/>rollé par les iuges d'Egliſe, ny en cela,<lb/>ny quand ils ont iugé la permiſſion de<lb/>proceder par cenſures eſtre raiſonna¬<lb/>ble.</orig><reg>sous correction, être contrôlé par les juges d'Église, ni en cela, ni quand ils ont jugé la permission de procéder par censures être raisonnable.</reg></seg></p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s72">
             <orig><lb/>Le Concile excommunie et priue<lb/>le Roy de la ville ou lieu, auquel il au¬<lb/>ra permis vn duel.</orig>
@@ -499,7 +495,7 @@
         <p>
           <seg xml:id="extraictdvregist00fran_s74">
             <orig><lb/>Ceſt article eſt contre l'authorité du<lb/>Roy, qui ne peut-eſtre priué de ſon<lb/>temporel ou partie d'iceluy, pour le<lb/>regard duquel il ne recognoiſt aucun<lb/>ſuperieur quel qu'il ſoit.</orig>
-            <reg resp="#relecture-claude">Cet article est contre l'autorité du Roi, qui ne peut être privé de son temporel ou partie d'icelui, pour le regard duquel il ne reconnaît aucun supérieur quel qu'il soit.</reg>
+            <reg>Cet article est contre l'autorité du Roi, qui ne peut être privé de son temporel ou partie d'icelui, pour le regard duquel il ne reconnaît aucun supérieur quel qu'il soit.</reg>
           </seg>
         </p>
         <p rend="styled">
@@ -518,7 +514,7 @@
         </note>
         <pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$13/canvas"/>
         <milestone unit="page" n="12"/>
-        <p><seg xml:id="extraictdvregist00fran_s77"><orig><lb/>Ceſt article eſt trop general, &amp; s'il<lb/>auoit lieu il faudroit garder toutes les<lb/>Decretales, tout le Sixieme, toutes les<lb/>Extrauagantes, &amp; toutes les reigles de<lb/>la chancellerie de Rome,</orig><reg resp="#relecture-claude">Cet article est trop général, et s'il avait lieu il faudrait garder toutes les Décrétales, tout le Sixième, toutes les Extravagantes, et toutes les règles de la chancellerie de Rome,</reg></seg> <seg xml:id="extraictdvregist00fran_s78"><orig>la pluſpart<lb/>deſquelles n'ont iamais eſté gardees en<lb/>France, &amp; qui enerueroient la iuriſdi¬<lb/>ction Royale: &amp; par l'immunité que<lb/>les Eccleſiaſtiques par ce moyen pre¬<lb/>tendroient,</orig><reg resp="#relecture-claude">la plupart desquelles n'ont jamais été gardées en France, et qui énerveraient la juridiction Royale: et par l'immunité que les Ecclésiastiques par ce moyen prétendraient,</reg></seg> <seg xml:id="extraictdvregist00fran_s79"><orig>toute la charge des impo¬<lb/>ſitions &amp; ſubſides des Roys tombe¬<lb/>roit ſur le dos du tiers eſtat.</orig><reg resp="#relecture-claude">toute la charge des impositions et subsides des Rois tomberait sur le dos du tiers état.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s77"><orig><lb/>Ceſt article eſt trop general, &amp; s'il<lb/>auoit lieu il faudroit garder toutes les<lb/>Decretales, tout le Sixieme, toutes les<lb/>Extrauagantes, &amp; toutes les reigles de<lb/>la chancellerie de Rome,</orig><reg>Cet article est trop général, et s'il avait lieu il faudrait garder toutes les Décrétales, tout le Sixième, toutes les Extravagantes, et toutes les règles de la chancellerie de Rome,</reg></seg> <seg xml:id="extraictdvregist00fran_s78"><orig>la pluſpart<lb/>deſquelles n'ont iamais eſté gardees en<lb/>France, &amp; qui enerueroient la iuriſdi¬<lb/>ction Royale: &amp; par l'immunité que<lb/>les Eccleſiaſtiques par ce moyen pre¬<lb/>tendroient,</orig><reg>la plupart desquelles n'ont jamais été gardées en France, et qui énerveraient la juridiction Royale: et par l'immunité que les Ecclésiastiques par ce moyen prétendraient,</reg></seg> <seg xml:id="extraictdvregist00fran_s79"><orig>toute la charge des impo¬<lb/>ſitions &amp; ſubſides des Roys tombe¬<lb/>roit ſur le dos du tiers eſtat.</orig><reg>toute la charge des impositions et subsides des Rois tomberait sur le dos du tiers état.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s80">
@@ -530,10 +526,10 @@
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s81">
             <orig><lb/>Le Concile veut qu'en tous les de¬<lb/>crets d'iceluy, quo ad morum reforma¬<lb/>tionem et eccleſiaſticam diſciplinam,<lb/>ſalua ſit, &amp; eſſe intelligatur ſemper in<lb/>omnibus ſedis Apoſtolicæ auctoritas.</orig>
-            <reg resp="#relecture-claude">Le Concile veut qu'en tous les décrets d'icelui, quoad morum reformationem et ecclesiasticam disciplinam, salva sit, et esse intelligatur semper in omnibus sedis Apostolicæ auctoritas.</reg>
+            <reg>Le Concile veut qu'en tous les décrets d'icelui, quoad morum reformationem et ecclesiasticam disciplinam, salva sit, et esse intelligatur semper in omnibus sedis Apostolicæ auctoritas.</reg>
           </seg>
         </p>
-        <p><seg xml:id="extraictdvregist00fran_s82"><orig><lb/>Ceſt article eſt contre les arreſts des<lb/>Parlemens, leſquels ont iugé par plu¬<lb/>ſieurs fois, que le ſainct Pere ne doit<lb/>diſpenſer les Eccleſiaſtiques contre ce<lb/>qui eſt ordonné par les ſaincts decrets,</orig><reg cert="high">Cet article est contre les arrêts des Parlements, lesquels ont jugé par plusieurs fois, que le saint Père ne doit dispenser les Ecclésiastiques contre ce qui est ordonné par les saints décrets,</reg></seg><seg xml:id="extraictdvregist00fran_s83"><orig><lb/>&amp; Conciles: &amp; toutesfois &amp; quantes<lb/>qu'il s'eſt offert quelque appel comme<lb/>d'abus, de l'execution de quelques<lb/>bulles du Pape contre les Conciles, les<lb/>ont declaré nulles &amp; abuſiues.</orig><reg resp="#relecture-claude">et Conciles: et toutes fois et quantes qu'il s'est offert quelque appel comme d'abus, de l'exécution de quelques bulles du Pape contre les Conciles, les ont déclaré nulles et abusives.</reg></seg> <seg xml:id="extraictdvregist00fran_s84"><orig>Et par<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$14/canvas"/><milestone unit="page" n="13"/><lb/>ce moyen ont les ſaincts decrets des<lb/>Conciles eſté entretenus en France.</orig><reg cert="high">Et par ce moyen ont les saints décrets des Conciles été entretenus en France.</reg></seg><seg xml:id="extraictdvregist00fran_s85"><orig><lb/>Que ſi ceſt article paſſoit generale¬<lb/>ment, &amp; ainſi qu'il eſt: ce ſeroit oſter le<lb/>remede de l'appel comme d'abus, &amp;<lb/>mettre à neant tous les ſaincts decrets<lb/>des autres Conciles, &amp; ceux de ceſtui-<lb/>cy meſme quand il ſeroit receu.</orig><reg cert="low">Que si cet article passait généralement, et ainsi qu'il est: ce serait ôter le remède de l'appel comme d'abus, et mettre à néant tous les saints décrets des autres Conciles, et ceux de cestui-ci même quand il serait reçu.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s82"><orig><lb/>Ceſt article eſt contre les arreſts des<lb/>Parlemens, leſquels ont iugé par plu¬<lb/>ſieurs fois, que le ſainct Pere ne doit<lb/>diſpenſer les Eccleſiaſtiques contre ce<lb/>qui eſt ordonné par les ſaincts decrets,</orig><reg cert="high">Cet article est contre les arrêts des Parlements, lesquels ont jugé par plusieurs fois, que le saint Père ne doit dispenser les Ecclésiastiques contre ce qui est ordonné par les saints décrets,</reg></seg><seg xml:id="extraictdvregist00fran_s83"><orig><lb/>&amp; Conciles: &amp; toutesfois &amp; quantes<lb/>qu'il s'eſt offert quelque appel comme<lb/>d'abus, de l'execution de quelques<lb/>bulles du Pape contre les Conciles, les<lb/>ont declaré nulles &amp; abuſiues.</orig><reg>et Conciles: et toutes fois et quantes qu'il s'est offert quelque appel comme d'abus, de l'exécution de quelques bulles du Pape contre les Conciles, les ont déclaré nulles et abusives.</reg></seg> <seg xml:id="extraictdvregist00fran_s84"><orig>Et par<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0015.jp2/full/max/0/default.jpg" n="15" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$14/canvas"/><milestone unit="page" n="13"/><lb/>ce moyen ont les ſaincts decrets des<lb/>Conciles eſté entretenus en France.</orig><reg cert="high">Et par ce moyen ont les saints décrets des Conciles été entretenus en France.</reg></seg><seg xml:id="extraictdvregist00fran_s85"><orig><lb/>Que ſi ceſt article paſſoit generale¬<lb/>ment, &amp; ainſi qu'il eſt: ce ſeroit oſter le<lb/>remede de l'appel comme d'abus, &amp;<lb/>mettre à neant tous les ſaincts decrets<lb/>des autres Conciles, &amp; ceux de ceſtui-<lb/>cy meſme quand il ſeroit receu.</orig><reg cert="low">Que si cet article passait généralement, et ainsi qu'il est: ce serait ôter le remède de l'appel comme d'abus, et mettre à néant tous les saints décrets des autres Conciles, et ceux de cestui-ci même quand il serait reçu.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s86">
@@ -552,7 +548,7 @@
             <reg cert="low">Le Concile veut que toutes les causes des Évêques ad Papam referantur, et per ipsum Romæ terminentur, mêmes pour le concubinage.</reg>
           </seg>
         </p>
-        <p><seg xml:id="extraictdvregist00fran_s89"><orig><lb/>Ceſt article eſt contre l'authorité<lb/>Synodi prouincialis &amp; metropolitanorum,<lb/>auſquels de droit appartiẽt la cognoiſ¬<lb/>ſance des cauſes des Eueſques, pour le<lb/>moins és crimes qui ne requierent la<lb/>depoſition de l'Eueſque: &amp; contre<lb/>l'authorité du Roy &amp; de ſes Iuges,</orig><reg resp="#relecture-claude">Cet article est contre l'autorité Synodi provincialis et metropolitanorum, auxquels de droit appartient la connaissance des causes des Évêques, pour le moins ès crimes qui ne requièrent la déposition de l'Évêque: et contre l'autorité du Roi et de ses Juges,</reg></seg> <seg xml:id="extraictdvregist00fran_s90"><orig>auſ¬<lb/>quels appartient la cognoiſſance du<lb/>cas priuilegié, priuatiuement au ſainct<lb/>Pere, &amp; autres Eccleſiaſtiques contre<lb/>toutes perſonnes, meſmes Eueſques,</orig><reg resp="#relecture-claude">auxquels appartient la connaissance du cas privilégié, privativement au saint Père, et autres Ecclésiastiques contre toutes personnes, mêmes Évêques,</reg></seg><seg xml:id="extraictdvregist00fran_s91"><orig><lb/>Archeueſques &amp; autres Prelats de ce<lb/>Royaume,</orig><reg resp="#relecture-claude">Archevêques et autres Prélats de ce Royaume,</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s89"><orig><lb/>Ceſt article eſt contre l'authorité<lb/>Synodi prouincialis &amp; metropolitanorum,<lb/>auſquels de droit appartiẽt la cognoiſ¬<lb/>ſance des cauſes des Eueſques, pour le<lb/>moins és crimes qui ne requierent la<lb/>depoſition de l'Eueſque: &amp; contre<lb/>l'authorité du Roy &amp; de ſes Iuges,</orig><reg>Cet article est contre l'autorité Synodi provincialis et metropolitanorum, auxquels de droit appartient la connaissance des causes des Évêques, pour le moins ès crimes qui ne requièrent la déposition de l'Évêque: et contre l'autorité du Roi et de ses Juges,</reg></seg> <seg xml:id="extraictdvregist00fran_s90"><orig>auſ¬<lb/>quels appartient la cognoiſſance du<lb/>cas priuilegié, priuatiuement au ſainct<lb/>Pere, &amp; autres Eccleſiaſtiques contre<lb/>toutes perſonnes, meſmes Eueſques,</orig><reg>auxquels appartient la connaissance du cas privilégié, privativement au saint Père, et autres Ecclésiastiques contre toutes personnes, mêmes Évêques,</reg></seg><seg xml:id="extraictdvregist00fran_s91"><orig><lb/>Archeueſques &amp; autres Prelats de ce<lb/>Royaume,</orig><reg>Archevêques et autres Prélats de ce Royaume,</reg></seg></p>
         <p rend="styled">
           <note>
             <p>
@@ -564,19 +560,19 @@
           </note>
           <seg xml:id="extraictdvregist00fran_s92">
             <orig><lb/>Le Concile permet au ſainct Pere<lb/>euoquer les cauſes des Eccleſiaſtiques<fw type="quiremarks"><lb/>B iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$15/canvas"/><milestone unit="page" n="14"/><lb/>pendantes pardeuant les ordinaires, à<lb/>luy.</orig>
-            <reg resp="#relecture-claude">Le Concile permet au saint Père évoquer les causes des Ecclésiastiques pendantes pardevant les ordinaires, à lui.</reg>
+            <reg>Le Concile permet au saint Père évoquer les causes des Ecclésiastiques pendantes pardevant les ordinaires, à lui.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="extraictdvregist00fran_s94">
             <orig><lb/>Ceſt article eſt contre la liberté de<lb/>l'Egliſe Gallicane, &amp; contre le decret<lb/>De cauſis, tiré des Conciles de Conſtã¬<lb/>ce &amp; de Baſle.</orig>
-            <reg resp="#relecture-claude">Cet article est contre la liberté de l'Église Gallicane, et contre le décret De causis, tiré des Conciles de Constance et de Bâle.</reg>
+            <reg>Cet article est contre la liberté de l'Église Gallicane, et contre le décret De causis, tiré des Conciles de Constance et de Bâle.</reg>
           </seg>
         </p>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s95">
             <orig><lb/>Le Concile permet au ſainct Pere<lb/>de confirmer les vnions des benefices,<lb/>encores qu'elles ſoient nulles &amp; mal¬<lb/>faictes.</orig>
-            <reg resp="#relecture-claude">Le Concile permet au saint Père de confirmer les unions des bénéfices, encore qu'elles soient nulles et malfaites.</reg>
+            <reg>Le Concile permet au saint Père de confirmer les unions des bénéfices, encore qu'elles soient nulles et malfaites.</reg>
           </seg>
         </p>
         <note>
@@ -600,33 +596,33 @@
           </seg>
           <seg xml:id="extraictdvregist00fran_s99">
             <orig><lb/>&amp; les diſpenſes gracieuſes contre les<lb/>Conciles, nulles &amp; abuſiues. &amp; contre<lb/>la ſouueraineté du temporel, apparte¬<lb/>nant au Roy ſeul, &amp; à ſes Officiers au<lb/>dedans du Royaume.</orig>
-            <reg resp="#relecture-claude">et les dispenses gracieuses contre les Conciles, nulles et abusives. et contre la souveraineté du temporel, appartenant au Roi seul, et à ses Officiers au dedans du Royaume.</reg>
+            <reg>et les dispenses gracieuses contre les Conciles, nulles et abusives. et contre la souveraineté du temporel, appartenant au Roi seul, et à ses Officiers au dedans du Royaume.</reg>
           </seg>
         </p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s100">
               <orig><lb/>Seſs.5.c.1.&amp;<lb/>2.<lb/>Seſs.7.c.2.<lb/>&amp; 3.<lb/>Seſs.21.c 3.4<lb/>3.7.&amp; 8.</orig>
-              <reg resp="#relecture-claude">Sess.5.c.1. et 2. Sess.7.c.2. et 3. Sess.21.c 3.4 3.7. et 8.</reg>
+              <reg>Sess.5.c.1. et 2. Sess.7.c.2. et 3. Sess.21.c 3.4 3.7. et 8.</reg>
             </seg>
           </p>
         </note>
         <p rend="styled">
           <seg xml:id="extraictdvregist00fran_s101">
             <orig><lb/>Le Concile permet pluſieurs choſes<lb/>aux Eueſques à faire, authoritate A¬<lb/>poſtolica, qu'ils peuuent et doiuent<lb/>faire authoritate ordinaria.<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$16/canvas"/><milestone unit="page" n="15"/></orig>
-            <reg resp="#relecture-claude">Le Concile permet plusieurs choses aux Évêques à faire, auctoritate Apostolica, qu'ils peuvent et doivent faire auctoritate ordinaria.</reg>
+            <reg>Le Concile permet plusieurs choses aux Évêques à faire, auctoritate Apostolica, qu'ils peuvent et doivent faire auctoritate ordinaria.</reg>
           </seg>
         </p>
-        <p><seg xml:id="extraictdvregist00fran_s102"><orig><lb/>Cela eſt contre les Arreſts de Parle¬<lb/>ment, qui ont touſiours trouué telles<lb/>executions faictes, authoritate Apoſtolica,<lb/>abuſiues, &amp; à la foule des Eccleſiaſti¬<lb/>ques meſmes,</orig><reg resp="#relecture-claude">Cela est contre les Arrêts de Parlement, qui ont toujours trouvé telles exécutions faites, auctoritate Apostolica, abusives, et à la foule des Ecclésiastiques mêmes,</reg></seg> <seg xml:id="extraictdvregist00fran_s103"><orig>leſquels au lieu que ſi on<lb/>procedoit, poteſtate ordinaria, en appel¬<lb/>lant, n'iroient qu'à l'Archeueſque, ſe¬<lb/>roient par le moyen de ces mots ( au¬<lb/>thoritate Apoſtolica) contraints d'aller<lb/>ou enuoyer à Rome pour auoir iuges<lb/>deleguez: &amp; à la grande diminution<lb/>de la iuriſdiction des Metropolitains.</orig><reg resp="#relecture-claude">lesquels au lieu que si on procédait, potestate ordinaria, en appelant, n'iraient qu'à l'Archevêque, seraient par le moyen de ces mots (auctoritate Apostolica) contraints d'aller ou envoyer à Rome pour avoir juges délégués: et à la grande diminution de la juridiction des Métropolitains.</reg></seg></p>
+        <p><seg xml:id="extraictdvregist00fran_s102"><orig><lb/>Cela eſt contre les Arreſts de Parle¬<lb/>ment, qui ont touſiours trouué telles<lb/>executions faictes, authoritate Apoſtolica,<lb/>abuſiues, &amp; à la foule des Eccleſiaſti¬<lb/>ques meſmes,</orig><reg>Cela est contre les Arrêts de Parlement, qui ont toujours trouvé telles exécutions faites, auctoritate Apostolica, abusives, et à la foule des Ecclésiastiques mêmes,</reg></seg> <seg xml:id="extraictdvregist00fran_s103"><orig>leſquels au lieu que ſi on<lb/>procedoit, poteſtate ordinaria, en appel¬<lb/>lant, n'iroient qu'à l'Archeueſque, ſe¬<lb/>roient par le moyen de ces mots ( au¬<lb/>thoritate Apoſtolica) contraints d'aller<lb/>ou enuoyer à Rome pour auoir iuges<lb/>deleguez: &amp; à la grande diminution<lb/>de la iuriſdiction des Metropolitains.</orig><reg>lesquels au lieu que si on procédait, potestate ordinaria, en appelant, n'iraient qu'à l'Archevêque, seraient par le moyen de ces mots (auctoritate Apostolica) contraints d'aller ou envoyer à Rome pour avoir juges délégués: et à la grande diminution de la juridiction des Métropolitains.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="extraictdvregist00fran_s104">
               <orig><lb/>Seſs.22.c, 5.<lb/>6 &amp; 8,<lb/>Seſs.25, c, 9,</orig>
-              <reg resp="#relecture-claude">Sess.22.c, 5. 6 et 8, Sess.25, c, 9,</reg>
+              <reg>Sess.22.c, 5. 6 et 8, Sess.25, c, 9,</reg>
             </seg>
           </p>
         </note>
-        <p rend="styled"><seg xml:id="extraictdvregist00fran_s105"><orig><lb/>En la pluſpart des lieux ſuſdits et<lb/>pluſieurs autres (comme en la ſeſſion<lb/>7. chap.</orig><reg cert="high">En la plupart des lieux susdits et plusieurs autres (comme en la session 7. chap.</reg></seg> <seg xml:id="extraictdvregist00fran_s106"><orig>5.&amp;7. ſeſſion 21. cap.3. et<lb/>c.6.ſeſſion 23. cap.</orig><reg resp="#relecture-claude">5. et 7. session 21. cap.3. et c.6. session 23. cap.</reg></seg> <seg xml:id="extraictdvregist00fran_s107"><orig>18. ſeſſion 25. cap.</orig><reg cert="high">18. session 25. cap.</reg></seg><seg xml:id="extraictdvregist00fran_s108"><orig><lb/>5.ſeſſ.</orig><reg resp="#relecture-claude">5. sess.</reg></seg> <seg xml:id="extraictdvregist00fran_s109"><orig>29. cap.</orig><reg cert="high">29. cap.</reg></seg> <seg xml:id="extraictdvregist00fran_s110"><orig>15.) Le Concile oſte<lb/>toutes les appellations, &amp; veut que ce<lb/>que les Eueſques feront, ait lieu, nonob¬<lb/>ſtant &amp; ſans auoir eſgard à appella¬<lb/>tion quelconque.</orig><reg cert="low">15.) Le Concile ôte toutes les appellations, et veut que ce que les Évêques feront, ait lieu, nonobstant et sans avoir égard à appellation quelconque.</reg></seg></p>
+        <p rend="styled"><seg xml:id="extraictdvregist00fran_s105"><orig><lb/>En la pluſpart des lieux ſuſdits et<lb/>pluſieurs autres (comme en la ſeſſion<lb/>7. chap.</orig><reg cert="high">En la plupart des lieux susdits et plusieurs autres (comme en la session 7. chap.</reg></seg> <seg xml:id="extraictdvregist00fran_s106"><orig>5.&amp;7. ſeſſion 21. cap.3. et<lb/>c.6.ſeſſion 23. cap.</orig><reg>5. et 7. session 21. cap.3. et c.6. session 23. cap.</reg></seg> <seg xml:id="extraictdvregist00fran_s107"><orig>18. ſeſſion 25. cap.</orig><reg cert="high">18. session 25. cap.</reg></seg><seg xml:id="extraictdvregist00fran_s108"><orig><lb/>5.ſeſſ.</orig><reg>5. sess.</reg></seg> <seg xml:id="extraictdvregist00fran_s109"><orig>29. cap.</orig><reg cert="high">29. cap.</reg></seg> <seg xml:id="extraictdvregist00fran_s110"><orig>15.) Le Concile oſte<lb/>toutes les appellations, &amp; veut que ce<lb/>que les Eueſques feront, ait lieu, nonob¬<lb/>ſtant &amp; ſans auoir eſgard à appella¬<lb/>tion quelconque.</orig><reg cert="low">15.) Le Concile ôte toutes les appellations, et veut que ce que les Évêques feront, ait lieu, nonobstant et sans avoir égard à appellation quelconque.</reg></seg></p>
         <p><seg xml:id="extraictdvregist00fran_s111"><orig><lb/>Ces mots ſont contre la liberté des<lb/>appellations comme d'abus, qui ont<lb/>lieu en trois cas, quand il y a contrauẽ¬<pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0018.jp2/full/max/0/default.jpg" n="18" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$17/canvas"/><milestone unit="page" n="16"/><lb/>tion aux Saincts decrets, &amp; quand<lb/>il y a contrauention aux ordonnances<lb/>Royaux, &amp; quand il y a entrepriſe ſur la<lb/>iuriſdiction Royale.</orig><reg cert="low">Ces mots sont contre la liberté des appellations comme d'abus, qui ont lieu en trois cas, quand il y a contravention aux Saints décrets, et quand il y a contravention aux ordonnances Royaux, et quand il y a entreprise sur la juridiction Royale.</reg></seg> <seg xml:id="extraictdvregist00fran_s112"><orig>Eſquels trois cas<lb/>&amp; en chacun d'iceux, leſdites appella¬<lb/>tions comme d'abus ſont receüës en<lb/>France, tant par les ordonnances, que<lb/>par l'vſage commun du Royaume,<lb/>prattiqué de tout temps.</orig><reg cert="low">Esquels trois cas et en chacun d'iceux, lesdites appellations comme d'abus sont reçues en France, tant par les ordonnances, que par l'usage commun du Royaume, pratiqué de tout temps.</reg></seg></p>
         <pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$18/canvas"/>
         <pb facs="https://iiif.archive.org/image/iiif/3/extraictdvregist00fran%2Fextraictdvregist00fran_jp2.zip%2Fextraictdvregist00fran_jp2%2Fextraictdvregist00fran_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/extraictdvregist00fran$19/canvas"/>

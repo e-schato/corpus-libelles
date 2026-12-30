@@ -15,14 +15,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="40">40 images</measure>
@@ -77,12 +69,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -170,7 +162,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -204,15 +196,15 @@
           <ab>
             <seg xml:id="bsb10178210_p1-40_s1">
               <orig><lb/>TVMBEAVX</orig>
-              <reg resp="#relecture-claude">TOMBEAUX</reg>
+              <reg>TOMBEAUX</reg>
             </seg>
             <seg xml:id="bsb10178210_p1-40_s2">
               <orig><lb/>DES BRISE¬<lb/>CROIX.</orig>
-              <reg resp="#relecture-claude">DES BRISE-CROIX.</reg>
+              <reg>DES BRISE-CROIX.</reg>
             </seg>
             <seg xml:id="bsb10178210_p1-40_s3">
               <orig><lb/>Meſmes de Gaſpard de Col¬<lb/>ligni iadis Admiral</orig>
-              <reg resp="#relecture-claude">Mêmes de Gaspard de Coligny jadis Amiral</reg>
+              <reg>Mêmes de Gaspard de Coligny jadis Amiral</reg>
             </seg>
             <seg xml:id="bsb10178210_p1-40_s4">
               <orig><lb/>de France.</orig>
@@ -220,7 +212,7 @@
             </seg>
             <seg xml:id="bsb10178210_p1-40_s5">
               <orig><lb/>Tu es Iustes, ô Seigneur, &amp; tes iugemens droits.</orig>
-              <reg resp="#relecture-norm">Tu es Juste, ô Seigneur, et tes jugements droits.</reg>
+              <reg>Tu es Juste, ô Seigneur, et tes jugements droits.</reg>
             </seg>
             <seg xml:id="bsb10178210_p1-40_s6">
               <orig><lb/>A LYON,</orig>
@@ -248,7 +240,7 @@
         <head>
           <seg xml:id="bsb10178210_p1-40_s10">
             <orig><lb/>IMPIORVM<lb/>CRVCIFRAGORVM<lb/>Epitaphium.</orig>
-            <reg resp="#relecture-claude">IMPIORUM CRUCIFRAGORUM Epitaphium.</reg>
+            <reg>IMPIORUM CRUCIFRAGORUM Epitaphium.</reg>
           </seg>
         </head>
         <lg>
@@ -261,7 +253,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s12">
               <orig><lb/>Suppliciis dignã nõ reperere ſuis:</orig>
-              <reg resp="#relecture-claude">Suppliciis dignam non reperere suis:</reg>
+              <reg>Suppliciis dignam non reperere suis:</reg>
             </seg>
           </l>
           <l>
@@ -273,7 +265,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s14">
               <orig><lb/>Pars fluuiis nudi, parſque vagantur agris.</orig>
-              <reg resp="#relecture-claude">Pars fluviis nudi, parsque vagantur agris.</reg>
+              <reg>Pars fluviis nudi, parsque vagantur agris.</reg>
             </seg>
           </l>
           <l>
@@ -285,7 +277,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s16">
               <orig><lb/>Piſcibus Oceani merſa lauatur aquis:</orig>
-              <reg resp="#relecture-claude">Piscibus Oceani mersa lavatur aquis:</reg>
+              <reg>Piscibus Oceani mersa lavatur aquis:</reg>
             </seg>
           </l>
           <l>
@@ -303,19 +295,19 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s19">
               <orig><lb/>Expuit extremis obſcœna cadauera ripis,</orig>
-              <reg resp="#relecture-claude">Expuit extremis obscena cadavera ripis,</reg>
+              <reg>Expuit extremis obscena cadavera ripis,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s20">
               <orig><lb/>Ex hiis contagij ne quid arena trahat.</orig>
-              <reg resp="#relecture-claude">Ex his contagii ne quid arena trahat.</reg>
+              <reg>Ex his contagii ne quid arena trahat.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s21">
               <orig><lb/>Aut etiam inferni vada mergit in ima caribdis</orig>
-              <reg resp="#relecture-claude">Aut etiam inferni vada mergit in ima charybdis</reg>
+              <reg>Aut etiam inferni vada mergit in ima charybdis</reg>
             </seg>
           </l>
           <l>
@@ -327,13 +319,13 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s23">
               <orig><lb/>Tartareiis ſed ibi ſine fine pientur in vndis,</orig>
-              <reg resp="#relecture-claude">Tartareis sed ibi sine fine pientur in undis,</reg>
+              <reg>Tartareis sed ibi sine fine pientur in undis,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s24">
               <orig><lb/>Siue tuis Phlegeton, Styx nigra ſiue tuis.</orig>
-              <reg resp="#relecture-claude">Sive tuis Phlegethon, Styx nigra sive tuis.</reg>
+              <reg>Sive tuis Phlegethon, Styx nigra sive tuis.</reg>
             </seg>
           </l>
         </lg>
@@ -385,13 +377,13 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s32">
               <orig><lb/>Inter auernales vſque vagentur Aues.</orig>
-              <reg resp="#relecture-claude">Inter avernales usque vagentur Aves.</reg>
+              <reg>Inter avernales usque vagentur Aves.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s33">
               <orig><lb/>Neue nigris Erebi poßint inſidere ramis,</orig>
-              <reg resp="#relecture-claude">Neve nigris Erebi possint insidere ramis,</reg>
+              <reg>Neve nigris Erebi possint insidere ramis,</reg>
             </seg>
           </l>
           <l>
@@ -428,7 +420,7 @@
         <signed>
           <seg xml:id="bsb10178210_p1-40_s39">
             <orig><lb/>Ioannes Auratus Poëta Regius.</orig>
-            <reg resp="#relecture-claude">Joannes Auratus Poeta Regius.</reg>
+            <reg>Joannes Auratus Poeta Regius.</reg>
           </seg>
         </signed>
         <pb facs="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10178210_00005/full/full/0/default.jpg" n="5" corresp="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10178210/canvas/5"/>
@@ -438,7 +430,7 @@
         <head>
           <seg xml:id="bsb10178210_p1-40_s40">
             <orig><lb/>De Gaſpar de Colligni, iadis Admiral,<lb/>Lors de ſa deffaicte pres<lb/>Montcontour,</orig>
-            <reg resp="#relecture-claude">De Gaspard de Coligny, jadis Amiral, Lors de sa défaite près Moncontour,</reg>
+            <reg>De Gaspard de Coligny, jadis Amiral, Lors de sa défaite près Moncontour,</reg>
           </seg>
         </head>
         <head>
@@ -477,7 +469,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s46">
               <orig><lb/>S'estre peu veoir luy-meſme en vn gibet pendu,</orig>
-              <reg resp="#relecture-claude">S'être pu voir lui-même en un gibet pendu,</reg>
+              <reg>S'être pu voir lui-même en un gibet pendu,</reg>
             </seg>
           </l>
           <l>
@@ -515,7 +507,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s52">
               <orig><lb/>Tous ſes reistres il fit, en les trahiſſant, estre.</orig>
-              <reg resp="#relecture-claude">Tous ses reîtres il fit, en les trahissant, être.</reg>
+              <reg>Tous ses reîtres il fit, en les trahissant, être.</reg>
             </seg>
           </l>
         </lg>
@@ -559,19 +551,19 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s58">
               <orig><lb/><hi rend="drop-capital">T</hi>Raistres, ou courez vous? quelle rage vous<lb/>meine?</orig>
-              <reg resp="#relecture-claude">Traîtres, où courez vous? quelle rage vous mène?</reg>
+              <reg>Traîtres, où courez vous? quelle rage vous mène?</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s59">
               <orig><lb/>Pourquoy remectez vous en la dextre, inhumaine</orig>
-              <reg resp="#relecture-claude">Pourquoi remettez vous en la dextre, inhumaine</reg>
+              <reg>Pourquoi remettez vous en la dextre, inhumaine</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s60">
               <orig><lb/>Et meutriſſante, voz cousteaux?</orig>
-              <reg resp="#relecture-claude">Et meurtrissante, vos couteaux?</reg>
+              <reg>Et meurtrissante, vos couteaux?</reg>
             </seg>
           </l>
           <l>
@@ -621,7 +613,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s68">
               <orig><lb/>Par ſon propre cousteau periſt la monarchie</orig>
-              <reg resp="#relecture-claude">Par son propre couteau pérît la monarchie</reg>
+              <reg>Par son propre couteau pérît la monarchie</reg>
             </seg>
           </l>
           <l>
@@ -653,7 +645,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s73">
               <orig><lb/>Donques, quelle fureur vous rauit la penſee?</orig>
-              <reg resp="#relecture-claude">Donques, quelle fureur vous ravit la pensée?</reg>
+              <reg>Donques, quelle fureur vous ravit la pensée?</reg>
             </seg>
           </l>
         </lg>
@@ -664,7 +656,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s74">
               <orig><lb/>Quelle aigreur vehemente ainſi l'a élancee,</orig>
-              <reg resp="#relecture-claude">Quelle aigreur véhémente ainsi l'a élancée,</reg>
+              <reg>Quelle aigreur véhémente ainsi l'a élancée,</reg>
             </seg>
           </l>
           <l>
@@ -690,7 +682,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s78">
               <orig><lb/>Que vostre vueil nous ſoit ouuert.</orig>
-              <reg resp="#relecture-claude">Que votre vueil nous soit ouvert.</reg>
+              <reg>Que votre vueil nous soit ouvert.</reg>
             </seg>
           </l>
           <l>
@@ -702,7 +694,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s80">
               <orig><lb/>Vne pasle couleur s'impriment au viſage,</orig>
-              <reg resp="#relecture-claude">Une pâle couleur s'impriment au visage,</reg>
+              <reg>Une pâle couleur s'impriment au visage,</reg>
             </seg>
           </l>
           <l>
@@ -756,7 +748,7 @@
         <head>
           <seg xml:id="bsb10178210_p1-40_s88">
             <orig><lb/>Autre Sonnet, ſur la deffaicte dudict<lb/>Admiral, audict Mont¬<lb/>contour.</orig>
-            <reg resp="#relecture-claude">Autre Sonnet, sur la défaite dudit Amiral, audit Moncontour.</reg>
+            <reg>Autre Sonnet, sur la défaite dudit Amiral, audit Moncontour.</reg>
           </seg>
         </head>
         <lg>
@@ -769,13 +761,13 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s90">
               <orig><lb/>A r'enflamé les cueurs des rebelles François,</orig>
-              <reg resp="#relecture-claude">A renflammé les cœurs des rebelles Français,</reg>
+              <reg>A renflammé les cœurs des rebelles Français,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s91">
               <orig><lb/>Ia douze fois Phebé, &amp; autres douze fois</orig>
-              <reg resp="#relecture-claude">Jà douze fois Phébé, et autres douze fois</reg>
+              <reg>Jà douze fois Phébé, et autres douze fois</reg>
             </seg>
           </l>
           <l>
@@ -815,7 +807,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s97">
               <orig><lb/>Genereux ſang Troyen, meintenant reprens cueur,</orig>
-              <reg resp="#relecture-claude">Généreux sang Troyen, maintenant reprends cœur,</reg>
+              <reg>Généreux sang Troyen, maintenant reprends cœur,</reg>
             </seg>
           </l>
           <l>
@@ -841,7 +833,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s101">
               <orig><lb/>Qui domtant vn ſeul homme (à tous epouuẽtable)</orig>
-              <reg resp="#relecture-claude">Qui domptant un seul homme (à tous épouvantable)</reg>
+              <reg>Qui domptant un seul homme (à tous épouvantable)</reg>
             </seg>
           </l>
           <l>
@@ -859,14 +851,14 @@
         <head>
           <seg xml:id="bsb10178210_p1-40_s103">
             <orig><lb/>TVMBEAV<lb/>dudict Admiral.</orig>
-            <reg resp="#relecture-claude">TOMBEAU dudit Amiral.</reg>
+            <reg>TOMBEAU dudit Amiral.</reg>
           </seg>
         </head>
         <lg>
           <l>
             <seg xml:id="bsb10178210_p1-40_s104">
               <orig><lb/><hi rend="drop-capital">F</hi>Rançois, prenez haleine, &amp; chaſſez loin de vous</orig>
-              <reg resp="#relecture-claude">FRançais, prenez haleine, et chassez loin de vous</reg>
+              <reg>FRançais, prenez haleine, et chassez loin de vous</reg>
             </seg>
           </l>
           <l>
@@ -904,7 +896,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s110">
               <orig><lb/>Qui point n'a creint trãper au ſang des ſiens ſes mains,</orig>
-              <reg resp="#relecture-claude">Qui point n'a craint tremper au sang des siens ses mains,</reg>
+              <reg>Qui point n'a craint tremper au sang des siens ses mains,</reg>
             </seg>
           </l>
           <l>
@@ -924,13 +916,13 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s113">
               <orig><lb/>Columnes de Iustice,</orig>
-              <reg resp="#relecture-claude">Colonnes de Justice,</reg>
+              <reg>Colonnes de Justice,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s114">
               <orig><lb/>Mais qui ſe parforceoit d'éleuer aux honneurs,</orig>
-              <reg resp="#relecture-claude">Mais qui se parforçait d'élever aux honneurs,</reg>
+              <reg>Mais qui se parforçait d'élever aux honneurs,</reg>
             </seg>
           </l>
           <l>
@@ -976,7 +968,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s121">
               <orig><lb/>Par mainte &amp; meinte annee,</orig>
-              <reg resp="#relecture-claude">Par mainte et mainte année,</reg>
+              <reg>Par mainte et mainte année,</reg>
             </seg>
           </l>
         </lg>
@@ -986,7 +978,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s122">
               <orig><lb/>Eſtouphé dans ſon ſang, deuant ſes derniers ans,</orig>
-              <reg resp="#relecture-claude">Étouffé dans son sang, devant ses derniers ans,</reg>
+              <reg>Étouffé dans son sang, devant ses derniers ans,</reg>
             </seg>
           </l>
           <l>
@@ -1000,19 +992,19 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s124">
               <orig><lb/>Ce ne fut peu de cas quant Alcide en ces lieux</orig>
-              <reg resp="#relecture-claude">Ce ne fut peu de cas quand Alcide en ces lieux</reg>
+              <reg>Ce ne fut peu de cas quand Alcide en ces lieux</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s125">
               <orig><lb/>Domta l'hydre à ſept testes,</orig>
-              <reg resp="#relecture-claude">Dompta l'hydre à sept têtes,</reg>
+              <reg>Dompta l'hydre à sept têtes,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10178210_p1-40_s126">
               <orig><lb/>Mais quiconque a domté ce Monstre furieux</orig>
-              <reg resp="#relecture-claude">Mais quiconque a dompté ce Monstre furieux</reg>
+              <reg>Mais quiconque a dompté ce Monstre furieux</reg>
             </seg>
           </l>
           <l>
@@ -1026,7 +1018,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s128">
               <orig><lb/>Iestez donques, François, ſans demeure au Corbeaux</orig>
-              <reg resp="#relecture-claude">Jetez donques, Français, sans demeure au Corbeaux</reg>
+              <reg>Jetez donques, Français, sans demeure au Corbeaux</reg>
             </seg>
           </l>
           <l>
@@ -1058,7 +1050,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s133">
               <orig><lb/>Et la faictes priere,</orig>
-              <reg resp="#relecture-claude">Et là faites prière,</reg>
+              <reg>Et là faites prière,</reg>
             </seg>
           </l>
           <l>
@@ -1088,7 +1080,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s137">
               <orig><lb/><hi rend="drop-capital">C</hi>Haron, nautomnier infernal</orig>
-              <reg resp="#relecture-claude">Charon, nautonier infernal</reg>
+              <reg>Charon, nautonier infernal</reg>
             </seg>
           </l>
           <l>
@@ -1132,7 +1124,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s144">
               <orig><lb/>Que plomb, que fer, qu'erain ou cuyure.</orig>
-              <reg resp="#relecture-claude">Que plomb, que fer, qu'airain ou cuivre.</reg>
+              <reg>Que plomb, que fer, qu'airain ou cuivre.</reg>
             </seg>
           </l>
         </lg>
@@ -1152,7 +1144,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s147">
               <orig><lb/>Se plaignant de tramblante voix,</orig>
-              <reg resp="#relecture-claude">Se plaignant de tremblante voix,</reg>
+              <reg>Se plaignant de tremblante voix,</reg>
             </seg>
           </l>
           <l>
@@ -1266,7 +1258,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s164">
               <orig><lb/>Tu estois adoré de conſcience pure,</orig>
-              <reg resp="#relecture-claude">Tu étais adoré de conscience pure,</reg>
+              <reg>Tu étais adoré de conscience pure,</reg>
             </seg>
           </l>
           <l>
@@ -1280,7 +1272,7 @@
           <l>
             <seg xml:id="bsb10178210_p1-40_s166">
               <orig><lb/>Meintenant d'vn Caluin la doctrine impiteuſe,</orig>
-              <reg resp="#relecture-claude">Maintenant d'un Calvin la doctrine impiteuse,</reg>
+              <reg>Maintenant d'un Calvin la doctrine impiteuse,</reg>
             </seg>
           </l>
           <l>

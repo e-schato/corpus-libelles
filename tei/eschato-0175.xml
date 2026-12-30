@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="40">40 images</measure>
@@ -78,12 +70,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -177,7 +169,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -187,6 +179,11 @@
         <application ident="FreEMnorm" version="202503" when="2026-12-30">
           <label>Modèles FreEMnorm (M2M100 et Marian)</label>
           <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="Qwen-normalisation" version="3.5" when="2026-12-30">
+          <label>Qwen3.5-9B</label>
+          <desc>Propositions de correction de la normalisation.</desc>
+          <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
         </application>
       </appInfo>
     </encodingDesc>
@@ -256,7 +253,7 @@
             </seg>
             <seg xml:id="lekaresmeetmoevr00pvbc_s10">
               <orig><lb/>en la rue du bon Puis, à l'enſeigne</orig>
-              <reg resp="#relecture-claude">en la rue du Bon-Puits, à l'enseigne</reg>
+              <reg>en la rue du Bon-Puits, à l'enseigne</reg>
             </seg>
             <seg xml:id="lekaresmeetmoevr00pvbc_s11">
               <orig><lb/>de l'Eſcreuiſſe.</orig>
@@ -336,7 +333,7 @@
             </seg>
           </l>
         </lg>
-        <p><seg xml:id="lekaresmeetmoevr00pvbc_s60"><orig><lb/>Quant aux actions du Politique,<lb/>ie ne les pourrois mieux parangõ¬<lb/>ner qu'à celles d'vn Renard, lequel<lb/>toutes fois &amp; quãtes quil ſcait vne<lb/>garẽne bien fornie de lapins &amp; où<lb/>les chaſſeurs n'y frequentent q̃ par<lb/>fois,</orig><reg resp="#relecture-claude">Quant aux actions du Politique, je ne les pourrais mieux parangonner qu'à celles d'un Renard, lequel toutes fois et quantes qu'il sait une garenne bien fournie de lapins et où les chasseurs n'y fréquentent que parfois,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s69"><orig><lb/>Compa¬<lb/>raiſon des<lb/>actions du<lb/>Politique.</orig><reg>Comparaison des actions du Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s61"><orig>il ſe delibere de ſi proprement<lb/>couurir ſa fineſſe ſoubs vne peau<lb/>couuerte de douceur &amp; geſtes mi¬<lb/>gnardes, que quãd il ſe trouue en¬<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$18/canvas"/><note type="handwritten"><lb/>470.</note><milestone unit="page" n="11"/><lb/>tre eux comme vn loup charou¬<lb/>pier entre vne innocente brebis,</orig><reg>il se délibère de si proprement couvrir sa finesse sous une peau couverte de douceur et gestes mignardes, que quand il se trouve entre eux comme un loup charoupier entre une innocente brebis,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s62"><orig>a¬<lb/>pres qu'ils ſe ſont quelque eſpace<lb/>de tẽs ioüez par enſẽble, &amp; q̃ ce fin<lb/>compagnon a bien ioüé ſon perſõ¬<lb/>nage feſant mille gambades, tout<lb/>à vn coup il vous les egorge ſur le<lb/>champ.</orig><reg resp="#relecture-claude">après qu'ils se sont quelque espace de temps joués par ensemble, et que ce fin compagnon a bien joué son personnage faisant mille gambades, tout à un coup il vous les égorge sur le champ.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s63"><orig>Voire mais cela ne ſe fet<lb/>point qu'auec vne inſigne adula¬<lb/>tiõ.</orig><reg>Voire mais cela ne se fait point qu'avec une insigne adulation.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s64"><orig>Ces geſtes tant accortes ne ſont<lb/>que pour flatter, &amp; en apres trom¬<lb/>per ſon homme.</orig><reg>Ces gestes tant accortes ne sont que pour flatter, et en après tromper son homme.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s65"><orig>En doutés-vous?</orig><reg>En doutez-vous?</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s66"><orig><lb/>Eſtimez vous qu'vn Politique put<lb/>vſer de ſes actions flatereſſes ſinon<lb/>pour en ranger quelqu'vn à ſa po¬<lb/>ſte?</orig><reg>Estimez vous qu'un Politique pût user de ses actions flatteresses sinon pour en ranger quelqu'un à sa poste?</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s70"><orig><lb/>Que les a¬<lb/>ctions<lb/>Politiques<lb/>ne peuuent<lb/>pas eſtre<lb/>sãs adula¬<lb/>tion.</orig><reg>Que les actions Politiques ne peuvent pas être sans adulation.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s67"><orig>Auſſi ſi nous regardons la fin<lb/>de l'adulation, nous verrons qu'elle<lb/>ne pourra conſiſter en autre choſe<lb/>ſinon en vn certain particulier<lb/>prouffit qui luy eſt adherant cõme<lb/>à ſon propre ſubiet au dommage<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$19/canvas"/><note type="handwritten"><lb/>471</note><milestone unit="page" n="12"/><lb/>de l'autre.</orig><reg>Aussi si nous regardons la fin de l'adulation, nous verrons qu'elle ne pourra consister en autre chose sinon en un certain particulier profit qui lui est adhérent comme à son propre sujet au dommage de l'autre.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s68"><orig>Pour tout cela il ne laiſſe<lb/>point d'aller ſon train, &amp; à-par ſoy<lb/>diſtrait des compagnies.</orig><reg>Pour tout cela il ne laisse point d'aller son train, et à part soi distrait des compagnies.</reg></seg></p>
+        <p><seg xml:id="lekaresmeetmoevr00pvbc_s60"><orig><lb/>Quant aux actions du Politique,<lb/>ie ne les pourrois mieux parangõ¬<lb/>ner qu'à celles d'vn Renard, lequel<lb/>toutes fois &amp; quãtes quil ſcait vne<lb/>garẽne bien fornie de lapins &amp; où<lb/>les chaſſeurs n'y frequentent q̃ par<lb/>fois,</orig><reg>Quant aux actions du Politique, je ne les pourrais mieux parangonner qu'à celles d'un Renard, lequel toutes fois et quantes qu'il sait une garenne bien fournie de lapins et où les chasseurs n'y fréquentent que parfois,</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s69"><orig><lb/>Compa¬<lb/>raiſon des<lb/>actions du<lb/>Politique.</orig><reg>Comparaison des actions du Politique.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s61"><orig>il ſe delibere de ſi proprement<lb/>couurir ſa fineſſe ſoubs vne peau<lb/>couuerte de douceur &amp; geſtes mi¬<lb/>gnardes, que quãd il ſe trouue en¬<pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0019.jp2/full/max/0/default.jpg" n="19" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$18/canvas"/><note type="handwritten"><lb/>470.</note><milestone unit="page" n="11"/><lb/>tre eux comme vn loup charou¬<lb/>pier entre vne innocente brebis,</orig><reg>il se délibère de si proprement couvrir sa finesse sous une peau couverte de douceur et gestes mignardes, que quand il se trouve entre eux comme un loup charoupier entre une innocente brebis,</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s62"><orig>a¬<lb/>pres qu'ils ſe ſont quelque eſpace<lb/>de tẽs ioüez par enſẽble, &amp; q̃ ce fin<lb/>compagnon a bien ioüé ſon perſõ¬<lb/>nage feſant mille gambades, tout<lb/>à vn coup il vous les egorge ſur le<lb/>champ.</orig><reg>après qu'ils se sont quelque espace de temps joués par ensemble, et que ce fin compagnon a bien joué son personnage faisant mille gambades, tout à un coup il vous les égorge sur le champ.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s63"><orig>Voire mais cela ne ſe fet<lb/>point qu'auec vne inſigne adula¬<lb/>tiõ.</orig><reg>Voire mais cela ne se fait point qu'avec une insigne adulation.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s64"><orig>Ces geſtes tant accortes ne ſont<lb/>que pour flatter, &amp; en apres trom¬<lb/>per ſon homme.</orig><reg>Ces gestes tant accortes ne sont que pour flatter, et en après tromper son homme.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s65"><orig>En doutés-vous?</orig><reg>En doutez-vous?</reg></seg><seg xml:id="lekaresmeetmoevr00pvbc_s66"><orig><lb/>Eſtimez vous qu'vn Politique put<lb/>vſer de ſes actions flatereſſes ſinon<lb/>pour en ranger quelqu'vn à ſa po¬<lb/>ſte?</orig><reg>Estimez vous qu'un Politique pût user de ses actions flatteresses sinon pour en ranger quelqu'un à sa poste?</reg></seg> <note><p><seg xml:id="lekaresmeetmoevr00pvbc_s70"><orig><lb/>Que les a¬<lb/>ctions<lb/>Politiques<lb/>ne peuuent<lb/>pas eſtre<lb/>sãs adula¬<lb/>tion.</orig><reg>Que les actions Politiques ne peuvent pas être sans adulation.</reg></seg></p></note><seg xml:id="lekaresmeetmoevr00pvbc_s67"><orig>Auſſi ſi nous regardons la fin<lb/>de l'adulation, nous verrons qu'elle<lb/>ne pourra conſiſter en autre choſe<lb/>ſinon en vn certain particulier<lb/>prouffit qui luy eſt adherant cõme<lb/>à ſon propre ſubiet au dommage<fw type="quiremarks"><lb/>B ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/lekaresmeetmoevr00pvbc%2Flekaresmeetmoevr00pvbc_jp2.zip%2Flekaresmeetmoevr00pvbc_jp2%2Flekaresmeetmoevr00pvbc_0020.jp2/full/max/0/default.jpg" n="20" corresp="https://iiif.archive.org/iiif/lekaresmeetmoevr00pvbc$19/canvas"/><note type="handwritten"><lb/>471</note><milestone unit="page" n="12"/><lb/>de l'autre.</orig><reg>Aussi si nous regardons la fin de l'adulation, nous verrons qu'elle ne pourra consister en autre chose sinon en un certain particulier profit qui lui est adhérent comme à son propre sujet au dommage de l'autre.</reg></seg> <seg xml:id="lekaresmeetmoevr00pvbc_s68"><orig>Pour tout cela il ne laiſſe<lb/>point d'aller ſon train, &amp; à-par ſoy<lb/>diſtrait des compagnies.</orig><reg>Pour tout cela il ne laisse point d'aller son train, et à part soi distrait des compagnies.</reg></seg></p>
         <lg>
           <l>
             <seg xml:id="lekaresmeetmoevr00pvbc_s71">
@@ -407,7 +404,7 @@
           <l>
             <seg xml:id="lekaresmeetmoevr00pvbc_s110">
               <orig><lb/>Sic mea cirnæas fugiant examina taxos.</orig>
-              <reg resp="#relecture-claude">Sic mea cyrnæas fugiant examina taxos.</reg>
+              <reg>Sic mea cyrnæas fugiant examina taxos.</reg>
             </seg>
           </l>
         </lg>
@@ -485,7 +482,7 @@
         <head>
           <seg xml:id="lekaresmeetmoevr00pvbc_s135">
             <orig><lb/>ODE A MONSIEVR<lb/>PERDVLCIS EXCELLENT<lb/>Medecin.</orig>
-            <reg resp="#relecture-claude">ODE À MONSIEUR PERDULCIS EXCELLENT Médecin.</reg>
+            <reg>ODE À MONSIEUR PERDULCIS EXCELLENT Médecin.</reg>
           </seg>
         </head>
         <lg>
@@ -749,7 +746,7 @@
           <l>
             <seg xml:id="lekaresmeetmoevr00pvbc_s176">
               <orig><lb/>Ou le cœur d'vne grande biche</orig>
-              <reg resp="#relecture-norm">Ou le cœur d'une grande biche</reg>
+              <reg>Ou le cœur d'une grande biche</reg>
             </seg>
           </l>
           <l>
@@ -899,7 +896,7 @@
           <l>
             <seg xml:id="lekaresmeetmoevr00pvbc_s199">
               <orig><lb/>Lequel außi toſt ie renuerſe</orig>
-              <reg resp="#relecture-claude">Lequel aussitôt le renverse</reg>
+              <reg>Lequel aussitôt le renverse</reg>
             </seg>
           </l>
           <l>

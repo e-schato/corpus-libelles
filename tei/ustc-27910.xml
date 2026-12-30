@@ -16,8 +16,11 @@
           </persName>
         </respStmt>
         <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
+          <resp>Relecture de la normalisation</resp>
+          <persName ref="https://orcid.org/0000-0001-9094-4475">
+            <forename>Simon</forename>
+            <surname>Gabay</surname>
+          </persName>
         </respStmt>
       </titleStmt>
       <extent>
@@ -70,12 +73,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
-        <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude) ; une personne a tranché ses doutes.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+        <normalization method="markup" resp="#relecture-norm">
+          <p>Normalisation relue : les corrections proposées par les outils ont été tranchées par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -165,7 +168,7 @@
         </application>
         <application ident="Claude" version="5">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-29">
           <label>LADAS2TEI</label>
@@ -207,11 +210,11 @@
           <ab>
             <seg xml:id="bsb00075098_p1-8_s1">
               <orig><lb/>LA</orig>
-              <reg cert="high">LA</reg>
+              <reg resp="#relecture-norm">LA</reg>
             </seg>
             <seg xml:id="bsb00075098_p1-8_s2">
               <orig><lb/>COMPLAINTE</orig>
-              <reg cert="high">COMPLAINTE</reg>
+              <reg resp="#relecture-norm">COMPLAINTE</reg>
             </seg>
             <seg xml:id="bsb00075098_p1-8_s3">
               <orig><lb/>ET LAMENTATION</orig>
@@ -227,11 +230,11 @@
             </seg>
             <seg xml:id="bsb00075098_p1-8_s6">
               <orig><lb/>A LA FRANCE.</orig>
-              <reg cert="high">À LA FRANCE.</reg>
+              <reg resp="#relecture-norm">À LA FRANCE.</reg>
             </seg>
             <seg xml:id="bsb00075098_p1-8_s7">
               <orig><lb/>A LYON,</orig>
-              <reg cert="high">À LYON,</reg>
+              <reg resp="#relecture-norm">À LYON,</reg>
             </seg>
             <seg xml:id="bsb00075098_p1-8_s8">
               <orig><lb/>PAR BENOIST RIGAVD.</orig>
@@ -239,11 +242,11 @@
             </seg>
             <seg xml:id="bsb00075098_p1-8_s9">
               <orig><lb/>1575.</orig>
-              <reg cert="high">1575.</reg>
+              <reg resp="#relecture-norm">1575.</reg>
             </seg>
             <seg xml:id="bsb00075098_p1-8_s10">
               <orig><lb/>Auec permiſsion.</orig>
-              <reg cert="high">Avec permission.</reg>
+              <reg resp="#relecture-norm">Avec permission.</reg>
             </seg>
           </ab>
         </div>
@@ -278,7 +281,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s15">
               <orig><lb/>Comme la fable dit prophete ſi diuine:</orig>
-              <reg cert="high">Comme la fable dit prophète si divine:</reg>
+              <reg resp="#relecture-norm">Comme la fable dit prophète si divine:</reg>
             </seg>
           </l>
         </lg>
@@ -298,7 +301,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s18">
               <orig><lb/>De dire qu'en ce temps ſon fort elle ait quitté</orig>
-              <reg cert="high">De dire qu'en ce temps son fort elle ait quitté</reg>
+              <reg resp="#relecture-norm">De dire qu'en ce temps son fort elle ait quitté</reg>
             </seg>
           </l>
           <l>
@@ -324,7 +327,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s22">
               <orig><lb/>Penſant que Meluſine eſt une pure fable,</orig>
-              <reg cert="low">Pensant que Mélusine est une pure fable,</reg>
+              <reg resp="#relecture-norm">Pensant que Mélusine est une pure fable,</reg>
             </seg>
           </l>
         </lg>
@@ -344,7 +347,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s25">
               <orig><lb/>Que ſi le nom eſt faux le dire eſt ueritable.</orig>
-              <reg cert="low">Que si le nom est faux le dire est véritable.</reg>
+              <reg resp="#relecture-norm">Que si le nom est faux le dire est véritable.</reg>
             </seg>
           </l>
         </lg>
@@ -377,7 +380,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s29">
               <orig><lb/>Que des autres obſcurs ceignans<lb/>de deux coſtez</orig>
-              <reg cert="high">Que des autres obscurs ceignants de deux côtés</reg>
+              <reg resp="#relecture-norm">Que des autres obscurs ceignants de deux côtés</reg>
             </seg>
           </l>
           <l>
@@ -389,7 +392,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s31">
               <orig><lb/>Celuy qui eſt tout franc de paſsion humaine</orig>
-              <reg cert="high">Celui qui est tout franc de passion humaine</reg>
+              <reg resp="#relecture-norm">Celui qui est tout franc de passion humaine</reg>
             </seg>
           </l>
           <l>
@@ -471,7 +474,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s44">
               <orig><lb/>Et la moitié du corps: le reſte du corſage</orig>
-              <reg cert="high">Et la moitié du corps: le reste du corsage</reg>
+              <reg resp="#relecture-norm">Et la moitié du corps: le reste du corsage</reg>
             </seg>
           </l>
           <l>
@@ -544,7 +547,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s55">
               <orig><lb/>Comme ie contemploy ſa morne contenance</orig>
-              <reg cert="low">Comme je contemplai sa morne contenance</reg>
+              <reg resp="#relecture-norm">Comme je contemplai sa morne contenance</reg>
             </seg>
           </l>
           <l>
@@ -564,13 +567,13 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s58">
               <orig><lb/>Sur la pointe d'vn roc vn Fort en lieu de bois?</orig>
-              <reg cert="high">Sur la pointe d'un roc un Fort en lieu de bois?</reg>
+              <reg resp="#relecture-norm">Sur la pointe d'un roc un Fort en lieu de bois?</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb00075098_p1-8_s59">
               <orig><lb/>Ayant premierement deſſeigné la ceinture</orig>
-              <reg cert="high">Ayant premièrement desseigné la ceinture</reg>
+              <reg resp="#relecture-norm">Ayant premièrement desseigné la ceinture</reg>
             </seg>
           </l>
           <l>
@@ -600,13 +603,13 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s64">
               <orig><lb/>Vn rocher eſleué, de murs &amp; fortes brayes?</orig>
-              <reg cert="high">Un rocher élevé, de murs et fortes braies?</reg>
+              <reg resp="#relecture-norm">Un rocher élevé, de murs et fortes braies?</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb00075098_p1-8_s65">
               <orig><lb/>Et auec des ouuriers à l'œuure diligens</orig>
-              <reg cert="high">Et avec des ouvriers à l'œuvre diligents</reg>
+              <reg resp="#relecture-norm">Et avec des ouvriers à l'œuvre diligents</reg>
             </seg>
           </l>
           <l>
@@ -680,7 +683,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s77">
               <orig><lb/>Apres que Raymondin entendit le forfait</orig>
-              <reg cert="low">Après que Raymondin entendit le forfait</reg>
+              <reg resp="#relecture-norm">Après que Raymondin entendit le forfait</reg>
             </seg>
           </l>
           <l>
@@ -692,7 +695,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s79">
               <orig><lb/>Dans Maillieres par feu, ſurmonté de cholere</orig>
-              <reg cert="low">Dans Maillières par feu, surmonté de colère</reg>
+              <reg resp="#relecture-norm">Dans Maillières par feu, surmonté de colère</reg>
             </seg>
           </l>
         </lg>
@@ -747,7 +750,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s87">
               <orig><lb/>Quand tu me voulus voir, l'interdicte iournée</orig>
-              <reg cert="low">Quand tu me voulus voir, l'interdite journée</reg>
+              <reg resp="#relecture-norm">Quand tu me voulus voir, l'interdite journée</reg>
             </seg>
           </l>
           <l>
@@ -813,7 +816,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s98">
               <orig><lb/>M'appelle le deſtin qui de toy me depart.</orig>
-              <reg cert="high">M'appelle le destin qui de toi me départ.</reg>
+              <reg resp="#relecture-norm">M'appelle le destin qui de toi me départ.</reg>
             </seg>
           </l>
           <l>
@@ -831,13 +834,13 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s101">
               <orig><lb/>L'adieu à Raymondin qui les pleurs eſpanchoit</orig>
-              <reg cert="low">L'adieu à Raymondin qui les pleurs épanchait</reg>
+              <reg resp="#relecture-norm">L'adieu à Raymondin qui les pleurs épanchait</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb00075098_p1-8_s102">
               <orig><lb/>Que mon triſte depart des yeux luy arrachoit,</orig>
-              <reg cert="high">Que mon triste départ des yeux lui arrachait,</reg>
+              <reg resp="#relecture-norm">Que mon triste départ des yeux lui arrachait,</reg>
             </seg>
           </l>
           <l>
@@ -849,7 +852,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s104">
               <orig><lb/>Qu'il auoit recouuerte vne fois par blandice.</orig>
-              <reg cert="high">Qu'il avait recouverte une fois par blandice.</reg>
+              <reg resp="#relecture-norm">Qu'il avait recouverte une fois par blandice.</reg>
             </seg>
           </l>
           <l>
@@ -879,7 +882,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s109">
               <orig><lb/>Trois fois l'on m'aduiſa voler tout à l'entour</orig>
-              <reg cert="high">Trois fois l'on m'avisa voler tout à l'entour</reg>
+              <reg resp="#relecture-norm">Trois fois l'on m'avisa voler tout à l'entour</reg>
             </seg>
           </l>
           <l>
@@ -916,7 +919,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s114">
               <orig><lb/>Taſche à ſe preualoir contre vn François effort,</orig>
-              <reg cert="high">Tâche à se prévaloir contre un Français effort,</reg>
+              <reg resp="#relecture-norm">Tâche à se prévaloir contre un Français effort,</reg>
             </seg>
           </l>
           <l>
@@ -940,7 +943,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s118">
               <orig><lb/>Dedans mon creux manoir, ore ie l'ay quitté</orig>
-              <reg resp="#relecture-norm">Dedans mon creux manoir, ore je l'ai quitté</reg>
+              <reg>Dedans mon creux manoir, ore je l'ai quitté</reg>
             </seg>
           </l>
           <l>
@@ -972,7 +975,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s123">
               <orig><lb/>En qui ſur la raiſon dominant la folie</orig>
-              <reg cert="high">En qui sur la raison dominant la folie</reg>
+              <reg resp="#relecture-norm">En qui sur la raison dominant la folie</reg>
             </seg>
           </l>
           <l>
@@ -990,7 +993,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s126">
               <orig><lb/>Celuy que la raiſon commande ſecourir.</orig>
-              <reg cert="high">Celui que la raison commande secourir.</reg>
+              <reg resp="#relecture-norm">Celui que la raison commande secourir.</reg>
             </seg>
           </l>
           <l>
@@ -1010,13 +1013,13 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s129">
               <orig><lb/>France tu es ce corps poſſedé de fureur,</orig>
-              <reg cert="high">France tu es ce corps possédé de fureur,</reg>
+              <reg resp="#relecture-norm">France tu es ce corps possédé de fureur,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb00075098_p1-8_s130">
               <orig><lb/>Tes membres les François, qui iadis la terreur</orig>
-              <reg cert="high">Tes membres les Français, qui jadis la terreur</reg>
+              <reg resp="#relecture-norm">Tes membres les Français, qui jadis la terreur</reg>
             </seg>
           </l>
           <l>
@@ -1040,7 +1043,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s134">
               <orig><lb/>Des playes qu'ils te font, a ton luſtre effacé.</orig>
-              <reg cert="high">Des plaies qu'ils te font, a ton lustre effacé.</reg>
+              <reg resp="#relecture-norm">Des plaies qu'ils te font, a ton lustre effacé.</reg>
             </seg>
           </l>
           <l>
@@ -1058,7 +1061,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s137">
               <orig><lb/>Tes voiſins toutefois te voyans en ce point,</orig>
-              <reg cert="low">Tes voisins toutefois te voyant en ce point,</reg>
+              <reg resp="#relecture-norm">Tes voisins toutefois te voyant en ce point,</reg>
             </seg>
           </l>
           <l>
@@ -1070,13 +1073,13 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s139">
               <orig><lb/>Ains ſe rient de toy comme de Polypheme</orig>
-              <reg cert="low">Ains se rient de toi comme de Polyphème</reg>
+              <reg resp="#relecture-norm">Ains se rient de toi comme de Polyphème</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb00075098_p1-8_s140">
               <orig><lb/>Les Cyclopes faiſoiẽt, penſant qu'iceluy meſme</orig>
-              <reg cert="high">Les Cyclopes faisaient, pensant qu'icelui même</reg>
+              <reg resp="#relecture-norm">Les Cyclopes faisaient, pensant qu'icelui même</reg>
             </seg>
           </l>
           <l>
@@ -1099,7 +1102,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s143">
               <orig><lb/>Ainſi France tu perds cela que la fortune</orig>
-              <reg cert="high">Ainsi France tu perds cela que la fortune</reg>
+              <reg resp="#relecture-norm">Ainsi France tu perds cela que la fortune</reg>
             </seg>
           </l>
           <l>
@@ -1111,7 +1114,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s145">
               <orig><lb/>Qui eſt qu'eſtans tombez en vne affliction,</orig>
-              <reg cert="high">Qui est qu'étant tombés en une affliction,</reg>
+              <reg resp="#relecture-norm">Qui est qu'étant tombés en une affliction,</reg>
             </seg>
           </l>
           <l>
@@ -1167,7 +1170,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s154">
               <orig><lb/>Et voy comme preſens tous les euenemens:</orig>
-              <reg cert="low">Et vois comme présents tous les événements:</reg>
+              <reg resp="#relecture-norm">Et vois comme présents tous les événements:</reg>
             </seg>
           </l>
           <l>
@@ -1191,7 +1194,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s158">
               <orig><lb/>Ne peuſſent endurer longuement le repos,</orig>
-              <reg cert="high">Ne pussent endurer longuement le repos,</reg>
+              <reg resp="#relecture-norm">Ne pussent endurer longuement le repos,</reg>
             </seg>
           </l>
           <l>
@@ -1265,7 +1268,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s170">
               <orig><lb/>De pouuoir ſans repos longuement demeurer.</orig>
-              <reg cert="high">De pouvoir sans repos longuement demeurer.</reg>
+              <reg resp="#relecture-norm">De pouvoir sans repos longuement demeurer.</reg>
             </seg>
           </l>
           <l>
@@ -1289,7 +1292,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s174">
               <orig><lb/>Si tu veux: mais c'eſt temps: te reſte le pouuoir.</orig>
-              <reg cert="high">Si tu veux: mais c'est temps: te reste le pouvoir.</reg>
+              <reg resp="#relecture-norm">Si tu veux: mais c'est temps: te reste le pouvoir.</reg>
             </seg>
           </l>
         </lg>
@@ -1318,7 +1321,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s178">
               <orig><lb/>Mais c'eſt ta volonté: la guerre eſt le degré,</orig>
-              <reg cert="high">Mais c'est ta volonté: la guerre est le degré,</reg>
+              <reg resp="#relecture-norm">Mais c'est ta volonté: la guerre est le degré,</reg>
             </seg>
           </l>
           <l>
@@ -1360,7 +1363,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s185">
               <orig><lb/>Pauurete arreſte donc le cours de ton malheur:</orig>
-              <reg cert="high">Pauvrette arrête donc le cours de ton malheur:</reg>
+              <reg resp="#relecture-norm">Pauvrette arrête donc le cours de ton malheur:</reg>
             </seg>
           </l>
           <l>
@@ -1372,7 +1375,7 @@
           <l>
             <seg xml:id="bsb00075098_p1-8_s187">
               <orig><lb/>Quand le mal eſt trop grand: Et alors que la Biſe</orig>
-              <reg cert="high">Quand le mal est trop grand: Et alors que la Bise</reg>
+              <reg resp="#relecture-norm">Quand le mal est trop grand: Et alors que la Bise</reg>
             </seg>
           </l>
           <l>

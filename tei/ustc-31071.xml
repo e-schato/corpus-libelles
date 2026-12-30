@@ -15,14 +15,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="24">24 images</measure>
@@ -80,12 +72,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -177,7 +169,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-28">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -218,7 +210,7 @@
             </seg>
             <seg xml:id="bsb10177887_p1-24_s3">
               <orig><lb/>FRANCE SVR LE DE¬<lb/>SIRE' RETOVR DV</orig>
-              <reg resp="#relecture-claude">FRANCE SUR LE DÉSIRÉ RETOUR DU</reg>
+              <reg>FRANCE SUR LE DÉSIRÉ RETOUR DU</reg>
             </seg>
             <seg xml:id="bsb10177887_p1-24_s4">
               <orig><lb/>Treſ-Chreſtien Roy</orig>
@@ -271,7 +263,7 @@
         <head>
           <seg xml:id="bsb10177887_p1-24_s15">
             <orig><lb/>A TRES ILLVSTRE ET<lb/>vertueux ſeigneur Monſeigneur d'Antrai¬<lb/>gues cheualier de l'ordre du Roy, Gouuerneur<lb/>pour ſa Maieſté en Foureſts, Pierre Girynot<lb/>Foreſien l'vn de ſes plus affectionnez &amp; hum¬<lb/>bles ſeruiteurs deſire ioye &amp; toute heureuſe fe¬<lb/>licité.</orig>
-            <reg resp="#relecture-norm">À TRÈS ILLUSTRE ET vertueux seigneur Monseigneur d'Antraigues chevalier de l'ordre du Roi, Gouverneur pour sa Majesté en Forez, Pierre Girynot Forézien l'un de ses plus affectionnés et humbles serviteurs désire joie et toute heureuse félicité.</reg>
+            <reg>À TRÈS ILLUSTRE ET vertueux seigneur Monseigneur d'Antraigues chevalier de l'ordre du Roi, Gouverneur pour sa Majesté en Forez, Pierre Girynot Forézien l'un de ses plus affectionnés et humbles serviteurs désire joie et toute heureuse félicité.</reg>
           </seg>
         </head>
         <lg>
@@ -290,7 +282,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s18">
               <orig><lb/>Pardonnez moy, ſeigneur tres gene¬</orig>
-              <reg resp="#relecture-claude">Pardonnez moi, seigneur très généreux,</reg>
+              <reg>Pardonnez moi, seigneur très généreux,</reg>
             </seg>
           </l>
           <l>
@@ -369,7 +361,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s33">
               <orig><lb/>Duquel le cœur royal n'a icy oncq' ſentu</orig>
-              <reg resp="#relecture-claude">Duquel le cœur royal n'a ici onc sentu</reg>
+              <reg>Duquel le cœur royal n'a ici onc sentu</reg>
             </seg>
           </l>
           <l>
@@ -464,7 +456,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s47">
               <orig><lb/>Le u ut ſus couronner d'un autre dyadeſme,</orig>
-              <reg resp="#relecture-claude">Le veut sus couronner d'un autre diadème,</reg>
+              <reg>Le veut sus couronner d'un autre diadème,</reg>
             </seg>
           </l>
           <l>
@@ -568,7 +560,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s64">
               <orig><lb/>Doncq' puis qu il eſt ſi bien maintenant à ſon aiſe,</orig>
-              <reg resp="#relecture-claude">Donc puisqu'il est si bien maintenant à son aise,</reg>
+              <reg>Donc puisqu'il est si bien maintenant à son aise,</reg>
             </seg>
           </l>
           <l>
@@ -735,7 +727,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s90">
               <orig><lb/>Vien uoir ton ſainct Germain, &amp; ton l'Ouure tant beau,</orig>
-              <reg resp="#relecture-claude">Viens voir ton Saint-Germain, et ton Louvre tant beau,</reg>
+              <reg>Viens voir ton Saint-Germain, et ton Louvre tant beau,</reg>
             </seg>
           </l>
           <l>
@@ -956,7 +948,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s124">
               <orig><lb/>Te monterois deſſus, &amp; tournant la cheuille</orig>
-              <reg resp="#relecture-claude">Te monterais dessus, et tournant la cheville</reg>
+              <reg>Te monterais dessus, et tournant la cheville</reg>
             </seg>
           </l>
           <l>
@@ -1119,7 +1111,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s149">
               <orig><lb/>Sus doncq' gentils François metez uoiles au uent</orig>
-              <reg resp="#relecture-claude">Sus donc gentils Français mettez voiles au vent</reg>
+              <reg>Sus donc gentils Français mettez voiles au vent</reg>
             </seg>
           </l>
           <l>
@@ -1430,7 +1422,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s198">
               <orig><lb/>Partant de la uiendras (ſi tu ne te deſuie)</orig>
-              <reg resp="#relecture-claude">Partant de là viendras (si tu ne te dévie)</reg>
+              <reg>Partant de là viendras (si tu ne te dévie)</reg>
             </seg>
           </l>
           <l>
@@ -1494,7 +1486,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s208">
               <orig><lb/>Tu y uerras Thurin, &amp; ſes grans platteformes</orig>
-              <reg resp="#relecture-norm">Tu y verras Turin, et ses grands plateformes</reg>
+              <reg>Tu y verras Turin, et ses grands plateformes</reg>
             </seg>
           </l>
           <l>
@@ -1621,13 +1613,13 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s227">
               <orig><lb/>Soubdainement la hault ta forte citadelle</orig>
-              <reg resp="#relecture-claude">Soudainement là-haut ta forte citadelle</reg>
+              <reg>Soudainement là-haut ta forte citadelle</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="bsb10177887_p1-24_s228">
               <orig><lb/>Treſſaillira de ioye, &amp; n'euſt oncq' une telle.</orig>
-              <reg resp="#relecture-claude">Tressaillira de joie, et n'eut onc une telle.</reg>
+              <reg>Tressaillira de joie, et n'eut onc une telle.</reg>
             </seg>
           </l>
           <l>
@@ -1717,7 +1709,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s242">
               <orig><lb/>Tous gaillars te feront d honneurs ung million</orig>
-              <reg resp="#relecture-claude">Tous gaillards te feront d'honneurs un million</reg>
+              <reg>Tous gaillards te feront d'honneurs un million</reg>
             </seg>
           </l>
           <l>
@@ -1974,7 +1966,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s282">
               <orig><lb/>D'ung treſgrant artiffice, en beauté ſouueraine:</orig>
-              <reg resp="#relecture-claude">D'un très grand artifice, en beauté souveraine:</reg>
+              <reg>D'un très grand artifice, en beauté souveraine:</reg>
             </seg>
           </l>
         </lg>
@@ -1991,7 +1983,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s284">
               <orig><lb/>Richement marquetez, de uray que ſon treſbeaux,</orig>
-              <reg resp="#relecture-claude">Richement marquetés, de vrai que sont très beaux,</reg>
+              <reg>Richement marquetés, de vrai que sont très beaux,</reg>
             </seg>
           </l>
           <l>
@@ -2035,7 +2027,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s291">
               <orig><lb/>Qui uouldroit, de Douion citadelle on feroit</orig>
-              <reg resp="#relecture-claude">Qui voudrait, de Donjon citadelle on ferait</reg>
+              <reg>Qui voudrait, de Donjon citadelle on ferait</reg>
             </seg>
           </l>
           <l>
@@ -2053,7 +2045,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s294">
               <orig><lb/>(Qui eſt le ſieur d'Antraigue eſtant fort eſtimé)</orig>
-              <reg resp="#relecture-norm">(Qui est le sieur d'Antraigue étant fort estimé)</reg>
+              <reg>(Qui est le sieur d'Antraigue étant fort estimé)</reg>
             </seg>
           </l>
           <l>
@@ -2208,7 +2200,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s318">
               <orig><lb/>Il eſt au ſieur Dentrague, &amp; D'aßiette iolie,</orig>
-              <reg resp="#relecture-norm">Il est au sieur d'Entrague, et D'assiette jolie,</reg>
+              <reg>Il est au sieur d'Entrague, et D'assiette jolie,</reg>
             </seg>
           </l>
           <l>
@@ -2356,7 +2348,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s342">
               <orig><lb/>Tu iras à Roanne, &amp; deſcendras par eau,</orig>
-              <reg resp="#relecture-claude">Tu iras à Roanne, et descendras par eau,</reg>
+              <reg>Tu iras à Roanne, et descendras par eau,</reg>
             </seg>
           </l>
           <l>
@@ -2527,7 +2519,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s368">
               <orig><lb/>Triomphant de Cartaige, oncq' ne fit telle entree</orig>
-              <reg resp="#relecture-claude">Triomphant de Carthage, onc ne fit telle entrée</reg>
+              <reg>Triomphant de Carthage, onc ne fit telle entrée</reg>
             </seg>
           </l>
           <l>
@@ -2567,7 +2559,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s374">
               <orig><lb/>(Estant es ieux d'Olympe) oncq' ne fut mieux uiſé</orig>
-              <reg resp="#relecture-claude">(Étant ès jeux d'Olympe) onc ne fut mieux visé</reg>
+              <reg>(Étant ès jeux d'Olympe) onc ne fut mieux visé</reg>
             </seg>
           </l>
           <l>
@@ -2760,7 +2752,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s404">
               <orig><lb/>Me faudroit ung long temps pour bien y ſatisfaire.</orig>
-              <reg resp="#relecture-claude">Me faudrait un long temps pour bien y satisfaire.</reg>
+              <reg>Me faudrait un long temps pour bien y satisfaire.</reg>
             </seg>
           </l>
         </lg>
@@ -2943,7 +2935,7 @@
           <l>
             <seg xml:id="bsb10177887_p1-24_s432">
               <orig><lb/>Plaiſe toy doncq' uenir uiſtement en tes terres,</orig>
-              <reg resp="#relecture-claude">Plaise toi donc venir vitement en tes terres,</reg>
+              <reg>Plaise toi donc venir vitement en tes terres,</reg>
             </seg>
           </l>
           <l>

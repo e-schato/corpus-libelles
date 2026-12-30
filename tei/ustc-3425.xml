@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="32">32 images</measure>
@@ -66,12 +58,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -165,7 +157,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -713,7 +705,7 @@
           <l>
             <seg xml:id="lagrandediableriedejeanvallette_s85">
               <orig><lb/>Enrageant de deſpit faiſant cent mille plaintes,</orig>
-              <reg resp="#relecture-claude">Enrageant de dépit faisant cent mille plaintes,</reg>
+              <reg>Enrageant de dépit faisant cent mille plaintes,</reg>
             </seg>
           </l>
           <l>
@@ -910,7 +902,7 @@
           <l>
             <seg xml:id="lagrandediableriedejeanvallette_s117">
               <orig><lb/>A en France eſleué plus d'impoſts &amp; ſubſides</orig>
-              <reg resp="#relecture-claude">A en France élevé plus d'impôts et subsides</reg>
+              <reg>A en France élevé plus d'impôts et subsides</reg>
             </seg>
           </l>
         </lg>
@@ -1170,7 +1162,7 @@
           <l>
             <seg xml:id="lagrandediableriedejeanvallette_s159">
               <orig><lb/>Dont peut eſtre viendray à tart à repentance,</orig>
-              <reg resp="#relecture-claude">Dont peut-être viendrai à tard à repentance,</reg>
+              <reg>Dont peut-être viendrai à tard à repentance,</reg>
             </seg>
           </l>
           <l>
@@ -1566,7 +1558,7 @@
           <l>
             <seg xml:id="lagrandediableriedejeanvallette_s223">
               <orig><lb/>Souz le Roy Nauarrois. qui penſoit biẽ ſurprẽdre</orig>
-              <reg resp="#relecture-norm">Sous le Roi Navarrais. qui pensait bien surprendre</reg>
+              <reg>Sous le Roi Navarrais. qui pensait bien surprendre</reg>
             </seg>
           </l>
           <l>
@@ -2259,7 +2251,7 @@
           <l>
             <seg xml:id="lagrandediableriedejeanvallette_s334">
               <orig><lb/>Qui iamais ne fut ny beau ny bon.</orig>
-              <reg resp="#relecture-claude">Qui jamais ne fut ni beau ni bon.</reg>
+              <reg>Qui jamais ne fut ni beau ni bon.</reg>
             </seg>
           </l>
         </lg>

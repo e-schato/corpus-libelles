@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="60">60 images</measure>
@@ -77,12 +69,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -166,7 +158,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -272,40 +264,40 @@
         <p>
           <seg xml:id="avtrearrestdonne00poit_s15">
             <orig><lb/>Le ſieur de la Brethonniere<lb/>de la côpagnie du ſieur de Ba¬<lb/>ptereſſe, par ſentence du Pre¬<lb/>uoſt des Mareſchaulx de Poic¬<lb/>tou, du quatrieſme iour d'Octo<lb break="no"/>bre, mil cinq cens ſoixãte vnze.</orig>
-            <reg resp="#relecture-claude">Le sieur de la Brethonniere de la compagnie du sieur de Bapteresse, par sentence du Prévôt des Maréchaux de Poitou, du quatrième jour d'Octobre, mil cinq cent soixante-onze.</reg>
+            <reg>Le sieur de la Brethonniere de la compagnie du sieur de Bapteresse, par sentence du Prévôt des Maréchaux de Poitou, du quatrième jour d'Octobre, mil cinq cent soixante-onze.</reg>
           </seg>
         </p>
-        <p><seg xml:id="avtrearrestdonne00poit_s16"><orig><lb/>Iehan de Vaugirault eſcuyer<lb/>ſieur de la Grange, Charles de<lb/>Vaugirault ſon frere, &amp; le ſieur<lb/>d'Auiere, Mathurin Grollet dict<lb/>nemo harquebuzier, Colas Gui<lb/>thon dict Regnere,</orig><reg>Jean de Vaugirault écuyer sieur de la Grange, Charles de Vaugirault son frère, et le sieur d'Aviere, Mathurin Grollet dit nemo arquebusier, Colas Guithon dit Regnere,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s17"><orig>Le nommé<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$4/canvas"/><note type="handwritten"><lb/>117.</note><lb/>Gauchier autremẽt le cuyſinier<lb/>dudict ſieur de la Grange, par<lb/>ſentẽce dudict Preuoſt des Ma¬<lb/>reſchaulx de Poictou du vingt-<lb/>troiſieſme Nouembre mil cinq<lb/>cens ſoixante dixneuf.</orig><reg resp="#relecture-claude">Le nommé Gauchier autrement le cuisinier dudit sieur de la Grange, par sentence dudit Prévôt des Maréchaux de Poitou du vingt-troisième Novembre mil cinq cent soixante-dix-neuf.</reg></seg></p>
-        <p><seg xml:id="avtrearrestdonne00poit_s18"><orig><lb/>Adam de Vaudel eſcuyer ſieur<lb/>des Gruzelliers par ſentence<lb/>dudit Preuoſt des Mareſchaulx<lb/>de Poictou du neufieſme De¬<lb/>cembre cinq cens ſoixante dix¬<lb/>neuf.</orig><reg resp="#relecture-claude">Adam de Vaudel écuyer sieur des Gruzelliers par sentence dudit Prévôt des Maréchaux de Poitou du neuvième Décembre cinq cent soixante-dix-neuf.</reg></seg><seg xml:id="avtrearrestdonne00poit_s19"><orig><lb/>Anthoine de Baigneux eſcuyer<lb/>ſieur du Riuau.</orig><reg>Antoine de Baigneux écuyer sieur du Rivau.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s20"><orig>Iean Chaſſepor<lb/>&amp; Gilles Foreſtier par ſentence<lb/>du Lieutenant du Preuoſt des<lb/>Mareſchaulx de Lodun &amp; mon¬<lb/>treuilbellay du ſeptieſme Decẽ<lb break="no"/>bre cinq cens ſoixante dixneuf.</orig><reg resp="#relecture-claude">Jean Chassepor et Gilles Forestier par sentence du Lieutenant du Prévôt des Maréchaux de Loudun et Montreuil-Bellay du septième Décembre cinq cent soixante-dix-neuf.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s16"><orig><lb/>Iehan de Vaugirault eſcuyer<lb/>ſieur de la Grange, Charles de<lb/>Vaugirault ſon frere, &amp; le ſieur<lb/>d'Auiere, Mathurin Grollet dict<lb/>nemo harquebuzier, Colas Gui<lb/>thon dict Regnere,</orig><reg>Jean de Vaugirault écuyer sieur de la Grange, Charles de Vaugirault son frère, et le sieur d'Aviere, Mathurin Grollet dit nemo arquebusier, Colas Guithon dit Regnere,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s17"><orig>Le nommé<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$4/canvas"/><note type="handwritten"><lb/>117.</note><lb/>Gauchier autremẽt le cuyſinier<lb/>dudict ſieur de la Grange, par<lb/>ſentẽce dudict Preuoſt des Ma¬<lb/>reſchaulx de Poictou du vingt-<lb/>troiſieſme Nouembre mil cinq<lb/>cens ſoixante dixneuf.</orig><reg>Le nommé Gauchier autrement le cuisinier dudit sieur de la Grange, par sentence dudit Prévôt des Maréchaux de Poitou du vingt-troisième Novembre mil cinq cent soixante-dix-neuf.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s18"><orig><lb/>Adam de Vaudel eſcuyer ſieur<lb/>des Gruzelliers par ſentence<lb/>dudit Preuoſt des Mareſchaulx<lb/>de Poictou du neufieſme De¬<lb/>cembre cinq cens ſoixante dix¬<lb/>neuf.</orig><reg>Adam de Vaudel écuyer sieur des Gruzelliers par sentence dudit Prévôt des Maréchaux de Poitou du neuvième Décembre cinq cent soixante-dix-neuf.</reg></seg><seg xml:id="avtrearrestdonne00poit_s19"><orig><lb/>Anthoine de Baigneux eſcuyer<lb/>ſieur du Riuau.</orig><reg>Antoine de Baigneux écuyer sieur du Rivau.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s20"><orig>Iean Chaſſepor<lb/>&amp; Gilles Foreſtier par ſentence<lb/>du Lieutenant du Preuoſt des<lb/>Mareſchaulx de Lodun &amp; mon¬<lb/>treuilbellay du ſeptieſme Decẽ<lb break="no"/>bre cinq cens ſoixante dixneuf.</orig><reg>Jean Chassepor et Gilles Forestier par sentence du Lieutenant du Prévôt des Maréchaux de Loudun et Montreuil-Bellay du septième Décembre cinq cent soixante-dix-neuf.</reg></seg></p>
         <p><seg xml:id="avtrearrestdonne00poit_s21"><orig><lb/>Albert de Thelis dict le cadet<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$5/canvas"/><lb/>de l'Eſpinace ſieur de Charuã,<lb/>Pierre Duuernel dict le Cheua¬<lb/>lier Duuernel eſcuyer ſieur de<lb/>Verſeilles, La Grange ſeruiteur<lb/>Iean Funiouſe dict Lepin,</orig><reg>Albert de Thelis dit le cadet de l'Espinace sieur de Charuan, Pierre Duvernel dit le Chevalier Duvernel écuyer sieur de Verseilles, La Grange serviteur Jean Funiouse dit Lepin,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s22"><orig>Loys<lb/>Hillaire dict aguarin ſoldat, &amp;.<lb/>Claude Berthellat par ſentence<lb/>du Lieutenãt Criminel de Bour<lb break="no"/>ges du penultieſme Decembre<lb/>cinq cens ſoixante quatorze.</orig><reg>Louis Hillaire dit aguarin soldat, et. Claude Berthellat par sentence du Lieutenant Criminel de Bourges du pénultième Décembre cinq cent soixante-quatorze.</reg></seg></p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s23">
             <orig><lb/>Pierre Theillay filz d'André<lb/>Theillay par ſentence dudict<lb/>Lieutenant Criminel de Bour¬<lb/>ges du douzieſme d'Aouſt cinq<lb/>cens ſoixante treize.</orig>
-            <reg resp="#relecture-claude">Pierre Theillay fils d'André Theillay par sentence dudit Lieutenant Criminel de Bourges du douzième d'Août cinq cent soixante-treize.</reg>
+            <reg>Pierre Theillay fils d'André Theillay par sentence dudit Lieutenant Criminel de Bourges du douzième d'Août cinq cent soixante-treize.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s24">
             <orig><lb/>Pierre Rogier dict le ſieur de<lb/>Vaumartin par ſentence du Pre<lb break="no"/>uoſt general en l'armée de Poi¬<lb/>tou à la ſuitte de Monſieur le<lb/>Duc de Montpencier du vingt-<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$6/canvas"/><note type="handwritten"><lb/>118.</note><lb/>ſixieſme iour de Feburier cinq<lb/>cens ſoixante quinze.</orig>
-            <reg resp="#relecture-claude">Pierre Rogier dit le sieur de Vaumartin par sentence du Prévôt général en l'armée de Poitou à la suite de Monsieur le Duc de Montpensier du vingt-sixième jour de Février cinq cent soixante-quinze.</reg>
+            <reg>Pierre Rogier dit le sieur de Vaumartin par sentence du Prévôt général en l'armée de Poitou à la suite de Monsieur le Duc de Montpensier du vingt-sixième jour de Février cinq cent soixante-quinze.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s25">
             <orig><lb/>Iehan Michellon dict le Moy¬<lb/>ne delacontal, &amp; Iehanne Iac¬<lb/>quet dicte la Calabre, autremẽt<lb/>ſurnommée la ieuneuſe par ſen¬<lb/>tence dudict lieutenant Crimi¬<lb/>nel de Bourges du huictieſme<lb/>iour de Ianuier cinq cens ſoixã¬<lb/>te quinze.</orig>
-            <reg resp="#relecture-claude">Jean Michellon dit le Moine delacontal, et Jeanne Jacquet dite la Calabre, autrement surnommée la jeûneuse par sentence dudit lieutenant Criminel de Bourges du huitième jour de Janvier cinq cent soixante-quinze.</reg>
+            <reg>Jean Michellon dit le Moine delacontal, et Jeanne Jacquet dite la Calabre, autrement surnommée la jeûneuse par sentence dudit lieutenant Criminel de Bourges du huitième jour de Janvier cinq cent soixante-quinze.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s26">
             <orig><lb/>Hugues Sanglier executeur<lb/>des haultes œuures de Bourges<lb/>par ſentence dudict Lieutenant<lb/>Criminel de Bourges du dix-<lb/>neufieſme iour d'Aouſt mil cinq<lb/>cens ſoixante dixhuict.</orig>
-            <reg resp="#relecture-claude">Hugues Sanglier exécuteur des hautes œuvres de Bourges par sentence dudit Lieutenant Criminel de Bourges du dix-neuvième jour d'Août mil cinq cent soixante-dix-huit.</reg>
+            <reg>Hugues Sanglier exécuteur des hautes œuvres de Bourges par sentence dudit Lieutenant Criminel de Bourges du dix-neuvième jour d'Août mil cinq cent soixante-dix-huit.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s27">
             <orig><lb/>Iehan Buſſeau, Iehan Pero¬<lb/>cheau, Sanſon Speau &amp; Iehan<lb/>Hillaire dict Nazon par ſenten¬<lb/>ce du Seneſchal d'Angoulmois<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$7/canvas"/><lb/>ou ſon lieutenãt à Congnac du<lb/>vingt-cinquieſme Septëbre mil<lb/>cinq cens ſoixante dixneuf.</orig>
-            <reg resp="#relecture-claude">Jean Busseau, Jean Perocheau, Sanson Speau et Jean Hillaire dit Nazon par sentence du Sénéchal d'Angoumois ou son lieutenant à Cognac du vingt-cinquième Septembre mil cinq cent soixante-dix-neuf.</reg>
+            <reg>Jean Busseau, Jean Perocheau, Sanson Speau et Jean Hillaire dit Nazon par sentence du Sénéchal d'Angoumois ou son lieutenant à Cognac du vingt-cinquième Septembre mil cinq cent soixante-dix-neuf.</reg>
           </seg>
         </p>
         <p>
@@ -317,12 +309,12 @@
         <p>
           <seg xml:id="avtrearrestdonne00poit_s29">
             <orig><lb/>Pierre Robin du village de<lb/>Lherault par ſentence du Pre¬<lb/>uoſt des Mareſchaulx de Poic¬<lb/>tou du vingt-ſixieſme Nouem¬<lb/>bre mil cinq cens ſoixante dix¬<lb/>neuf.</orig>
-            <reg resp="#relecture-claude">Pierre Robin du village de Lherault par sentence du Prévôt des Maréchaux de Poitou du vingt-sixième Novembre mil cinq cent soixante-dix-neuf.</reg>
+            <reg>Pierre Robin du village de Lherault par sentence du Prévôt des Maréchaux de Poitou du vingt-sixième Novembre mil cinq cent soixante-dix-neuf.</reg>
           </seg>
         </p>
         <p><seg xml:id="avtrearrestdonne00poit_s30"><orig><lb/>Baſtian &amp; Hillaire neſdeaulx<lb/>de la Vauſſeau, les nommez la<lb/>Fraze la Vachiere, Mathurin ſer<lb break="no"/>uiteur du ſieur de la Grolliere,<lb/>Le caporal de la põmeraye d'ã¬<lb/>iou,</orig><reg>Bastian et Hilaire nesdeaulx de La Vausseau, les nommés la Fraze la Vachiere, Mathurin serviteur du sieur de la Grolliere, Le caporal de la pommeraye d'Anjou,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s31"><orig>&amp; ſon frere la plante, le lac¬<fw type="quiremarks"><lb/>quais</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$8/canvas"/><note type="handwritten"><lb/>119.</note><lb/>quais du feu ſieur de champde¬<lb/>nier, le nommé Ribelet de Luzi¬<lb/>gnen, L'hoſte de ſaincte Cathe¬<lb/>rine de Poictiers qui eſt allemẽt<lb/>le nommé le Marchay le Breil<lb/>de Viuonne par ſentence dudict<lb/>Preuoſt des Mareſchaulx de<lb/>poictiers du huictieſme d'Octo<lb break="no"/>bre mil cinq cens ſoixante ſeize.</orig><reg>et son frère la plante, le laquais du feu sieur de champdenier, le nommé Ribelet de Lusignan, L'hôte de sainte Catherine de Poitiers qui est allemand le nommé le Marchay le Breil de Vivonne par sentence dudit Prévôt des Maréchaux de Poitiers du huitième d'Octobre mil cinq cent soixante-seize.</reg></seg></p>
-        <p><seg xml:id="avtrearrestdonne00poit_s32"><orig><lb/>Vn nommé Meſny du pays de<lb/>Bretaigne à preſent mary de<lb/>Loyſe Caillon, vefue de feu M.<lb/>René de Mauſſiõ.</orig><reg>Un nommé Mesny du pays de Bretagne à présent mari de Louise Caillon, veuve de feu M. René de Maussion.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s33"><orig>Iacques caillõ<lb/>&amp; le ſeruiteur dudict caillon nõ¬<lb/>mé Florent par ſentence du pre<lb break="no"/>uoſt des Mareſchaux de poitou<lb/>du neufieſme Aouſt mil cinq cẽs<lb/>ſoixante vnze.</orig><reg resp="#relecture-claude">Jacques caillon et le serviteur dudit caillon nommé Florent par sentence du prévôt des Maréchaux de Poitou du neuvième Août mil cinq cent soixante-onze.</reg></seg></p>
-        <p><seg xml:id="avtrearrestdonne00poit_s34"><orig><lb/>Iehan Boulzailleau dict creſ¬<lb/>ſõniere.</orig><reg>Jean Boulzailleau dit cressonnière.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s35"><orig>Loys Richelot dict mo¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$9/canvas"/><lb/>quart.</orig><reg>Louis Richelot dit moquart.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s36"><orig>Alias Girauldiere, &amp; le<lb/>nommé ſainct Vincent par ſen¬<lb/>tence du lieutenant dudict pre¬<lb/>voſt des Mareſchaux de poitou<lb/>du vnzieſme Decẽbre mil cinq<lb/>cens ſoixante dixneuf.</orig><reg resp="#relecture-claude">Alias Girauldiere, et le nommé saint Vincent par sentence du lieutenant dudit prévôt des Maréchaux de Poitou du onzième Décembre mil cinq cent soixante-dix-neuf.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s32"><orig><lb/>Vn nommé Meſny du pays de<lb/>Bretaigne à preſent mary de<lb/>Loyſe Caillon, vefue de feu M.<lb/>René de Mauſſiõ.</orig><reg>Un nommé Mesny du pays de Bretagne à présent mari de Louise Caillon, veuve de feu M. René de Maussion.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s33"><orig>Iacques caillõ<lb/>&amp; le ſeruiteur dudict caillon nõ¬<lb/>mé Florent par ſentence du pre<lb break="no"/>uoſt des Mareſchaux de poitou<lb/>du neufieſme Aouſt mil cinq cẽs<lb/>ſoixante vnze.</orig><reg>Jacques caillon et le serviteur dudit caillon nommé Florent par sentence du prévôt des Maréchaux de Poitou du neuvième Août mil cinq cent soixante-onze.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s34"><orig><lb/>Iehan Boulzailleau dict creſ¬<lb/>ſõniere.</orig><reg>Jean Boulzailleau dit cressonnière.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s35"><orig>Loys Richelot dict mo¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$9/canvas"/><lb/>quart.</orig><reg>Louis Richelot dit moquart.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s36"><orig>Alias Girauldiere, &amp; le<lb/>nommé ſainct Vincent par ſen¬<lb/>tence du lieutenant dudict pre¬<lb/>voſt des Mareſchaux de poitou<lb/>du vnzieſme Decẽbre mil cinq<lb/>cens ſoixante dixneuf.</orig><reg>Alias Girauldiere, et le nommé saint Vincent par sentence du lieutenant dudit prévôt des Maréchaux de Poitou du onzième Décembre mil cinq cent soixante-dix-neuf.</reg></seg></p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s37">
             <orig><lb/>Gilles de Guyonne eſcuyer<lb/>ſieur de ſaincte Coulombe, le<lb/>nommé Haron ſon ſeruiteur.</orig>
@@ -330,13 +322,13 @@
           </seg>
           <seg xml:id="avtrearrestdonne00poit_s38">
             <orig><lb/>Francois de Guyonne eſcuyer<lb/>ſieur d'ardilleux couſin germain<lb/>dudict ſaincte Coulombe par<lb/>ſentence dudict preuoſt des Ma<lb break="no"/>reſchaulx de poictou dudict vn¬<lb/>zieſme iour de Decembre mil<lb/>cinq cens ſoixante dixneuf.</orig>
-            <reg resp="#relecture-claude">François de Guyonne écuyer sieur d'ardilleux cousin germain dudit sainte Coulombe par sentence dudit prévôt des Maréchaux de Poitou dudit onzième jour de Décembre mil cinq cent soixante-dix-neuf.</reg>
+            <reg>François de Guyonne écuyer sieur d'ardilleux cousin germain dudit sainte Coulombe par sentence dudit prévôt des Maréchaux de Poitou dudit onzième jour de Décembre mil cinq cent soixante-dix-neuf.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s39">
             <orig><lb/>Iehan Amenil par ſentence du<lb/>Iuge de l'Iſle Bouchard du ſept<lb/>ieſme dudict moys de Decem¬<lb/>bre cinq cens ſoixante dixneuf.</orig>
-            <reg resp="#relecture-claude">Jean Amenil par sentence du Juge de L'Île-Bouchard du septième dudit mois de Décembre cinq cent soixante-dix-neuf.</reg>
+            <reg>Jean Amenil par sentence du Juge de L'Île-Bouchard du septième dudit mois de Décembre cinq cent soixante-dix-neuf.</reg>
           </seg>
         </p>
         <pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$10/canvas"/>
@@ -365,7 +357,7 @@
         <p>
           <seg xml:id="avtrearrestdonne00poit_s49">
             <orig><lb/>Autre arreſt de mort dudict<lb/>iour contre Iehan de Crouillon<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$12/canvas"/><note type="handwritten"><lb/>121.</note><lb/>ſieur de la Mothe<lb/>de la couraut<lb/>ſieur de la Rouſſiere de cham¬<lb/>biers, Pierre Brouard colpor¬<lb/>teur, le grand Sebaſtian dict le<lb/>tailleur, &amp; vng nommé le Dru<lb/>ſeruiteur dudict de Crouillon.</orig>
-            <reg resp="#relecture-norm">Autre arrêt de mort dudit jour contre Jean de Crouillon sieur de la Mothe de la couraut sieur de la Roussiere de chambiers, Pierre Brouard colporteur, le grand Sébastien dit le tailleur, et un nommé le Dru serviteur dudit de Crouillon.</reg>
+            <reg>Autre arrêt de mort dudit jour contre Jean de Crouillon sieur de la Mothe de la couraut sieur de la Roussiere de chambiers, Pierre Brouard colporteur, le grand Sébastien dit le tailleur, et un nommé le Dru serviteur dudit de Crouillon.</reg>
           </seg>
         </p>
         <p>
@@ -402,7 +394,7 @@
         <p>
           <seg xml:id="avtrearrestdonne00poit_s55">
             <orig><lb/>Autre arreſt de mort de ce<lb/>iourd'huy cõtre le cadet la broſ<lb/>ſe, &amp; vng nommé la Roche ſol¬<lb/>dat.</orig>
-            <reg resp="#relecture-claude">Autre arrêt de mort de ce jourd'hui contre le cadet la brosse, et un nommé la Roche soldat.</reg>
+            <reg>Autre arrêt de mort de ce jourd'hui contre le cadet la brosse, et un nommé la Roche soldat.</reg>
           </seg>
         </p>
         <p>
@@ -432,11 +424,11 @@
           </seg>
         </p>
         <p><seg xml:id="avtrearrestdonne00poit_s60"><orig><lb/>Autre arreſt de mort dudict<lb/>iour donné contre les nommez<lb/>Iehan Blanchard dict le Cappi¬<lb/>taine Blanchard, Charles Re¬<lb/>gnault dict le cappitaine moul¬<lb/>mond,</orig><reg>Autre arrêt de mort dudit jour donné contre les nommés Jean Blanchard dit le Capitaine Blanchard, Charles Regnault dit le capitaine moulmond,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s61"><orig>Arthus Regnault dict le<lb/>ſieur de Fonteron, le nommé<lb/>Grenouille filz de Belac, Pierre<lb/>Regnault dict le ſieur de Breuil<lb/>&amp; les nommez Folladoz &amp; Ma<lb/>nadoulx,</orig><reg>Arthus Regnault dit le sieur de Fonteron, le nommé Grenouille fils de Belac, Pierre Regnault dit le sieur de Breuil et les nommés Folladoz et Manadoulx,</reg></seg> <seg xml:id="avtrearrestdonne00poit_s62"><orig>&amp; tout conſideré.</orig><reg>et tout considéré.</reg></seg></p>
-        <p><seg xml:id="avtrearrestdonne00poit_s63"><orig><lb/>DICT à eſté que leſdictz<lb/>defaulx ont eſté bien &amp; deue¬<lb/>ment obtenuz au moyẽ &amp; pour<lb/>le proffict d'iceux.</orig><reg>DIT a été que lesdits défauts ont été bien et dûment obtenus au moyen et pour le profit d'iceux.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s64"><orig>Ladicte court<lb/>en adiugeant audict Procureur<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$15/canvas"/><lb/>General ſes concluſions, a de¬<lb/>claré &amp; declare leſdictz defail¬<lb/>lans &amp; condemnez vrais contu¬<lb/>max, &amp; auoir encouru les pey¬<lb/>nes indictes &amp; portées par le¬<lb/>dict Arreſt du dixneufieſme Se¬<lb/>ptembre dernier:</orig><reg>Ladite cour en adjugeant audit Procureur Général ses conclusions, a déclaré et déclare lesdits défaillants et condamnés vrais contumax, et avoir encouru les peines indictes et portées par ledit Arrêt du dix-neuvième Septembre dernier:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s65"><orig>A ordonné &amp;<lb/>ordonne que les Arreſtz des<lb/>ſeptieſme &amp; quatorzieſme No<lb break="no"/>uembre derniers donnez con¬<lb/>tre autres defaillans condem¬<lb/>nez ſeront executez contre les<lb/>defaillans &amp; condemnez cy deſ<lb/>ſus nommez:</orig><reg resp="#relecture-claude">A ordonné et ordonne que les Arrêts des septième et quatorzième Novembre derniers donnés contre autres défaillants condamnés seront exécutés contre les défaillants et condamnés ci-dessus nommés:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s66"><orig>Et pour ce faire<lb/>leſdictz arreſtz enuoyez auſditz<lb/>Gouuerneurs des Prouinces,<lb/>Baillifz, Seneſchaulx, Viſeeneſ¬<lb/>chaulx, Preuoſtz des Mareſ¬<lb/>chaulx leurs lieutenans pour le<lb/>mettre à execution.</orig><reg>Et pour ce faire lesdits arrêts envoyés auxdits Gouverneurs des Provinces, Baillis, Sénéchaux, Visénéchaux, Prévôts des Maréchaux leurs lieutenants pour le mettre à exécution.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s67"><orig>Enioinct<fw type="quiremarks"><lb/>aux</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$16/canvas"/><note type="handwritten"><lb/>123.</note><lb/>aux ſubſtitutz dudict Procureur<lb/>General du Roy d'en faire les<lb/>diligences prõptement, &amp; d'en<lb/>aduertir la Court de Parlemẽt<lb/>du deuoir qui en aura eſté faict<lb/>dedans vn mois.</orig><reg>Enjoint aux substituts dudit Procureur Général du Roi d'en faire les diligences promptement, et d'en avertir la Cour de Parlement du devoir qui en aura été fait dedans un mois.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s68"><orig>Et ſera ce pre¬<lb/>ſent Arreſt leu à la barre de la¬<lb/>dicte Court, &amp; publié par tous<lb/>les ſieges de ce reſſort.</orig><reg>Et sera ce présent Arrêt lu à la barre de ladite Cour, et publié par tous les sièges de ce ressort.</reg></seg></p>
+        <p><seg xml:id="avtrearrestdonne00poit_s63"><orig><lb/>DICT à eſté que leſdictz<lb/>defaulx ont eſté bien &amp; deue¬<lb/>ment obtenuz au moyẽ &amp; pour<lb/>le proffict d'iceux.</orig><reg>DIT a été que lesdits défauts ont été bien et dûment obtenus au moyen et pour le profit d'iceux.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s64"><orig>Ladicte court<lb/>en adiugeant audict Procureur<pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0016.jp2/full/max/0/default.jpg" n="16" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$15/canvas"/><lb/>General ſes concluſions, a de¬<lb/>claré &amp; declare leſdictz defail¬<lb/>lans &amp; condemnez vrais contu¬<lb/>max, &amp; auoir encouru les pey¬<lb/>nes indictes &amp; portées par le¬<lb/>dict Arreſt du dixneufieſme Se¬<lb/>ptembre dernier:</orig><reg>Ladite cour en adjugeant audit Procureur Général ses conclusions, a déclaré et déclare lesdits défaillants et condamnés vrais contumax, et avoir encouru les peines indictes et portées par ledit Arrêt du dix-neuvième Septembre dernier:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s65"><orig>A ordonné &amp;<lb/>ordonne que les Arreſtz des<lb/>ſeptieſme &amp; quatorzieſme No<lb break="no"/>uembre derniers donnez con¬<lb/>tre autres defaillans condem¬<lb/>nez ſeront executez contre les<lb/>defaillans &amp; condemnez cy deſ<lb/>ſus nommez:</orig><reg>A ordonné et ordonne que les Arrêts des septième et quatorzième Novembre derniers donnés contre autres défaillants condamnés seront exécutés contre les défaillants et condamnés ci-dessus nommés:</reg></seg> <seg xml:id="avtrearrestdonne00poit_s66"><orig>Et pour ce faire<lb/>leſdictz arreſtz enuoyez auſditz<lb/>Gouuerneurs des Prouinces,<lb/>Baillifz, Seneſchaulx, Viſeeneſ¬<lb/>chaulx, Preuoſtz des Mareſ¬<lb/>chaulx leurs lieutenans pour le<lb/>mettre à execution.</orig><reg>Et pour ce faire lesdits arrêts envoyés auxdits Gouverneurs des Provinces, Baillis, Sénéchaux, Visénéchaux, Prévôts des Maréchaux leurs lieutenants pour le mettre à exécution.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s67"><orig>Enioinct<fw type="quiremarks"><lb/>aux</fw><pb facs="https://iiif.archive.org/image/iiif/3/avtrearrestdonne00poit%2Favtrearrestdonne00poit_jp2.zip%2Favtrearrestdonne00poit_jp2%2Favtrearrestdonne00poit_0017.jp2/full/max/0/default.jpg" n="17" corresp="https://iiif.archive.org/iiif/avtrearrestdonne00poit$16/canvas"/><note type="handwritten"><lb/>123.</note><lb/>aux ſubſtitutz dudict Procureur<lb/>General du Roy d'en faire les<lb/>diligences prõptement, &amp; d'en<lb/>aduertir la Court de Parlemẽt<lb/>du deuoir qui en aura eſté faict<lb/>dedans vn mois.</orig><reg>Enjoint aux substituts dudit Procureur Général du Roi d'en faire les diligences promptement, et d'en avertir la Cour de Parlement du devoir qui en aura été fait dedans un mois.</reg></seg> <seg xml:id="avtrearrestdonne00poit_s68"><orig>Et ſera ce pre¬<lb/>ſent Arreſt leu à la barre de la¬<lb/>dicte Court, &amp; publié par tous<lb/>les ſieges de ce reſſort.</orig><reg>Et sera ce présent Arrêt lu à la barre de ladite Cour, et publié par tous les sièges de ce ressort.</reg></seg></p>
         <p>
           <seg xml:id="avtrearrestdonne00poit_s69">
             <orig><lb/>Prononcé à la barre de la¬<lb/>dicte Court le dix-neufieſme<lb/>iour de Decembre, l'an mil cinq<lb/>cens ſoixante dixneuf.</orig>
-            <reg resp="#relecture-claude">Prononcé à la barre de ladite Cour le dix-neuvième jour de Décembre, l'an mil cinq cent soixante-dix-neuf.</reg>
+            <reg>Prononcé à la barre de ladite Cour le dix-neuvième jour de Décembre, l'an mil cinq cent soixante-dix-neuf.</reg>
           </seg>
         </p>
         <p>
@@ -468,7 +460,7 @@
         <p>
           <seg xml:id="avtrearrestdonne00poit_s77">
             <orig><lb/>Faict à Poictiers eſdictz Grandz<lb/>Iours le dixneufieſme iour de De¬<lb/>cembre l'an mil cinq cens ſoixan¬<lb/>te dix-neuf.</orig>
-            <reg resp="#relecture-claude">Fait à Poitiers èsdits Grands Jours le dix-neuvième jour de Décembre l'an mil cinq cent soixante-dix-neuf.</reg>
+            <reg>Fait à Poitiers èsdits Grands Jours le dix-neuvième jour de Décembre l'an mil cinq cent soixante-dix-neuf.</reg>
           </seg>
         </p>
         <p>

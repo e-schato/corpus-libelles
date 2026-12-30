@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="32">32 images</measure>
@@ -77,12 +69,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="high">
-          <p>Transcription et mise en page relues : les lectures proposées par les modèles ont été tranchées par une personne.</p>
+          <p>Transcription et mise en page relues : les lectures proposées par les outils ont été tranchées par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -180,7 +172,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-29">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -231,11 +223,11 @@
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s2">
               <orig><lb/>Triomphal, ſur l'entree</orig>
-              <reg resp="#relecture-claude">Triomphal, sur l'entrée</reg>
+              <reg>Triomphal, sur l'entrée</reg>
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s3">
               <orig><lb/>ET LOVANGE DV TRES-<lb/>illuſtre &amp; ſereniſsime Prince Hen<lb break="no"/>ry, eſleu Roy Auguſte de Pologne,</orig>
-              <reg resp="#relecture-norm">ET LOUANGE DU TRÈS illustre et sérénissime Prince Henri, élu Roi Auguste de Pologne,</reg>
+              <reg>ET LOUANGE DU TRÈS illustre et sérénissime Prince Henri, élu Roi Auguste de Pologne,</reg>
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s4">
               <orig><lb/>grand Duc de Lituanie: faicte à</orig>
@@ -247,7 +239,7 @@
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s6">
               <orig><lb/>Dedié à treshaut, &amp; treſillustre Prince</orig>
-              <reg resp="#relecture-claude">Dédié à très haut, et très illustre Prince</reg>
+              <reg>Dédié à très haut, et très illustre Prince</reg>
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s7">
               <orig><lb/>Monſeigneur le grand</orig>
@@ -271,7 +263,7 @@
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s12">
               <orig><lb/>BENEDICTVM</orig>
-              <reg resp="#relecture-claude">BENEDICTUM</reg>
+              <reg>BENEDICTUM</reg>
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s13">
               <orig><lb/>A LYON,</orig>
@@ -279,7 +271,7 @@
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s14">
               <orig><lb/>PAR BENOIST RIGAVD.</orig>
-              <reg resp="#relecture-claude">PAR BENOÎT RIGAUD.</reg>
+              <reg>PAR BENOÎT RIGAUD.</reg>
             </seg>
             <seg xml:id="hymnetriomphalsu00frop_s15">
               <orig><lb/>1573.</orig>
@@ -297,7 +289,7 @@
         <head>
           <seg xml:id="hymnetriomphalsu00frop_s17">
             <orig><lb/>A. F. R. O. P.<lb/>Sur le chant de ioye de l'entree du<lb/>ſerenißime Roy de Pologne<lb/>à Paris.</orig>
-            <reg resp="#relecture-claude">A. F. R. O. P. Sur le chant de joie de l'entrée du sérénissime Roi de Pologne à Paris.</reg>
+            <reg>A. F. R. O. P. Sur le chant de joie de l'entrée du sérénissime Roi de Pologne à Paris.</reg>
           </seg>
         </head>
         <lg>
@@ -322,7 +314,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s21">
               <orig><lb/>Ny le ſang innocent des aignellets paoureux.</orig>
-              <reg resp="#relecture-claude">Ni le sang innocent des agnelets peureux.</reg>
+              <reg>Ni le sang innocent des agnelets peureux.</reg>
             </seg>
           </l>
         </lg>
@@ -342,13 +334,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s24">
               <orig><lb/>Qu'au pied d'vn Helicon ſainctement as apriſes:</orig>
-              <reg resp="#relecture-claude">Qu'au pied d'un Helicon saintement as apprises:</reg>
+              <reg>Qu'au pied d'un Helicon saintement as apprises:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s25">
               <orig><lb/>Car les vers pour les grans nous ſont donnez des</orig>
-              <reg resp="#relecture-claude">Car les vers pour les grands nous sont donnés des</reg>
+              <reg>Car les vers pour les grands nous sont donnés des</reg>
             </seg>
           </l>
           <l>
@@ -411,10 +403,10 @@
         <head>
           <seg xml:id="hymnetriomphalsu00frop_s34">
             <orig><lb/>EPISTRE A TRESHAVT<lb/>Et Treſilluſtre Prince Monſei¬<lb/>gneur le grand Prieur<lb/>de France.</orig>
-            <reg resp="#relecture-claude">ÉPÎTRE À TRÈS HAUT Et Très illustre Prince Monseigneur le grand Prieur de France.</reg>
+            <reg>ÉPÎTRE À TRÈS HAUT Et Très illustre Prince Monseigneur le grand Prieur de France.</reg>
           </seg>
         </head>
-        <p><seg xml:id="hymnetriomphalsu00frop_s35"><orig><lb/><hi rend="drop-capital">I</hi>'AY Touſiours ſouhaitté,<lb/>(Monſeigneur treſ-honno¬<lb/>ré) cognoiſſant vostre inſi¬<lb/>gne &amp; naturelle inclinatiõ<lb/>à contempler choſes non ſeulement parties<lb/>d'vn cerueau diuin &amp; ſupernaturel,</orig><reg resp="#relecture-claude">J'AI Toujours souhaité, (Monseigneur très honoré) connaissant votre insigne et naturelle inclination à contempler choses non seulement parties d'un cerveau divin et supernaturel,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s36"><orig>mais<lb/>que ne dedaigniez pas außi quelquefois<lb/>celles qui ſortent d'vn eſprit mediocre,<lb/>vous preſenter quelque mien petit œuure<lb/>de coup d'eſſay: voulãt teſmoigner de ma<lb/>part la ioye qu'vn ſubiect doit auoir à la<lb/>treſ-honorée entrée du magnanime Roy<lb/>de Pologne,</orig><reg cert="low">mais que ne dédaigniez pas aussi quelquefois celles qui sortent d'un esprit médiocre, vous présenter quelque mien petit œuvre de coup d'essai: voulant témoigner de ma part la joie qu'un sujet doit avoir à la très honorée entrée du magnanime Roi de Pologne,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s37"><orig>lequel combien qu'il ſoit petit<lb/>&amp; non encores aſſez limé, accepterez, s'il<lb/>vous plaiſt, de main benigne.</orig><reg cert="high">lequel combien qu'il soit petit et non encore assez limé, accepterez, s'il vous plaît, de main bénigne.</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s38"><orig>Mais ie<fw type="quiremarks"><lb/>A 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/hymnetriomphalsu00frop%2Fhymnetriomphalsu00frop_jp2.zip%2Fhymnetriomphalsu00frop_jp2%2Fhymnetriomphalsu00frop_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/hymnetriomphalsu00frop$11/canvas"/><lb/>tombe en doubte merueilleux, meſurãt ma<lb/>petite qualité à voſtre grãdeur, qui fera,<lb/>à mon iugement, enfler aucuns à l'encõtre<lb/>de moy, qui au lieu de fauoriſer au temps<lb/>que ie pourroye auoir employé à la cõpoſi¬<lb/>tion de ceſt hymne,</orig><reg resp="#relecture-claude">Mais je tombe en doute merveilleux, mesurant ma petite qualité à votre grandeur, qui fera, à mon jugement, enfler aucuns à l'encontre de moi, qui au lieu de favoriser au temps que je pourrais avoir employé à la composition de cet hymne,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s39"><orig>auront en opinion que<lb/>le labeur pluſtoſt procede de folle &amp; teme<lb break="no"/>raire hardieſſe que de ſuffiſance qui ſoit en<lb/>moy.</orig><reg resp="#relecture-claude">auront en opinion que le labeur plutôt procède de folle et téméraire hardiesse que de suffisance qui soit en moi.</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s40"><orig>Mais cecy bien pourpensé &amp; digeré,<lb/>ie ſuis deſcendu en ceſt aduis qu'il vaut<lb/>beaucoup mieux eſtre repris de hardieſſe<lb/>que par inofficieux acte differer de vous<lb/>conſacrer ceſt Hymne &amp; mon ſeruice: au¬<lb/>quel ſi prenez plaiſir,</orig><reg cert="low">Mais ceci bien pourpensé et digéré, je suis descendu en cet avis qu'il vaut beaucoup mieux être repris de hardiesse que par inofficieux acte différer de vous consacrer cet Hymne et mon service: auquel si prenez plaisir,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s41"><orig>ie tiendray à neant<lb/>le meſpris des calumniateurs, pource qu'à<lb/>vous ſeul eſt dedié: que s'il y a quelque<lb/>faute l'excuſerez par voſtre courtoiſie ac¬<lb/>couſtumée,</orig><reg resp="#relecture-claude">je tiendrai à néant le mépris des calomniateurs, pource qu'à vous seul est dédié: que s'il y a quelque faute l'excuserez par votre courtoisie accoutumée,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s42"><orig>&amp; receurez tout en bonne part:<lb/>priant Dieu, Monſeigneur, maintenir<lb/>v. excel. en toute prosperité.</orig><reg cert="high">et recevrez tout en bonne part: priant Dieu, Monseigneur, maintenir v. excel. en toute prospérité.</reg></seg></p>
+        <p><seg xml:id="hymnetriomphalsu00frop_s35"><orig><lb/><hi rend="drop-capital">I</hi>'AY Touſiours ſouhaitté,<lb/>(Monſeigneur treſ-honno¬<lb/>ré) cognoiſſant vostre inſi¬<lb/>gne &amp; naturelle inclinatiõ<lb/>à contempler choſes non ſeulement parties<lb/>d'vn cerueau diuin &amp; ſupernaturel,</orig><reg>J'AI Toujours souhaité, (Monseigneur très honoré) connaissant votre insigne et naturelle inclination à contempler choses non seulement parties d'un cerveau divin et supernaturel,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s36"><orig>mais<lb/>que ne dedaigniez pas außi quelquefois<lb/>celles qui ſortent d'vn eſprit mediocre,<lb/>vous preſenter quelque mien petit œuure<lb/>de coup d'eſſay: voulãt teſmoigner de ma<lb/>part la ioye qu'vn ſubiect doit auoir à la<lb/>treſ-honorée entrée du magnanime Roy<lb/>de Pologne,</orig><reg cert="low">mais que ne dédaigniez pas aussi quelquefois celles qui sortent d'un esprit médiocre, vous présenter quelque mien petit œuvre de coup d'essai: voulant témoigner de ma part la joie qu'un sujet doit avoir à la très honorée entrée du magnanime Roi de Pologne,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s37"><orig>lequel combien qu'il ſoit petit<lb/>&amp; non encores aſſez limé, accepterez, s'il<lb/>vous plaiſt, de main benigne.</orig><reg cert="high">lequel combien qu'il soit petit et non encore assez limé, accepterez, s'il vous plaît, de main bénigne.</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s38"><orig>Mais ie<fw type="quiremarks"><lb/>A 2</fw><pb facs="https://iiif.archive.org/image/iiif/3/hymnetriomphalsu00frop%2Fhymnetriomphalsu00frop_jp2.zip%2Fhymnetriomphalsu00frop_jp2%2Fhymnetriomphalsu00frop_0012.jp2/full/max/0/default.jpg" n="12" corresp="https://iiif.archive.org/iiif/hymnetriomphalsu00frop$11/canvas"/><lb/>tombe en doubte merueilleux, meſurãt ma<lb/>petite qualité à voſtre grãdeur, qui fera,<lb/>à mon iugement, enfler aucuns à l'encõtre<lb/>de moy, qui au lieu de fauoriſer au temps<lb/>que ie pourroye auoir employé à la cõpoſi¬<lb/>tion de ceſt hymne,</orig><reg>Mais je tombe en doute merveilleux, mesurant ma petite qualité à votre grandeur, qui fera, à mon jugement, enfler aucuns à l'encontre de moi, qui au lieu de favoriser au temps que je pourrais avoir employé à la composition de cet hymne,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s39"><orig>auront en opinion que<lb/>le labeur pluſtoſt procede de folle &amp; teme<lb break="no"/>raire hardieſſe que de ſuffiſance qui ſoit en<lb/>moy.</orig><reg>auront en opinion que le labeur plutôt procède de folle et téméraire hardiesse que de suffisance qui soit en moi.</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s40"><orig>Mais cecy bien pourpensé &amp; digeré,<lb/>ie ſuis deſcendu en ceſt aduis qu'il vaut<lb/>beaucoup mieux eſtre repris de hardieſſe<lb/>que par inofficieux acte differer de vous<lb/>conſacrer ceſt Hymne &amp; mon ſeruice: au¬<lb/>quel ſi prenez plaiſir,</orig><reg cert="low">Mais ceci bien pourpensé et digéré, je suis descendu en cet avis qu'il vaut beaucoup mieux être repris de hardiesse que par inofficieux acte différer de vous consacrer cet Hymne et mon service: auquel si prenez plaisir,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s41"><orig>ie tiendray à neant<lb/>le meſpris des calumniateurs, pource qu'à<lb/>vous ſeul eſt dedié: que s'il y a quelque<lb/>faute l'excuſerez par voſtre courtoiſie ac¬<lb/>couſtumée,</orig><reg>je tiendrai à néant le mépris des calomniateurs, pource qu'à vous seul est dédié: que s'il y a quelque faute l'excuserez par votre courtoisie accoutumée,</reg></seg> <seg xml:id="hymnetriomphalsu00frop_s42"><orig>&amp; receurez tout en bonne part:<lb/>priant Dieu, Monſeigneur, maintenir<lb/>v. excel. en toute prosperité.</orig><reg cert="high">et recevrez tout en bonne part: priant Dieu, Monseigneur, maintenir v. excel. en toute prospérité.</reg></seg></p>
         <p rend="styled">
           <seg xml:id="hymnetriomphalsu00frop_s43">
             <orig><lb/>Voſtre treſ-humble &amp; obeyſſant ſeruiteur,</orig>
@@ -453,13 +445,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s48">
               <orig><lb/>Receuez d'vn bon œil ces fleurs que hors boutons,</orig>
-              <reg resp="#relecture-claude">Recevez d'un bon œil ces fleurs que hors boutons,</reg>
+              <reg>Recevez d'un bon œil ces fleurs que hors boutons,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s49">
               <orig><lb/>Attendant le fruict meur de la ſcience eſcloſe.</orig>
-              <reg resp="#relecture-claude">Attendant le fruit mûr de la science éclose.</reg>
+              <reg>Attendant le fruit mûr de la science éclose.</reg>
             </seg>
           </l>
         </lg>
@@ -468,32 +460,32 @@
         <head>
           <seg xml:id="hymnetriomphalsu00frop_s50">
             <orig><lb/>In F. R. O. P. Hymnum<lb/>Claudij Bineti, Epigramma.</orig>
-            <reg resp="#relecture-claude">In F. R. O. P. Hymnum Claudii Bineti, Epigramma.</reg>
+            <reg>In F. R. O. P. Hymnum Claudii Bineti, Epigramma.</reg>
           </seg>
         </head>
         <lg>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s51">
               <orig><lb/>Regis ab ingreſſu Errici, Summoq. triumpho,</orig>
-              <reg resp="#relecture-claude">Regis ab ingressu Errici, Summoque triumpho,</reg>
+              <reg>Regis ab ingressu Errici, Summoque triumpho,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s52">
               <orig><lb/>Ingreſſum tua muſa capit, ſummumq. triumphum:</orig>
-              <reg resp="#relecture-claude">Ingressum tua musa capit, summumque triumphum:</reg>
+              <reg>Ingressum tua musa capit, summumque triumphum:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s53">
               <orig><lb/>Ac veluti is merita cum laude Polonos,</orig>
-              <reg resp="#relecture-claude">Ac veluti is merita cum laude Polonos,</reg>
+              <reg>Ac veluti is merita cum laude Polonos,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s54">
               <orig><lb/>Sic tua ad vſque Polos Muſis laus digna feretur.</orig>
-              <reg resp="#relecture-claude">Sic tua ad usque Polos Musis laus digna feretur.</reg>
+              <reg>Sic tua ad usque Polos Musis laus digna feretur.</reg>
             </seg>
           </l>
         </lg>
@@ -509,7 +501,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s56">
               <orig><lb/>Non modo maturas gaudet componere meſſes</orig>
-              <reg resp="#relecture-claude">Non modo maturas gaudet componere messes</reg>
+              <reg>Non modo maturas gaudet componere messes</reg>
             </seg>
           </l>
           <l>
@@ -527,13 +519,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s59">
               <orig><lb/>Poſsidet vuiferæ iugera quiſquis humi.</orig>
-              <reg resp="#relecture-claude">Possidet uviferæ jugera quisquis humi.</reg>
+              <reg>Possidet uviferæ jugera quisquis humi.</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s60">
               <orig><lb/>Sæpe etiam paucas lætus decerpit ariſtas,</orig>
-              <reg resp="#relecture-claude">Sæpe etiam paucas lætus decerpit aristas,</reg>
+              <reg>Sæpe etiam paucas lætus decerpit aristas,</reg>
             </seg>
           </l>
           <l>
@@ -545,20 +537,20 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s62">
               <orig><lb/>Tu quoq; dum meſsis, noua dum vindemia creſcat</orig>
-              <reg resp="#relecture-claude">Tu quoque dum messis, nova dum vindemia crescat</reg>
+              <reg>Tu quoque dum messis, nova dum vindemia crescat</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s63">
               <orig><lb/>Muſæ primitias has iuuenilis ama.</orig>
-              <reg resp="#relecture-claude">Musæ primitias has juvenilis ama.</reg>
+              <reg>Musæ primitias has juvenilis ama.</reg>
             </seg>
           </l>
         </lg>
         <signed>
           <seg xml:id="hymnetriomphalsu00frop_s64">
             <orig><lb/>I. Auratus.</orig>
-            <reg resp="#relecture-claude">J. Auratus.</reg>
+            <reg>J. Auratus.</reg>
           </seg>
         </signed>
         <fw type="quiremarks"><lb/>A 3</fw>
@@ -572,32 +564,32 @@
           </seg>
           <seg xml:id="hymnetriomphalsu00frop_s66">
             <orig><lb/>Epigr.</orig>
-            <reg resp="#relecture-claude">Epigr.</reg>
+            <reg>Epigr.</reg>
           </seg>
         </head>
         <lg>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s67">
               <orig><lb/>Cum iam prima tuæ diſcant monimenta iuuentæ</orig>
-              <reg resp="#relecture-claude">Cum jam prima tuæ discant monimenta juventæ</reg>
+              <reg>Cum jam prima tuæ discant monimenta juventæ</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s68">
               <orig><lb/>Errico dignos rege ciere modos:</orig>
-              <reg resp="#relecture-claude">Errico dignos rege ciere modos:</reg>
+              <reg>Errico dignos rege ciere modos:</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s69">
               <orig><lb/>Quid facies cum prima virum te fecerit ætas?</orig>
-              <reg resp="#relecture-claude">Quid facies cum prima virum te fecerit ætas?</reg>
+              <reg>Quid facies cum prima virum te fecerit ætas?</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s70">
               <orig><lb/>Laudabis ſacro ſcilicet ore deos.</orig>
-              <reg resp="#relecture-claude">Laudabis sacro scilicet ore deos.</reg>
+              <reg>Laudabis sacro scilicet ore deos.</reg>
             </seg>
           </l>
           <l>
@@ -631,13 +623,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s75">
               <orig><lb/>Nunc quid ego voueã, pro tanto carmine dignum</orig>
-              <reg resp="#relecture-claude">Nunc quid ego voveam, pro tanto carmine dignum</reg>
+              <reg>Nunc quid ego voveam, pro tanto carmine dignum</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s76">
               <orig><lb/>Quod ducis Errici clara trophæa canit?</orig>
-              <reg resp="#relecture-claude">Quod ducis Errici clara trophæa canit?</reg>
+              <reg>Quod ducis Errici clara trophæa canit?</reg>
             </seg>
           </l>
           <l>
@@ -649,7 +641,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s78">
               <orig><lb/>Atque tuum cingant Myrthea ſerta caput.</orig>
-              <reg resp="#relecture-claude">Atque tuum cingant Myrtea serta caput.</reg>
+              <reg>Atque tuum cingant Myrtea serta caput.</reg>
             </seg>
           </l>
         </lg>
@@ -665,14 +657,14 @@
         <head>
           <seg xml:id="hymnetriomphalsu00frop_s80">
             <orig><lb/>HYMNE TRIOMPHAL<lb/>ſur l'entree &amp; louange du treſilluſtre,<lb/>&amp; ſerenißime Prince Henry, eſleu<lb/>Roy Auguste de Pologne, grand Duc<lb/>de Lituanie.</orig>
-            <reg resp="#relecture-claude">HYMNE TRIOMPHAL sur l'entrée et louange du très illustre, et sérénissime Prince Henri, élu Roi Auguste de Pologne, grand Duc de Lituanie.</reg>
+            <reg>HYMNE TRIOMPHAL sur l'entrée et louange du très illustre, et sérénissime Prince Henri, élu Roi Auguste de Pologne, grand Duc de Lituanie.</reg>
           </seg>
         </head>
         <lg>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s81">
               <orig><lb/><hi rend="drop-capital">M</hi>Vſes franchiſſez le Parnaſſe,</orig>
-              <reg resp="#relecture-claude">MUses franchissez le Parnasse,</reg>
+              <reg>MUses franchissez le Parnasse,</reg>
             </seg>
           </l>
           <l>
@@ -690,7 +682,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s84">
               <orig><lb/>De voſtre ſauoureuſe lyre,</orig>
-              <reg resp="#relecture-claude">De votre savoureuse lyre,</reg>
+              <reg>De votre savoureuse lyre,</reg>
             </seg>
           </l>
           <l>
@@ -722,7 +714,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s89">
               <orig><lb/>I'entonneray à ceſte foys</orig>
-              <reg resp="#relecture-claude">J'entonnerai à cette fois</reg>
+              <reg>J'entonnerai à cette fois</reg>
             </seg>
           </l>
           <l>
@@ -740,7 +732,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s92">
               <orig><lb/>Du treſgrand Roy des Polognois.</orig>
-              <reg resp="#relecture-claude">Du très grand Roi des Polonais.</reg>
+              <reg>Du très grand Roi des Polonais.</reg>
             </seg>
           </l>
         </lg>
@@ -754,7 +746,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s94">
               <orig><lb/>En faueur de voz courſes lentes</orig>
-              <reg resp="#relecture-claude">En faveur de vos courses lentes</reg>
+              <reg>En faveur de vos courses lentes</reg>
             </seg>
           </l>
           <l>
@@ -799,7 +791,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s101">
               <orig><lb/>Tes demidieux ſoyent tous eſpris:</orig>
-              <reg resp="#relecture-claude">Tes demi-dieux soient tous épris:</reg>
+              <reg>Tes demi-dieux soient tous épris:</reg>
             </seg>
           </l>
           <l>
@@ -811,7 +803,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s103">
               <orig><lb/>De cett'entrée) à fin qu'icelle</orig>
-              <reg resp="#relecture-claude">De cette entrée) afin qu'icelle</reg>
+              <reg>De cette entrée) afin qu'icelle</reg>
             </seg>
           </l>
           <l>
@@ -831,13 +823,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s106">
               <orig><lb/>Tirant de l'Oceanne ſource</orig>
-              <reg resp="#relecture-claude">Tirant de l'Océane source</reg>
+              <reg>Tirant de l'Océane source</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s107">
               <orig><lb/>Son char fremiſſant auſſi faiz</orig>
-              <reg resp="#relecture-claude">Son char frémissant aussi fais</reg>
+              <reg>Son char frémissant aussi fais</reg>
             </seg>
           </l>
           <l>
@@ -869,7 +861,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s112">
               <orig><lb/>Mieux nous contemplions la Corone,</orig>
-              <reg resp="#relecture-claude">Mieux nous contemplions la Couronne,</reg>
+              <reg>Mieux nous contemplions la Couronne,</reg>
             </seg>
           </l>
           <l>
@@ -974,7 +966,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s128">
               <orig><lb/>En l'honneur des francs Polognois.</orig>
-              <reg resp="#relecture-claude">En l'honneur des francs Polonais.</reg>
+              <reg>En l'honneur des francs Polonais.</reg>
             </seg>
           </l>
         </lg>
@@ -1000,13 +992,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s132">
               <orig><lb/>Taſche accorder de mon Yuoire</orig>
-              <reg resp="#relecture-claude">Tâche accorder de mon Ivoire</reg>
+              <reg>Tâche accorder de mon Ivoire</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s133">
               <orig><lb/>L'entrée, &amp; ſon loz &amp; ſa gloire:</orig>
-              <reg resp="#relecture-claude">L'entrée, et son los et sa gloire:</reg>
+              <reg>L'entrée, et son los et sa gloire:</reg>
             </seg>
           </l>
           <l>
@@ -1020,7 +1012,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s135">
               <orig><lb/>Mais comment faut il que me range,</orig>
-              <reg resp="#relecture-claude">Mais comment faut il que me range,</reg>
+              <reg>Mais comment faut il que me range,</reg>
             </seg>
           </l>
           <l>
@@ -1070,7 +1062,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s143">
               <orig><lb/>Auquel Iuppin de ſon couppeau</orig>
-              <reg resp="#relecture-claude">Auquel Jupin de son coupeau</reg>
+              <reg>Auquel Jupin de son coupeau</reg>
             </seg>
           </l>
           <l>
@@ -1102,7 +1094,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s148">
               <orig><lb/>De toutes les ſœurs ia m'embraſſe,</orig>
-              <reg resp="#relecture-claude">De toutes les sœurs jà m'embrasse,</reg>
+              <reg>De toutes les sœurs jà m'embrasse,</reg>
             </seg>
           </l>
           <l>
@@ -1134,7 +1126,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s153">
               <orig><lb/>Et iaçoit que ne ſoit ma lyre</orig>
-              <reg resp="#relecture-claude">Et jaçoit que ne soit ma lyre</reg>
+              <reg>Et jaçoit que ne soit ma lyre</reg>
             </seg>
           </l>
           <l>
@@ -1156,7 +1148,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s156">
               <orig><lb/>Regardez vous pri'la ieuneſſe</orig>
-              <reg resp="#relecture-claude">Regardez vous pri' la jeunesse</reg>
+              <reg>Regardez vous pri' la jeunesse</reg>
             </seg>
           </l>
           <l>
@@ -1182,7 +1174,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s160">
               <orig><lb/>Iettant au loing l'ingratitude</orig>
-              <reg resp="#relecture-claude">Jetant au loin l'ingratitude</reg>
+              <reg>Jetant au loin l'ingratitude</reg>
             </seg>
           </l>
           <l>
@@ -1200,7 +1192,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s163">
               <orig><lb/>Par tous ſois pour incomparable,</orig>
-              <reg resp="#relecture-claude">Par tous soit pour incomparable,</reg>
+              <reg>Par tous soit pour incomparable,</reg>
             </seg>
           </l>
           <l>
@@ -1290,7 +1282,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s177">
               <orig><lb/>Ia lon entend les voix treſ-franches</orig>
-              <reg resp="#relecture-claude">Jà l'on entend les voix très franches</reg>
+              <reg>Jà l'on entend les voix très franches</reg>
             </seg>
           </l>
           <l>
@@ -1320,7 +1312,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s182">
               <orig><lb/>Illuſtree d'vn grand Seigneur.</orig>
-              <reg resp="#relecture-claude">Illustrée d'un grand Seigneur.</reg>
+              <reg>Illustrée d'un grand Seigneur.</reg>
             </seg>
           </l>
         </lg>
@@ -1330,7 +1322,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s183">
               <orig><lb/>Ia les Syluains vont faiſans rage,</orig>
-              <reg resp="#relecture-claude">Jà les Sylvains vont faisant rage,</reg>
+              <reg>Jà les Sylvains vont faisant rage,</reg>
             </seg>
           </l>
           <l>
@@ -1406,7 +1398,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s195">
               <orig><lb/>Entre les vents le doulx Zephyre</orig>
-              <reg resp="#relecture-claude">Entre les vents le doux Zéphyre</reg>
+              <reg>Entre les vents le doux Zéphyre</reg>
             </seg>
           </l>
           <l>
@@ -1418,7 +1410,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s197">
               <orig><lb/>Chaſſant la Cygalle tandis,</orig>
-              <reg resp="#relecture-claude">Chassant la Cigale tandis,</reg>
+              <reg>Chassant la Cigale tandis,</reg>
             </seg>
           </l>
           <l>
@@ -1444,7 +1436,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s201">
               <orig><lb/>Les forts cheuaux icy henniſſent,</orig>
-              <reg resp="#relecture-claude">Les forts chevaux ici hennissent,</reg>
+              <reg>Les forts chevaux ici hennissent,</reg>
             </seg>
           </l>
           <l>
@@ -1456,13 +1448,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s203">
               <orig><lb/>Auſſi les cheures font maints bonds,</orig>
-              <reg resp="#relecture-claude">Aussi les chèvres font maints bonds,</reg>
+              <reg>Aussi les chèvres font maints bonds,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s204">
               <orig><lb/>Et les petis aigneaux en bellent,</orig>
-              <reg resp="#relecture-claude">Et les petits agneaux en bêlent,</reg>
+              <reg>Et les petits agneaux en bêlent,</reg>
             </seg>
           </l>
           <l>
@@ -1482,7 +1474,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s207">
               <orig><lb/>Le Ciel contre nous point n'eſtriue,</orig>
-              <reg resp="#relecture-claude">Le Ciel contre nous point n'étrive,</reg>
+              <reg>Le Ciel contre nous point n'étrive,</reg>
             </seg>
           </l>
           <l>
@@ -1516,7 +1508,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s212">
               <orig><lb/>Vont s'eſgayans de plus en plus.</orig>
-              <reg resp="#relecture-claude">Vont s'égayant de plus en plus.</reg>
+              <reg>Vont s'égayant de plus en plus.</reg>
             </seg>
           </l>
         </lg>
@@ -1530,7 +1522,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s214">
               <orig><lb/>Et le Notonnier ſe recrée</orig>
-              <reg resp="#relecture-claude">Et le Nautonier se récrée</reg>
+              <reg>Et le Nautonier se récrée</reg>
             </seg>
           </l>
           <l>
@@ -1548,7 +1540,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s217">
               <orig><lb/>Pour voir les nayues images</orig>
-              <reg resp="#relecture-claude">Pour voir les naïves images</reg>
+              <reg>Pour voir les naïves images</reg>
             </seg>
           </l>
           <l>
@@ -1568,19 +1560,19 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s220">
               <orig><lb/>Qu'vn chacun entend de l'aureille</orig>
-              <reg resp="#relecture-claude">Qu'un chacun entend de l'oreille</reg>
+              <reg>Qu'un chacun entend de l'oreille</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s221">
               <orig><lb/>Son iargon hautain craqueter,</orig>
-              <reg resp="#relecture-claude">Son jargon hautain craqueter,</reg>
+              <reg>Son jargon hautain craqueter,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s222">
               <orig><lb/>Iettant le preſage d'encombre</orig>
-              <reg resp="#relecture-claude">Jetant le présage d'encombre</reg>
+              <reg>Jetant le présage d'encombre</reg>
             </seg>
           </l>
           <l>
@@ -1630,7 +1622,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s230">
               <orig><lb/>Ne veut empeſtrer les oyſeaux.</orig>
-              <reg resp="#relecture-claude">Ne veut empêtrer les oiseaux.</reg>
+              <reg>Ne veut empêtrer les oiseaux.</reg>
             </seg>
           </l>
         </lg>
@@ -1692,7 +1684,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s239">
               <orig><lb/>La claye poinctuë auec ſoy:</orig>
-              <reg resp="#relecture-claude">La claie pointue avec soi:</reg>
+              <reg>La claie pointue avec soi:</reg>
             </seg>
           </l>
           <l>
@@ -1718,7 +1710,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s243">
               <orig><lb/>Tous les bergers ſe rafraichiſſent,</orig>
-              <reg resp="#relecture-claude">Tous les bergers se rafraîchissent,</reg>
+              <reg>Tous les bergers se rafraîchissent,</reg>
             </seg>
           </l>
           <l>
@@ -1748,7 +1740,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s248">
               <orig><lb/>Louant le Roy des Polognois.</orig>
-              <reg resp="#relecture-claude">Louant le Roi des Polonais.</reg>
+              <reg>Louant le Roi des Polonais.</reg>
             </seg>
           </l>
         </lg>
@@ -1818,7 +1810,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s259">
               <orig><lb/>Et le Parroquet delectable</orig>
-              <reg resp="#relecture-claude">Et le Perroquet délectable</reg>
+              <reg>Et le Perroquet délectable</reg>
             </seg>
           </l>
           <l>
@@ -1844,7 +1836,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s263">
               <orig><lb/>S'eſgayans: auſſi les Tritons</orig>
-              <reg resp="#relecture-claude">S'égayant: aussi les Tritons</reg>
+              <reg>S'égayant: aussi les Tritons</reg>
             </seg>
           </l>
           <l>
@@ -1896,7 +1888,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s271">
               <orig><lb/>Qu'elles chantent leurs paranimphes,</orig>
-              <reg resp="#relecture-claude">Qu'elles chantent leurs paranymphes,</reg>
+              <reg>Qu'elles chantent leurs paranymphes,</reg>
             </seg>
           </l>
           <l>
@@ -1922,7 +1914,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s275">
               <orig><lb/>Voyent &amp; diſent par le Dieu</orig>
-              <reg resp="#relecture-claude">Voient et disent par le Dieu</reg>
+              <reg>Voient et disent par le Dieu</reg>
             </seg>
           </l>
           <l>
@@ -1934,7 +1926,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s277">
               <orig><lb/>Que iamais œil n'en veid ſi belle,</orig>
-              <reg resp="#relecture-claude">Que jamais œil n'en vit si belle,</reg>
+              <reg>Que jamais œil n'en vit si belle,</reg>
             </seg>
           </l>
           <l>
@@ -1960,13 +1952,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s281">
               <orig><lb/>Là les ſerrures de Chriſtal,</orig>
-              <reg resp="#relecture-claude">Là les serrures de Cristal,</reg>
+              <reg>Là les serrures de Cristal,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s282">
               <orig><lb/>Et apparoiſſent les Colomnes</orig>
-              <reg resp="#relecture-claude">Et apparaissent les Colonnes</reg>
+              <reg>Et apparaissent les Colonnes</reg>
             </seg>
           </l>
           <l>
@@ -2010,7 +2002,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s289">
               <orig><lb/>Haut eſleuée en ceſte place</orig>
-              <reg resp="#relecture-claude">Haut élevée en cette place</reg>
+              <reg>Haut élevée en cette place</reg>
             </seg>
           </l>
           <l>
@@ -2042,7 +2034,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s294">
               <orig><lb/>Rians, à fin que la memoire</orig>
-              <reg resp="#relecture-claude">Riants, afin que la mémoire</reg>
+              <reg>Riants, afin que la mémoire</reg>
             </seg>
           </l>
         </lg>
@@ -2052,7 +2044,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s295">
               <orig><lb/>Viue de ceſt inſigne gloire</orig>
-              <reg resp="#relecture-claude">Vive de cette insigne gloire</reg>
+              <reg>Vive de cette insigne gloire</reg>
             </seg>
           </l>
           <l>
@@ -2066,7 +2058,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s297">
               <orig><lb/>Ia Iunon la Royne eſt entree</orig>
-              <reg resp="#relecture-claude">Jà Junon la Reine est entrée</reg>
+              <reg>Jà Junon la Reine est entrée</reg>
             </seg>
           </l>
           <l>
@@ -2096,7 +2088,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s302">
               <orig><lb/>D'vn Roy Polognois redoubté.</orig>
-              <reg resp="#relecture-claude">D'un Roi Polonais redouté.</reg>
+              <reg>D'un Roi Polonais redouté.</reg>
             </seg>
           </l>
         </lg>
@@ -2104,13 +2096,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s303">
               <orig><lb/>Nous contemplons les ſœurs treſdignes</orig>
-              <reg resp="#relecture-claude">Nous contemplons les sœurs très dignes</reg>
+              <reg>Nous contemplons les sœurs très dignes</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s304">
               <orig><lb/>Accompagnees des Sereines,</orig>
-              <reg resp="#relecture-claude">Accompagnées des Sirènes,</reg>
+              <reg>Accompagnées des Sirènes,</reg>
             </seg>
           </l>
           <l>
@@ -2128,13 +2120,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s307">
               <orig><lb/>Qui preſente au Roy la Coronne)</orig>
-              <reg resp="#relecture-claude">Qui présente au Roi la Couronne)</reg>
+              <reg>Qui présente au Roi la Couronne)</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s308">
               <orig><lb/>Sa voix pouſſera iuſqu'au cieux.</orig>
-              <reg resp="#relecture-claude">Sa voix poussera jusqu'aux cieux.</reg>
+              <reg>Sa voix poussera jusqu'aux cieux.</reg>
             </seg>
           </l>
         </lg>
@@ -2160,7 +2152,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s312">
               <orig><lb/>Du laurier d'ou tout los redonde,</orig>
-              <reg resp="#relecture-claude">Du laurier d'où tout los redonde,</reg>
+              <reg>Du laurier d'où tout los redonde,</reg>
             </seg>
           </l>
           <l>
@@ -2210,7 +2202,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s320">
               <orig><lb/>Loue le Roy des Polognois.</orig>
-              <reg resp="#relecture-claude">Loue le Roi des Polonais.</reg>
+              <reg>Loue le Roi des Polonais.</reg>
             </seg>
           </l>
         </lg>
@@ -2283,7 +2275,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s331">
               <orig><lb/>Cà, &amp; la courant en la plaine</orig>
-              <reg resp="#relecture-claude">Çà, et là courant en la plaine</reg>
+              <reg>Çà, et là courant en la plaine</reg>
             </seg>
           </l>
           <l>
@@ -2321,13 +2313,13 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s337">
               <orig><lb/>Ou deuiendroit ma muſe enflee,</orig>
-              <reg resp="#relecture-claude">Ou deviendrait ma muse enflée,</reg>
+              <reg>Ou deviendrait ma muse enflée,</reg>
             </seg>
           </l>
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s338">
               <orig><lb/>Par vers ne le pourois tracer.</orig>
-              <reg resp="#relecture-claude">Par vers ne le pourrais tracer.</reg>
+              <reg>Par vers ne le pourrais tracer.</reg>
             </seg>
           </l>
         </lg>
@@ -2347,7 +2339,7 @@
           <l>
             <seg xml:id="hymnetriomphalsu00frop_s341">
               <orig><lb/>Deuant le Roy des Polognois,</orig>
-              <reg resp="#relecture-claude">Devant le Roi des Polonais,</reg>
+              <reg>Devant le Roi des Polonais,</reg>
             </seg>
           </l>
           <l>

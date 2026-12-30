@@ -18,14 +18,6 @@
             <surname>Comensoli Antonini</surname>
           </persName>
         </respStmt>
-        <respStmt xml:id="relecture-claude">
-          <resp>Relecture automatique de la transcription, de la mise en page et de la normalisation, non contrôlée par une personne</resp>
-          <name>Claude (Anthropic)</name>
-        </respStmt>
-        <respStmt xml:id="relecture-norm">
-          <resp>Relecture humaine de la normalisation, sur propositions de Qwen3.5-9B (interface decide_norm.py)</resp>
-          <name>e-Schato</name>
-        </respStmt>
       </titleStmt>
       <extent>
         <measure unit="image" quantity="14">14 images</measure>
@@ -80,12 +72,12 @@
       </projectDesc>
       <editorialDecl>
         <correction status="medium">
-          <p>Transcription et mise en page relues par des modèles (Qwen3.5-9B, puis Claude), sans contrôle par une personne.</p>
+          <p>Transcription et mise en page corrigées par les outils décrits dans appInfo, sans contrôle par une personne.</p>
           <p>Les fautes de l'imprimé sont gardées dans la transcription.</p>
         </correction>
         <normalization method="markup">
-          <p>Normalisation relue par un modèle (Claude), sans contrôle par une personne.</p>
-          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme relue.</p>
+          <p>Normalisation automatique, sans contrôle par une personne.</p>
+          <p>Chaque segment est donné deux fois : <gi>orig</gi> suit l'imprimé (ſ, u et v, i et j, abréviations, fins de ligne) ; <gi>reg</gi> le donne en orthographe moderne, sans changer les mots ni la langue. <att>cert</att> = low : les deux modèles de normalisation divergent. <att>resp</att> : forme tranchée par une personne ; sans cet attribut, la forme vient des outils décrits dans appInfo.</p>
         </normalization>
         <hyphenation eol="all">
           <p>« ¬ » en fin de ligne : mot coupé avec un tiret ; « - » : trait d'union ; <code>&lt;lb break="no"/&gt;</code> : mot coupé sans tiret imprimé.</p>
@@ -179,7 +171,7 @@
         </application>
         <application ident="Claude" version="5" when="2026-12-28">
           <label>Claude (Anthropic)</label>
-          <desc>Relecture de la transcription, de la mise en page ou de la normalisation.</desc>
+          <desc>Correction de la transcription, de la mise en page ou de la normalisation.</desc>
         </application>
         <application ident="LADAS2TEI" version="1.0.0" when="2026-12-30">
           <label>LADAS2TEI</label>
@@ -223,7 +215,7 @@
             </seg>
             <seg xml:id="mandementdvroy00fran_s2">
               <orig><lb/>DV ROY, SVR LA RE¬<lb/>VOCATION DE PLV¬<lb/>ſieurs Edicts ſupprimez.</orig>
-              <reg resp="#relecture-claude">DU ROI, SUR LA RÉVOCATION DE PLUSIEURS Édits supprimés.</reg>
+              <reg>DU ROI, SUR LA RÉVOCATION DE PLUSIEURS Édits supprimés.</reg>
             </seg>
             <seg xml:id="mandementdvroy00fran_s3">
               <orig><lb/>Publié en ſa Cour de Parlement à</orig>
@@ -231,7 +223,7 @@
             </seg>
             <seg xml:id="mandementdvroy00fran_s4">
               <orig><lb/>Paris, le 27. de May 1588.</orig>
-              <reg resp="#relecture-claude">Paris, le 27. de Mai 1588.</reg>
+              <reg>Paris, le 27. de Mai 1588.</reg>
             </seg>
             <seg xml:id="mandementdvroy00fran_s5">
               <orig><lb/>A PARIS,</orig>
@@ -264,10 +256,10 @@
         <head>
           <seg xml:id="mandementdvroy00fran_s9">
             <orig><lb/>REVOCATION<lb/>DV ROY DE PLV¬<lb/>ſieurs Edicts &amp; commiſsions</orig>
-            <reg resp="#relecture-claude">RÉVOCATION DU ROI DE PLUSIEURS Édits et commissions</reg>
+            <reg>RÉVOCATION DU ROI DE PLUSIEURS Édits et commissions</reg>
           </seg>
         </head>
-        <p><seg xml:id="mandementdvroy00fran_s10"><orig><lb/><hi rend="drop-capital">L</hi>E ROY en ſon Con¬<lb/>ſeil, s'eſt fait rapporter<lb/>pluſieurs Edicts &amp; Com¬<lb/>miſsions cy deuant ex¬<lb/>pediees, pour diuerſes<lb/>occaſiõs.</orig><reg resp="#relecture-claude">LE ROI en son Conseil, s'est fait rapporter plusieurs Édits et Commissions ci-devant expédiées, pour diverses occasions.</reg></seg> <seg xml:id="mandementdvroy00fran_s11"><orig>Et apres auoir<lb/>ſur ce meurement de liberté.</orig><reg resp="#relecture-claude">Et après avoir sur ce mûrement délibéré.</reg></seg> <seg xml:id="mandementdvroy00fran_s12"><orig>Il a voulu<lb/>pour le ſoulagement de ſon peuple, le<lb/>bien de ſon Royaume, eſteindre &amp; ſupri¬<lb/>mer de ſon propre mouuement, les Offi¬<lb/>ces cõtenus en iceux Edicts,</orig><reg resp="#relecture-claude">Il a voulu pour le soulagement de son peuple, le bien de son Royaume, éteindre et supprimer de son propre mouvement, les Offices contenus en iceux Édits,</reg></seg> <seg xml:id="mandementdvroy00fran_s13"><orig>&amp; reuoquer<lb/>auſsi les Commiſsiõs cy apres declarées,<lb/>le tout en la forme &amp; maniere qu'il eſt<lb/>particuticulierement delacé és articles<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$3/canvas"/><milestone unit="page" n="4"/><lb/>enſuyuent.</orig><reg resp="#relecture-claude">et révoquer aussi les Commissions ci après déclarées, le tout en la forme et manière qu'il est particulièrement déclaré ès articles ensuivent.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s10"><orig><lb/><hi rend="drop-capital">L</hi>E ROY en ſon Con¬<lb/>ſeil, s'eſt fait rapporter<lb/>pluſieurs Edicts &amp; Com¬<lb/>miſsions cy deuant ex¬<lb/>pediees, pour diuerſes<lb/>occaſiõs.</orig><reg>LE ROI en son Conseil, s'est fait rapporter plusieurs Édits et Commissions ci-devant expédiées, pour diverses occasions.</reg></seg> <seg xml:id="mandementdvroy00fran_s11"><orig>Et apres auoir<lb/>ſur ce meurement de liberté.</orig><reg>Et après avoir sur ce mûrement délibéré.</reg></seg> <seg xml:id="mandementdvroy00fran_s12"><orig>Il a voulu<lb/>pour le ſoulagement de ſon peuple, le<lb/>bien de ſon Royaume, eſteindre &amp; ſupri¬<lb/>mer de ſon propre mouuement, les Offi¬<lb/>ces cõtenus en iceux Edicts,</orig><reg>Il a voulu pour le soulagement de son peuple, le bien de son Royaume, éteindre et supprimer de son propre mouvement, les Offices contenus en iceux Édits,</reg></seg> <seg xml:id="mandementdvroy00fran_s13"><orig>&amp; reuoquer<lb/>auſsi les Commiſsiõs cy apres declarées,<lb/>le tout en la forme &amp; maniere qu'il eſt<lb/>particuticulierement delacé és articles<fw type="quiremarks"><lb/>A ij</fw><pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0004.jp2/full/max/0/default.jpg" n="4" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$3/canvas"/><milestone unit="page" n="4"/><lb/>enſuyuent.</orig><reg>et révoquer aussi les Commissions ci après déclarées, le tout en la forme et manière qu'il est particulièrement déclaré ès articles ensuivent.</reg></seg></p>
       </div>
       <div>
         <head>
@@ -276,43 +268,43 @@
             <reg cert="high">Premièrement.</reg>
           </seg>
         </head>
-        <p><seg xml:id="mandementdvroy00fran_s15"><orig><lb/>L'EDICT de l'augmentation de<lb/>gages, auec le tiltre de Conſeiller at¬<lb/>tribué aux Lieutenans Generaux, eſt<lb/>reuoqué en ce qui reſte à executer d'i¬<lb/>celuy, ſans qu'il puiſſe plus auoir aucun<lb/>lieu.</orig><reg resp="#relecture-claude">L'ÉDIT de l'augmentation de gages, avec le titre de Conseiller attribué aux Lieutenants Généraux, est révoqué en ce qui reste à exécuter d'icelui, sans qu'il puisse plus avoir aucun lieu.</reg></seg> <seg xml:id="mandementdvroy00fran_s16"><orig>Et ſi aucuns deſdicts Lieutenenant<lb/>Generaux, ont pris ladicte qualité &amp;<lb/>augmentation de gages, moyennant fi¬<lb/>nance par eux payee, pource.</orig><reg resp="#relecture-claude">Et si aucuns desdits Lieutenants Généraux, ont pris ladite qualité et augmentation de gages, moyennant finance par eux payée, pource.</reg></seg> <seg xml:id="mandementdvroy00fran_s17"><orig>Aduenant<lb/>vacation de leurs Eſtats par mort, forfai¬<lb/>ture, où autrement leurs ſucceſſeurs en<lb/>iceux, n'en ſeront pourueuz, ny ioyront<lb/>aucunement, ains demeureront eſteints<lb/>&amp; ſupprimez.</orig><reg resp="#relecture-claude">Advenant vacation de leurs États par mort, forfaiture, où autrement leurs successeurs en iceux, n'en seront pourvus, ni jouiront aucunement, ains demeureront éteints et supprimés.</reg></seg></p>
-        <p><seg xml:id="mandementdvroy00fran_s18"><orig><lb/>L'edict des Certificateurs des Criées<lb/>eſt reuoqué, excepté pour le regard de<lb/>ceux qui s'en trouueront ia pourueuz &amp;<lb/>ioyſſans:</orig><reg resp="#relecture-claude">L'édit des Certificateurs des Criées est révoqué, excepté pour le regard de ceux qui s'en trouveront déjà pourvus et jouissants:</reg></seg> <seg xml:id="mandementdvroy00fran_s19"><orig>Leſquels neantmonis auenant<lb/>vacation d'iceux par mort, forfaicture,<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$4/canvas"/><milestone unit="page" n="5"/><lb/>ou autrement demeureront ſupprimez.</orig><reg resp="#relecture-claude">Lesquels néanmoins avenant vacation d'iceux par mort, forfaiture, ou autrement demeureront supprimés.</reg></seg></p>
-        <p><seg xml:id="mandementdvroy00fran_s20"><orig><lb/>L'edict des Controoleurs &amp; viſiteurs<lb/>de Cuirs, eſt auſsi reuoqué, excepté<lb/>neantmoins pour le regard de ceux<lb/>qui ſont ia pourueus &amp; iouyſſans deſ¬<lb/>dicts offices,</orig><reg resp="#relecture-claude">L'édit des Contrôleurs et visiteurs de Cuirs, est aussi révoqué, excepté néanmoins pour le regard de ceux qui sont déjà pourvus et jouissant desdits offices,</reg></seg> <seg xml:id="mandementdvroy00fran_s21"><orig>leſquels ſa maieſté entẽd<lb/>en iouyr, n'eſtoit que ceux des villes<lb/>&amp; lieux, eſquels ils ſe trouueront ia re¬<lb/>ceus &amp; eſtablis, les voulſiſſent rembou¬<lb/>ſer de la finance qui ſe trouuera,</orig><reg resp="#relecture-claude">lesquels sa majesté entend en jouir, n'était que ceux des villes et lieux, esquels ils se trouveront déjà reçus et établis, les voulsissent rembourser de la finance qui se trouvera,</reg></seg> <seg xml:id="mandementdvroy00fran_s22"><orig>auoir<lb/>eſté par eux payee à ſadicte maieſté, au¬<lb/>quel cas, &amp; de vacation par mort, for¬<lb/>faiture, où autrement leſdicts pourueuz<lb/>ſeront ſupprimez &amp; abolis.</orig><reg resp="#relecture-claude">avoir été par eux payée à sadite majesté, auquel cas, et de vacation par mort, forfaiture, où autrement lesdits pourvus seront supprimés et abolis.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s15"><orig><lb/>L'EDICT de l'augmentation de<lb/>gages, auec le tiltre de Conſeiller at¬<lb/>tribué aux Lieutenans Generaux, eſt<lb/>reuoqué en ce qui reſte à executer d'i¬<lb/>celuy, ſans qu'il puiſſe plus auoir aucun<lb/>lieu.</orig><reg>L'ÉDIT de l'augmentation de gages, avec le titre de Conseiller attribué aux Lieutenants Généraux, est révoqué en ce qui reste à exécuter d'icelui, sans qu'il puisse plus avoir aucun lieu.</reg></seg> <seg xml:id="mandementdvroy00fran_s16"><orig>Et ſi aucuns deſdicts Lieutenenant<lb/>Generaux, ont pris ladicte qualité &amp;<lb/>augmentation de gages, moyennant fi¬<lb/>nance par eux payee, pource.</orig><reg>Et si aucuns desdits Lieutenants Généraux, ont pris ladite qualité et augmentation de gages, moyennant finance par eux payée, pource.</reg></seg> <seg xml:id="mandementdvroy00fran_s17"><orig>Aduenant<lb/>vacation de leurs Eſtats par mort, forfai¬<lb/>ture, où autrement leurs ſucceſſeurs en<lb/>iceux, n'en ſeront pourueuz, ny ioyront<lb/>aucunement, ains demeureront eſteints<lb/>&amp; ſupprimez.</orig><reg>Advenant vacation de leurs États par mort, forfaiture, où autrement leurs successeurs en iceux, n'en seront pourvus, ni jouiront aucunement, ains demeureront éteints et supprimés.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s18"><orig><lb/>L'edict des Certificateurs des Criées<lb/>eſt reuoqué, excepté pour le regard de<lb/>ceux qui s'en trouueront ia pourueuz &amp;<lb/>ioyſſans:</orig><reg>L'édit des Certificateurs des Criées est révoqué, excepté pour le regard de ceux qui s'en trouveront déjà pourvus et jouissants:</reg></seg> <seg xml:id="mandementdvroy00fran_s19"><orig>Leſquels neantmonis auenant<lb/>vacation d'iceux par mort, forfaicture,<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0005.jp2/full/max/0/default.jpg" n="5" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$4/canvas"/><milestone unit="page" n="5"/><lb/>ou autrement demeureront ſupprimez.</orig><reg>Lesquels néanmoins avenant vacation d'iceux par mort, forfaiture, ou autrement demeureront supprimés.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s20"><orig><lb/>L'edict des Controoleurs &amp; viſiteurs<lb/>de Cuirs, eſt auſsi reuoqué, excepté<lb/>neantmoins pour le regard de ceux<lb/>qui ſont ia pourueus &amp; iouyſſans deſ¬<lb/>dicts offices,</orig><reg>L'édit des Contrôleurs et visiteurs de Cuirs, est aussi révoqué, excepté néanmoins pour le regard de ceux qui sont déjà pourvus et jouissant desdits offices,</reg></seg> <seg xml:id="mandementdvroy00fran_s21"><orig>leſquels ſa maieſté entẽd<lb/>en iouyr, n'eſtoit que ceux des villes<lb/>&amp; lieux, eſquels ils ſe trouueront ia re¬<lb/>ceus &amp; eſtablis, les voulſiſſent rembou¬<lb/>ſer de la finance qui ſe trouuera,</orig><reg>lesquels sa majesté entend en jouir, n'était que ceux des villes et lieux, esquels ils se trouveront déjà reçus et établis, les voulsissent rembourser de la finance qui se trouvera,</reg></seg> <seg xml:id="mandementdvroy00fran_s22"><orig>auoir<lb/>eſté par eux payee à ſadicte maieſté, au¬<lb/>quel cas, &amp; de vacation par mort, for¬<lb/>faiture, où autrement leſdicts pourueuz<lb/>ſeront ſupprimez &amp; abolis.</orig><reg>avoir été par eux payée à sadite majesté, auquel cas, et de vacation par mort, forfaiture, où autrement lesdits pourvus seront supprimés et abolis.</reg></seg></p>
         <p>
           <seg xml:id="mandementdvroy00fran_s23">
             <orig><lb/>Les offices de Commiſſaires du Cha¬<lb/>ſtelet à Paris, venant à vacquer cy apres<lb/>il en ſera ſuppprimé iuſques au nombre<lb/>de quatre, au lieu des quatre qui ont e¬<lb/>ſté depuis quelque temps en ça, de<lb/>nouueau Crées, afin de les remettre à<lb/>leur nombre accouſtumé.<fw type="quiremarks"><lb/>A iij</fw><pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0006.jp2/full/max/0/default.jpg" n="6" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$5/canvas"/><milestone unit="page" n="6"/></orig>
-            <reg resp="#relecture-claude">Les offices de Commissaires du Châtelet à Paris, venant à vaquer ci-après il en sera supprimé jusques au nombre de quatre, au lieu des quatre qui ont été depuis quelque temps en ça, de nouveau Créés, afin de les remettre à leur nombre accoutumé.</reg>
+            <reg>Les offices de Commissaires du Châtelet à Paris, venant à vaquer ci-après il en sera supprimé jusques au nombre de quatre, au lieu des quatre qui ont été depuis quelque temps en ça, de nouveau Créés, afin de les remettre à leur nombre accoutumé.</reg>
           </seg>
         </p>
-        <p><seg xml:id="mandementdvroy00fran_s24"><orig><lb/>L'edit des Commiſſaires examinateurs<lb/>&amp; acceſſeurs, en tous les baillage de ce<lb/>Royaume eſt ſemblablement reuoqué,<lb/>&amp; n'aura lieu pour le regard de ceux<lb/>qui ſõt ja receuz &amp; inſtituez eſdicts Eſtats<lb/>qui neantmoins ſeront ſupprimez,</orig><reg resp="#relecture-norm">L'édit des Commissaires examinateurs et accesseurs, en tous les bailliages de ce Royaume est semblablement révoqué, et n'aura lieu pour le regard de ceux qui sont jà reçus et institués esdits États qui néanmoins seront supprimés,</reg></seg> <seg xml:id="mandementdvroy00fran_s25"><orig>edue¬<lb/>nant vacation d'iceux ſans qu'il y puiſſe<lb/>eſtre pourueuz, le ſemblable eſt ordonné<lb/>pour le regard des réceueurs alternatifs<lb/>des eſpices.</orig><reg resp="#relecture-claude">advenant vacation d'iceux sans qu'il y puisse être pourvus, le semblable est ordonné pour le regard des receveurs alternatifs des épices.</reg></seg></p>
-        <p><seg xml:id="mandementdvroy00fran_s26"><orig><lb/>Auſsi des Clercs Comiſſaires du vin,<lb/>de, aulneurs de toille, &amp; neantmoins<lb/>ſi és lieux, où aucuns d'iceux ſeront ja<lb/>eſtablis &amp; iouyſſans d'iceux Eſtats.</orig><reg resp="#relecture-norm">Aussi des Clercs Commissaires du vin, de, auneurs de toile, et néanmoins si ès lieux, où aucuns d'iceux seront jà établis et jouissants d'iceux États.</reg></seg> <seg xml:id="mandementdvroy00fran_s27"><orig>Le<lb/>corps des habitãs les veullẽt rempourſer<lb/>de la finance qu'ils auoient payee à ſa<lb/>Maieſté, ſans fraude &amp; deſguiſement,<lb/>ſeront lors ſupprimez, ſans attendre la¬<lb/>dicte vagation.</orig><reg resp="#relecture-claude">Le corps des habitants les veulent rembourser de la finance qu'ils avaient payée à sa Majesté, sans fraude et déguisement, seront lors supprimés, sans attendre ladite vacation.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s24"><orig><lb/>L'edit des Commiſſaires examinateurs<lb/>&amp; acceſſeurs, en tous les baillage de ce<lb/>Royaume eſt ſemblablement reuoqué,<lb/>&amp; n'aura lieu pour le regard de ceux<lb/>qui ſõt ja receuz &amp; inſtituez eſdicts Eſtats<lb/>qui neantmoins ſeront ſupprimez,</orig><reg>L'édit des Commissaires examinateurs et accesseurs, en tous les bailliages de ce Royaume est semblablement révoqué, et n'aura lieu pour le regard de ceux qui sont jà reçus et institués esdits États qui néanmoins seront supprimés,</reg></seg> <seg xml:id="mandementdvroy00fran_s25"><orig>edue¬<lb/>nant vacation d'iceux ſans qu'il y puiſſe<lb/>eſtre pourueuz, le ſemblable eſt ordonné<lb/>pour le regard des réceueurs alternatifs<lb/>des eſpices.</orig><reg>advenant vacation d'iceux sans qu'il y puisse être pourvus, le semblable est ordonné pour le regard des receveurs alternatifs des épices.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s26"><orig><lb/>Auſsi des Clercs Comiſſaires du vin,<lb/>de, aulneurs de toille, &amp; neantmoins<lb/>ſi és lieux, où aucuns d'iceux ſeront ja<lb/>eſtablis &amp; iouyſſans d'iceux Eſtats.</orig><reg>Aussi des Clercs Commissaires du vin, de, auneurs de toile, et néanmoins si ès lieux, où aucuns d'iceux seront jà établis et jouissants d'iceux États.</reg></seg> <seg xml:id="mandementdvroy00fran_s27"><orig>Le<lb/>corps des habitãs les veullẽt rempourſer<lb/>de la finance qu'ils auoient payee à ſa<lb/>Maieſté, ſans fraude &amp; deſguiſement,<lb/>ſeront lors ſupprimez, ſans attendre la¬<lb/>dicte vagation.</orig><reg>Le corps des habitants les veulent rembourser de la finance qu'ils avaient payée à sa Majesté, sans fraude et déguisement, seront lors supprimés, sans attendre ladite vacation.</reg></seg></p>
         <p>
           <seg xml:id="mandementdvroy00fran_s28">
             <orig><lb/>L'edict du ſubſide des toilles eſt auſ¬<lb/>ſi reuoqué, excepté neantmoins pour<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0007.jp2/full/max/0/default.jpg" n="7" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$6/canvas"/><milestone unit="page" n="7"/><lb/>le regard de la ville de Roüen, atten¬<lb/>du qu'il a eſté conſtitué rente ſur iceluy<lb/>à l'hoſtel de ladicte Ville.</orig>
-            <reg resp="#relecture-claude">L'édit du subside des toiles est aussi révoqué, excepté néanmoins pour le regard de la ville de Rouen, attendu qu'il a été constitué rente sur icelui à l'hôtel de ladite Ville.</reg>
+            <reg>L'édit du subside des toiles est aussi révoqué, excepté néanmoins pour le regard de la ville de Rouen, attendu qu'il a été constitué rente sur icelui à l'hôtel de ladite Ville.</reg>
           </seg>
         </p>
-        <p><seg xml:id="mandementdvroy00fran_s29"><orig><lb/>L'edict de l'atribulation de Iuriſdictiõ<lb/>aux chaſtelains, eſt auſsi reuoqué, pour<lb/>le regard de ce qui reſte à executer ſeulle¬<lb/>ment.</orig><reg resp="#relecture-claude">L'édit de l'attribution de Juridiction aux châtelains, est aussi révoqué, pour le regard de ce qui reste à exécuter seulement.</reg></seg> <seg xml:id="mandementdvroy00fran_s30"><orig>Voulant ſa Maieſté qu'il n'y ait<lb/>que ceux qui y ſõt ja eſtablis, qui en pui¬<lb/>ſſent iouyr, &amp; que vacation aduenant<lb/>comme deſſus eſt dict, ladicte attributiõ<lb/>ſoit ſupprimee, &amp; retournee où elle ſou¬<lb/>loit eſtre.</orig><reg cert="low">Voulant sa Majesté qu'il n'y ait que ceux qui y sont déjà établis, qui en puissent jouir, et que vacation advenant comme dessus est dit, ladite attribution soit supprimée, et retournée où elle soulait être.</reg></seg></p>
-        <p><seg xml:id="mandementdvroy00fran_s31"><orig><lb/>L'edict de contrerolleur des tiltres &amp;<lb/>&amp; notifications eſt du tout reuoqué ſans<lb/>que ceulx qui en ſõt pourueuz &amp; receulx<lb/>audit eſtat s'en puiſſent plus entremettre<lb/>ny immiſcer.</orig><reg resp="#relecture-claude">L'édit de contrôleur des titres et notifications est du tout révoqué sans que ceux qui en sont pourvus et reçus audit état s'en puissent plus entremettre ni immiscer.</reg></seg> <seg xml:id="mandementdvroy00fran_s32"><orig>Ce que ſadite Maieſté leur<lb/>deffend.</orig><reg resp="#relecture-claude">Ce que sadite Majesté leur défend.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s29"><orig><lb/>L'edict de l'atribulation de Iuriſdictiõ<lb/>aux chaſtelains, eſt auſsi reuoqué, pour<lb/>le regard de ce qui reſte à executer ſeulle¬<lb/>ment.</orig><reg>L'édit de l'attribution de Juridiction aux châtelains, est aussi révoqué, pour le regard de ce qui reste à exécuter seulement.</reg></seg> <seg xml:id="mandementdvroy00fran_s30"><orig>Voulant ſa Maieſté qu'il n'y ait<lb/>que ceux qui y ſõt ja eſtablis, qui en pui¬<lb/>ſſent iouyr, &amp; que vacation aduenant<lb/>comme deſſus eſt dict, ladicte attributiõ<lb/>ſoit ſupprimee, &amp; retournee où elle ſou¬<lb/>loit eſtre.</orig><reg cert="low">Voulant sa Majesté qu'il n'y ait que ceux qui y sont déjà établis, qui en puissent jouir, et que vacation advenant comme dessus est dit, ladite attribution soit supprimée, et retournée où elle soulait être.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s31"><orig><lb/>L'edict de contrerolleur des tiltres &amp;<lb/>&amp; notifications eſt du tout reuoqué ſans<lb/>que ceulx qui en ſõt pourueuz &amp; receulx<lb/>audit eſtat s'en puiſſent plus entremettre<lb/>ny immiſcer.</orig><reg>L'édit de contrôleur des titres et notifications est du tout révoqué sans que ceux qui en sont pourvus et reçus audit état s'en puissent plus entremettre ni immiscer.</reg></seg> <seg xml:id="mandementdvroy00fran_s32"><orig>Ce que ſadite Maieſté leur<lb/>deffend.</orig><reg>Ce que sadite Majesté leur défend.</reg></seg></p>
         <p>
           <seg xml:id="mandementdvroy00fran_s33">
             <orig><lb/>L'edict de la Creation de Clercs des<lb/>Greffes eſt ſemblablement reuoqué.</orig>
             <reg cert="low">L'édit de la Création de Clercs des Greffes est semblablement révoqué.</reg>
           </seg>
         </p>
-        <p><seg xml:id="mandementdvroy00fran_s34"><orig><lb/>L'edict des offices d'Enqueſteurs, ce¬<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$7/canvas"/><milestone unit="page" n="8"/><lb/>luy des Adioints, &amp; celuy des Conſeil¬<lb/>lers, ioints aux Aduocats des ſieges<lb/>preſidiaulx, ſont auſsi reuoquez,</orig><reg resp="#relecture-claude">L'édit des offices d'Enquêteurs, celui des Adjoints, et celui des Conseillers, joints aux Avocats des sièges présidiaux, sont aussi révoqués,</reg></seg> <seg xml:id="mandementdvroy00fran_s35"><orig>ex¬<lb/>cepté toutesfois pour le regard de ceux<lb/>qui y ſont ja eſtablys &amp; inſtituez, leſ¬<lb/>quelz en demeureront pourueuz, à la<lb/>charge de la ſuppreſsion deſdicts offi¬<lb/>ces vacations aduenant comme deſ¬<lb/>fus eſt dit.</orig><reg resp="#relecture-claude">excepté toutefois pour le regard de ceux qui y sont déjà établis et institués, lesquels en demeureront pourvus, à la charge de la suppression desdits offices vacations advenant comme dessus est dit.</reg></seg></p>
-        <p><seg xml:id="mandementdvroy00fran_s36"><orig><lb/>L'edict portant eſtabliſſement des<lb/>Controoleurs de foin &amp; de vins, eſt auſ¬<lb/>ſi reuoqué, pour ce qui reſte à executer,<lb/>&amp; aduenant vacation ſeront ſupprimez<lb/>&amp; toutesfois là où ceux des villes vou¬<lb/>droient des a preſent rembourſer ceux<lb/>qui y ſont eſtablis le pourront faire,</orig><reg resp="#relecture-claude">L'édit portant établissement des Contrôleurs de foin et de vins, est aussi révoqué, pour ce qui reste à exécuter, et advenant vacation seront supprimés et toutefois là où ceux des villes voudraient dès à présent rembourser ceux qui y sont établis le pourront faire,</reg></seg> <seg xml:id="mandementdvroy00fran_s37"><orig>&amp;<lb/>ſeront par ce moyen ſupprimez.</orig><reg cert="high">et seront par ce moyen supprimés.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s34"><orig><lb/>L'edict des offices d'Enqueſteurs, ce¬<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0008.jp2/full/max/0/default.jpg" n="8" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$7/canvas"/><milestone unit="page" n="8"/><lb/>luy des Adioints, &amp; celuy des Conſeil¬<lb/>lers, ioints aux Aduocats des ſieges<lb/>preſidiaulx, ſont auſsi reuoquez,</orig><reg>L'édit des offices d'Enquêteurs, celui des Adjoints, et celui des Conseillers, joints aux Avocats des sièges présidiaux, sont aussi révoqués,</reg></seg> <seg xml:id="mandementdvroy00fran_s35"><orig>ex¬<lb/>cepté toutesfois pour le regard de ceux<lb/>qui y ſont ja eſtablys &amp; inſtituez, leſ¬<lb/>quelz en demeureront pourueuz, à la<lb/>charge de la ſuppreſsion deſdicts offi¬<lb/>ces vacations aduenant comme deſ¬<lb/>fus eſt dit.</orig><reg>excepté toutefois pour le regard de ceux qui y sont déjà établis et institués, lesquels en demeureront pourvus, à la charge de la suppression desdits offices vacations advenant comme dessus est dit.</reg></seg></p>
+        <p><seg xml:id="mandementdvroy00fran_s36"><orig><lb/>L'edict portant eſtabliſſement des<lb/>Controoleurs de foin &amp; de vins, eſt auſ¬<lb/>ſi reuoqué, pour ce qui reſte à executer,<lb/>&amp; aduenant vacation ſeront ſupprimez<lb/>&amp; toutesfois là où ceux des villes vou¬<lb/>droient des a preſent rembourſer ceux<lb/>qui y ſont eſtablis le pourront faire,</orig><reg>L'édit portant établissement des Contrôleurs de foin et de vins, est aussi révoqué, pour ce qui reste à exécuter, et advenant vacation seront supprimés et toutefois là où ceux des villes voudraient dès à présent rembourser ceux qui y sont établis le pourront faire,</reg></seg> <seg xml:id="mandementdvroy00fran_s37"><orig>&amp;<lb/>ſeront par ce moyen ſupprimez.</orig><reg cert="high">et seront par ce moyen supprimés.</reg></seg></p>
         <p>
           <seg xml:id="mandementdvroy00fran_s38">
             <orig><lb/>L'edict de l'augmentation des Cour¬<lb/>tiers de Cheuaux reuoqué au ſembla¬<lb/>ble en ce qui reſte à executer, &amp; n'aura<lb/>lieu que pour le regard de ceux qui y<fw type="quiremarks"><lb/>ſont</fw><pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$8/canvas"/><milestone unit="page" n="9"/><lb/>ſont ja inſtituez qui ſeront neantmoins<lb/>ſupprimez vacation aduenant.</orig>
-            <reg resp="#relecture-claude">L'édit de l'augmentation des Courtiers de Chevaux révoqué au semblable en ce qui reste à exécuter, et n'aura lieu que pour le regard de ceux qui y sont déjà institués qui seront néanmoins supprimés, vacation advenant.</reg>
+            <reg>L'édit de l'augmentation des Courtiers de Chevaux révoqué au semblable en ce qui reste à exécuter, et n'aura lieu que pour le regard de ceux qui y sont déjà institués qui seront néanmoins supprimés, vacation advenant.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s39">
             <orig><lb/>Ledit des Generaux Receueux &amp; Cõ¬<lb/>trerolleurs des deniers communs des<lb/>villes, eſt auſsi reuoqué en ce qui reſte à<lb/>executer, &amp; n'aura lieu que pour le re¬<lb/>gard de ceux qui ſont ja receux &amp; inſti¬<lb/>tuez auſdits offices &amp; neantmoins là où<lb/>ceux des villes voudroient rembourſer<lb/>de la finance qu'ils monſtreront auoir<lb/>payée es parties caſuelles de ſa Majeſté,</orig>
-            <reg resp="#relecture-claude">Ledit des Généraux Receveurs et Contrôleurs des deniers communs des villes, est aussi révoqué en ce qui reste à exécuter, et n'aura lieu que pour le regard de ceux qui sont déjà reçus et institués auxdits offices et néanmoins là où ceux des villes voudraient rembourser de la finance qu'ils montreront avoir payée ès parties casuelles de sa Majesté,</reg>
+            <reg>Ledit des Généraux Receveurs et Contrôleurs des deniers communs des villes, est aussi révoqué en ce qui reste à exécuter, et n'aura lieu que pour le regard de ceux qui sont déjà reçus et institués auxdits offices et néanmoins là où ceux des villes voudraient rembourser de la finance qu'ils montreront avoir payée ès parties casuelles de sa Majesté,</reg>
           </seg>
           <seg xml:id="mandementdvroy00fran_s40">
             <orig><lb/>ſans fraude ny deſguiſement, demeure¬<lb/>ront ſupprimez, comme en tout cas ſa¬<lb/>dite Majeſté entend qu'ils le ſoyent, ad¬<lb/>uenant vacation d'iceux.</orig>
@@ -322,31 +314,31 @@
         <p>
           <seg xml:id="mandementdvroy00fran_s41">
             <orig><lb/>L'edict des maiſtres des eaues &amp; fo¬<lb/>reſts alternatifs, eſt auſsi reuoqué en ce<lb/>qui reſte à executer, &amp; n'aura lieu que<lb/>pour le regard de ceux qui y ſont ja in¬<lb/>ſtituez, leſquelz neantmoins ſeront ſup¬<fw type="quiremarks"><lb/>B</fw><pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$9/canvas"/><milestone unit="page" n="10"/><lb/>primez adueant vacation d'iceux.</orig>
-            <reg resp="#relecture-norm">L'édit des maîtres des eaux et forêts alternatifs, est aussi révoqué en ce qui reste à exécuter, et n'aura lieu que pour le regard de ceux qui y sont jà institués, lesquels néanmoins seront supprimés advenant vacation d'iceux.</reg>
+            <reg>L'édit des maîtres des eaux et forêts alternatifs, est aussi révoqué en ce qui reste à exécuter, et n'aura lieu que pour le regard de ceux qui y sont jà institués, lesquels néanmoins seront supprimés advenant vacation d'iceux.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s42">
             <orig><lb/>L'edict des Regratiers, reuoqué en ce<lb/>qui reſte executer, auec ſuppreſsion de<lb/>ceux qui ſont ja pourueuz &amp; receuz eſ¬<lb/>dites offices, aduenant vacation comme<lb/>deſſus eſt dict.</orig>
-            <reg resp="#relecture-claude">L'édit des Regratiers, révoqué en ce qui reste exécuter, avec suppression de ceux qui sont déjà pourvus et reçus esdits offices, advenant vacation comme dessus est dit.</reg>
+            <reg>L'édit des Regratiers, révoqué en ce qui reste exécuter, avec suppression de ceux qui sont déjà pourvus et reçus esdits offices, advenant vacation comme dessus est dit.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s43">
             <orig><lb/>L'edict des Contrerolleurs eſleuz re¬<lb/>uoqué, excepté pour le regard de ceux<lb/>qui ſe trouueront auoir ja financé és par<lb break="no"/>ties caſuelles du Roy, la qualité deſquels<lb/>ſera ſupprimé aduenant vacation comme<lb/>deſſus.</orig>
-            <reg resp="#relecture-claude">L'édit des Contrôleurs élus révoqué, excepté pour le regard de ceux qui se trouveront avoir déjà financé ès parties casuelles du Roi, la qualité desquels sera supprimée advenant vacation comme dessus.</reg>
+            <reg>L'édit des Contrôleurs élus révoqué, excepté pour le regard de ceux qui se trouveront avoir déjà financé ès parties casuelles du Roi, la qualité desquels sera supprimée advenant vacation comme dessus.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s44">
             <orig><lb/>Ledict de l'attribution pour roolle aux<lb/>eſleuz reuoqué ſemblablement.</orig>
-            <reg resp="#relecture-claude">Ledit de l'attribution pour rôle aux élus révoqué semblablement.</reg>
+            <reg>Ledit de l'attribution pour rôle aux élus révoqué semblablement.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s45">
             <orig><lb/>L'edict des offices de Lieutenant des<lb/>Eſleuz aux eſlections particulieres &amp; eſ¬<lb/>leuz particuliers reuoqué en ce qui reſte<lb/>à executer, &amp; neantmois venant à vac¬<lb/>quer par mort, ou autre vacation de<lb/>ceux qui en ſont maintenant pourueuz<lb/>&amp; receuz auſdits offices demeureront<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0011.jp2/full/max/0/default.jpg" n="11" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$10/canvas"/><milestone unit="page" n="11"/><lb/>ſupprimez.</orig>
-            <reg resp="#relecture-claude">L'édit des offices de Lieutenant des Élus aux élections particulières et élus particuliers révoqué en ce qui reste à exécuter, et néanmoins venant à vaquer par mort, ou autre vacation de ceux qui en sont maintenant pourvus et reçus auxdits offices demeureront supprimés.</reg>
+            <reg>L'édit des offices de Lieutenant des Élus aux élections particulières et élus particuliers révoqué en ce qui reste à exécuter, et néanmoins venant à vaquer par mort, ou autre vacation de ceux qui en sont maintenant pourvus et reçus auxdits offices demeureront supprimés.</reg>
           </seg>
         </p>
         <p>
@@ -358,25 +350,25 @@
         <p>
           <seg xml:id="mandementdvroy00fran_s47">
             <orig><lb/>Comme celuy des ſeconds Aduo¬<lb/>cats auy ſieges, excepté pour ceux qui ſe<lb/>trouueront ja receux &amp; inſtituez.</orig>
-            <reg resp="#relecture-claude">Comme celui des seconds Avocats aux sièges, excepté pour ceux qui se trouveront déjà reçus et institués.</reg>
+            <reg>Comme celui des seconds Avocats aux sièges, excepté pour ceux qui se trouveront déjà reçus et institués.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s48">
             <orig><lb/>L'edict de Controlleur de la drappe¬<lb/>rie, &amp; celuy des Notaires aux villages<lb/>royaulx.</orig>
-            <reg resp="#relecture-claude">L'édit de Contrôleur de la draperie, et celui des Notaires aux villages royaux.</reg>
+            <reg>L'édit de Contrôleur de la draperie, et celui des Notaires aux villages royaux.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s49">
             <orig><lb/>Plus ſadite Majeſté a reuoqué &amp; reuo¬<lb/>uoque les Comiſsiõs pour les confirma¬<lb/>tions des vſages.</orig>
-            <reg resp="#relecture-claude">Plus sadite Majesté a révoqué et révoque les Commissions pour les confirmations des usages.</reg>
+            <reg>Plus sadite Majesté a révoqué et révoque les Commissions pour les confirmations des usages.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s50">
             <orig><lb/>Les commiſsions pour le reglement<lb/>des tailles reuoquees.</orig>
-            <reg resp="#relecture-claude">Les commissions pour le règlement des tailles révoquées.</reg>
+            <reg>Les commissions pour le règlement des tailles révoquées.</reg>
           </seg>
         </p>
         <p>
@@ -388,13 +380,13 @@
         <p>
           <seg xml:id="mandementdvroy00fran_s52">
             <orig><lb/>Le reglement des Marchans forains.</orig>
-            <reg resp="#relecture-claude">Le règlement des Marchands forains.</reg>
+            <reg>Le règlement des Marchands forains.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s53">
             <orig><lb/>Les Commiſsions de contrainctes.<lb/>pour le tiercement des Greffiers des par<lb break="no"/>roiſſes.</orig>
-            <reg resp="#relecture-claude">Les Commissions de contraintes pour le tiercement des Greffiers des paroisses.</reg>
+            <reg>Les Commissions de contraintes pour le tiercement des Greffiers des paroisses.</reg>
           </seg>
         </p>
         <p>
@@ -412,13 +404,13 @@
         <p>
           <seg xml:id="mandementdvroy00fran_s56">
             <orig><lb/>Les Commiſsions contre les mar¬<lb/>chans vendeurs de poiſſon, en ſembla¬<lb/>ble.</orig>
-            <reg resp="#relecture-claude">Les Commissions contre les marchands vendeurs de poisson, en semblable.</reg>
+            <reg>Les Commissions contre les marchands vendeurs de poisson, en semblable.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s57">
             <orig><lb/>Les commiſsions pour l'edict des<lb/>meſtiers reuoquees.</orig>
-            <reg resp="#relecture-claude">Les commissions pour l'édit des métiers révoquées.</reg>
+            <reg>Les commissions pour l'édit des métiers révoquées.</reg>
           </seg>
         </p>
         <p>
@@ -430,31 +422,31 @@
         <p>
           <seg xml:id="mandementdvroy00fran_s59">
             <orig><lb/>Les Commiſsions expediees pour le<lb/>fait des affanchiſſemens des mains mor<lb/>tes francs-fiefs &amp; nouueux acqueſts.</orig>
-            <reg resp="#relecture-claude">Les Commissions expédiées pour le fait des affranchissements des mainmortes, francs-fiefs et nouveaux acquêts.</reg>
+            <reg>Les Commissions expédiées pour le fait des affranchissements des mainmortes, francs-fiefs et nouveaux acquêts.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s60">
             <orig><lb/>L'augmẽtation du ſubſide des fermes<lb/>en la ville de Paris, deſtiné pour le paye¬<lb/>ment &amp; rachapt des rentes.</orig>
-            <reg resp="#relecture-claude">L'augmentation du subside des fermes en la ville de Paris, destiné pour le paiement et rachat des rentes.</reg>
+            <reg>L'augmentation du subside des fermes en la ville de Paris, destiné pour le paiement et rachat des rentes.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s61">
             <orig><lb/>Les commiſsions de contraintes,<lb/>pour les confirmation des priuileges.</orig>
-            <reg resp="#relecture-claude">Les commissions de contraintes, pour les confirmations des privilèges.</reg>
+            <reg>Les commissions de contraintes, pour les confirmations des privilèges.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s62">
             <orig><lb/>La commiſsion contre les marchans<lb/>de vin &amp; tauerniers pour le fait des<lb/>vinaigres.</orig>
-            <reg resp="#relecture-claude">La commission contre les marchands de vin et taverniers pour le fait des vinaigres.</reg>
+            <reg>La commission contre les marchands de vin et taverniers pour le fait des vinaigres.</reg>
           </seg>
         </p>
         <p>
           <seg xml:id="mandementdvroy00fran_s63">
             <orig><lb/>La contraincte contre les eſleuz des<pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0013.jp2/full/max/0/default.jpg" n="13" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$12/canvas"/><milestone unit="page" n="13"/><lb/>eſlections, &amp; les grenetiers &amp; con¬<lb/>trooleurs des magazins à ſel, pour<lb/>auoir augmentation des gaiges.</orig>
-            <reg resp="#relecture-claude">La contrainte contre les élus des élections, et les grenetiers et contrôleurs des magasins à sel, pour avoir augmentation des gaiges.</reg>
+            <reg>La contrainte contre les élus des élections, et les grenetiers et contrôleurs des magasins à sel, pour avoir augmentation des gages.</reg>
           </seg>
         </p>
         <dateline>
@@ -472,7 +464,7 @@
         <signed>
           <seg xml:id="mandementdvroy00fran_s66">
             <orig><lb/>Et plus bas<lb/>BRVLART.</orig>
-            <reg resp="#relecture-claude">Et plus bas BRULART.</reg>
+            <reg>Et plus bas BRULART.</reg>
           </seg>
         </signed>
         <pb facs="https://iiif.archive.org/image/iiif/3/mandementdvroy00fran%2Fmandementdvroy00fran_jp2.zip%2Fmandementdvroy00fran_jp2%2Fmandementdvroy00fran_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/mandementdvroy00fran$13/canvas"/>
