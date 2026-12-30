@@ -134,6 +134,9 @@
           </category>
         </taxonomy>
       </classDecl>
+      <refsDecl>
+        <p>Les références à la Bible imprimées dans le texte ou dans une note sont dans <gi>ref</gi>, type bible. <att>cRef</att> en donne la forme commune : sigle du livre, chapitre et, si l'imprimé le dit, verset (Is 42 ; 1Co 6,15). Le numéro des livres et celui des psaumes sont ceux de l'imprimé : 3R est le troisième livre des Rois de la Vulgate, le premier des Rois dans d'autres bibles. Un renvoi à un commentaire (Origène, sur l'Exode, chap. 20) compte comme une référence au passage commenté. Une référence partagée entre deux segments est en deux balises reliées par <att>next</att> et <att>prev</att> ; la première seule porte cRef.</p>
+      </refsDecl>
       <appInfo>
         <application ident="dfine-kraken" version="0.4.4" when="2026-12-07">
           <label>D-FINE, modèle LADaS</label>
@@ -167,6 +170,10 @@
           <label>Qwen3.5-9B</label>
           <desc>Propositions de correction de la normalisation.</desc>
           <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="references-bibliques" version="1.0">
+          <label>Repérage des références bibliques</label>
+          <desc>Balisage automatique, sans contrôle par une personne ; une référence dont le livre reste incertain n'est pas balisée.</desc>
         </application>
       </appInfo>
     </encodingDesc>
@@ -711,7 +718,7 @@
           </l>
         </lg>
         <note>
-          <p><seg xml:id="bsb10482431_p1-16_s85"><orig><lb/>Matt.</orig><reg cert="high">Matt.</reg></seg> <seg xml:id="bsb10482431_p1-16_s86"><orig>5.</orig><reg cert="high">5.</reg></seg></p>
+          <p><seg xml:id="bsb10482431_p1-16_s85"><orig><lb/><ref type="bible" cRef="Mt 5" xml:id="bsb10482431_p1-16_s85_ref1" next="#bsb10482431_p1-16_s86_ref1">Matt.</ref></orig><reg cert="high">Matt.</reg></seg> <seg xml:id="bsb10482431_p1-16_s86"><orig><ref type="bible" xml:id="bsb10482431_p1-16_s86_ref1" prev="#bsb10482431_p1-16_s85_ref1">5.</ref></orig><reg cert="high">5.</reg></seg></p>
         </note>
         <fw type="quiremarks"><lb/>A iij</fw>
         <fw type="quiremarks"><lb/>Par</fw>
@@ -1736,7 +1743,7 @@
           </l>
         </lg>
         <note>
-          <p><seg xml:id="bsb10482431_p1-16_s252"><orig><lb/>Matt.</orig><reg cert="high">Matt.</reg></seg> <seg xml:id="bsb10482431_p1-16_s253"><orig>16.</orig><reg cert="high">16.</reg></seg></p>
+          <p><seg xml:id="bsb10482431_p1-16_s252"><orig><lb/><ref type="bible" cRef="Mt 16" xml:id="bsb10482431_p1-16_s252_ref1" next="#bsb10482431_p1-16_s253_ref1">Matt.</ref></orig><reg cert="high">Matt.</reg></seg> <seg xml:id="bsb10482431_p1-16_s253"><orig><ref type="bible" xml:id="bsb10482431_p1-16_s253_ref1" prev="#bsb10482431_p1-16_s252_ref1">16.</ref></orig><reg cert="high">16.</reg></seg></p>
         </note>
         <fw type="quiremarks"><lb/>Et</fw>
         <fw type="quiremarks"><lb/>B ij</fw>

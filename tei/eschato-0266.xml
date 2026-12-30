@@ -164,6 +164,9 @@
           </category>
         </taxonomy>
       </classDecl>
+      <refsDecl>
+        <p>Les références à la Bible imprimées dans le texte ou dans une note sont dans <gi>ref</gi>, type bible. <att>cRef</att> en donne la forme commune : sigle du livre, chapitre et, si l'imprimé le dit, verset (Is 42 ; 1Co 6,15). Le numéro des livres et celui des psaumes sont ceux de l'imprimé : 3R est le troisième livre des Rois de la Vulgate, le premier des Rois dans d'autres bibles. Un renvoi à un commentaire (Origène, sur l'Exode, chap. 20) compte comme une référence au passage commenté. Une référence partagée entre deux segments est en deux balises reliées par <att>next</att> et <att>prev</att> ; la première seule porte cRef.</p>
+      </refsDecl>
       <appInfo>
         <application ident="dfine-kraken" version="0.4.4" when="2026-12-09">
           <label>D-FINE, modèle LADaS</label>
@@ -192,6 +195,10 @@
         <application ident="FreEMnorm" version="202503" when="2026-12-30">
           <label>Modèles FreEMnorm (M2M100 et Marian)</label>
           <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="references-bibliques" version="1.0">
+          <label>Repérage des références bibliques</label>
+          <desc>Balisage automatique, sans contrôle par une personne ; une référence dont le livre reste incertain n'est pas balisée.</desc>
         </application>
       </appInfo>
     </encodingDesc>
@@ -320,33 +327,33 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s33">
-              <orig><lb/>a j. Corin.xj.</orig>
+              <orig><lb/>a <ref type="bible" cRef="1Co 11">j. Corin.xj.</ref></orig>
               <reg>a i. Corin.xi.</reg>
             </seg>
             <seg xml:id="lesdovzereiglesd00pico_s34">
-              <orig><lb/>Epheſiens v.<lb/>Coloſsiens j.</orig>
+              <orig><lb/><ref type="bible" cRef="Ep 5">Epheſiens v.</ref><lb/><ref type="bible" cRef="Col 1">Coloſsiens j.</ref></orig>
               <reg>Éphésiens v. Colossiens i.</reg>
             </seg>
           </p>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s35">
-              <orig><lb/>b Luc xxiiij.</orig>
+              <orig><lb/>b <ref type="bible" cRef="Lc 24">Luc xxiiij.</ref></orig>
               <reg>b Luc xxiiii.</reg>
             </seg>
           </p>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s36">
-              <orig><lb/>c Marc viij.</orig>
+              <orig><lb/>c <ref type="bible" cRef="Mc 8">Marc viij.</ref></orig>
               <reg>c Marc viii.</reg>
             </seg>
             <seg xml:id="lesdovzereiglesd00pico_s37">
-              <orig><lb/>Luc xxiiij.</orig>
+              <orig><lb/><ref type="bible" cRef="Lc 24">Luc xxiiij.</ref></orig>
               <reg>Luc xxiiii.</reg>
             </seg>
           </p>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s38">
-              <orig><lb/>d Iean xiij.<lb/>&amp;.xv.</orig>
+              <orig><lb/>d <ref type="bible" cRef="Jn 13">Iean xiij.</ref><lb/>&amp;.xv.</orig>
               <reg>d Jean xiii. et .xv.</reg>
             </seg>
           </p>
@@ -359,7 +366,7 @@
             <reg>IIII.</reg>
           </seg>
         </head>
-        <p><seg xml:id="lesdovzereiglesd00pico_s40"><orig><lb/>En outre ne faut prendre à regret ce com¬<lb/>bat. ains pluſtoſt le deſirer, quand bien nous<lb/>n'en deurions rapporter autre loyer, ou guer¬<lb/>don, que d'obeir au cõmandemẽt du ſeigneur<lb/>Dieu, &amp; nous cõformer à la volonté de Ieſus<lb/>Chriſt ſon fils.</orig><reg>En outre ne faut prendre à regret ce combat. ains plutôt le désirer, quand bien nous n'en devrions rapporter autre loyer, ou guerdon, que d'obéir au commandement du seigneur Dieu, et nous conformer à la volonté de Jésus Christ son fils.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s41"><orig>Et toutes fois &amp; quantes, reſi¬<lb/>ſtant à quelque tentation, tu fais violence à<lb/>l'vn de tes ſens, il te conuient penſer, à quelle<lb/>partie de la croix tu te cõformes. comme par<lb/>exemple: lors que reſiſtant à la gourmandiſe,</orig><reg>Et toutes fois et quantes, résistant à quelque tentation, tu fais violence à l'un de tes sens, il te convient penser, à quelle partie de la croix tu te conformes. comme par exemple: lorsque résistant à la gourmandise,</reg></seg><seg xml:id="lesdovzereiglesd00pico_s42"><orig><lb/>tu affliges ton gouſt, ſouuiẽne-toy que Ieſus<lb/>Chriſt tõ ſauueur fut abreuué ſur la croix, de<lb/>fiel &amp; de vinaigre^e.</orig><reg>tu affliges ton goût, souvienne-toi que Jésus Christ ton sauveur fut abreuvé sur la croix, de fiel et de vinaigre^e.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s43"><orig>Et quand tu retireras ta<lb/>main de prendre quelque choſe d'autruy, qui<lb/>toutesfois te plaiſt, &amp; t'agree: conſidere auſsi,<lb/>les mains de Ieſus Chriſt auoir eſté fichees,</orig><reg>Et quand tu retireras ta main de prendre quelque chose d'autrui, qui toutefois te plaît, et t'agrée: considère aussi, les mains de Jésus Christ avoir été fichées,</reg></seg><note><p><seg xml:id="lesdovzereiglesd00pico_s50"><orig><lb/>e Mat.xxvij.</orig><reg>e Mat.xxvii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s51"><orig><lb/>Marc xv.</orig><reg>Marc xv.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s52"><orig><lb/>Luc xxiij.</orig><reg>Luc xxiii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s53"><orig><lb/>Iean xix.</orig><reg>Jean xix.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s44"><orig><fw type="quiremarks"><lb/>&amp; eſtendues</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$8/canvas"/><fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw><milestone unit="column" n="1"/><lb/>&amp; eſtendues pour toy ſur l'arbre de la croix.<lb/>&amp; ſi tu reſiſtes à orgueil, ſouuienne-toy, que<lb/>Ieſus Chriſt ton redempteur eſtant en forme<lb/>de Dieu,</orig><reg>et étendues pour toi sur l'arbre de la croix. et si tu résistes à orgueil, souvienne-toi, que Jésus Christ ton rédempteur étant en forme de Dieu,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s45"><orig>s'eſt humilié ſoy-meſmes, &amp; aneanti<lb/>pour toy, prenant forme d'vn ſeruiteur, &amp; a<lb/>eſté obeiſſãt, iuſques à la mort, voire à la mort<lb/>de la croix^a.</orig><reg>s'est humilié soi-même, et anéanti pour toi, prenant forme d'un serviteur, et a été obéissant, jusques à la mort, voire à la mort de la croix^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s46"><orig>Et quãd par quelque tẽtatiõ tu es<lb/>eſmeu à ire &amp; courroux, tu dois rememorer,<lb/>que Ieſus Chriſt eſtant Dieu, &amp; de tous les<lb/>hommes le plus iuſte, s'eſt veu prins,</orig><reg>Et quand par quelque tentation tu es ému à ire et courroux, tu dois remémorer, que Jésus Christ étant Dieu, et de tous les hommes le plus juste, s'est vu pris,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s47"><orig>&amp; mené<lb/>comme vn larron, outragé de toutes eſpeces<lb/>d'opprobres: iuſques à luy cracher au viſage,<lb/>flagellé, coronné d'eſpines poignantes, nauré<lb/>en toutes les parties de ſon precieux corps: &amp;<lb/>en fin crucifié au milieu de deux brigans,</orig><reg>et mené comme un larron, outragé de toutes espèces d'opprobres: jusques à lui cracher au visage, flagellé, couronné d'épines poignantes, navré en toutes les parties de son précieux corps: et enfin crucifié au milieu de deux brigands,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s48"><orig>re¬<lb/>puté auec les iniques^b.</orig><reg>réputé avec les iniques^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s49"><orig>Toutesfois ne monſtra<lb/>il oncques le moindre ſigne de courroux, ou<lb/>d'indignation. ains au contraire ſouffroit tou¬<lb/>tes choſes patiemment, &amp; reſpondoit à tous,<lb/>auec grande douleur, &amp; manſuetude^c.</orig><reg>Toutefois ne montra il oncques le moindre signe de courroux, ou d'indignation. ains au contraire souffrait toutes choses patiemment, et répondait à tous, avec grande douleur, et mansuétude^c.</reg></seg></p>
+        <p><seg xml:id="lesdovzereiglesd00pico_s40"><orig><lb/>En outre ne faut prendre à regret ce com¬<lb/>bat. ains pluſtoſt le deſirer, quand bien nous<lb/>n'en deurions rapporter autre loyer, ou guer¬<lb/>don, que d'obeir au cõmandemẽt du ſeigneur<lb/>Dieu, &amp; nous cõformer à la volonté de Ieſus<lb/>Chriſt ſon fils.</orig><reg>En outre ne faut prendre à regret ce combat. ains plutôt le désirer, quand bien nous n'en devrions rapporter autre loyer, ou guerdon, que d'obéir au commandement du seigneur Dieu, et nous conformer à la volonté de Jésus Christ son fils.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s41"><orig>Et toutes fois &amp; quantes, reſi¬<lb/>ſtant à quelque tentation, tu fais violence à<lb/>l'vn de tes ſens, il te conuient penſer, à quelle<lb/>partie de la croix tu te cõformes. comme par<lb/>exemple: lors que reſiſtant à la gourmandiſe,</orig><reg>Et toutes fois et quantes, résistant à quelque tentation, tu fais violence à l'un de tes sens, il te convient penser, à quelle partie de la croix tu te conformes. comme par exemple: lorsque résistant à la gourmandise,</reg></seg><seg xml:id="lesdovzereiglesd00pico_s42"><orig><lb/>tu affliges ton gouſt, ſouuiẽne-toy que Ieſus<lb/>Chriſt tõ ſauueur fut abreuué ſur la croix, de<lb/>fiel &amp; de vinaigre^e.</orig><reg>tu affliges ton goût, souvienne-toi que Jésus Christ ton sauveur fut abreuvé sur la croix, de fiel et de vinaigre^e.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s43"><orig>Et quand tu retireras ta<lb/>main de prendre quelque choſe d'autruy, qui<lb/>toutesfois te plaiſt, &amp; t'agree: conſidere auſsi,<lb/>les mains de Ieſus Chriſt auoir eſté fichees,</orig><reg>Et quand tu retireras ta main de prendre quelque chose d'autrui, qui toutefois te plaît, et t'agrée: considère aussi, les mains de Jésus Christ avoir été fichées,</reg></seg><note><p><seg xml:id="lesdovzereiglesd00pico_s50"><orig><lb/>e <ref type="bible" cRef="Mt 27">Mat.xxvij.</ref></orig><reg>e Mat.xxvii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s51"><orig><lb/><ref type="bible" cRef="Mc 15">Marc xv.</ref></orig><reg>Marc xv.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s52"><orig><lb/><ref type="bible" cRef="Lc 23">Luc xxiij.</ref></orig><reg>Luc xxiii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s53"><orig><lb/><ref type="bible" cRef="Jn 19">Iean xix.</ref></orig><reg>Jean xix.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s44"><orig><fw type="quiremarks"><lb/>&amp; eſtendues</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0009.jp2/full/max/0/default.jpg" n="9" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$8/canvas"/><fw type="runningTitle"><lb/>DV S. IEAN PIC.</fw><milestone unit="column" n="1"/><lb/>&amp; eſtendues pour toy ſur l'arbre de la croix.<lb/>&amp; ſi tu reſiſtes à orgueil, ſouuienne-toy, que<lb/>Ieſus Chriſt ton redempteur eſtant en forme<lb/>de Dieu,</orig><reg>et étendues pour toi sur l'arbre de la croix. et si tu résistes à orgueil, souvienne-toi, que Jésus Christ ton rédempteur étant en forme de Dieu,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s45"><orig>s'eſt humilié ſoy-meſmes, &amp; aneanti<lb/>pour toy, prenant forme d'vn ſeruiteur, &amp; a<lb/>eſté obeiſſãt, iuſques à la mort, voire à la mort<lb/>de la croix^a.</orig><reg>s'est humilié soi-même, et anéanti pour toi, prenant forme d'un serviteur, et a été obéissant, jusques à la mort, voire à la mort de la croix^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s46"><orig>Et quãd par quelque tẽtatiõ tu es<lb/>eſmeu à ire &amp; courroux, tu dois rememorer,<lb/>que Ieſus Chriſt eſtant Dieu, &amp; de tous les<lb/>hommes le plus iuſte, s'eſt veu prins,</orig><reg>Et quand par quelque tentation tu es ému à ire et courroux, tu dois remémorer, que Jésus Christ étant Dieu, et de tous les hommes le plus juste, s'est vu pris,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s47"><orig>&amp; mené<lb/>comme vn larron, outragé de toutes eſpeces<lb/>d'opprobres: iuſques à luy cracher au viſage,<lb/>flagellé, coronné d'eſpines poignantes, nauré<lb/>en toutes les parties de ſon precieux corps: &amp;<lb/>en fin crucifié au milieu de deux brigans,</orig><reg>et mené comme un larron, outragé de toutes espèces d'opprobres: jusques à lui cracher au visage, flagellé, couronné d'épines poignantes, navré en toutes les parties de son précieux corps: et enfin crucifié au milieu de deux brigands,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s48"><orig>re¬<lb/>puté auec les iniques^b.</orig><reg>réputé avec les iniques^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s49"><orig>Toutesfois ne monſtra<lb/>il oncques le moindre ſigne de courroux, ou<lb/>d'indignation. ains au contraire ſouffroit tou¬<lb/>tes choſes patiemment, &amp; reſpondoit à tous,<lb/>auec grande douleur, &amp; manſuetude^c.</orig><reg>Toutefois ne montra il oncques le moindre signe de courroux, ou d'indignation. ains au contraire souffrait toutes choses patiemment, et répondait à tous, avec grande douleur, et mansuétude^c.</reg></seg></p>
         <p>
           <seg xml:id="lesdovzereiglesd00pico_s54">
             <orig><lb/>Ainſi diſcourant par le menu ces choſes, tu<lb/>trouueras, qu'il n'y a paſsiõ, ni tormẽt, lequel<lb/>patiemment ſouffert, &amp; enduré, ne te donne<lb/>conſolatiõ, te rendãt en quelque partie ſem¬<lb/>blable &amp; conforme à Ieſus Chriſt, Sauueur de<lb/>tout le monde.</orig>
@@ -374,17 +381,17 @@
             <reg>V.</reg>
           </seg>
         </head>
-        <p><seg xml:id="lesdovzereiglesd00pico_s56"><orig><lb/>Il eſt treſ-neceſſaire rememorer auſsi, qu'il<lb/>ne conuient pas s'endormir, ne fier en ceſte<lb/>patience, ou en autre quelconques humain re<lb break="no"/>mede:</orig><reg>Il est très nécessaire remémorer aussi, qu'il ne convient pas s'endormir, ne fier en cette patience, ou en autre quelconques humain remède:</reg></seg> <note><p><seg xml:id="lesdovzereiglesd00pico_s61"><orig><lb/>a Philip.ij.</orig><reg>a Philip.ii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s62"><orig><lb/>b Marc xv.</orig><reg>b Marc xv.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s63"><orig><lb/>c Luc xxij.</orig><reg>c Luc xxii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s64"><orig><lb/>Marc xv.</orig><reg>Marc xv.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s57"><orig>Mais ſ'appuyer ſeulement aux merites<milestone unit="page" n="183"/><fw type="quiremarks"><lb/>M.iiii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$9/canvas"/><milestone unit="page" n="184"/><fw type="runningTitle"><lb/>LES DOVZE REIGLES</fw><lb/>de la paſsion &amp; incomprehenſible vertu de<lb/>Ieſus Chriſt, qui dit à ſes diſciples, Vous endu¬<lb/>rez des afflictions au mõde: mais fiez-vous en<lb/>moy,</orig><reg>Mais s'appuyer seulement aux mérites de la passion et incompréhensible vertu de Jésus Christ, qui dit à ses disciples, Vous endurez des afflictions au monde: mais fiez-vous en moi,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s58"><orig>&amp; ayez bon courage. car i'ay vaincu le<lb/>monde^a. &amp; ailleurs, Maintenãt le prince de ce<lb/>mõde ſera ietté dehors. &amp; moy, ſi ie ſuis eſle¬<lb/>ué de la terre,</orig><reg>et ayez bon courage. car j'ai vaincu le monde^a. et ailleurs, Maintenant le prince de ce monde sera jeté dehors. et moi, si je suis élevé de la terre,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s59"><orig>(c'eſt à dire pendu pour mourir<lb/>en croix) ie tireray tout à moy-meſme^b.</orig><reg>(c'est à dire pendu pour mourir en croix) je tirerai tout à moi-même^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s60"><orig>De¬<lb/>mãdons dõcques ſon aide, par cõtinuelle orai<lb break="no"/>ſon: &amp; ayons fiãce, &amp; colloquõs toute noſtre<lb/>eſperãce en la ſeule vertu de Ieſus Chriſt. par<lb/>laquelle nous-nous pouuõs aſſeurer de vain¬<lb/>cre le monde, &amp; ſurmonter noſtre aduerſaire<lb/>le diable.</orig><reg>Demandons donc son aide, par continuelle oraison: et ayons fiance, et colloquons toute notre espérance en la seule vertu de Jésus Christ. par laquelle nous nous pouvons assurer de vaincre le monde, et surmonter notre adversaire le diable.</reg></seg></p>
+        <p><seg xml:id="lesdovzereiglesd00pico_s56"><orig><lb/>Il eſt treſ-neceſſaire rememorer auſsi, qu'il<lb/>ne conuient pas s'endormir, ne fier en ceſte<lb/>patience, ou en autre quelconques humain re<lb break="no"/>mede:</orig><reg>Il est très nécessaire remémorer aussi, qu'il ne convient pas s'endormir, ne fier en cette patience, ou en autre quelconques humain remède:</reg></seg> <note><p><seg xml:id="lesdovzereiglesd00pico_s61"><orig><lb/>a <ref type="bible" cRef="Ph 2">Philip.ij.</ref></orig><reg>a Philip.ii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s62"><orig><lb/>b <ref type="bible" cRef="Mc 15">Marc xv.</ref></orig><reg>b Marc xv.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s63"><orig><lb/>c <ref type="bible" cRef="Lc 22">Luc xxij.</ref></orig><reg>c Luc xxii.</reg></seg><seg xml:id="lesdovzereiglesd00pico_s64"><orig><lb/><ref type="bible" cRef="Mc 15">Marc xv.</ref></orig><reg>Marc xv.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s57"><orig>Mais ſ'appuyer ſeulement aux merites<milestone unit="page" n="183"/><fw type="quiremarks"><lb/>M.iiii.</fw><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0010.jp2/full/max/0/default.jpg" n="10" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$9/canvas"/><milestone unit="page" n="184"/><fw type="runningTitle"><lb/>LES DOVZE REIGLES</fw><lb/>de la paſsion &amp; incomprehenſible vertu de<lb/>Ieſus Chriſt, qui dit à ſes diſciples, Vous endu¬<lb/>rez des afflictions au mõde: mais fiez-vous en<lb/>moy,</orig><reg>Mais s'appuyer seulement aux mérites de la passion et incompréhensible vertu de Jésus Christ, qui dit à ses disciples, Vous endurez des afflictions au monde: mais fiez-vous en moi,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s58"><orig>&amp; ayez bon courage. car i'ay vaincu le<lb/>monde^a. &amp; ailleurs, Maintenãt le prince de ce<lb/>mõde ſera ietté dehors. &amp; moy, ſi ie ſuis eſle¬<lb/>ué de la terre,</orig><reg>et ayez bon courage. car j'ai vaincu le monde^a. et ailleurs, Maintenant le prince de ce monde sera jeté dehors. et moi, si je suis élevé de la terre,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s59"><orig>(c'eſt à dire pendu pour mourir<lb/>en croix) ie tireray tout à moy-meſme^b.</orig><reg>(c'est à dire pendu pour mourir en croix) je tirerai tout à moi-même^b.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s60"><orig>De¬<lb/>mãdons dõcques ſon aide, par cõtinuelle orai<lb break="no"/>ſon: &amp; ayons fiãce, &amp; colloquõs toute noſtre<lb/>eſperãce en la ſeule vertu de Ieſus Chriſt. par<lb/>laquelle nous-nous pouuõs aſſeurer de vain¬<lb/>cre le monde, &amp; ſurmonter noſtre aduerſaire<lb/>le diable.</orig><reg>Demandons donc son aide, par continuelle oraison: et ayons fiance, et colloquons toute notre espérance en la seule vertu de Jésus Christ. par laquelle nous nous pouvons assurer de vaincre le monde, et surmonter notre adversaire le diable.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s65">
-              <orig><lb/>a Iean xvij.</orig>
+              <orig><lb/>a <ref type="bible" cRef="Jn 17">Iean xvij.</ref></orig>
               <reg>a Jean xvii.</reg>
             </seg>
           </p>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s66">
-              <orig><lb/>b Iean xiij.</orig>
+              <orig><lb/>b <ref type="bible" cRef="Jn 13">Iean xiij.</ref></orig>
               <reg>b Jean xiii.</reg>
             </seg>
           </p>
@@ -410,13 +417,13 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s70">
-              <orig><lb/>c j. de S. Pier¬<lb/>re v.</orig>
+              <orig><lb/>c <ref type="bible" cRef="1P 5">j. de S. Pier¬<lb/>re v.</ref></orig>
               <reg>c i. de S. Pierre v.</reg>
             </seg>
           </p>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s71">
-              <orig><lb/>d Abacuc.ij.</orig>
+              <orig><lb/>d <ref type="bible" cRef="Ha 2">Abacuc.ij.</ref></orig>
               <reg>d Habacuc.ii.</reg>
             </seg>
           </p>
@@ -433,7 +440,7 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s79">
-              <orig><lb/>a Iaques j.</orig>
+              <orig><lb/>a <ref type="bible" cRef="Jc 1">Iaques j.</ref></orig>
               <reg>a Jacques i.</reg>
             </seg>
           </p>
@@ -467,7 +474,7 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s88">
-              <orig><lb/>a Eccleſiaſti¬<lb/>que iij.</orig>
+              <orig><lb/>a <ref type="bible" cRef="Si 3">Eccleſiaſti¬<lb/>que iij.</ref></orig>
               <reg>a Ecclésiastique iii.</reg>
             </seg>
           </p>
@@ -484,7 +491,7 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s92">
-              <orig><lb/>b Pſeaume.<lb/>cxxxvij.<lb/>c j.Corin. x.<lb/>d Matth.xvj.</orig>
+              <orig><lb/>b <ref type="bible" cRef="Ps 137">Pſeaume.<lb/>cxxxvij.</ref><lb/>c <ref type="bible" cRef="1Co 10">j.Corin. x.</ref><lb/>d <ref type="bible" cRef="Mt 16">Matth.xvj.</ref></orig>
               <reg>b Psaume. cxxxvii. c i.Corin. x. d Matth.xvi.</reg>
             </seg>
           </p>
@@ -507,21 +514,21 @@
           </seg>
         </head>
         <p><seg xml:id="lesdovzereiglesd00pico_s99"><orig><lb/>Par ce que tu es ſouuẽtesfois tẽté, ne penſe<lb/>point eſtre quitte, ni delaiſſé de Dieu, ou bien<lb/>luy eſtre peu agreable.</orig><reg>Parce que tu es souventefois tenté, ne pense point être quitte, ni délaissé de Dieu, ou bien lui être peu agréable.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s100"><orig>Mais ſois records que<lb/>ſainct Paul, apres auoir veu l'eſſence diuine,<lb/>ſouffroit la tentation de la chair, par laquelle<lb/>Dieu permettoit qu'il fuſt tenté, à fin qu'il ne<lb/>ſ'enorgueilliſt.</orig><reg>Mais sois records que saint Paul, après avoir vu l'essence divine, souffrait la tentation de la chair, par laquelle Dieu permettait qu'il fût tenté, afin qu'il ne s'enorgueillît.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s101"><orig>Ie voy (diſoit-il) vne loy en<lb/>mes mẽbres, bataillant contre la loy de mon<lb/>ame, &amp; me rendãt captif à la loy de peché, qui<lb/>eſt en mes membres^a.</orig><reg>Je vois (disait-il) une loi en mes membres, bataillant contre la loi de mon âme, et me rendant captif à la loi de péché, qui est en mes membres^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s102"><orig>En quoy faut bien que<lb/>l'homme ſoit aduiſé: d'autant que ſainct Paul<lb/>vaiſſeau eſleu pour teſmoigner le nom du ſei¬<lb/>gneur deuant les Gentils, &amp; les Rois^b: ayant<lb/>eſté raui iuſques au tiers ciel^c: eſtoit-il neant¬<lb/>moins en danger s'enorgueillir de ſes vertus:<lb/>cõme en quelque lieu il eſcriuoit de ſoy-meſ¬<lb/>mes: à fin (dit-il) que ie ne fuſſe eſleué outre<lb/>meſure par la grandeur &amp; excellence des re¬<lb/>uelations,</orig><reg>En quoi faut bien que l'homme soit avisé: d'autant que saint Paul vaisseau élu pour témoigner le nom du seigneur devant les Gentils, et les Rois^b: ayant été ravi jusques au tiers ciel^c: était-il néanmoins en danger s'enorgueillir de ses vertus: comme en quelque lieu il écrivait de soi-même: afin (dit-il) que je ne fusse élevé outre mesure par la grandeur et excellence des révélations,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s103"><orig>il m'a eſté dõné vn aiguillon en la<lb/>chair, &amp; l'ange de ſatan, qui me ſouffletaſt^d.</orig><reg>il m'a été donné un aiguillon en la chair, et l'ange de satan, qui me souffletât^d.</reg></seg></p>
-        <p><seg xml:id="lesdovzereiglesd00pico_s104"><orig><lb/>Sur toutes les tentations dõcques le chre¬<lb/>ſtien ſe doit aſſortir &amp; fortifier contre la ten¬<lb/>tation d'orgueil, &amp; de vaine gloire: parce que<lb/>la racine de tous maux eſt ſuperbe,</orig><reg>Sur toutes les tentations donc le chrétien se doit assortir et fortifier contre la tentation d'orgueil, et de vaine gloire: parce que la racine de tous maux est superbe,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s105"><orig>vice hay<lb/>deuãt Dieu &amp; les hõmes^e: &amp; qui dés le com¬<lb/>mencemẽt, a ſur tous les autres deſpleu au ſei¬<lb/>gneur Dieu^f, qui touſiours leur reſiſte, &amp; dõ¬<lb/>ne grace aux humbles^g. &amp; pour faire fin,</orig><reg>vice haï devant Dieu et les hommes^e: et qui dès le commencement, a sur tous les autres déplu au seigneur Dieu^f, qui toujours leur résiste, et donne grâce aux humbles^g. et pour faire fin,</reg></seg> <note><p><seg xml:id="lesdovzereiglesd00pico_s109"><orig><lb/>a Rom.vij.</orig><reg>a Rom.vii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s110"><orig><lb/>b Actes ix.<lb/>c ij.</orig><reg>b Actes ix. c ii.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s111"><orig>Cor.xij</orig><reg>Cor.xii</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s112"><orig><lb/>d ij.</orig><reg>d ii.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s113"><orig>Cor.xij.</orig><reg>Cor.xii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s114"><orig><lb/>e Eccleſiaſti¬<lb/>que x.<lb/>f Iudith.ij.<lb/>g j.Pierre.v.</orig><reg>e Ecclésiastique x. f Judith.ii. g i.Pierre.v.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s106"><orig>cha¬<lb/>cun de nous doit remettre en memoire le<lb/>ſouuerain remede contre l'orgueil, eſtre de<milestone unit="page" n="187"/><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$13/canvas"/><milestone unit="page" n="188"/><fw type="runningTitle"><lb/>LES DOVZE CONSID.</fw><lb/>penſer q̃ Ieſus Chriſt s'eſt humilié pour nous<lb/>iuſques à la croix^a.</orig><reg>chacun de nous doit remettre en mémoire le souverain remède contre l'orgueil, être de penser que Jésus Christ s'est humilié pour nous jusques à la croix^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s107"><orig>Et que la mort nous humi<lb break="no"/>liera iuſques à faire de noſtre corps, viande &amp;<lb/>mãgeaille des vers de terre.</orig><reg>Et que la mort nous humiliera jusques à faire de notre corps, viande et mangeaille des vers de terre.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s108"><orig>Car quãd l'hom¬<lb/>me mourra(dit le Sage, &amp; auec luy le Prophe<lb break="no"/>te) il aura pour heritage, ſerpens, beſtes, &amp;<lb/>vers^b.</orig><reg>Car quand l'homme mourra (dit le Sage, et avec lui le Prophète) il aura pour héritage, serpents, bêtes, et vers^b.</reg></seg></p>
+        <p><seg xml:id="lesdovzereiglesd00pico_s104"><orig><lb/>Sur toutes les tentations dõcques le chre¬<lb/>ſtien ſe doit aſſortir &amp; fortifier contre la ten¬<lb/>tation d'orgueil, &amp; de vaine gloire: parce que<lb/>la racine de tous maux eſt ſuperbe,</orig><reg>Sur toutes les tentations donc le chrétien se doit assortir et fortifier contre la tentation d'orgueil, et de vaine gloire: parce que la racine de tous maux est superbe,</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s105"><orig>vice hay<lb/>deuãt Dieu &amp; les hõmes^e: &amp; qui dés le com¬<lb/>mencemẽt, a ſur tous les autres deſpleu au ſei¬<lb/>gneur Dieu^f, qui touſiours leur reſiſte, &amp; dõ¬<lb/>ne grace aux humbles^g. &amp; pour faire fin,</orig><reg>vice haï devant Dieu et les hommes^e: et qui dès le commencement, a sur tous les autres déplu au seigneur Dieu^f, qui toujours leur résiste, et donne grâce aux humbles^g. et pour faire fin,</reg></seg> <note><p><seg xml:id="lesdovzereiglesd00pico_s109"><orig><lb/>a <ref type="bible" cRef="Rm 7">Rom.vij.</ref></orig><reg>a Rom.vii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s110"><orig><lb/>b <ref type="bible" cRef="Ac 9">Actes ix.</ref><lb/>c <ref type="bible" cRef="2Co 12" xml:id="lesdovzereiglesd00pico_s110_ref2" next="#lesdovzereiglesd00pico_s111_ref1">ij.</ref></orig><reg>b Actes ix. c ii.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s111"><orig><ref type="bible" xml:id="lesdovzereiglesd00pico_s111_ref1" prev="#lesdovzereiglesd00pico_s110_ref2">Cor.xij</ref></orig><reg>Cor.xii</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s112"><orig><lb/>d <ref type="bible" cRef="2Co 12" xml:id="lesdovzereiglesd00pico_s112_ref1" next="#lesdovzereiglesd00pico_s113_ref1">ij.</ref></orig><reg>d ii.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s113"><orig><ref type="bible" xml:id="lesdovzereiglesd00pico_s113_ref1" prev="#lesdovzereiglesd00pico_s112_ref1">Cor.xij.</ref></orig><reg>Cor.xii.</reg></seg></p><p><seg xml:id="lesdovzereiglesd00pico_s114"><orig><lb/>e <ref type="bible" cRef="Si 10">Eccleſiaſti¬<lb/>que x.</ref><lb/>f <ref type="bible" cRef="Jdt 2">Iudith.ij.</ref><lb/>g <ref type="bible" cRef="1P 5">j.Pierre.v.</ref></orig><reg>e Ecclésiastique x. f Judith.ii. g i.Pierre.v.</reg></seg></p></note><seg xml:id="lesdovzereiglesd00pico_s106"><orig>cha¬<lb/>cun de nous doit remettre en memoire le<lb/>ſouuerain remede contre l'orgueil, eſtre de<milestone unit="page" n="187"/><pb facs="https://iiif.archive.org/image/iiif/3/lesdovzereiglesd00pico%2Flesdovzereiglesd00pico_jp2.zip%2Flesdovzereiglesd00pico_jp2%2Flesdovzereiglesd00pico_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lesdovzereiglesd00pico$13/canvas"/><milestone unit="page" n="188"/><fw type="runningTitle"><lb/>LES DOVZE CONSID.</fw><lb/>penſer q̃ Ieſus Chriſt s'eſt humilié pour nous<lb/>iuſques à la croix^a.</orig><reg>chacun de nous doit remettre en mémoire le souverain remède contre l'orgueil, être de penser que Jésus Christ s'est humilié pour nous jusques à la croix^a.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s107"><orig>Et que la mort nous humi<lb break="no"/>liera iuſques à faire de noſtre corps, viande &amp;<lb/>mãgeaille des vers de terre.</orig><reg>Et que la mort nous humiliera jusques à faire de notre corps, viande et mangeaille des vers de terre.</reg></seg> <seg xml:id="lesdovzereiglesd00pico_s108"><orig>Car quãd l'hom¬<lb/>me mourra(dit le Sage, &amp; auec luy le Prophe<lb break="no"/>te) il aura pour heritage, ſerpens, beſtes, &amp;<lb/>vers^b.</orig><reg>Car quand l'homme mourra (dit le Sage, et avec lui le Prophète) il aura pour héritage, serpents, bêtes, et vers^b.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s115">
-              <orig><lb/>a Philipi.ij.</orig>
+              <orig><lb/>a <ref type="bible" cRef="Ph 2">Philipi.ij.</ref></orig>
               <reg>a Philipi.ii.</reg>
             </seg>
           </p>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s116">
-              <orig><lb/>b Eſaye xiiij.</orig>
+              <orig><lb/>b <ref type="bible" cRef="Is 14">Eſaye xiiij.</ref></orig>
               <reg>b Ésaïe xiiii.</reg>
             </seg>
             <seg xml:id="lesdovzereiglesd00pico_s117">
-              <orig><lb/>Eccleſiaſtique<lb/>x.</orig>
+              <orig><lb/><ref type="bible" cRef="Si 10">Eccleſiaſtique<lb/>x.</ref></orig>
               <reg>Ecclésiastique x.</reg>
             </seg>
           </p>
@@ -632,7 +639,7 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s138">
-              <orig><lb/>a j.Cor.vj.</orig>
+              <orig><lb/>a <ref type="bible" cRef="1Co 6">j.Cor.vj.</ref></orig>
               <reg>a i.Cor.vi.</reg>
             </seg>
           </p>
@@ -677,11 +684,11 @@
         <note>
           <p>
             <seg xml:id="lesdovzereiglesd00pico_s146">
-              <orig><lb/>a Mat.xvj.</orig>
+              <orig><lb/>a <ref type="bible" cRef="Mt 16">Mat.xvj.</ref></orig>
               <reg>a Mat.xvi.</reg>
             </seg>
             <seg xml:id="lesdovzereiglesd00pico_s147">
-              <orig><lb/>Marc viij.</orig>
+              <orig><lb/><ref type="bible" cRef="Mc 8">Marc viij.</ref></orig>
               <reg>Marc viii.</reg>
             </seg>
           </p>

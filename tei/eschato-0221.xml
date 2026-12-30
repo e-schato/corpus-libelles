@@ -153,6 +153,9 @@
           </category>
         </taxonomy>
       </classDecl>
+      <refsDecl>
+        <p>Les références à la Bible imprimées dans le texte ou dans une note sont dans <gi>ref</gi>, type bible. <att>cRef</att> en donne la forme commune : sigle du livre, chapitre et, si l'imprimé le dit, verset (Is 42 ; 1Co 6,15). Le numéro des livres et celui des psaumes sont ceux de l'imprimé : 3R est le troisième livre des Rois de la Vulgate, le premier des Rois dans d'autres bibles. Un renvoi à un commentaire (Origène, sur l'Exode, chap. 20) compte comme une référence au passage commenté. Une référence partagée entre deux segments est en deux balises reliées par <att>next</att> et <att>prev</att> ; la première seule porte cRef.</p>
+      </refsDecl>
       <appInfo>
         <application ident="dfine-kraken" version="0.4.4" when="2026-12-19">
           <label>D-FINE, modèle LADaS</label>
@@ -186,6 +189,10 @@
           <label>Qwen3.5-9B</label>
           <desc>Propositions de correction de la normalisation.</desc>
           <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="references-bibliques" version="1.0">
+          <label>Repérage des références bibliques</label>
+          <desc>Balisage automatique, sans contrôle par une personne ; une référence dont le livre reste incertain n'est pas balisée.</desc>
         </application>
       </appInfo>
     </encodingDesc>
@@ -473,21 +480,21 @@
           <note>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s47">
-                <orig><lb/>Heb.1.<lb/>v.1.</orig>
+                <orig><lb/><ref type="bible" cRef="He 1,1">Heb.1.<lb/>v.1</ref>.</orig>
                 <reg>Heb.1. v.1.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s48">
-                <orig><lb/>Gen.3.<lb/>v.15.</orig>
+                <orig><lb/><ref type="bible" cRef="Gn 3,15">Gen.3.<lb/>v.15</ref>.</orig>
                 <reg>Gen.3. v.15.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s49">
-                <orig><lb/>Deut.18.<lb/>v.15.</orig>
+                <orig><lb/><ref type="bible" cRef="Dt 18,15">Deut.18.<lb/>v.15</ref>.</orig>
                 <reg>Deut.18. v.15.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s50">
-                <orig><lb/>Heb.1.<lb/>v.12.</orig>
+                <orig><lb/><ref type="bible" cRef="He 1,12">Heb.1.<lb/>v.12</ref>.</orig>
                 <reg>Heb.1. v.12.</reg>
               </seg>
             </p>
@@ -497,11 +504,11 @@
                 <reg>Ibid.2. v.16.17.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s52">
-                <orig><lb/>Heb.4.<lb/>v.15.</orig>
+                <orig><lb/><ref type="bible" cRef="He 4,15">Heb.4.<lb/>v.15</ref>.</orig>
                 <reg>Heb.4. v.15.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s53">
-                <orig><lb/>Heb.2.<lb/>v.11.</orig>
+                <orig><lb/><ref type="bible" cRef="He 2,11">Heb.2.<lb/>v.11</ref>.</orig>
                 <reg>Heb.2. v.11.</reg>
               </seg>
             </p>
@@ -526,7 +533,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s56">
-              <orig><lb/>Rom.1.<lb/>v.12.</orig>
+              <orig><lb/><ref type="bible" cRef="Rm 1,12">Rom.1.<lb/>v.12</ref>.</orig>
               <reg>Rom.1. v.12.</reg>
             </seg>
           </p>
@@ -540,7 +547,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s58">
-              <orig><lb/>Iſaie 55.<lb/>v.8.</orig>
+              <orig><lb/><ref type="bible" cRef="Is 55,8">Iſaie 55.<lb/>v.8</ref>.</orig>
               <reg>Isaïe 55. v.8.</reg>
             </seg>
           </p>
@@ -554,7 +561,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s60">
-              <orig><lb/>Iſaie 29.<lb/>v.13.14.</orig>
+              <orig><lb/><ref type="bible" cRef="Is 29,13">Iſaie 29.<lb/>v.13</ref>.14.</orig>
               <reg>Isaïe 29. v.13.14.</reg>
             </seg>
           </p>
@@ -621,7 +628,7 @@
           <note>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s76">
-                <orig><lb/>1.Rois 18.<lb/>v.28.</orig>
+                <orig><lb/><ref type="bible" cRef="1R 18,28">1.Rois 18.<lb/>v.28</ref>.</orig>
                 <reg>1.Rois 18. v.28.</reg>
               </seg>
             </p>
@@ -633,17 +640,17 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s78">
-                <orig><lb/>Mat.3.v.2<lb/>&amp; au c.4.<lb/>v.17.</orig>
+                <orig><lb/><ref type="bible" cRef="Mt 3,2">Mat.3.v.2</ref><lb/>&amp; au c.4.<lb/>v.17.</orig>
                 <reg>Mat.3.v.2 et au c.4. v.17.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s79">
-                <orig><lb/>Act.2.v.</orig>
+                <orig><lb/><ref type="bible" cRef="Ac 2,37" xml:id="lavrayeconfrerie00ld_s79_ref1" next="#lavrayeconfrerie00ld_s80_ref1">Act.2.v.</ref></orig>
                 <reg>Act.2.v.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s80">
-                <orig><lb/>37.38.</orig>
+                <orig><lb/><ref type="bible" xml:id="lavrayeconfrerie00ld_s80_ref1" prev="#lavrayeconfrerie00ld_s79_ref1">37</ref>.38.</orig>
                 <reg>37.38.</reg>
               </seg>
             </p>
@@ -660,7 +667,7 @@
           </seg>
         </p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s82"><orig><lb/>Ibid.v.42.</orig><reg>Ibid.v.42.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s83"><orig><lb/>44.</orig><reg>44.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s84"><orig><lb/>Ibi.</orig><reg>Ibi.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s85"><orig>Actes<lb/>10.v.34.</orig><reg>Actes 10.v.34.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s86"><orig><lb/>1.Cor.4.<lb/>v.12.</orig><reg>1.Cor.4. v.12.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s87"><orig><lb/>2.Teſſa.2.<lb/>v.3.</orig><reg>2.Tessa.2. v.3.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s82"><orig><lb/>Ibid.v.42.</orig><reg>Ibid.v.42.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s83"><orig><lb/>44.</orig><reg>44.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s84"><orig><lb/>Ibi.</orig><reg>Ibi.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s85"><orig><ref type="bible" cRef="Ac 10,34">Actes<lb/>10.v.34</ref>.</orig><reg>Actes 10.v.34.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s86"><orig><lb/><ref type="bible" cRef="1Co 4,12">1.Cor.4.<lb/>v.12</ref>.</orig><reg>1.Cor.4. v.12.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s87"><orig><lb/><ref type="bible" cRef="2Th 2,3">2.Teſſa.2.<lb/>v.3</ref>.</orig><reg>2.Tessa.2. v.3.</reg></seg></p>
         </note>
         <p>
           <seg xml:id="lavrayeconfrerie00ld_s88">
@@ -678,7 +685,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s92">
-              <orig><lb/>Luc 15.<lb/>v.10.</orig>
+              <orig><lb/><ref type="bible" cRef="Lc 15,10">Luc 15.<lb/>v.10</ref>.</orig>
               <reg>Luc 15. v.10.</reg>
             </seg>
           </p>
@@ -692,7 +699,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s94">
-              <orig><lb/>Luc 3.<lb/>v.10.</orig>
+              <orig><lb/><ref type="bible" cRef="Lc 3,10">Luc 3.<lb/>v.10</ref>.</orig>
               <reg>Luc 3. v.10.</reg>
             </seg>
           </p>
@@ -779,7 +786,7 @@
             <reg>Le jeûne sert aussi pour disposer notre esprit à faire prières, lesquelles ne peuvent être agréables à Dieu, si elles ne procèdent de l'esprit et du cœur.</reg>
           </seg>
         </p>
-        <p><seg xml:id="lavrayeconfrerie00ld_s108"><orig><lb/>Dieu dit, Voicy vos ieuſnes ſont en procés<lb/>&amp; contentions, &amp; frappez du poing mauuai¬<lb/>ſement, eſt-ce le ieuſne que i'ay eſleu, à ſçauoir<lb/>que l'homme trauaille ſon ame par iour,</orig><reg>Dieu dit, Voici vos jeûnes sont en procès et contentions, et frappez du poing mauvaisement, est-ce le jeûne que j'ai élu, à savoir que l'homme travaille son âme par jour,</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s111"><orig><lb/>1.Samuël<lb/>15.v.22.</orig><reg>1.Samuel 15.v.22.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s112"><orig><lb/>Matt.9.<lb/>v.13.</orig><reg>Matt.9. v.13.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s113"><orig><lb/>In plag.<lb/>grand.</orig><reg>In plag. grand.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s114"><orig><lb/>loël 2.<lb/>v.13.</orig><reg>Joël 2. v.13.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s115"><orig><lb/>Iſaie 58.<lb/>v.4.</orig><reg>Isaïe 58. v.4.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s109"><orig>&amp;<lb/>ploye ſon chef comme vn cercle? eſtendant le<lb/>ſac &amp; la cendre, appellez-vous cela ieuſne &amp;<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$13/canvas"/><milestone unit="page" n="8"/><lb/>iour acceptable au Seigneur?</orig><reg>et ploie son chef comme un cercle? étendant le sac et la cendre, appelez-vous cela jeûne et jour acceptable au Seigneur?</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s110"><orig>N'eſt-ce pas plu¬<lb/>ſtoſt icy le ieuſne que i'ay eſleu, que tu deſ¬<lb/>nouës les nœuds de meſchanceté, que tu deſ¬<lb/>lies les fardeaux qui poiſent, que tu laiſſes al¬<lb/>ler les frãcs, ceux qui ſont foullez, &amp; que vous<lb/>rompiez tout cordage.</orig><reg>N'est-ce pas plutôt ici le jeûne que j'ai élu, que tu dénoues les nœuds de méchanceté, que tu délies les fardeaux qui pèsent, que tu laisses aller les francs, ceux qui sont foulés, et que vous rompiez tout cordage.</reg></seg></p>
+        <p><seg xml:id="lavrayeconfrerie00ld_s108"><orig><lb/>Dieu dit, Voicy vos ieuſnes ſont en procés<lb/>&amp; contentions, &amp; frappez du poing mauuai¬<lb/>ſement, eſt-ce le ieuſne que i'ay eſleu, à ſçauoir<lb/>que l'homme trauaille ſon ame par iour,</orig><reg>Dieu dit, Voici vos jeûnes sont en procès et contentions, et frappez du poing mauvaisement, est-ce le jeûne que j'ai élu, à savoir que l'homme travaille son âme par jour,</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s111"><orig><lb/><ref type="bible" cRef="1S 15,22">1.Samuël<lb/>15.v.22</ref>.</orig><reg>1.Samuel 15.v.22.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s112"><orig><lb/><ref type="bible" cRef="Mt 9,13">Matt.9.<lb/>v.13</ref>.</orig><reg>Matt.9. v.13.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s113"><orig><lb/>In plag.<lb/>grand.</orig><reg>In plag. grand.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s114"><orig><lb/>loël 2.<lb/>v.13.</orig><reg>Joël 2. v.13.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s115"><orig><lb/><ref type="bible" cRef="Is 58,4">Iſaie 58.<lb/>v.4</ref>.</orig><reg>Isaïe 58. v.4.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s109"><orig>&amp;<lb/>ploye ſon chef comme vn cercle? eſtendant le<lb/>ſac &amp; la cendre, appellez-vous cela ieuſne &amp;<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0014.jp2/full/max/0/default.jpg" n="14" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$13/canvas"/><milestone unit="page" n="8"/><lb/>iour acceptable au Seigneur?</orig><reg>et ploie son chef comme un cercle? étendant le sac et la cendre, appelez-vous cela jeûne et jour acceptable au Seigneur?</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s110"><orig>N'eſt-ce pas plu¬<lb/>ſtoſt icy le ieuſne que i'ay eſleu, que tu deſ¬<lb/>nouës les nœuds de meſchanceté, que tu deſ¬<lb/>lies les fardeaux qui poiſent, que tu laiſſes al¬<lb/>ler les frãcs, ceux qui ſont foullez, &amp; que vous<lb/>rompiez tout cordage.</orig><reg>N'est-ce pas plutôt ici le jeûne que j'ai élu, que tu dénoues les nœuds de méchanceté, que tu délies les fardeaux qui pèsent, que tu laisses aller les francs, ceux qui sont foulés, et que vous rompiez tout cordage.</reg></seg></p>
         <p><seg xml:id="lavrayeconfrerie00ld_s116"><orig><lb/>Briſe ton pain à celuy qui a faim, &amp; faicts<lb/>venir en ta maiſon les pauures vagans: quand<lb/>tu voys celuy qui eſt nud, couure le, adonc ta<lb/>lumiere ſe mettra hors comme le matin,</orig><reg>Brise ton pain à celui qui a faim, et fais venir en ta maison les pauvres vagants: quand tu vois celui qui est nu, couvre le, adonc ta lumière se mettra hors comme le matin,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s117"><orig>&amp; ta<lb/>ſanté ſe leuera incontinent, ta iuſtice ira deuãt<lb/>toy, &amp; la grace du Seigneur te recueillera, a¬<lb/>lors tu inuoqueras le Seigneur, &amp; le Seigneur<lb/>t'exaucera,</orig><reg>et ta santé se lèvera incontinent, ta justice ira devant toi, et la grâce du Seigneur te recueillera, alors tu invoqueras le Seigneur, et le Seigneur t'exaucera,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s118"><orig>tu crieras, &amp; il dira me voicy.</orig><reg>tu crieras, et il dira me voici.</reg></seg></p>
         <note>
           <p>
@@ -854,13 +861,13 @@
           <note>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s134">
-                <orig><lb/>Daniel 9.<lb/>v.5.</orig>
+                <orig><lb/><ref type="bible" cRef="Dn 9,5">Daniel 9.<lb/>v.5</ref>.</orig>
                 <reg>Daniel 9. v.5.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s135">
-                <orig><lb/>Deut.30.<lb/>v.1.2.3.4.</orig>
+                <orig><lb/><ref type="bible" cRef="Dt 30,1">Deut.30.<lb/>v.1</ref>.2.3.4.</orig>
                 <reg>Deut.30. v.1.2.3.4.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s136">
@@ -870,13 +877,13 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s137">
-                <orig><lb/>Rom.6.<lb/>v.18.19.</orig>
+                <orig><lb/><ref type="bible" cRef="Rm 6,18">Rom.6.<lb/>v.18</ref>.19.</orig>
                 <reg>Rom.6. v.18.19.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s138">
-                <orig><lb/>1.Cor.9.<lb/>v.27.</orig>
+                <orig><lb/><ref type="bible" cRef="1Co 9,27">1.Cor.9.<lb/>v.27</ref>.</orig>
                 <reg>1.Cor.9. v.27.</reg>
               </seg>
             </p>
@@ -914,15 +921,15 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s145">
-              <orig><lb/>Rom.3.<lb/>v.23.</orig>
+              <orig><lb/><ref type="bible" cRef="Rm 3,23">Rom.3.<lb/>v.23</ref>.</orig>
               <reg>Rom.3. v.23.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s146">
-              <orig><lb/>Ierem.23<lb/>v.6.</orig>
+              <orig><lb/><ref type="bible" cRef="Jr 23,6">Ierem.23<lb/>v.6</ref>.</orig>
               <reg>Jerem.23 v.6.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s147">
-              <orig><lb/>Rom.4.<lb/>v.25.</orig>
+              <orig><lb/><ref type="bible" cRef="Rm 4,25">Rom.4.<lb/>v.25</ref>.</orig>
               <reg>Rom.4. v.25.</reg>
             </seg>
           </p>
@@ -948,7 +955,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s151">
-              <orig><lb/>Deut.9.<lb/>v.5.</orig>
+              <orig><lb/><ref type="bible" cRef="Dt 9,5">Deut.9.<lb/>v.5</ref>.</orig>
               <reg>Deut.9. v.5.</reg>
             </seg>
           </p>
@@ -991,11 +998,11 @@
             <p><seg xml:id="lavrayeconfrerie00ld_s161"><orig><lb/>Sur l'Ex¬<lb/>poſitiõ du<lb/>Pſeau.</orig><reg>Sur l'Exposition du Pseau.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s162"><orig>58.</orig><reg>58.</reg></seg></p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s163">
-                <orig><lb/>Sur le Pſ.</orig>
+                <orig><lb/>Sur le <ref type="bible" cRef="Ps 139" xml:id="lavrayeconfrerie00ld_s163_ref1" next="#lavrayeconfrerie00ld_s164_ref1">Pſ.</ref></orig>
                 <reg>Sur le Ps.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s164">
-                <orig><lb/>139.</orig>
+                <orig><lb/><ref type="bible" xml:id="lavrayeconfrerie00ld_s164_ref1" prev="#lavrayeconfrerie00ld_s163_ref1">139.</ref></orig>
                 <reg>139.</reg>
               </seg>
             </p>
@@ -1007,7 +1014,7 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s166">
-                <orig><lb/>Epheſ.2.<lb/>v.8.9.</orig>
+                <orig><lb/><ref type="bible" cRef="Ep 2,8">Epheſ.2.<lb/>v.8</ref>.9.</orig>
                 <reg>Ephes.2. v.8.9.</reg>
               </seg>
             </p>
@@ -1023,7 +1030,7 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s169">
-                <orig><lb/>S. Pierre<lb/>&amp; Iſa.53.</orig>
+                <orig><lb/>S. Pierre<lb/>&amp; <ref type="bible" cRef="Is 53">Iſa.53.</ref></orig>
                 <reg>S. Pierre et Isa.53.</reg>
               </seg>
             </p>
@@ -1060,7 +1067,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s174">
-              <orig><lb/>Heb.9.<lb/>v.24.</orig>
+              <orig><lb/><ref type="bible" cRef="He 9,24">Heb.9.<lb/>v.24</ref>.</orig>
               <reg>Heb.9. v.24.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s175">
@@ -1073,7 +1080,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s178">
-              <orig><lb/>Gen.17.<lb/>v.15.</orig>
+              <orig><lb/><ref type="bible" cRef="Gn 17,15">Gen.17.<lb/>v.15</ref>.</orig>
               <reg>Gen.17. v.15.</reg>
             </seg>
           </p>
@@ -1085,7 +1092,7 @@
           </p>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s180">
-              <orig><lb/>Rom.10.<lb/>v.3.</orig>
+              <orig><lb/><ref type="bible" cRef="Rm 10,3">Rom.10.<lb/>v.3</ref>.</orig>
               <reg>Rom.10. v.3.</reg>
             </seg>
           </p>
@@ -1186,17 +1193,17 @@
           <note>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s197">
-                <orig><lb/>Prou.3.<lb/>v.12.</orig>
+                <orig><lb/><ref type="bible" cRef="Pr 3,12">Prou.3.<lb/>v.12</ref>.</orig>
                 <reg>Prov.3. v.12.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s198">
-                <orig><lb/>Heb.12.<lb/>v.5.6.7.8.</orig>
+                <orig><lb/><ref type="bible" cRef="He 12,5">Heb.12.<lb/>v.5</ref>.6.7.8.</orig>
                 <reg>Heb.12. v.5.6.7.8.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s199">
-                <orig><lb/>Iob.5.<lb/>v.17.</orig>
+                <orig><lb/><ref type="bible" cRef="Jb 5,17">Iob.5.<lb/>v.17</ref>.</orig>
                 <reg>Job.5. v.17.</reg>
               </seg>
             </p>
@@ -1208,7 +1215,7 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s201">
-                <orig><lb/>Iean 14.<lb/>v.6.</orig>
+                <orig><lb/><ref type="bible" cRef="Jn 14,6">Iean 14.<lb/>v.6</ref>.</orig>
                 <reg>Jean 14. v.6.</reg>
               </seg>
             </p>
@@ -1224,7 +1231,7 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s204">
-                <orig><lb/>Rom.10.<lb/>v.5.6.</orig>
+                <orig><lb/><ref type="bible" cRef="Rm 10,5">Rom.10.<lb/>v.5</ref>.6.</orig>
                 <reg>Rom.10. v.5.6.</reg>
               </seg>
             </p>
@@ -1237,7 +1244,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s205">
-              <orig><lb/>Gal.3.</orig>
+              <orig><lb/><ref type="bible" cRef="Ga 3">Gal.3.</ref></orig>
               <reg>Gal.3.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s206">
@@ -1261,7 +1268,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s209">
-              <orig><lb/>Rom.9.<lb/>v.8.</orig>
+              <orig><lb/><ref type="bible" cRef="Rm 9,8">Rom.9.<lb/>v.8</ref>.</orig>
               <reg>Rom.9. v.8.</reg>
             </seg>
           </p>
@@ -1275,7 +1282,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s211">
-              <orig><lb/>Gal.3.<lb/>v.22.28.</orig>
+              <orig><lb/><ref type="bible" cRef="Ga 3,22">Gal.3.<lb/>v.22</ref>.28.</orig>
               <reg>Gal.3. v.22.28.</reg>
             </seg>
           </p>
@@ -1315,14 +1322,14 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s217">
-              <orig><lb/>Epheſ.2.<lb/>v.10.</orig>
+              <orig><lb/><ref type="bible" cRef="Ep 2,10">Epheſ.2.<lb/>v.10</ref>.</orig>
               <reg>Ephes.2. v.10.</reg>
             </seg>
           </p>
         </note>
         <p>
           <note>
-            <p><seg xml:id="lavrayeconfrerie00ld_s219"><orig><lb/>Mat.</orig><reg>Mat.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s220"><orig>26.</orig><reg>26.</reg></seg></p>
+            <p><seg xml:id="lavrayeconfrerie00ld_s219"><orig><lb/><ref type="bible" cRef="Mt 26" xml:id="lavrayeconfrerie00ld_s219_ref1" next="#lavrayeconfrerie00ld_s220_ref1">Mat.</ref></orig><reg>Mat.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s220"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s220_ref1" prev="#lavrayeconfrerie00ld_s219_ref1">26.</ref></orig><reg>26.</reg></seg></p>
           </note>
           <seg xml:id="lavrayeconfrerie00ld_s218">
             <orig><lb/>Dieu iugera l'homme, s'il a eu foy, par ſes<lb/>bonnes œuures, &amp; tant plus il abondera en<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0021.jp2/full/max/0/default.jpg" n="21" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$20/canvas"/><milestone unit="page" n="15"/><lb/>foy, &amp; par conſequent en bonnes œuures, il<lb/>receura plus grand loyer, &amp; pource ſainct<lb/>Paul vſe de ce mot, ſelon, &amp; non pas, pour<lb/>cauſe: car le mot regarde le nombre &amp; quan¬<lb/>tité.</orig>
@@ -1358,42 +1365,42 @@
           <note>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s228">
-                <orig><lb/>Rom.2.<lb/>v.6.</orig>
+                <orig><lb/><ref type="bible" cRef="Rm 2,6">Rom.2.<lb/>v.6</ref>.</orig>
                 <reg>Rom.2. v.6.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s229">
-                <orig><lb/>Prou.3.<lb/>v.7.</orig>
+                <orig><lb/><ref type="bible" cRef="Pr 3,7">Prou.3.<lb/>v.7</ref>.</orig>
                 <reg>Prov.3. v.7.</reg>
               </seg>
               <seg xml:id="lavrayeconfrerie00ld_s230">
-                <orig><lb/>Rom.12.<lb/>v.16.</orig>
+                <orig><lb/><ref type="bible" cRef="Rm 12,16">Rom.12.<lb/>v.16</ref>.</orig>
                 <reg>Rom.12. v.16.</reg>
               </seg>
             </p>
-            <p><seg xml:id="lavrayeconfrerie00ld_s231"><orig><lb/>Deut.</orig><reg>Deut.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s232"><orig>12.</orig><reg>12.</reg></seg></p>
+            <p><seg xml:id="lavrayeconfrerie00ld_s231"><orig><lb/><ref type="bible" cRef="Dt 12" xml:id="lavrayeconfrerie00ld_s231_ref1" next="#lavrayeconfrerie00ld_s232_ref1">Deut.</ref></orig><reg>Deut.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s232"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s232_ref1" prev="#lavrayeconfrerie00ld_s231_ref1">12.</ref></orig><reg>12.</reg></seg></p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s233">
-                <orig><lb/>1.Cor.6.<lb/>v.12.</orig>
+                <orig><lb/><ref type="bible" cRef="1Co 6,12">1.Cor.6.<lb/>v.12</ref>.</orig>
                 <reg>1.Cor.6. v.12.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s234">
-                <orig><lb/>2.Cor.4.</orig>
+                <orig><lb/><ref type="bible" cRef="2Co 4">2.Cor.4.</ref></orig>
                 <reg>2.Cor.4.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s235">
-                <orig><lb/>Rom.1.<lb/>v.21.</orig>
+                <orig><lb/><ref type="bible" cRef="Rm 1,21">Rom.1.<lb/>v.21</ref>.</orig>
                 <reg>Rom.1. v.21.</reg>
               </seg>
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s236">
-                <orig><lb/>Rom.1.<lb/>v.28.</orig>
+                <orig><lb/><ref type="bible" cRef="Rm 1,28">Rom.1.<lb/>v.28</ref>.</orig>
                 <reg>Rom.1. v.28.</reg>
               </seg>
             </p>
@@ -1412,7 +1419,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s238">
-              <orig><lb/>2.Theſſ.2<lb/>v.3.4.</orig>
+              <orig><lb/><ref type="bible" cRef="2Th 2,3">2.Theſſ.2<lb/>v.3</ref>.4.</orig>
               <reg>2.Thess.2 v.3.4.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s239">
@@ -1430,11 +1437,11 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s241">
-              <orig><lb/>Matt.24.<lb/>v.15.</orig>
+              <orig><lb/><ref type="bible" cRef="Mt 24,15">Matt.24.<lb/>v.15</ref>.</orig>
               <reg>Matt.24. v.15.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s242">
-              <orig><lb/>Marc 13.<lb/>v.14.</orig>
+              <orig><lb/><ref type="bible" cRef="Mc 13,14">Marc 13.<lb/>v.14</ref>.</orig>
               <reg>Marc 13. v.14.</reg>
             </seg>
           </p>
@@ -1446,9 +1453,9 @@
           </seg>
         </p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s244"><orig><lb/>Leuit.</orig><reg>Lévit.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s245"><orig>4.<lb/>&amp; 5.</orig><reg>4. et 5.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s244"><orig><lb/><ref type="bible" cRef="Lv 4" xml:id="lavrayeconfrerie00ld_s244_ref1" next="#lavrayeconfrerie00ld_s245_ref1">Leuit.</ref></orig><reg>Lévit.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s245"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s245_ref1" prev="#lavrayeconfrerie00ld_s244_ref1">4.</ref><lb/>&amp; <ref type="bible" cRef="Lv 5">5</ref>.</orig><reg>4. et 5.</reg></seg></p>
         </note>
-        <p><seg xml:id="lavrayeconfrerie00ld_s246"><orig><lb/>Celuy qui ne tient conte de lire les ſain¬<lb/>ctes Eſcritures, doit craindre non ſeulement<lb/>qu'il ne reçoiue les retributions eternelles,<lb/>mais auſſi qu'il n'eſchappe point les peines<lb/>eternelles.</orig><reg>Celui qui ne tient compte de lire les saintes Écritures, doit craindre non seulement qu'il ne reçoive les rétributions éternelles, mais aussi qu'il n'échappe point les peines éternelles.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s247"><orig>Le Prophete auec grand duël crie:</orig><reg>Le Prophète avec grand deuil crie:</reg></seg><seg xml:id="lavrayeconfrerie00ld_s248"><orig><lb/>Mon peuple à eſté mené en captiuité, pource<lb/>qu'il n'auoit point de ſcience: car qui ignore,<lb/>ſera ignoré:</orig><reg>Mon peuple a été mené en captivité, pource qu'il n'avait point de science: car qui ignore, sera ignoré:</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s256"><orig><lb/>S.Auguſt.</orig><reg>S.August.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s257"><orig><lb/>56.ſerm.<lb/>faict aux<lb/>freres e¬<lb/>ſtans en<lb/>ſolitudes.</orig><reg>56.serm. fait aux frères étant en solitudes.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s258"><orig><lb/>Eſaie 5.<lb/>Gſee 4.</orig><reg>Ésaïe 5. Osée 4.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s249"><orig>Celuy qui ne tient compte en ce<lb/>monde de cercher Dieu par diuines lectures<fw type="quiremarks"><lb/>Dieu</fw><pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$22/canvas"/><milestone unit="page" n="17"/><lb/>Dieu ne le daignera cognoiſtre en l'eternel¬<lb/>le beatitude, &amp; vn peu apres il dit:</orig><reg>Celui qui ne tient compte en ce monde de chercher Dieu par divines lectures Dieu ne le daignera connaître en l'éternelle béatitude, et un peu après il dit:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s250"><orig>Nous de¬<lb/>uons auſſi ouyr auec ſoing &amp; crainte ce qui<lb/>eſt eſcrit en Salomon, Qui deſtourne, dit-il,<lb/>ſon oreille d'ouyr la Loy, ſon oraiſon ſera a¬<lb/>bominable:</orig><reg>Nous devons aussi ouïr avec soin et crainte ce qui est écrit en Salomon, Qui détourne, dit-il, son oreille d'ouïr la Loi, son oraison sera abominable:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s251"><orig>Qui veut donc eſtre exaucé de<lb/>Dieu, doit premier ouyr Dieu:</orig><reg>Qui veut donc être exaucé de Dieu, doit premier ouïr Dieu:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s252"><orig>Car, cõment<lb/>veut il que Dieu l'exauce, veu qu'il le meſpri¬<lb/>ſe tant qu'il ne daigne lire ſes ſaincts com¬<lb/>mandemens?</orig><reg>Car, comment veut il que Dieu l'exauce, vu qu'il le méprise tant qu'il ne daigne lire ses saints commandements?</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s253"><orig>Et queſt-ce mes freres? aucuns<lb/>Chreſtiens, &amp; qui pis eſt aucuns meſmes du<lb/>Clergé, quant ils ſe veulent mettre en che¬<lb/>min, ils ordonnent que pain, vin,</orig><reg>Et qu'est-ce mes frères? aucuns Chrétiens, et qui pis est aucuns mêmes du Clergé, quand ils se veulent mettre en chemin, ils ordonnent que pain, vin,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s254"><orig>huille &amp; au¬<lb/>tres choſes neceſſaires leur ſoient preparees,<lb/>Et puis que chacun apreſte tant de choſes au<lb/>chemin terreſtre pour nourrir ſa chair, pour¬<lb/>quoy n'a-il ſoing de lire vn ſi excellement li¬<lb/>ure,</orig><reg>huile et autres choses nécessaires leur soient préparées, Et puisque chacun apprête tant de choses au chemin terrestre pour nourrir sa chair, pourquoi n'a-il soin de lire un si excellent livre,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s255"><orig>duquel ſon ame ſoit eternellement refe¬<lb/>ctionnee.</orig><reg>duquel son âme soit éternellement réfectionnée.</reg></seg></p>
+        <p><seg xml:id="lavrayeconfrerie00ld_s246"><orig><lb/>Celuy qui ne tient conte de lire les ſain¬<lb/>ctes Eſcritures, doit craindre non ſeulement<lb/>qu'il ne reçoiue les retributions eternelles,<lb/>mais auſſi qu'il n'eſchappe point les peines<lb/>eternelles.</orig><reg>Celui qui ne tient compte de lire les saintes Écritures, doit craindre non seulement qu'il ne reçoive les rétributions éternelles, mais aussi qu'il n'échappe point les peines éternelles.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s247"><orig>Le Prophete auec grand duël crie:</orig><reg>Le Prophète avec grand deuil crie:</reg></seg><seg xml:id="lavrayeconfrerie00ld_s248"><orig><lb/>Mon peuple à eſté mené en captiuité, pource<lb/>qu'il n'auoit point de ſcience: car qui ignore,<lb/>ſera ignoré:</orig><reg>Mon peuple a été mené en captivité, pource qu'il n'avait point de science: car qui ignore, sera ignoré:</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s256"><orig><lb/>S.Auguſt.</orig><reg>S.August.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s257"><orig><lb/>56.ſerm.<lb/>faict aux<lb/>freres e¬<lb/>ſtans en<lb/>ſolitudes.</orig><reg>56.serm. fait aux frères étant en solitudes.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s258"><orig><lb/><ref type="bible" cRef="Is 5">Eſaie 5.</ref><lb/>Gſee 4.</orig><reg>Ésaïe 5. Osée 4.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s249"><orig>Celuy qui ne tient compte en ce<lb/>monde de cercher Dieu par diuines lectures<fw type="quiremarks"><lb/>Dieu</fw><pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0023.jp2/full/max/0/default.jpg" n="23" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$22/canvas"/><milestone unit="page" n="17"/><lb/>Dieu ne le daignera cognoiſtre en l'eternel¬<lb/>le beatitude, &amp; vn peu apres il dit:</orig><reg>Celui qui ne tient compte en ce monde de chercher Dieu par divines lectures Dieu ne le daignera connaître en l'éternelle béatitude, et un peu après il dit:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s250"><orig>Nous de¬<lb/>uons auſſi ouyr auec ſoing &amp; crainte ce qui<lb/>eſt eſcrit en Salomon, Qui deſtourne, dit-il,<lb/>ſon oreille d'ouyr la Loy, ſon oraiſon ſera a¬<lb/>bominable:</orig><reg>Nous devons aussi ouïr avec soin et crainte ce qui est écrit en Salomon, Qui détourne, dit-il, son oreille d'ouïr la Loi, son oraison sera abominable:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s251"><orig>Qui veut donc eſtre exaucé de<lb/>Dieu, doit premier ouyr Dieu:</orig><reg>Qui veut donc être exaucé de Dieu, doit premier ouïr Dieu:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s252"><orig>Car, cõment<lb/>veut il que Dieu l'exauce, veu qu'il le meſpri¬<lb/>ſe tant qu'il ne daigne lire ſes ſaincts com¬<lb/>mandemens?</orig><reg>Car, comment veut il que Dieu l'exauce, vu qu'il le méprise tant qu'il ne daigne lire ses saints commandements?</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s253"><orig>Et queſt-ce mes freres? aucuns<lb/>Chreſtiens, &amp; qui pis eſt aucuns meſmes du<lb/>Clergé, quant ils ſe veulent mettre en che¬<lb/>min, ils ordonnent que pain, vin,</orig><reg>Et qu'est-ce mes frères? aucuns Chrétiens, et qui pis est aucuns mêmes du Clergé, quand ils se veulent mettre en chemin, ils ordonnent que pain, vin,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s254"><orig>huille &amp; au¬<lb/>tres choſes neceſſaires leur ſoient preparees,<lb/>Et puis que chacun apreſte tant de choſes au<lb/>chemin terreſtre pour nourrir ſa chair, pour¬<lb/>quoy n'a-il ſoing de lire vn ſi excellement li¬<lb/>ure,</orig><reg>huile et autres choses nécessaires leur soient préparées, Et puisque chacun apprête tant de choses au chemin terrestre pour nourrir sa chair, pourquoi n'a-il soin de lire un si excellent livre,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s255"><orig>duquel ſon ame ſoit eternellement refe¬<lb/>ctionnee.</orig><reg>duquel son âme soit éternellement réfectionnée.</reg></seg></p>
         <p><seg xml:id="lavrayeconfrerie00ld_s259"><orig><lb/>Sainct Chriſoſtome, dit, que c'eſt vne cho¬<lb/>ſe abſurde, voir tous ouuriers cõbattre cha¬<lb/>cun en ſa profeſſion, pour rendre raiſon de<lb/>ſon art, &amp; que le chreſtien ne ſcache rendre<lb/>raiſon de ſa religion,</orig><reg>Saint Chrysostome, dit, que c'est une chose absurde, voir tous ouvriers combattre chacun en sa profession, pour rendre raison de son art, et que le chrétien ne sache rendre raison de sa religion,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s260"><orig>ſuyuant ce qu'il nous<lb/>eſt commandé par ſainct Pierre, &amp; que ceſt<lb/>ce qui empeſche les infidelles de recognoi¬<lb/>ſtre leur erreur.</orig><reg>suivant ce qu'il nous est commandé par saint Pierre, et que c'est ce qui empêche les infidèles de reconnaître leur erreur.</reg></seg></p>
         <note>
           <p>
@@ -1467,7 +1474,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s263">
-              <orig><lb/>Sur le 6.<lb/>ch. des E¬<lb/>pheſ.</orig>
+              <orig><lb/>Sur le <ref type="bible" cRef="Ep 6">6.<lb/>ch. des E¬<lb/>pheſ</ref>.</orig>
               <reg>Sur le 6. ch. des Ephes.</reg>
             </seg>
           </p>
@@ -1476,7 +1483,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s266">
-              <orig><lb/>2. Cor.4.<lb/>v.3.4.</orig>
+              <orig><lb/><ref type="bible" cRef="2Co 4,3">2. Cor.4.<lb/>v.3</ref>.4.</orig>
               <reg>2. Cor.4. v.3.4.</reg>
             </seg>
           </p>
@@ -1496,7 +1503,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s269">
-              <orig><lb/>1. Iean.4.<lb/>v.1.</orig>
+              <orig><lb/><ref type="bible" cRef="1Jn 4,1">1. Iean.4.<lb/>v.1</ref>.</orig>
               <reg>1. Jean.4. v.1.</reg>
             </seg>
           </p>
@@ -1508,7 +1515,7 @@
           </seg>
         </p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s271"><orig><lb/>Matt.</orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s272"><orig>16.</orig><reg>16.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s273"><orig><lb/>Galat.</orig><reg>Galat.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s274"><orig>5.<lb/>v.9.</orig><reg>5. v.9.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s271"><orig><lb/><ref type="bible" cRef="Mt 16" xml:id="lavrayeconfrerie00ld_s271_ref1" next="#lavrayeconfrerie00ld_s272_ref1">Matt.</ref></orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s272"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s272_ref1" prev="#lavrayeconfrerie00ld_s271_ref1">16.</ref></orig><reg>16.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s273"><orig><lb/><ref type="bible" cRef="Ga 5,9" xml:id="lavrayeconfrerie00ld_s273_ref1" next="#lavrayeconfrerie00ld_s274_ref1">Galat.</ref></orig><reg>Galat.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s274"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s274_ref1" prev="#lavrayeconfrerie00ld_s273_ref1">5.<lb/>v.9</ref>.</orig><reg>5. v.9.</reg></seg></p>
         </note>
         <p><seg xml:id="lavrayeconfrerie00ld_s275"><orig><lb/>Sainct Auguſtin dit, que les paſteurs ſont<lb/>aſſis en la chaire de Moyſe, s'ils enſeignent la<lb/>parole de Dieu, il s'enſuit que Dieu enſeigne<lb/>par eux, mais s'ils enſeignent ce qui eſt du<lb/>leur,</orig><reg>Saint Augustin dit, que les pasteurs sont assis en la chaire de Moïse, s'ils enseignent la parole de Dieu, il s'ensuit que Dieu enseigne par eux, mais s'ils enseignent ce qui est du leur,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s276"><orig>ne les vueillez pas ouyr, dit-il, &amp; ne le<lb/>faites pas, car telles gens cerchent les choſes<lb/>qui leur ſont propres, &amp; non celles de Ieſus<lb/>Chriſt.</orig><reg>ne les veuillez pas ouïr, dit-il, et ne le faites pas, car telles gens cherchent les choses qui leur sont propres, et non celles de Jésus Christ.</reg></seg></p>
         <note>
@@ -1528,11 +1535,11 @@
               <reg>11.Cor.5. v.10.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s280">
-              <orig><lb/>1. Iean 4.<lb/>v.5.</orig>
+              <orig><lb/><ref type="bible" cRef="1Jn 4,5">1. Iean 4.<lb/>v.5</ref>.</orig>
               <reg>1. Jean 4. v.5.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s281">
-              <orig><lb/>Iean 10.<lb/>v.4.</orig>
+              <orig><lb/><ref type="bible" cRef="Jn 10,4">Iean 10.<lb/>v.4</ref>.</orig>
               <reg>Jean 10. v.4.</reg>
             </seg>
           </p>
@@ -1552,7 +1559,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s284">
-              <orig><lb/>Ierem.14<lb/>v.15.16.</orig>
+              <orig><lb/><ref type="bible" cRef="Jr 14,15">Ierem.14<lb/>v.15</ref>.16.</orig>
               <reg>Jerem.14 v.15.16.</reg>
             </seg>
           </p>
@@ -1592,7 +1599,7 @@
           </seg>
         </p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s290"><orig><lb/>Matt.</orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s291"><orig>15.<lb/>v.9.</orig><reg>15. v.9.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s290"><orig><lb/><ref type="bible" cRef="Mt 15,9" xml:id="lavrayeconfrerie00ld_s290_ref1" next="#lavrayeconfrerie00ld_s291_ref1">Matt.</ref></orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s291"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s291_ref1" prev="#lavrayeconfrerie00ld_s290_ref1">15.<lb/>v.9</ref>.</orig><reg>15. v.9.</reg></seg></p>
         </note>
         <p>
           <seg xml:id="lavrayeconfrerie00ld_s292">
@@ -1616,11 +1623,11 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s297">
-              <orig><lb/>1. Timot.</orig>
+              <orig><lb/><ref type="bible" cRef="1Tm 3,14" xml:id="lavrayeconfrerie00ld_s297_ref1" next="#lavrayeconfrerie00ld_s298_ref1">1. Timot.</ref></orig>
               <reg>1. Timot.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s298">
-              <orig><lb/>3.v.14.</orig>
+              <orig><lb/><ref type="bible" xml:id="lavrayeconfrerie00ld_s298_ref1" prev="#lavrayeconfrerie00ld_s297_ref1">3.v.14</ref>.</orig>
               <reg>3.v.14.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s299">
@@ -1657,7 +1664,7 @@
           </p>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s306">
-              <orig><lb/>Sur le 4.<lb/>de la 1.<lb/>aux Cor.</orig>
+              <orig><lb/>Sur le <ref type="bible" cRef="1Co 4">4.<lb/>de la 1.<lb/>aux Cor</ref>.</orig>
               <reg>Sur le 4. de la 1. aux Cor.</reg>
             </seg>
           </p>
@@ -1690,7 +1697,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s313">
-              <orig><lb/>Rom.10.<lb/>v.17.</orig>
+              <orig><lb/><ref type="bible" cRef="Rm 10,17">Rom.10.<lb/>v.17</ref>.</orig>
               <reg>Rom.10. v.17.</reg>
             </seg>
           </p>
@@ -1733,7 +1740,7 @@
                 <reg>de præscr. hæret.</reg>
               </seg>
             </p>
-            <p><seg xml:id="lavrayeconfrerie00ld_s327"><orig><lb/>Sur le 24.<lb/>de S.Mat.<lb/>hom.</orig><reg>Sur le 24. de S.Mat. hom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s328"><orig>9.&amp;<lb/>49.</orig><reg>9. et 49.</reg></seg></p>
+            <p><seg xml:id="lavrayeconfrerie00ld_s327"><orig><lb/>Sur le <ref type="bible" cRef="Mt 24">24.<lb/>de S.Mat</ref>.<lb/>hom.</orig><reg>Sur le 24. de S.Mat. hom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s328"><orig>9.&amp;<lb/>49.</orig><reg>9. et 49.</reg></seg></p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s329">
                 <orig><lb/>Sur Gen.<lb/>hom.29.</orig>
@@ -1742,7 +1749,7 @@
             </p>
             <p>
               <seg xml:id="lavrayeconfrerie00ld_s330">
-                <orig><lb/>Iean 20.<lb/>v.17.</orig>
+                <orig><lb/><ref type="bible" cRef="Jn 20,17">Iean 20.<lb/>v.17</ref>.</orig>
                 <reg>Jean 20. v.17.</reg>
               </seg>
             </p>
@@ -1759,7 +1766,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s331">
-              <orig><lb/>2.Cor.6.<lb/>v.18.</orig>
+              <orig><lb/><ref type="bible" cRef="2Co 6,18">2.Cor.6.<lb/>v.18</ref>.</orig>
               <reg>2.Cor.6. v.18.</reg>
             </seg>
           </p>
@@ -1768,15 +1775,15 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s334">
-              <orig><lb/>Iean 3.v.</orig>
+              <orig><lb/><ref type="bible" cRef="Jn 3,2" xml:id="lavrayeconfrerie00ld_s334_ref1" next="#lavrayeconfrerie00ld_s335_ref1">Iean 3.v.</ref></orig>
               <reg>Jean 3.v.</reg>
             </seg>
             <seg xml:id="lavrayeconfrerie00ld_s335">
-              <orig><lb/>2.3.</orig>
+              <orig><lb/><ref type="bible" xml:id="lavrayeconfrerie00ld_s335_ref1" prev="#lavrayeconfrerie00ld_s334_ref1">2</ref>.3.</orig>
               <reg>2.3.</reg>
             </seg>
           </p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s336"><orig><lb/>Rom.</orig><reg>Rom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s337"><orig>8.v.</orig><reg>8.v.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s338"><orig><lb/>14.</orig><reg>14.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s339"><orig><lb/>Ibid.v.17.</orig><reg>Ibid.v.17.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s336"><orig><lb/><ref type="bible" cRef="Rm 8,14" xml:id="lavrayeconfrerie00ld_s336_ref1" next="#lavrayeconfrerie00ld_s337_ref1">Rom.</ref></orig><reg>Rom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s337"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s337_ref1" prev="#lavrayeconfrerie00ld_s336_ref1" next="#lavrayeconfrerie00ld_s338_ref1">8.v.</ref></orig><reg>8.v.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s338"><orig><lb/><ref type="bible" xml:id="lavrayeconfrerie00ld_s338_ref1" prev="#lavrayeconfrerie00ld_s337_ref1">14</ref>.</orig><reg>14.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s339"><orig><lb/>Ibid.v.17.</orig><reg>Ibid.v.17.</reg></seg></p>
         </note>
         <p>
           <seg xml:id="lavrayeconfrerie00ld_s340">
@@ -1797,7 +1804,7 @@
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s343">
-              <orig><lb/>1. Cor.2.<lb/>v.14.</orig>
+              <orig><lb/><ref type="bible" cRef="1Co 2,14">1. Cor.2.<lb/>v.14</ref>.</orig>
               <reg>1. Cor.2. v.14.</reg>
             </seg>
           </p>
@@ -1839,34 +1846,34 @@
             <reg>Partant faut que chacun s'examine, si quand il prie Dieu, Il pense à ce qu'il dit, et que veulent dire ces deux paroles, Notre père, Qu'il s'interroge que dit ton cœur? s'accorde il bien à ce que ta bouche profère? es tu bien résolu que tu es enfant de Dieu?</reg>
           </seg>
         </p>
-        <p><note><p><seg xml:id="lavrayeconfrerie00ld_s355"><orig><lb/>Geneſe.</orig><reg>Genèse.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s356"><orig>3.</orig><reg>3.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s357"><orig><lb/>1. Iean.</orig><reg>1. Jean.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s358"><orig>5.<lb/>v. 10.</orig><reg>5. v. 10.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s359"><orig><lb/>Ibid.</orig><reg>Ibid.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s352"><orig><lb/>Car veu que ceſte confrerie, eſt l'œuure de<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$29/canvas"/><milestone unit="page" n="24"/><lb/>Dieu ſeul, &amp; en laquelle nous ſommes enre¬<lb/>giſtrez &amp; enrollez par le bapteſme, &amp; nour¬<lb/>ris du pain beniſt d'icelle,</orig><reg>Car vu que cette confrérie, est l'œuvre de Dieu seul, et en laquelle nous sommes enregistrés et enrôlés par le baptême, et nourris du pain bénit d'icelle,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s353"><orig>deſcendu du Ciel<lb/>pour nous donner la vie eternelle, il faut ne¬<lb/>ceſſairement ( ſi nous ne voulons encourir<lb/>l'ire de Dieu) que nous gardions de reietter<lb/>ce qu'il nous offre,</orig><reg>descendu du Ciel pour nous donner la vie éternelle, il faut nécessairement (si nous ne voulons encourir l'ire de Dieu) que nous gardions de rejeter ce qu'il nous offre,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s354"><orig>de peur que ne tombions<lb/>en vn peché irremiſſible, que nous appellons<lb/>peché contre le S. Eſprit, d'autant que nous<lb/>nous priuerions de la grace de Dieu.</orig><reg>de peur que ne tombions en un péché irrémissible, que nous appelons péché contre le S. Esprit, d'autant que nous nous priverions de la grâce de Dieu.</reg></seg></p>
+        <p><note><p><seg xml:id="lavrayeconfrerie00ld_s355"><orig><lb/><ref type="bible" cRef="Gn 3" xml:id="lavrayeconfrerie00ld_s355_ref1" next="#lavrayeconfrerie00ld_s356_ref1">Geneſe.</ref></orig><reg>Genèse.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s356"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s356_ref1" prev="#lavrayeconfrerie00ld_s355_ref1">3.</ref></orig><reg>3.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s357"><orig><lb/><ref type="bible" cRef="1Jn 5,10" xml:id="lavrayeconfrerie00ld_s357_ref1" next="#lavrayeconfrerie00ld_s358_ref1">1. Iean.</ref></orig><reg>1. Jean.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s358"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s358_ref1" prev="#lavrayeconfrerie00ld_s357_ref1">5.<lb/>v. 10</ref>.</orig><reg>5. v. 10.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s359"><orig><lb/>Ibid.</orig><reg>Ibid.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s352"><orig><lb/>Car veu que ceſte confrerie, eſt l'œuure de<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0030.jp2/full/max/0/default.jpg" n="30" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$29/canvas"/><milestone unit="page" n="24"/><lb/>Dieu ſeul, &amp; en laquelle nous ſommes enre¬<lb/>giſtrez &amp; enrollez par le bapteſme, &amp; nour¬<lb/>ris du pain beniſt d'icelle,</orig><reg>Car vu que cette confrérie, est l'œuvre de Dieu seul, et en laquelle nous sommes enregistrés et enrôlés par le baptême, et nourris du pain bénit d'icelle,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s353"><orig>deſcendu du Ciel<lb/>pour nous donner la vie eternelle, il faut ne¬<lb/>ceſſairement ( ſi nous ne voulons encourir<lb/>l'ire de Dieu) que nous gardions de reietter<lb/>ce qu'il nous offre,</orig><reg>descendu du Ciel pour nous donner la vie éternelle, il faut nécessairement (si nous ne voulons encourir l'ire de Dieu) que nous gardions de rejeter ce qu'il nous offre,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s354"><orig>de peur que ne tombions<lb/>en vn peché irremiſſible, que nous appellons<lb/>peché contre le S. Eſprit, d'autant que nous<lb/>nous priuerions de la grace de Dieu.</orig><reg>de peur que ne tombions en un péché irrémissible, que nous appelons péché contre le S. Esprit, d'autant que nous nous priverions de la grâce de Dieu.</reg></seg></p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s360"><orig><lb/>Matt.22.<lb/>v. 31.</orig><reg>Matt.22. v. 31.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s361"><orig><lb/>1. Iean.</orig><reg>1. Jean.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s362"><orig>5.<lb/>v. 16.</orig><reg>5. v. 16.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s363"><orig>20.</orig><reg>20.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s360"><orig><lb/><ref type="bible" cRef="Mt 22,31">Matt.22.<lb/>v. 31</ref>.</orig><reg>Matt.22. v. 31.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s361"><orig><lb/><ref type="bible" cRef="1Jn 5,16" xml:id="lavrayeconfrerie00ld_s361_ref1" next="#lavrayeconfrerie00ld_s362_ref1">1. Iean.</ref></orig><reg>1. Jean.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s362"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s362_ref1" prev="#lavrayeconfrerie00ld_s361_ref1">5.<lb/>v. 16</ref>.</orig><reg>5. v. 16.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s363"><orig>20.</orig><reg>20.</reg></seg></p>
         </note>
         <p><seg xml:id="lavrayeconfrerie00ld_s364"><orig><lb/>Dieu, auſſi, ne ſe vangeroit il point de ce<lb/>que nous aurions tous les iours barboté l'O¬<lb/>raiſon Dominicale, &amp; le Symbole de noſtre<lb/>foy, ſans aucune intelligence,</orig><reg>Dieu, aussi, ne se vengerait il point de ce que nous aurions tous les jours barboté l'Oraison Dominicale, et le Symbole de notre foi, sans aucune intelligence,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s365"><orig>ſans y mettre<lb/>noſtre affection, ſans que noſtre eſprit y pen¬<lb/>ſe? ſuyuant ce que dict ſainct Paul, ie prieray<lb/>d'eſprit, mais ie prieray auſſi d'intelligence,</orig><reg>sans y mettre notre affection, sans que notre esprit y pense? suivant ce que dit saint Paul, je prierai d'esprit, mais je prierai aussi d'intelligence,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s366"><orig>ie<lb/>chanteray d'eſprit, mais ie chanteray auſſi<lb/>d'intelligence.</orig><reg>je chanterai d'esprit, mais je chanterai aussi d'intelligence.</reg></seg></p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s367"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s368"><orig>14.<lb/>v. 14.</orig><reg>14. v. 14.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s369"><orig>15.</orig><reg>15.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s367"><orig><lb/><ref type="bible" cRef="1Co 14,14" xml:id="lavrayeconfrerie00ld_s367_ref1" next="#lavrayeconfrerie00ld_s368_ref1">1. Cor.</ref></orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s368"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s368_ref1" prev="#lavrayeconfrerie00ld_s367_ref1">14.<lb/>v. 14</ref>.</orig><reg>14. v. 14.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s369"><orig>15.</orig><reg>15.</reg></seg></p>
         </note>
         <p><seg xml:id="lavrayeconfrerie00ld_s370"><orig><lb/>uiIl faut dõc que nous embraſſions de cœur<lb/>&amp; d'affection, la foy en Dieu, &amp; en ſon fils Ie¬<lb/>ſus Chriſt, lequel nous promet, qu'il ſera no¬<lb/>ſtre frere; ſans auoir eſgard à aucun merite,</orig><reg>Il faut donc que nous embrassions de cœur et d'affection, la foi en Dieu, et en son fils Jésus Christ, lequel nous promet, qu'il sera notre frère; sans avoir égard à aucun mérite,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s371"><orig>ne<lb/>noſtre dignité, &amp; ne faut pas que nous en<lb/>ayons aucune defiance, ne doute, car ſainct<lb/>Iaques dit, que l'homme incertain ne doit<lb/>rien attendre de Dieu,</orig><reg>ne notre dignité, et ne faut pas que nous en ayons aucune défiance, ne doute, car saint Jacques dit, que l'homme incertain ne doit rien attendre de Dieu,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s372"><orig>de tout ce qu'il luy de¬<lb/>mande.</orig><reg>de tout ce qu'il lui demande.</reg></seg></p>
         <note>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s373">
-              <orig><lb/>Iaques 1.<lb/>v. 6. 7.</orig>
+              <orig><lb/><ref type="bible" cRef="Jc 1,6">Iaques 1.<lb/>v. 6</ref>. 7.</orig>
               <reg>Jacques 1. v. 6. 7.</reg>
             </seg>
           </p>
         </note>
-        <p><note><p><seg xml:id="lavrayeconfrerie00ld_s380"><orig><lb/>Matt.</orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s381"><orig>14.<lb/>v. 30.</orig><reg>14. v. 30.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s382"><orig>31.</orig><reg>31.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s374"><orig><lb/>L'exemple en eſt en ſainct Pierre, auquel<lb/>Ieſus Chriſt ayant commandé deſcendre de<lb/>ſa barque &amp; venir à luy par deſſus l'eau, le fiſt,<fw type="quiremarks"><lb/>mais</fw><pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$30/canvas"/><milestone unit="page" n="25"/><lb/>mais lors qu'il fut à-my chemin, &amp; que les<lb/>vents &amp; les vagues s'enflerent, il commença<lb/>à auoir peur &amp; s'enfondrer dedans l'eau, en<lb/>danger d'eſtre noyé.</orig><reg>L'exemple en est en saint Pierre, auquel Jésus Christ ayant commandé descendre de sa barque et venir à lui par-dessus l'eau, le fit, mais lorsqu'il fut à mi-chemin, et que les vents et les vagues s'enflèrent, il commença à avoir peur et s'enfondrer dedans l'eau, en danger d'être noyé.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s375"><orig>Cela fut cauſe de le faire<lb/>crier à Ieſus Chriſt, qu'il le ſauuaſt.</orig><reg>Cela fut cause de le faire crier à Jésus Christ, qu'il le sauvât.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s376"><orig>Surquoy<lb/>Ieſus Chriſt pour luy faire entẽdre l'occaſion<lb/>de cela, luy diſt, ô homme de petite foy, pour¬<lb/>quoy as tu doute?</orig><reg>Sur quoi Jésus Christ pour lui faire entendre l'occasion de cela, lui dit, ô homme de petite foi, pourquoi as tu douté?</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s377"><orig>Cõme s'il luy euſt dit que<lb/>l'occaſion du danger où il ſe trouuoit, proue¬<lb/>noit de ce, qu'il ne s'eſtoit pas du tout aſſeuré<lb/>ſur ſa parole qu'il luy auoit ditte,</orig><reg>Comme s'il lui eût dit que l'occasion du danger où il se trouvait, provenait de ce, qu'il ne s'était pas du tout assuré sur sa parole qu'il lui avait dite,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s378"><orig>&amp; aux au¬<lb/>tres Apoſtres, Que s'ils auoient foy autant<lb/>gros qu'vn grain de ſemence de mouſtarde,<lb/>ils diroient à ceſte montagne trauerſe d'icy,<lb/>là, &amp; elle trauerſeroit,</orig><reg>et aux autres Apôtres, Que s'ils avaient foi autant gros qu'un grain de semence de moutarde, ils diraient à cette montagne traverse d'ici, là, et elle traverserait,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s379"><orig>&amp; rien ne leur ſeroit im¬<lb/>poſſible.</orig><reg>et rien ne leur serait impossible.</reg></seg></p>
+        <p><note><p><seg xml:id="lavrayeconfrerie00ld_s380"><orig><lb/><ref type="bible" cRef="Mt 14,30" xml:id="lavrayeconfrerie00ld_s380_ref1" next="#lavrayeconfrerie00ld_s381_ref1">Matt.</ref></orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s381"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s381_ref1" prev="#lavrayeconfrerie00ld_s380_ref1">14.<lb/>v. 30</ref>.</orig><reg>14. v. 30.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s382"><orig>31.</orig><reg>31.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s374"><orig><lb/>L'exemple en eſt en ſainct Pierre, auquel<lb/>Ieſus Chriſt ayant commandé deſcendre de<lb/>ſa barque &amp; venir à luy par deſſus l'eau, le fiſt,<fw type="quiremarks"><lb/>mais</fw><pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0031.jp2/full/max/0/default.jpg" n="31" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$30/canvas"/><milestone unit="page" n="25"/><lb/>mais lors qu'il fut à-my chemin, &amp; que les<lb/>vents &amp; les vagues s'enflerent, il commença<lb/>à auoir peur &amp; s'enfondrer dedans l'eau, en<lb/>danger d'eſtre noyé.</orig><reg>L'exemple en est en saint Pierre, auquel Jésus Christ ayant commandé descendre de sa barque et venir à lui par-dessus l'eau, le fit, mais lorsqu'il fut à mi-chemin, et que les vents et les vagues s'enflèrent, il commença à avoir peur et s'enfondrer dedans l'eau, en danger d'être noyé.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s375"><orig>Cela fut cauſe de le faire<lb/>crier à Ieſus Chriſt, qu'il le ſauuaſt.</orig><reg>Cela fut cause de le faire crier à Jésus Christ, qu'il le sauvât.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s376"><orig>Surquoy<lb/>Ieſus Chriſt pour luy faire entẽdre l'occaſion<lb/>de cela, luy diſt, ô homme de petite foy, pour¬<lb/>quoy as tu doute?</orig><reg>Sur quoi Jésus Christ pour lui faire entendre l'occasion de cela, lui dit, ô homme de petite foi, pourquoi as tu douté?</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s377"><orig>Cõme s'il luy euſt dit que<lb/>l'occaſion du danger où il ſe trouuoit, proue¬<lb/>noit de ce, qu'il ne s'eſtoit pas du tout aſſeuré<lb/>ſur ſa parole qu'il luy auoit ditte,</orig><reg>Comme s'il lui eût dit que l'occasion du danger où il se trouvait, provenait de ce, qu'il ne s'était pas du tout assuré sur sa parole qu'il lui avait dite,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s378"><orig>&amp; aux au¬<lb/>tres Apoſtres, Que s'ils auoient foy autant<lb/>gros qu'vn grain de ſemence de mouſtarde,<lb/>ils diroient à ceſte montagne trauerſe d'icy,<lb/>là, &amp; elle trauerſeroit,</orig><reg>et aux autres Apôtres, Que s'ils avaient foi autant gros qu'un grain de semence de moutarde, ils diraient à cette montagne traverse d'ici, là, et elle traverserait,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s379"><orig>&amp; rien ne leur ſeroit im¬<lb/>poſſible.</orig><reg>et rien ne leur serait impossible.</reg></seg></p>
         <p><seg xml:id="lavrayeconfrerie00ld_s383"><orig><lb/>Sainct Iean dit, ie vous eſcrits ces choſes,<lb/>afin que vous ſçachiez que vous auez la vie<lb/>eternelle, Vous qui croyez au nom du fils de<lb/>Dieu.</orig><reg>Saint Jean dit, je vous écris ces choses, afin que vous sachiez que vous avez la vie éternelle, Vous qui croyez au nom du fils de Dieu.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s384"><orig>Et ceſte eſt l'aſſeurance que nous auons<lb/>enuers Dieu, Que ſi nous demandons quel¬<lb/>que choſe ſelon ſa volonté;</orig><reg>Et cette est l'assurance que nous avons envers Dieu, Que si nous demandons quelque chose selon sa volonté;</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s385"><orig>Il nous oyt, &amp; ſi<lb/>nous ſçauons qu'il nous oyt, Quoy que nous<lb/>luy demandions, nous ſçauons que nous l'ob¬<lb/>tenons.</orig><reg>Il nous oit, et si nous savons qu'il nous oit, Quoi que nous lui demandions, nous savons que nous l'obtenons.</reg></seg></p>
-        <p><seg xml:id="lavrayeconfrerie00ld_s386"><orig><lb/>Or ceſte aſſeurance, eſt de la foy, laquelle<lb/>il baille à ceux qu'il a auparauant cogneus,<lb/>leſquels il a predeſtinez à eſtre faicts confor¬<lb/>mes à l'image de ſon Fils, afin qu'il ſoit le pre¬<lb/>mier nay entre pluſieurs freres.</orig><reg>Or cette assurance, est de la foi, laquelle il baille à ceux qu'il a auparavant connus, lesquels il a prédestinés à être faits conformes à l'image de son Fils, afin qu'il soit le premier né entre plusieurs frères.</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s388"><orig><lb/>Matt.17.<lb/>v. 20.</orig><reg>Matt.17. v. 20.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s389"><orig><lb/>Iehan 3.<lb/>v. 22.</orig><reg>Jean 3. v. 22.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s390"><orig><lb/>Iehan.</orig><reg>Jean.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s391"><orig>5.<lb/>v. 14.</orig><reg>5. v. 14.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s392"><orig>15.</orig><reg>15.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s393"><orig><lb/>Rom.</orig><reg>Rom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s394"><orig>8. v.<lb/>28.</orig><reg>8. v. 28.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s395"><orig><lb/>Ibid. v. 29.</orig><reg>Ibid. v. 29.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s387"><orig>Et ceux qu'il<lb/>a predeſtinez il les a auſſi appellez, &amp; ceux<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$31/canvas"/><milestone unit="page" n="26"/><lb/>qu'il a appellez il les a auſſi iuſtifiez, &amp; ceux<lb/>qu'il à iuſtifiez, il les a auſſi glorifiez.</orig><reg>Et ceux qu'il a prédestinés il les a aussi appelés, et ceux qu'il a appelés il les a aussi justifiés, et ceux qu'il a justifiés, il les a aussi glorifiés.</reg></seg></p>
+        <p><seg xml:id="lavrayeconfrerie00ld_s386"><orig><lb/>Or ceſte aſſeurance, eſt de la foy, laquelle<lb/>il baille à ceux qu'il a auparauant cogneus,<lb/>leſquels il a predeſtinez à eſtre faicts confor¬<lb/>mes à l'image de ſon Fils, afin qu'il ſoit le pre¬<lb/>mier nay entre pluſieurs freres.</orig><reg>Or cette assurance, est de la foi, laquelle il baille à ceux qu'il a auparavant connus, lesquels il a prédestinés à être faits conformes à l'image de son Fils, afin qu'il soit le premier né entre plusieurs frères.</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s388"><orig><lb/><ref type="bible" cRef="Mt 17,20">Matt.17.<lb/>v. 20</ref>.</orig><reg>Matt.17. v. 20.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s389"><orig><lb/><ref type="bible" cRef="Jn 3,22">Iehan 3.<lb/>v. 22</ref>.</orig><reg>Jean 3. v. 22.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s390"><orig><lb/><ref type="bible" cRef="Jn 5,14" xml:id="lavrayeconfrerie00ld_s390_ref1" next="#lavrayeconfrerie00ld_s391_ref1">Iehan.</ref></orig><reg>Jean.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s391"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s391_ref1" prev="#lavrayeconfrerie00ld_s390_ref1">5.<lb/>v. 14</ref>.</orig><reg>5. v. 14.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s392"><orig>15.</orig><reg>15.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s393"><orig><lb/><ref type="bible" cRef="Rm 8,28" xml:id="lavrayeconfrerie00ld_s393_ref1" next="#lavrayeconfrerie00ld_s394_ref1">Rom.</ref></orig><reg>Rom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s394"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s394_ref1" prev="#lavrayeconfrerie00ld_s393_ref1">8. v.<lb/>28</ref>.</orig><reg>8. v. 28.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s395"><orig><lb/>Ibid. v. 29.</orig><reg>Ibid. v. 29.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s387"><orig>Et ceux qu'il<lb/>a predeſtinez il les a auſſi appellez, &amp; ceux<fw type="quiremarks"><lb/>D</fw><pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0032.jp2/full/max/0/default.jpg" n="32" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$31/canvas"/><milestone unit="page" n="26"/><lb/>qu'il a appellez il les a auſſi iuſtifiez, &amp; ceux<lb/>qu'il à iuſtifiez, il les a auſſi glorifiez.</orig><reg>Et ceux qu'il a prédestinés il les a aussi appelés, et ceux qu'il a appelés il les a aussi justifiés, et ceux qu'il a justifiés, il les a aussi glorifiés.</reg></seg></p>
         <p><seg xml:id="lavrayeconfrerie00ld_s396"><orig><lb/>Ne pretendons donc pas obtenir la remiſ¬<lb/>ſion des pechez par nos propres œuures, rei¬<lb/>gles &amp; confreries &amp; autres inuẽtions, que les<lb/>ignorãs penſent meritoires &amp; ſatisfactoires,<lb/>fondans ſur icelles leur iuſtification:</orig><reg>Ne prétendons donc pas obtenir la rémission des péchés par nos propres œuvres, règles et confréries et autres inventions, que les ignorants pensent méritoires et satisfactoires, fondant sur icelles leur justification:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s397"><orig>Mais biẽ<lb/>par ceſte reigle &amp; confrerie de Ieſus Chriſt.</orig><reg>Mais bien par cette règle et confrérie de Jésus Christ.</reg></seg></p>
         <p><seg xml:id="lavrayeconfrerie00ld_s398"><orig><lb/>Sainct Paul aux Philippiens, reiette &amp; con¬<lb/>damne tous ſes merites, iuſtifications &amp; ſain¬<lb/>cteté de vie qu'il auoit en ſon Iudaiſme, di¬<lb/>ſant, ſelon la reigle i'eſtois Phariſien,</orig><reg>Saint Paul aux Philippiens, rejette et condamne tous ses mérites, justifications et sainteté de vie qu'il avait en son Judaïsme, disant, selon la règle j'étais Pharisien,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s399"><orig>Hebrieu<lb/>des Hebrieux, Iſraëlite de race, de la tribut de<lb/>Benjamin, eſtant irreprehenſible ſelon la Iu¬<lb/>ſtice qui eſt en la loy:</orig><reg>Hébreu des Hébreux, Israélite de race, de la tribu de Benjamin, étant irrépréhensible selon la Justice qui est en la loi:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s400"><orig>Mais ce qui m'eſtoit à<lb/>gaing &amp; aduantage, ie l'ay reputé à dom¬<lb/>mage pour l'amour de Chriſt:</orig><reg>Mais ce qui m'était à gain et avantage, je l'ai réputé à dommage pour l'amour de Christ:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s401"><orig>I'eſtime<lb/>vrayement toutes choſes eſtre à domma¬<lb/>ge, pour l'excellence de la cognoiſſan¬<lb/>ce de Ieſus Chriſt monſeigneur, pour l'a¬<lb/>mour duquel i'ay reputé toutes choſes à dõ¬<lb/>mage,</orig><reg>J'estime vraiment toutes choses être à dommage, pour l'excellence de la connaissance de Jésus Christ monseigneur, pour l'amour duquel j'ai réputé toutes choses à dommage,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s402"><orig>&amp; les tiens comme fiente, afin que ie<lb/>gaigne Chriſt, &amp; que ie ſoys trouué en icelle,<lb/>n'ayãt point ma iuſtice qui eſt de la loy, mais<lb/>celle de la foy,</orig><reg>et les tiens comme fiente, afin que je gagne Christ, et que je sois trouvé en icelle, n'ayant point ma justice qui est de la loi, mais celle de la foi,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s403"><orig>à ſçauoir la iuſtice qui eſt en la<lb/>foy.</orig><reg>à savoir la justice qui est en la foi.</reg></seg></p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s404"><orig><lb/>Philip.</orig><reg>Philip.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s405"><orig>3.<lb/>v. 5. 6. 7. 8.<lb/>9.</orig><reg>3. v. 5. 6. 7. 8. 9.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s404"><orig><lb/><ref type="bible" cRef="Ph 3,5" xml:id="lavrayeconfrerie00ld_s404_ref1" next="#lavrayeconfrerie00ld_s405_ref1">Philip.</ref></orig><reg>Philip.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s405"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s405_ref1" prev="#lavrayeconfrerie00ld_s404_ref1">3.<lb/>v. 5</ref>. 6. 7. 8.<lb/>9.</orig><reg>3. v. 5. 6. 7. 8. 9.</reg></seg></p>
         </note>
         <p>
           <note>
-            <p><seg xml:id="lavrayeconfrerie00ld_s407"><orig><lb/>Ephe.</orig><reg>Ephe.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s408"><orig>2. v.<lb/>3. 4. 5.</orig><reg>2. v. 3. 4. 5.</reg></seg></p>
+            <p><seg xml:id="lavrayeconfrerie00ld_s407"><orig><lb/><ref type="bible" cRef="Ep 2,3" xml:id="lavrayeconfrerie00ld_s407_ref1" next="#lavrayeconfrerie00ld_s408_ref1">Ephe.</ref></orig><reg>Ephe.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s408"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s408_ref1" prev="#lavrayeconfrerie00ld_s407_ref1">2. v.<lb/>3</ref>. 4. 5.</orig><reg>2. v. 3. 4. 5.</reg></seg></p>
           </note>
           <seg xml:id="lavrayeconfrerie00ld_s406">
             <orig><lb/>Ce que ſainct Paul magnifie tant la Iuſtice<lb/>que nous auons de ceſte foy, &amp; qu'il abbaiſſe<lb/>la iuſtice de la loy, c'eſt pour ce qu'il n'y à<lb/>rien en nous qui nous puiſſe faire enfans de<lb/>Dieu; ainſi qu'il ſe voit par les teſmoignages<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0033.jp2/full/max/0/default.jpg" n="33" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$32/canvas"/><milestone unit="page" n="27"/><lb/>de la parole de Dieu.</orig>
@@ -1915,21 +1922,21 @@
               <reg>106.</reg>
             </seg>
           </p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s418"><orig><lb/>Rom.</orig><reg>Rom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s419"><orig>5.<lb/>Tite 3.</orig><reg>5. Tite 3.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s418"><orig><lb/><ref type="bible" cRef="Rm 5" xml:id="lavrayeconfrerie00ld_s418_ref1" next="#lavrayeconfrerie00ld_s419_ref1">Rom.</ref></orig><reg>Rom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s419"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s419_ref1" prev="#lavrayeconfrerie00ld_s418_ref1">5.</ref><lb/><ref type="bible" cRef="Tt 3">Tite 3.</ref></orig><reg>5. Tite 3.</reg></seg></p>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s420">
               <orig><lb/>Tertulien<lb/>en l'Apo¬<lb/>logetiq.</orig>
               <reg>Tertullien en l'Apologétiq.</reg>
             </seg>
           </p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s421"><orig><lb/>Luc.</orig><reg>Luc.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s422"><orig>17. v.<lb/>10.</orig><reg>17. v. 10.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s421"><orig><lb/><ref type="bible" cRef="Lc 17,10" xml:id="lavrayeconfrerie00ld_s421_ref1" next="#lavrayeconfrerie00ld_s422_ref1">Luc.</ref></orig><reg>Luc.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s422"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s422_ref1" prev="#lavrayeconfrerie00ld_s421_ref1">17. v.<lb/>10</ref>.</orig><reg>17. v. 10.</reg></seg></p>
           <p>
             <seg xml:id="lavrayeconfrerie00ld_s423">
-              <orig><lb/>Oſee 13.<lb/>v. 14.</orig>
+              <orig><lb/><ref type="bible" cRef="Os 13,14">Oſee 13.<lb/>v. 14</ref>.</orig>
               <reg>Osée 13. v. 14.</reg>
             </seg>
           </p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s424"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s425"><orig>15.<lb/>v. 55.</orig><reg>15. v. 55.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s426"><orig>57.</orig><reg>57.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s424"><orig><lb/><ref type="bible" cRef="1Co 15,55" xml:id="lavrayeconfrerie00ld_s424_ref1" next="#lavrayeconfrerie00ld_s425_ref1">1. Cor.</ref></orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s425"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s425_ref1" prev="#lavrayeconfrerie00ld_s424_ref1">15.<lb/>v. 55</ref>.</orig><reg>15. v. 55.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s426"><orig>57.</orig><reg>57.</reg></seg></p>
         </note>
         <pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0034.jp2/full/max/0/default.jpg" n="34" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$33/canvas"/>
         <milestone unit="page" n="28"/>
@@ -1940,14 +1947,14 @@
           </seg>
         </p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s428"><orig><lb/>Hebr.</orig><reg>Hebr.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s429"><orig>13.<lb/>v. 15.</orig><reg>13. v. 15.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s430"><orig>18.</orig><reg>18.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s428"><orig><lb/><ref type="bible" cRef="He 13,15" xml:id="lavrayeconfrerie00ld_s428_ref1" next="#lavrayeconfrerie00ld_s429_ref1">Hebr.</ref></orig><reg>Hebr.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s429"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s429_ref1" prev="#lavrayeconfrerie00ld_s428_ref1">13.<lb/>v. 15</ref>.</orig><reg>13. v. 15.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s430"><orig>18.</orig><reg>18.</reg></seg></p>
         </note>
         <p><seg xml:id="lavrayeconfrerie00ld_s431"><orig><lb/>Ne ſoyons point negligẽs, dit ſainct Chry¬<lb/>ſoſtome; à noſtre propre ſalut, Que noſtre pa¬<lb/>role ſoit de choſes ſpirituelles, &amp; que l'vn prẽ¬<lb/>ne en ſes mains le liure de Dieu,</orig><reg>Ne soyons point négligents, dit saint Chrysostome; à notre propre salut, Que notre parole soit de choses spirituelles, et que l'un prenne en ses mains le livre de Dieu,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s432"><orig>&amp; qu'en ap¬<lb/>pellant ſes prochains, il arrouſe de diuines pa¬<lb/>roles ſon ame, &amp; de celle des aſſiſtãs, afin que<lb/>ainſi nous puiſſions chaſſer les trahiſons &amp;<lb/>aguets du diable.</orig><reg>et qu'en appelant ses prochains, il arrose de divines paroles son âme, et de celle des assistants, afin que ainsi nous puissions chasser les trahisons et aguets du diable.</reg></seg></p>
         <note>
           <p><seg xml:id="lavrayeconfrerie00ld_s433"><orig><lb/>Sur Gene¬<lb/>ſe hom.</orig><reg>Sur Genèse hom.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s434"><orig>5.<lb/>tome 6.<lb/>c. 1.</orig><reg>5. tome 6. c. 1.</reg></seg></p>
         </note>
-        <p><seg xml:id="lavrayeconfrerie00ld_s435"><orig><lb/>En ce faiſant, Dieu augmentera noſtre foy,<lb/>laquelle nous mortifiera à tout peché &amp; en¬<lb/>gendrera en nous droite penitence, qui nous<lb/>fera produire de bonnes œuures &amp; charita¬<lb/>bles qui luy ſeront aggreables,</orig><reg>En ce faisant, Dieu augmentera notre foi, laquelle nous mortifiera à tout péché et engendrera en nous droite pénitence, qui nous fera produire de bonnes œuvres et charitables qui lui seront agréables,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s436"><orig>par noſtre<lb/>Seigneur Ieſus-Chriſt, car le principal œu¬<lb/>ure du chreſtien apres l'amour de Dieu, eſt<lb/>charité ſelon que la deſcrit S. Paul aux Co¬<lb/>rinthiens 13. chap. de la premiere Epiſtre.</orig><reg>par notre Seigneur Jésus-Christ, car le principal œuvre du chrétien après l'amour de Dieu, est charité selon que la décrit S. Paul aux Corinthiens 13. chap. de la première Épître.</reg></seg></p>
-        <p><seg xml:id="lavrayeconfrerie00ld_s437"><orig><lb/>Nous ſerõs ſoigneux de garder l'vnité d'eſ¬<lb/>prit par le lien de paix, afin qu'il n'y ayt point<lb/>de diuiſion au corps, ains que les membres<lb/>ayent vn ſoin mutuël,</orig><reg>Nous serons soigneux de garder l'unité d'esprit par le lien de paix, afin qu'il n'y ait point de division au corps, ains que les membres aient un soin mutuel,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s438"><orig>priãs en tout temps les<lb/>vns pour les autres, ayans les reins ceints de<lb/>verité, &amp; eſtans veſtus du halecret de iuſtice,<lb/>les pieds chauſſez de la preparation de l'Euã¬<lb/>gile de paix.</orig><reg>priant en tout temps les uns pour les autres, ayant les reins ceints de vérité, et étant vêtus du halecret de justice, les pieds chaussés de la préparation de l'Évangile de paix.</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s441"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s442"><orig>1.<lb/>v. 10.</orig><reg>1. v. 10.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s443"><orig><lb/>Epheſ.</orig><reg>Ephes.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s444"><orig>4. v.<lb/>3. 13.</orig><reg>4. v. 3. 13.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s445"><orig>14.</orig><reg>14.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s446"><orig><lb/>15.</orig><reg>15.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s447"><orig>16.</orig><reg>16.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s448"><orig>17.</orig><reg>17.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s439"><orig>Prenãs le bouclier de la foy pour<lb/>eſteindre les dards enflammez du malin: auſ¬<lb/>ſi le heaume de ſalut &amp; le glaiue de l'eſprit,<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$34/canvas"/><milestone unit="page" n="29"/><lb/>qui eſt la parolle de Dieu.</orig><reg>Prenant le bouclier de la foi pour éteindre les dards enflammés du malin: aussi le heaume de salut et le glaive de l'esprit, qui est la parole de Dieu.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s440"><orig>Ce ſont les armes<lb/>de Dieu pour reſiſter en ces iours mauuais &amp;<lb/>demeurer fermes en ceſte reigle &amp; cõfrerie.</orig><reg>Ce sont les armes de Dieu pour résister en ces jours mauvais et demeurer fermes en cette règle et confrérie.</reg></seg></p>
+        <p><seg xml:id="lavrayeconfrerie00ld_s435"><orig><lb/>En ce faiſant, Dieu augmentera noſtre foy,<lb/>laquelle nous mortifiera à tout peché &amp; en¬<lb/>gendrera en nous droite penitence, qui nous<lb/>fera produire de bonnes œuures &amp; charita¬<lb/>bles qui luy ſeront aggreables,</orig><reg>En ce faisant, Dieu augmentera notre foi, laquelle nous mortifiera à tout péché et engendrera en nous droite pénitence, qui nous fera produire de bonnes œuvres et charitables qui lui seront agréables,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s436"><orig>par noſtre<lb/>Seigneur Ieſus-Chriſt, car le principal œu¬<lb/>ure du chreſtien apres l'amour de Dieu, eſt<lb/>charité ſelon que la deſcrit S. Paul aux <ref type="bible" cRef="1Co 13">Co¬<lb/>rinthiens 13. chap. de la premiere Epiſtre</ref>.</orig><reg>par notre Seigneur Jésus-Christ, car le principal œuvre du chrétien après l'amour de Dieu, est charité selon que la décrit S. Paul aux Corinthiens 13. chap. de la première Épître.</reg></seg></p>
+        <p><seg xml:id="lavrayeconfrerie00ld_s437"><orig><lb/>Nous ſerõs ſoigneux de garder l'vnité d'eſ¬<lb/>prit par le lien de paix, afin qu'il n'y ayt point<lb/>de diuiſion au corps, ains que les membres<lb/>ayent vn ſoin mutuël,</orig><reg>Nous serons soigneux de garder l'unité d'esprit par le lien de paix, afin qu'il n'y ait point de division au corps, ains que les membres aient un soin mutuel,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s438"><orig>priãs en tout temps les<lb/>vns pour les autres, ayans les reins ceints de<lb/>verité, &amp; eſtans veſtus du halecret de iuſtice,<lb/>les pieds chauſſez de la preparation de l'Euã¬<lb/>gile de paix.</orig><reg>priant en tout temps les uns pour les autres, ayant les reins ceints de vérité, et étant vêtus du halecret de justice, les pieds chaussés de la préparation de l'Évangile de paix.</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s441"><orig><lb/><ref type="bible" cRef="1Co 1,10" xml:id="lavrayeconfrerie00ld_s441_ref1" next="#lavrayeconfrerie00ld_s442_ref1">1. Cor.</ref></orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s442"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s442_ref1" prev="#lavrayeconfrerie00ld_s441_ref1">1.<lb/>v. 10</ref>.</orig><reg>1. v. 10.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s443"><orig><lb/><ref type="bible" cRef="Ep 4,3" xml:id="lavrayeconfrerie00ld_s443_ref1" next="#lavrayeconfrerie00ld_s444_ref1">Epheſ.</ref></orig><reg>Ephes.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s444"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s444_ref1" prev="#lavrayeconfrerie00ld_s443_ref1">4. v.<lb/>3</ref>. 13.</orig><reg>4. v. 3. 13.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s445"><orig>14.</orig><reg>14.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s446"><orig><lb/>15.</orig><reg>15.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s447"><orig>16.</orig><reg>16.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s448"><orig>17.</orig><reg>17.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s439"><orig>Prenãs le bouclier de la foy pour<lb/>eſteindre les dards enflammez du malin: auſ¬<lb/>ſi le heaume de ſalut &amp; le glaiue de l'eſprit,<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0035.jp2/full/max/0/default.jpg" n="35" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$34/canvas"/><milestone unit="page" n="29"/><lb/>qui eſt la parolle de Dieu.</orig><reg>Prenant le bouclier de la foi pour éteindre les dards enflammés du malin: aussi le heaume de salut et le glaive de l'esprit, qui est la parole de Dieu.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s440"><orig>Ce ſont les armes<lb/>de Dieu pour reſiſter en ces iours mauuais &amp;<lb/>demeurer fermes en ceſte reigle &amp; cõfrerie.</orig><reg>Ce sont les armes de Dieu pour résister en ces jours mauvais et demeurer fermes en cette règle et confrérie.</reg></seg></p>
         <p><seg xml:id="lavrayeconfrerie00ld_s449"><orig><lb/>Nous fuyrons &amp; deteſterons toutes autres<lb/>reigles ſectes &amp; confreries comme contrai¬<lb/>res à ceſte reigle &amp; confrerie de Ieſus-Chriſt,<lb/>reprouuees &amp; condamnees par les loix diui¬<lb/>nes &amp; humaines,</orig><reg>Nous fuirons et détesterons toutes autres règles sectes et confréries comme contraires à cette règle et confrérie de Jésus-Christ, réprouvées et condamnées par les lois divines et humaines,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s450"><orig>forgees par les Idolaſtres &amp;<lb/>ſuperſticieux, qui n'ont apporté &amp; n'apportẽt<lb/>que ligues, diuiſions &amp; monopoles entre les<lb/>chreſtiens qui n'ont qu'vne reigle &amp; confre¬<lb/>rie de &amp; ſous leur chef &amp; patron Ieſus Chriſt,</orig><reg>forgées par les Idolâtres et superstitieux, qui n'ont apporté et n'apportent que ligues, divisions et monopoles entre les chrétiens qui n'ont qu'une règle et confrérie de et sous leur chef et patron Jésus Christ,</reg></seg><seg xml:id="lavrayeconfrerie00ld_s451"><orig><lb/>ſuyuant ce qu'il dit luy meſme qu'il prioit<lb/>pour tous ceux qui croiroient en luy, afin<lb/>qu'ils fuſſent vn, ainſi q̃ ſon pere eſt en luy, &amp;<lb/>luy en ſon pere,</orig><reg>suivant ce qu'il dit lui-même qu'il priait pour tous ceux qui croiraient en lui, afin qu'ils fussent un, ainsi que son père est en lui, et lui en son père,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s452"><orig>afin qu'ils ſoient vn en Dieu.</orig><reg>afin qu'ils soient un en Dieu.</reg></seg></p>
         <lg>
           <l>
@@ -1994,10 +2001,10 @@
           </seg>
         </p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s460"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s461"><orig>12<lb/>v. 25.</orig><reg>12 v. 25.</reg></seg></p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s462"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s463"><orig>6.<lb/>v. 15.</orig><reg>6. v. 15.</reg></seg></p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s464"><orig><lb/>1. Cor.</orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s465"><orig>8.<lb/>v. 6.</orig><reg>8. v. 6.</reg></seg></p>
-          <p><seg xml:id="lavrayeconfrerie00ld_s466"><orig><lb/>Ibidem 1.<lb/>Cor.</orig><reg>Ibidem 1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s467"><orig>1. v.<lb/>12.</orig><reg>1. v. 12.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s468"><orig>13.</orig><reg>13.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s460"><orig><lb/><ref type="bible" cRef="1Co 12,25" xml:id="lavrayeconfrerie00ld_s460_ref1" next="#lavrayeconfrerie00ld_s461_ref1">1. Cor.</ref></orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s461"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s461_ref1" prev="#lavrayeconfrerie00ld_s460_ref1">12<lb/>v. 25</ref>.</orig><reg>12 v. 25.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s462"><orig><lb/><ref type="bible" cRef="1Co 6,15" xml:id="lavrayeconfrerie00ld_s462_ref1" next="#lavrayeconfrerie00ld_s463_ref1">1. Cor.</ref></orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s463"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s463_ref1" prev="#lavrayeconfrerie00ld_s462_ref1">6.<lb/>v. 15</ref>.</orig><reg>6. v. 15.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s464"><orig><lb/><ref type="bible" cRef="1Co 8,6" xml:id="lavrayeconfrerie00ld_s464_ref1" next="#lavrayeconfrerie00ld_s465_ref1">1. Cor.</ref></orig><reg>1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s465"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s465_ref1" prev="#lavrayeconfrerie00ld_s464_ref1">8.<lb/>v. 6</ref>.</orig><reg>8. v. 6.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s466"><orig><lb/>Ibidem <ref type="bible" cRef="1Co 1,12" xml:id="lavrayeconfrerie00ld_s466_ref1" next="#lavrayeconfrerie00ld_s467_ref1">1.<lb/>Cor.</ref></orig><reg>Ibidem 1. Cor.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s467"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s467_ref1" prev="#lavrayeconfrerie00ld_s466_ref1">1. v.<lb/>12</ref>.</orig><reg>1. v. 12.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s468"><orig>13.</orig><reg>13.</reg></seg></p>
         </note>
         <pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0036.jp2/full/max/0/default.jpg" n="36" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$35/canvas"/>
         <milestone unit="page" n="30"/>
@@ -2059,9 +2066,9 @@
             <reg>Il dit encore contre les Sophistes, que babil et jaserie ne doivent être crus sans l'autorité des saintes Écritures.</reg>
           </seg>
         </p>
-        <p><seg xml:id="lavrayeconfrerie00ld_s492"><orig><lb/>Sainct Cyprian dit à Cecile:</orig><reg>Saint Cyprien dit à Cécile:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s493"><orig>Nous ne de¬<lb/>uons pas regarder que c'eſt qu'vn autre de¬<lb/>uant nous à pẽſé bon d'eſtre fait, mais ce que<lb/>Chriſt deuãt tous à fait: car il ne faut pas ſuy¬<lb/>ure la couſtume de l'homme, mais la verité<lb/>de Dieu, d'autant que le Seigneur parle, &amp; dit<lb/>par Eſaye:</orig><reg>Nous ne devons pas regarder que c'est qu'un autre devant nous a pensé bon d'être fait, mais ce que Christ devant tous a fait: car il ne faut pas suivre la coutume de l'homme, mais la vérité de Dieu, d'autant que le Seigneur parle, et dit par Ésaïe:</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s497"><orig><lb/>S. Auguſt.<lb/>au Bapt.<lb/>contre les<lb/>Donatiſt.<lb/>l. 3. c. 9.</orig><reg>S. August. au Bapt. contre les Donatist. l. 3. c. 9.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s498"><orig><lb/>S. Hieroſ¬<lb/>me ſur Ie¬<lb/>rem. ch.</orig><reg>S. Jérôme sur Jerem. ch.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s499"><orig>9.</orig><reg>9.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s500"><orig><lb/>Au Canon<lb/>des De¬<lb/>crets des<lb/>Papes di¬<lb/>ſtinct.</orig><reg>Au Canon des Décrets des Papes distinct.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s501"><orig>9. c.<lb/>Noli. &amp;c.</orig><reg>9. c. Noli. etc.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s502"><orig><lb/>Ego. &amp;c.</orig><reg>Ego. etc.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s503"><orig><lb/>Negare<lb/>diſt.</orig><reg>Negare dist.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s504"><orig>24.<lb/>quæſt.</orig><reg>24. quæst.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s505"><orig>1.<lb/>c. non af¬<lb/>feramus.</orig><reg>1. c. non afferamus.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s506"><orig><lb/>Sur Iere¬<lb/>mie ch.</orig><reg>Sur Jérémie ch.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s507"><orig>9.<lb/>Sur l'epiſt.<lb/>à Tite c. 1.</orig><reg>9. Sur l'epist. à Tite c. 1.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s508"><orig><lb/>Au 2. l. de<lb/>ſes epiſt.</orig><reg>Au 2. l. de ses epist.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s509"><orig><lb/>3. epiſt.</orig><reg>3. epist.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s510"><orig><lb/>Eſaie 29.</orig><reg>Ésaïe 29.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s494"><orig>Ils me font honneur ſans cauſe, en¬<lb/>ſeignans les mandemens &amp; doctrine des hõ¬<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$37/canvas"/><milestone unit="page" n="32"/><lb/>mes, &amp; derechef en l'Euangille, Vous rejettez<lb/>le commandement de Dieu pour eſtablir vo¬<lb/>ſtre tradition.</orig><reg>Ils me font honneur sans cause, enseignant les mandements et doctrine des hommes, et derechef en l'Évangile, Vous rejetez le commandement de Dieu pour établir votre tradition.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s495"><orig>Et pourtant cher frere ſi aucun<lb/>de nos predeceſſeurs, ou par ignorãce, ou par<lb/>ſimpleſſe, n'a pas obſerué ce que le Seigneur<lb/>nous a enſeigné de faire par ſon exemple ou<lb/>doctrine:</orig><reg>Et pourtant cher frère si aucun de nos prédécesseurs, ou par ignorance, ou par simplesse, n'a pas observé ce que le Seigneur nous a enseigné de faire par son exemple ou doctrine:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s496"><orig>Celà luy peut eſtre pardonné par<lb/>l'indulgẽce du Seigneur, mais il ne noꝰ pour¬<lb/>ra eſtre pardonné, à nous qui maintenãt ſom¬<lb/>mes admoneſtez &amp; inſtruicts du Seigneur, &amp;<lb/>auſſi il en faut eſcrire lettres à nos cõpagnons<lb/>que la loy Euangelique &amp; la doctrine du Sei¬<lb/>gneur ſoit gardee par tout.</orig><reg>Cela lui peut être pardonné par l'indulgence du Seigneur, mais il ne nous pourra être pardonné, à nous qui maintenant sommes admonestés et instruits du Seigneur, et aussi il en faut écrire lettres à nos compagnons que la loi Évangélique et la doctrine du Seigneur soit gardée partout.</reg></seg></p>
+        <p><seg xml:id="lavrayeconfrerie00ld_s492"><orig><lb/>Sainct Cyprian dit à Cecile:</orig><reg>Saint Cyprien dit à Cécile:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s493"><orig>Nous ne de¬<lb/>uons pas regarder que c'eſt qu'vn autre de¬<lb/>uant nous à pẽſé bon d'eſtre fait, mais ce que<lb/>Chriſt deuãt tous à fait: car il ne faut pas ſuy¬<lb/>ure la couſtume de l'homme, mais la verité<lb/>de Dieu, d'autant que le Seigneur parle, &amp; dit<lb/>par Eſaye:</orig><reg>Nous ne devons pas regarder que c'est qu'un autre devant nous a pensé bon d'être fait, mais ce que Christ devant tous a fait: car il ne faut pas suivre la coutume de l'homme, mais la vérité de Dieu, d'autant que le Seigneur parle, et dit par Ésaïe:</reg></seg> <note><p><seg xml:id="lavrayeconfrerie00ld_s497"><orig><lb/>S. Auguſt.<lb/>au Bapt.<lb/>contre les<lb/>Donatiſt.<lb/>l. 3. c. 9.</orig><reg>S. August. au Bapt. contre les Donatist. l. 3. c. 9.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s498"><orig><lb/>S. Hieroſ¬<lb/>me ſur <ref type="bible" cRef="Jr 9" xml:id="lavrayeconfrerie00ld_s498_ref1" next="#lavrayeconfrerie00ld_s499_ref1">Ie¬<lb/>rem. ch.</ref></orig><reg>S. Jérôme sur Jerem. ch.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s499"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s499_ref1" prev="#lavrayeconfrerie00ld_s498_ref1">9.</ref></orig><reg>9.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s500"><orig><lb/>Au Canon<lb/>des De¬<lb/>crets des<lb/>Papes di¬<lb/>ſtinct.</orig><reg>Au Canon des Décrets des Papes distinct.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s501"><orig>9. c.<lb/>Noli. &amp;c.</orig><reg>9. c. Noli. etc.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s502"><orig><lb/>Ego. &amp;c.</orig><reg>Ego. etc.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s503"><orig><lb/>Negare<lb/>diſt.</orig><reg>Negare dist.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s504"><orig>24.<lb/>quæſt.</orig><reg>24. quæst.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s505"><orig>1.<lb/>c. non af¬<lb/>feramus.</orig><reg>1. c. non afferamus.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s506"><orig><lb/>Sur <ref type="bible" cRef="Jr 9" xml:id="lavrayeconfrerie00ld_s506_ref1" next="#lavrayeconfrerie00ld_s507_ref1">Iere¬<lb/>mie ch.</ref></orig><reg>Sur Jérémie ch.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s507"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s507_ref1" prev="#lavrayeconfrerie00ld_s506_ref1">9.</ref><lb/>Sur l'epiſt.<lb/>à <ref type="bible" cRef="Tt 1">Tite c. 1.</ref></orig><reg>9. Sur l'epist. à Tite c. 1.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s508"><orig><lb/>Au 2. l. de<lb/>ſes epiſt.</orig><reg>Au 2. l. de ses epist.</reg></seg><seg xml:id="lavrayeconfrerie00ld_s509"><orig><lb/>3. epiſt.</orig><reg>3. epist.</reg></seg></p><p><seg xml:id="lavrayeconfrerie00ld_s510"><orig><lb/><ref type="bible" cRef="Is 29">Eſaie 29.</ref></orig><reg>Ésaïe 29.</reg></seg></p></note><seg xml:id="lavrayeconfrerie00ld_s494"><orig>Ils me font honneur ſans cauſe, en¬<lb/>ſeignans les mandemens &amp; doctrine des hõ¬<pb facs="https://iiif.archive.org/image/iiif/3/lavrayeconfrerie00ld%2Flavrayeconfrerie00ld_jp2.zip%2Flavrayeconfrerie00ld_jp2%2Flavrayeconfrerie00ld_0038.jp2/full/max/0/default.jpg" n="38" corresp="https://iiif.archive.org/iiif/lavrayeconfrerie00ld$37/canvas"/><milestone unit="page" n="32"/><lb/>mes, &amp; derechef en l'Euangille, Vous rejettez<lb/>le commandement de Dieu pour eſtablir vo¬<lb/>ſtre tradition.</orig><reg>Ils me font honneur sans cause, enseignant les mandements et doctrine des hommes, et derechef en l'Évangile, Vous rejetez le commandement de Dieu pour établir votre tradition.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s495"><orig>Et pourtant cher frere ſi aucun<lb/>de nos predeceſſeurs, ou par ignorãce, ou par<lb/>ſimpleſſe, n'a pas obſerué ce que le Seigneur<lb/>nous a enſeigné de faire par ſon exemple ou<lb/>doctrine:</orig><reg>Et pourtant cher frère si aucun de nos prédécesseurs, ou par ignorance, ou par simplesse, n'a pas observé ce que le Seigneur nous a enseigné de faire par son exemple ou doctrine:</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s496"><orig>Celà luy peut eſtre pardonné par<lb/>l'indulgẽce du Seigneur, mais il ne noꝰ pour¬<lb/>ra eſtre pardonné, à nous qui maintenãt ſom¬<lb/>mes admoneſtez &amp; inſtruicts du Seigneur, &amp;<lb/>auſſi il en faut eſcrire lettres à nos cõpagnons<lb/>que la loy Euangelique &amp; la doctrine du Sei¬<lb/>gneur ſoit gardee par tout.</orig><reg>Cela lui peut être pardonné par l'indulgence du Seigneur, mais il ne nous pourra être pardonné, à nous qui maintenant sommes admonestés et instruits du Seigneur, et aussi il en faut écrire lettres à nos compagnons que la loi Évangélique et la doctrine du Seigneur soit gardée partout.</reg></seg></p>
         <note>
-          <p><seg xml:id="lavrayeconfrerie00ld_s511"><orig><lb/>Matt.</orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s512"><orig>15.</orig><reg>15.</reg></seg></p>
+          <p><seg xml:id="lavrayeconfrerie00ld_s511"><orig><lb/><ref type="bible" cRef="Mt 15" xml:id="lavrayeconfrerie00ld_s511_ref1" next="#lavrayeconfrerie00ld_s512_ref1">Matt.</ref></orig><reg>Matt.</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s512"><orig><ref type="bible" xml:id="lavrayeconfrerie00ld_s512_ref1" prev="#lavrayeconfrerie00ld_s511_ref1">15.</ref></orig><reg>15.</reg></seg></p>
         </note>
         <p><seg xml:id="lavrayeconfrerie00ld_s513"><orig><lb/>Ledit S. Cyprian dit encores, Si nous ſom¬<lb/>mes les preſtres de Dieu &amp; de Chriſt, Ie ne<lb/>trouue pas que nous deuions plus enſuyure<lb/>perſonne que Dieu &amp; Chriſt,</orig><reg>Ledit S. Cyprien dit encore, Si nous sommes les prêtres de Dieu et de Christ, Je ne trouve pas que nous devions plus ensuivre personne que Dieu et Christ,</reg></seg> <seg xml:id="lavrayeconfrerie00ld_s514"><orig>Veu principal¬<lb/>lement qu'il dit en l'Euangille, Ie ſuis la lu¬<lb/>miere du monde, Celuy qui me ſuyt ne che¬<lb/>minera point en tenebres, mais aura la lumie¬<lb/>re de vie.</orig><reg>Vu principalement qu'il dit en l'Évangile, Je suis la lumière du monde, Celui qui me suit ne cheminera point en ténèbres, mais aura la lumière de vie.</reg></seg></p>
         <p rend="styled">

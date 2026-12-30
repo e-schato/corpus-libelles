@@ -14,5 +14,10 @@ attribut, elle vient des outils décrits dans l'en-tête (`<appInfo>`).
 `@cert="low"` signale une normalisation automatique incertaine. Les sauts de page (`<pb>`) renvoient aux images
 IIIF de la bibliothèque qui conserve l'exemplaire.
 
+Les références à la Bible, dans le texte ou en marge, sont balisées dans `<orig>` : `<ref type="bible" cRef="Is 42">Eſaie 42.</ref>`.
+`@cRef` donne le livre, le chapitre et, si l'imprimé le dit, le verset (`1Co 6,15`) ; l'en-tête (`<refsDecl>`) explique les sigles et la
+numérotation. `//ref[@cRef]` les compte toutes : une référence partagée entre deux segments est en deux balises, dont la première seule
+porte `@cRef`. Le balisage est automatique ; une référence dont le livre reste incertain n'est pas balisée.
+
 Licence : [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr).
 Manière de citer : à compléter.

@@ -163,6 +163,9 @@
           </category>
         </taxonomy>
       </classDecl>
+      <refsDecl>
+        <p>Les références à la Bible imprimées dans le texte ou dans une note sont dans <gi>ref</gi>, type bible. <att>cRef</att> en donne la forme commune : sigle du livre, chapitre et, si l'imprimé le dit, verset (Is 42 ; 1Co 6,15). Le numéro des livres et celui des psaumes sont ceux de l'imprimé : 3R est le troisième livre des Rois de la Vulgate, le premier des Rois dans d'autres bibles. Un renvoi à un commentaire (Origène, sur l'Exode, chap. 20) compte comme une référence au passage commenté. Une référence partagée entre deux segments est en deux balises reliées par <att>next</att> et <att>prev</att> ; la première seule porte cRef.</p>
+      </refsDecl>
       <appInfo>
         <application ident="dfine-kraken" version="0.4.4" when="2026-12-17">
           <label>D-FINE, modèle LADaS</label>
@@ -196,6 +199,10 @@
           <label>Qwen3.5-9B</label>
           <desc>Propositions de correction de la normalisation.</desc>
           <ptr target="https://huggingface.co/mlx-community/Qwen3.5-9B-MLX-4bit"/>
+        </application>
+        <application ident="references-bibliques" version="1.0">
+          <label>Repérage des références bibliques</label>
+          <desc>Balisage automatique, sans contrôle par une personne ; une référence dont le livre reste incertain n'est pas balisée.</desc>
         </application>
       </appInfo>
     </encodingDesc>
@@ -236,7 +243,7 @@
               <reg>malice prendra fin, et le juste</reg>
             </seg>
             <seg xml:id="remonstrance00unse_s4">
-              <orig><lb/>ſera dreſſé. Pſal. 7.</orig>
+              <orig><lb/>ſera dreſſé. <ref type="bible" cRef="Ps 7">Pſal. 7.</ref></orig>
               <reg>sera dressé. Psal. 7.</reg>
             </seg>
             <seg xml:id="remonstrance00unse_s5">

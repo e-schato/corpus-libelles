@@ -163,6 +163,9 @@
           </category>
         </taxonomy>
       </classDecl>
+      <refsDecl>
+        <p>Les références à la Bible imprimées dans le texte ou dans une note sont dans <gi>ref</gi>, type bible. <att>cRef</att> en donne la forme commune : sigle du livre, chapitre et, si l'imprimé le dit, verset (Is 42 ; 1Co 6,15). Le numéro des livres et celui des psaumes sont ceux de l'imprimé : 3R est le troisième livre des Rois de la Vulgate, le premier des Rois dans d'autres bibles. Un renvoi à un commentaire (Origène, sur l'Exode, chap. 20) compte comme une référence au passage commenté. Une référence partagée entre deux segments est en deux balises reliées par <att>next</att> et <att>prev</att> ; la première seule porte cRef.</p>
+      </refsDecl>
       <appInfo>
         <application ident="dfine-kraken" version="0.4.4" when="2026-12-23">
           <label>D-FINE, modèle LADaS</label>
@@ -191,6 +194,10 @@
         <application ident="FreEMnorm" version="202503" when="2026-12-30">
           <label>Modèles FreEMnorm (M2M100 et Marian)</label>
           <desc>Normalisation de l'orthographe ; M2M100 donne la forme, Marian la contrôle.</desc>
+        </application>
+        <application ident="references-bibliques" version="1.0">
+          <label>Repérage des références bibliques</label>
+          <desc>Balisage automatique, sans contrôle par une personne ; une référence dont le livre reste incertain n'est pas balisée.</desc>
         </application>
       </appInfo>
     </encodingDesc>
@@ -667,7 +674,7 @@
         </note>
         <p><seg xml:id="delasvccessiondv00zamp_0_s153"><orig><lb/>Car l'aiſné eſt celuy ou qui eſt<lb/>ſeul, ou qui eſt né deuant ſes freres,<lb/>&amp; lequel par la loy eſcrite ou non<lb/>eſcrite, à ce Priuilege, qui eſt appellé<lb/>en la ſaincte Eſcriture Primogeni¬<lb/>ta,</orig><reg>Car l'aîné est celui ou qui est seul, ou qui est né devant ses frères, et lequel par la loi écrite ou non écrite, a ce Privilège, qui est appelé en la sainte Écriture Primogenita,</reg></seg> <seg xml:id="delasvccessiondv00zamp_0_s154"><orig>^2 par les Romains Primogenitu¬<lb/>ra, ^3 &amp; par Tyraqueau Primogenia, en<lb/>vertu duquel priuilege il eſt preferé<lb/>à ſes freres &amp; autres puiſnez.</orig><reg>^2 par les Romains Primogenitura, ^3 et par Tyraqueau Primogenia, en vertu duquel privilège il est préféré à ses frères et autres puînés.</reg></seg> <seg xml:id="delasvccessiondv00zamp_0_s155"><orig>^4</orig><reg/></seg></p>
         <note>
-          <p><seg xml:id="delasvccessiondv00zamp_0_s156"><orig><lb/>2 Gen.cal.25.</orig><reg>2 Gen.cal.25.</reg></seg><seg xml:id="delasvccessiondv00zamp_0_s157"><orig><lb/>27.&amp; 43.</orig><reg>27. et 43.</reg></seg><seg xml:id="delasvccessiondv00zamp_0_s158"><orig><lb/>Deut. ca.</orig><reg>Deut. ca.</reg></seg> <seg xml:id="delasvccessiondv00zamp_0_s159"><orig>21.</orig><reg>21.</reg></seg></p>
+          <p><seg xml:id="delasvccessiondv00zamp_0_s156"><orig><lb/>2 Gen.cal.25.</orig><reg>2 Gen.cal.25.</reg></seg><seg xml:id="delasvccessiondv00zamp_0_s157"><orig><lb/>27.&amp; 43.</orig><reg>27. et 43.</reg></seg><seg xml:id="delasvccessiondv00zamp_0_s158"><orig><lb/><ref type="bible" cRef="Dt 21" xml:id="delasvccessiondv00zamp_0_s158_ref1" next="#delasvccessiondv00zamp_0_s159_ref1">Deut. ca.</ref></orig><reg>Deut. ca.</reg></seg> <seg xml:id="delasvccessiondv00zamp_0_s159"><orig><ref type="bible" xml:id="delasvccessiondv00zamp_0_s159_ref1" prev="#delasvccessiondv00zamp_0_s158_ref1">21.</ref></orig><reg>21.</reg></seg></p>
           <p>
             <seg xml:id="delasvccessiondv00zamp_0_s160">
               <orig><lb/>3 In Præfat.<lb/>ſui tract.n.2.</orig>
